@@ -39401,5 +39401,2341 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2026-hmmt-february-algebra-and-number-theory-5": {
+    "practiceCard": "fermats-little-theorem",
+    "insight": "A prime of n either divides 450 or is larger than the square root of n, and Fermat's theorem decides the second kind.",
+    "check": "The square root of 1230 is about 35, so 41 does not divide 35!, and 35! contains 2, 3 and 5 often enough.",
+    "diagnostic": {
+      "question": "Which step in finding the largest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sorting the primes of n",
+          "task": "For a prime q dividing n, compare the case where q divides 450 with the case where it does not."
+        },
+        "concept": {
+          "label": "Using Fermat's little theorem",
+          "task": "Say what a number not divisible by q becomes when it is raised to a multiple of q - 1.",
+          "card": "fermats-little-theorem"
+        },
+        "carelessness": {
+          "label": "Limiting the other factor",
+          "task": "Explain why the other factor of n must be smaller than the large prime.",
+          "card": "bounding-diophantine"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check 1230 modulo 2, 3, 5 and 41 one prime at a time."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-february-algebra-and-number-theory-7": {
+    "practiceCard": "pairwise-sum-product",
+    "insight": "The ratios x/y, y/z and z/x have known symmetric sums, so they are the roots of one cubic.",
+    "check": "x is about 0.568. The three ratios 3, 1.816 and 0.184 have product 1 and sum 5.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Expanding both products",
+          "task": "Expand (x+y)(y+z)(z+x) and (x-y)(y-z)(z-x), and compare the terms.",
+          "card": "pairwise-sum-product"
+        },
+        "recognition": {
+          "label": "Changing to ratios",
+          "task": "Divide the two cyclic sums by xyz and name the three ratios that appear."
+        },
+        "concept": {
+          "label": "Finding the ratios",
+          "task": "Build the cubic with these roots and look for a whole-number root.",
+          "card": "vietas-general"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve for x, y and z from your ratios and check the three equations numerically."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-february-algebra-and-number-theory-9": {
+    "practiceCard": "double-counting",
+    "insight": "Collecting equal exponents turns the sum into a count, and pairing j with 101 - j settles the count.",
+    "check": "For the smaller prime 3 in place of 101, the same formula gives 1 * (1 - 1/7) = 6/7.",
+    "diagnostic": {
+      "question": "Which step in evaluating the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Collecting equal exponents",
+          "task": "Fix an exponent n and ask how many of the terms equal 2^(-n).",
+          "card": "double-counting"
+        },
+        "concept": {
+          "label": "Testing one j",
+          "task": "Write the condition floor(101k/j) = n as an interval for 101k and look at remainders.",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Pairing the values of j",
+          "task": "Compare the condition for j with the condition for 101 - j.",
+          "card": "fx-pairing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Replace 101 by 5 and list the first ten exponents to test your count."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-february-algebra-and-number-theory-10": {
+    "practiceCard": "prime-divides-binomial",
+    "insight": "Modulo p the central binomial coefficients become the coefficients of a finite binomial expansion.",
+    "check": "-7 * 289 = -2023, and 4 - (-2023) = 2027.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cutting off the sum",
+          "task": "Say for which k up to 2026 the prime 2027 divides (2k)!/(k!)^2.",
+          "card": "prime-divides-binomial"
+        },
+        "recognition": {
+          "label": "Recognizing a binomial expansion",
+          "task": "Write (h choose k) with h = -1/2 modulo p and compare it with (2k choose k)."
+        },
+        "concept": {
+          "label": "Removing the factor k",
+          "task": "Rewrite k times (h choose k) so that k disappears from the sum.",
+          "card": "committee-chair"
+        },
+        "carelessness": {
+          "label": "Finding the last power",
+          "task": "Decide whether -7 is a square modulo 2027 instead of multiplying out.",
+          "card": "eulers-criterion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your formula with the prime 11 in place of 2027."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-february-combinatorics-7": {
+    "practiceCard": "casework-method",
+    "insight": "A plane cuts the two bases in parallel lines, so the two runs of vertices must be nearly centered on each other.",
+    "check": "Equal parity: 5 * 5 + 4 * 4 = 41 pairs. Different parity: 2 * 5 * 4 = 40 pairs.",
+    "diagnostic": {
+      "question": "Which step in counting the sets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Separating the easy cases",
+          "task": "Count the sets for which the plane misses at least one of the two bases.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Working in one decagon",
+          "task": "Look at the prism from above and describe the two lines in which the plane cuts the bases.",
+          "card": "plane-cross-section"
+        },
+        "concept": {
+          "label": "Comparing the two runs",
+          "task": "Fix a run of 5 vertices and find which runs of 3 and of 4 can be cut off by a parallel line."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try the same count for a triangular prism, where the sets can be listed."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-february-combinatorics-8": {
+    "practiceCard": "symmetry-probability",
+    "insight": "Swapping points for their opposites shows that every suitable triple of opposite pairs gives exactly two triangles.",
+    "check": "Three corner lines with 4 pairs, three side lines with 2 pairs, and 12 other lines with 1 pair make 12 + 6 + 12 = 30.",
+    "diagnostic": {
+      "question": "Which step in counting the triangles needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using opposite points",
+          "task": "Take three points and their opposites, and find which of the eight triangles contain the center.",
+          "card": "symmetry-probability"
+        },
+        "starting": {
+          "label": "Counting the pairs",
+          "task": "Count the lattice points ring by ring and pair each with its opposite."
+        },
+        "concept": {
+          "label": "Removing the bad triples",
+          "task": "Count the triples in which two or three pairs lie on one line through the center.",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method on the hexagon with side 1, where the triangles can be listed."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-february-combinatorics-9": {
+    "practiceCard": "totient-divisor-sum",
+    "insight": "The sets are built from disjoint blocks of size phi(d), and the maxima are smallest when small blocks take the small numbers.",
+    "check": "The block sizes add to 250, the size of the largest set.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest total needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading the condition",
+          "task": "Put i = j, then let i divide j, and say what each tells you about the sets."
+        },
+        "concept": {
+          "label": "Finding the block sizes",
+          "task": "Let b(d) be the number of new elements in A_d and use the sum of b(d) over the divisors of n.",
+          "card": "totient-divisor-sum"
+        },
+        "recognition": {
+          "label": "Bounding the maxima",
+          "task": "For disjoint sets with 1, 1 and 4 elements, find the smallest possible sum of the maxima.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same problem for the divisors of 10 and check it by listing the sets."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-february-combinatorics-10": {
+    "practiceCard": "forced-entries",
+    "insight": "The path can only move forward around the cylinder, so the row above decides how the cells below must be visited.",
+    "check": "The sum is 2^10 - 1 = 1023. For 2, 4 and 6 columns the counts from one start are 1, 3 and 7.",
+    "diagnostic": {
+      "question": "Which step in counting the paths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the rotation",
+          "task": "Say why every starting column gives the same number of paths."
+        },
+        "recognition": {
+          "label": "Describing the top row",
+          "task": "Draw what the path may do when it leaves the top row before the row is finished.",
+          "card": "forced-entries"
+        },
+        "concept": {
+          "label": "Counting the lengths",
+          "task": "Count the ways to cut 2k into even parts in order.",
+          "card": "bijection-method"
+        },
+        "carelessness": {
+          "label": "Adding up",
+          "task": "Write the sum of (10 - k) 2^(k-1) as a double sum or subtract it from its double.",
+          "card": "double-summation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the problem with 4 columns by listing the paths, then with 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-february-geometry-1": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "The tilted square repeats the corner triangle, which gives the distance from Y to BC.",
+    "check": "With A at (0, 0), Y is at (9, 5), which is 3 from the side x = 12.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the height",
+          "task": "Say which distance you need when BC is the base of the triangle.",
+          "card": "triangle-area-standard"
+        },
+        "concept": {
+          "label": "Using the congruent triangle",
+          "task": "Draw the perpendicular from Y to AB and compare the new triangle with WAX.",
+          "card": "triangle-congruence"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put A at the origin and find the coordinates of Y."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-february-geometry-3": {
+    "practiceCard": "triangle-similarity",
+    "insight": "Two perpendicular segments from the center to neighboring sides have lengths in the ratio of the distances to those sides.",
+    "check": "The half diagonals are 4 sqrt(5), about 8.9, and 3 sqrt(5), about 6.7, a little more than 8 and 6.",
+    "diagnostic": {
+      "question": "Which step in finding the side of the rhombus needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Locating the center",
+          "task": "Show that the midpoint of WY is halfway between AB and CD."
+        },
+        "concept": {
+          "label": "Comparing the half diagonals",
+          "task": "Draw the perpendiculars from the center to AB and AD and look for similar triangles.",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "Using the area",
+          "task": "Write the area of the rhombus with its two diagonals.",
+          "card": "quadrilateral-diagonal-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put the center at the origin and check your rhombus with coordinates."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-february-geometry-5": {
+    "practiceCard": "triangle-of-centers",
+    "insight": "Joining the centers moves every chord by 2 and gives a triangle inscribed in a circle of radius 9.",
+    "check": "8 sqrt(6) is about 19.6, less than the diameter 22 and less than the other chords, about 21.9.",
+    "diagnostic": {
+      "question": "Which step in finding the third chord needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Joining the centers",
+          "task": "Draw the triangle of the three centers and say how far each side is from the chord beside it.",
+          "card": "triangle-of-centers"
+        },
+        "concept": {
+          "label": "Going between a chord and its distance",
+          "task": "Find the distance from O to a chord of length 4 sqrt(30).",
+          "card": "chord-length"
+        },
+        "recognition": {
+          "label": "Finding the last side",
+          "task": "Use a right triangle that contains half of AB to find the distance from A to BC.",
+          "card": "triangle-similarity"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put O at the origin and A on an axis, and find B and C with coordinates."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-february-geometry-7": {
+    "practiceCard": "rotation-trick",
+    "insight": "The angles 20 and 26 add to 46, which suggests turning one outer triangle next to the other.",
+    "check": "In triangle APC the angle at A is 72 degrees, so the angle at C is 180 - 72 - 74 = 34 degrees.",
+    "diagnostic": {
+      "question": "Which step in finding the angle APC needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Noticing the sum of the angles",
+          "task": "Compare 20 + 26 with 46 and move one triangle so that the two small angles are side by side.",
+          "card": "rotation-trick"
+        },
+        "concept": {
+          "label": "Collecting equal lengths",
+          "task": "List every segment that equals PQ after the turn.",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "Splitting the angle",
+          "task": "Write the angle APC as a sum of two angles at P and find each one.",
+          "card": "inscribed-angle-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Construct the figure with coordinates and measure the angle APC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-february-geometry-8": {
+    "practiceCard": "orthocenter-properties",
+    "insight": "Reflecting in the midpoints of AB and AC brings P and Q onto the circumcircle without changing the lengths 4 and 5.",
+    "check": "The square root of 69 is about 8.3, more than AQ = 5 as the order of the points requires.",
+    "diagnostic": {
+      "question": "Which step in finding AM needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Moving the circles onto one",
+          "task": "Say how the circle through A, B and H is related to the circumcircle of ABC.",
+          "card": "orthocenter-properties"
+        },
+        "concept": {
+          "label": "Recognizing the trapezoid",
+          "task": "Find two parallel chords among the reflected points and name the equal sides.",
+          "card": "isosceles-trapezoid"
+        },
+        "recognition": {
+          "label": "Finding AM in the figure",
+          "task": "Compare the angle that a diagonal of the trapezoid subtends with the angle ACM.",
+          "card": "equal-chords-arcs"
+        },
+        "carelessness": {
+          "label": "Finishing with Ptolemy",
+          "task": "Write the product of the diagonals with the four sides.",
+          "card": "ptolemys-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Reflect P and Q across the lines AB and AC instead and use the four sides of the new quadrilateral."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-february-geometry-9": {
+    "practiceCard": "radical-axis",
+    "insight": "The line EF is a midline of the contact triangle, and doubling the radius puts P on the line through the new points of contact.",
+    "check": "BC is about 6.317, so Q' lies inside AC, 1.317 from C, and R' lies beyond B by 0.683.",
+    "diagnostic": {
+      "question": "Which step in finding BC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Locating the line EF",
+          "task": "Name three circles whose pairwise radical axes are CI, PQ and EF.",
+          "card": "radical-axis"
+        },
+        "concept": {
+          "label": "Comparing the points of contact",
+          "task": "Say how far from A the larger circle touches the sides when its radius is doubled.",
+          "card": "homothety-monge"
+        },
+        "recognition": {
+          "label": "Seeing three points on a line",
+          "task": "Compare the distances of EF from QR, from Q'R' and from P.",
+          "card": "midsegment-theorem"
+        },
+        "carelessness": {
+          "label": "Writing the lengths with BC",
+          "task": "Express BP, CP, BR' and CQ' with x and use the line through P, Q' and R'.",
+          "card": "menelaus-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the triangle with sides 5, 7 and 6.32 and check that P lies on the line of the new points of contact."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-february-geometry-10": {
+    "practiceCard": "right-triangle-altitude",
+    "insight": "Everything can be measured along the median, where the foot of the perpendicular from O has a fixed place.",
+    "check": "BC is about 13.9, and 11, 13, 13.9 form a triangle.",
+    "diagnostic": {
+      "question": "Which step in finding BC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the orthocenter",
+          "task": "List the two perpendiculars that the orthocenter of AGO gives, and mark where OH meets the median."
+        },
+        "concept": {
+          "label": "Finding two products at P",
+          "task": "Write PO times PH in two ways, with a right triangle and with similar triangles.",
+          "card": "right-triangle-altitude"
+        },
+        "recognition": {
+          "label": "Using the chord along the median",
+          "task": "Extend AM to the circumcircle and find the midpoint of that chord.",
+          "card": "power-of-a-point"
+        },
+        "carelessness": {
+          "label": "Returning to the sides",
+          "task": "Connect AB, AC, BC and the median.",
+          "card": "apollonius-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Build the triangle 11, 13, sqrt(580/3) in coordinates and check where the orthocenter lies."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-november-general-4": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The two given heights fix the slope of the square's side, and that slope is shared with the hypotenuse.",
+    "check": "The hypotenuse falls 7 over 21/2, a slope of 2/3, and the side XY falls 2 over 3.",
+    "diagnostic": {
+      "question": "Which step in finding BC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the two distances",
+          "task": "Subtract the two heights and find the horizontal distance between X and Y.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Finding the height of A",
+          "task": "Compare the right triangles on the sides AX and XY of the square.",
+          "card": "triangle-congruence"
+        },
+        "recognition": {
+          "label": "Passing to the large triangle",
+          "task": "Say why the triangle on AX and triangle ABC have the same angles.",
+          "card": "triangle-similarity"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put B at (0, 0) and find the coordinates of A, X, Y and C."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-november-general-7": {
+    "practiceCard": "constructive-counting",
+    "insight": "Every inner edge belongs to one cell with odd row and column, so the partition is a set of independent small choices.",
+    "check": "For the 3 by 3 grid with its middle cell deleted, the formula gives 3^4 = 81.",
+    "diagnostic": {
+      "question": "Which step in counting the partitions needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Finding where a region can turn",
+          "task": "Say which cells of the shape have neighbors both beside them and above or below them."
+        },
+        "starting": {
+          "label": "Stating the condition at one cell",
+          "task": "Describe which edges around such a cell must be drawn so that no region bends there.",
+          "card": "constructive-counting"
+        },
+        "concept": {
+          "label": "Counting for one cell",
+          "task": "Count the ways for a cell with two horizontal and two vertical exits.",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the partitions of the ring left by a 3 by 3 grid without its middle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-november-general-8": {
+    "practiceCard": "apollonius-theorem",
+    "insight": "One pair of neighboring circles with the center O contains everything: a triangle with a known side, median and angle.",
+    "check": "The angle of 120 degrees over a chord 5 sqrt(3) gives x^2 + xy + y^2 = 75, and 51 + 24 = 75.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the hexagon needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing a triangle",
+          "task": "Join O to the centers of two touching circles and mark everything you know in that triangle."
+        },
+        "concept": {
+          "label": "Finding the two distances from O",
+          "task": "Use the median to the side 6 together with the angle at O.",
+          "card": "apollonius-theorem"
+        },
+        "recognition": {
+          "label": "Finding the sides of the hexagon",
+          "task": "Write half a side as the height of a triangle whose area you know.",
+          "card": "trig-area"
+        },
+        "carelessness": {
+          "label": "Adding the area",
+          "task": "Extend three sides of the hexagon to an equilateral triangle.",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add the six triangles that O makes with the sides of the hexagon."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-november-general-9": {
+    "practiceCard": "small-cases-pattern",
+    "insight": "Sorting the terms by powers of 10 leaves only four that matter modulo 10000.",
+    "check": "From the rule, a_8 = 11 and a_9 = 21, and the formula gives 1 + 10 and 1 + 20.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the pattern",
+          "task": "Compute a_8 to a_15 and write each with powers of 10.",
+          "card": "small-cases-pattern"
+        },
+        "concept": {
+          "label": "Proving the formula",
+          "task": "Add the formulas for a_(n-1) and 10 a_(n-7) term by term.",
+          "card": "pascals-identity"
+        },
+        "carelessness": {
+          "label": "Reducing modulo 10000",
+          "task": "Say how many last digits of each binomial coefficient you need.",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write a_n as a count of paths with steps of 1 and 7 and count by the number of long steps."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-november-theme-1": {
+    "practiceCard": "factor-pair-counting",
+    "insight": "A shared height must divide both areas, which leaves two cases.",
+    "check": "60 + 28 + 49 + 88 = 225 = 15 * 15.",
+    "diagnostic": {
+      "question": "Which step in finding the fourth area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the shared height",
+          "task": "Say which planks have the same height and what that height must divide.",
+          "card": "factor-pair-counting"
+        },
+        "concept": {
+          "label": "Using that the raft is a square",
+          "task": "Write the width of the whole raft in two ways."
+        },
+        "carelessness": {
+          "label": "Checking both cases",
+          "task": "Try the height 1 as well as 7.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Look for a square number that is 137 more than your area."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-november-theme-3": {
+    "practiceCard": "recursive-counting",
+    "insight": "There is always exactly one square region, and it makes one region more than a triangle does.",
+    "check": "1 + 4 + 16 + 64 + 256 + 1024 = 1365.",
+    "diagnostic": {
+      "question": "Which step in counting the regions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Watching one region",
+          "task": "Join the midpoints of the sides of a triangle, then of a square, and count the pieces."
+        },
+        "concept": {
+          "label": "Writing a rule from draft to draft",
+          "task": "Say how many regions there are after the next step if there are now 21.",
+          "card": "recursive-counting"
+        },
+        "recognition": {
+          "label": "Adding the powers",
+          "task": "Write the counts 1, 5, 21 as sums of powers of 4.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your rule gives 5 and 21 for the second and third drafts."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-november-theme-5": {
+    "practiceCard": "small-cases-pattern",
+    "insight": "Adding m to the length turns the rule into a simple division.",
+    "check": "With m = 74 the lengths are 976, 626, 451, 346, 276 and 226.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest m needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding a pattern",
+          "task": "Write the length after days 1, 2 and 3 with m.",
+          "card": "small-cases-pattern"
+        },
+        "concept": {
+          "label": "Proving the pattern",
+          "task": "Assume the formula for one day and carry out the two cuts of the next day.",
+          "card": "induction"
+        },
+        "carelessness": {
+          "label": "Combining the conditions",
+          "task": "Find the least number divisible by every integer from 2 to 7.",
+          "card": "lcm-common-multiples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Run through the six days with m = 74."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-november-theme-8": {
+    "practiceCard": "tangent-facts",
+    "insight": "Equal tangent lengths connect the two vertical lines with the segment under the pumpkin, and that segment equals the one on the ground.",
+    "check": "With r = 11.5 the ground segment is 30 and the vertical pieces are 15.5 and 14.5, which add to 30.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Marking the points of tangency",
+          "task": "Mark where the two vertical lines and the slanted segment touch each circle.",
+          "card": "tangent-facts"
+        },
+        "concept": {
+          "label": "Writing the vertical distances",
+          "task": "Use the height 30 and the radii to find the vertical distance between two points of tangency."
+        },
+        "recognition": {
+          "label": "Comparing two common tangents",
+          "task": "Say what you know about the two outer common tangents of the wheels.",
+          "card": "common-tangent-lengths"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the figure with coordinates for r = 11.5 and check that the segment touches the pumpkin."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-hmmt-november-theme-9": {
+    "practiceCard": "subtract-and-factor",
+    "insight": "The difference and the sum of the equations both factor, one with l - 1 and the other with l + 1.",
+    "check": "19 * 10 * 36 + 36 + 10 = 6886 and 190 + 36 + 360 = 586.",
+    "diagnostic": {
+      "question": "Which step in solving the system needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Combining the equations",
+          "task": "Subtract the equations and look for a common factor.",
+          "card": "subtract-and-factor"
+        },
+        "recognition": {
+          "label": "Making the sum factor",
+          "task": "Add the equations and find the constant that lets you take out l + 1.",
+          "card": "add-all-equations"
+        },
+        "concept": {
+          "label": "Using the factorizations",
+          "task": "List the divisors of 7474 and test the number two below each.",
+          "card": "factor-pair-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put your triple into both equations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-february-algebra-and-number-theory-1": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "The factors 2 and 5 are ruled out by the last digit, so only ten divisors are left to check.",
+    "check": "81 and 21 both divide 362880, with quotients 4480 and 17280.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factoring 9!",
+          "task": "Write 9! as a product of prime powers.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "concept": {
+          "label": "Excluding primes",
+          "task": "Say which last digits a multiple of 2 or of 5 can have.",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "Listing all candidates",
+          "task": "List the powers of 3 up to 81 with and without a factor 7.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that each number in your sum divides 9! and ends in 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-february-algebra-and-number-theory-5": {
+    "practiceCard": "binomial-theorem",
+    "insight": "The differences of the powers are multiples of the square roots of 2 and 6, which cannot cancel each other.",
+    "check": "uv = 1 and (u - v)^2 = 8, so u^3 - v^3 = (u - v)(u^2 + 1 + v^2) = 2 sqrt(2) * 11.",
+    "diagnostic": {
+      "question": "Which step in finding Q needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Computing the differences",
+          "task": "Find the difference of the first, second and third powers of the two numbers.",
+          "card": "binomial-theorem"
+        },
+        "concept": {
+          "label": "Separating the square roots",
+          "task": "Say when a sqrt(2) + b sqrt(6) = 0 is possible with integers a and b.",
+          "card": "comparing-coefficients"
+        },
+        "carelessness": {
+          "label": "Checking smaller degrees",
+          "task": "Explain why degree 1 and degree 2 are impossible."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Evaluate your polynomial at both numbers as decimals."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-february-algebra-and-number-theory-8": {
+    "practiceCard": "base-conversion",
+    "insight": "Doubling moves the binary point one place, so the signs spell out the binary digits of 1/pi.",
+    "check": "1 - 2/pi is about 0.363. The first signs are +, -, +, -, + for sin 2, 4, 8, 16, 32: 1/2 - 1/4 + 1/8 - 1/16 + 1/32 is about 0.344.",
+    "diagnostic": {
+      "question": "Which step in evaluating the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Describing the sign",
+          "task": "Say for which angles the sine is positive, using multiples of pi."
+        },
+        "recognition": {
+          "label": "Seeing binary digits",
+          "task": "Explain what multiplying a number by 2^n does to its binary digits.",
+          "card": "base-conversion"
+        },
+        "concept": {
+          "label": "Adding up",
+          "task": "Write 1/pi as a sum of its binary digits over powers of 2.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add the first ten terms with a calculator and compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-february-algebra-and-number-theory-9": {
+    "practiceCard": "primitive-roots",
+    "insight": "Summing over all residues picks out one coefficient, and multiplying by x moves the wanted one into that place.",
+    "check": "31395 = 15 * 2027 + 990, and 2027 - 990 = 1037.",
+    "diagnostic": {
+      "question": "Which step in finding the coefficient needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Choosing a sum",
+          "task": "Say what the sum of x^k over all residues modulo a prime is for different k.",
+          "card": "primitive-roots"
+        },
+        "starting": {
+          "label": "Placing the coefficient",
+          "task": "Find a multiple of f in which the coefficient of x^2025 becomes the one of x^2026."
+        },
+        "concept": {
+          "label": "Evaluating the sum",
+          "task": "Say which values n f(n) are not zero and add them.",
+          "card": "power-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try the same with the prime 5 and compute f by interpolation."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-february-algebra-and-number-theory-10": {
+    "practiceCard": "add-all-equations",
+    "insight": "The two numbers with x^2 = x + 6 are 3 and -2, and shifting by them makes the equations multiply well.",
+    "check": "The sums are about 1.56 and -2.56. The two cycles of three numbers together have sum -1.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the fixed values",
+          "task": "Solve x^2 = x + 6 and say why a, b and c are not these numbers."
+        },
+        "recognition": {
+          "label": "Multiplying the equations",
+          "task": "Subtract 9 from both sides of each equation and factor.",
+          "card": "add-all-equations"
+        },
+        "concept": {
+          "label": "Using the cubic",
+          "task": "Write down the cubic with roots a, b, c and its values at 2 and -3.",
+          "card": "factor-remainder-theorem"
+        },
+        "carelessness": {
+          "label": "Closing the system",
+          "task": "Connect the sum of the squares with s and ab + bc + ca.",
+          "card": "square-of-sum"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find one cycle numerically with a computer or calculator and add its three numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-february-combinatorics-6": {
+    "practiceCard": "rectangles-in-grid",
+    "insight": "Being apart means being apart in at least one direction, which calls for inclusion-exclusion.",
+    "check": "In a 3 by 3 grid the same formula gives 2 * 1 * 36 - 2 = 70.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Describing a rectangle",
+          "task": "Describe a rectangle by an interval across and an interval up.",
+          "card": "rectangles-in-grid"
+        },
+        "concept": {
+          "label": "Counting disjoint intervals",
+          "task": "Choose four of the six grid lines and say how they make two disjoint intervals.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Correcting the double count",
+          "task": "Count the pairs that are disjoint in both directions.",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method on a 3 by 3 grid by listing the pairs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-february-combinatorics-7": {
+    "practiceCard": "proof-by-contradiction",
+    "insight": "The condition forces the string to be a row of blocks, each one word written three times.",
+    "check": "For two letters the formula gives 2 * 2! = 4: aaabbb, bbbaaa, ababab, bababa.",
+    "diagnostic": {
+      "question": "Which step in counting the arrangements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Trying few letters",
+          "task": "List all arrangements for two letters."
+        },
+        "recognition": {
+          "label": "Comparing the two gaps",
+          "task": "Show that the letters between the first two copies of x come in the same order as those between the last two.",
+          "card": "proof-by-contradiction"
+        },
+        "concept": {
+          "label": "Counting block structures",
+          "task": "Say how an order of the letters and a choice of cuts gives an arrangement.",
+          "card": "bijection-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the arrangements for three letters and compare with 2^2 * 3!."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-february-combinatorics-8": {
+    "practiceCard": "indicator-variables",
+    "insight": "Counting the places where the value changes turns the question into one about a single window of numbers.",
+    "check": "For k = 0 the formula gives 2025, the number of distinct values at the start.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Describing the board after k seconds",
+          "task": "Write the value at place i as a maximum of starting numbers."
+        },
+        "recognition": {
+          "label": "Counting changes instead of values",
+          "task": "Explain why the number of values equals the number of neighboring places that differ.",
+          "card": "indicator-variables"
+        },
+        "concept": {
+          "label": "Finding the probability of a change",
+          "task": "Say where the largest number of the combined window must be.",
+          "card": "symmetry-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Work out the case of 5 numbers after 1 second in the same way."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-february-combinatorics-9": {
+    "practiceCard": "conditional-probability",
+    "insight": "A line that crosses two given edges has both points inside the region these edges span, so the hexagon reduces to a rectangle and then to a triangle.",
+    "check": "The remaining probability, 5/9, belongs to lines that leave through edges that are not opposite.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Reducing the region",
+          "task": "Say in which part of the hexagon both points must lie if the line crosses two given opposite edges.",
+          "card": "conditional-probability"
+        },
+        "starting": {
+          "label": "Solving the triangle first",
+          "task": "Use the symmetry of an equilateral triangle, and say why other triangles give the same value.",
+          "card": "affine-transformations"
+        },
+        "concept": {
+          "label": "Solving the rectangle",
+          "task": "Subtract the lines through two neighboring sides and split the rest.",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Estimate the probability by a simulation or by drawing 20 random lines."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-february-combinatorics-10": {
+    "practiceCard": "gamblers-ruin",
+    "insight": "Following only the one gap that never closes gives a simple random walk with a condition on where it ends.",
+    "check": "For n = 2 the formula gives 2. The two gaps change at once with probability 1/4 each way, so the first closing takes 2 seconds on average.",
+    "diagnostic": {
+      "question": "Which step in finding the expected time needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Choosing what to follow",
+          "task": "Name the gap that stays open to the end and say how its length can change in one second."
+        },
+        "starting": {
+          "label": "Finding the chance to end at n",
+          "task": "Find the probability that a fair walk from k reaches n before 0.",
+          "card": "gamblers-ruin"
+        },
+        "concept": {
+          "label": "Putting in the condition",
+          "task": "Multiply each step's probability by the chance to succeed from the new place and divide by the chance from the old one.",
+          "card": "conditional-probability"
+        },
+        "carelessness": {
+          "label": "Solving the equations",
+          "task": "Put E_k = c(n^2 - k^2) into the equation and find c.",
+          "card": "states-recursion-prob"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Work out the case of three snakes by hand."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-february-geometry-1": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Extending one side of the small triangle makes a 120 degree triangle whose two sides are the given 14 and 16.",
+    "check": "Heights and horizontal distances give the same: (sqrt(3)/2 * 30)^2 + 1^2 = 675 + 1 = 676.",
+    "diagnostic": {
+      "question": "Which step in finding AD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Extending a side",
+          "task": "Extend ED to AC and look for another equilateral triangle.",
+          "card": "equilateral-triangle-facts"
+        },
+        "concept": {
+          "label": "Using the triangle at X",
+          "task": "List the two sides and the angle of triangle AXD.",
+          "card": "law-cosines-60-120"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put B at the origin and compute AD from the coordinates of A and D."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-february-geometry-2": {
+    "practiceCard": "distance-midpoint",
+    "insight": "Opposite sides of a square rise by the same amount, so the unequal differences show that each pair is a diagonal.",
+    "check": "With h = 63 the heights are 25, 49, 47 and 27, and 25 + 49 = 47 + 27.",
+    "diagnostic": {
+      "question": "Which step in finding the height of the cave needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the heights",
+          "task": "Write the height of each tip above the floor with h."
+        },
+        "recognition": {
+          "label": "Deciding which tips are opposite",
+          "task": "Compare the height differences along two opposite sides of a square."
+        },
+        "concept": {
+          "label": "Using the center",
+          "task": "Write the height of the center of the square in two ways.",
+          "card": "distance-midpoint"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find horizontal positions that make your four heights a square."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-february-geometry-4": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "The parallel diameters make the two pairs of semicircles similar, so the middle radius is the geometric mean.",
+    "check": "AC and CB are 10 + 4 sqrt(5) and 10 - 4 sqrt(5), about 18.9 and 1.06.",
+    "diagnostic": {
+      "question": "Which step in finding AC * CB needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the similar figures",
+          "task": "Compare the figure of S1 in S2 with the figure of S2 in S3.",
+          "card": "similar-figures-ratios"
+        },
+        "starting": {
+          "label": "Finding the distance PQ",
+          "task": "Use half of the chord that is the diameter of S2.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Rewriting the product",
+          "task": "Write AC and CB with the radius 10 and the distance PC.",
+          "card": "power-of-a-point"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find coordinates for Q and check that the arc of S2 touches AB."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-february-geometry-6": {
+    "practiceCard": "perpendicular-bisector-locus",
+    "insight": "The sides of the new quadrilateral are perpendicular to those of the trapezoid, so only one length ratio is needed.",
+    "check": "The scale factor 3/sqrt(15) is about 0.77, so the new area is 0.6 of the old one.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the similarity",
+          "task": "Say which line joins the circumcenters of two triangles with a common side.",
+          "card": "perpendicular-bisector-locus"
+        },
+        "starting": {
+          "label": "Finding the height of the trapezoid",
+          "task": "Draw a line through B parallel to AD and study the triangle it cuts off.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "concept": {
+          "label": "Finding the ratio",
+          "task": "Find the distance between the perpendicular bisectors of AB and CD.",
+          "card": "similar-figures-ratios"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the four circumcenters with coordinates and use the shoelace formula."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-february-geometry-8": {
+    "practiceCard": "parallelogram-vertices",
+    "insight": "Reflecting D in the midpoint M puts a point on line AB from which both secants can be measured.",
+    "check": "The product is 12 on both lines: 2 * 6 and sqrt(6) * 2 sqrt(6). The radius 5 is not needed.",
+    "diagnostic": {
+      "question": "Which step in finding MD needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using the midpoint",
+          "task": "Extend DM by its own length and name the quadrilateral that appears.",
+          "card": "parallelogram-vertices"
+        },
+        "concept": {
+          "label": "Applying power of a point",
+          "task": "Write the two products of distances from the new point.",
+          "card": "power-of-a-point"
+        },
+        "carelessness": {
+          "label": "Placing the new point",
+          "task": "Say on which side of A the new point lies."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Build the figure with coordinates for the radius 5 and measure MD."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-february-geometry-9": {
+    "practiceCard": "perpendicular-bisector-locus",
+    "insight": "The right angle at X makes the lines from the midpoint of AB to the two circumcenters perpendicular.",
+    "check": "x is about 19.17, and 14.17 * 10.17 is about 144.",
+    "diagnostic": {
+      "question": "Which step in finding AB needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the right angle at X",
+          "task": "Say how far X is from the midpoint of AB.",
+          "card": "perpendicular-bisector-locus"
+        },
+        "concept": {
+          "label": "Locating the circumcenters",
+          "task": "Find their distances from the lines AB, AD and BC.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Connecting the two centers",
+          "task": "Compare the two right triangles at M.",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "Choosing the right root",
+          "task": "Say where the circumcenter of an acute triangle lies, and which root this allows."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute X from the two circles and check the angle AXB."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-november-general-1": {
+    "practiceCard": "triangle-similarity",
+    "insight": "The middle segment is perpendicular to the outer ones and twice as long, so its triangle is the outer triangle doubled and turned.",
+    "check": "AX^2 = 1 + 1/4 and XY^2 = 1 + 4, and the second is four times the first.",
+    "diagnostic": {
+      "question": "Which step in finding BC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing the perpendicular",
+          "task": "Drop a perpendicular from Y to BC and compare the two right triangles at X.",
+          "card": "triangle-similarity"
+        },
+        "concept": {
+          "label": "Using the ratio 1 : 2",
+          "task": "Write both legs of the larger triangle with the legs of the smaller one.",
+          "card": "similar-figures-ratios"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put B at (0, 0) and A at (0, 1), and use slopes with product -1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-november-general-3": {
+    "practiceCard": "permutations-combinations",
+    "insight": "The cells may be shared, so each number can be placed without looking at the others.",
+    "check": "With the single number 1 there are 6 grids, one for each way to place three rooks that do not attack each other.",
+    "diagnostic": {
+      "question": "Which step in counting the grids needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Working number by number",
+          "task": "Say why the places of the 1s do not restrict the places of the 2s."
+        },
+        "concept": {
+          "label": "Placing one number",
+          "task": "Count the ways to choose three cells with one in each row and column.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Combining the numbers",
+          "task": "Decide whether the counts for the four numbers are added or multiplied.",
+          "card": "constructive-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the grids for a 2 by 2 grid with the numbers 1 and 2 by listing them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-november-general-5": {
+    "practiceCard": "triangle-similarity",
+    "insight": "The angle of 120 degrees makes the two outer triangles similar, which gives the product of the outer pieces.",
+    "check": "The pieces are 25 and 4, with sum 29 and product 100.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Chasing the angles",
+          "task": "Mark all angles at E, B and C and look for two equal ones."
+        },
+        "concept": {
+          "label": "Using similar triangles",
+          "task": "Write a proportion that contains AB, CD and the side 10.",
+          "card": "triangle-similarity"
+        },
+        "recognition": {
+          "label": "Going from sum and product to the difference",
+          "task": "Write (p - q)^2 with p + q and pq.",
+          "card": "two-variable-identities"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the angle AED with AB = 25 and CD = 4 by the law of cosines."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-november-general-10": {
+    "practiceCard": "rotation-90",
+    "insight": "After turning one walker, both move together, and the box between them can only shift or shrink.",
+    "check": "The last term 64 comes from both walkers in the same cell, which allows all 64 cells.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Making the walkers move alike",
+          "task": "Turn one position about the center so that both walkers take the same step.",
+          "card": "rotation-90"
+        },
+        "starting": {
+          "label": "Finding what cannot grow",
+          "task": "Follow the differences between the two walkers' rows and columns when one is stopped by a wall."
+        },
+        "concept": {
+          "label": "Counting for one box",
+          "task": "Count the positions of an x by y box in the grid, and find the best shape for a fixed x + y.",
+          "card": "max-product-fixed-sum"
+        },
+        "carelessness": {
+          "label": "Showing that the bound is reached",
+          "task": "Describe a route that uses every position before the box shrinks.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the problem on a 2 by 2 and a 3 by 3 grid first."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-november-theme-1": {
+    "practiceCard": "weighted-average",
+    "insight": "The percentage in the full flask B says directly how much was poured.",
+    "check": "The total mercury is 0.79 + 0.21 = 1 liter, where 0.21 = 0.3 * 0.7 stays in flask B.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding how much was poured",
+          "task": "Say how many liters of mercury are in flask B when it is full."
+        },
+        "concept": {
+          "label": "Mixing the two parts",
+          "task": "Add the mercury in the 0.7 liters that stayed and in the 0.3 liters that came back.",
+          "card": "weighted-average"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Track the gallium instead of the mercury."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-november-theme-6": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The diagonal from the nearest to the farthest point sweeps a part of a ring, and the two halves of the hexagon are added at the ends.",
+    "check": "The area is about 26.1, a little more than 15.7 for the swept ring plus 10.4 for the hexagon.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the nearest and farthest points",
+          "task": "Compute the distances from O to all six vertices.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Splitting the hexagon",
+          "task": "Cut the hexagon along the line from the nearest to the farthest point and follow this line during the turn.",
+          "card": "area-by-pieces"
+        },
+        "concept": {
+          "label": "Finding the swept area",
+          "task": "Take the right part of the ring for a turn of 45 degrees.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Adding the ends",
+          "task": "Say what part of the hexagon lies outside the swept region at the start and at the end.",
+          "card": "regular-hexagon-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the first and last hexagon to scale and estimate the area on grid paper."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-hmmt-november-theme-9": {
+    "practiceCard": "geometric-distribution",
+    "insight": "The game has two phases, and each is a wait for a draw with a known chance.",
+    "check": "The sum is 37/6 + 9 = 91/6, about 15.2 turns.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number of turns needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Planning the discards",
+          "task": "Say which color to discard first and which one after that color is gone."
+        },
+        "concept": {
+          "label": "Waiting for one color to go",
+          "task": "Find the chance that a turn lowers the number of reds and the average wait.",
+          "card": "geometric-distribution"
+        },
+        "recognition": {
+          "label": "Describing the hand after the first phase",
+          "task": "Find the probability that the three new marbles have the same color.",
+          "card": "symmetry-probability"
+        },
+        "carelessness": {
+          "label": "Combining the phases",
+          "task": "Weight the second wait with the probability that it is needed.",
+          "card": "total-expectation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Simulate a few games by hand or by computer with this strategy."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-february-algebra-and-number-theory-1": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "The constant term s is the product of the roots, and that fixes the other root.",
+    "check": "For s = 29: x^2 - 30x + 29 has roots 29 and 1, and x^2 + x - 30 has the root 5. For s = -6: x^2 + 5x - 6 has the root -6, and x^2 - 6x + 5 has the root 5.",
+    "diagnostic": {
+      "question": "Which step in finding s needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the product of the roots",
+          "task": "Write the product and the sum of the roots with r and s.",
+          "card": "vietas-quadratic"
+        },
+        "concept": {
+          "label": "Using the root 5",
+          "task": "Put 5 into the second polynomial after you know t.",
+          "card": "factor-remainder-theorem"
+        },
+        "recognition": {
+          "label": "Reading the condition closely",
+          "task": "Say what changes if s and t may be the same number.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put your r, s and t back into both polynomials."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-february-algebra-and-number-theory-2": {
+    "practiceCard": "arithmetic-series",
+    "insight": "The difference of the two sums factors into two triangular numbers.",
+    "check": "For 5 and 16: 80 * 81/2 = 3240 and 15 * 136 = 2040, and 3240 - 2040 = 1200.",
+    "diagnostic": {
+      "question": "Which step in finding a + b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing both sums",
+          "task": "Write the sum of a multiplication table as a product of two sums.",
+          "card": "arithmetic-series"
+        },
+        "concept": {
+          "label": "Factoring the difference",
+          "task": "Take out ab/4 and simplify the bracket."
+        },
+        "recognition": {
+          "label": "Recognizing triangular numbers",
+          "task": "Group the factors as a(a - 1)/2 and b(b - 1)/2 and list small values.",
+          "card": "triangular-numbers"
+        },
+        "carelessness": {
+          "label": "Checking every case",
+          "task": "Say how large the smaller factor can be.",
+          "card": "bounding-diophantine"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute both sums for the 3 by 4 table and compare with your formula."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-february-algebra-and-number-theory-5": {
+    "practiceCard": "vector-dot-product",
+    "insight": "The left sides are the sum of a unit vector and a vector perpendicular to it.",
+    "check": "Here x : y = -5 : 12, so the fractions are -5/13 and 12/13: -5/13 + 96/13 = 7 and 12/13 + 40/13 = 4.",
+    "diagnostic": {
+      "question": "Which step in solving the system needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing two vectors",
+          "task": "Collect the square root terms in one vector and the reciprocals in another, and find their dot product.",
+          "card": "vector-dot-product"
+        },
+        "starting": {
+          "label": "Finding the second length",
+          "task": "Use the length of (7, 4) and the unit vector.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Choosing the signs",
+          "task": "Decide the signs of x and y from the sizes 7 and 4."
+        },
+        "concept": {
+          "label": "Solving for the reciprocals",
+          "task": "Replace the square root and solve a linear system for 1/x and 1/y.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use x = r cos t and y = r sin t instead, and combine the equations to remove r."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-february-algebra-and-number-theory-8": {
+    "practiceCard": "conjugate-both-sides",
+    "insight": "The square of the length turns the question into one about differences: every nonzero remainder must appear exactly once.",
+    "check": "The differences of 0, 1, 4, 6 are 1, 4, 6, 3, 5, 2, each once.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squaring the length",
+          "task": "Multiply the sum by its conjugate and count the terms.",
+          "card": "conjugate-both-sides"
+        },
+        "concept": {
+          "label": "Using the relation between the powers",
+          "task": "Say when a sum of 13 powers of the root of unity is zero.",
+          "card": "roots-of-unity"
+        },
+        "recognition": {
+          "label": "Translating into differences",
+          "task": "State what the differences of the four exponents must look like modulo 13.",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "Making a small",
+          "task": "Show that a - d = 5 is impossible and try a - d = 6.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the length for (7, 5, 2, 1) with a calculator."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-february-algebra-and-number-theory-9": {
+    "practiceCard": "add-all-equations",
+    "insight": "The first three power sums give the cubic of a, b, c with only k unknown, and the fourth power sum fixes k.",
+    "check": "The cubic for k = i sqrt(6) is x^3 - i sqrt(6) x^2 - 3x + i sqrt(6).",
+    "diagnostic": {
+      "question": "Which step in finding a + b + c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Adding the equations",
+          "task": "Add the equations as they are, then after multiplying them by a, b and c.",
+          "card": "add-all-equations"
+        },
+        "concept": {
+          "label": "Finding the cubic",
+          "task": "Write ab + bc + ca and abc with k.",
+          "card": "cubes-minus-3abc"
+        },
+        "recognition": {
+          "label": "Finding a second value for a power sum",
+          "task": "Compute the sum of the fourth powers from the cubic and from the squared equations.",
+          "card": "newtons-sums"
+        },
+        "carelessness": {
+          "label": "Checking that the values occur",
+          "task": "Give a solution for each value of k you found."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the cubic for k = i sqrt(6) numerically and test the three equations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-february-combinatorics-1": {
+    "practiceCard": "bijection-method",
+    "insight": "The number 20 cannot be made from a mixture of 4s and 5s, so the rectangle splits into full columns.",
+    "check": "6 * 4 = 24 and 4 + 4 * 5 = 24, and 8, 12, 16 or 20 taken away from 24 leaves no multiple of 5.",
+    "diagnostic": {
+      "question": "Which step in counting the divisions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Looking along the side 20",
+          "task": "Find all ways to write 20 as a sum of 4s and 5s."
+        },
+        "recognition": {
+          "label": "Seeing full columns",
+          "task": "Say what the first column of the division must look like.",
+          "card": "bijection-method"
+        },
+        "concept": {
+          "label": "Counting orders of columns",
+          "task": "Write 24 as a sum of 4s and 5s and count the orders.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try to mix the two directions in one column and see where it fails."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-february-combinatorics-4": {
+    "practiceCard": "recursive-counting",
+    "insight": "The two ends of the path advance together, and every two columns bring one free choice between two options.",
+    "check": "With 2 columns there are 2 paths, and with 4 columns there are 4.",
+    "diagnostic": {
+      "question": "Which step in counting the paths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Studying the first move",
+          "task": "Say why Sally cannot start along the middle row."
+        },
+        "recognition": {
+          "label": "Finding a repeating situation",
+          "task": "Draw the path from both ends and note what it looks like after two more columns.",
+          "card": "recursive-counting"
+        },
+        "carelessness": {
+          "label": "Using the symmetry",
+          "task": "Count the paths that start upward and say how many start downward.",
+          "card": "symmetry-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all paths on the grids with 2 and 4 columns."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-february-combinatorics-7": {
+    "practiceCard": "total-expectation",
+    "insight": "After one column the grid looks the same again, so the expected values satisfy equations with themselves.",
+    "check": "With E = 32/7, A = 40/7 and B = 24/7, whose mean is 32/7.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing the cases",
+          "task": "Split by the door in the first column and say what happens in the next column.",
+          "card": "total-expectation"
+        },
+        "concept": {
+          "label": "Finding the chance of a way back",
+          "task": "Find the probability that two neighboring cells of a column are connected.",
+          "card": "states-recursion-prob"
+        },
+        "recognition": {
+          "label": "Writing the equations",
+          "task": "Say when the situation in the next column has the same expected value as the start."
+        },
+        "carelessness": {
+          "label": "Solving for E",
+          "task": "Remove A and B from the three equations.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Estimate the answer with a simulation or with a grid of only two columns."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-february-combinatorics-8": {
+    "practiceCard": "recursive-counting",
+    "insight": "Removing the color of the very last sock leaves the same problem with one pair less.",
+    "check": "For n = 2 the formula gives 16/6 = 8/3 draws: 2 draws with probability 1/3 and 3 draws with probability 2/3.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting all draws",
+          "task": "Say how the number of unpaired socks is related to the total number of draws."
+        },
+        "recognition": {
+          "label": "Reducing the number of pairs",
+          "task": "Take out the color of the last sock in a full drawing order and describe what is left.",
+          "card": "recursive-counting"
+        },
+        "concept": {
+          "label": "Placing the removed sock",
+          "task": "Find the probability that its partner comes before the stopping point.",
+          "card": "symmetry-probability"
+        },
+        "carelessness": {
+          "label": "Solving the recurrence",
+          "task": "Multiply the factors 2n/(2n - 1) and write them with factorials."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Work out two and three pairs directly and compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-february-combinatorics-9": {
+    "practiceCard": "permutation-cycle-structure",
+    "insight": "The conditions force every map to undo itself, and the common product has order 1 or 3.",
+    "check": "The 26 includes the identity, 10 single swaps and 15 double swaps.",
+    "diagnostic": {
+      "question": "Which step in counting the triples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Simplifying the conditions",
+          "task": "Substitute one condition into another until a square of one map appears."
+        },
+        "recognition": {
+          "label": "Finding the common product",
+          "task": "Show that fg, gh and hf are equal, and find the cube of this product."
+        },
+        "concept": {
+          "label": "Counting by cycle type",
+          "task": "List the permutations of five elements whose square is the identity, and those of order 3.",
+          "card": "permutation-cycle-structure"
+        },
+        "carelessness": {
+          "label": "Counting the maps for one 3-cycle",
+          "task": "Say what f, g and h do to the three moved points and to the other two.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the triples for permutations of three elements by listing."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-february-geometry-1": {
+    "practiceCard": "vivianis-theorem",
+    "insight": "Heights above one side, read around the figure, give all three distances of one point.",
+    "check": "With x = 5/3 the vertices on the sides are at heights 10/3 and 8/3, and 10/3 + 8/3 = 6.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Stacking the triangles",
+          "task": "Write the height of each horizontal edge above the base with x and 1."
+        },
+        "recognition": {
+          "label": "Using the symmetry",
+          "task": "Say what the other two sides see when the figure is turned by 120 degrees."
+        },
+        "concept": {
+          "label": "Adding three distances",
+          "task": "Recall what the distances of a point from the sides of an equilateral triangle add up to.",
+          "card": "vivianis-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Follow the edges from one side of the large triangle to the next and add their lengths."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-february-geometry-4": {
+    "practiceCard": "triangle-congruence",
+    "insight": "Moving the line to the vertex B puts two congruent right triangles on the sides AB and BC.",
+    "check": "The side is about 13.6, and half of it, 6.8, is more than the distance 4, as it must be.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the midpoint",
+          "task": "Say how far B is from the line and on which side of it."
+        },
+        "recognition": {
+          "label": "Moving the line to B",
+          "task": "Find the distances of A and C from the parallel line through B."
+        },
+        "concept": {
+          "label": "Comparing the triangles",
+          "task": "Compare the angles of the two right triangles on AB and BC.",
+          "card": "triangle-congruence"
+        },
+        "carelessness": {
+          "label": "Finding the area",
+          "task": "The area is the square of the hypotenuse, so no root is needed.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put B at the origin and write the line with an unknown slope."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-february-geometry-8": {
+    "practiceCard": "tangent-chord-angle",
+    "insight": "Moving one outer triangle next to the other makes one triangle with an angle of 60 degrees and a known right-angled notch.",
+    "check": "The area is about 17.15, and the two outer triangles take 22 - 17.15 = 4.85.",
+    "diagnostic": {
+      "question": "Which step in finding the area of TAD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the tangent circles",
+          "task": "Draw the common tangent at T and find the sum of the angles at B and C.",
+          "card": "tangent-chord-angle"
+        },
+        "recognition": {
+          "label": "Joining the outer triangles",
+          "task": "Use AB = CD to attach a copy of triangle TCD to the side AB.",
+          "card": "triangle-congruence"
+        },
+        "concept": {
+          "label": "Writing the area",
+          "task": "Express the pentagon with the area of the new triangle, the notch and triangle TAD.",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "Finding the angle at A",
+          "task": "Add the two angles at A with the angle sums of the outer triangles.",
+          "card": "trig-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check with numbers: choose p, find q from pq, and compute the sides of the outer triangles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-february-geometry-9": {
+    "practiceCard": "parallelogram-vertices",
+    "insight": "Shifting BP to C puts the right angle and the 60 degree angle into two triangles with the common side AQ.",
+    "check": "CP is about 3.16, and 36 + 10.0 + 19.0 = 65.",
+    "diagnostic": {
+      "question": "Which step in finding CP needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Moving a segment",
+          "task": "Shift BP so that it starts at C, and say which angle is now a right angle.",
+          "card": "parallelogram-vertices"
+        },
+        "starting": {
+          "label": "Finding the common side",
+          "task": "Compute AQ from the right triangle at C.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Using the 60 degree angle",
+          "task": "Find the angle ABQ from the parallel lines BQ and XC.",
+          "card": "law-of-cosines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put X at the origin with line AB as the x-axis and solve for the coordinates of P and C."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-february-geometry-10": {
+    "practiceCard": "tangent-chord-angle",
+    "insight": "The four angle conditions are tangency conditions, and they make the figure symmetric enough to bring all four distances from P into one cyclic quadrilateral.",
+    "check": "The perimeter is about 36.4, with legs about 8.1 and a midline about 10.1.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading the angle conditions",
+          "task": "Say which circle a line touches when an angle at a chord equals an inscribed angle.",
+          "card": "tangent-chord-angle"
+        },
+        "recognition": {
+          "label": "Finding the line through P",
+          "task": "Say which points have equal powers for the two circles.",
+          "card": "radical-axis"
+        },
+        "concept": {
+          "label": "Bringing the triangles together",
+          "task": "Reflect PAB in the midline, move it to CD and look at the four points C, P, D and the new point.",
+          "card": "reflect-across-the-line"
+        },
+        "carelessness": {
+          "label": "Finding the two diagonals",
+          "task": "Use both of Ptolemy's theorems, for the product and for the ratio.",
+          "card": "ptolemys-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Rebuild the trapezoid with coordinates from the leg and the midline and measure PA, PB, PC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-november-general-2": {
+    "practiceCard": "figure-symmetries",
+    "insight": "The symmetric position of the right angle leaves 15 degrees on each side, and that makes a 45 degree angle at I.",
+    "check": "The hexagon has area about 2.6, and the triangle takes 0.75 of it.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the symmetry",
+          "task": "Find the angle between MR and MI from the hexagon's angle at M.",
+          "card": "figure-symmetries"
+        },
+        "concept": {
+          "label": "Finding MI",
+          "task": "Draw the perpendicular from M to line RA and use the angle at I.",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "Finishing",
+          "task": "Write the area of a right isosceles triangle with its leg.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put the hexagon in coordinates and find where the line from M meets RA."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-november-general-9": {
+    "practiceCard": "thales-theorem",
+    "insight": "Two right angles put X on two circles, and the two common points need separate treatment.",
+    "check": "The values are 0.5 and about 0.378, both inside the hexagon.",
+    "diagnostic": {
+      "question": "Which step in finding both values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Turning right angles into circles",
+          "task": "Name the circles on which X must lie.",
+          "card": "thales-theorem"
+        },
+        "recognition": {
+          "label": "Finding the easy intersection",
+          "task": "Look for two perpendicular diagonals that give one of the points."
+        },
+        "concept": {
+          "label": "Describing the second point",
+          "task": "Compare the distances from the two centers to O and to X.",
+          "card": "isosceles-trapezoid"
+        },
+        "carelessness": {
+          "label": "Finding the length",
+          "task": "Use the sides and diagonals of the trapezoid.",
+          "card": "ptolemys-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write both circles in coordinates with center O and solve for the two points."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-november-general-10": {
+    "practiceCard": "forced-entries",
+    "insight": "Only two kinds of sequences can occur together, and each pair of kinds leads to a simple count of blocks.",
+    "check": "Cutting 16 into 1s and 4s and cutting 64 into 4s and 16s are the same count, 95.",
+    "diagnostic": {
+      "question": "Which step in counting the partitions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Trying the kinds in pairs",
+          "task": "Describe a partition that uses only differences 1 and 16, starting with the numbers 1 to 16.",
+          "card": "forced-entries"
+        },
+        "concept": {
+          "label": "Counting block patterns",
+          "task": "Count the ways to write 16 as an ordered sum of 1s and 4s.",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Excluding three kinds at once",
+          "task": "Look at the numbers between two terms of a difference 4 sequence.",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "Joining the cases",
+          "task": "Say which partitions belong to two of the cases.",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the version with the numbers 1 to 16 and the differences 1 and 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-november-theme-3": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "The three corners are congruent, so the two pieces of a side are the sides of one corner triangle.",
+    "check": "The two solutions add to the side 2 sqrt(3), since they are the two pieces of one side.",
+    "diagnostic": {
+      "question": "Which step in finding CK needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding both side lengths",
+          "task": "Get the side of CAT from its circumradius, then the side of ELK from the areas.",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "Using a corner triangle",
+          "task": "Say why the three corners are congruent, and write CE with CK."
+        },
+        "concept": {
+          "label": "Writing the equation",
+          "task": "Use the angle of 60 degrees at C.",
+          "card": "law-cosines-60-120"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use areas instead: the three corners together have half the area of CAT."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-november-theme-4": {
+    "practiceCard": "fx-pairing",
+    "insight": "Opposite values of i add to a whole number, which removes the floors.",
+    "check": "For t = e = 1 the four floors are 0, and 2(1 - 1) = 0. For t = e = 4 they are 3, 6, 9, 12, with sum 30 = 2(16 - 1).",
+    "diagnostic": {
+      "question": "Which step in evaluating the sum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Pairing terms",
+          "task": "Add the terms for i = 1 and i = 4 with t and e fixed.",
+          "card": "fx-pairing"
+        },
+        "concept": {
+          "label": "Handling the fractional parts",
+          "task": "Say what the fractional parts of the two numbers add to, and why neither is 0.",
+          "card": "floor-basics"
+        },
+        "carelessness": {
+          "label": "Summing over t and e",
+          "task": "Write the sum of all products te as a product of two sums.",
+          "card": "double-summation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the 16 products te and add the floors for each."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-november-theme-5": {
+    "practiceCard": "working-backwards",
+    "insight": "Seen from the last day backwards, each day is at most half of the one after it.",
+    "check": "Forwards: 1, 3, 6, 12, 25, 50, 100, and each is at least twice the one before.",
+    "diagnostic": {
+      "question": "Which step in finding the largest total needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Starting at the end",
+          "task": "Say which day should be the last one, and which day can come before it.",
+          "card": "working-backwards"
+        },
+        "concept": {
+          "label": "Rounding",
+          "task": "Find the largest whole number that is at most half of 25.",
+          "card": "floor-basics"
+        },
+        "carelessness": {
+          "label": "Proving that it is the largest",
+          "task": "Bound the second, third and later days one after another.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your list with 1, 2, 4, 8, 16, 32, 64."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-november-theme-6": {
+    "practiceCard": "figure-symmetries",
+    "insight": "The equal angles put I on an axis of symmetry and make FIA an equilateral triangle.",
+    "check": "The angle at A of the octagon is 135 degrees. The angle FAR is 22.5 and IAF is 60, and 22.5 + 60 = 82.5.",
+    "diagnostic": {
+      "question": "Which step in finding the angle IAR needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Locating I",
+          "task": "Use the equal angles at I to find a line of symmetry through I.",
+          "card": "figure-symmetries"
+        },
+        "concept": {
+          "label": "Finding equal lengths",
+          "task": "Use the parallel lines DR and FL to find an isosceles triangle.",
+          "card": "isosceles-triangle"
+        },
+        "recognition": {
+          "label": "Recognizing the equilateral triangle",
+          "task": "Compare FI, AI and FA.",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "Collecting the angles",
+          "task": "Use the angle of a regular octagon in triangle IAR.",
+          "card": "polygon-angle-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Place the octagon in coordinates and find I on the axis DR from the equal angles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-november-theme-7": {
+    "practiceCard": "backward-induction",
+    "insight": "Leaving one ounce keeps the opponent from doing more than emptying that jug.",
+    "check": "With two full jugs Jasper would get everything at once, but with three or more jugs of n ounces the result is n - 1.",
+    "diagnostic": {
+      "question": "Which step in finding the score Jasper can guarantee needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Starting at the end",
+          "task": "Solve the game when only jugs Y and Z are left, for different amounts in Y.",
+          "card": "backward-induction"
+        },
+        "concept": {
+          "label": "Building a strategy",
+          "task": "Say what the opponent can do when the leftmost jug holds exactly one ounce.",
+          "card": "monovariant"
+        },
+        "recognition": {
+          "label": "Showing that more is impossible",
+          "task": "Find how Rose can always get at least one ounce of the last jug.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Play the game with three jugs of two ounces and find the best result."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-hmmt-november-theme-10": {
+    "practiceCard": "inscribed-angle-theorem",
+    "insight": "The equal arcs give equal angles at P, and two ratios of squares then fix how AD is cut.",
+    "check": "PB is about 61.2 and PC = 6/5 of it, about 73.5.",
+    "diagnostic": {
+      "question": "Which step in finding PB needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding equal angles at P",
+          "task": "Compare the arcs AB and CD between the parallel chords.",
+          "card": "inscribed-angle-theorem"
+        },
+        "concept": {
+          "label": "Using the two given ratios",
+          "task": "Apply the ratio theorem for equal angles to triangle PAD and to triangle PXY.",
+          "card": "steiner-ratio-theorem"
+        },
+        "recognition": {
+          "label": "Using the parallel lines",
+          "task": "Compare the triangles PXY and PBC.",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "Finding the length",
+          "task": "Use the chords AD and PB through X.",
+          "card": "power-of-a-point"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use Ptolemy's theorem in the quadrilaterals PABC, PBCD and ABCD instead."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
