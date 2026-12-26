@@ -4828,6 +4828,7 @@ input:is([type="checkbox"], [type="radio"], [type="range"]) { accent-color: var(
 :root[data-theme="dark"] .qf-card { --qf-ink: color-mix(in srgb, var(--qf-fill) 45%, white); }
 .qf-icon { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: var(--r-4); background: var(--qf-fill); color: var(--qf-on); }
 .qf-icon svg { width: 34px; height: 34px; }
+.qf-icon .katex { font-size: 24px; line-height: 1; }
 /* The tiles: a quiz is a wide tile, a pack is a card with two more behind it. Learn shows two rows of each. */
 .qf-quizzes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-3); }
 .qf-packs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; padding: 0 8px 8px 0; }
@@ -4983,6 +4984,7 @@ html .content:has(> .qf-page) { padding-bottom: 24px; }
   .qf-tile-cards { padding: 12px; }
   .qf-browse .qf-card { height: 300px; }
   .qf-list li { padding-left: 28px; }
+  .qf-list p .katex { white-space: normal; }   /* a long formula breaks at its equals sign */
   .qf-row:has(> .qf-fit) { flex-direction: column; align-items: flex-start; }
   .qf-row > strong.qf-fit { max-width: 100%; text-align: left; }
   .qf-steps { gap: 3px; margin: var(--sp-2) 0 10px; }

@@ -15,6 +15,7 @@ window.AppStudySets = function (app) {
   const SETTLE = 350;   // ms after an answer in which a click does not go on, so that a double click doesn't skip the explanation
 
   const artHtml = set => {
+    if (typeof set.art === "string") return `<span class="qf-icon qf-${set.subject}" aria-hidden="true">${mathHtml(`$${set.art}$`)}</span>`;
     const [thin, line, dots, area] = set.art;
     return `<span class="qf-icon qf-${set.subject}" aria-hidden="true"><svg viewBox="0 0 100 100" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">${area ? `<path d="${area}" fill="currentColor" stroke="none" opacity=".3"></path>` : ""}<path d="${thin}" stroke-width="4" opacity=".75"></path><path d="${line}" stroke-width="6"></path><path d="${dots}" stroke-width="11"></path></svg></span>`;
   };
@@ -29,7 +30,7 @@ window.AppStudySets = function (app) {
   function studyPanelsHtml() {
     return `<section class="sh-section" id="learn-quizzes">
         <h3>Quizzes</h3>
-        <p class="learn-note">Quick facts to know by heart, ten in each quiz. Pick one of four answers.</p>
+        <p class="learn-note">Ten quick questions in each quiz, with four answers to pick from. Know it, or find the one idea that gives it.</p>
         <div class="qf-quizzes">${quizzes.map(set => tileHtml("quiz", set)).join("")}</div>
         ${seeAllHtml("quiz")}
       </section>
@@ -74,7 +75,7 @@ window.AppStudySets = function (app) {
   // What is in the set, how to take it, and Start. The choices last for the visit and count for every set.
   const OPTIONS = {
     quiz: [["order", "Order", [["mixed", "Shuffled"], ["listed", "As listed"]]],
-      ["time", "Time for each question", [["0", "No limit"], ["20", "20 sec"], ["10", "10 sec"]]]],
+      ["time", "Time for each question", [["0", "No limit"], ["30", "30 sec"], ["15", "15 sec"]]]],
     cards: [["order", "Order", [["mixed", "Shuffled"], ["listed", "As listed"]]],
       ["front", "Front of the card", [["question", "Question"], ["name", "Name only"]]]]
   };
@@ -216,7 +217,7 @@ window.AppStudySets = function (app) {
   // ---------- Quiz ----------
   // The seconds left for a question, when the reader chose a limit. It stands still while another page or a popup is open.
   function startClock() {
-    const face = $content.querySelector(".qf-clock"), show = () => { face.textContent = `${run.left} s`; face.classList.toggle("qf-late", run.left <= 5); };
+    const face = $content.querySelector(".qf-clock"), show = () => { face.textContent = `${Math.floor(run.left / 60)}:${String(run.left % 60).padStart(2, "0")}`; face.classList.toggle("qf-late", run.left <= 5); };
     show();
     clock = setInterval(() => {
       if (!onPage()) { clearInterval(clock); return; }
@@ -255,6 +256,8 @@ window.AppStudySets = function (app) {
       key.setAttribute("aria-label", choice === 0 ? "Right answer" : "Your answer, wrong");
     });
     $content.querySelector(".qf-quiz").classList.add("qf-answered");
+    const face = $content.querySelector(".qf-clock");
+    if (face) face.textContent = "";   // the time is over, so the clock goes until the next question
     const verdict = $content.querySelector(".qf-verdict");
     verdict.classList.add(right ? "qf-good" : "qf-bad");
     verdict.firstElementChild.innerHTML = `<strong>${right ? "Correct" : run.picked < 0 ? "Time’s up" : "Incorrect"}</strong><p>${mathHtml(item.why)}</p>`;
