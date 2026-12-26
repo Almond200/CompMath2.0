@@ -50828,5 +50828,1078 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2025-pumac-division-a-algebra-2": {
+    "practiceCard": "name-the-whole-expression",
+    "insight": "Every number can be written as many copies of one larger number, and then the counts of copies add.",
+    "check": "The result 4/5 is a little less than the first number, 1, as it should be when more numbers join.",
+    "diagnostic": {
+      "question": "Which step in combining the infinitely many numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the rule backwards",
+          "task": "Write a number s as a larger number c combined with itself some number of times.",
+          "card": "name-the-whole-expression"
+        },
+        "recognition": {
+          "label": "What adds up",
+          "task": "Say which quantity adds when two numbers are combined."
+        },
+        "concept": {
+          "label": "The infinite sum",
+          "task": "Factor the sum over all products of powers of 2, 3 and 5 into three series.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that x * y = 1/sqrt(1/x^2 + 1/y^2) is associative and satisfies the rule."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-a-algebra-6": {
+    "practiceCard": "palindromic-polynomials",
+    "insight": "The possible values of m are just the real axis and the unit circle, so the question is about where a parabola meets them.",
+    "check": "Without the shift by 0.01, points symmetric in the y-axis would need the same b, and the count would be smaller.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum number of pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Solving for m",
+          "task": "Add 1 to both sides and take the square root.",
+          "card": "palindromic-polynomials"
+        },
+        "concept": {
+          "label": "The places where m can lie",
+          "task": "Describe all m for which m + 1/m is a real number.",
+          "card": "complex-basics"
+        },
+        "recognition": {
+          "label": "Counting intersections",
+          "task": "Bound the common points of the parabola with the axis and with the circle.",
+          "card": "fundamental-theorem-algebra"
+        },
+        "carelessness": {
+          "label": "Values of b for one point",
+          "task": "Find every b that can give a chosen value of m, and check that two points never compete for one b."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Sketch the parabola with c = 1.1, the unit circle and the real axis, and mark the common points."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-a-algebra-8": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "The condition turns the product of the three sums into something that cancels the denominator, and squares of differences remain.",
+    "check": "For (14, 6, 15): 6 times 35 is 210, and 14 times 15 is 210.",
+    "diagnostic": {
+      "question": "Which step in finding the triples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Simplifying the fraction",
+          "task": "Multiply out (x + y)(y + z) and use the first condition.",
+          "card": "substitute-repeated-block"
+        },
+        "recognition": {
+          "label": "Finding squares",
+          "task": "Write the simplified equation with the differences x - y and z - y.",
+          "card": "useful-factorizations"
+        },
+        "concept": {
+          "label": "Splitting 145",
+          "task": "List the ways to write 145 as a sum of two squares and test each with the product.",
+          "card": "sum-of-two-squares"
+        },
+        "carelessness": {
+          "label": "Signs of the differences",
+          "task": "Say why the two differences cannot both be negative."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the first condition for y and test small values."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-a-combinatorics-2": {
+    "practiceCard": "binomial-probability",
+    "insight": "Only four vertices can be dangerous, and each belongs to one monster and one moment.",
+    "check": "The parts add up as 32 + 24 + 45 + 60 = 161 over 512, before doubling.",
+    "diagnostic": {
+      "question": "Which step in finding the probability of surviving needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the dangerous vertices",
+          "task": "Describe where each walker can be after t minutes and where two of these lines cross."
+        },
+        "concept": {
+          "label": "A monster's position",
+          "task": "Find the probability that a monster stands at a dangerous vertex at the right moment.",
+          "card": "binomial-probability"
+        },
+        "recognition": {
+          "label": "Splitting by your path",
+          "task": "List your positions after 3 and 4 minutes and the monsters that matter for each.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Two monsters on one path",
+          "task": "Multiply the chances of avoiding each when they are different monsters.",
+          "card": "independent-events"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count all triples of paths that avoid every meeting."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-a-combinatorics-7": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Adding one column at a time, the only thing to remember is whether the last two vertices are connected.",
+    "check": "One column: 2 vertices and one edge give 1.5 components on average, which is 1 + p_1.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number of components needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing what to track",
+          "task": "Add one column of the ladder and say what you need to know about the earlier part.",
+          "card": "states-recursion-prob"
+        },
+        "concept": {
+          "label": "The change in components",
+          "task": "Find on average how many components each new edge joins.",
+          "card": "expected-value"
+        },
+        "recognition": {
+          "label": "Solving the recurrence",
+          "task": "Find the fixed value of the recurrence and write p_n around it.",
+          "card": "first-order-recurrence"
+        },
+        "carelessness": {
+          "label": "The last sum",
+          "task": "Add the geometric part as well, because it changes 49C by 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the expected number of components for one, two and three rungs directly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-a-combinatorics-8": {
+    "practiceCard": "cross-product-area",
+    "insight": "The weighted area is a sum of cross products over pairs of steps, and the random order only decides the signs.",
+    "check": "With only the steps right, up, left and down the same rule gives S = 4 and E[A^2] = 1/3: the area is 1 or -1 in 8 of the 24 orders and 0 in the others.",
+    "diagnostic": {
+      "question": "Which step in finding the expected value of the squared area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the area with steps",
+          "task": "Express the signed area of a closed path as half a sum of cross products.",
+          "card": "cross-product-area"
+        },
+        "concept": {
+          "label": "Averaging the signs",
+          "task": "For two pairs that share a step, find how often the signs agree.",
+          "card": "symmetry-probability"
+        },
+        "recognition": {
+          "label": "Using that the steps add to zero",
+          "task": "Simplify the sum of the products that share a step.",
+          "card": "expected-value"
+        },
+        "carelessness": {
+          "label": "Counting pairs once",
+          "task": "Check whether your sum runs over ordered or unordered pairs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the method on the four steps right, up, left and down, where all 24 orders can be listed."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-a-geometry-4": {
+    "practiceCard": "coordinate-bash",
+    "insight": "With the angle of 45 degrees at the origin, every reflection only swaps or negates coordinates.",
+    "check": "O is at squared distance 14.5 from X, H and Y.",
+    "diagnostic": {
+      "question": "Which step in finding SO needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing coordinates",
+          "task": "Put A at the origin with C on the x-axis and find B.",
+          "card": "coordinate-bash"
+        },
+        "concept": {
+          "label": "Reflecting the points",
+          "task": "Reflect B in the x-axis and C in the line y = x.",
+          "card": "reflection-coordinates"
+        },
+        "carelessness": {
+          "label": "Finding the two centers",
+          "task": "Check that O has equal distances to X, H and Y.",
+          "card": "distance-midpoint"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the squared distances from A to X, H and Y and look for angles at A."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-a-geometry-5": {
+    "practiceCard": "power-of-a-point",
+    "insight": "The tangency makes angles of 120 degrees at B and C, and the equilateral triangle halves them.",
+    "check": "Angle C is smaller than angle B, so HB is shorter than HC and the ratio is below 1.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the tangent",
+          "task": "Write the power of C for the first circle and find similar triangles.",
+          "card": "power-of-a-point"
+        },
+        "recognition": {
+          "label": "Finding the second pair of similar triangles",
+          "task": "Compare the triangles at B and C that have N as a vertex.",
+          "card": "triangle-similarity"
+        },
+        "concept": {
+          "label": "Passing to the sides",
+          "task": "Express HB : HC with cosines and compute them.",
+          "card": "law-of-cosines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put B and C on the x-axis and compute U, V and N."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-a-geometry-6": {
+    "practiceCard": "apollonius-theorem",
+    "insight": "Parallel chords of a circle have the same middle line, so everything can be read off on line BC.",
+    "check": "The first coordinate of A cancels, so the side lengths matter only through the median.",
+    "diagnostic": {
+      "question": "Which step in finding DE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the median",
+          "task": "Find the length of AM and the product MS times MA.",
+          "card": "apollonius-theorem"
+        },
+        "recognition": {
+          "label": "Finding points on line BC",
+          "task": "Let each circle meet BC again and use the power of M.",
+          "card": "power-of-a-point"
+        },
+        "concept": {
+          "label": "Moving to the parallel line",
+          "task": "Compare the midpoints of two parallel chords of one circle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put M at the origin and write the equations of the two circles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-a-geometry-7": {
+    "practiceCard": "half-angle",
+    "insight": "The half angle at A has a simple cosine and sine, so the bisector is a good axis, and circles through the origin have short equations.",
+    "check": "U and V are at distance sqrt(15 + 25) = 2 sqrt(10) from I, by symmetry the same.",
+    "diagnostic": {
+      "question": "Which step in finding MS needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing the axes",
+          "task": "Find the cosine of angle A and of its half, and place I at the origin.",
+          "card": "half-angle"
+        },
+        "concept": {
+          "label": "Points on the sides",
+          "task": "Go along each side from A and reflect B and C.",
+          "card": "coordinate-bash"
+        },
+        "recognition": {
+          "label": "The two circles",
+          "task": "Use that both circles go through the origin.",
+          "card": "circle-equation"
+        },
+        "carelessness": {
+          "label": "The second common point",
+          "task": "Subtract the equations and put the line into one circle.",
+          "card": "radical-axis"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use an inversion about I, which turns the two circles into the lines through the images of B, P and of C, Q."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-a-geometry-8": {
+    "practiceCard": "vector-dot-product",
+    "insight": "The three edges are perpendicular unit vectors, so the right weights make all unknown directions cancel.",
+    "check": "Straight over the center the greatest depth is 1/sqrt(2), the height of a cube corner over an equilateral triangle inscribed in the hole.",
+    "diagnostic": {
+      "question": "Which step in finding the set S needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Describing the corner",
+          "task": "Write where the three edges from the lowest vertex cross the ground."
+        },
+        "concept": {
+          "label": "Combining the three conditions",
+          "task": "Multiply each condition by the square of the edge's upward part and add.",
+          "card": "vector-dot-product"
+        },
+        "recognition": {
+          "label": "Recognizing the solid",
+          "task": "Compare the region with a ball that is squeezed in one direction.",
+          "card": "cavalieris-principle"
+        },
+        "carelessness": {
+          "label": "Volume",
+          "task": "Take only the half below the ground.",
+          "card": "sphere-formulas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the greatest depth when the vertex is straight below the center of the hole."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-b-algebra-2": {
+    "practiceCard": "working-backwards",
+    "insight": "Each number has at most two possible predecessors, so the backward tree stays small.",
+    "check": "Start with 3: 3, 5, 8, 4, 2, 1 takes exactly 5 minutes.",
+    "diagnostic": {
+      "question": "Which step in counting the starting numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Going backwards",
+          "task": "Solve both rules for the number before.",
+          "card": "working-backwards"
+        },
+        "carelessness": {
+          "label": "The odd rule",
+          "task": "Check that the predecessor from the second rule is an integer."
+        },
+        "timing": {
+          "label": "Stopping in time",
+          "task": "Count the minutes along each branch and stop after five."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Run the rule forward from each number up to 32."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-b-combinatorics-1": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "The time until everything is back is a least common multiple, and 20 needs both the 4 and the 5.",
+    "check": "A Triangle would make the time a multiple of 3, which 20 is not.",
+    "diagnostic": {
+      "question": "Which step in counting the passwords needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the periods",
+          "task": "Say after how many seconds each shape is back in its position."
+        },
+        "concept": {
+          "label": "Combining the periods",
+          "task": "Decide which shapes must, may and may not appear for a least common multiple of 20.",
+          "card": "lcm-common-multiples"
+        },
+        "recognition": {
+          "label": "Counting with two required shapes",
+          "task": "Subtract the passwords that miss one of them.",
+          "card": "pie"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count by the number of Segments in the password."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-b-geometry-1": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "The square cuts off a smaller copy of the triangle at the top.",
+    "check": "42/13 is a bit more than 3, less than both the base 7 and the height 6.",
+    "diagnostic": {
+      "question": "Which step in finding the side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the height",
+          "task": "Use the area and the base.",
+          "card": "triangle-area-standard"
+        },
+        "concept": {
+          "label": "The small triangle",
+          "task": "Write its height with s and compare it with the whole triangle.",
+          "card": "triangle-similarity"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add the areas of the small triangle, the square and the two corner triangles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-b-geometry-2": {
+    "practiceCard": "cevian-area-ratio",
+    "insight": "The triangle inside is what remains after three corner triangles, and each corner is a product of two side ratios.",
+    "check": "The value is about 0.211, and with x = 0 the area of DEF would be 1/2.",
+    "diagnostic": {
+      "question": "Which step in finding AE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the corners",
+          "task": "Write the area of DEF as the whole minus three corner triangles."
+        },
+        "concept": {
+          "label": "Area of a corner",
+          "task": "Compare each corner triangle with ABC by the two sides at the common angle.",
+          "card": "cevian-area-ratio"
+        },
+        "carelessness": {
+          "label": "Choosing the root",
+          "task": "Solve the quadratic and take the smaller solution.",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put the triangle in coordinates and use the shoelace formula."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-b-number-theory-2": {
+    "practiceCard": "difference-of-squares",
+    "insight": "The factorization turns the condition into one question: does p divide 2^p + 1?",
+    "check": "For p = 3: 2^3 - 1 = 7 has no factor 3, but 2^6 - 1 = 63 has two.",
+    "diagnostic": {
+      "question": "Which step in counting the primes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factoring",
+          "task": "Write 2^(2p) - 1 as a product.",
+          "card": "difference-of-squares"
+        },
+        "concept": {
+          "label": "Reducing modulo p",
+          "task": "Find the remainder of 2^p + 1 when it is divided by p.",
+          "card": "fermats-little-theorem"
+        },
+        "carelessness": {
+          "label": "Counting primes",
+          "task": "Leave out 2, and remember that 25 primes are below 100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the condition for p = 3, 5 and 7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-algebra-4": {
+    "practiceCard": "useful-factorizations",
+    "insight": "The constant term 3a^2 suggests the factors end in a and 3a, and then each quadratic can be judged alone.",
+    "check": "At a = 3.5 the discriminants are -1.75 and 7.",
+    "diagnostic": {
+      "question": "Which step in finding the interval needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Looking for a factorization",
+          "task": "Try two quadratics whose constant terms are a and 3a.",
+          "card": "useful-factorizations"
+        },
+        "concept": {
+          "label": "Checking the factors",
+          "task": "Multiply out and compare every coefficient.",
+          "card": "comparing-coefficients"
+        },
+        "carelessness": {
+          "label": "Exactly two nonreal solutions",
+          "task": "Find where one discriminant is negative and the other is not.",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Look at the equation as a quadratic in a and solve for a."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-algebra-8": {
+    "practiceCard": "palindromic-polynomials",
+    "insight": "The polynomials are built so that all their roots are ends of chords of the unit circle through one common point.",
+    "check": "The four fractions add up to (25 + 13 + 10 + 2)/650 = 1/13.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the symmetry of the coefficients",
+          "task": "Divide by z^2 and write the equation in z + 1/z.",
+          "card": "palindromic-polynomials"
+        },
+        "recognition": {
+          "label": "Seeing the chords",
+          "task": "Complete the equation to one that describes a line meeting the unit circle.",
+          "card": "complex-basics"
+        },
+        "concept": {
+          "label": "The best point w",
+          "task": "For one chord, find where the sum of the distances to its ends is least.",
+          "card": "triangle-inequality"
+        },
+        "carelessness": {
+          "label": "Adding the squares",
+          "task": "Use the sum of the roots of each polynomial.",
+          "card": "vietas-general"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the four roots for m = 5 numerically and draw them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-combinatorics-1": {
+    "practiceCard": "casework-method",
+    "insight": "The time limit rules out everything except an immediate step back.",
+    "check": "Without the special rule the chance would be 81/256, about 0.3164; the answer 0.3151 is slightly less.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the time limit",
+          "task": "Decide after how many steps a return to a point is still dangerous."
+        },
+        "concept": {
+          "label": "Four equal steps",
+          "task": "Separate the case in which the special rule applies to step 5.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Step 5 in that case",
+          "task": "Count the allowed directions and the bad one among them.",
+          "card": "conditional-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the tree of the first three steps and mark the bad branches."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-geometry-1": {
+    "practiceCard": "common-chord-length",
+    "insight": "Each condition is a right triangle with the larger radius as hypotenuse.",
+    "check": "The three squared distances 16, 24, 40 satisfy the Pythagorean theorem.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading the condition",
+          "task": "Draw two circles whose common chord is a diameter of the smaller one.",
+          "card": "common-chord-length"
+        },
+        "concept": {
+          "label": "Distances between centers",
+          "task": "Find the right triangle with both radii in it.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "The triangle of centers",
+          "task": "Compare the three squared sides before using an area formula."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use Heron's formula with the sides 4, 2 sqrt(6) and 2 sqrt(10)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-geometry-2": {
+    "practiceCard": "centroid-division",
+    "insight": "All six long sides have the same distance from the center of rotation, so the common part is a hexagon around a circle.",
+    "check": "The corners of the hexagon are at most about 0.43 from G, and BC is 0.87 away.",
+    "diagnostic": {
+      "question": "Which step in finding the area K needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Locating the centroid",
+          "task": "Find the distances from G to the three sides.",
+          "card": "centroid-division"
+        },
+        "recognition": {
+          "label": "Shape of the common part",
+          "task": "Say which of the nine lines really bound it.",
+          "card": "point-line-distance"
+        },
+        "concept": {
+          "label": "Adding the area",
+          "task": "Split the polygon into right triangles with leg d and add their tangents.",
+          "card": "angle-addition"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the corners of the hexagon in coordinates and use the shoelace formula."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-geometry-8": {
+    "practiceCard": "incircle-tangent-lengths",
+    "insight": "Seen from the large triangle AXY, the excircle is an incircle, and then a well-known configuration appears.",
+    "check": "PZ is about 11.3 and PT about 18.6, so Z is indeed met first.",
+    "diagnostic": {
+      "question": "Which step in finding PZ needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Changing the triangle",
+          "task": "Say what the circle is for triangle AXY and find the third side.",
+          "card": "incircle-tangent-lengths"
+        },
+        "concept": {
+          "label": "The arc midpoint",
+          "task": "Compare the distances from P to X, Y and I.",
+          "card": "incenter-excenter-lemma"
+        },
+        "starting": {
+          "label": "The second circle",
+          "task": "Write the power of P for the circle ADE in two ways.",
+          "card": "power-of-a-point"
+        },
+        "carelessness": {
+          "label": "The half angle",
+          "task": "Compute the cosine of A and pass to the half angle.",
+          "card": "half-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put XY on the x-axis and compute Z with coordinates."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-number-theory-3": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "Exchanging one number of a set for its neighbor shows that the two are congruent modulo the size of the set.",
+    "check": "For n = 5 and 6 the smallest maximum is 2, and for n = 7 it is 6.",
+    "diagnostic": {
+      "question": "Which step in finding the largest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Comparing two sets",
+          "task": "Take two sets of k numbers that differ in one place and subtract their sums."
+        },
+        "concept": {
+          "label": "Combining all sizes",
+          "task": "Turn the congruences for all k into one condition on differences.",
+          "card": "lcm-common-multiples"
+        },
+        "recognition": {
+          "label": "Reaching the bound",
+          "task": "Give an arrangement with largest number L, also for even n.",
+          "card": "bound-and-construct"
+        },
+        "carelessness": {
+          "label": "When the least common multiple grows",
+          "task": "Test 1011, 1010 and 1009 for being prime powers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Work out M(n) for n up to 7 by hand."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-number-theory-5": {
+    "practiceCard": "exponent-tracking",
+    "insight": "Only the primes whose squares divide a number matter, and your set of them can never grow again.",
+    "check": "The next best start, {2, 5}, gives only 4 + 83 = 87.",
+    "diagnostic": {
+      "question": "Which step in counting the extra numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Simplifying the rule",
+          "task": "Say which primes matter when the gcd must be squarefree.",
+          "card": "exponent-tracking"
+        },
+        "recognition": {
+          "label": "The opponent's best answer",
+          "task": "Find the number that restricts your next move the most."
+        },
+        "concept": {
+          "label": "Your best order",
+          "task": "Decide in which order to write the numbers when your set of primes can only shrink.",
+          "card": "extremal-principle"
+        },
+        "carelessness": {
+          "label": "Counting multiples of 4",
+          "task": "Take away the numbers that also have another square factor.",
+          "card": "pie"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Play the game with a bound of 40 in place of 404."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-number-theory-7": {
+    "practiceCard": "exponent-tracking",
+    "insight": "The hardest divisor is the one that leaves out only the smallest prime power, and this gives a formula for f.",
+    "check": "For b = 448 = 7 * 64: f(b) = 64, and 2023 * 448 divided by its smallest part 49 is 289 * 64.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the hardest divisor",
+          "task": "Test the divisors that miss one prime of n.",
+          "card": "exponent-tracking"
+        },
+        "concept": {
+          "label": "A formula for f",
+          "task": "Show that the other divisors need a smaller exponent.",
+          "card": "p-adic-valuation"
+        },
+        "recognition": {
+          "label": "Comparing the smallest parts",
+          "task": "Rewrite the equation with the smallest prime power part of b and of 2023b."
+        },
+        "carelessness": {
+          "label": "Listing the cases",
+          "task": "Go through the powers of 7 in b and list the prime powers from 49 to 142.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute f for 12, 18, 63 and 2023 from the definition."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pumac-division-a-algebra-2": {
+    "practiceCard": "floor-basics",
+    "insight": "The points lie on four parallel lines, and a polynomial that is zero at infinitely many points of a line contains the line as a factor.",
+    "check": "For a = 1/2 the point is (1, 1), where 3x - 2y = 1 is a factor's zero.",
+    "diagnostic": {
+      "question": "Which step in finding the polynomial needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Listing the points",
+          "task": "Split a into its integer and fractional parts.",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Lines through the points",
+          "task": "Find the value of 3x - 2y for each kind of point."
+        },
+        "concept": {
+          "label": "Building the polynomial",
+          "task": "Turn each line into a factor.",
+          "card": "factor-remainder-theorem"
+        },
+        "carelessness": {
+          "label": "The two coefficients",
+          "task": "Use the coefficient of y to fix the constant, then expand the fourth power.",
+          "card": "binomial-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the points for a = 0, 1/3, 1/2, 2/3 and 1 and plot them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pumac-division-a-algebra-7": {
+    "practiceCard": "group-equal-floors",
+    "insight": "Each value k is taken about 3k^2 times, and only the small rounding difference is left in the limit.",
+    "check": "The value 1 is taken for n = 1, 2, 3, which is exactly 3 times.",
+    "diagnostic": {
+      "question": "Which step in finding the limit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Grouping equal terms",
+          "task": "Find for which n the value is k.",
+          "card": "group-equal-floors"
+        },
+        "concept": {
+          "label": "Counting integers in the interval",
+          "task": "Find the fractional part of the cube of k + 1/2 for each remainder of k modulo 4.",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "What is left",
+          "task": "Compare the count with 3k^2 and add only the extra terms."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count how often the values 1 to 8 are taken and compare with 3k^2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pumac-division-a-combinatorics-4": {
+    "practiceCard": "distance-3d",
+    "insight": "Squared distances in a cube are whole numbers that count changed coordinates, so parity rules apply.",
+    "check": "Two of the three points differ in exactly 2 + 2 = 4 places.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distances in the cube",
+          "task": "Express the squared distance by the number of different coordinates.",
+          "card": "distance-3d"
+        },
+        "concept": {
+          "label": "One face",
+          "task": "Count how often each coordinate appears in the three distances of a triangle.",
+          "card": "pie"
+        },
+        "recognition": {
+          "label": "Reaching the bound",
+          "task": "Build four points in 11 dimensions with distances 2 and 3.",
+          "card": "bound-and-construct"
+        },
+        "carelessness": {
+          "label": "Distance 1",
+          "task": "Say why a side of length 1 cannot occur."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try to place a triangle with sides 2, 3, 3 with one corner at the origin."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pumac-division-a-combinatorics-8": {
+    "practiceCard": "permutation-cycle-structure",
+    "insight": "Fractions of permutations are the coefficients of an exponential generating function, and here it is a square root, so its fourth power is simple.",
+    "check": "For the sum 1 there are four quadruples, each with value 1, and 4n = 4.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Order and cycles",
+          "task": "Say what an odd order means for the cycle lengths.",
+          "card": "permutation-cycle-structure"
+        },
+        "concept": {
+          "label": "The generating function",
+          "task": "Take the exponential of the series for cycles of odd length.",
+          "card": "exponential-generating-functions"
+        },
+        "recognition": {
+          "label": "The sum over quadruples",
+          "task": "Recognize it as a coefficient of the fourth power.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Last three digits",
+          "task": "Reduce 2023 modulo 1000 before squaring."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute X_1, X_2 and X_3 by listing permutations and compare with the series."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pumac-division-a-geometry-8": {
+    "practiceCard": "caseys-theorem",
+    "insight": "Casey's theorem works like Ptolemy's, and points on the circle count as circles of radius 0.",
+    "check": "The three lengths 6, 6.11 and 6.56 are close together, as the circles are placed similarly.",
+    "diagnostic": {
+      "question": "Which step in finding the three tangents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using vertices as circles",
+          "task": "Find the tangent lengths from a vertex to the circles on its own sides."
+        },
+        "concept": {
+          "label": "The long tangents",
+          "task": "Use Casey's theorem with the three vertices and one circle.",
+          "card": "caseys-theorem"
+        },
+        "recognition": {
+          "label": "Two circles at once",
+          "task": "Use Casey's theorem with two vertices and two circles.",
+          "card": "common-tangent-lengths"
+        },
+        "carelessness": {
+          "label": "The order on the circle",
+          "task": "Check which pairs are the diagonals before you write the products.",
+          "card": "caseys-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the radius of each small circle and compute the tangents from the distances of the centers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pumac-division-b-algebra-1": {
+    "practiceCard": "casework-method",
+    "insight": "The number 1 makes most of the towers collapse, so sort the permutations by where the 1 stands.",
+    "check": "The rest beyond 8 is about 0.556, far from both 8 and 9.",
+    "diagnostic": {
+      "question": "Which step in estimating the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sorting the permutations",
+          "task": "Split by the place of the number 1.",
+          "card": "casework-method"
+        },
+        "concept": {
+          "label": "Reading the tower",
+          "task": "Evaluate a tower of powers from the top down.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Small terms",
+          "task": "Bound the terms with large exponents instead of computing them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all 24 expressions and mark those larger than 0.01."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pumac-division-b-algebra-2": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "Everything in the equation except the constant term of f is a multiple of g, so that constant must be 0.",
+    "check": "For r = 2: t = -4 and g(x) = x^2 - 4x + 4, which is 0 at 2.",
+    "diagnostic": {
+      "question": "Which step in finding the possible roots needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using divisibility by g",
+          "task": "Write out f(g(x)) and see which term is not a multiple of g.",
+          "card": "factor-remainder-theorem"
+        },
+        "concept": {
+          "label": "Finding g",
+          "task": "Divide the equation by g(x) and solve for it.",
+          "card": "comparing-coefficients"
+        },
+        "carelessness": {
+          "label": "The exception",
+          "task": "Find the value of r for which no t works."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare all the coefficients of both sides, starting from the highest."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

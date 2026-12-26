@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Brief solutions for PUMaC 2022 to 2025, and one corrected answer (Claude, 2026-12-26; asked for by the owner).** 46 problems have a brief solution, a Mark your mistake follow-up and a register entry (questions that Divisions A and B share are counted in both); every key was checked by computation. One answer was wrong and is corrected with a grading note: 2025 Geometry A #4 (also B #6) is $\frac{5\sqrt{58}}2$. Cards changed on 32 problems, to the ones the solution uses. The official solutions could not be opened from this workspace, so the answers rest on the new solutions and the computations.
+
 **Brief solutions for HMMT February 2004 to 2010 (Claude, 2026-12-26; asked for by the owner).** 75 problems have a brief solution, a Mark your mistake follow-up and a register entry; every key was checked by computation and none was wrong. Cards changed on 13 problems. Two solutions say where the printed problem is not exact: 2007 Combinatorics 4 gives the grid points with their coordinates exchanged, and in 2005 Geometry 10 the angle of 80° is a rounded value.
 
 **No fade in the quiz and flashcard popups (Claude, 2026-12-26; asked for by the owner).** In See all quizzes and See all flashcards, the tiles faded out under the line "All flashcards". Now they are cut off with a clear edge, at the same distances as in Browse by tag. No other popup had a fade.
