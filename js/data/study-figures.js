@@ -15,7 +15,7 @@ window.MATH_STUDY_FIGURES = (() => {
   const circle = (c, r, kind = "") => `<circle class="${kind}" cx="${n(c[0])}" cy="${n(c[1])}" r="${n(r)}"/>`;
   const dot = p => circle(p, 3, "sf-dot");
   // A letter beside p, `far` pixels away in the direction of `way`.
-  const label = (p, text, way, far = 14) => { const [x, y] = add(p, mul(way, far / len(way))); return `<text x="${n(x)}" y="${n(y)}">${text}</text>`; };
+  const label = (p, text, way, far = 14) => { const [x, y] = add(p, mul(way, far / len(way))); return `<text${/^\d/.test(text) ? ' class="sf-number"' : ""} x="${n(x)}" y="${n(y)}">${text}</text>`; };
   const draw = (width, height, ...parts) => `<svg class="sf" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" aria-hidden="true" focusable="false">${parts.join("")}</svg>`;
 
   const figures = {};

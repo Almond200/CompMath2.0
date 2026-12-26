@@ -4919,10 +4919,13 @@ html .content:has(> .qf-page) { padding-bottom: 24px; }
 .qf-plain { font-size: calc(var(--fs-7xl) * var(--tx)); font-weight: 700; line-height: 1.25; text-wrap: balance; }
 .qf-ask .qf-plain { max-width: 24ch; }
 .qf-plain .katex { font-size: 1.08em; }
+.qf-ask .qf-drawn { display: flex; align-items: center; justify-content: center; gap: var(--sp-3) 48px; max-width: 100%; }
+.qf-drawn > span { max-width: 24ch; text-align: left; }
+.qf-drawn > .qf-fig { flex: none; }
 .qf-verdict { min-height: 112px; }
 :is(.qf-verdict, .qf-stage):focus { outline: none; }
 .qf-verdict strong { display: block; font-size: calc(var(--fs-xl) * var(--tx)); font-weight: 700; }
-.qf-verdict p { margin: 2px 0 0; max-width: 60ch; font-size: calc(var(--fs-body) * var(--tx)); line-height: 1.6; text-wrap: balance; }
+.qf-verdict p { margin: 2px auto 0; max-width: 60ch; font-size: calc(var(--fs-body) * var(--tx)); line-height: 1.6; text-wrap: balance; }
 .qf-verdict .qf-on { margin-top: var(--sp-2); color: var(--text-dim); font-size: calc(var(--fs-ui) * var(--tx)); }
 .qf-good strong { color: var(--right-ink); }
 .qf-bad strong { color: var(--wrong-ink); }
@@ -4954,12 +4957,13 @@ html .content:has(> .qf-page) { padding-bottom: 24px; }
 .qf-tip { color: var(--text-dim); font-size: calc(var(--fs-ui) * var(--tx)); }
 /* A drawing on a card or question (js/data/study-figures.js), at its own size or smaller. */
 .qf-fig { display: block; max-width: 100%; line-height: 0; }
-.qf-plain .qf-fig { margin-top: var(--sp-4); }
+.qf-nobr { white-space: nowrap; }
 .sf { max-width: 100%; height: auto; overflow: visible; fill: none; stroke: var(--text); stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
 .sf .sf-blue { stroke: var(--accent); stroke-width: 2.2; }
 .sf .sf-thin { stroke: var(--text-dim); stroke-width: 1.4; }
 .sf .sf-dot { fill: var(--text); stroke: none; }
 .sf text { fill: var(--text); stroke: none; font: italic 17px KaTeX_Math, serif; text-anchor: middle; dominant-baseline: central; }
+.sf .sf-number { font-family: KaTeX_Main, serif; font-style: normal; }
 :is(.qf-list, .qf-done) .sf { width: 170px; }
 :is(.qf-list, .qf-done) .qf-fig { margin: var(--sp-2) 0 4px; }
 .qf-browse.qf-tall .qf-card { height: 400px; }
@@ -5000,6 +5004,9 @@ html .content:has(> .qf-page) { padding-bottom: 24px; }
   .qf-steps { gap: 3px; margin: var(--sp-2) 0 10px; }
   .qf-ask { gap: var(--sp-1); padding: var(--sp-1) 0 var(--sp-2); }
   .qf-ask h2 { transform: translateY(60px); }
+  .qf-ask .qf-drawn { flex-direction: column; }
+  .qf-drawn > span { text-align: center; }
+  .qf-drawn .sf { max-width: 200px; }
   .qf-big { margin-top: var(--sp-2); font-size: 40px; }
   .qf-verdict { min-height: 128px; }
   .qf-answers { flex-grow: 1; grid-auto-rows: minmax(80px, 1fr); }

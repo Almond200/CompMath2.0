@@ -4,7 +4,7 @@
 // formulas the reader recalls alone, then checks. Both are only for learning: nothing here is saved, counted in
 // Practice or used by Arena.
 window.AppStudySets = function (app) {
-  const { $content, uiIcon, escapeAttr, mathHtml, BY_ID } = app;
+  const { $content, uiIcon, escapeAttr, BY_ID } = app;
   const { quizzes, packs } = window.MATH_STUDY_SETS;
   const KINDS = {
     quiz: { sets: quizzes, panel: "learn-quizzes", title: "Quizzes", item: "question", find: "Search by name, topic or question" },
@@ -20,6 +20,8 @@ window.AppStudySets = function (app) {
     return `<span class="qf-icon qf-${set.subject}" aria-hidden="true"><svg viewBox="0 0 100 100" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">${area ? `<path d="${area}" fill="currentColor" stroke="none" opacity=".3"></path>` : ""}<path d="${thin}" stroke-width="4" opacity=".75"></path><path d="${line}" stroke-width="6"></path><path d="${dots}" stroke-width="11"></path></svg></span>`;
   };
   const POINTER = matchMedia("(hover: none)").matches ? "Tap" : "Click";
+  // Text with math between dollar signs. A comma or full stop never starts a line of its own after math.
+  const mathHtml = text => text.split(/(\$[^$]+\$[,.;:?!]+)/).map(part => /^\$[^$]+\$[,.;:?!]+$/.test(part) ? `<span class="qf-nobr">${app.mathHtml(part)}</span>` : app.mathHtml(part)).join("");
   const figHtml = item => item.fig ? `<span class="qf-fig">${window.MATH_STUDY_FIGURES[item.fig]}</span>` : "";
   const big = tex => mathHtml("$\\displaystyle " + tex + "$");
 
@@ -233,7 +235,7 @@ window.AppStudySets = function (app) {
     return `<section class="sh-section qf-quiz">
         <div class="qf-ask">${run.set.ask
           ? `<h2 class="qf-lead" tabindex="-1" data-qf-focus>${escapeAttr(run.set.ask)}<span class="qf-big qf-fit">${big(item.q)}</span></h2>`
-          : `<h2 class="qf-plain" tabindex="-1" data-qf-focus>${mathHtml(item.q)}${figHtml(item)}</h2>`}
+          : `<h2 class="qf-plain${item.fig ? " qf-drawn" : ""}" tabindex="-1" data-qf-focus><span>${mathHtml(item.q)}</span>${figHtml(item)}</h2>`}
           <div class="qf-verdict" tabindex="-1"><div aria-live="polite"></div></div></div>
         <div class="qf-answers">${run.orders[run.at].map((choice, i) => `<button type="button" class="qf-answer qf-${COLORS[i]}" data-qf-pick="${choice}">
           <span class="qf-key">${"ABCD"[i]}</span><span class="qf-fit">${big(item.a[choice])}</span></button>`).join("")}</div>
