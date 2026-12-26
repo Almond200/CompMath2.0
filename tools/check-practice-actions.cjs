@@ -399,15 +399,18 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  await p.locator('.practice-answer-preview .katex').waitFor();
  assert.equal(await p.locator('.practice-answer-preview').evaluate(el=>getComputedStyle(el).overflowX),'visible');
  await p.locator('#practice-answer').fill(String.raw`\log(3)`);
- assert.match(await p.locator('#practice-answer-error').innerText(),/isn’t in the right form.*previous answer is still saved/);
+ assert.match(await p.locator('#practice-answer-error').innerText(),/isn’t in the right form.*This value has not been saved/);
  await p.locator('.practice-answer-preview .katex').waitFor();
+ assert.match(await p.locator('.practice-session-actions > span').innerText(),/^0 of /,'a wrong form clears the earlier answer');
+ await p.locator('#practice-answer').fill('102+1');
  await p.locator('.cn-nums [data-practice-index="2"]').click();
  await p.locator('#practice-answer').fill('y=2x');
- assert.match(await p.locator('#practice-answer-error').innerText(),/isn’t in the right form.*Leave out units, words and variables/);
+ assert.match(await p.locator('#practice-answer-error').innerText(),/isn’t in the right form.*Leave out units, words and variables. This value has not been saved/);
  assert.equal(await p.locator('#practice-answer').getAttribute('aria-invalid'),'true');
  assert.equal(await p.locator('.practice-answer-preview .katex annotation').textContent(),'y=2x');
+ assert.equal(await p.locator('.cn-nums .practice-answered').count(),1,'only the first problem is answered');
  await p.reload();
- assert.equal(await p.locator('#practice-answer').inputValue(),'y=2x');
+ assert.equal(await p.locator('#practice-answer').inputValue(),'');
  await p.locator('.cn-nums [data-practice-index="6"]').click();
  await p.locator('summary').filter({hasText:'Math keypad'}).click();
  await p.getByRole('button',{name:'Square root',exact:true}).click();
@@ -430,8 +433,8 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  await p.locator('.practice-submitted .katex').waitFor();
  await p.locator('.cn-nums [data-practice-index="2"]').click();
  await p.locator('.practice-result .katex').waitFor();
- assert.equal(await p.locator('.practice-submitted .katex annotation').textContent(),'y=2x');
- assert.match(await p.locator('.practice-result').innerText(),/Incorrect/);
+ assert.equal(await p.locator('.practice-submitted').count(),0);
+ assert.match(await p.locator('.practice-result').innerText(),/Unanswered/);
  await set(['2009-duke-math-meet-individual-2','2009-duke-math-meet-individual-3','2025-smt-algebra-8']);
  for(const [index,answer] of ['1/n+1/n','9 points','435°'].entries()){
   if(index)await p.locator('.practice-problem-nav [data-practice-index="'+index+'"]').click();

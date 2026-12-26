@@ -2,6 +2,13 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**An answer in the wrong form is never saved (Claude, 2026-12-26; asked for by the owner).** The red line had three endings, and one of them, "Your previous answer is still saved.", spoke of an answer that was no longer on the screen.
+- *Wording:* the line now always ends with "This value has not been saved.", and says "Leave out units, words and variables." before that where this is the reason. AIME answers get that advice too; they didn't before.
+- *Saving:* the problem counts as unanswered while the form is wrong. Typing 13 and then "asdf" left 13 saved and graded, and "12 ways" was saved and marked incorrect. Arena doesn't keep such a draft either.
+- *Intervals, ratios, numbers in another base* and other answers without a variable follow the same rule. Before, "12 ways" was saved there.
+- *Unchanged:* where the key has a variable or is a word, any expression or word is saved and graded.
+- *Checked:* the 9,123 accepted answers of the grading tests are all still accepted.
+
 **Clear answer works on the first press (Claude, 2026-12-26).** With an unfinished answer such as "1+" in the box, pressing Clear answer took the cursor out of the box, which showed the red line at once and moved the button away from the pointer, so the first press did nothing. The line now waits for its usual short pause. GitHub's check of the practice buttons found it.
 
 **More practice for the thin sections of Number Theory and Combinatorics & Probability II and III (Claude, 2026-12-26; asked for by the owner).** The last 25 sections with two Practice Problems have a third: 10 from the archive and 15 of our own, with 4 new diagrams. 2007 HMMT Combinatorics 8 has a star. Two displays that were already too wide for a phone (C3.1 and N3.7) are split. With this the job is finished: 69 of the 70 sections have a third problem, and A2.1.7 (Russell's paradox, optional) stays at two.
