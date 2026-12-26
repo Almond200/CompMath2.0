@@ -3795,6 +3795,7 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 .practice-answer-preview { display: block; padding: var(--sp-1) 0; overflow-wrap: anywhere; }
 #practice-answer-error { margin: var(--sp-1) 0 0; color: var(--danger); font-size: var(--fs-ui); }
 #practice-answer-error:empty { margin: 0; }
+#practice-number-tip { margin-bottom: 0; font-size: calc(var(--fs-md) * var(--tx)); }
 .practice-math-keys { margin: var(--sp-2) 0; }
 .practice-math-keys summary { font-size: var(--fs-ui); color: var(--text-dim); width: fit-content; }
 .practice-math-keys > div { display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--sp-2); }

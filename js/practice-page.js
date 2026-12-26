@@ -187,9 +187,18 @@ window.AppPracticePage = function (app) {
         <output class="practice-answer-preview" aria-labelledby="practice-preview-label" for="practice-answer"></output>
       </div>
       <p id="practice-answer-error" role="status"></p>
+      <div role="status"><p class="lc-result lc-unread" id="practice-number-tip" hidden></p></div>
       <details class="practice-math-keys"><summary>Math keypad</summary>
         <div>${PRACTICE_MATH_KEYS.map((key, i) => `<button class="hp-btn hp-btn-soft" type="button" data-practice-math-key="${i}" aria-label="${escapeAttr(key.name)}"><span aria-hidden="true">${window.katex ? mathHtml('$' + key.tex + '$') : escapeAttr(key.name)}</span></button>`).join('')}</div>
       </details>`;
+  }
+  // The textbooks' neutral box for an answer that can't be read, under the answer box. It isn't red,
+  // since nothing has been marked wrong.
+  function showNumberTip(show, note = '') {
+    const tip = $content.querySelector('#practice-number-tip');
+    if (!tip) return;
+    tip.hidden = !show;
+    tip.textContent = show ? 'This answer uses only numbers. Leave out units, words and variables.' + note : '';
   }
   function wirePracticeMathKeys(input, key) {
     const preview = $content.querySelector('.practice-answer-preview');
@@ -1096,7 +1105,7 @@ window.AppPracticePage = function (app) {
           ${paper && set.answers[slug] ? `<div class="practice-self"><div class="rand-btns" role="group" aria-label="Check your answer"><button type="button" data-self="Correct" aria-pressed="${set.self?.[slug] === 'Correct'}">I was right</button><button type="button" data-self="Incorrect" aria-pressed="${set.self?.[slug] === 'Incorrect'}">I was wrong</button></div></div>` : ''}
           ${p && !voidNote ? nextStepsHtml(p) : ""}`
           : voidNote ? `<p class="prob-note">Voided · ${escapeAttr(voidNote)}</p>`
-          : p ? `<div class="practice-answer"><h4>Your answer</h4>${typedAnswer ? `<label for="practice-answer">${paper ? 'Your answer, as the paper asks for it' : exactLabel}</label><input id="practice-answer" type="text" maxlength="${paper ? '60' : '120'}" autocomplete="off" aria-describedby="practice-answer-error" value="${escapeAttr(set.answers[slug] || '')}">${practiceMathKeysHtml()}` : practiceAnswerChoices(set, slug, false)}<button type="button" class="practice-answer-clear" id="clear-practice-answer"${set.answers[slug] ? '' : ' disabled'}>Clear answer</button><label class="practice-mark"><input type="checkbox" id="practice-mark" ${set.marks[slug] ? 'checked' : ''}> Mark for review</label></div>` : ''}
+          : p ? `<div class="practice-answer"><h4>Your answer</h4>${typedAnswer ? `<label for="practice-answer">${paper ? 'Your answer, as the paper asks for it' : exactLabel}</label><input id="practice-answer" type="text" maxlength="${paper ? '60' : '120'}" autocomplete="off" aria-describedby="practice-answer-error practice-number-tip" value="${escapeAttr(set.answers[slug] || '')}">${practiceMathKeysHtml()}` : practiceAnswerChoices(set, slug, false)}<button type="button" class="practice-answer-clear" id="clear-practice-answer"${set.answers[slug] ? '' : ' disabled'}>Clear answer</button><label class="practice-mark"><input type="checkbox" id="practice-mark" ${set.marks[slug] ? 'checked' : ''}> Mark for review</label></div>` : ''}
         <div class="practice-problem-nav"><button type="button" class="hp-btn hp-btn-soft" data-practice-index="${set.current - 1}" ${canNavigate(set.current - 1) ? '' : 'disabled'}>Previous</button><button type="button" class="hp-btn hp-btn-soft" data-practice-index="${set.current + 1}" ${canNavigate(set.current + 1) ? '' : 'disabled'}>Next</button></div>
       </section></div>`;
     const redraw = () => {
@@ -1126,12 +1135,16 @@ window.AppPracticePage = function (app) {
       if (set.status === 'finished' || practiceFinishConfirm) return;
       const slots = onlyPair ? set.slugs.slice(pair.start, pair.end) : set.slugs;
       const remaining = answerable.filter(id => slots.includes(id) && !set.answers[id]).length;
-      if (remaining) {
+      const wordy = answerable.filter(id => slots.includes(id) && !set.selfCheck?.[id] && practiceSessions.wantsNumberOnly(id, set.answers[id]))
+        .map(id => set.slugs.indexOf(id) + 1);
+      if (remaining || wordy.length) {
         const controller = new AbortController();
         practiceFinishConfirm = controller;
         const confirmed = await app.appConfirm({
-          title: `${onlyPair ? 'Submit pair' : 'Finish'} with ${remaining} unanswered question${remaining === 1 ? '' : 's'}?`,
-          text: onlyPair ? 'Submitting opens the next pair. You can revisit these answers in review.' : 'Finishing submits this set and makes your answers read-only.',
+          title: remaining ? `${onlyPair ? 'Submit pair' : 'Finish'} with ${remaining} unanswered question${remaining === 1 ? '' : 's'}?` :
+            onlyPair ? 'Submit this pair?' : 'Finish this set?',
+          text: (wordy.length ? (wordy.length === 1 ? `Your answer to Problem ${wordy[0]} has a unit, a word or a variable where only numbers are read, so it would be marked incorrect. ` :
+            `Your answers to Problems ${wordy.join(', ')} have units, words or variables where only numbers are read, so they would be marked incorrect. `) : '') + (onlyPair ? 'Submitting opens the next pair. You can revisit these answers in review.' : 'Finishing submits this set and makes your answers read-only.'),
           ok: onlyPair ? 'Submit pair' : 'Finish and review', signal: controller.signal
         });
         if (practiceFinishConfirm === controller) practiceFinishConfirm = null;
@@ -1199,7 +1212,19 @@ window.AppPracticePage = function (app) {
         }
       });
     });
+    // The tip waits for a pause in typing, since "sqrt" and "pi" begin as letters too.
+    let numberTipTimer;
+    const numberTip = () => {
+      clearTimeout(numberTipTimer);
+      if (paper || !answerInput?.isConnected) return;
+      showNumberTip(practiceSessions.wantsNumberOnly(slug, answerInput.value));
+    };
+    if (!finished) numberTip();
+    answerInput?.addEventListener('blur', numberTip);
     $content.querySelector('#practice-answer')?.addEventListener('input', e => {
+      clearTimeout(numberTipTimer);
+      if (!practiceSessions.wantsNumberOnly(slug, e.target.value)) showNumberTip(false);
+      numberTipTimer = setTimeout(numberTip, 700);
       const valid = practiceSessions.answer(set, slug, e.target.value, aime);
       if(sessionAdvanced())return;
       e.target.setAttribute('aria-invalid', String(!valid));
@@ -1214,6 +1239,7 @@ window.AppPracticePage = function (app) {
       if (answerInput) {
         answerInput.value = ''; answerInput.setAttribute('aria-invalid', 'false');
         $content.querySelector('#practice-answer-error').textContent = '';
+        clearTimeout(numberTipTimer); showNumberTip(false);
         const preview = $content.querySelector('.practice-answer-preview');
         if (preview) {
           preview.textContent = '';
@@ -1544,7 +1570,7 @@ window.AppPracticePage = function (app) {
 
   return {
     cancelPracticeFinishConfirm, isMock, practiceSetLabel, hasMockAnswer, isVoidedProblem, externalPracticePrompt,
-    practiceEligible, practiceFamsHtml, pastPapers, exactAnswerHtml, practiceMathKeysHtml, wirePracticeMathKeys,
+    practiceEligible, practiceFamsHtml, pastPapers, exactAnswerHtml, practiceMathKeysHtml, wirePracticeMathKeys, showNumberTip,
     mockPracticePanelHtml, wireMockPractice, savePractice, pausePractice, onPracticeSet, pullPractice,
     pastPracticeHtml, wirePracticeHistory, studyEventIncluded, studyReviewHash, mistakeReviewHtml,
     studyTypeFilterHtml, nextStepsHtml, wireMistakeReview, practiceExplanationHtml, practiceExactLabel,

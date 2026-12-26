@@ -147,7 +147,11 @@ async function check(browser) {
   await page.getByText('Arena overview',{exact:true}).click();
   const recommendations = page.locator('#arena-study');
   await recommendations.locator('.arena-study-row').first().waitFor();
-  await page.locator('#arena-session').getByText('Suggested next topic: Algebra', {exact:true}).waitFor();
+  // Placement decides the first suggestion, and the problems it drew differ from run to run.
+  const suggested = await page.evaluate(async () => Arena.suggestedSubject(Arena.ratings((await Arena.read()).events)));
+  const suggestedLabel = {alg:'Algebra',cp:'Counting & Probability',geo:'Geometry',nt:'Number Theory'}[suggested];
+  await page.locator('#arena-session').getByText('Suggested next topic: ' + suggestedLabel, {exact:true}).waitFor();
+  assert.equal(await page.locator('#arena-start [name="focus"]:checked').inputValue(),suggested,'the first rated set starts at the suggestion');
   const openStudy = recommendations.getByRole('button',{name:'See all',exact:true});
   const previewList = recommendations.locator('.arena-study-row h4');
   const previewRows = await previewList.allInnerTexts();

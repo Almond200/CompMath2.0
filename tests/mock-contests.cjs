@@ -131,6 +131,8 @@ assert(P.answer(e,h,'(1+sqrt(2))/2',false));
 assert.equal(P.result(e,h),'Correct');
 assert(P.answer(e,h,'y=2x',false));
 assert.equal(P.result(e,h),'Incorrect');
+for(const wordy of ['12 ways','y=2x','8 liters'])assert(P.wantsNumberOnly(h,wordy),wordy+' gets the numbers-only tip');
+for(const plain of ['','x=12','12','sqrt(2)/2','pi/3'])assert(!P.wantsNumberOnly(h,plain),plain+' is a number');
 assert(!P.answer(e,h,'alert(1);',false));
 assert(!P.answer(e,h,'1/0',false));
 assert.equal(e.answers[h],'y=2x');
