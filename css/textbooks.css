@@ -84,8 +84,10 @@ span.cp-mark { justify-content: center; width: 20px; margin-right: 4px; vertical
 .cp-work { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 10px 0 4px; }
 .cp-input { flex: 0 1 240px; min-width: 0; box-sizing: border-box; font: inherit; font-size: var(--fs-md); line-height: 1.5; padding: 7px 10px;
   border-radius: var(--r-3); border: 1px solid var(--border); background: var(--bg); color: var(--text); }
+/* Textbook exception (CONVENTIONS §16, "Where the textbooks look different"): the border of a box in use is in the book's color, not blue. */
 .cp-input:focus { outline: none; border-color: var(--bk-ink); }
 .cp-btns { display: inline-flex; gap: var(--sp-2); }
+/* Textbook exception (CONVENTIONS §16, "Where the textbooks look different"): Check is in the book's color, not Learn's green. */
 :root[data-theme] .cp-root .cp-go { background: color-mix(in srgb, var(--bk-a) var(--bk-button-mix, 72%), var(--bk-b)); color: #fff; }
 .cp-show:disabled { cursor: not-allowed; opacity: 0.45; }
 .cp-work-proof { align-items: flex-start; }
@@ -97,6 +99,7 @@ span.cp-mark { justify-content: center; width: 20px; margin-right: 4px; vertical
 .cp-choice { display: flex; align-items: baseline; gap: 10px; width: 100%; text-align: left; font: inherit; font-size: calc(var(--fs-body) * var(--tx));
   line-height: 1.5; padding: var(--sp-2) var(--sp-3); border: 1px solid var(--border); border-radius: var(--r-4); background: var(--bg-card); color: var(--text); cursor: pointer;
   user-select: none; -webkit-user-select: none; touch-action: manipulation; }
+/* Textbook exception (CONVENTIONS §16, "Where the textbooks look different"): a choice takes the book's color, and its background changes too. */
 .cp-choice:hover { border-color: var(--bk-ink); background: var(--bg-card-hover); }
 .cp-choice-l { flex: none; font-weight: 700; color: var(--bk-ink); }
 /* A graded answer looks the same in every book: green for right and red for wrong, never the book's color. */

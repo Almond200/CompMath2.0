@@ -1668,7 +1668,7 @@ input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
 }
 .rs-formula { overflow-x: auto; overflow-y: hidden; }
 .rs-note { font-size: var(--fs-sm); color: var(--text-dim); margin: 6px 0; font-style: italic; }
-.rs-err { color: var(--danger); font-size: var(--fs-ui); padding: 6px 0; }
+.rs-err { color: var(--danger-ink); font-size: var(--fs-ui); padding: 6px 0; }
 .rs-steps { margin: var(--sp-2) 0; }
 .rs-steps summary { color: var(--accent); font-size: var(--fs-ui); font-weight: 600; }
 .rs-general { margin: 10px 0; }
@@ -1755,7 +1755,7 @@ select.tool-in { cursor: pointer; }
 .tool-sub { font-size: var(--fs-body); color: var(--text); margin: var(--sp-1) 0 var(--sp-2); overflow-x: auto; }
 .tool-cap { font-size: var(--fs-md); color: var(--text-dim); margin-top: 10px; line-height: 1.7; }
 .tool-cap b { color: var(--text); font-weight: 600; }
-.tool-err { color: var(--danger); font-size: var(--fs-ui); padding: var(--sp-1) 0; }
+.tool-err { color: var(--danger-ink); font-size: var(--fs-ui); padding: var(--sp-1) 0; }
 .tool-svg {
   display: block; width: 100%; max-width: 460px; margin: 6px auto 0;
   background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--r-4);
@@ -2229,6 +2229,8 @@ body[data-space="none"] { --space: var(--text-dim); --space-soft: var(--bg-panel
 /* Words in a space's color on its own soft tint: the color alone is about 4:1, this shade is 4.8:1 or better
    in both themes. --accent-ink is the same for the app's blue. */
 :root { --accent-ink: color-mix(in srgb, var(--accent) 74%, var(--text)); }
+/* An error on the tinted panels of the math tools: --danger alone is 4.4:1 there in the light theme. */
+:root { --danger-ink: color-mix(in srgb, var(--danger) 85%, var(--text)); }
 body, .pv-shell, .pv-inner, .hm-progress, .app-wide, .listmenu, .cmd-suggest { --space-ink: color-mix(in srgb, var(--space) 74%, var(--text)); }
 /* The button color follows the area; pages with no area use the accent. Set where --space is set,
    so a block with its own area color (the book preview, the home progress) carries it too. */
@@ -2560,7 +2562,7 @@ body.is-landing .layout { max-width: none; }
   .route-card-t { margin-bottom: 7px; font-size: var(--fs-md); font-weight: 700; }
   .route-card-links { display: flex; flex-wrap: wrap; gap: 6px; }
   .route-card-links a { display: inline-flex; align-items: baseline; gap: 6px; padding: 7px 12px; border-radius: var(--r-3); background: var(--space-soft); color: var(--space-ink); font-size: var(--fs-ui); font-weight: 700; text-decoration: none; }
-  .route-card-n { font-size: var(--fs-sm); font-weight: 600; opacity: 0.75; }
+  .route-card-n { font-size: var(--fs-sm); font-weight: 500; }
 }
 .cy-none { color: var(--text-faint); }
 
@@ -2721,7 +2723,7 @@ a.card-result { color: var(--text); text-decoration: none; }
 .topbar-tools .tool-btn { font-size: var(--fs-md); gap: 7px; }
 .topbar-tools .tool-btn .tb-icon { margin-right: 0; }
 .topbar-tools .tool-btn .tb-icon svg { width: 18px; height: 18px; vertical-align: middle; }
-#search-input { font-size: var(--fs-body); }
+#search-input { font-family: inherit; font-size: var(--fs-body); }
 @media (max-width: 760px) { .space-switch > a { font-size: var(--fs-ui); padding: 0 var(--sp-1); } }
 
 /* ---------- Round 2 polish ---------- */
@@ -4375,7 +4377,8 @@ dialog.app-confirm { inset-block: 0 12vh; }
 .tt-row { display: flex; align-items: center; min-height: 30px; padding: 0 8px 0 calc(2px + var(--d) * 14px); border-radius: var(--r-3); }
 .tt-row:hover { background: var(--bg-panel); }
 .tt-row.is-cur { background: var(--space-soft); }
-.tt-row.is-cur .tt-name { color: var(--space); font-weight: 700; }
+.tt-row.is-cur :is(.tt-name, .br-count) { color: var(--space-ink); }
+.tt-row.is-cur .tt-name { font-weight: 700; }
 .tt-tw { width: 22px; height: 22px; flex: none; display: inline-flex; align-items: center; justify-content: center; padding: 0; border: 0; border-radius: var(--r-2); background: none; color: var(--text-faint); cursor: pointer; }
 button.tt-tw:hover { background: var(--border); color: var(--text); }
 .tt-tw svg { width: 12px; height: 12px; transition: transform 0.12s; }
@@ -4401,7 +4404,7 @@ button.tt-tw:hover { background: var(--border); color: var(--text); }
 .br-kid:hover { border-color: var(--space, var(--accent)); color: var(--space, var(--accent)); }
 /* Problems, grouped by contest. */
 .br-group { margin-top: 20px; }
-.br-group-h { display: flex; align-items: center; gap: var(--sp-2); margin: 0 0 var(--sp-2); padding-bottom: 7px; border-bottom: 1px solid var(--border); font-size: var(--fs-body); font-weight: 700; }
+.br-group-h { display: flex; align-items: center; gap: var(--sp-2); margin: 0 0 var(--sp-2); padding-bottom: 7px; border-bottom: 1px solid var(--border); font-size: var(--fs-xl); font-weight: 700; }
 .br-group-h .fam-dot { width: 10px; height: 10px; }
 .br-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(205px, 1fr)); gap: 6px; }
 .br-row { display: flex; align-items: baseline; gap: var(--sp-2); padding: 7px 11px; border: 1px solid var(--border); border-radius: var(--r-3); background: var(--bg-card); color: var(--text); text-decoration: none; min-width: 0; }
@@ -4431,7 +4434,7 @@ button.tt-tw:hover { background: var(--border); color: var(--text); }
   .browse-topics:not(.is-index) .tt-mobile-btn { display: inline-block; align-self: flex-start; margin: 0; }
   .tt-row { min-height: 38px; }
   .br-band { flex-wrap: wrap; }
-  .br-band-h { font-size: var(--fs-lg); white-space: nowrap; }
+  .br-band-h { white-space: nowrap; }
   .br-band .br-count { flex-basis: 100%; margin: 2px 0 0; }
 }
 
@@ -4444,7 +4447,7 @@ button.tt-tw:hover { background: var(--border); color: var(--text); }
 /* ---------- A contest paper's page (2026-11-11): figures, problem tiles, statistics ---------- */
 .pp-stats { margin-block: 18px 4px; }
 .pp-sec { margin-top: 26px; }
-.pp-h { margin: 0 0 var(--sp-3); padding-bottom: 7px; border-bottom: 1px solid var(--border); font-size: calc(var(--fs-body) * var(--tx)); font-weight: 700; color: var(--text); }
+.pp-h { margin: 0 0 var(--sp-3); padding-bottom: 7px; border-bottom: 1px solid var(--border); font-size: calc(var(--fs-xl) * var(--tx)); font-weight: 700; color: var(--text); }
 /* A section heading with an action beside it: the hairline runs under both. */
 .pp-head { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); margin: 0 0 var(--sp-3); padding-bottom: 7px; border-bottom: 1px solid var(--border); }
 .pp-head .pp-h { margin: 0; padding: 0; border: 0; }
@@ -4601,7 +4604,7 @@ a.pq-bar:hover .pq-n { color: var(--text); font-weight: 700; }
 
 /* Arena uses the same page shell and controls as the other spaces. */
 .arena .sh-section, .practice-play .sh-section { padding: clamp(15px, 2vw, 24px); }
-.arena-play h1, .practice-play .sh-section h1 { margin: 0; font-size: calc(var(--fs-5xl) * var(--tx)); line-height: 1.25; }
+.arena-play h1, .practice-play .sh-section h1 { margin: 0; font-size: calc(var(--fs-6xl) * var(--tx)); line-height: 1.25; }
 .arena .sh-section h3 { font-size: calc(var(--fs-xl) * var(--tx)); }
 .arena h4 { font-size: calc(var(--fs-md) * var(--tx)); margin: 0 0 6px; }
 .arena p { line-height: 1.55; }
@@ -4722,10 +4725,12 @@ body:is([data-space="learn"], [data-space="practice"], [data-space="arena"]) .la
 .arena-set-nav .cn-num { text-decoration: none; }
 .arena-set-nav .practice-session-actions button { margin-left: auto; }
 .arena-clock { font-variant-numeric: tabular-nums; min-width: 5ch; text-align: end; font-weight: 700; }
-.arena-clock.is-low { color: var(--space); }
+.arena-clock.is-low { color: var(--danger); }
 .arena-result-status small { display: block; }
 .arena-result-status[data-result="correct"] { color: var(--c-learn); }
-.arena-result-status[data-result="incorrect"] { color: var(--space); }
+.arena-result-status[data-result="incorrect"] { color: var(--wrong-ink); font-weight: 700; }
+/* The first try was wrong and one is left: a reminder, not a verdict, so it isn't red. */
+.arena-result-status[data-result="retry"] { color: var(--text); font-weight: 700; }
 .arena-study-list { display: grid; }
 .arena-study-row { display: grid; gap: var(--sp-2); justify-content: stretch; padding: 14px 0; }
 .arena-study-row h4 { margin-bottom: var(--sp-1); }
@@ -4750,7 +4755,6 @@ body:is([data-space="learn"], [data-space="practice"], [data-space="arena"]) .la
 
 .arena .arena-status { min-height: 1.55em; }
 .arena .arena-set-nav span.cn-num { cursor: default; }
-.arena .arena-result-status[data-result="incorrect"] { color: var(--text); font-weight: 700; }
 
 dialog.arena-study-dialog { width: min(780px, calc(100vw - 32px)); height: min(680px, calc(100dvh - 48px)); max-height: none; inset-block: 0; padding: 0; overflow: hidden; }
 dialog.arena-study-dialog[open] { display: grid; grid-template-rows: auto minmax(0,1fr); }
