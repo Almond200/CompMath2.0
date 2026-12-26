@@ -1,5 +1,7 @@
 # Changelog
 
+**Fixes from the audit of 2026-12-26, part 1: typed answers in the textbooks (Claude, 2026-12-26; owner's request).** The books' answer box now takes what Practice takes: a list in brackets or with semicolons (`{9, 169}` was marked wrong for 9, 169), a degree mark, a percent sign and a mixed number such as `5 1/2`. A comma inside brackets no longer gives the message "A bracket is not closed." The rule is `LearnAnswer.tidy`; its cases are in `tests/answer-keys.cjs`.
+
 **The friend's follow-up audit, last part (Claude, 2026-12-26; owner's request).** The table of every finding is in AUDITS.md, "Follow-up audit by the owner's friend".
 - *Textbooks:* Checkpoint 5.5 of Number Theory II asks where the theorem applies directly, since one other choice works after regrouping. A2.9.1 and C1.1.1 say that examples can prove a statement when they cover every case.
 - *Problems:* the solutions of 2024 Duke #1 and 2026 Duke #10 are more exact.

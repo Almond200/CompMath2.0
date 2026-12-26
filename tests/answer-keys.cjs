@@ -159,3 +159,11 @@ for (const [answer, correct] of [['4068434225296', true], ['4068434225297', fals
 assert.equal(learn.same('9007199254740993', '9007199254740992'), false);
 assert(learn.same('1.41421356237', 'sqrt(2)'));
 assert(learn.same('9, 4', '4, 9'));
+// A textbook's answer box takes the forms Practice takes (tidy), and still refuses what is wrong.
+for (const [typed, key, correct] of [
+  ['{9, 169}', '9, 169', true], ['(9, 169)', '9, 169', true], ['9; 169', '9, 169', true], ['x = 9 or x = 169', '9, 169', true],
+  ['{9,169}', '9169', true], ['(1+2), (3+4)', '3, 7', true], ['(2, 3)', '(2, 3)', true], ['2, 3', '(2, 3)', false],
+  ['540°', '540', true], ['540 degrees', '540', true], ['30°', 'pi/6', true], ['30', 'pi/6', false],
+  ['5 1/2', '11/2', true], ['-5 1/2', '-11/2', true], ['1 1/2', '11/2', false],
+  ['12%', '12', true], ['25%', '1/4', true], ['0.25%', '1/4', false], ['150%', '3/2', true]
+]) assert.equal(learn.same(learn.tidy(typed, key), key), correct, `${typed} for ${key}`);

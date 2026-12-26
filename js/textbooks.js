@@ -350,14 +350,14 @@
   const solveLabel = open => open ? "Hide Solution" : "Show Solution";
   function isOpen(saved) { return saved.open === true || (saved.ok === true && saved.open !== false); }
   const resultHtml = (res, a, it) => res === "right" ? "<strong>Correct.</strong>"
-    : res === "wrong" ? "<strong>Not correct yet.</strong> " + (it && !it.choices && !it.ordered && !it.variable && root.LearnAnswer && root.LearnAnswer.incomplete(a, it.answer)
+    : res === "wrong" ? "<strong>Not correct yet.</strong> " + (it && !it.choices && !it.ordered && !it.variable && root.LearnAnswer && root.LearnAnswer.incomplete(root.LearnAnswer.tidy(a, it.answer), it.answer)
       ? "What you entered is right, but something is missing." : "Check your work and try again, or show the solution.") : "";
   // A contest multiple-choice answer given as a letter is compared as a letter; an answer that is an
   // expression in a variable (the item names it) by sampling; any other answer through the shared exact comparison.
   const grade = (it, a) => it.choices ? a === it.answer
     : /^[A-E]$/.test(it.answer) ? a.trim().replace(/^\(|\)$/g, "").toUpperCase() === it.answer
     : it.variable ? !!(root.LearnAnswer && root.LearnAnswer.sameExpression(a, it.answer, it.variable))
-    : !!(root.LearnAnswer && root.LearnAnswer.same(a, it.answer, it.ordered));
+    : !!(root.LearnAnswer && root.LearnAnswer.same(root.LearnAnswer.tidy(a, it.answer), it.answer, it.ordered));
   // A checked answer is graded again whenever it is shown, so a verdict saved before a key or the grading
   // was corrected does not stand. What is saved stays as it was, and showing a page is no new attempt.
   function savedFor(id, it) {
@@ -1161,7 +1161,7 @@
         // A point or ordered tuple is read entry by entry.
         const tuple = !it.variable && root.LearnAnswer.entries(it.answer), typed = tuple && root.LearnAnswer.entries(a);
         if (tuple && !typed) throw Error("Enter it in brackets, for example (2, 3).");
-        if (typed) typed.forEach(v => root.LearnAnswer.parse(v)); else root.LearnAnswer.parse(a, !!it.variable, false, it.variable);
+        if (typed) typed.forEach(v => root.LearnAnswer.parse(v)); else root.LearnAnswer.parse(it.variable ? a : root.LearnAnswer.tidy(a, it.answer), !!it.variable, false, it.variable);
       }
       catch (err) {
         const res = art.querySelector(`[data-cp-result="${id}"]`);
