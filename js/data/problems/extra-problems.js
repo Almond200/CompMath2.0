@@ -416,6 +416,12 @@
     { q: String.raw`In a bipartite graph every vertex has the same degree $k \ge 1$. Prove that the graph has a perfect matching.`,
       s: String.raw`Both sides have the same size, since each side meets all $k$ times the side's size of edges. For a set $S$ on one side, its $k|S|$ edges all end in $N(S)$, which receives at most $k|N(S)|$ edges in all, so $|N(S)| \ge |S|$. Hall's condition holds, so one side can be matched completely, and with equal sides that is a perfect matching.` }
   );
+  add("landaus-theorem",
+    { q: String.raw`Eight teams play a round robin with no ties. The four lowest teams win $6$ games in all. How many games did they win against the four highest teams, and how many games did the four highest teams win in all?`,
+      s: String.raw`The four lowest teams play $\binom42 = 6$ games among themselves, and one of them wins each. That already accounts for all $6$ of their wins, so they won $0$ games against the four highest teams. There were $\binom82 = 28$ games, so the four highest teams won $28 - 6 = 22$.` },
+    { q: String.raw`Ten players play a round robin with no ties, and the top three finish with the same number of wins. What is the largest number of wins they can each have?`,
+      s: String.raw`The other seven players win at least the $\binom72 = 21$ games among themselves, so the top three win at most $45 - 21 = 24$ in all, which is $8$ each. The list $3, 3, 3, 3, 3, 3, 3, 8, 8, 8$ reaches it: the running totals of the $3$'s are $3k \ge \binom k2$ for $k \le 7$, and then $29 \ge 28$, $37 \ge 36$, and $45 = 45$. By Landau's Theorem it is possible, so the answer is $8$.` }
+  );
   add("konigs-theorem",
     { q: String.raw`On a grid, the cells $(1, 1)$, $(1, 2)$, $(2, 1)$ and $(3, 3)$ are marked (row, column). Find the most marked cells with no two in a row or column, and the fewest rows and columns that cover every mark.`,
       s: String.raw`Rows and columns are the two sides of a bipartite graph whose edges are the marks. The marks $(1, 2)$, $(2, 1)$, $(3, 3)$ share no row or column, so the matching has size $3$, and rows $1$, $2$, $3$ cover every mark, so a cover of size $3$ exists. By Kőnig's Theorem both are optimal.` },

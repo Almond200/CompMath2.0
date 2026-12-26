@@ -96,5 +96,7 @@ window.NEW_CARD_BATCHES = [
   { label: "Trigonometric sums and products", date: "2026-11-24",
     ids: ["trigonometric-sums-products"] },
   { label: "Fibonacci doubling and matrix series", date: "2026-11-26",
-    ids: ["fibonacci-doubling", "matrix-geometric-series"] }
+    ids: ["fibonacci-doubling", "matrix-geometric-series"] },
+  { label: "Landau's Theorem", date: "2026-12-26",
+    ids: ["landaus-theorem"] }
 ];

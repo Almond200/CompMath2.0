@@ -1,6 +1,6 @@
 # Competition Math Reference
 
-A searchable reference for AMC 10/12, AIME and olympiad training: 793 cards covering formulas,
+A searchable reference for AMC 10/12, AIME and olympiad training: 794 cards covering formulas,
 methods, and patterns (560 formulas, 183 methods, 50 patterns); twelve textbooks (138 chapters); and a database of past contest
 problems from 1950 to 2026, every one rated, most filed in a topic tree and linked to the cards their solutions
 use, and most with their statements shown in the app. **Special:Statistics in the app has the current counts.** How

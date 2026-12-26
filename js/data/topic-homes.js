@@ -212,6 +212,7 @@ window.MATH_TOPIC_HOMES = {
   "eulerian-paths": "cp.graph.basic.paths",
   "planar-graph-bound": "cp.graph.basic",
   "halls-marriage": "cp.graph.tour",
+  "landaus-theorem": "cp.graph.tour",
   "konigs-theorem": "cp.graph.tour",
   "turans-theorem": "cp.logic.pigeon.bounds",
   "graph-coloring": "cp.struct.tile.color",

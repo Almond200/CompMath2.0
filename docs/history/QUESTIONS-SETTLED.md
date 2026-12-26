@@ -4,6 +4,14 @@ Moved here from [QUESTIONS.md](../../QUESTIONS.md) on 2026-12-26, unchanged. A q
 
 ## Settled, November and December 2026
 
+### Textbook sections that mainly give a card a place (2026-12-26)
+
+The owner asked for a scan of the twelve books for sections that are there for a card and not for the course. Two of the 816 fit: N3.9.6 (Beatty's theorem) and C3.8.6 (Landau's theorem), both optional. **Decided (owner, 2026-12-26): keep both.** A section that is there mostly for a card is fine as long as it is marked optional. Landau's theorem had no card, so one was added (P88).
+
+G3.10.3, Existence of a smallest enclosing disk, is long and has no contest problem. **Decided (owner, 2026-12-26): it stays a main section,** because G3.10.4 uses it. A section that others lean on is not marked optional, even if it is heavy.
+
+Kept as they are: C3.8.3 (Prüfer codes), G2.1.5 (dodecagons), G2.11.7 (coordinates in space), G2.14.6 (matrices in space), and G3.2.6 (the orthic triangle's perimeter).
+
 ### Decisions that let the curriculum move forward (2026-12-17)
 
 The final structure review ([curriculum/FLOW-REVIEW.md](../../curriculum/history/FLOW-REVIEW.md#final-structure-review-2026-12-17)) found the twelve-book structure consistent and ready. On 2026-12-17 the owner approved all three plans ("I approve all the plans") and all three Volume II reviews ("Approve all three"). Nothing here is open.
@@ -100,10 +108,11 @@ A kind of problem the tree has no node for, seen in several problems (the archet
 
 ### Card candidates from the tagging pass
 
-New rows go at the top of this table, as the next P-number. The next is P88. For this pass a somewhat fringe pattern or method is listed too, with every problem that needs it (owner, 2026-11-06). Answer per row: yes, no, or a different rating.
+New rows go at the top of this table, as the next P-number. The next is P89. For this pass a somewhat fringe pattern or method is listed too, with every problem that needs it (owner, 2026-11-06). Answer per row: yes, no, or a different rating.
 
 | # | Card | Kind, subject / subsection | Proposed tier, importance | Needed by | Answer |
 |---|---|---|---|---|---|
+| P88 | Landau's Theorem (`landaus-theorem`) | formula, counting / Graph Theory | Olympiad, lower | No archive problem needs the full theorem; textbook section C3.8.6 proves it; two supplementary exercises | Requested and added on 2026-12-26. |
 | P87 | Matrix Geometric Series (`matrix-geometric-series`) | formula, algebra / Matrices, Determinants & Linear Systems | AIME Late, low | 2020 AIME I #8, matrix displacement solution | Requested and added on 2026-11-26. |
 | P86 | Fibonacci Doubling Formulas (`fibonacci-doubling`) | formula, algebra / Sequences & Series | AMC, low | 2024 AMC 10B #23 / 12B #18, ratio of doubled terms | Requested and added on 2026-11-26. |
 | P85 | Trigonometric Sums and Products (`trigonometric-sums-products`) | pattern, algebra / Self-Similar & Repeating | AMC, medium | 2021 Spring AMC 12A #22, 2006 AIME I #12 | Requested and added on 2026-11-24. |

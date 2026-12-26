@@ -796,7 +796,7 @@
   "C3.8.3": {"cards":["cayleys-formula"],"topics":["cp.graph.basic.trees"],"needs":["C2.11.3","C2.3.1"],"needCards":["tree-basics","bijection-method","multinomial-theorem"]},
   "C3.8.4": {"cards":["graph-coloring","turans-theorem"],"topics":["cp.struct.tile.color","cp.graph.basic.degree"],"needs":["C2.11.4","C2.4.1","C2.11.5"],"needCards":["pigeonhole","handshake-lemma"]},
   "C3.8.5": {"cards":[],"topics":["cp.logic.invariant","cp.logic.game"],"needs":["C2.4.4","C2.4.6"],"needCards":["bound-and-construct","invariants-coloring","double-counting"]},
-  "C3.8.6": {"cards":["round-robin-tournaments"],"topics":["cp.graph.tour"],"needs":["C2.11.8","C3.8.2"],"needCards":["handshake-lemma","permutations-combinations"]},
+  "C3.8.6": {"cards":["landaus-theorem","round-robin-tournaments"],"topics":["cp.graph.tour"],"needs":["C2.11.8","C3.8.2"],"needCards":["handshake-lemma","permutations-combinations"]},
   "C3.9.1": {"cards":["conditional-probability","bayes-theorem"],"topics":["cp.prob.cond.bayes"],"needs":["C2.9.1","C2.9.5","C3.7.1"],"needCards":["uniform-overcount"]},
   "C3.9.2": {"cards":["hypergeometric","largest-term-ratio"],"topics":["cp.prob.dice.draw","cp.prob.dice.coins"],"needs":["C2.9.2","C2.7.4"],"needCards":["binomial-probability","multinomial-theorem"]},
   "C3.9.3": {"cards":["order-statistics"],"topics":["cp.prob.geom.segment"],"needs":["C2.9.3","C1.3.3"],"needCards":["symmetry-probability","stars-and-bars"]},

@@ -3417,11 +3417,12 @@ Every game produces one win and one loss, or one tie, so the totals are known in
 
 ### Formulas to try
 - [[handshake-lemma]]: the teams are vertices and the games are edges of a complete graph, so the games played add up to twice the number of games.
+- [[landaus-theorem]]: with no ties, it says exactly which lists of wins are possible.
 
 ## Common traps
 - Counting each game twice, once for each team, and reporting $n(n - 1)$ games.
 - Forgetting that a tie gives points to both teams, so a tied game gives out a different total from a decided one.
-- Assuming every record is possible: the wins of any $k$ teams must be at least $\binom k2$, the games among themselves.
+- Assuming every record is possible: any group of teams must win at least as many games as it plays among itself.
 - Mixing up a round robin with a knockout tournament.
 
 ## Contest profile
@@ -4076,5 +4077,47 @@ None of its own: each example is checked with whatever fact the claim is about, 
 
 ## Contest profile
 An early AMC 10 and 12 question in most years, and the "which is always true" questions of the AHSME and AJHSME; invitational short-answer rounds use it to rule out tempting answers before computing.
+`
+});
+Object.assign(window.MATH_DETAILS, {
+"landaus-theorem": String.raw`
+## Key forms
+- $s_1 \le \cdots \le s_n$ are the wins in some round robin $\iff$ $s_1 + \cdots + s_k \ge \binom k2$ for $1 \le k \le n$, with equality at $k = n$ — the whole test, on the list in increasing order
+- $s_{n-k+1} + \cdots + s_n \le \frac{k(2n - k - 1)}{2}$ — the $k$ highest totals can never add up to more than this
+- $s_1 + \cdots + s_k = \binom k2$ $\iff$ the $k$ lowest players lost every game to the other $n - k$ — what equality means before the end of the list
+- $s_1 = \cdots = s_n = \frac{n - 1}{2}$ is possible exactly when $n$ is odd — everyone ties
+
+## Conditions
+The $s_i$ are nonnegative integers in increasing order, every two players meet exactly once, and no game is tied. The test is on the $k$ lowest totals for each $k$. If they pass, any other $k$ players pass too, since their totals are at least as large.
+
+## Why it works
+The condition is necessary. The $k$ lowest players play $\binom k2$ games among themselves, and each of those is won by one of them. All $n$ players together win every game once, which gives $\binom n2$.
+
+The surprise is that this is enough. Give player $i$ exactly $s_i$ winner slots. A game between $i$ and $j$ may take a slot of $i$ or a slot of $j$, and whoever owns the slot wins the game. So a tournament with these scores is the same as a way to give the games different slots.
+
+[[halls-marriage|Hall's Marriage Theorem]] says when that can be done: every set $X$ of games must have at least $\lvert X\rvert$ slots open to it. Let $P$ be the set of players who appear in $X$, and let $p$ be its size. Every game in $X$ is between two players of $P$, so $\lvert X\rvert \le \binom p2$.
+
+The slots open to $X$ are all the slots of the players in $P$. Their number is the total of $p$ scores, which is at least the total of the $p$ lowest:
+$$\sum_{i \in P} s_i \ge s_1 + \cdots + s_p \ge \binom p2 \ge \lvert X\rvert.$$
+So every game gets its own slot. There are $\binom n2$ games and $\binom n2$ slots, so every slot is used, and player $i$ wins exactly $s_i$ games.
+
+For the $k$ highest totals, take the $n - k$ lowest away from the full total:
+$$s_{n-k+1} + \cdots + s_n \le \binom n2 - \binom{n-k}2 = \frac{k(2n - k - 1)}{2}.$$
+
+For equality at $k$, the $k$ lowest players win $\binom k2$ games among themselves in any case. Their total is exactly $\binom k2$ when they win no others, that is, when they lose every game to the other $n - k$.
+
+If all the scores are equal, each is $\frac{1}{n}\binom n2 = \frac{n-1}{2}$, which is a whole number only for odd $n$. For odd $n$ the test holds, because $k \cdot \frac{n-1}{2} \ge k \cdot \frac{k-1}{2} = \binom k2$ whenever $k \le n$.
+
+## Useful observations
+- Equality at some $k \lt n$ cuts the tournament in two. The $k$ lowest and the $n - k$ highest each play their own smaller round robin, and every game across is won by the higher group.
+- Equality at every $k$ gives the scores $0, 1, \ldots, n - 1$, the round robin in which the players can be ranked so that each beats everyone below.
+- To test whether several players can tie for first with $x$ wins each, put those totals last and spread the other wins as evenly as possible, with none above $x$. That is the easiest list for the test to pass.
+- To show that a list is possible, it is often quicker to describe the tournament: $n = 2m + 1$ players in a circle, each beating the next $m$, all win $m$ games.
+
+## Applications
+Deciding whether a table of results is possible, finding how many players can share a place, counting the possible score lists for a few players, and splitting a tournament where the inequality is tight.
+
+## Contest profile
+A background result. AMC and AIME questions about a round robin need only the easy half, the count of games within a group, and ask for a construction in place of the other half. An olympiad solution may quote the full theorem to show that a list of scores exists.
 `
 });
