@@ -1,6 +1,7 @@
 # Competition Math Reference: read this first
 
 1. **Read `PLAN.md`, "Current state" and "What is left", before doing anything.** They say where things stand, what is in progress and what is still open. The app is complete in its main parts: the cards, the twelve textbooks, the topic tree and the tagging are finished, so do not restart any of them because an old record or a count in a data file looks unfinished.
+   Every problem that is added or edited gets a Mark your mistake follow-up. Only the separate project of going back over older, untouched problems is paused. The exceptions for bulk moves, voided problems and spelling fixes stay (owner, 2026-12-26).
    The problem diagnostics stopped at PR #515 and are paused: Claude does not resume them unless the owner asks (owner, 2026-12-06: only what the textbook work needs). If they resume, use the live register to exclude finished identities. [Audit checkpoint](AUDITS.md#problem-diagnostics-through-pr-515) · [Review register](tools/data/diagnostic-reviews.json)
 2. **The handoff rule.** After every major change, every finished step, and the start of every new step:
    - update "Current state" in `PLAN.md` (what is open; a finished entry moves to `PLAN-HISTORY.md`);
