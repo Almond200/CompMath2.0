@@ -47,7 +47,7 @@ The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior an
 
 A proof-writing book (2026-12-24); a study history page and links for sharing lists, since Completed sets, Arena's contest history and a list's Export already do the job (2026-12-25); separate screen reader descriptions for the figures in contest statements (2026-12-25); proof-based contests, rankings and accounts; a chapter on limits, continuity and convergence (planned as A2.22; 2026-12-25; what else the books leave out is in [WRITE-LATER.md](curriculum/history/WRITE-LATER.md)).
 
-**On hold indefinitely:** the experimental Formula Web, Flashcards and Quiz stay in Settings → Experimental and are not developed further (owner, 2026-12-25; [LQ9](docs/history/QUESTIONS-SETTLED.md)). The new Quizzes and Flashcards on Learn are separate from them. Whether the two old pages go is a question in `QUESTIONS.md`.
+**On hold indefinitely:** the experimental Formula Web, Flashcards and Quiz stay in Settings → Experimental and are not developed further (owner, 2026-12-25; [LQ9](docs/history/QUESTIONS-SETTLED.md)). The new Quizzes and Flashcards on Learn are separate from them. The two old pages stay until the owner calls the new ones final; ask about removing them then, not before (owner, 2026-12-26).
 
 ## The model
 

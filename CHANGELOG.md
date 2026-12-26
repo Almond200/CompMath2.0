@@ -8,7 +8,7 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 - *Moving around:* every set has its own address, so Back, Forward, reload and bookmarks work, and a Learn link at the top returns to the panel. On a keyboard, A to D or 1 to 4 answer, and Enter or Space goes on.
 - *Not counted anywhere:* nothing is saved, and Practice and Arena ignore them.
 - *Checked:* every answer is computed again by the new `tools/check-study-sets.cjs`. All 92 questions and cards were opened at phone, tablet and laptop sizes and with larger text. Of 34 pages compared before and after, only Learn changed.
-- The experimental Flashcards and Quiz in Settings are untouched; whether to remove them is in QUESTIONS.md.
+- The experimental Flashcards and Quiz in Settings are untouched. They stay until the owner calls the new ones final (owner, 2026-12-26).
 
 **The app's icon is round (Claude, 2026-12-26; asked for by the owner).** `favicon.svg` is a dark circle with the gold sigma in its center, in place of a rounded square, which looked boxed in inside the round frame that Google puts around it. Google adds the pale ring itself, so the ring stays. Browser tabs use the same icon. Google shows the new one after it next visits the home page, which can take days or weeks.
 
