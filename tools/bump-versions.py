@@ -56,7 +56,8 @@ for f in files:
         html = pat.sub(lambda m: m.group(1) + str(int(m.group(2)) + 1), html)
         print("bumped", f)
 open("index.html", "w").write(html)
-if catalog_sources.intersection(files):
+# A solution record names the textbook section that solves its problem, so any chapter may change one.
+if catalog_sources.intersection(files) or any(f.startswith("js/data/curriculum/") for f in files):
     subprocess.run(["node", "tools/build-problem-catalog.cjs"], check=True)
 if subprocess.run([sys.executable, "tools/sync-lab-versions.py"]).returncode:
     sys.exit("index.html has its new versions, but tools/sync-lab-versions.py failed: the lab pages may still load old files.")

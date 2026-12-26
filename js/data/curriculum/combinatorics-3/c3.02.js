@@ -522,7 +522,7 @@ __Why not the first violation.__ Counting by the first pair that sits together (
 $$\sum_{i,j}(-1)^{i+j}\binom3i\binom4j2^{(3-i)(4-j)}.$$
 
 For a fixed $i$, the sum over $j$ is $\left(2^{3-i}-1\right)^4$, by the binomial theorem. So the count is
-$$7^4-3\cdot3^4+3\cdot1^4-0=2401-243+3=\boxed{2161}.$$
+$$\begin{aligned}7^4-3\cdot3^4+3\cdot1^4-0&=2401-243+3\\&=\boxed{2161}.\end{aligned}$$
 
 The sum over $j$ has a direct meaning. When $i$ given rows are black, each of the $4$ columns can be completed in $2^{3-i}-1$ ways that leave it not completely black.`
     },

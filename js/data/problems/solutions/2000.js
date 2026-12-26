@@ -973,7 +973,6 @@ Object.assign(window.MATH_PROBLEM_SOLUTIONS ||= {}, {
 "2004-columbus-state-tournament-25": ["","",[],"","A1.10.7#r-04c"],
 "2004-columbus-state-tournament-28": ["","",[],"","A1.10.2#f-04c"],
 "2004-columbus-state-tournament-29": ["","",[],"","A1.10.5#ex-04c"],
-"2004-columbus-state-tournament-32": ["","",[],"","A2.16.1#pp-columbus04"],
 "2004-columbus-state-tournament-37": ["","",[],"","A2.18.3#p-col04"],
 "2004-columbus-state-tournament-38": ["","",[],"","A1.7.3#p-04c"],
 "2004-columbus-state-tournament-39": ["","",[],"","C1.2.3#c-04cs"],
