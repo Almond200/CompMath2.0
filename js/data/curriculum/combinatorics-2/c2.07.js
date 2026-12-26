@@ -253,7 +253,9 @@ The difference between "never behind" and "strictly ahead" is one vote. A sequen
 
 {{item:p-umd26}}
 
-{{item:p-ballot}}`
+{{item:p-ballot}}
+
+{{item:p-behind2}}`
     },
     "C2.7.7": {
       body: String.raw`{{item:c-rooms}}
@@ -673,6 +675,16 @@ so $|a|+|b|+|c|+|d|+|e|=16+1+13+0+1=31$.`
       kind: "practice", slug: "2026-umd-hsmc-part-i-13",
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`Tails is never behind heads over $6$ flips, with any final result. By part (c) of {{ref:thm-ballot}} with $m=3$, $\binom63=20$ of the $64$ sequences qualify: $\frac{20}{64}=\frac5{16}$, (A).`
+    },
+    "p-behind2": {
+      kind: "practice",
+      answer: "1209",
+      problem: String.raw`In an election $A$ receives $8$ votes and $B$ receives $5$, counted one at a time. In how many orders of the votes is $A$ never more than $2$ votes behind?`,
+      solution: String.raw`Draw a vote for $A$ as a step $R$ and a vote for $B$ as a step $U$. The path runs from $(0,0)$ to $(8,5)$, and there are $\binom{13}5=1{,}287$ paths in all.
+
+An order is bad when $A$ is at some moment $3$ votes behind, that is, when the path touches the line $y=x+3$. This is the third row of the table, with $s=2$. Reflecting the part of a bad path up to its first point on the line moves the start to $(-3,3)$. The bad paths correspond to the paths from $(-3,3)$ to $(8,5)$, which has $11$ steps $R$ and $2$ steps $U$: there are $\binom{13}2=78$.
+
+So $1{,}287-78=\boxed{1{,}209}$ orders are good.`
     },
     "p-ballot": {
       kind: "practice",

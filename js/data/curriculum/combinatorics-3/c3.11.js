@@ -95,7 +95,9 @@ A large count is trusted when two different routes agree on it. Three habits hel
 
 {{item:p-three7}}
 
-{{item:p-seven}}`
+{{item:p-seven}}
+
+{{item:p-hmmt24}}`
     },
     "C3.11.4": {
       body: String.raw`### A mixed set
@@ -286,6 +288,23 @@ In all $2+1+2+8=\boxed{13}$.`
       answer: "0",
       problem: String.raw`The number of rotation classes of rings of $7$ sites in three colors is $N=\frac{3^7+6\cdot3}7$. Find the remainder of $N$ on division by $7$ without computing $N$.`,
       solution: String.raw`Work modulo $49$. $3^4=81\equiv32$ and $3^3=27$, so $3^7\equiv32\cdot27=864\equiv31\pmod{49}$. The numerator is $\equiv31+18=49\equiv0\pmod{49}$, so $N\equiv\boxed0\pmod7$. Indeed $N=315=7\cdot45$.`
+    },
+    "p-hmmt24": {
+      kind: "practice", slug: "2024-hmmt-november-theme-9",
+      answer: "4365",
+      solution: String.raw`__The structure.__ Take three consecutive rows, a strip. Moving a $3\times3$ window one step to the right drops one column of the strip and adds another, so these two columns have the same number of rubies. So the columns of the strip that contain a ruby are exactly those with one remainder $c$ modulo $3$, and each contains one ruby. The same holds for three consecutive columns, with rows in place of columns.
+
+Compare two neighboring strips, starting in rows $i$ and $i+1$, with remainders $c$ and $c'$.
+
+- __If $c=c'$ for every two neighboring strips,__ all rubies lie in the $6$ columns with one remainder. In each of these columns any three consecutive cells contain one ruby, so the ruby cells repeat with period $3$: $3$ choices for each column. This gives $3\cdot3^6$ colorings ({{ref:fig:p-hmmt24}}), and each of them works.
+- __If $c\ne c'$ somewhere,__ no ruby of the first strip lies in the two rows that the strips share, because it would belong to both. So row $i$ has a ruby in every column with remainder $c$, and every three consecutive columns contain a ruby in row $i$. By the statement for columns, all rubies lie in rows that have the same remainder as $i$. This is the first case with rows and columns exchanged, so there are again $3\cdot3^6$ colorings of this form.
+
+{{fig:p-hmmt24}}
+
+__The overlap.__ Colorings of both forms have rubies in all cells where one kind of row meets one kind of column: $3\cdot3=9$. The count is
+$$2\cdot3^7-9=4{,}374-9=\boxed{4{,}365}.$$
+
+__A small case.__ For a $3\times3$ grid the same argument gives $2\cdot3\cdot3-9=9$, and there are indeed $9$ colorings with one ruby. Forgetting the overlap would give $18$.`
     },
     "p-seven": {
       kind: "practice",

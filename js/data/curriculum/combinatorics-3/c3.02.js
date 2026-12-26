@@ -95,6 +95,8 @@ Part 4 is a check on part 3: the alternating sum for $m=n-1$ must come out to $0
 
 ### Practice
 
+{{item:p-lastface}}
+
 {{item:p-hmmt03}}
 
 {{item:p-dice}}`
@@ -207,7 +209,9 @@ The pattern is chosen so that the intersection is easy: the number of runs of ad
 
 {{fig:k6}}
 
-{{item:p-lines34}}`
+{{item:p-lines34}}
+
+{{item:p-amc05ants}}`
     }
   },
   close: {
@@ -344,6 +348,16 @@ __Checks.__ $124+420+240+240=1{,}024$, and $420+2\cdot240+3\cdot240=1{,}620=T_1$
       solution: String.raw`__Two disjoint palettes.__ If $a-b$ is odd, $a$ and $b$ have opposite parity, so the condition says that no color is used on both an odd and an even number. The odd numbers use a set $X$ of colors and the even numbers a set $Y$, with $X$ and $Y$ disjoint and nonempty, and each set is used in full by its five numbers.
 
 __Counting.__ By part 1 of {{ref:singletons}}, five numbers onto one color: $1$ way; onto two colors: $2^5-2=30$ ways. The possible $(|X|,|Y|)$ are $(1,1)$, with $6$ choices of colors, and $(1,2)$ or $(2,1)$, with $3$ choices each. The total is $6\cdot1\cdot1+3\cdot1\cdot30+3\cdot30\cdot1=\boxed{186}$.`
+    },
+    "p-lastface": {
+      kind: "practice",
+      answer: "2160",
+      problem: String.raw`A die with four faces, numbered $1$ to $4$, is rolled seven times. In how many of the $4^7$ outcomes does the seventh roll show a number that has not appeared before and complete the set of all four numbers?`,
+      solution: String.raw`The last roll is one of $4$ numbers. The first six rolls must avoid that number and show each of the other three at least once.
+
+So the first six rolls are a distribution of $6$ distinguishable balls into $3$ boxes with no empty box. By part 1 of {{ref:singletons}} there are
+$$3^6-3\cdot2^6+3\cdot1^6=729-192+3=540$$
+of them, and the count is $4\cdot540=\boxed{2{,}160}$.`
     },
     "p-dice": {
       kind: "practice",
@@ -533,6 +547,23 @@ __Marked counts.__ By {{ref:pattern}}:
 So the number of seatings is $720-1{,}200+768-228+32-2=\boxed{90}$.
 
 __Why not the first violation.__ Counting by the first pair that sits together (C3.1.3) leaves a seating in which the later pairs are still restricted, so the remainder is not free; the marked counts have no such problem.`
+    },
+    "p-amc05ants": {
+      kind: "practice", slug: "2005-amc-12b-25",
+      answer: "A", prompt: "Enter the letter of your choice.",
+      solution: String.raw`There are $4^6=4{,}096$ equally likely outcomes. In the ones we want, the ants arrive at six different vertices, so they form a permutation of the vertices. An ant cannot stay and cannot reach the opposite vertex. So we count the permutations in which no ant is sent to its own vertex or to the opposite one.
+
+__The events.__ For each ant and each of its two forbidden vertices, take the event that the ant is sent there: $12$ events. Two events exclude each other if they have the same ant or the same vertex. If $j$ events are compatible, the other ants can be placed in $(6-j)!$ ways.
+
+__The patterns.__ The vertices form three opposite pairs, and the forbidden choices of the two ants of a pair involve only the vertices of that pair. So the pattern of a set of events is the number of events that it has in each of the three pairs. One event in a pair can be chosen in $4$ ways, and two compatible events in $2$ ways (both ants stay, or they change places). The numbers $N_j$ of compatible sets are
+
+- $N_1=3\cdot4=12$ and $N_2=3\cdot2+3\cdot4^2=54$;
+- $N_3=6\cdot2\cdot4+4^3=112$ and $N_4=3\cdot2^2+3\cdot2\cdot4^2=108$;
+- $N_5=3\cdot2^2\cdot4=48$ and $N_6=2^3=8$.
+
+__The sum.__ The number of good permutations is
+$$\begin{aligned}&720-12\cdot120+54\cdot24-112\cdot6\\&\quad+108\cdot2-48\cdot1+8\cdot1=80.\end{aligned}$$
+The probability is $\frac{80}{4096}=\frac5{256}$: choice (A).`
     },
     "p-lines34": {
       kind: "practice",

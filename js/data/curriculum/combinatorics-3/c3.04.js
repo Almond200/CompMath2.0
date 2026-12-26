@@ -96,7 +96,9 @@ __Proof.__ 1. Either $\lambda_1<b$, and $\lambda$ fits in an $a\times(b-1)$ rect
 
 {{item:p-umd}}
 
-{{item:p-lehigh26}}`
+{{item:p-lehigh26}}
+
+{{item:p-six47}}`
     },
     "C3.4.3": {
       body: String.raw`### Two walls
@@ -221,6 +223,8 @@ So $\sum_S q^{\text{sum}(S)}$ over the $k$-element subsets is $q^{k(k+1)/2}G_{k,
 ### Practice
 
 {{item:p-red}}
+
+{{item:p-groups9}}
 
 {{item:p-hmmt06}}`
     }
@@ -369,6 +373,16 @@ __The answer.__ The coefficient of $q^6$ is $\boxed3$: the partitions $3+3$, $3+
       solution: String.raw`__The condition.__ Taking $j=i+1$ gives $f(i+1)<f(i)+1$, that is, $f(i+1)\le f(i)$. Conversely, if $f$ is nonincreasing then $f(j)\le f(i)<f(i)+j-i$ for all $i<j$. So the functions are the nonincreasing ones.
 
 __A path.__ The values $f(1)\ge\cdots\ge f(2013)$, each between $1$ and $2013$, are the parts $f(i)-1\le2012$ of a partition in a $2013\times2012$ rectangle, with zero parts allowed. By the path picture there are $\binom{2013+2012}{2013}=\boxed{\binom{4025}{2013}}$.`
+    },
+    "p-six47": {
+      kind: "practice",
+      answer: "28",
+      problem: String.raw`In how many ways can six different numbers be chosen from $1,2,\dots,12$ so that their sum is $47$?`,
+      solution: String.raw`__Remove the staircase.__ By part 3 of {{ref:box}} with $k=6$ and $b=12$, subtracting $6,5,4,3,2,1$ from the chosen numbers in decreasing order leaves a partition of $47-21=26$ that fits in a $6\times6$ rectangle.
+
+__Take the complement.__ By part 2, $p(6,6,26)=p(6,6,36-26)=p(6,6,10)$. So we count the partitions of $10$ with at most $6$ parts, each at most $6$.
+
+__Count.__ There are $42$ partitions of $10$. If the largest part is $7$, $8$, $9$ or $10$, the rest is any partition of $3$, $2$, $1$ or $0$, which gives $3+2+1+1=7$ partitions to take away. Reflecting the diagram, as many have more than $6$ parts. No partition is taken away twice, because a part of at least $7$ and six more parts add up to at least $13$. The count is $42-7-7=\boxed{28}$.`
     },
     "p-lehigh26": {
       kind: "practice",
@@ -568,6 +582,18 @@ __Divide.__ The $4{,}374-6=4{,}368$ ordered triples with distinct entries come i
       answer: "365",
       problem: String.raw`Six distinct balls go into two identical red boxes and one blue box. Boxes may be empty. In how many ways can this be done?`,
       solution: String.raw`Label the red boxes for a moment: $3^6=729$ assignments. Swapping the labels fixes an assignment only when the two red boxes receive the same set, which for distinct balls means both are empty: $1$ assignment. The other $728$ come in swapped pairs. So there are $\frac{728}2+1=\boxed{365}$ ways.`
+    },
+    "p-groups9": {
+      kind: "practice",
+      answer: "1120",
+      problem: String.raw`Nine people, among them Ana and Ben, are split into three groups, each of $2$, $3$ or $4$ people. The groups have no names. In how many ways can this be done if Ana and Ben are in different groups?`,
+      solution: String.raw`The sizes are $4+3+2$ or $3+3+3$. In the first case the sizes tell the groups apart, and in the second they do not. So the two cases are divided by different numbers.
+
+__All splits.__ For $4+3+2$ there are $\binom94\binom53=1{,}260$ splits. For $3+3+3$ there are $\frac1{3!}\binom93\binom63=280$.
+
+__Ana and Ben together.__ A split puts the same number of pairs of people into one group each time, and by symmetry each of the $\binom92=36$ pairs is equally often together. For $4+3+2$ the groups contain $6+3+1=10$ pairs, so Ana and Ben are together in $1{,}260\cdot\frac{10}{36}=350$ splits. For $3+3+3$ they contain $9$ pairs, which gives $280\cdot\frac9{36}=70$.
+
+The count is $1{,}260+280-350-70=\boxed{1{,}120}$.`
     },
     "p-hmmt06": {
       kind: "practice",

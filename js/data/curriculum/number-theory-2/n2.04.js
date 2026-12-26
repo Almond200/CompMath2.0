@@ -250,7 +250,9 @@ Two different numbers are in play and should not be confused. The count of units
 
 {{item:p-columbus21}}
 
-{{item:p-frac60}}`
+{{item:p-frac60}}
+
+{{item:p-chmmc10}}`
     }
   },
   close: {
@@ -560,6 +562,19 @@ Each totient counts a row of fractions $\frac an$ in lowest terms, so this is th
       kind: "practice", slug: "2021-columbus-state-tournament-24",
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`The fractions are $\frac k{2021}$ with $\gcd(k,2021)=1$, $1\le k\le2020$ ($0$ and $1$ have denominator $1$). Their sum is $\frac1{2021}\cdot\frac{2021\,\varphi(2021)}2=\frac{1932}2=966$. Choice (B).`
+    },
+    "p-chmmc10": {
+      kind: "practice", slug: "2010-chmmc-winter-individual-11",
+      answer: "5, 8, 10, 12", prompt: "List the numbers in increasing order, separated by commas.",
+      solution: String.raw`For $n=1$ there are no such integers, and the sum $0$ is not $2$. For $n\ge2$ the sum is $\frac{n\,\varphi(n)}2$ by {{ref:thm-unitsum}}. It equals $2n$ exactly when $\varphi(n)=4$, so the question about a sum has become an equation for the totient.
+
+A prime $p$ dividing $n$ makes $p-1$ a divisor of $\varphi(n)=4$, so only $2$, $3$ and $5$ can occur.
+
+- If $5\mid n$, then $\varphi(5)=4$ is already used up. ($25\mid n$ would give $20\mid\varphi(n)$.) So $n=5m$ with $5\nmid m$ and $\varphi(m)=1$: $m=1$ or $2$, and $n=5$ or $10$.
+- If $5\nmid n$ and $3\mid n$, then $9\nmid n$, since $\varphi(9)=6$. So $n=3m$ with $\varphi(m)=2$ and $m$ a power of $2$: $m=4$ and $n=12$.
+- If $n$ is a power of $2$, then $\frac n2=4$ and $n=8$.
+
+The numbers are $\boxed{5,\ 8,\ 10,\ 12}$. For $n=12$, for instance, $1+5+7+11=24$.`
     },
     "p-frac60": {
       kind: "practice",

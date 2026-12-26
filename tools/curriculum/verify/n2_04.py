@@ -173,4 +173,8 @@ assert 2025 * 202 ** 5 * 20 ** 25 == 2 ** 55 * 3 ** 4 * 5 ** 27 * 101 ** 5
 V["ch-bmt25"] = 56 * sum(h_odd(a, b, c) for a in range(5) for b in range(28) for c in range(6))
 V = {k: (v if isinstance(v, str) else sp.nsimplify(v)) for k, v in V.items()}
 LETTER = {k: (l, sp.nsimplify(v)) for k, (l, v) in LETTER.items()}
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+V["p-chmmc10"] = ", ".join(str(n) for n in range(1, 3000) if sum(k for k in range(1, n) if math.gcd(k, n) == 1) == 2 * n)
+
 finish("number-theory-2/N2.4", V, LETTER)

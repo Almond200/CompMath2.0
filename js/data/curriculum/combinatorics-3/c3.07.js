@@ -180,7 +180,9 @@ A loop is the usual way that a symmetry fixes nothing: if adjacent beads must di
 
 {{item:p-proper6}}
 
-{{item:p-amc25}}`
+{{item:p-amc25}}
+
+{{item:p-indep9}}`
     }
   },
   close: {
@@ -471,6 +473,23 @@ __Fixed counts.__ The rotations are named as for the cube, whose vertices the fa
 The average is $\frac{114+3\cdot18+8\cdot24}{24}=\frac{360}{24}=\boxed{15}$. {{ref:fig:octa}} shows why the octahedron's faces behave like a cube's vertices.
 
 {{fig:octa}}`
+    },
+    "p-indep9": {
+      kind: "practice",
+      answer: "20",
+      problem: String.raw`Some cells of a $3\times3$ grid are marked, possibly none, so that no two marked cells share a side. Two markings are considered the same if a rotation or reflection of the grid takes one to the other. How many different markings are there?`,
+      solution: String.raw`Use {{ref:burnside}} with the $8$ symmetries of the square, and {{ref:quotient}} for each kind. A cycle of cells is marked as a whole, and two adjacent cycles cannot both be marked ({{ref:fig:p-indep9}}).
+
+{{fig:p-indep9}}
+
+- __The identity.__ Choose the middle row first. A row has $5$ possible markings: none, one of three single cells, or both ends. The number of rows that can stand beside the middle row is $5$ if it is empty, $3$ if one end is marked, $4$ if the center is marked, and $2$ if both ends are. The rows on the two sides are independent: $5^2+3^2+3^2+4^2+2^2=63$.
+- __The two quarter turns.__ The cycles are the corners $k$, the side cells $s$ and the center $c$, and $s$ is adjacent to both others. Either $s$ alone is marked, or any subset of $\{k,c\}$: $1+4=5$.
+- __The half turn.__ There are two cycles of corners, two of side cells, and the center. Each cycle of side cells is adjacent to the center and to both cycles of corners. With no side cell there are $2^3=8$ markings, and with side cells $2^2-1=3$: together $11$.
+- __The two reflections in a middle line.__ The quotient is a $3\times2$ grid. A row of two cells is empty, left or right. A middle row that is empty allows $3$ markings on each side, and the others allow $2$: $3^2+2^2+2^2=17$.
+- __The two reflections in a diagonal.__ The cells $t$, $c$, $r$ on the diagonal and the cycle $k$ of the other two corners are not adjacent to each other. The side cells form two cycles $p$ and $q$. $p$ is adjacent to $t$, $c$, $k$, and $q$ is adjacent to $c$, $r$, $k$. With neither $p$ nor $q$ there are $2^4=16$ markings. With $p$ alone only $r$ is free, which gives $2$, and $q$ alone gives $2$. With both there is $1$: together $21$.
+
+The number of different markings is
+$$\frac{63+2\cdot5+11+2\cdot17+2\cdot21}8=\frac{160}8=\boxed{20}.$$`
     },
     "p-amc25": {
       kind: "practice",

@@ -298,4 +298,7 @@ assert walk1(40, 0, 20) == comb(40, 10)                          # the one-coord
 del V["e-hmmt23"]
 assert (V["e-open"], V["e-noadj"], V["e-squares"], V["e-agree"], V["e-signed"], V["e-even"], V["e-cycle"], V["e-ballot"], V["e-tern"]) == (3, -1, 28160, 2, 10, 452, 2, 42, 12)
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+V["p-duke24"] = sum(comb(12 - m - n, 6 - m) * comb(m + n, m) for m in range(7) for n in range(7))
+
 finish("combinatorics-3/C3.3", V, LETTER)

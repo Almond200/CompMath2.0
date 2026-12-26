@@ -338,4 +338,9 @@ def _add():
     s = [n for n in range(1, 400000) if isqrt(2 * n + 1)**2 == 2 * n + 1 and isqrt(3 * n + 1)**2 == 3 * n + 1]; return s[2]
 V["p-own-two"] = _add()
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+V["p-threechains"] = sum(1 for y in range(1, 4000) if isqrt(9 + 10 * y * y) ** 2 == 9 + 10 * y * y and isqrt(9 + 10 * y * y) < 10 ** 4)
+# isqrt(2 y^2) = x is the integer below y*sqrt(2); y*sqrt(2) < x + 1/100 is 2(100y)^2 < (100x + 1)^2
+V["p-justover"] = next(y for y in range(1, 1000) if 2 * (100 * y) ** 2 < (100 * isqrt(2 * y * y) + 1) ** 2)
+
 finish("number-theory-3/N3.7", V, LETTER)

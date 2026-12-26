@@ -2,6 +2,10 @@
 
 What `PLAN.md` said about work that is finished, moved here unchanged (2026-12-24 and 2026-12-25) so that a new chat reads only what is open. Nothing here is a task. Look here for how a finished step was done, such as the procedure for adding a contest ("The order of work", step 0). What changed and when is in [the changelog](../../CHANGELOG.md).
 
+## More practice in the thin textbook sections (2026-12-26)
+
+Asked for by the owner and done (pull requests [#838](https://github.com/Almond200/CompMath2.0/pull/838), [#839](https://github.com/Almond200/CompMath2.0/pull/839), [#840](https://github.com/Almond200/CompMath2.0/pull/840)). 70 sections of Volumes II and III had only two Practice Problems (71 before C3.5.6 got one in #836). 69 of them have a third now, 31 from the archive and 38 of our own. A2.1.7 (Russell's paradox, optional) stays at two, because its two proofs cover what it teaches. `curriculum/packets/<chapter>.md`, "Added 2026-12-26", says what each new problem adds to its section.
+
 ## The technical, learning and cleanup audit (2026-12-26)
 
 All three parts are done (pull requests [#810](https://github.com/Almond200/CompMath2.0/pull/810) to the one after [#823](https://github.com/Almond200/CompMath2.0/pull/823)); the last piece was the shared text sizes, weights, corners and screen widths (CONVENTIONS §16). What `PLAN.md` said while it ran:
