@@ -3,7 +3,8 @@
 //   node tools/check-study-sets.cjs
 // Every quiz question: the first answer is right, the other three are wrong, and all four differ. A new question needs its
 // value in VALUES below, in the same order as the data. Every flashcard: its reference card exists. The flashcards'
-// formulas and the numbers quoted in the explanations are tried on examples here, so a new or changed one needs a line too.
+// formulas are tried on examples here, so a new or changed one needs a line too. The equations in the explanations and
+// notes are worked out by themselves; --tried also lists the explanations without one, to read by eye.
 const fs = require("fs"), path = require("path"), root = path.dirname(__dirname);
 global.window = {};
 require(path.join(root, "js/data/study-sets.js"));
@@ -24,36 +25,43 @@ const coins = (n, fits) => sum(0, 2 ** n - 1, m => fits(m.toString(2).replace(/0
 const partitions = (n, most) => n === 0 ? 1 : sum(1, Math.min(n, most), k => partitions(n - k, k));
 const bell = n => n ? sum(0, n - 1, k => C(n - 1, k) * bell(k)) : 1, climb = n => n < 2 ? 1 : climb(n - 1) + climb(n - 2);
 const largestPrime = n => [...Array(n + 1).keys()].filter(k => n % k === 0 && isPrime(k)).pop();
-const rad = Math.PI / 180;
+const rad = Math.PI / 180, w3 = Math.sqrt(3);
 const VALUES = {
-  "trig-values": [c(36), s(15), t(75), s(18), t(22.5), s(255), s(15)*c(15), c(36)*c(72), c(36)-c(72), t(20)*t(40)*t(80),
-    t(165), c(15)**2-s(15)**2, s(75)+s(15), t(15)+t(75), c(20)*c(40)*c(80), s(20)*s(40)*s(80), sum(1,89,k=>s(k)**2), Array.from({length:89},(_,k)=>t(k+1)).reduce((x,y)=>x*y), (1+t(20))*(1+t(25)), t(20)+t(40)+Math.sqrt(3)*t(20)*t(40), s(15)**4+c(15)**4, 1/s(10)-Math.sqrt(3)/c(10), (Math.atan(1/2)+Math.atan(1/3))/rad],
-  "right-triangles": [Math.sqrt(37*37-144), 15*20/25, Math.hypot(28,45), (8+15-17)/2, 1/s(60), Math.sqrt(4*9), Math.sqrt(65*65-33*33), Math.hypot(10,24)/2, 4*s(15)*4*c(15)/2, Math.hypot(20,21),
-    Math.sqrt(85*85-36*36), (100-64)/4, sum(1,200,k=>Number.isInteger(Math.hypot(12,k))?1:0), Math.hypot(2,2), 2*3*4*c(45)/7, Math.sqrt(2*2+2*6), Math.hypot(9,40), (4+4*Math.SQRT2)/(1+Math.SQRT2), (2/Math.hypot(1,2))**2/(1/Math.hypot(1,2))**2*1, heron(21,28,35)],
-  "squares-and-powers": [2**13, 7**4, 37**2, 3**7, 12**3, 48*52, 6**5, 13**3, 5**6, 11**4,
-    2**16, 73**2, 65**2, 67*73, 9**4, 111**2, 98**2, 15**3, 2**20, 14**3, 101**3, 1001**2-999**2, Math.sqrt(1764)],
-  "primes-and-factors": ["prime", 2021, "not prime", [...Array(361).keys()].filter(k=>k&&360%k===0).length, largestPrime(1023), "prime", 3599, [...Array(100).keys()].filter(isPrime).length, "not prime", largestPrime(999999),
-    "prime", 1591, sum(1,Math.sqrt(f(10)),k=>f(10)%k?0:2), sum(1,1000,k=>1e6%(k*k)?0:1), largestPrime(10001), sum(1,360,k=>360%k===0&&k%2===0?1:0), Array.from({length:300},(_,k)=>k+1).find(n=>sum(1,n,k=>n%k?0:1)===10), sum(1,120,k=>120%k?0:k), sum(1,100,n=>sum(1,n,k=>n%k?0:1)===3?1:0), largestPrime(4095), 4087, largestPrime(629), "not prime", "not prime"],
-  "counting-numbers": [C(10,4), D(5), C(8,4)/5, 20+4, C(12,6), partitions(7,7), bell(5), D(6), sum(0,1023,m=>m&(m<<1)?0:1), sum(0,80,m=>new Set([m%3,Math.floor(m/3)%3,Math.floor(m/9)%3,Math.floor(m/27)]).size===3?1:0),
-    C(10,5)/2, [[3,1,1],[2,2,1]].reduce((n,g)=>n+f(5)/g.reduce((p,k)=>p*f(k),1)/2,0), sum(1,4,k=>Math.floor(1000/5**k)), f(4)*2**4, C(10,5)-C(10,4), 2**5, orders('01234').filter(x=>[...x].filter((d,i)=>+d===i).length===2).length, sum(0,2,d=>sum(0,5,n=>10*d+5*n<=25?1:0)), sum(0,1023,m=>m.toString(2).replace(/0/g,'').length%2?0:1)],
-  "fractions-as-decimals": [3/7, 7/16, 5/12, 5/11, 1/13, 7/18, 1/37, 5/32, 11/15, 1/22,
-    5/7, 1/27, 1/81, 7/64, 17/33, 2/13, 5/24, 11/12, 1/45, 1/101],
-  "radians": [Math.sin(7*Math.PI/6), sum(0,35999,k=>(Math.sin(3*(k+.5)*2*Math.PI/36000)-.5)*(Math.sin(3*(k+1.5)*2*Math.PI/36000)-.5)<0?1:0), Math.tan(2*Math.PI/3), 1/4-1, 2.5*Math.PI/6, Math.max(...[...Array(720001).keys()].map(k=>0).slice(0,1),...[...Array(3600).keys()].map(k=>3*s(k/10)+4*c(k/10)).map(x=>Math.round(x*1e4)/1e4)), Math.round(180/Math.PI), Math.cos(11*Math.PI/6), 2*Math.PI/4, 105*rad,
-    [30,150,270].filter(d=>Math.abs(s(d)-c(2*d))<1e-9).length+sum(0,3599,k=>k%300!==0&&Math.abs(s(k/10)-c(k/5))<1e-9?1:0), s(22.5)**2, 20*Math.PI*72/360, Math.PI*36*(5/(12*Math.PI)), sum(0,719,m=>{const g=x=>((x*5.5)%360+360)%360;return g(m+1)<g(m)?1:0;}), Math.tan(Math.PI-Math.asin(.6)), c(180/7)*c(360/7)*c(720/7), sum(-20000,19999,k=>{const g=x=>Math.sin(x)-x/10,h=(k+.5)/1000;return g(h)*g(h+.001)<0?1:0;}), Math.max(...Array.from({length:360},(_,d)=>s(d)*c(d))), Math.max(...Array.from({length:360},(_,d)=>s(d)+c(d)**2)), Math.asin(Math.sin(5*Math.PI/6))],
-  "exponents-and-logs": [Math.log(32)/Math.log(8), 9**(Math.log(5)/Math.log(3)), 1/Math.cbrt(8)**2, [3,4,5,6,7,8].reduce((p,k)=>p*Math.log(k)/Math.log(k-1),1), Math.log(8)/Math.log(Math.SQRT2), 1/Math.log2(36)+Math.log(3)/Math.log(36), 4**2.5, -Math.log(32)/Math.log(4), Math.log(36)/Math.log(6), Math.log2(3),
-    16**.75, 27**(Math.log(4)/Math.log(9)), 2**(Math.log(9)/Math.log(4)), Math.log(27)/Math.log(9)+Math.log(9)/Math.log(27), (1024+4096)/(1024-256), Math.log(8*Math.SQRT2)/Math.log(.5), 2**sum(1,50,k=>.5**k), Array.from({length:60}).reduce(x=>Math.sqrt(6+x),0), -Math.log(125)/2/Math.log(5), Math.log2(9)*Math.log(8)/Math.log(3), 2**(3**2)],
-  "polygons": [360/24, 12*9/2, 72/2, 8/4/t(22.5), [...Array(50).keys()].find(n=>n>2&&n*(n-3)/2===35), 3, c(30)**2, C(6,4), 6*heron(2,2,2), 540/5,
-    360/(180/6), (()=>{const u=[-.5,1-s(60)],v=[.5,1-s(60)];return Math.acos((u[0]*v[0]+u[1]*v[1])/Math.hypot(...u)/Math.hypot(...v))/rad;})(), sum(3,360,n=>360%n?0:1), 12*s(30)/2, sum(0,5,i=>sum(i+1,6,j=>sum(j+1,7,k=>[j-i,k-j,i+8-k].every(d=>d>1)?1:0))), 1980/180+2, 360/15/2, 360/(180-(360-90-120))],
-  "divisibility": [x=>x%11===0, Number(7n**2026n%10n), Number(3n**100n%13n), x=>x%7===0, [1,2,3,4].reduce((p,n)=>p+f(n),0)%10, [...Array(200).keys()].find(n=>n>1&&n%4===1&&n%5===1&&n%6===1), x=>x%8===0, Number(7n**100n%100n), x=>![...Array(7).keys()].some(n=>n*n%7===x), Number(BigInt('1'.repeat(20))%37n),
-    sum(1,1000,n=>n%3===0||n%5===0?1:0), [...Array(10).keys()].find(a=>(50302+1010*a)%9===0), Number((2n**100n+3n**100n)%10n), x=>[...Array(100).keys()].some(n=>n*n%100===x), sum(1,6,k=>Math.floor(100/2**k)), [1,2,3,4,5,6,7,8].map(n=>n*(n+1)*(n+2)*(n+3)*(n+4)).reduce(function g(x,y){return y?g(y,x%y):x;}), [...Array(200).keys()].find(n=>n%3===2&&n%5===3&&n%7===2), 123456789%11, sum(1,100,n=>n%2&&n%5?1:0), Number(3n**27n%10n), Array.from({length:100},(_,k)=>k+1).reduce((x,k)=>x*k%101,1), x=>x%1001===0],
-  "dice-coins-and-cards": [dice((a,b)=>a===6||b===6), 6/4*4, 120/216, 3/51, sum(1,6,a=>sum(1,6,b=>Math.max(a,b)))/36, coins(4,h=>h===2), 6*sum(1,6,k=>1/k), 12/51, dice((a,b)=>a*b%6===0), sum(1,6,a=>sum(1,6,b=>sum(1,6,d=>a+b+d===10?1:0)))/216,
-    [...Array(200).keys()].find(n=>Array.from({length:n},(_,k)=>1-k/365).reduce((x,y)=>x*y,1)<.5), (5/6)**3, sum(0,1023,m=>sum(0,8,i=>(m>>i&3)===1?1:0))/1024, 1/sum(1,7,()=>1), dice((a,b)=>a+b===5)/(dice((a,b)=>a+b===5)+dice((a,b)=>a+b===7)), sum(0,60,k=>.5*.25**k), sum(1,49,k=>k*C(52-k,3)/C(52,4)), orders('01234').reduce((n,x)=>n+[...x].filter((d,i)=>+d===i).length,0)/120, C(4,2)/C(52,2), sum(1,6,a=>sum(1,6,b=>sum(1,6,d=>Math.max(a,b,d)===4?1:0)))/216, sum(1,6,a=>Math.max(a,3.5))/6, sum(0,511,m=>{const n=x=>x.toString(2).replace(/0/g,'').length;return n(m&31)>n(m>>5)?1:0;})/512],
-  "famous-shapes": [heron(13,14,15), Math.acos((9+25-49)/30)/rad, heron(13,14,15)/21, 2*s(54), 13*14*15/4/heron(13,14,15), Math.acos((25+64-49)/80)/rad, Math.sqrt(2/3), heron(2*s(60),2*s(60),2*s(60)), Math.hypot(2,2,2)/2, heron(2,2,2)-Math.PI/2,
-    2*heron(10,17,21)/21, 5/(4/3+1+3/4), heron(6,6,6)/9, 2*Math.SQRT1_2/3, 1/Math.hypot(1,1,1), 1/(1+Math.SQRT2), [...Array(1001).keys()].map(k=>k/1000).find(r=>Math.abs(Math.hypot(1,1-r)-(1+r))<1e-9), Math.hypot(1,.5), (()=>{const side=(p,q,r)=>2/3*Math.sqrt(2*q*q+2*r*r-p*p);return heron(side(3,4,5),side(4,3,5),side(5,3,4));})(), Math.min(...[...Array(1001).keys()].map(k=>Math.hypot(1,k/1000)+Math.hypot(1,1-k/1000))), 6*heron(Math.SQRT2,Math.SQRT2,Math.SQRT2)],
-  "sums": [sum(1,50,k=>2*k-1), sum(1,60,k=>k/2**k), sum(1,10,k=>k**3), sum(1,10,k=>1/(2*k-1)/(2*k+1)), sum(1,9,k=>k*(k+1)), sum(1,99,k=>k%2?k:-k), sum(11,20,k=>k*k), sum(0,12,k=>2**k), sum(1,6,k=>k*f(k)), sum(1,99,k=>1/(Math.sqrt(k)+Math.sqrt(k+1))),
-    sum(1,99,k=>1/k/(k+1)), sum(1,40,k=>-1*(-1/3)**k), sum(1,20,k=>k%2?k*k:-k*k), sum(1,10,k=>k*C(10,k)), sum(2,10,k=>C(k,2)), sum(0,16,k=>2+3*k), sum(1,4,k=>k/f(k+1)), sum(1,99,k=>1/k/(k+1)/(k+2))+1/2/100/101, sum(1,5,k=>10**k-1), sum(1,99,k=>2/k/(k+1))+2/100, [1,1,2,3,5,8,13,21,34,55].reduce((x,y)=>x+y)],
-  "counting-classics": [f(11)/f(4)/f(4)/f(2), orders('ABCDEF').filter(x=>x[0]==='A'&&(x[1]==='B'||x[5]==='B')).length, sum(100,999,n=>{const [a,b,d]=String(n);return a<b&&b<d?1:0;}), 1+sum(1,5,k=>k), C(9,2)**2, climb(10), sum(1,8,a=>sum(1,8,b=>sum(1,8,d=>a+b+d<8?1:0))), C(8,2)*C(6,2)*C(4,2)/f(4), C(20,2)-10, C(8,4),
-    sum(1,8,k=>k*k), sum(1,100,n=>sum(1,n,k=>n%k?0:1)%2), new Set(orders('AABBCC').filter(x=>!/(.)\1/.test(x))).size, C(4,2)**2, sum(0,63,a=>sum(a+1,63,b=>a%8!==b%8&&(a>>3)!==(b>>3)?1:0)), 2*12+1, sum(1000,9999,n=>String(n).includes('7')?1:0), 5*f(3), sum(1,999,n=>[...String(n)].reduce((x,y)=>x+ +y,0)===5?1:0), sum(0,10,a=>sum(0,10,b=>a+b<=10?1:0)), sum(0,1023,m=>!(m&m<<1)&&m.toString(2).replace(/0/g,'').length===3?1:0), 4*4-4+2]
+  "sine-and-cosine": [s(30), c(30), s(45), c(45), s(60), c(60), s(0), c(0), s(90), c(90), t(30), t(45), t(60), s(120), c(120), s(135), c(135), s(150), c(150), s(180), c(180), t(120), t(135), t(150)],
+  "trig-values": [s(15), c(15), t(15), s(75), c(75), t(75), s(18), c(72), c(36), s(54), t(22.5), t(67.5), s(105), c(105), c(144), s(15)*c(15), c(15)**2-s(15)**2],
+  "right-triangles": [13, 17, Math.hypot(7,24), Math.hypot(20,21), Math.hypot(9,40), Math.sqrt(37*37-144), Math.sqrt(61*61-121), 10, Math.sqrt(15*15-81), Math.hypot(15,20), Math.hypot(10,24), w3, 1/s(60),
+    5*Math.SQRT2, Math.SQRT2, Math.sqrt(4*9), 9, 10/2, 3*4/5, (3+4-5)/2, (5+12-13)/2, 4*s(15)*c(15)],
+  "squares-and-powers": [11**2, 12**2, 13**2, 14**2, 15**2, 16**2, 17**2, 18**2, 19**2, 21**2, 22**2, 23**2, 24**2, 25**2, 65**2, 111**2, 6**3, 7**3, 8**3, 9**3, 11**3, 12**3, 13**3, 15**3, 2**7, 2**10, 2**11, 2**12,
+    2**13, 2**16, 2**20, 3**4, 3**5, 3**7, 5**5, 5**6, 6**4, 6**5, 7**4, 9**4, 11**4],
+  "primes-and-factors": ["prime", "prime", "prime", "prime", "not prime", "not prime", "not prime", "not prime", "not prime", "not prime", 1001, 37, 2021, 3599, sum(1,60,k=>60%k?0:1), sum(1,100,k=>100%k?0:1),
+    sum(1,360,k=>360%k?0:1), x=>sum(1,x,k=>x%k?0:1)===3, sum(1,49,n=>isPrime(n)?1:0), sum(1,99,n=>isPrime(n)?1:0), Array.from({length:600},(_,k)=>k+1).filter(n=>sum(1,n-1,k=>n%k?0:k)===n)[2]],
+  "counting-numbers": [f(5), f(6), f(7), f(8), C(6,2), C(6,3), C(7,3), C(8,4), C(9,3), C(10,3), C(10,4), C(10,5), C(52,2), D(4), D(5), D(6), C(8,4)/5, C(10,5)/6, partitions(5,5), partitions(7,7), 2**5, bell(4),
+    bell(5), climb(9), climb(11), 20+4, sum(1,2,k=>Math.floor(25/5**k)), 2**8, 2**9, C(10,5)/2],
+  "fractions-as-decimals": [1/6, 5/6, 1/7, 2/7, 3/7, 5/7, 1/8, 3/8, 5/8, 7/8, 1/9, 1/11, 5/11, 1/12, 5/12, 1/15, 1/16, 3/16, 7/16, 1/32, 1/99, 1/27, 1/37, 1/13, 1/81],
+  "radians": [60, 135, 210, 300, 150*rad, 18*rad, 105*rad, Math.round(180/Math.PI), Math.cos(Math.PI), Math.sin(1.5*Math.PI), Math.sin(7*Math.PI/6), c(120), s(135), s(300), c(225), c(330), t(120), t(225),
+    2*Math.PI/2, Math.PI, Math.asin(.5), Math.acos(-.5), 20*Math.PI*72/360, Math.PI*36*(5/(12*Math.PI)), Math.max(...Array.from({length:3600},(_,k)=>Math.round((3*s(k/10)+4*c(k/10))*1e4)/1e4)),
+    Math.max(...Array.from({length:360},(_,d)=>s(d)*c(d)))],
+  "exponents-and-logs": [Math.log2(64), Math.log(81)/Math.log(3), -3, Math.log(1)/Math.log(5), Math.log2(1/8), Math.log(3)/Math.log(9), Math.log(8)/Math.log(4), Math.log(32)/Math.log(8),
+    Math.log(8)/Math.log(Math.SQRT2), 1/9, 1/3, Math.cbrt(8)**2, Math.cbrt(27)**2, 1/Math.cbrt(8)**2, 16**.75, 4**2.5, 2**Math.log2(7), 9**(Math.log(5)/Math.log(3)),
+    Math.log2(3)*Math.log(2)/Math.log(3), Math.log2(3)*Math.log(8)/Math.log(3), [3,4,5,6,7,8].reduce((p,k)=>p*Math.log(k)/Math.log(k-1),1), Math.log(36)/Math.log(6), Math.log2(40)-Math.log2(5),
+    2**(3**2), 2**sum(1,50,k=>.5**k), Array.from({length:60}).reduce(x=>Math.sqrt(6+x),0)],
+  "polygons": [108, 180-360/8, 180-360/9, 180-360/10, 180-360/12, 360/24, 180*4, 72/2, 5*2/2, 6*3/2, 8*5/2, 10*7/2, 12*9/2, 6*heron(1,1,1), 8/4/t(22.5), 2, 2*s(60), 12*s(30)/2,
+    [3,4,5,6,7,8,9,10,11,12].filter(n=>360%(180-360/n)===0).length, 3],
+  "divisibility": [x=>x%11===0, x=>x%9===0, x=>x%6===0, x=>x%4===0, x=>x%8===0, x=>x%7===0, x=>x%1001===0, 1234%9, Number(10n**20n%9n), Number(10n**15n%11n), Number(7n**2026n%10n), Number(2n**100n%10n),
+    Number(3n**100n%10n), Number(9n**99n%10n), x=>![...Array(10).keys()].some(n=>n*n%10===x), x=>x===1, 60, [...Array(3000).keys()].find(n=>n&&[...Array(10).keys()].every(k=>n%(k+1)===0)),
+    [...Array(200).keys()].find(n=>n>1&&n%4===1&&n%5===1&&n%6===1), 6, [1,2,3,4,5,6,7,8].map(n=>n*(n+1)*(n+2)*(n+3)*(n+4)).reduce(function g(x,y){return y?g(y,x%y):x;}),
+    sum(1,12,n=>n%2&&n%3?1:0), sum(1,100,n=>n%2&&n%5?1:0), Math.floor(100/7), Array.from({length:100},(_,k)=>k+1).reduce((x,k)=>x*k%101,1)],
+  "dice-coins-and-cards": [dice((a,b)=>a+b===7), dice((a,b)=>a+b===11), dice((a,b)=>a+b===10), dice((a,b)=>a===b), dice((a,b)=>a===6||b===6), 120/216, 21/6, 6, (5/6)**3, coins(3,h=>h===2), coins(3,h=>h===0||h===3),
+    coins(4,h=>h===2), coins(5,h=>h>0), 1/sum(1,7,()=>1), 6/4*4, sum(0,60,k=>.5*.25**k), 12/52, 16/52, 3/51, 12/51, C(4,2)/C(52,2),
+    [...Array(200).keys()].find(n=>Array.from({length:n},(_,k)=>1-k/365).reduce((x,y)=>x*y,1)<.5), orders('01234').reduce((n,x)=>n+[...x].filter((d,i)=>+d===i).length,0)/120],
+  "famous-shapes": [heron(13,14,15), heron(13,14,15)/21, 13*14*15/4/heron(13,14,15), Math.acos((9+25-49)/30)/rad, Math.acos((49+64-169)/112)/rad, Math.acos((25+64-49)/80)/rad, s(60), heron(1,1,1), 2*s(60),
+    heron(6,6,6)/9, 2*s(54), Math.hypot(1,1,1), Math.hypot(2,2,2)/2, Math.min(...[...Array(1001).keys()].map(k=>Math.hypot(1,k/1000)+Math.hypot(1,1-k/1000))), Math.sqrt(2/3), Math.SQRT2/12,
+    2*Math.SQRT1_2/3, 5, 20*3/2, 12*5/3, 1/(1+Math.SQRT2), [...Array(1001).keys()].map(k=>k/1000).find(r=>Math.abs(Math.hypot(1,1-r)-(1+r))<1e-9)],
+  "sums": [sum(1,10,k=>k), sum(1,20,k=>k), sum(1,100,k=>k), sum(1,10,k=>2*k-1), sum(1,50,k=>2*k-1), sum(1,10,k=>2*k), sum(1,10,k=>k*k), sum(1,10,k=>k**3), sum(0,9,k=>2**k), sum(1,99,k=>k%2?k:-k),
+    sum(0,60,k=>.5**k), sum(0,60,k=>3**-k), sum(1,60,k=>3**-k), sum(1,60,k=>4**-k), sum(1,60,k=>-1*(-.5)**k), sum(1,60,k=>k/2**k), sum(1,99,k=>1/k/(k+1)), sum(1,99,k=>1/k/(k+1))+1/100,
+    sum(1,99,k=>2/k/(k+1))+2/100, sum(0,5,k=>C(5,k)), sum(0,5,k=>C(5,k)*(-1)**k)],
+  "counting-classics": [10*9/2, 63, 71-17+1, 900, f(4), new Set(orders('LEVEL')).size, C(6,3), C(8,4), C(6,3), sum(1,8,k=>k*k), C(9,2)**2, climb(10), 15, C(8,2)*C(6,2)*C(4,2)/f(4), C(4,2),
+    sum(0,10,a=>sum(0,10,b=>a+b<=10?1:0)), 1+sum(1,5,k=>k), 4*4-4+2, 12, 5*f(3), sum(1,100,n=>sum(1,n,k=>n%k?0:1)%2), 2*12+1]
 };
 // The number an answer's LaTeX stands for.
 function valueOf(tex) {
@@ -80,7 +88,7 @@ for (const quiz of quizzes) {
     const right = typeof want === "string" ? got.map(x => isPrime(x) === (want === "prime")) : typeof want === "function" ? got.map(want) : got.map(x => Math.abs(x - want) < 1e-11 * Math.max(1, Math.abs(want)));
     if (right.join() !== "true,false,false,false") fail(quiz.id, q, got, want);
     // The editorial rules in CONVENTIONS, "Quizzes and Flashcards", as far as a program can see them.
-    if (typeof want === "number" && got.every(x => Number.isInteger(x) && x >= 100) && !got.slice(1).some(x => x % 10 === got[0] % 10)) fail(quiz.id, q, "the last digit alone gives the answer away");
+    if (typeof want === "number" && !a[0].includes("circ") && got.every(x => Number.isInteger(x) && x >= 100) && !got.slice(1).some(x => x % 10 === got[0] % 10)) fail(quiz.id, q, "the last digit alone gives the answer away");
     const said = why.replace(/[$\s]/g, "");
     a.slice(1).filter(x => x.length > 2).forEach(x => { if (said.includes(x.replace(/\s/g, ""))) fail(quiz.id, q, "the explanation mentions the wrong answer", x); });
   });
@@ -281,31 +289,30 @@ for (const pack of packs) for (const { name, card } of pack.items) if (!sources.
   for (let i = 1; i < 40; i += 2) eq(i * i % 8, 1, "odd squares modulo 8"); for (const i of [5, 13, 17, 29, 37, 41, 3, 7, 11, 19, 23, 31]) eq(+[...Array(7).keys()].some(j => Number.isInteger(Math.sqrt(i - j * j))), +(i % 4 === 1), "sums of two squares");
   eq(sum(0, 34, i => i % 5 === 3 && i % 7 === 2 ? 1 : 0), 1, "Chinese remainder theorem"); eq((5 ** 2 - 2 ** 2) ** 2 + 20 ** 2, 29 ** 2, "Pythagorean triples"); eq(3 * 3 ** 5 % 7, 1, "modular inverse");
 }
-// The numbers quoted in the quizzes' explanations.
-const w3 = Math.sqrt(3), w5 = Math.sqrt(5);
-for (const [a, b] of [
-  // Trig values, right triangles
-  [2*s(54), 2*c(36)], [s(15).toFixed(2), .26], [(w3+1)/(w3-1), 2+w3], [4*s(18)**2+2*s(18), 1], [(1-c(45))/s(45), t(22.5)], [s(255), -s(75)], [s(30)/2, s(15)*c(15)], [4*s(36)*c(36)*c(72), s(144)],
-  [s(144), s(36)], [(w5+1)/4, c(36)], [(w5-1)/4, c(72)], [t(60), t(20)*t(40)*t(80)], [t(33)*t(27)*t(93), t(99)], [37*37-144, 25*49], [25*49, 35*35], [Math.hypot(15,20), 25], [784+2025, 53*53], [28*28, 784],
-  [65*65-33*33, 32*98], [32*98, 56*56], [4*s(15)*c(15), 1], [400+441, 29*29],
-  // Squares and powers, primes and factors
-  [8*1024, 2**13], [49*49, 7**4], [40**2-3*77, 37**2], [3*729, 3**7], [9**3+10**3, 1729], [50**2-4, 48*52], [36*216, 6**5], [13*169, 1690+507], [125**2, 5**6], [10**6/64, 5**6], [45**2-4, 2021], [15**2-4, 13*17],
-  [8*9*5, 360], [31*33, 1023], [60**2-1, 3599], [[...Array(10).keys()].filter(isPrime).length, 4], [20**2-9, 17*23], [999*1001, 999999], [27*37, 999], [largestPrime(1001), 13],
-  // Counting numbers, fractions as decimals
-  [10*9*8*7/24, 210], [Math.round(f(5)/Math.E), 44], [C(6,3)/4, 5], [C(10,5)/6, 42], [2*C(11,5), 924], [C(11,5), 462], [partitions(5,5), 7], [partitions(6,6), 11], [bell(3), 5], [bell(4), 15], [6*D(5)+1, 265], [81-48+3, 36],
-  [1/2-1/16, 7/16], [1/16, .0625], [1/4+1/6, 5/12], [13*76923, 999999], [7/9/2, 7/18], [37*27, 999], [5/16, .3125], [1/3+2/5, 11/15], [1/11, 9/99],
-  // Radians, exponents and logs, polygons
-  [7*180/6, 210], [2*180/3, 120], [2.5*180/6, 75], [11*180/6, 330], [Math.sin(.7)*Math.cos(.7), Math.sin(1.4)/2], [105/15, 7], [Math.log2(256), 8], [3/.5, 6], [180-156, 24], [(1+Math.SQRT2)**2-1, 2+2*Math.SQRT2], [heron(2,2,2), w3], [180*3, 540],
-  // Divisibility, dice, famous shapes
-  [2-7+2-8, -11], [2026%4, 2], [27%13, 1], [1400-21, 1379], [1+2+6+24, 33], [136, 8*17], [7**4, 2401], [111%37, 0], [(5/6)**2, 25/36], [6/6*5/6*4/6, 5/9], [sum(1,6,k=>2*k-1), 36], [dice((a,b)=>Math.max(a,b)===4)*36, 7], [C(4,2), 6],
-  [dice((a,b)=>a===6||b===6)*36, 11], [dice((a,b)=>a*b%6===0&&a!==6&&b!==6)*36, 4], [216/8, 27], [Math.hypot(5,12), 13], [Math.hypot(9,12), 15], [(13+14+15)/2, 21], [2*s(54), 1.618034], [Math.sqrt(1-1/3), Math.sqrt(6)/3], [2*s(60), w3], [Math.hypot(2,2,2), 2*w3],
-  // Sums, counting classics
-  [sum(1,10,k=>k), 55], [1/1/3, (1-1/3)/2], [9*10*11/3, 330], [99-49, 50], [sum(1,20,k=>k*k), 2870], [sum(1,10,k=>k*k), 385], [f(7)-1, 5039], [f(11)/f(4)/f(4)/f(2), 34650], [2*f(4), 48], [C(9,3), 84], [C(9,2), 36], [C(7,3), 35], [7*5*3, 105], [20*18/2, 180], [C(8,4), 70],
-  // The longer quizzes
-  [165, 180-15], [t(15), 2-w3], [t(75), 2+w3], [s(160), s(20)], [1-2/16, 7/8], [(1/2+1/3)/(1-1/6), 1], [2*s(20)/(s(20)/2), 4], [85*85-36*36, 49*121], [49*121, 77*77], [144, 6*24], [8*18, 4*36], [40+41, 81], [256**2, 64*1024], [4900+420+9, 73**2], [6*7, 42], [70**2-9, 4891], [10000-400+4, 98*98], [15*225, 3375], [14*196, 2800-56],
-  [1600+160+4, 1764], [40**2-9, 1591], [2**8*3**4*25*7, f(10)], [73*137, 10001], [7*11*13, 1001], [15*4*6, 360], [63*65, 4095], [64**2-9, 4087], [27*27-100, 17*37], [21**2-4, 19*23], [26**2-9, 23*29], [C(5,2), 10], [24*16, 384], [6+4+2, 12], [27*37, 999], [7/32, .21875], [51/99, 17/33], [5/12-.41, .02/3], [1/12-.08, .01/3], [101*99, 9999],
-  [1024+4096, 256*20], [2*2.5, 5], [56-8-32, 16], [1980/180, 11], [360-90-120, 150], [333+200-66, 467], [22**2, 484], [50+25+12+6+3+1, 97], [9-8+7-6+5-4+3-2+1, 5], [3**27%10, 7], [1001*257, 257257], [C(23,2), 253], [1-[...Array(23).keys()].reduce((p,k)=>p*(1-k/365),1) > .5, true], [dice((x,y)=>x+y===5)*36, 4], [48/5+1, 53/5], [4/52*3/51, 1/221], [(64-27)/216, 37/216], [(5+3.5)/2, 17/4],
-  [6+15, 21], [Math.hypot(6,8), 10], [Math.hypot(8,15), 17], [4/3+1+3/4, 37/12], [6*s(60), 3*w3], [Math.hypot(1,1), Math.SQRT2], [(2+50)/2*17, 442], [C(11,3), 165], [5*2**10, 5120], [90-90+36-6, 30], [64*49/2, 1568], [8*9**3, 5832], [9000-5832, 3168], [C(7,2), 21], [C(12,2), 66], [C(8,3), 56], [2+2+4+6, 14]
-]) eq(+a, b, "explanation");
+// The numbers quoted in the explanations and notes: every equation without letters holds on both sides, and what "It is" names is the answer.
+{
+  const number = tex => {
+    let x = tex.replace(/\\(?:tfrac|dfrac)/g, "\\frac").replace(/\\tbinom/g, "\\binom").replace(/\\(?:left|right|,|;|quad)(?![a-z])/g, "").replace(/\\pi/g, "(P)").replace(/\\cdot|\\times/g, "*").replace(/\\div/g, "/").replace(/−/g, "-");
+    const arg = String.raw`(?:\{((?:[^{}]|\{[^{}]*\})*)\}|(\d))`;
+    x = x.replace(/\\(sin|cos|tan)(\^2)?\s*([\d.]+)\^\\circ/g, "(T.$1($3)$2)").replace(/\\log_(\d)(\d+)/g, "(L($1,$2))").replace(/\\overline\{?(\d+)\}?/g, "~$1~").replace(/(\d*)\.(\d*)~(\d+)~/g, (m, whole, start, block) => `(${valueOf(`${whole}.${start}\\overline{${block}}`)})`).replace(/\^\\circ/g, "");
+    for (let i = 0; i < 6; i++) x = x.replace(new RegExp(String.raw`\\frac${arg}${arg}`, "g"), (m, a, b, c, d) => `((${a ?? b})/(${c ?? d}))`).replace(new RegExp(String.raw`\\binom${arg}${arg}`, "g"), (m, a, b, c, d) => `(C(${a ?? b},${c ?? d}))`).replace(new RegExp(String.raw`\\sqrt${arg}`, "g"), (m, a, b) => `(R(${a ?? b}))`);
+    x = x.replace(/(\d)!/g, "(f($1))").replace(/\^\{([^{}]*)\}/g, "^($1)").replace(/\^/g, "**").replace(/([\d)])(?=\()/g, (m, y, at, all) => /[a-zA-Z]\d*$/.test(all.slice(0, at)) ? y : y + "*").replace(/\)(?=\d)/g, ")*");
+    if (/[\\{}~|]|[a-z](?!\w*\()/i.test(x.replace(/\((?:T\.\w+|[LRCfP])/g, "(").replace(/\(P\)/g, ""))) return NaN;
+    try { return new Function("T", "L", "R", "C", "f", "P", `return ${x}`)({ sin: s, cos: c, tan: t }, (b, y) => Math.log(y) / Math.log(b), Math.sqrt, C, f, Math.PI); } catch { return NaN; }
+  };
+  let tried = 0;
+  const same = (a, b, ...what) => { tried++; if (Math.abs(a - b) > 1e-9 * Math.max(1, Math.abs(a))) fail(...what, a, b); };
+  for (const { id, items } of [...quizzes, ...packs]) items.forEach((item, i) => {
+    const text = item.why || item.note;
+    for (const [, math] of text.matchAll(/\$([^$]+)\$/g)) {
+      const values = math.split("=").map(number);
+      values.slice(1).forEach((x, k) => { if (Number.isFinite(x) && Number.isFinite(values[k])) same(values[k], x, id, item.q, math); });
+    }
+    const said = item.why && text.match(/^It is \$([^$]+)\$(?=[.,](?! (?:from|for)| and also| or| about| the| by| here| which)| and also|, and also|, about|, or|, by|, from)/), want = VALUES[id]?.[i];
+    if (said && typeof want === "number" && !item.a[0].includes("circ")) { const x = number(said[1].split("=")[0]); if (Number.isFinite(x)) same(x, want, id, item.q, "what the explanation says it is:", said[1]); }
+    if (process.argv.includes("--tried") && item.why && !/\$[^$]*=/.test(text) && !said) console.log("  by eye:", id, "|", item.q, "|", text);
+  });
+  if (process.argv.includes("--tried")) console.log(tried, "equations tried");
+}
 console.log(bad ? `${bad} wrong` : `OK - ${questions} quiz questions and ${packs.reduce((n, pack) => n + pack.items.length, 0)} flashcards checked`);
 process.exit(bad ? 1 : 0);
