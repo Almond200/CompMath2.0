@@ -30254,23 +30254,23 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-mbmt-lower-number-theory-5": {
     "practiceCard": "repeating-decimals",
-    "insight": "The digits 2 and 3 repeat, so even places all have the same digit.",
-    "check": "The decimal is 0.232323…",
+    "insight": "The digits repeat in blocks of two, so only whether the place is odd or even matters.",
+    "check": "The first four digits are 2, 3, 2, 3, so the 2nd and the 4th are 3.",
     "diagnostic": {
-      "question": "Which step in finding the 100th digit needs practice?",
+      "question": "Which step in finding the digit needs practice?",
       "choices": {
         "concept": {
-          "label": "Writing the decimal",
+          "label": "Writing the repeating decimal",
           "task": "Write 23/99 as a decimal.",
           "card": "repeating-decimals"
         },
         "carelessness": {
-          "label": "Finding the place",
-          "task": "Say which digit stands in the 2nd, 4th and 6th place."
+          "label": "Finding the place in the block",
+          "task": "Say which digit is in the 2nd, 4th and 6th place."
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Divide 23 by 99 by hand for four digits."
+          "task": "Find the 100th digit of 123/999. It is 1."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -30279,22 +30279,24 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2015-mbmt-lower-number-theory-4": {
-    "insight": "From 5! on every factorial ends in 0, so only the first four terms count.",
-    "check": "1 + 2 + 6 + 24 = 33.",
+    "practiceCard": "modular-basics",
+    "insight": "Only the last digits matter, and from 5! on they are all 0.",
+    "check": "The whole sum is 4,037,913, which ends in 3.",
     "diagnostic": {
       "question": "Which step in finding the last digit needs practice?",
       "choices": {
         "recognition": {
-          "label": "Seeing which terms end in 0",
-          "task": "Say why 5! and all later factorials are multiples of 10."
+          "label": "Seeing the zeros",
+          "task": "Say why 5!, 6! and all later factorials end in 0."
         },
-        "carelessness": {
-          "label": "Adding the first terms",
-          "task": "Compute 1!, 2!, 3! and 4!."
+        "concept": {
+          "label": "Adding last digits",
+          "task": "Find the last digit of 1! + 2! + 3! + 4!.",
+          "card": "modular-basics"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Write the last digit of each of the ten factorials."
+          "task": "Say what the last digit would be if the sum went on to 100!."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -30360,27 +30362,27 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-mbmt-lower-geometry-7": {
     "practiceCard": "inscribed-angle-theorem",
-    "insight": "The angle at D on the side of B is 120°, twice the angle at B. So D is the center of the circle through A, B and C.",
-    "check": "DA, DB and DC are radii, all equal to 4.",
+    "insight": "An angle at D twice as large as the angle at B, with equal sides at D, means that D is the center of the circle through A, B and C.",
+    "check": "In the case of an equilateral triangle ABC, D is its center, at equal distance from all three corners.",
     "diagnostic": {
       "question": "Which step in finding BD needs practice?",
       "choices": {
         "starting": {
-          "label": "Drawing the figure",
-          "task": "Draw D inside triangle ABC and mark the angle of 240°."
-        },
-        "concept": {
-          "label": "Reading the angles as arcs",
-          "task": "Compare the angle at B with the angle AOC at the center of its circle.",
-          "card": "inscribed-angle-theorem"
+          "label": "Reading the reflex angle",
+          "task": "Find the smaller angle ADC from the 240°."
         },
         "recognition": {
-          "label": "Seeing why D is the center",
-          "task": "Say how many points inside have DA = DC and angle ADC = 120°."
+          "label": "Seeing the center",
+          "task": "Compare the angles at B and at D, and say what the inscribed angle theorem says about a center.",
+          "card": "inscribed-angle-theorem"
+        },
+        "carelessness": {
+          "label": "Justifying the center",
+          "task": "Say why no other point has DA = DC and angle ADC = 120° on that side of AC."
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Take the case AB = BC and find BD with 30-60-90 triangles."
+          "task": "Draw a triangle ABC with a 60° angle at B and its circumcircle, and mark the center."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -33415,6 +33417,1619 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "Multiply your two quadratic factors and compare with the quartic."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-algebra-1": {
+    "insight": "The 20 that is taken away must be exactly what the tripling added.",
+    "check": "3 · 10 = 30, and 30 − 20 = 10.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the equation",
+          "task": "Write \"triple it, then subtract 20\" with x, and say what it equals."
+        },
+        "carelessness": {
+          "label": "Collecting the x terms",
+          "task": "Solve 3x − 20 = x step by step."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your number in the story."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-algebra-2": {
+    "practiceCard": "assume-all-one-kind",
+    "insight": "Start from ten good hours, and count how many must be changed to reach 36.",
+    "check": "7 · 3 + 3 · 5 = 21 + 15 = 36.",
+    "diagnostic": {
+      "question": "Which step in finding the bad hours needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Starting from one kind",
+          "task": "Find the number of chunks for ten hours in a good mood.",
+          "card": "assume-all-one-kind"
+        },
+        "starting": {
+          "label": "Setting up two equations",
+          "task": "Write one equation for the hours and one for the chunks."
+        },
+        "carelessness": {
+          "label": "Answering the question",
+          "task": "Say whether your number counts good or bad hours."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer by adding the chunks of both moods."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-algebra-3": {
+    "insight": "Count what is taken away, not what is left.",
+    "check": "After 15 minutes 90 − 5 · 15 = 15 candies are left.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding how many are stolen",
+          "task": "Compare the number at the start with the number at the end."
+        },
+        "carelessness": {
+          "label": "Counting the minutes",
+          "task": "Say how many candies are left after 1 minute and after 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer by working forwards from 90."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-algebra-4": {
+    "practiceCard": "percent-change",
+    "insight": "In the second year the interest is also earned on the first year's interest.",
+    "check": "The first year adds 20 dollars, and the second adds 20% of 120, which is 24.",
+    "diagnostic": {
+      "question": "Which step in finding the amount needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Multiplying by a factor",
+          "task": "Write \"increase by 20%\" as one multiplication.",
+          "card": "percent-change"
+        },
+        "carelessness": {
+          "label": "Taking the percent of the new amount",
+          "task": "Say why the answer is not 140."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the amount after a third year. It is 172.80 dollars."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-algebra-5": {
+    "practiceCard": "exponent-laws",
+    "insight": "4 and 8 are both powers of 2, so everything can have the base 2.",
+    "check": "A smaller case: 4 · 8 = 32 = 2⁵, and 2 + 3 = 5.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Changing to base 2",
+          "task": "Write 4 and 8 as powers of 2."
+        },
+        "concept": {
+          "label": "Using the exponent rules",
+          "task": "Say when exponents are multiplied and when they are added.",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your rules on 4² · 8 = 128 = 2⁷."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-algebra-6": {
+    "practiceCard": "difference-of-squares",
+    "insight": "A difference of squares is the sum times the difference, and the sum is given.",
+    "check": "25 − 9 = 16 and 5 − 3 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding xy needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Factoring the difference of squares",
+          "task": "Find x − y from the two equations.",
+          "card": "difference-of-squares"
+        },
+        "starting": {
+          "label": "Finding both numbers",
+          "task": "Add and subtract the equations for x + y and x − y."
+        },
+        "carelessness": {
+          "label": "Keeping the sign of y",
+          "task": "Check your x and y in x + y = 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer with xy = ((x+y)² − (x−y)²)/4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-algebra-7": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "y and z appear only as y + z, so they never have to be found separately.",
+    "check": "12 + 3 = 15 and 12/3 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing one block",
+          "task": "Name y + z with one letter and rewrite both equations.",
+          "card": "substitute-repeated-block"
+        },
+        "starting": {
+          "label": "Solving the two equations",
+          "task": "Replace x by 4s in the sum."
+        },
+        "carelessness": {
+          "label": "Answering for x",
+          "task": "Say whether your number is x or y + z."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say into how many equal parts 15 is divided, and how many of them belong to x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-algebra-8": {
+    "practiceCard": "linear-elimination",
+    "insight": "The grass at the start and the grass that grows are two separate unknowns, and the two stories give two equations.",
+    "check": "Five cows would keep up with the growth forever. The other 9 cows eat the 225 portions in 25 days.",
+    "diagnostic": {
+      "question": "Which step in finding the number of cows needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing a unit",
+          "task": "Say how much 20 cows eat in 15 days if one cow eats 1 portion a day."
+        },
+        "concept": {
+          "label": "Separating growth from the start",
+          "task": "Write one equation for each of the two stories.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Including the growth",
+          "task": "Find the total amount of grass over 25 days."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your numbers for 30 cows and 9 days."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-geometry-1": {
+    "practiceCard": "circle-basics",
+    "insight": "Both formulas depend only on the radius, so find it first.",
+    "check": "For radius 1 the area is π and the circumference 2π.",
+    "diagnostic": {
+      "question": "Which step in finding the circumference needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using both circle formulas",
+          "task": "Write the area and the circumference with r.",
+          "card": "circle-basics"
+        },
+        "starting": {
+          "label": "Finding the radius",
+          "task": "Solve the equation for the area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a circle of area 9π. The circumference is 6π."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-geometry-2": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The side opposite the right angle is the hypotenuse.",
+    "check": "5, 12, 13 is a well-known right triangle.",
+    "diagnostic": {
+      "question": "Which step in finding AC needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the hypotenuse",
+          "task": "Say which side is opposite the right angle, and write the equation for it.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Adding the squares",
+          "task": "Compute 25 + 144 and its square root."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Recall other whole-number right triangles, such as 3, 4, 5 and 8, 15, 17."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-geometry-3": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The square of the diagonal is twice the area, so the side is not needed.",
+    "check": "The square built on the diagonal has twice the area. √4030 is about 63.5 and the side about 44.9.",
+    "diagnostic": {
+      "question": "Which step in finding the diagonal needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Relating diagonal and side",
+          "task": "Write the diagonal's square with the side.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Using the area directly",
+          "task": "Say what s² is here."
+        },
+        "carelessness": {
+          "label": "Simplifying the root",
+          "task": "Check whether 4030 = 2 · 5 · 13 · 31 has a square factor."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method on a square of area 8, whose diagonal is 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-geometry-4": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Doubling every length multiplies the volume by 8.",
+    "check": "The volumes are π/4 and 2π, with the ratio 8.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Comparing the volumes",
+          "task": "Say by what the volume is multiplied when the diameter and the height are doubled.",
+          "card": "similar-figures-ratios"
+        },
+        "starting": {
+          "label": "From volume to time",
+          "task": "Say how the burning time depends on the volume."
+        },
+        "carelessness": {
+          "label": "Changing minutes to hours",
+          "task": "Change 400 minutes to hours and minutes, and add them to 1:00 PM."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute both volumes with the formula for a cylinder and compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-geometry-5": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "Every side with its own altitude gives the same area.",
+    "check": "12 · 6 = 72 = 9 · 8.",
+    "diagnostic": {
+      "question": "Which step in finding AB needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Writing the area twice",
+          "task": "Say which side belongs to the altitude from C.",
+          "card": "triangle-area-standard"
+        },
+        "carelessness": {
+          "label": "Matching base and height",
+          "task": "Write down the two pairs of base and height."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check with the products: base times height must be 72 for both pairs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-geometry-8": {
+    "practiceCard": "pitots-theorem",
+    "insight": "The area needs only the sum of the bases, and the circle gives exactly that.",
+    "check": "Area = radius times half the perimeter: 5 · 28 = 140.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Finding the sum of the bases",
+          "task": "Mark equal tangent lengths, and compare the bases with the legs.",
+          "card": "pitots-theorem"
+        },
+        "concept": {
+          "label": "Finding the height",
+          "task": "Say how the height of the trapezoid is related to the circle."
+        },
+        "starting": {
+          "label": "Using the area formula",
+          "task": "Write the area with the sum of the bases and the height.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer with the inradius: area = 5 · half the perimeter."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-counting-1": {
+    "practiceCard": "constructive-counting",
+    "insight": "Each choice from one pile goes with every choice from the other.",
+    "check": "Written as a table with 3 rows and 5 columns, the pairs fill 15 cells.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Multiplying the choices",
+          "task": "Say why the choices are multiplied and not added.",
+          "card": "constructive-counting"
+        },
+        "carelessness": {
+          "label": "Reading the note about the order",
+          "task": "Say whether \"first pile, then second\" and the reverse are counted as different."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all pairs for piles of 2 and 3 stones."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-counting-2": {
+    "practiceCard": "permutations-combinations",
+    "insight": "The four letters are different, so every order counts once.",
+    "check": "Six arrangements begin with each of the four letters, and 4 · 6 = 24.",
+    "diagnostic": {
+      "question": "Which step in counting the arrangements needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting place by place",
+          "task": "Give the number of choices for each of the four places.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Checking for repeated letters",
+          "task": "Say what would change for the word MOTH and for the word MOOT."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the arrangements that begin with M."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-counting-3": {
+    "practiceCard": "constructive-counting",
+    "insight": "The left and the right foot are different, so choosing pair 1 for the left and pair 2 for the right is not the same as the reverse.",
+    "check": "All 10 · 10 = 100 choices minus the 10 matching pairs leave 90.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing one foot at a time",
+          "task": "Give the number of choices for the left shoe, and then for the right one.",
+          "card": "constructive-counting"
+        },
+        "carelessness": {
+          "label": "Not dividing by 2",
+          "task": "Say whether swapping the two pairs gives a different way."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method for 3 pairs. There are 6 ways."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-counting-4": {
+    "practiceCard": "constructive-counting",
+    "insight": "Players of the same team do not shake hands, so this is not a count of all pairs.",
+    "check": "If all 24 people shook hands, there would be 276. Taking away 66 + 45 within the teams and 1 between the referees leaves 164.",
+    "diagnostic": {
+      "question": "Which step in counting the handshakes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Splitting the handshakes",
+          "task": "Name the two kinds of handshake in the story."
+        },
+        "concept": {
+          "label": "Multiplying two groups",
+          "task": "Count the handshakes between a team of 12 and a team of 10.",
+          "card": "constructive-counting"
+        },
+        "carelessness": {
+          "label": "Including both teams",
+          "task": "Say how many players shake hands with the referees."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method with teams of 2 and 1 and one referee. There are 5 handshakes."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-counting-5": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Adding the two probabilities counts the case with a head and a six twice.",
+    "check": "Neither happens with probability 1/2 · 12/13 = 6/13, and 1 − 6/13 = 7/13.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Correcting for the overlap",
+          "task": "Say which outcomes are counted twice in 1/2 + 1/13.",
+          "card": "inclusion-exclusion"
+        },
+        "recognition": {
+          "label": "Using the opposite event",
+          "task": "Find the probability of a tail and no six."
+        },
+        "carelessness": {
+          "label": "Adding the fractions",
+          "task": "Write all three fractions with denominator 26."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the 104 outcomes of coin and card directly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-counting-7": {
+    "practiceCard": "symmetry-probability",
+    "insight": "The order of drawing does not matter. What counts is which cards the first one can still be.",
+    "check": "Two cards that are not spades make a spade a little more likely: 0.26 instead of 0.25.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using the later information",
+          "task": "Say which cards the hidden card can still be after you have seen the two others.",
+          "card": "symmetry-probability"
+        },
+        "carelessness": {
+          "label": "Counting the spades that are left",
+          "task": "Say how many spades are among the remaining 50 cards."
+        },
+        "concept": {
+          "label": "Checking with conditional probability",
+          "task": "Compare the draws \"spade, no, no\" with the draws \"no, no, no\"."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method with a deck of 2 spades and 2 hearts and one card seen, a heart. The answer is 2/3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-counting-8": {
+    "practiceCard": "casework-method",
+    "insight": "Once Connie's number is below 1, she is just one of eleven equal players.",
+    "check": "With one other person the formula gives 1/2 + 1/4 = 3/4, which is also the area in the picture with a 2 by 1 rectangle.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Splitting the range",
+          "task": "Find the probability of winning when Connie's number is above 1.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Using symmetry",
+          "task": "Eleven random numbers between 0 and 1 are chosen. Say how likely the first is the greatest.",
+          "card": "symmetry-probability"
+        },
+        "carelessness": {
+          "label": "Weighting the cases",
+          "task": "Say how likely each of the two cases is."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you integrated, check that the integral of x to the 10th from 0 to 1 is 1/11."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-number-theory-1": {
+    "practiceCard": "floor-multiples",
+    "insight": "Count up to the end, and take away what comes before the start.",
+    "check": "They run from 102 = 3 · 34 to 198 = 3 · 66, which is 66 − 34 + 1 = 33 numbers.",
+    "diagnostic": {
+      "question": "Which step in counting the multiples needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting multiples up to a number",
+          "task": "Find the number of multiples of 3 up to 200.",
+          "card": "floor-multiples"
+        },
+        "carelessness": {
+          "label": "Handling the ends",
+          "task": "Name the first and the last multiple in the range."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method on the multiples of 3 from 10 to 20. There are 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-number-theory-2": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "Each fraction must give a whole number of animals.",
+    "check": "With 24 pets there are 8 cats, 6 dogs and 3 fish, and 7 other pets.",
+    "diagnostic": {
+      "question": "Which step in finding the number of pets needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Turning fractions into divisibility",
+          "task": "Say what \"one-third of them are cats\" tells you about the number.",
+          "card": "lcm-common-multiples"
+        },
+        "carelessness": {
+          "label": "Taking the least multiple",
+          "task": "Say why the answer is not 3 · 4 · 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that a third, a fourth and an eighth of your number are whole."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-number-theory-3": {
+    "practiceCard": "telescoping",
+    "insight": "Look at neighboring fractions: the 2, the 3, the 4 and so on each appear once above and once below.",
+    "check": "The product of the first two is 1/3, and of the first three 1/4.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading \"of\" as multiplication",
+          "task": "Write the expression as one product."
+        },
+        "recognition": {
+          "label": "Cancelling along the chain",
+          "task": "Find the product of the first two fractions, then of the first three.",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you worked from the right, check that 9/10 of 1000 is 900 and 8/9 of that is 800."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-number-theory-6": {
+    "practiceCard": "simulate-the-process",
+    "insight": "Each pass leaves the multiples of twice the number before: 2, 4, 8, 16, 32, 64.",
+    "check": "The number of lockers left after each pass is 50, 25, 12, 6, 3, 1.",
+    "diagnostic": {
+      "question": "Which step in finding the last locker needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Following the process",
+          "task": "Write down the lockers that are left after the first and the second pass.",
+          "card": "simulate-the-process"
+        },
+        "recognition": {
+          "label": "Seeing the pattern",
+          "task": "Describe the lockers left after the third pass."
+        },
+        "carelessness": {
+          "label": "Stopping at the right pass",
+          "task": "Name the largest power of 2 that is at most 100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method with 10 lockers. The last one is 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-number-theory-7": {
+    "practiceCard": "palindromes",
+    "insight": "The part 1001a is always divisible by 11a, so only 110b has to be checked.",
+    "check": "The example 4004 is the case a = 4, b = 0. With b = 1, 4114 is not divisible by 44.",
+    "diagnostic": {
+      "question": "Which step in counting the palindromes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using place values",
+          "task": "Write abba and aa with a and b.",
+          "card": "palindromes"
+        },
+        "concept": {
+          "label": "Simplifying the condition",
+          "task": "Divide by 11 and remove the part that is always divisible by a."
+        },
+        "carelessness": {
+          "label": "Counting for each a",
+          "task": "For a = 4, 6 and 8, say what b must be divisible by.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your counts for a = 3 by listing the four palindromes."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-number-theory-8": {
+    "practiceCard": "crt",
+    "insight": "Write the number in the way that fits 31 people, and read the remainder for 30 people from it.",
+    "check": "916 = 31 · 29 + 17 = 30 · 30 + 16.",
+    "diagnostic": {
+      "question": "Which step in finding the number of cookies needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting the people",
+          "task": "Say how many people share the cookies the first time and the second time."
+        },
+        "concept": {
+          "label": "Combining two remainders",
+          "task": "Write the number as 31k + 17 and find its remainder on division by 30.",
+          "card": "crt"
+        },
+        "carelessness": {
+          "label": "Taking the smallest k",
+          "task": "Say which k ≥ 0 makes k + 1 divisible by 30."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Notice that both remainders are 14 short of a full share, and use the least common multiple 930."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-algebra-4": {
+    "insight": "The sum for one term contains the whole sum for the term before.",
+    "check": "The terms are 1, 1, 3, 12, 60, 360, 2520. For example 12 = 3 · 3 + 2 · 1 + 1.",
+    "diagnostic": {
+      "question": "Which step in finding the seventh term needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Computing the first terms",
+          "task": "Find a₂, a₃ and a₄ from the rule."
+        },
+        "recognition": {
+          "label": "Finding the sum inside the sum",
+          "task": "Compare the expressions for a₄ and a₃."
+        },
+        "carelessness": {
+          "label": "Starting the short rule",
+          "task": "Check whether the rule \"multiply by n\" already holds for n = 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you added all terms each time, check that each term is n times the one before."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-algebra-6": {
+    "practiceCard": "exponent-laws",
+    "insight": "a and b themselves are not whole numbers. Combine the two given products so that the exponents come out right.",
+    "check": "The exponents of a and b: 3 · 9 − 2 · 13 = 1 and 5 · 9 + 7 · 13 = 136.",
+    "diagnostic": {
+      "question": "Which step in finding m + n needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Combining the two equations",
+          "task": "Say what happens to the exponents when you raise the two products to the powers u and v and multiply.",
+          "card": "exponent-laws"
+        },
+        "starting": {
+          "label": "Solving for the powers",
+          "task": "Solve 3u − 2v = 1 and 5u + 7v = 136."
+        },
+        "carelessness": {
+          "label": "Factoring 3072 and 324",
+          "task": "Write both numbers with the primes 2 and 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you took logarithms, check that they lead to the same two equations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-algebra-7": {
+    "practiceCard": "trivial-inequality",
+    "insight": "One equation can fix three unknowns when it says that a sum of squares is 0.",
+    "check": "Left side 144 + 153 + 10 = 307. Right side 288 + 18 + 2 − 1 = 307.",
+    "diagnostic": {
+      "question": "Which step in finding the triple needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Expecting a sum of squares",
+          "task": "Say how one equation can determine three numbers.",
+          "card": "trivial-inequality"
+        },
+        "concept": {
+          "label": "Completing the squares in order",
+          "task": "Start with all terms that contain x.",
+          "card": "completing-the-square"
+        },
+        "carelessness": {
+          "label": "Splitting the coefficients",
+          "task": "Say how 17y² and 10z² are divided between the squares."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put your triple into the original equation."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-algebra-8": {
+    "practiceCard": "palindromic-polynomials",
+    "insight": "x and 1/x come with matching coefficients, so t = x + 1/x takes in the whole equation.",
+    "check": "The root is about 4.791 and its reciprocal about 0.209, with sum 5.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest root needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Pairing the terms",
+          "task": "Collect the terms with equal coefficients and name x + 1/x.",
+          "card": "palindromic-polynomials"
+        },
+        "carelessness": {
+          "label": "Squaring the sum",
+          "task": "Write x² + 1/x² with t, and don't lose the −2."
+        },
+        "concept": {
+          "label": "Solving for x",
+          "task": "Solve x + 1/x = 5.",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Multiply the equation by x² and check that your root satisfies the quartic."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-geometry-4": {
+    "practiceCard": "tangent-facts",
+    "insight": "Join the center to the point of tangency. That makes the right angle.",
+    "check": "The right triangle has the sides 9, 40 and 41.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing the radius",
+          "task": "Join the center to the point where the tangent touches, and mark the right angle.",
+          "card": "tangent-facts"
+        },
+        "concept": {
+          "label": "Writing the equation",
+          "task": "Write the three sides of the right triangle with r.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Expanding the square",
+          "task": "Expand (r + 32)² and see which terms cancel."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your radius with the triangle 9, 40, 41."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-geometry-8": {
+    "practiceCard": "power-of-a-point",
+    "insight": "The middle points of the two chords and the point E form a rectangle with the center.",
+    "check": "The other chord gives the same: 12² + 1² = 145. Also 8² + 10² + 4² + 20² = 580 = 4 · 145.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the fourth piece",
+          "task": "Find DE from the products of the pieces of the chords.",
+          "card": "power-of-a-point"
+        },
+        "recognition": {
+          "label": "Locating the center",
+          "task": "Find how far the middle of each chord is from E.",
+          "card": "chord-length"
+        },
+        "carelessness": {
+          "label": "Matching the distances",
+          "task": "Say whether the center is 8 or 1 away from the chord AB."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Place E at the origin and the chords on the axes, and find the center."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-counting-4": {
+    "practiceCard": "basic-probability",
+    "insight": "A block is known as soon as its two ends are known.",
+    "check": "By length there are 8 + 7 + 6 + ... + 1 = 36 blocks.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting all subsets",
+          "task": "Count the nonempty subsets of 8 pages.",
+          "card": "basic-probability"
+        },
+        "concept": {
+          "label": "Counting the blocks",
+          "task": "Count the blocks of 1 page, of 2 pages and so on, or choose the two ends.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Leaving out the empty set",
+          "task": "Say whether the empty set is among the 256 subsets."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method with 3 pages. The probability is 6/7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-counting-7": {
+    "practiceCard": "binomial-probability",
+    "insight": "Ignore the rolls 2 to 5. After eleven rolls that count, it is decided who was first.",
+    "check": "No 6 before the tenth 1 has probability 1/1024, and exactly one 6 has 10/2048. The sum is 12/2048.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Dropping the other rolls",
+          "task": "Say why the rolls 2, 3, 4 and 5 change nothing, and how likely a 1 is among the rest."
+        },
+        "concept": {
+          "label": "Fixing the number of rolls",
+          "task": "Say why eleven relevant rolls always decide the question.",
+          "card": "binomial-probability"
+        },
+        "carelessness": {
+          "label": "Ending with the tenth 1",
+          "task": "If you split by the number of 6s, say why the last roll must be a 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method for one 1 before two 6s, which has the probability 3/4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-counting-8": {
+    "practiceCard": "geometric-series",
+    "insight": "\"At least k flips\" means that the first k − 1 flips failed. That is easier than adding over all of Bob's numbers.",
+    "check": "The three outcomes of a round that ends: Alice alone 1/12, both 1/12, Bob alone 5/12. So Bob has at least as many with (1/12 + 1/12)/(7/12) = 2/7.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing \"at least\" as failures",
+          "task": "Find the probability that Bob flips at least 3 times."
+        },
+        "starting": {
+          "label": "Adding over Alice's number",
+          "task": "Write the probability that Alice stops at roll k and multiply.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Counting ties",
+          "task": "Say whether equal numbers count for Bob."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer with one round: which of the two stops first, or do both stop together?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-number-theory-4": {
+    "practiceCard": "legendres-formula",
+    "insight": "Trailing zeros in base 12 count factors of 12 = 2² · 3, and either prime can run out first.",
+    "check": "The 26 factors of 2 make 13 factors of 4, and there are 14 factors of 3, one more than needed.",
+    "diagnostic": {
+      "question": "Which step in counting the zeros needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Reading zeros in another base",
+          "task": "Say what a zero at the end means in base 12."
+        },
+        "concept": {
+          "label": "Finding the exponents of 2 and 3",
+          "task": "Add the numbers of multiples of 2, 4, 8 and 16 up to 30.",
+          "card": "legendres-formula"
+        },
+        "carelessness": {
+          "label": "Comparing the two primes",
+          "task": "Say how many factors of 12 the 26 factors of 2 allow."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method with 12!, which has 5 zeros in base 12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-number-theory-7": {
+    "practiceCard": "repeating-decimals",
+    "insight": "The denominator divides 999 = 27 · 37, so a prime denominator can only be 3 or 37.",
+    "check": "6/37 = 0.162162..., and 6 = 2(1 + 2).",
+    "diagnostic": {
+      "question": "Which step in finding r needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the fraction",
+          "task": "Write 0.abcabc... with denominator 999, and factor 999.",
+          "card": "repeating-decimals"
+        },
+        "concept": {
+          "label": "Using the prime denominator",
+          "task": "Say what must cancel when the denominator is 37."
+        },
+        "carelessness": {
+          "label": "Allowing a zero in front",
+          "task": "Say whether a may be 0, and check the block 063."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the multiples of 27 below 1000 whose middle digit is 6 or 0."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-number-theory-8": {
+    "practiceCard": "difference-of-squares-rep",
+    "insight": "Ways of writing n as a difference of squares are factor pairs of equal parity, so numbers with one way come from primes.",
+    "check": "9 = 3² − 0² = 5² − 4² counts, since 0 is allowed. 16 = 4² − 0² = 5² − 3² counts too.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Turning ways into factor pairs",
+          "task": "Write 15 as a difference of squares in two ways and find the factor pairs.",
+          "card": "difference-of-squares-rep"
+        },
+        "concept": {
+          "label": "Handling multiples of 4",
+          "task": "Say why both factors must be even, and divide each by 2."
+        },
+        "carelessness": {
+          "label": "Using the prime counts",
+          "task": "Say how many of the 78 primes up to 400 are odd, and don't forget the number 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method up to 20. The numbers are 9, 15 and 16."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-algebra-1": {
+    "practiceCard": "percent-change",
+    "insight": "In the second year the interest is also earned on the first year's interest.",
+    "check": "The first year adds 20 dollars, and the second adds 20% of 120, which is 24.",
+    "diagnostic": {
+      "question": "Which step in finding the amount needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Multiplying by a factor",
+          "task": "Write \"increase by 20%\" as one multiplication.",
+          "card": "percent-change"
+        },
+        "carelessness": {
+          "label": "Taking the percent of the new amount",
+          "task": "Say why the answer is not 140."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the amount after a third year. It is 172.80 dollars."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-algebra-2": {
+    "practiceCard": "difference-of-squares",
+    "insight": "A difference of squares is the sum times the difference, and the sum is given.",
+    "check": "25 − 9 = 16 and 5 − 3 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding xy needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Factoring the difference of squares",
+          "task": "Find x − y from the two equations.",
+          "card": "difference-of-squares"
+        },
+        "starting": {
+          "label": "Finding both numbers",
+          "task": "Add and subtract the equations for x + y and x − y."
+        },
+        "carelessness": {
+          "label": "Keeping the sign of y",
+          "task": "Check your x and y in x + y = 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer with xy = ((x+y)² − (x−y)²)/4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-algebra-3": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "y and z appear only as y + z, so they never have to be found separately.",
+    "check": "12 + 3 = 15 and 12/3 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing one block",
+          "task": "Name y + z with one letter and rewrite both equations.",
+          "card": "substitute-repeated-block"
+        },
+        "starting": {
+          "label": "Solving the two equations",
+          "task": "Replace x by 4s in the sum."
+        },
+        "carelessness": {
+          "label": "Answering for x",
+          "task": "Say whether your number is x or y + z."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say into how many equal parts 15 is divided, and how many of them belong to x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-algebra-5": {
+    "practiceCard": "linear-elimination",
+    "insight": "The grass at the start and the grass that grows are two separate unknowns, and the two stories give two equations.",
+    "check": "Five cows would keep up with the growth forever. The other 9 cows eat the 225 portions in 25 days.",
+    "diagnostic": {
+      "question": "Which step in finding the number of cows needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing a unit",
+          "task": "Say how much 20 cows eat in 15 days if one cow eats 1 portion a day."
+        },
+        "concept": {
+          "label": "Separating growth from the start",
+          "task": "Write one equation for each of the two stories.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Including the growth",
+          "task": "Find the total amount of grass over 25 days."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your numbers for 30 cows and 9 days."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-geometry-1": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The square of the diagonal is twice the area, so the side is not needed.",
+    "check": "The square built on the diagonal has twice the area. √4030 is about 63.5 and the side about 44.9.",
+    "diagnostic": {
+      "question": "Which step in finding the diagonal needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Relating diagonal and side",
+          "task": "Write the diagonal's square with the side.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Using the area directly",
+          "task": "Say what s² is here."
+        },
+        "carelessness": {
+          "label": "Simplifying the root",
+          "task": "Check whether 4030 = 2 · 5 · 13 · 31 has a square factor."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method on a square of area 8, whose diagonal is 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-geometry-2": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "Every side with its own altitude gives the same area.",
+    "check": "12 · 6 = 72 = 9 · 8.",
+    "diagnostic": {
+      "question": "Which step in finding AB needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Writing the area twice",
+          "task": "Say which side belongs to the altitude from C.",
+          "card": "triangle-area-standard"
+        },
+        "carelessness": {
+          "label": "Matching base and height",
+          "task": "Write down the two pairs of base and height."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check with the products: base times height must be 72 for both pairs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-geometry-6": {
+    "practiceCard": "inscribed-angle-theorem",
+    "insight": "An angle at D twice as large as the angle at B, with equal sides at D, means that D is the center of the circle through A, B and C.",
+    "check": "In the case of an equilateral triangle ABC, D is its center, at equal distance from all three corners.",
+    "diagnostic": {
+      "question": "Which step in finding BD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading the reflex angle",
+          "task": "Find the smaller angle ADC from the 240°."
+        },
+        "recognition": {
+          "label": "Seeing the center",
+          "task": "Compare the angles at B and at D, and say what the inscribed angle theorem says about a center.",
+          "card": "inscribed-angle-theorem"
+        },
+        "carelessness": {
+          "label": "Justifying the center",
+          "task": "Say why no other point has DA = DC and angle ADC = 120° on that side of AC."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw a triangle ABC with a 60° angle at B and its circumcircle, and mark the center."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-geometry-7": {
+    "practiceCard": "pitots-theorem",
+    "insight": "The area needs only the sum of the bases, and the circle gives exactly that.",
+    "check": "Area = radius times half the perimeter: 5 · 28 = 140.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Finding the sum of the bases",
+          "task": "Mark equal tangent lengths, and compare the bases with the legs.",
+          "card": "pitots-theorem"
+        },
+        "concept": {
+          "label": "Finding the height",
+          "task": "Say how the height of the trapezoid is related to the circle."
+        },
+        "starting": {
+          "label": "Using the area formula",
+          "task": "Write the area with the sum of the bases and the height.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer with the inradius: area = 5 · half the perimeter."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-counting-1": {
+    "practiceCard": "constructive-counting",
+    "insight": "The left and the right foot are different, so choosing pair 1 for the left and pair 2 for the right is not the same as the reverse.",
+    "check": "All 10 · 10 = 100 choices minus the 10 matching pairs leave 90.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing one foot at a time",
+          "task": "Give the number of choices for the left shoe, and then for the right one.",
+          "card": "constructive-counting"
+        },
+        "carelessness": {
+          "label": "Not dividing by 2",
+          "task": "Say whether swapping the two pairs gives a different way."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method for 3 pairs. There are 6 ways."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-counting-2": {
+    "practiceCard": "constructive-counting",
+    "insight": "Players of the same team do not shake hands, so this is not a count of all pairs.",
+    "check": "If all 24 people shook hands, there would be 276. Taking away 66 + 45 within the teams and 1 between the referees leaves 164.",
+    "diagnostic": {
+      "question": "Which step in counting the handshakes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Splitting the handshakes",
+          "task": "Name the two kinds of handshake in the story."
+        },
+        "concept": {
+          "label": "Multiplying two groups",
+          "task": "Count the handshakes between a team of 12 and a team of 10.",
+          "card": "constructive-counting"
+        },
+        "carelessness": {
+          "label": "Including both teams",
+          "task": "Say how many players shake hands with the referees."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method with teams of 2 and 1 and one referee. There are 5 handshakes."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-counting-5": {
+    "practiceCard": "symmetry-probability",
+    "insight": "The order of drawing does not matter. What counts is which cards the first one can still be.",
+    "check": "Two cards that are not spades make a spade a little more likely: 0.26 instead of 0.25.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using the later information",
+          "task": "Say which cards the hidden card can still be after you have seen the two others.",
+          "card": "symmetry-probability"
+        },
+        "carelessness": {
+          "label": "Counting the spades that are left",
+          "task": "Say how many spades are among the remaining 50 cards."
+        },
+        "concept": {
+          "label": "Checking with conditional probability",
+          "task": "Compare the draws \"spade, no, no\" with the draws \"no, no, no\"."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method with a deck of 2 spades and 2 hearts and one card seen, a heart. The answer is 2/3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-counting-6": {
+    "practiceCard": "casework-method",
+    "insight": "Once Connie's number is below 1, she is just one of eleven equal players.",
+    "check": "With one other person the formula gives 1/2 + 1/4 = 3/4, which is also the area in the picture with a 2 by 1 rectangle.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Splitting the range",
+          "task": "Find the probability of winning when Connie's number is above 1.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Using symmetry",
+          "task": "Eleven random numbers between 0 and 1 are chosen. Say how likely the first is the greatest.",
+          "card": "symmetry-probability"
+        },
+        "carelessness": {
+          "label": "Weighting the cases",
+          "task": "Say how likely each of the two cases is."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you integrated, check that the integral of x to the 10th from 0 to 1 is 1/11."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-number-theory-1": {
+    "practiceCard": "telescoping",
+    "insight": "Look at neighboring fractions: the 2, the 3, the 4 and so on each appear once above and once below.",
+    "check": "The product of the first two is 1/3, and of the first three 1/4.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading \"of\" as multiplication",
+          "task": "Write the expression as one product."
+        },
+        "recognition": {
+          "label": "Cancelling along the chain",
+          "task": "Find the product of the first two fractions, then of the first three.",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you worked from the right, check that 9/10 of 1000 is 900 and 8/9 of that is 800."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-number-theory-2": {
+    "practiceCard": "modular-basics",
+    "insight": "Only the last digits matter, and from 5! on they are all 0.",
+    "check": "The whole sum is 4,037,913, which ends in 3.",
+    "diagnostic": {
+      "question": "Which step in finding the last digit needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the zeros",
+          "task": "Say why 5!, 6! and all later factorials end in 0."
+        },
+        "concept": {
+          "label": "Adding last digits",
+          "task": "Find the last digit of 1! + 2! + 3! + 4!.",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say what the last digit would be if the sum went on to 100!."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-number-theory-3": {
+    "practiceCard": "simulate-the-process",
+    "insight": "Each pass leaves the multiples of twice the number before: 2, 4, 8, 16, 32, 64.",
+    "check": "The number of lockers left after each pass is 50, 25, 12, 6, 3, 1.",
+    "diagnostic": {
+      "question": "Which step in finding the last locker needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Following the process",
+          "task": "Write down the lockers that are left after the first and the second pass.",
+          "card": "simulate-the-process"
+        },
+        "recognition": {
+          "label": "Seeing the pattern",
+          "task": "Describe the lockers left after the third pass."
+        },
+        "carelessness": {
+          "label": "Stopping at the right pass",
+          "task": "Name the largest power of 2 that is at most 100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method with 10 lockers. The last one is 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-number-theory-5": {
+    "practiceCard": "palindromes",
+    "insight": "The part 1001a is always divisible by 11a, so only 110b has to be checked.",
+    "check": "The example 4004 is the case a = 4, b = 0. With b = 1, 4114 is not divisible by 44.",
+    "diagnostic": {
+      "question": "Which step in counting the palindromes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using place values",
+          "task": "Write abba and aa with a and b.",
+          "card": "palindromes"
+        },
+        "concept": {
+          "label": "Simplifying the condition",
+          "task": "Divide by 11 and remove the part that is always divisible by a."
+        },
+        "carelessness": {
+          "label": "Counting for each a",
+          "task": "For a = 4, 6 and 8, say what b must be divisible by.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your counts for a = 3 by listing the four palindromes."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-number-theory-6": {
+    "practiceCard": "crt",
+    "insight": "Write the number in the way that fits 31 people, and read the remainder for 30 people from it.",
+    "check": "916 = 31 · 29 + 17 = 30 · 30 + 16.",
+    "diagnostic": {
+      "question": "Which step in finding the number of cookies needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting the people",
+          "task": "Say how many people share the cookies the first time and the second time."
+        },
+        "concept": {
+          "label": "Combining two remainders",
+          "task": "Write the number as 31k + 17 and find its remainder on division by 30.",
+          "card": "crt"
+        },
+        "carelessness": {
+          "label": "Taking the smallest k",
+          "task": "Say which k ≥ 0 makes k + 1 divisible by 30."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Notice that both remainders are 14 short of a full share, and use the least common multiple 930."
         },
         "none": {
           "label": "None of these describes my difficulty."

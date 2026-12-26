@@ -28743,7 +28743,7 @@
     ],
     "2015 MBMT Lower Geometry, Problem 7": [
       1650,
-      "Solved again on 2026-12-24 and rated against AMC problems. Author estimate (MBMT publishes no solve counts; placed on the collection’s scale by its route, the Lower division running from an early AMC 8 problem to a late one and the Upper division to an AMC 10 or early AIME one): angle ADC inside is 120 = 2 times angle ABC, so B lies on the circle about D of radius 4: BD = 4."
+      "Author estimate: same problem in both divisions; seeing the circle about D is the whole difficulty."
     ],
     "2015 MBMT Lower Geometry, Problem 8": [
       1550,
@@ -28795,19 +28795,19 @@
     ],
     "2015 MBMT Lower Number Theory, Problem 4": [
       1100,
-      "Solved again on 2026-12-24 and rated against AMC problems. Author estimate (MBMT publishes no solve counts; placed on the collection’s scale by its route, the Lower division running from an early AMC 8 problem to a late one and the Upper division to an AMC 10 or early AIME one): from 5! on every term ends in 0: 1 + 2 + 6 + 24 = 33."
+      "Author estimate: same problem in both divisions; only the first four factorials count."
     ],
     "2015 MBMT Lower Number Theory, Problem 5": [
       950,
       "Solved again on 2026-12-24 and rated against AMC problems. Author estimate (MBMT publishes no solve counts; placed on the collection’s scale by its route, the Lower division running from an early AMC 8 problem to a late one and the Upper division to an AMC 10 or early AIME one): 23/99 = 0.2323..., and the 100th digit is 3."
     ],
     "2015 MBMT Lower Number Theory, Problem 6": [
-      1650,
-      "Author estimate (MBMT publishes no solve counts; placed on the collection’s scale by its route, the Lower division running from an early AMC 8 problem to a late one and the Upper division to an AMC 10 or early AIME one): each pass opens every other unopened locker, halving the closed set: the last opened is 64."
+      1400,
+      "Author estimate: two passes show the pattern of powers of 2."
     ],
     "2015 MBMT Lower Number Theory, Problem 7": [
-      1650,
-      "Author estimate (MBMT publishes no solve counts; placed on the collection’s scale by its route, the Lower division running from an early AMC 8 problem to a late one and the Upper division to an AMC 10 or early AIME one): abba/aa = (91a + 10b)/a, so a divides 10b: count over a from 1 to 9: 50."
+      1550,
+      "Author estimate: one line of algebra, then a short count by the digit a."
     ],
     "2015 MBMT Lower Number Theory, Problem 8": [
       1650,
@@ -28866,8 +28866,8 @@
       "Solved again on 2026-12-24 and rated against AMC problems. Author estimate (MBMT publishes no solve counts; placed on the collection’s scale by its route, the Lower division running from an early AMC 8 problem to a late one and the Upper division to an AMC 10 or early AIME one): the chord subtends 120 degrees: 4 pi/3 - sqrt 3."
     ],
     "2015 MBMT Upper Geometry, Problem 6": [
-      1550,
-      "Author estimate (MBMT publishes no solve counts; placed on the collection’s scale by its route, the Lower division running from an early AMC 8 problem to a late one and the Upper division to an AMC 10 or early AIME one): angle ADC inside is 120 = 2 times angle ABC, so B lies on the circle about D of radius 4: BD = 4."
+      1650,
+      "Author estimate: same problem in both divisions; seeing the circle about D is the whole difficulty."
     ],
     "2015 MBMT Upper Geometry, Problem 7": [
       1550,
@@ -28914,20 +28914,20 @@
       "Author estimate (MBMT publishes no solve counts; placed on the collection’s scale by its route, the Lower division running from an early AMC 8 problem to a late one and the Upper division to an AMC 10 or early AIME one): the product telescopes to 1/10 of 1000."
     ],
     "2015 MBMT Upper Number Theory, Problem 2": [
-      1060,
-      "Author estimate (MBMT publishes no solve counts; placed on the collection’s scale by its route, the Lower division running from an early AMC 8 problem to a late one and the Upper division to an AMC 10 or early AIME one): from 5! on every term ends in 0: 1 + 2 + 6 + 24 = 33."
+      1100,
+      "Author estimate: same problem in both divisions; only the first four factorials count."
     ],
     "2015 MBMT Upper Number Theory, Problem 3": [
-      1650,
-      "Author estimate (MBMT publishes no solve counts; placed on the collection’s scale by its route, the Lower division running from an early AMC 8 problem to a late one and the Upper division to an AMC 10 or early AIME one): each pass opens every other unopened locker, halving the closed set: the last opened is 64."
+      1400,
+      "Author estimate: two passes show the pattern of powers of 2."
     ],
     "2015 MBMT Upper Number Theory, Problem 4": [
       1550,
       "Author estimate (MBMT publishes no solve counts; placed on the collection’s scale by its route, the Lower division running from an early AMC 8 problem to a late one and the Upper division to an AMC 10 or early AIME one): 12 = 2^2 times 3: 30! has 26 twos and 14 threes, so 13 zeros."
     ],
     "2015 MBMT Upper Number Theory, Problem 5": [
-      1650,
-      "Author estimate (MBMT publishes no solve counts; placed on the collection’s scale by its route, the Lower division running from an early AMC 8 problem to a late one and the Upper division to an AMC 10 or early AIME one): abba/aa = (91a + 10b)/a, so a divides 10b: count over a from 1 to 9: 50."
+      1550,
+      "Author estimate: one line of algebra, then a short count by the digit a."
     ],
     "2015 MBMT Upper Number Theory, Problem 6": [
       1650,

@@ -26,7 +26,7 @@
 
 ### Asked for
 
-1. **Solutions for the problems that have none anywhere** (owner, 2026-12-26). There were 243, and 11 of them are voided, so 232 to write: re-solved, with tags, topic and rating checked, a brief solution, a Mark your mistake follow-up and a register entry, by `tools/add-problems.py --finish` (CONTRIBUTING, "Adding a contest, or a follow-up for an edited problem"). Done: Duke Math Meet 2010 and 2011, UMD 1997. Left: MBMT 2015 (64), Columbus State 2022 (29), BmMT Individual 2026 (20), and BMT Analysis, Discrete Math and Geometry 2014 to 2017 (74), which link only to an answer key.
+1. **Solutions for the problems that have none anywhere** (owner, 2026-12-26). There were 243, and 11 of them are voided, so 232 to write: re-solved, with tags, topic and rating checked, a brief solution, a Mark your mistake follow-up and a register entry, by `tools/add-problems.py --finish` (CONTRIBUTING, "Adding a contest, or a follow-up for an edited problem"). Done: Duke Math Meet 2010 and 2011, UMD 1997, MBMT 2015. Left: Columbus State 2022 (29), BmMT Individual 2026 (20), and BMT Analysis, Discrete Math and Geometry 2014 to 2017 (74), which link only to an answer key.
 
 The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior and MATHCOUNTS National; the 2026 BMT, BmMT and MMATHS have no official solutions yet.
 
