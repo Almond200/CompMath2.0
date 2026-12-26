@@ -11,17 +11,17 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  assert.equal(await p.locator('.practice-set-st .statement-credit').count(),0);
  await p.locator('[data-practice-answer="C"]').click();assert.equal(await clear.isEnabled(),true);await clear.click();assert.equal(await clear.isDisabled(),true);assert.equal(await p.locator('[data-practice-answer][aria-checked="true"]').count(),0);assert.match(await p.locator('[aria-current="step"]').getAttribute('aria-label'),/Unanswered/);
  await p.clock.fastForward(1000);assert.equal((await stored(id)).answers['2018-amc-10a-1'],'');
- await p.locator('#finish-practice').click();const dialog=p.locator('dialog.app-confirm');await dialog.waitFor();assert.match(await dialog.innerText(),/2 unanswered questions/);assert.equal(await p.evaluate(()=>document.activeElement.value),'cancel');assert.notEqual((await stored(id)).status,'finished');
+ await p.locator('#finish-practice').click();const dialog=p.locator('dialog.app-confirm');await dialog.waitFor();assert.match(await dialog.innerText(),/2 unanswered problems/);assert.equal(await p.evaluate(()=>document.activeElement.value),'cancel');assert.notEqual((await stored(id)).status,'finished');
  if(dir)await p.screenshot({path:path.join(dir,`finish-${theme}-${width}.png`)});
  await dialog.locator('[value="cancel"]').click();await dialog.waitFor({state:'detached'});assert.equal(await dialog.count(),0);assert.equal(await p.evaluate(()=>document.activeElement.id),'finish-practice');
- await p.locator('[data-practice-answer="A"]').click();await p.locator('#finish-practice').click();assert.match(await dialog.innerText(),/1 unanswered question\?/);await p.keyboard.press('Escape');await dialog.waitFor({state:'detached'});assert.equal(await dialog.count(),0);assert.notEqual((await stored(id)).status,'finished');
+ await p.locator('[data-practice-answer="A"]').click();await p.locator('#finish-practice').click();assert.match(await dialog.innerText(),/1 unanswered problem\?/);await p.keyboard.press('Escape');await dialog.waitFor({state:'detached'});assert.equal(await dialog.count(),0);assert.notEqual((await stored(id)).status,'finished');
  await p.locator('.practice-problem-nav [data-practice-index="1"]').click();await p.locator('[data-practice-answer="B"]').click();await p.locator('#finish-practice').click();await p.locator('.practice-results').waitFor();assert.equal(await dialog.count(),0,'fully answered submits in one click');assert.equal((await stored(id)).status,'finished');
  await p.locator('[data-result-index="0"]').click();await p.locator('.practice-review').waitFor();assert.equal(await clear.count(),0,'review cannot clear an answer');
  const credit=p.locator('.practice-set-st .prob-statement + .statement-credit');
  await credit.waitFor();assert.equal(await credit.innerText(),'© Mathematical Association of America');
  assert.equal(await p.locator('.practice-set-st .statement-credit').count(),1);
  const partial=await set(['2018-amc-10a-1','2018-amc-10a-2']);await p.locator('[data-practice-answer="A"]').click();await p.locator('#finish-practice').click();await dialog.locator('[value="ok"]').click();await p.locator('.practice-results').waitFor();assert.equal((await stored(partial)).status,'finished');assert.equal(await p.locator('[data-result-index]').count(),2);
- assert.match(await p.locator('.answer-breakdown-stats').innerText(), /0%\s+Accuracy on graded answers/, 'accuracy excludes the unanswered problem');
+ assert.match(await p.locator('.answer-breakdown-stats').innerText(), /0%\s+Accuracy \(answered problems only\)/, 'accuracy excludes the unanswered problem');
  const notes = p.locator('.insight-notes');
  const updateNote = notes.getByText('Recommendations updated',{exact:true});
  assert.equal(await notes.getByRole('heading',{name:'Recommended review'}).count(),0);
@@ -109,7 +109,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  await p.locator('#finish-practice').click();
  await p.locator('.practice-results').waitFor();
  assert.deepEqual(await p.locator('[data-result-index] [data-result]').allInnerTexts(),['Correct','Correct','Voided','Correct','Voided']);
- assert.match(await p.locator('.answer-breakdown-stats').innerText(), /100%\s+Accuracy on graded answers/, 'voids do not enter accuracy');
+ assert.match(await p.locator('.answer-breakdown-stats').innerText(), /100%\s+Accuracy/, 'voids do not enter accuracy');
  assert.match(await p.locator('.answer-breakdown-track').getAttribute('aria-label'), /^3 correct, 0 incorrect, 0 unanswered$/);
  assert.equal(await p.locator('[data-study-result]').count(),0,'correct results alone do not recommend revisiting a topic');
  const highest = notes.locator('p').filter({hasText:'Highest-rated solve'}).getByRole('link');
@@ -238,7 +238,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  assert.deepEqual(await p.locator('[data-result-index] [data-result]').allInnerTexts(),['Correct','Correct']);
  for(const slug of ['2018-aime-i-1','2019-hmmt-february-geometry-1']){
   const numeric=await set([slug],slug.includes('hmmt'));const input=p.locator('#practice-answer');
-  assert.equal(await p.locator('label[for="practice-answer"]').innerText(),slug.includes('aime')?'Whole number from 0 to 999':'Exact value (fractions, sqrt, pi, !)');
+  assert.equal(await p.locator('label[for="practice-answer"]').innerText(),slug.includes('aime')?'Whole number from 0 to 999':'Type a number, fraction or expression, like 12, 3/4, 2sqrt(3) or 5pi');
   assert.notEqual(await input.getAttribute('inputmode'),'numeric');
   await input.scrollIntoViewIfNeeded();
   const r=await input.boundingBox();
@@ -283,7 +283,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
   await p.getByRole('option',{name:label,exact:true}).click();
  }
  await selectPaper('2025 BMT Algebra');
- assert.equal(await p.locator('#mock-contest-info').innerText(),'10 problems · 60 minutes · 1 self-checked');
+ assert.equal(await p.locator('#mock-contest-info').innerText(),'10 problems · 60 minutes · 1 you check yourself');
  if(dir)await p.locator('#pr-mock').screenshot({path:path.join(dir,`bmt-picker-${theme}-${width}.png`)});
  await p.getByRole('button',{name:'Start mock',exact:true}).click();
  await p.locator('.practice-set-st[data-slug="2025-bmt-algebra-1"]').waitFor();
@@ -312,7 +312,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  if(dir)await p.locator('.practice-session > section').first().screenshot({path:path.join(dir,`target-pair-${theme}-${width}.png`)});
  await p.clock.fastForward(30000);
  await submitPair.click();
- assert.match(await dialog.innerText(),/Submit pair with 2 unanswered questions/);
+ assert.match(await dialog.innerText(),/Submit pair with 2 unanswered problems/);
  if(dir)await dialog.screenshot({path:path.join(dir,`target-submit-${theme}-${width}.png`)});
  await dialog.locator('[value="cancel"]').click();
  assert.equal(await pairTimer(1).isVisible(),true);
@@ -596,7 +596,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  assert.equal(await mmathsResume.locator('.pl-n').innerText(),'0/11 answered');
  await mmathsResume.click();
  await p.locator('#finish-practice').click();
- assert.match(await dialog.innerText(),/11 unanswered questions/);
+ assert.match(await dialog.innerText(),/11 unanswered problems/);
  await dialog.locator('[value="ok"]').click();
  await p.locator('.practice-results').waitFor();
  assert.equal(await p.locator('.practice-results-stats strong').first().innerText(),'0/11');

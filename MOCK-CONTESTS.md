@@ -4,11 +4,16 @@ The **Mock a contest** panel shares navigation, saving and review with topic set
 
 ## Past papers and generated mocks
 
-The past-paper search starts empty. Type a contest name, round or year to see matching papers. Clearing the field closes suggestions. Choose a result to enable **Start paper**.
+The past-paper search starts empty. Type a contest name, round or year to see matching papers. Clearing the field closes suggestions. Choose a result to enable **Start mock**.
 
-Past contest searches all indexed papers. A selected paper keeps its original problem numbers and order, including any voided question. The picker displays the paper’s time limit where established, including the time per pair for staged rounds. During review, the source appears beside the question number.
+Past paper searches all indexed papers. A selected paper keeps its original problem numbers and order, including any voided question. The picker displays the paper’s time limit where established, including the time per pair for staged rounds. During review, the source appears beside the question number.
 
-Generate a mock offers the four timed target formats. It can draw from any eligible source contest and keeps each problem's answer format. A question with documented self-check can enter the source pool. **Only questions in this format** limits the pool to multiple choice for AMC and typed answers for AIME. Other filters can limit contests, trigonometry, calculus and prompts available in the app. Original sources appear in review.
+Generate a mock offers the four timed target formats. **Problems from** decides where the problems come from (owner, 2026-12-26):
+
+- **AMC 8 only**, or whichever contest is picked, is the default. Its older papers supply the whole mock. When the other settings leave fewer of its problems than a mock needs, all of those are used first, the other contests fill the rest, and the panel says so.
+- **Contests you choose** draws from every contest switched on in the list, and each problem keeps its kind of answer. A problem with documented self-check can enter here. **Only multiple-choice problems** (AMC) or **Only typed-answer problems** (AIME), and Contest variety, show with this choice only.
+
+The choice is saved in `mq-mock-options` as `sources`. A reader who had switched contests off before it existed starts with Contests you choose and keeps that list. Either way, among problems equally close to the target, ones the reader hasn't worked come first, and in the contest's own problems the current name comes before the old one (AHSME, AJHSME). Other filters can limit trigonometry, calculus and prompts available in the app. Original sources appear in review.
 
 `js/mock-contests.js` builds a difficulty curve for each target format:
 
@@ -16,7 +21,7 @@ Generate a mock offers the four timed target formats. It can draw from any eligi
 2. For each problem position, average Elo across that year's papers, then across the available years. This keeps years with additional sittings from receiving extra weight. Exclude voided questions and missing ratings.
 3. Fit a nondecreasing curve with pooled adjacent violators (least-squares isotonic regression), so small historical reversals do not reverse the intended progression.
 4. Draw eligible, rated, nonvoided problems from before the curve's first year. HMMT February can also supply problems within the model window. Remove repeated identities, including AMC 10/12 twins recognized by their shared year and strategy.
-5. Match the hardest target first, choosing uniformly among remaining problems within 100 Elo of it. If none are that close, allow the nearest distance plus 25 Elo. Remove the chosen identity before the next draw. Sort the finished mock from lowest to highest Elo, with stable slug ties.
+5. Match the hardest target first, choosing uniformly among the lowest-ranked remaining problems within 100 Elo of it (the rank is the order just described). If none are that close, allow the nearest distance plus 25 Elo. Remove the chosen identity before the next draw. Sort the finished mock from lowest to highest Elo, with stable slug ties.
 
 The curve, rating window and source exception are saved with the set. Later rating refreshes do not change a saved set. These are approximate difficulty matches, not a claim that the generated set has been calibrated as an official contest. Ratings and provenance are documented in [DIFFICULTY-RATINGS.md](DIFFICULTY-RATINGS.md).
 

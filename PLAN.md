@@ -20,6 +20,8 @@ How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand 
 
 **New on Learn:** 14 Quizzes and 12 Flashcard packs, asked for by the owner on 2026-12-26 (CONVENTIONS §16, "Quizzes and Flashcards"). Their second version, with a page before each set, options and See all, is from the same day. The owner has not called them final; start nothing more on them, new sets included, until asked.
 
+**Clear instructions (2026-12-26):** every point of the instructions audit is fixed (CHANGELOG, "Clearer words across the app"); CONVENTIONS §16, "One name for each thing", has the names to use.
+
 **Running:** nothing here. Other chats' work is in WHO-DOES-WHAT.md. The four repairs from the student walk-through of 2026-12-26 are done, and so are the tests of what it left out, with three repairs (CHANGELOG); only Safari itself is still untried.
 
 The technical, learning and cleanup audit of 2026-12-26 is worked through ([PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md)). Its small remaining points are done too (pull requests #825 to #831, in CHANGELOG): practice for the thin sections, a worked example for A2.1.7, the corrected key of 2018 CMIMC Computer Science #8, a card for Landau's Theorem, and the full width of search, tag pages and Settings. Then every guide was read against the others and against the app, and corrected (CHANGELOG, "Every guide read in full"). The owner decided the choices from the scan of the textbooks on 2026-12-26: every section stays as it is.

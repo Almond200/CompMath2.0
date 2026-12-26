@@ -79,13 +79,14 @@
     return [...unique.values()];
   }
   // options (all optional): difficultyShift (added to every target rating), contestVariety and subjectVariety
-  // ('balanced' keeps any one contest or subject area to at most 40% of the paper), and areaOf(problem).
+  // ('balanced' keeps any one contest or subject area to at most 40% of the paper), areaOf(problem), and
+  // rank(problem): among the problems close enough to a target, only those with the lowest rank are drawn from.
   function generate(problems, catalog, family, eligible, isVoided=()=>false, random=Math.random, sources=null, options={}) {
     const model=curve(catalog,family,isVoided), format=formats[family];
     let pool=sourcePool(problems,model,eligible,isVoided,sources);
     if(pool.length<format.count)throw Error('Not enough eligible older problems in the selected contests to build this mock.');
     const shift=Number(options.difficultyShift)||0, cap=Math.ceil(format.count*0.4);
-    const areaOf=options.areaOf||(()=>'');
+    const areaOf=options.areaOf||(()=>''), rank=options.rank||(()=>0);
     const byFam=new Map(), byArea=new Map(), selected=[];
     const room=p=>!(options.contestVariety==='balanced'&&(byFam.get(p.fam)||0)>=cap)&&!(options.subjectVariety==='balanced'&&(byArea.get(areaOf(p))||0)>=cap);
     for(const base of model.targets.slice().reverse()){
@@ -94,7 +95,8 @@
       let open=pool.filter(room); if(!open.length)open=pool;
       const nearest=Math.min(...open.map(p=>Math.abs(p.elo-target)));
       const tolerance=Math.max(100,nearest+25);
-      const choices=open.filter(p=>Math.abs(p.elo-target)<=tolerance);
+      const close=open.filter(p=>Math.abs(p.elo-target)<=tolerance), first=Math.min(...close.map(rank));
+      const choices=close.filter(p=>rank(p)===first);
       const chosen=choices[Math.floor(random()*choices.length)];selected.push(chosen);
       byFam.set(chosen.fam,(byFam.get(chosen.fam)||0)+1);const a=areaOf(chosen);byArea.set(a,(byArea.get(a)||0)+1);
       pool=pool.filter(p=>p!==chosen);

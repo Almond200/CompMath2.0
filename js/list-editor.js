@@ -117,15 +117,15 @@ window.AppListEditor = function (app) {
       pending = app.shownIds.filter(id => !snapshot.has(id));
       if (pending.length) sections.push({ title: "New cards", ids: pending });
     }
-    const groupAction = pending.length ? "Regroup" : grouped ? (l.builtin ? "Auto grouped" : "Ungroup") : "Auto group";
+    const groupAction = pending.length ? "Update sections" : grouped && !l.builtin ? "Hide sections" : "Auto sections";
     const headTools = isBuiltin ? "" : `
       <div class="list-head-tools">
-        ${canGroup ? `<button class="list-tool${grouped && !pending.length ? " on" : ""}" data-list-group="${l.id}" ${pending.length ? 'data-regroup title="Group newly added cards"' : `aria-pressed="${grouped}" title="Group the cards into sections automatically"`}>${groupAction}</button>` : ""}
-        ${custom ? `<button class="list-tool on" data-group-edit="${l.id}" title="Change the sections you made">Edit groups</button>
-          <button class="list-tool" data-group-off="${l.id}" title="Show the cards without sections; Custom group brings your sections back">Ungroup</button>`
-          : canCustom ? `<button class="list-tool" data-group-edit="${l.id}" title="Make your own sections and drag cards into them">Custom group</button>` : ""}
+        ${canGroup ? `<button class="list-tool${grouped && !pending.length ? " on" : ""}" data-list-group="${l.id}" ${pending.length ? 'data-regroup title="Put the new cards into sections"' : `aria-pressed="${grouped}" title="Sort the cards into sections automatically"`}>${groupAction}</button>` : ""}
+        ${custom ? `<button class="list-tool on" data-group-edit="${l.id}" title="Change the sections you made">Edit sections</button>
+          <button class="list-tool" data-group-off="${l.id}" title="Show the cards in one list; Make sections brings your sections back">Hide sections</button>`
+          : canCustom ? `<button class="list-tool" data-group-edit="${l.id}" title="Make your own sections and drag cards into them">Make sections</button>` : ""}
         ${l.builtin ? "" : `<button class="list-tool" data-list-rename="${l.id}">Rename</button>`}
-        <button class="list-tool" data-edit-description>Change description</button>
+        <button class="list-tool" data-edit-description>${l.blurb ? "Change" : "Add"} description</button>
         <button class="list-tool" data-list-export="${l.id}" title="Save this list as a file">Export</button>
         ${l.builtin && entries.length ? `<button class="list-tool danger" data-list-clear="${l.id}">Clear</button>` : ""}
         ${l.builtin ? "" : `<button class="list-tool danger" data-list-delete="${l.id}">Delete list</button>`}
@@ -134,7 +134,8 @@ window.AppListEditor = function (app) {
       <div class="list-add" data-list-add="${l.id}">
         <input type="search" class="list-add-input" placeholder="Search cards to add&hellip;" autocomplete="off" aria-label="Search cards to add to this list">
         <div class="list-add-results" hidden></div>
-      </div>`;
+      </div>
+      ${entries.length ? `<p class="list-remove-note">${l.id === "starred" ? "To take a card off, press its star." : "To take a card off, press its + and untick this list."}</p>` : ""}`;
     const glyph = isBuiltin ? `<span class="list-ico">${uiIcon("diamond")}</span>` : `<span class="list-emoji">${listGlyph(l)}</span>`;
     return `
       <div class="detail">
@@ -146,7 +147,7 @@ window.AppListEditor = function (app) {
             ${headTools}
           </div>
           ${!isBuiltin
-            ? `<button type="button" class="topic-blurb list-description" data-description-formatted data-description="${escapeAttr(l.id)}" title="Change description">${listDescriptionHtml(l.blurb || "Click to add description")}</button>`
+            ? `<button type="button" class="topic-blurb list-description" data-description-formatted data-description="${escapeAttr(l.id)}" title="Change description"${l.blurb ? "" : " hidden"}>${listDescriptionHtml(l.blurb || "")}</button>`
             : l.blurb ? `<p class="topic-blurb">${escapeAttr(l.blurb)}</p>` : ""}
         </div>
         ${tools}
@@ -154,7 +155,7 @@ window.AppListEditor = function (app) {
           ? (isBuiltin || grouped || custom
               ? listSectionsHtml({ id: l.id, sections })
               : `<div class="cards">${entries.map(e => cardHtml(e, true, null)).join("")}</div>`)
-          : `<div class="empty-state"><div class="big">${glyph}</div>This list is empty. Press the &ldquo;+&rdquo; on any card to add it here, or the star to save it for later.</div>`}
+          : `<div class="empty-state"><div class="big">${glyph}</div>This list is empty. ${l.id === "starred" ? "Press the star on any card to add it here." : "Search for cards above, or press the + on any card to add it here."}</div>`}
       </div>`;
   }
 
@@ -192,6 +193,11 @@ window.AppListEditor = function (app) {
           input.checked = choice.checked;
           inputs.push(input);
           label.append(input, document.createTextNode(choice.label));
+          if (choice.note) {
+            const note = document.createElement("small");
+            note.textContent = choice.note;
+            label.append(note);
+          }
           options.appendChild(label);
         }
         const update = () => { submit.disabled = !selected().length; };
@@ -426,7 +432,7 @@ window.AppListEditor = function (app) {
       <div class="back-row ge-back-row"><a class="back-link" href="#/list/${escapeAttr(l.id)}" data-ge-act="done">${uiIcon("arrow-left")} Back to list</a>
         <a class="back-link" href="#/learn/lists" data-goto="pr-study">${uiIcon("arrow-left")} Learn</a></div>
       <div class="ge-head">
-        <div><div class="book-eyebrow">Learn &middot; Lists &middot; Custom groups</div><h1${l.builtin ? "" : ` data-list-title="${escapeAttr(l.id)}" title="Click to rename"`}>${escapeAttr(l.name)}</h1></div>
+        <div><div class="book-eyebrow">Learn &middot; Lists &middot; Sections</div><h1${l.builtin ? "" : ` data-list-title="${escapeAttr(l.id)}" title="Click to rename"`}>${escapeAttr(l.name)}</h1></div>
         <button type="button" class="hp-btn ge-done" data-ge-act="done" title="Save your sections and close the editor">Save</button>
       </div>
       <div class="ge-body">
@@ -440,7 +446,7 @@ window.AppListEditor = function (app) {
             <button type="button" class="ge-tool" data-ge-act="redo" ${app.groupEdit.redo.length ? "" : "disabled"}>Redo</button>
           </div>
           <button type="button" class="ge-tool" data-ge-act="select-loose"${off(!loose.length || loose.every(id => sel.has(id)))}>Select the cards not in a section</button>
-          <button type="button" class="ge-tool" data-ge-act="auto"${off(geIds(l).length < 2 || autoSame)}>Start from the automatic groups</button>
+          <button type="button" class="ge-tool" data-ge-act="auto"${off(geIds(l).length < 2 || autoSame)}>Start from automatic sections</button>
           <button type="button" class="ge-tool" data-ge-act="sort"${off(!secs.length || sorted)}>Sort each section A&ndash;Z</button>
           <button type="button" class="ge-tool" data-ge-act="drop-empty" ${secs.some(sec => !ids(sec).length) ? "" : "disabled"}>Remove empty sections</button>
           <button type="button" class="ge-tool ge-danger" data-ge-act="clear" ${secs.length ? "" : "disabled"}>Remove every section</button>
@@ -596,7 +602,7 @@ window.AppListEditor = function (app) {
       if (off) {
         const l = getList(off.dataset.groupOff);
         if (l && Array.isArray(l.customSections)) {
-          appConfirm({ title: "Ungroup this list?", text: "The cards will be shown without sections. Your sections are saved, so pressing Custom group again brings them back.", ok: "Ungroup" })
+          appConfirm({ title: "Hide the sections?", text: "The cards will be shown in one list. Your sections are saved: Make sections brings them back.", ok: "Hide sections" })
             .then(yes => { if (yes && Array.isArray(l.customSections)) { l.customOff = l.customSections; delete l.customSections; saveLists(); render(); } });
         }
       }
@@ -1070,14 +1076,17 @@ window.AppListEditor = function (app) {
       e.preventDefault();
       cancelled = e.key === "Escape";
       input.blur();
-      button.focus();
+      (button.hidden ? $content.querySelector("[data-edit-description]") : button)?.focus();
     });
     input.addEventListener("blur", () => {
       const value = cleanDescription(input.value);
       if (!cancelled && value !== (list.blurb || "")) {
         list.blurb = value;
         saveLists();
-        button.innerHTML = listDescriptionHtml(value || "Click to add description");
+        button.innerHTML = listDescriptionHtml(value);
+        button.hidden = !value;
+        const tool = $content.querySelector("[data-edit-description]");
+        if (tool) tool.textContent = `${value ? "Change" : "Add"} description`;
         input.replaceWith(button);
         renderMath(button.parentElement);
       } else input.replaceWith(button);

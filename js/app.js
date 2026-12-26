@@ -628,12 +628,12 @@
     formulas: { label: "Formulas", ask: "Theorems and identities" },
     methods: { label: "Methods", ask: "Moves that make progress" },
     patterns: { label: "Patterns", ask: "Problem shapes to recognize" },
-    learn: { label: "Learn", ask: "Textbooks, section by section" },
-    practice: { label: "Practice", ask: "Real contest problems" },
+    learn: { label: "Learn", ask: "Textbooks, study lists, quizzes and flashcards" },
+    practice: { label: "Practice", ask: "Problem sets, mocks and past papers" },
     arena: { label: "Arena", ask: "Track your solving strength" }
   };
   const SPACE_SECTIONS = {
-    arena: [["arena-overview", "Your rating"], ["arena-session", "Rated session"], ["arena-subjects", "Subject ratings"], ["arena-study", "What to study"], ["arena-history", "Contest history"]],
+    arena: [["arena-overview", "Your rating"], ["arena-session", "Rated set"], ["arena-subjects", "Subject ratings"], ["arena-study", "What to study"], ["arena-history", "Set history"]],
     learn: [["learn-books", "Textbooks"], ["pr-study", "Lists"], ["learn-quizzes", "Quizzes"], ["learn-cards", "Flashcards"]],
     practice: [["pr-concept", "Practice a concept"],
       ["pr-mock", "Mock a contest"], ["pr-contests", "Contests"],
@@ -2930,13 +2930,13 @@
     const few = out.few;
     out.tiles = {
       count: stat(N.toLocaleString("en-US"), N === 1 ? "problem" : "problems"),
-      // One line per contest it appears in (owner, 2026-11-11): "1 in 22 AIME" says more than
+      // One line per contest it appears in (owner, 2026-11-11): "1 in every 22 AIME problems" says more than
       // one figure across contests of very different sizes. A contest with only a few papers
       // in the collection gets its plain count.
       share: (() => {
         const seen = FAMILIES.map(x => [x, probs.filter(p => p.fam === x).length]).filter(x => x[1]);
         return `<div class="pf-stat pf-odds">${seen.map(([x, n], i) =>
-        `<span class="pf-odd"${famExtra(i >= CONTEST_PREVIEW, "profile-odds")}><b>${all.fam[x] >= 100 ? `1 in ${Math.max(1, Math.round(all.fam[x] / n)).toLocaleString("en-US")}` : `${n} of ${all.fam[x]}`}</b>${escapeAttr(x)}</span>`).join("")}${famMoreBtn(seen.length - CONTEST_PREVIEW, "show-more-btn pf-more", "profile-odds")}</div>`;
+        `<span class="pf-odd"${famExtra(i >= CONTEST_PREVIEW, "profile-odds")}><b>${all.fam[x] >= 100 ? `1 in every ${Math.max(1, Math.round(all.fam[x] / n)).toLocaleString("en-US")}` : `${n} of ${all.fam[x]}`}</b>${escapeAttr(x)} problems</span>`).join("")}${famMoreBtn(seen.length - CONTEST_PREVIEW, "show-more-btn pf-more", "profile-odds")}</div>`;
       })(),
       med: med != null ? stat(med, elos.length === 1 ? "rating" : "median rating") : "",
       years: stat(y0 === y1 ? y0 : `${y0}&ndash;${y1}`, y0 === y1 ? "year seen" : "years seen")
@@ -2953,7 +2953,7 @@
       const moreContests = famMoreBtn(fams.length - CONTEST_PREVIEW, "show-more-btn", "profile-contests");
       if (few) out.rows.contests = row("Contests", fams.map((x, i) =>
         `<span${famExtra(i >= CONTEST_PREVIEW, "profile-contests")}>${i ? ' <span class="pf-dot">&middot;</span> ' : ''}${famDot(x.fam)}${escapeAttr(x.fam)} <span class="pf-sub">${x.ps.map(p => "#" + p.num).join(", ")}</span></span>`).join("") + moreContests);
-      else out.rows.contests = row("Contests", `<table class="pf-table"><thead><tr><th scope="col" aria-label="Contest"></th><th class="pf-meter-cell"></th><th scope="col">Problems</th><th scope="col">${duo("Of the contest", "Share")}</th><th scope="col">${duo("Typical question", "Typical #")}</th></tr></thead><tbody>${fams.map((x, i) =>
+      else out.rows.contests = row("Contests", `<table class="pf-table"><thead><tr><th scope="col" aria-label="Contest"></th><th class="pf-meter-cell"></th><th scope="col">Problems</th><th scope="col">${duo("Of the contest", "Share")}</th><th scope="col">${duo("Usual problem number", "Usual #")}</th></tr></thead><tbody>${fams.map((x, i) =>
         `<tr${famExtra(i >= CONTEST_PREVIEW, "profile-contests")}><th scope="row">${famDot(x.fam)}${escapeAttr(x.fam)}</th><td class="pf-meter-cell"><span class="pf-meter">${sized(x) ? `<i style="width:${Math.max(2, x.share / shareMax * 100).toFixed(1)}%;background:${famColor(x.fam)}"></i>` : ""}</span></td><td>${x.ps.length.toLocaleString("en-US")}</td><td>${sized(x) ? pfPct(x.share) : `${x.ps.length} of ${all.fam[x.fam]}`}</td><td>#${x.at}</td></tr>`).join("")}</tbody></table>${moreContests}`, true);
 
       // Difficulty: the ratings in words, then their spread, stacked by contest in the colours
@@ -3811,7 +3811,7 @@
     // Not geometry-only: plenty of algebra and counting cards carry a computed figure,
     // and the Asymptote export works off the rendered SVG regardless of subject.
     const asyBtn = hasDiagram
-      ? `<button class="copy-btn copy-asy-btn" title="Copy Asymptote code for the figure">Copy Asymptote</button>`
+      ? `<button class="copy-btn copy-asy-btn" title="Copy the drawing as Asymptote code">Copy drawing code</button>`
       : "";
     const withTools = state.tools === "on";
     $content.innerHTML = `${withTools ? `<div class="detail-with-tools">` : ""}
@@ -3838,7 +3838,7 @@
           <span class="detail-actions">
             ${starBtnHtml(f.id)}
             ${addListBtnHtml(f.id)}
-            ${f.latex ? `<button class="copy-btn" data-latex="${escapeAttr(latexFor(f))}" title="Copy the LaTeX">Copy LaTeX</button>` : ""}
+            ${f.latex ? `<button class="copy-btn" data-latex="${escapeAttr(latexFor(f))}" title="Copy the formula as LaTeX">Copy formula code</button>` : ""}
             ${asyBtn}
           </span>
         </div>
@@ -4699,7 +4699,7 @@
     }
     const provisional = [...stats.subjects.values()].some(subject => subject.wins < arena.SUBJECT_PROVISIONAL);
     arenaLink.hidden = false;
-    progress.innerHTML = `<div class="arena-big">${stats.overall.rating.toLocaleString("en-US")} <small>Elo</small></div><p class="arena-note">Overall rating${provisional ? " · Provisional" : ""}</p>
+    progress.innerHTML = `<div class="arena-big">${stats.overall.rating.toLocaleString("en-US")} <small>Elo</small></div><p class="arena-note">Overall rating${provisional ? " · Early estimate" : ""}</p>
       <div data-home-rating-trend></div>`;
     const trend = progress.querySelector("[data-home-rating-trend]");
     loadAssets("arena").then(() => {
@@ -4745,7 +4745,7 @@
           <p class="hm-sub">Formulas, methods, patterns, textbooks, and real contest problems for AMC 8, AMC 10/12, AIME, and olympiad, all linked to each other.</p>
         </div>
         <nav class="hm-spaces" aria-label="Spaces">
-          ${spaceTile("arena", "Placement and rated sessions")}
+          ${spaceTile("arena", "Placement and rated sets")}
           <div class="hm-refcell">
             <span class="hm-ref-bar" aria-hidden="true">${["formulas", "methods", "patterns"].map(sp => `<i data-tint="${sp}"></i>`).join("")}</span>
             <span class="hm-ref-name">Reference</span>
@@ -4798,7 +4798,7 @@
   // it: every subject and group (and, for Methods and Patterns, every card by name).
   // Formulas list their topics rather than four hundred card names.
   const SPACE_INTROS = {
-    arena: `Establish a rating on the archive’s difficulty scale, track each subject, and use your results to choose what to study in <a href="#/learn">Learn</a> or <a href="#/practice">Practice</a>.`,
+    arena: `Solve rated sets of contest problems to get an Elo rating in each subject: the higher the number, the stronger the student. Your results show what to study in <a href="#/learn">Learn</a> or <a href="#/practice">Practice</a>.`,
     formulas: `Formulas are the facts: theorems, identities, and standard results, each with why it holds and worked examples. <a href="#/methods">Methods</a> rely on them, and every card lists the <a href="#/practice">contest problems</a> where it appears.`,
     methods: `Methods are the moves you make once you are inside a problem. Each one names the <a href="#/formulas">formulas</a> it relies on, and <a href="#/patterns">patterns</a> tell you when it is worth trying.`,
     patterns: `Patterns are the problem shapes worth recognizing before you start. Each one points to the <a href="#/methods">methods</a> worth trying, and those lead to the <a href="#/formulas">formulas</a> they use.`,
@@ -4837,7 +4837,7 @@
     practiceEligible, practiceFamsHtml, pastPapers, exactAnswerHtml, practiceMathKeysHtml, wirePracticeMathKeys, watchAnswerForm,
     mockPracticePanelHtml, wireMockPractice, savePractice, pausePractice, onPracticeSet, pullPractice,
     pastPracticeHtml, wirePracticeHistory, studyEventIncluded, studyReviewHash, mistakeReviewHtml,
-    studyTypeFilterHtml, nextStepsHtml, wireMistakeReview, practiceExplanationHtml, practiceExactLabel,
+    studyTypeFilterHtml, nextStepsHtml, wireMistakeReview, oldNamesNote, practiceExplanationHtml, practiceExactLabel,
     practiceAnswerChoices, answerBreakdown, studyItem, notifyStudyUpdate, wireResultStudy, practiceInsightsHtml,
     practiceResultRow, practiceResultsHtml, renderTopicPracticeSet, markPaperProblems,
     answeredPracticeSlugs, wireTopicPractice, cardPracticePanelHtml, wireConceptPractice, wireCardPractice
@@ -4937,7 +4937,7 @@
       reviewInsights: (outcomes, counts, href, breakdown) => practiceInsightsHtml({marks:{}},outcomes,counts,href,breakdown),
       wireResultStudy: (id, outcomes, href, initial) => wireResultStudy($content, "arena", id, outcomes, href,
         () => activity.history({kind:"problem"}), initial),
-      notifyStudyUpdate,
+      notifyStudyUpdate, oldNames: oldNamesNote,
       reviewExplanation: practiceExplanationHtml,
       mistakeReviewHtml: (outcome, retry) => mistakeReviewHtml(activity.canMarkMistake(outcome, retry), {solvedOnRetry:outcome === "correct" && retry}),
       nextStepsHtml, wireMistakeReview, studyTypeFilterHtml, studyItem,
@@ -4996,7 +4996,7 @@
             const l = route(t, x);
             return l ? `<a href="#/list/${l.id}"><span>${t === "AMC" ? "AMC 10/12" : t}</span><span class="route-card-n">${liveCount(l)}</span></a>` : "";
           }).join("")}</div></div>`).join("")}</div>
-          <p class="route-note">Each route builds on the one above it: the AIME route lists only what is new beyond the AMC 10/12 route, and the Olympiad route only what is new beyond the AIME, with a few cards repeated where a level uses the same card in a broader way.</p>
+          <p class="route-note">Each list builds on the one above it: AIME lists only what is new after AMC 10/12, and Olympiad only what is new after AIME. A few cards come back where a level uses them in a broader way.</p>
           <div class="pl-kinds">${LIST_KINDS.filter(([k]) => k !== "route").map(([k, label]) => {
             const ls = BUILTIN_LISTS.filter(l => l.kind === k);
             return ls.length ? `<div class="pl-kind"><div class="pl-kind-title">${label}</div><div class="pl-list">${ls.map(listLink).join("")}</div></div>` : "";
@@ -5017,7 +5017,7 @@
             <div class="practice-topic-search"><input id="topic-name" class="set-find-input" type="search" name="topic" placeholder="Search a topic…" required autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="practice-topic-options" aria-describedby="topic-practice-status">
             <div id="practice-topic-options" class="set-find-list" role="listbox" aria-label="Topics" hidden></div></div>
             ${practiceFamsHtml()}
-            <div class="rand-diff"><label for="topic-count">Questions</label>
+            <div class="rand-diff"><label for="topic-count">Problems</label>
               <input id="topic-count" type="range" name="count" min="1" max="30" value="5"><output id="topic-count-value" for="topic-count">5</output></div>
             <div class="rand-diff"><label for="topic-band">Difficulty</label>
               <input id="topic-band" type="range" name="difficulty" min="0" max="5" value="0"><output id="topic-band-value" for="topic-band">Any</output></div>
@@ -5154,6 +5154,14 @@
     ALL_TAGS_CACHE = [...m.values()];
     return ALL_TAGS_CACHE;
   }
+  // About twenty of the most used tags, one for each beginning ("recursion" stands for "recursive" too).
+  function popularTags(selected) {
+    const seen = new Set();
+    return suggestTags("", selected, 200).filter(t => {
+      const start = t.label.slice(0, 5);
+      return !seen.has(start) && seen.add(start);
+    }).slice(0, 20);
+  }
   function suggestTags(q, selected, limit) {
     q = (q || "").toLowerCase().trim();
     const chosen = new Set([...selected].map(tagKey)), key = tagKey(q);
@@ -5199,7 +5207,7 @@
     if (selWrap) selWrap.hidden = advDraft.tags.size === 0;
     if (label) label.textContent = q ? "Matching tags" : "Popular tags";
     if (grid) {
-      const opts = suggestTags(q, advDraft.tags, 160);
+      const opts = q ? suggestTags(q, advDraft.tags, 160) : popularTags(advDraft.tags);
       grid.innerHTML = opts.length ? opts.map(advTagChipHtml).join("") : `<div class="adv-tag-empty">No matching tags.</div>`;
     }
     const apply = advEl.querySelector("#adv-apply");
@@ -5207,7 +5215,7 @@
       const empty = advDraft.tags.size === 0;
       apply.disabled = empty;
       const n = advTagCount();
-      apply.textContent = empty ? "Select tags" : `Show ${n} card${n === 1 ? "" : "s"}`;
+      apply.textContent = empty ? "Pick a tag" : `Show ${n} card${n === 1 ? "" : "s"}`;
     }
   }
 
@@ -5237,6 +5245,7 @@
           <button class="modal-close" aria-label="Close">${uiIcon("close")}</button>
         </div>
         <div class="adv-tagpick">
+          <p class="adv-tag-note">Pick tags to find cards. With several, you see the cards that have any of them.</p>
           <input class="adv-tag-search" id="adv-tag-search" type="search" placeholder="Search tags&hellip; (e.g. &ldquo;circle&rdquo;, &ldquo;modular&rdquo;, &ldquo;recursion&rdquo;)" aria-label="Search tags" autocomplete="off">
           <div class="adv-lists">
             <div class="adv-selected-wrap" id="adv-selected-wrap" hidden>
@@ -5251,7 +5260,7 @@
         </div>
         <div class="settings-actions adv-modal-actions">
           <button class="settings-reset" id="adv-reset">Clear</button>
-          <button class="adv-apply" id="adv-apply" disabled>Select tags</button>
+          <button class="adv-apply" id="adv-apply" disabled>Pick a tag</button>
         </div>
       </div>`;
     document.body.appendChild(advEl);
@@ -5707,7 +5716,7 @@
 
 
 
-  const LIST_KINDS = [["route", "Study Routes"], ["core", "Starting Points"],
+  const LIST_KINDS = [["route", "Study Lists"], ["core", "Starting Points"],
                       ["configuration", "Configurations"], ["thinking", "Ways of Thinking"], ["curiosity", "Curiosities"]];
 
   function buildSidebar() {
@@ -6011,6 +6020,7 @@
     el.remove();
     releaseModal(el, restore);
   }
+  const labelSample = tier => `<span class="tagpill tagpill-${tier}"><span class="tp-tier">${TIER_LABELS[tier][0]}</span></span>`;
   function openSpaceInfo(button) {
     closeSpaceInfo();
     const name = button.dataset.info;
@@ -6026,6 +6036,14 @@
         <div class="info-body">
           <p class="info-ask">${SPACES[name].ask}</p>
           <p class="info-intro">${SPACE_INTROS[name]}</p>
+          ${SPACE_SECTIONS[name] ? "" : `<div class="info-label">The label on a card</div>
+            <dl class="info-labels">
+              <div><dt>${labelSample("amc")}</dt><dd>You first need this card for the AMC 10 or 12.</dd></div>
+              <div><dt>${labelSample("aime-early")}</dt><dd>You first need it for AIME problems 1 to 10.</dd></div>
+              <div><dt>${labelSample("aime-late")}</dt><dd>You first need it for AIME problems 11 to 15.</dd></div>
+              <div><dt>${labelSample("olympiad")}</dt><dd>It goes beyond the AMC and AIME.</dd></div>
+              <div><dt>HIGH, MED, LOW</dt><dd>${CARD_LABEL_NOTES.importance}</dd></div>
+            </dl>`}
           ${SPACE_SECTIONS[name] ? "" : `<div class="info-label">Recently opened</div>
             ${recent ? `<div class="rc-list info-recent">${recent}</div>` : `<p class="hp-empty">Nothing opened here yet.</p>`}`}
         </div>
@@ -6410,18 +6428,26 @@
     if (!settingsEl) return;
     const af = state.filter;
     // Each chip says whether it is on to a screen reader as well as by its colour.
+    settingsEl.querySelector("#s-state").textContent = filterActive()
+      ? "Choices that aren’t blue are hidden. Tap one to show those cards again."
+      : "Every card is shown now. Tap a choice to hide those cards.";
     settingsEl.querySelectorAll("[data-tier]").forEach(b => { const on = af.tiers.has(b.dataset.tier); b.classList.toggle("active", on); b.setAttribute("aria-pressed", String(on)); });
     settingsEl.querySelectorAll("[data-imp]").forEach(b => { const on = af.importances.has(b.dataset.imp); b.classList.toggle("active", on); b.setAttribute("aria-pressed", String(on)); });
   }
   function afterFilterChange() {
     saveSettings(); updateGearActive(); render(); refreshSettingsControls();
   }
+  // What the two halves of a card's label mean, in Filters and in About.
+  const CARD_LABEL_NOTES = {
+    aime: "AIME Early means AIME problems 1 to 10, and AIME Late means 11 to 15.",
+    importance: "How much a card matters in its group, not how hard it is. Learn the High ones first."
+  };
   function openSettings() {
     if (settingsEl) { closeSettings(); return; }
     const counts = filterCounts();
     const af = state.filter;
-    const TIER_NAMES = { "amc": "AMC", "aime-early": "AIME Early", "aime-late": "AIME Late", "olympiad": "Olympiad" };
-    const IMP_NAMES = { high: "High", medium: "Medium", low: "Low", lower: "Lower", lowest: "Lowest" };
+    const TIER_NAMES = { "amc": "AMC", "aime-early": "AIME Early (AIME-E)", "aime-late": "AIME Late (AIME-L)", "olympiad": "Olympiad" };
+    const IMP_NAMES = { high: "High", medium: "Medium (MED)", low: "Low", lower: "Lower", lowest: "Lowest" };
     const chips = (keys, names, set, attr, count) => keys.map(k =>
       `<button type="button" class="filter-chip${set.has(k) ? " active" : ""}" aria-pressed="${set.has(k)}" data-${attr}="${k}">${names[k]} <span class="fc-count">${count[k] || 0}</span></button>`).join("");
     settingsEl = document.createElement("div");
@@ -6433,19 +6459,23 @@
           <button class="modal-close" aria-label="Close">${uiIcon("close")}</button>
         </div>
         <div class="settings-body">
+          <p class="filter-state" id="s-state" role="status"></p>
           <div class="settings-group">
-            <div class="settings-group-title">Contest tier</div>
+            <div class="settings-group-title">Contest</div>
+            <p class="filter-note">Where you first need a card. ${CARD_LABEL_NOTES.aime}</p>
             <div class="filter-chips" id="s-tiers">${chips(TIER_KEYS, TIER_NAMES, af.tiers, "tier", counts.tiers)}</div>
           </div>
           <div class="settings-group">
-            <div class="settings-group-title">Importance within its subsection</div>
+            <div class="settings-group-title">Importance</div>
+            <p class="filter-note">${CARD_LABEL_NOTES.importance}</p>
             <div class="filter-chips" id="s-imps">${chips(IMP_TIERS, IMP_NAMES, af.importances, "imp", counts.importances)}</div>
-            <p class="settings-hint">Filters apply everywhere cards are listed by subject, group, or topic, and the sidebar counts follow them. At least one choice in each row stays on.</p>
+            <p class="settings-hint">Filters work wherever cards are listed, and the counts in the sidebar follow them. At least one choice in each row stays on.</p>
           </div>
           <div class="settings-actions"><button class="settings-reset" id="s-reset">Reset filters</button></div>
         </div>
       </div>`;
     document.body.appendChild(settingsEl);
+    refreshSettingsControls();
     settingsEl.addEventListener("click", onSettingsClick);
     trapModal(settingsEl);
     setTimeout(() => document.addEventListener("keydown", onSettingsKey, true), 0);
@@ -6585,13 +6615,13 @@
         const asy = svgs.length === 1 ? svgToAsy(svgs[0]) : svgs.map((g, i) =>
           `// ---------- figure ${i + 1} of ${svgs.length} ----------\n${svgToAsy(g)}`
         ).join("\n\n");
-        copyInto(asyBtn, asy, "Copy Asymptote");
+        copyInto(asyBtn, asy, "Copy drawing code");
       }
       return;
     }
     const btn = e.target.closest(".copy-btn");
     if (btn) {
-      copyInto(btn, toCopyLatex(btn.dataset.latex), "Copy LaTeX");
+      copyInto(btn, toCopyLatex(btn.dataset.latex), "Copy formula code");
       return;
     }
     const starBtn = e.target.closest(".star-btn");

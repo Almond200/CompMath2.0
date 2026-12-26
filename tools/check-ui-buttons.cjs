@@ -185,7 +185,7 @@ for(const theme of ['light','dark']){
     const page=await open(browser,{theme});
     await page.goto(base+'/#/formulas/geometry');await page.locator('.addlist-btn').first().waitFor();
     eq(await style(page.locator('.addlist-btn').first(),'borderTopLeftRadius'),'9px',`add-to-list has 9px corners (${theme})`);
-    // Copy LaTeX lives on a card's own page.
+    // Copy formula code lives on a card's own page.
     await page.goto(base+'/#/f/pythagorean-theorem');const copy=page.locator('.detail-head .copy-btn').first();await copy.waitFor();
     eq(await style(copy,'borderTopLeftRadius'),'9px',`Copy has 9px corners (${theme})`);
     await page.goto(base+'/#/list/route-amc-geometry');await page.locator('#content h1, #content h2').first().waitFor();await page.waitForTimeout(300);
@@ -306,7 +306,7 @@ for(const theme of ['light','dark']){
     for(let i=0;i<70;i++)await chips.first().click();
     const h=await modal.evaluate(m=>{const r=q=>m.querySelector(q).getBoundingClientRect().height,sel=m.querySelector('#adv-tag-selected');return {all:r('.adv-lists'),sel:r('#adv-selected-wrap'),grid:r('.adv-grid-wrap'),scrolls:sel.scrollHeight>sel.clientHeight+1,last:sel.lastElementChild.getBoundingClientRect().bottom<=sel.getBoundingClientRect().bottom+1};});
     ok(h.sel<=h.all/2+1,`selected tags take at most half the space (${theme}): ${JSON.stringify(h)}`);
-    ok(h.grid>=h.all/2-16,`Popular tags keeps at least half (${theme}): ${JSON.stringify(h)}`);
+    ok(h.grid>=h.all/2-16,`The popular tags keep at least half (${theme}): ${JSON.stringify(h)}`);
     ok(h.scrolls&&h.last,`the selected tags scroll, showing the newest (${theme})`);
     await page.keyboard.press('Escape');
     // New list: only the X, no Cancel; Import a list has Back, which returns to the two choices.
