@@ -503,8 +503,8 @@
     const ids = [...essential], left = ids.filter(id => { const c = progress().checks[answerKey(id)] || {}; return !c.a && !c.open; });
     if (left.length === ids.length) return `Start with ${passLink(left[0])}.`;
     const missed = ids.filter(id => savedFor(id, chapter.items[id]).ok === false);
-    return `You have tried ${ids.length - left.length} of ${ids.length}. ${left.length ? `Next: ${passLink(left[0])}.`
-      : missed.length ? `${missed.length} ${missed.length === 1 ? "is" : "are"} not correct yet. Go back to ${passLink(missed[0])}.` : ""}`;
+    return `You have tried ${ids.length - left.length} of ${ids.length} first pass problems. ${left.length ? `Next: ${passLink(left[0])}.`
+      : missed.length ? `${missed.length} ${missed.length === 1 ? "is" : "are"} not correct yet. Start by reviewing ${passLink(missed[0])}.` : ""}`;
   }
   const passLink = id => `<a class="cp-ref" href="${hashFor(book, chap, curPage)}" data-cp-anchor="cp-${id}">${esc(labels[id])}</a>`;
   function itemHtml(id) {

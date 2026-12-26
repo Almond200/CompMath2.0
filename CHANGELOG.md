@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Clearer words for the first pass through a long textbook set (Claude, 2026-12-26; asked for by the owner).** The line under Practice now reads "You have tried 6 of 6 first pass problems. 2 are not correct yet. Start by reviewing Practice Problem 2.101."
+
 **The final audits from the owner's friend, checked and worked through (Claude, 2026-12-26; asked for by the owner).** Every reported fault was real and was reproduced first. What was left out, and why, is in [the audit record](docs/history/audits/app.md#final-set-of-audits-by-the-owners-friend-2026-12-26).
 - *Exact answers in the textbooks:* fractions and whole numbers are compared exactly, as in Practice. Before, 0 counted for 1/2^2012 and 2/3 for 2/3 + (1/4)^2013/3, because both were rounded first. So a decimal such as 0.3333333333 no longer counts for 1/3. An answer checked earlier is graded again when it is shown.
 - *Percentages:* 1500% no longer counts where the answer is 15 percent; 15 and 15% do.
