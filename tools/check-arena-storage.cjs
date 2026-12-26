@@ -549,9 +549,100 @@ async function checkPlacementResume(browser) {
   await page.close();
 }
 
+// A rated set open in two tabs: each shows the draft that will be graded, and typing in one is never undone by the other.
+// A `deaf` tab misses the notice of a change, as a tab asleep in the background can, and catches up when it is shown
+// again or when Submit set is pressed.
+async function checkDraftInTwoTabs(browser) {
+  const [typed, lettered] = ['2019-lehigh-math-contest-7','2018-amc-10a-2'];
+  for (const deaf of [false,true]) {
+    const context = await browser.newContext(), errors = [];
+    const open = async (index, isDeaf) => {
+      const page = await context.newPage();
+      page.on('pageerror',e => errors.push(e.message));
+      if (isDeaf) await page.addInitScript(() => {
+        const listen = BroadcastChannel.prototype.addEventListener;
+        BroadcastChannel.prototype.addEventListener = function (type, ...rest) { if (type !== 'message') listen.call(this,type,...rest); };
+      });
+      await page.goto(base + '/#/arena' + index);
+      return page;
+    };
+    const a = await open('',deaf);
+    await a.locator('#arena-start').waitFor();
+    await a.evaluate(slugs => Arena.change(state => {
+      for (let i = 0; i < 15; i++) state.events.push({session:'placed', slug:'2018-amc-12a-' + (i+1), identity:'placed-' + i, elo:1200,
+        subjects:['alg'], outcome:i % 2 ? 'correct' : 'incorrect', answer:'A', at:1000+i, placement:true, placementSize:15});
+      Arena.start(state,'alg','matched',2);
+      Arena.openRound(state,state.session.id,slugs.map(slug => ({slug, identity:Arena.canonical(slug), elo:900, subjects:['alg']})));
+    }),[typed,lettered]);
+    await a.goto(base + '/#/arena/session');
+    const box = page => page.locator('#practice-answer');
+    const label = (page, i) => page.locator(`.arena-set-nav [data-problem-index="${i}"]`).getAttribute('aria-label');
+    const shows = (page, value) => page.waitForFunction(v => document.querySelector('#practice-answer')?.value === v,value);
+    const labeled = (page, text) => page.getByRole('link',{name:text,exact:true}).waitFor();
+    const stored = (page, i, value) => page.waitForFunction(async ([i,v]) => (await Arena.read()).session.round.items[i].draft === v,[i,value]);
+    const wake = page => page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
+    await box(a).fill('8');
+    await labeled(a,'Problem 1, Draft saved');
+    await box(a).fill('');
+    await labeled(a,'Problem 1, Unanswered');
+    await box(a).fill('8');
+    await stored(a,0,'8');
+    const b = await open('/session',false);
+    await shows(b,'8');
+    await box(b).fill('');
+    await box(b).pressSequentially('1234567');
+    await stored(b,0,'1234567');
+    assert.equal(await box(b).inputValue(),'1234567','the other tab never writes over what is being typed');
+    if (deaf) { assert.equal(await box(a).inputValue(),'8'); await wake(a); }
+    await shows(a,'1234567');
+    assert.equal(await a.locator('.practice-answer-preview .katex-html').innerText(),'1234567');
+    // Lettered answers, and the number of a problem that isn't open.
+    await b.getByRole('link',{name:/^Problem 2,/}).click();
+    await b.locator('[data-practice-answer="C"]').click();
+    await stored(b,1,'C');
+    if (deaf) await wake(a);
+    await labeled(a,'Problem 2, Draft saved');
+    await a.getByRole('link',{name:/^Problem 2,/}).click();
+    await a.locator('[data-practice-answer="C"][aria-checked="true"]').waitFor();
+    await b.locator('[data-practice-answer="D"]').click();
+    await stored(b,1,'D');
+    if (deaf) await wake(a);
+    await a.locator('[data-practice-answer="D"][aria-checked="true"]').waitFor();
+    assert.equal(await a.locator('.arena-response [aria-checked="true"]').count(),1);
+    // An answer that could not be saved stays on the screen, with the message about it.
+    await a.getByRole('link',{name:/^Problem 1,/}).click();
+    await shows(a,'1234567');
+    await a.evaluate(() => { window.keepSave = StudyStorage.editArenaSession; StudyStorage.editArenaSession = () => Promise.reject(Error('full')); });
+    await box(a).fill('55');
+    await a.waitForTimeout(100);
+    await wake(a);
+    await a.waitForTimeout(100);
+    assert.equal(await box(a).inputValue(),'55','an unsaved answer is not replaced by the older saved one');
+    await a.evaluate(() => { StudyStorage.editArenaSession = window.keepSave; });
+    await box(a).fill('8');
+    await stored(a,0,'8');
+    // Submit set shows the newest draft before it asks, and that one is graded, once.
+    await b.getByRole('link',{name:/^Problem 1,/}).click();
+    await shows(b,'8');
+    await box(b).fill('7');
+    await stored(b,0,'7');
+    if (deaf) assert.equal(await box(a).inputValue(),'8');
+    await a.getByRole('button',{name:'Submit set'}).click();
+    await a.getByRole('dialog').getByRole('button',{name:'Submit set'}).waitFor();
+    assert.equal(await box(a).inputValue(),'7');
+    assert.equal(await label(a,1),'Problem 2, Draft saved');
+    await a.getByRole('dialog').getByRole('button',{name:'Submit set'}).click();
+    await a.locator('.practice-result-row').first().waitFor();
+    const graded = (await a.evaluate(() => Arena.read())).events.slice(15);
+    assert.deepEqual(graded.map(e => [e.slug,e.answer]),[[typed,'7'],[lettered,'D']]);
+    assert.deepEqual(errors,[]);
+    await context.close();
+  }
+}
+
 (async () => {
   const browser = await chromium.launch({...(process.env.CHROME ? {executablePath:process.env.CHROME} : {})});
-  try { await checkAnchorReview(browser); await checkReviewGradingNote(browser); await check(browser); await checkPoolAndSubmission(browser); await checkPlacementResume(browser); }
+  try { await checkAnchorReview(browser); await checkReviewGradingNote(browser); await check(browser); await checkPoolAndSubmission(browser); await checkPlacementResume(browser); await checkDraftInTwoTabs(browser); }
   finally { await browser.close(); }
-  console.log('Arena storage, retries, subject filters, review links, external statements and automatic submission passed.');
+  console.log('Arena storage, retries, subject filters, review links, external statements, automatic submission and drafts in two tabs passed.');
 })().catch(error => { console.error(error); process.exitCode = 1; });

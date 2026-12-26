@@ -4881,7 +4881,7 @@
       else if (["list", "lists", "learn"].includes(getRoute().type) && !document.activeElement?.closest("input, textarea, [contenteditable='true']")) render();
     }
   });
-  // Cross-tab updates to a draft alone can leave the active text input mounted.
+  // Cross-tab updates to a draft alone leave the active text input mounted.
   window.addEventListener("storage", event => {
     if (event.key === practiceSessions.KEY || event.key === activity.KEY || event.key === window.Arena.KEY) notifyStudyUpdate();
     if (event.key !== window.Arena.KEY || !/^#\/arena(?:\/session(?:\/\d+)?)?$/.test(location.hash)) return;
@@ -4894,7 +4894,7 @@
     render();
   });
   if (studyStore.enabled) studyStore.subscribe(kind => {
-    if (kind === "draft") return;
+    if (kind === "draft") return window.ArenaView?.draftsChanged();   // Arena's code loads with its first page
     notifyStudyUpdate();
     if (kind === "arena" && /^#\/arena(?:\/session(?:\/\d+)?)?$/.test(location.hash)) render();
   });
@@ -5366,6 +5366,7 @@
   function renderListAddResults(box, listId, q) {
     const results = box.querySelector(".list-add-results");
     const query = (q || "").trim();
+    box.dataset.query = query;
     if (!query) { results.hidden = true; results.innerHTML = ""; return; }
     const l = getList(listId);
     const inThisList = id => !!l && l.ids.indexOf(id) !== -1;
@@ -6676,8 +6677,10 @@
     if (addRow) {
       const box = addRow.closest("[data-list-add]");
       const listId = box.dataset.listAdd, fid = addRow.dataset.listAddId;
-      toggleMembership(listId, fid);
       const q = box.querySelector(".list-add-input").value;
+      // The rows are still those of the last search for a moment after the text changes. Such a click adds nothing.
+      if (q.trim() !== box.dataset.query) { clearTimeout(listAddTimer); renderListAddResults(box, listId, q); return; }
+      toggleMembership(listId, fid);
       // Re-render the list so the count and the card grid pick the change up, then put the
       // search box back the way it was so several cards can be added in one go.
       render();

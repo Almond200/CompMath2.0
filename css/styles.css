@@ -4928,8 +4928,9 @@ dialog.qf-dialog[open] { grid-template-rows: auto auto auto minmax(0, 1fr); }
 html .content:has(> .qf-page) { padding-bottom: 24px; }
 .qf-play { display: flex; flex-direction: column; min-height: min(860px, calc(100vh - var(--topbar-h) - 48px)); }
 .qf-play.qf-page-done { min-height: 0; }
-.qf-bar { display: flex; align-items: baseline; justify-content: space-between; gap: var(--sp-4); }
-.qf-bar h1 { margin: 0; font-size: calc(var(--fs-6xl) * var(--tx)); font-weight: 700; line-height: 1.25; }
+/* The clock and the count go below the name together when the name's longest word leaves them too little room. */
+.qf-bar { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 var(--sp-4); }
+.qf-bar h1 { flex: 1 1 0; min-width: min-content; margin: 0; font-size: calc(var(--fs-6xl) * var(--tx)); font-weight: 700; line-height: 1.25; }
 .qf-count { color: var(--text-dim); font-size: calc(var(--fs-md) * var(--tx)); font-weight: 600; white-space: nowrap; }
 .qf-clock { display: inline-block; margin-right: var(--sp-4); color: var(--text); font-variant-numeric: tabular-nums; }
 .qf-clock.qf-late { color: var(--wrong-ink); }

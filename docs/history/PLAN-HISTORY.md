@@ -14,7 +14,7 @@ A third set of audits by the friend is worked through too (2026-12-26; [AUDITS.m
 
 The friend's final set is worked through as well (2026-12-26; [AUDITS.md](audits/app.md#final-set-of-audits-by-the-owners-friend-2026-12-26)): exact answers in the textbooks, importing practice sets, failed saves, the starting level of recommended sets and scores that wait for a self-check.
 
-Its update of the same day is done too ([AUDITS.md](audits/app.md#update-of-the-final-audits-by-the-owners-friend-2026-12-26)): degrees inside sin, cos and tan in the textbooks, and review tasks that stay with their own problem.
+Its update of the same day is done too ([AUDITS.md](audits/app.md#update-of-the-final-audits-by-the-owners-friend-2026-12-26)): degrees inside sin, cos and tan in the textbooks, and review tasks that stay with their own problem. So is the second update, also of the same day ([AUDITS.md](audits/app.md#second-update-of-the-final-audits-by-the-owners-friend-2026-12-26)): Arena drafts in two tabs, three repairs to quizzes and the search that adds to a list.
 
 Finished before it, 2026-12-26: the friend's follow-up audit ([AUDITS.md](audits/app.md#follow-up-audit-by-the-owners-friend-2026-12-26)), and before it brief solutions with the full treatment for all 232 problems that had neither a solution of ours nor a linked one ([PLAN-HISTORY.md](PLAN-HISTORY.md)).
 
