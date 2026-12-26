@@ -36,7 +36,7 @@
   const OPTIONAL_WAIT = 1500;
   function loadAssets(group) {
     const srcs = assetGroups.get(group), needed = Promise.all(srcs.filter(src => !optionalAssets.has(src)).map(loadAsset));
-    const late = needed.then(() => new Promise(resolve => setTimeout(resolve, OPTIONAL_WAIT)));
+    const late = needed.then(() => new Promise(resolve => setTimeout(resolve, OPTIONAL_WAIT)), () => {});
     return Promise.all([needed, ...srcs.filter(src => optionalAssets.has(src)).map(src =>
       Promise.race([loadAsset(src).catch(() => {}), late]).then(() => { loadedAssets.add(src); }))]);
   }
