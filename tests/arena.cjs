@@ -235,6 +235,11 @@ async function checkHistory() {
   assert.equal(practicePriority({geo:{rating:1350}},'cp'),'cp','a long gap can outweigh a moderate rating difference');
   assert.equal(practicePriority({nt:{wins:3}}),'nt','a provisional subject gets a boost');
   assert.equal(practicePriority({cp:{count:7}}),'cp','fewer rated attempts make a subject a better next choice');
+  // Straight after placement all four ratings are equal, so the placement answers choose.
+  const placedPoints = subjectIds.map(id => ({calibration:true,
+    event:{subjects:[id],outcome:id === 'cp' ? 'incorrect' : 'correct',elo:1500,answer:'1',at:nowForStudy}}));
+  assert.equal(A.suggestedSubject({overall:{rating:1500},baseline:{rating:1500},points:placedPoints,
+    subjects:new Map(subjectIds.map(id => [id,{rating:1500,count:0,wins:0}]))},nowForStudy),'cp','placement misses guide the first suggestion');
   const studyHistory = [
     ...Array.from({length:4},(_,i) => ({kind:'problem',source:'arena',item:'old-'+i,outcome:'incorrect',at:i*day})),
     {kind:'problem',source:'arena',item:'today',outcome:'incorrect',at:nowForStudy}

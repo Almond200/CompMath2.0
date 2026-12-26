@@ -42,6 +42,16 @@
     const band = range(pool, id);
     return band ? pool.filter(p => Number.isFinite(p.elo) && p.elo >= band.low && p.elo <= band.high) : [];
   }
+  // The level to start a student rated `elo` at, as its place in `levels`: the nearest interval that
+  // can fill a set of `size`, else the nearest with any problem, else Any.
+  function levelNear(pool, elo, size = 5) {
+    if (!Number.isFinite(elo)) return 0;
+    const bands = ranges(pool).map((band, i) => band && { i, count: filter(pool, levels[i + 1].id).length,
+      gap: Math.max(band.low - elo, elo - band.high, 0) }).filter(band => band?.count);
+    const full = bands.filter(band => band.count >= size);
+    const best = (full.length ? full : bands).sort((a, b) => a.gap - b.gap || a.i - b.i)[0];
+    return best ? best.i + 1 : 0;
+  }
   function describe(pool, level, scope = 'this selection') {
     const id = normalize(level), label = levels.find(l => l.id === id)?.label;
     const bands = ranges(pool), available = bands.filter(Boolean);
@@ -66,7 +76,7 @@
     const elo = p => Number.isFinite(p.elo) ? p.elo : Infinity;
     return pool.slice().sort((a, b) => elo(a) - elo(b) || String(a.slug).localeCompare(String(b.slug)));
   }
-  const api = { levels, ratingFor, ranges, range, describe, filter, pick, order };
+  const api = { levels, ratingFor, ranges, range, levelNear, describe, filter, pick, order };
   if (typeof module !== 'undefined') module.exports = api;
   else root.ProblemDifficulty = api;
 })(typeof window === 'undefined' ? globalThis : window);

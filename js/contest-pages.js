@@ -986,17 +986,19 @@ window.AppContestPages = function (app) {
     const links = (window.MATH_LESSON_LINKS.topic[id] || []).map(code => studyLessonLink(textbookPage(code)));
     return links.length ? `<section class="topic-lessons"><h3 class="pp-h">Textbook sections</h3>${resourceList(links)}</section>` : "";
   }
+  // A recommendation carries the student's rating, so Practice opens at that level.
+  const eloQuery = elo => Number.isFinite(elo) ? "?elo=" + Math.round(elo) : "";
   // A list that holds both kinds of link names each one's kind: "Topic: ", "Card: ".
-  function topicPracticeLink(id, prefix = "Practice ") {
+  function topicPracticeLink(id, prefix = "Practice ", elo) {
     if (!TOPIC_NODES.has(id)) return "";
     const topic = [...topicPath(id)].reverse().find(n => !app.problemsReady || topicProblems(n.id).some(practiceEligible));
-    return topic ? `<a data-topic-preview="${topic.id}" href="#/practice/topic/${topic.id}">${prefix}${topicLabel(topic)}</a>` : "";
+    return topic ? `<a data-topic-preview="${topic.id}" href="#/practice/topic/${topic.id}${eloQuery(elo)}">${prefix}${topicLabel(topic)}</a>` : "";
   }
-  function cardPracticeLink(id, label, topicPrefix) {
+  function cardPracticeLink(id, label, topicPrefix, elo) {
     if (app.problemsReady && !(app.PROBLEMS_BY_CARD[id] || []).some(practiceEligible)) {
-      return topicPracticeLink(window.MATH_TOPIC_HOMES[id], topicPrefix);
+      return topicPracticeLink(window.MATH_TOPIC_HOMES[id], topicPrefix, elo);
     }
-    return `<a data-practice-card="${id}" href="#/practice/card/${id}">${label}</a>`;
+    return `<a data-practice-card="${id}" href="#/practice/card/${id}${eloQuery(elo)}">${label}</a>`;
   }
   function cardPracticeResource(id) {
     const link = cardPracticeLink(id, "Build a practice set for this card");

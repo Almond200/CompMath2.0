@@ -231,7 +231,8 @@
     return `<div class="arena-study-list">${rows.map(r => {
       const item = ctx.studyItem(r);
       const lesson = r.kind === 'topic' ? ctx.studyLink(r.id, r.missedSlug, ctx.studyRating?.(r.id)) : '';
-      const practice = r.kind === 'topic' ? ctx.practiceLink(r.id) : r.kind === 'card' ? ctx.studyCardPractice(r.id) : '';
+      const practice = r.kind === 'topic' ? ctx.practiceLink(r.id, undefined, ctx.studyRating?.(r.id)) :
+        r.kind === 'card' ? ctx.studyCardPractice(r.id, ctx.studyRating?.(window.MATH_TOPIC_HOMES[r.id])) : '';
       return `<article class="arena-study-row"><div><h4>${item.kind} to revisit · ${item.link}</h4>
         <p class="arena-note">${studyReasonHtml(ctx,r.examples)}${r.task ? " " + ctx.escape(r.task) : r.reported ? " You also selected this skill in a follow-up." : ""}</p></div>
         <ul class="study-links">
@@ -287,7 +288,7 @@
     const delta = latest && postPlacement.filter(p => p.event.session === latest.event.session).reduce((sum,p) => sum + p.delta, 0);
     const opts = new Map(ctx.roots.map(n => [n.id, ctx.topicLabel(n)]));
     const rated = active ? !s.placement : placed;
-    const suggestion = rated ? opts.get(A.suggestedSubject(stats)) : "";
+    const suggested = rated ? A.suggestedSubject(stats) : '', suggestion = opts.get(suggested) || '';
     const subjectTrends = new Map([...opts.keys()].map(id => [id,ratingHistory(stats,id)]));
     const title = !placed ? 'Find your starting rating' : 'Your rating';
     ctx.container.innerHTML = `<div class="space-home arena">${overviewHeader}
@@ -309,7 +310,7 @@
       ${active ? `<p class="arena-note">${s.placement ? 'Mixed subjects' : (opts.get(s.focus) || 'Mixed subjects') + ' · ' + paceNames[s.pace]} · ${s.round ? s.placement ? s.length + ' problems · Untimed' : s.round.items.length + ' problems · ' + s.round.limitMs / 60000 + ' min' : (s.length - A.remaining(state)) + ' of ' + s.length + ' answered'}</p>
         <div class="arena-resume"><a class="hp-btn arena-primary" href="${sessionUrl}">${A.remaining(state) ? (s.placement ? 'Resume placement' : 'Resume session') : 'View results'} ${ctx.icon('arrow-right')}</a>
         ${s.round && !s.placement ? '<span class="arena-resume-time"><span class="arena-clock" aria-label="Time remaining" role="timer"></span> left</span>' : ''}</div>` :
-        `<form id="arena-start">${placed ? `${selector('focus', 'Subject', [...opts], opts.has(prev.focus) ? prev.focus : opts.keys().next().value)}
+        `<form id="arena-start">${placed ? `${selector('focus', 'Subject', [...opts], opts.has(prev.focus) ? prev.focus : suggested)}
         ${selector('pace','Difficulty',Object.entries(paceNames),prev.pace || 'matched')}
         ${selector('length','Problems',A.LENGTHS.map(n => [String(n), String(n)]), String(A.LENGTHS.includes(prev.length) ? prev.length : 5))}<p class="arena-note" data-arena-target aria-live="polite"></p>` :
         `<p class="arena-note">Work at your own pace.</p>${t.count ? '' : selector('level','Your experience',[['easy','I’m new to math competition'],['usual','I have some experience']],'usual')}${t.count ? '' : '<p class="arena-note">If you’re new, your first problems will be easier, and they get harder as you solve them. Your final rating should come out about the same whichever you pick.</p>'}`}

@@ -1114,6 +1114,8 @@ Which color a control lights up in depends on where it lives (owner, 2026-11-08 
 ### Practice, mocks and review
 
 - **The three entry panels** (Practice a concept, Mock a contest, Contests) share heading font, weight and size, panel padding and subtitle style: `.practice-panel-intro` for each subtitle, 6px above and 12px below. Learn's Textbooks and Lists panels both use `learn-note` subtitles.
+- **Recommended practice starts at the student's level** (owner, 2026-12-26): a practice link in Home's Recommended for you or Arena's What to study carries the student's rating in that subject (`?elo=`). Practice then opens at the nearest difficulty level that can fill a set, says so, and leaves the slider free. Links from cards and topics open at Any.
+- **A timed Arena set that is still running** stands first under Home's Continue studying, with its clock (owner, 2026-12-26).
 - **Choosing a topic.** The topic field starts empty, with Search a topic… as its placeholder. Its suggestions look like those of Settings, with the first result highlighted and at most seven shown, without a scrollbar of their own; typing, the arrow keys, Enter, Escape and leaving the field all work. LaTeX is typeset in this field's suggestions (not in the main search's), and the original string stays the chosen value. The choice of a whole subject reads "Mixed subjects."
 - **During a set:**
   - The header says Practice set · Topic, with the numbered problems, the count of answers, and Save and exit and Finish and review. The Back to Practice link at the top left does the same as Save and exit on purpose; keep both.
