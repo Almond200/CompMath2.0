@@ -16,6 +16,6 @@ A second, separate choice: G3.10.3, Existence of a smallest enclosing disk, is a
 
 Looked at and best kept: C3.8.3 (Prüfer codes), G2.1.5 (dodecagons), G2.11.7 (coordinates in space), G2.14.6 (matrices in space), G3.2.6 (the orthic triangle's perimeter).
 
-**Everything below is settled and kept as the record of what was decided. Words such as "waits for the owner's review", "in preview" or "proposed" inside an entry are of its date.
+Everything below is settled and kept as the record of what was decided. Words such as "waits for the owner's review", "in preview" or "proposed" inside an entry are of its date.
 
 A new question goes here, under this heading. A new card takes the next free number, **P88**, and a new topic-tree node **TQ22**, in the tables of "Settled, November and December 2026", newest first.
