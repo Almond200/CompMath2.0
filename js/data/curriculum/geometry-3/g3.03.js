@@ -326,7 +326,9 @@ To find a member with an extra property, write that property as an equation in $
 
 ### Practice
 
-{{item:p-member}}`
+{{item:p-member}}
+
+{{item:p-two-tangent}}`
     },
     "G3.3.8": {
       body: String.raw`Sometimes the circle itself is unknown and only its contacts are given: tangent to these lines, touching those circles. Let the unknown circle have center $X=(u,v)$ and radius $r>0$.
@@ -356,7 +358,11 @@ Locating a center of similarity is often faster than computing distances directl
 
 ### Practice
 
-{{item:p-amc06}}`
+{{item:p-amc06}}
+
+{{item:p-amc17}}
+
+{{item:p-aime95}}`
     },
     "G3.3.9": {
       body: String.raw`Every problem so far told us, more or less, which circles to compare. The opening problem did not. In each problem of this section, decide first which pairs of circles to use and which point has equal power, then compute.
@@ -371,7 +377,9 @@ When many circles are drawn, their radical axes form a family of lines with forc
 
 ### Practice
 
-{{item:p-inc}}`
+{{item:p-inc}}
+
+{{item:p-bmt21}}`
     }
   },
   close: {
@@ -880,6 +888,16 @@ using circle $AEFM$ in the second step and circle $BFDM$ in the fourth. Hence $M
 
 {{fig:miquel2}}`
     },
+    "p-two-tangent": {
+      kind: "practice",
+      answer: "65/8",
+      problem: String.raw`Two circles pass through $(0,3)$ and $(0,-3)$ and are tangent to the line $3x+4y=13$. Find the sum of their radii.`,
+      solution: String.raw`The circles through the two points are the members of $x^2+y^2-9-2tx=0$, with center $(t,0)$ and $r^2=t^2+9$. This is positive for every $t$, so every member is a real circle.
+
+Tangency means that the distance from $(t,0)$ to the line is $r$:
+$$\frac{(3t-13)^2}{25}=t^2+9.$$
+This becomes $16t^2+78t+56=0$, or $(t+4)(8t+7)=0$. For $t=-4$ the radius is $5$, and for $t=-\frac78$ it is $\sqrt{\frac{49}{64}+9}=\frac{25}8$. The sum is $\frac{65}8$.`
+    },
     "p-member": {
       kind: "practice",
       answer: "56",
@@ -888,12 +906,42 @@ using circle $AEFM$ in the second step and circle $BFDM$ in the fourth. Hence $M
 
 {{fig:member}}`
     },
+    "p-amc17": {
+      kind: "practice",
+      slug: "2017-amc-12a-16",
+      prompt: "Enter the letter of your choice.",
+      answer: "B",
+      solution: String.raw`The large semicircle has radius $\frac{4+2}2=3$. Put its center at the origin $O$, so that $A=(-1,0)$ and $B=(2,0)$. Let $P=(x,y)$ and let $r$ be its radius. The contacts give
+$$\begin{aligned}(x+1)^2+y^2&=(2+r)^2,\\(x-2)^2+y^2&=(1+r)^2,\\x^2+y^2&=(3-r)^2.\end{aligned}$$
+Subtract the third equation from each of the others: $2x+1=10r-5$ and $-4x+4=8r-8$. So $x=5r-3$ and $x=3-2r$, which gives $7r=6$ and $r=\frac67$.
+
+Check that the circle exists: $x=\frac97$ and $y^2=\left(\frac{15}7\right)^2-\left(\frac97\right)^2=\frac{144}{49}>0$. The answer is (B).`
+    },
+    "p-aime95": {
+      kind: "practice",
+      slug: "1995-aime-4",
+      answer: "224",
+      solution: String.raw`Let $O$ be the center of the large circle, and $P$ and $Q$ the centers of the circles of radii $3$ and $6$. The contacts give $OP=9-3=6$, $OQ=9-6=3$ and $PQ=3+6=9$. So $O$ lies on segment $PQ$ with $OP:OQ=2:1$.
+
+The chord is an external tangent, so $P$ and $Q$ are on the same side of it, at distances $3$ and $6$. The distance to a line changes linearly along a segment on one side of it. So the distance from $O$ is $3+\frac23(6-3)=5$. Half the chord has square $81-25=56$, and the square of the chord is $4\cdot56=224$.`
+    },
     "p-amc06": {
       kind: "practice",
       prompt: "Enter the letter of your choice.",
       answer: "B",
       slug: "2006-amc-10a-23",
       solution: String.raw`$E$ is the internal center of similarity, so $AE:EB=3:8$ by {{ref:hom}}. The radius $AC$ is perpendicular to the tangent, so $CE=\sqrt{25-9}=4$. Triangles $ACE$ and $BDE$ are similar with ratio $3:8$, so $DE=32/3$ and $CD=4+32/3=44/3$, choice (B).`
+    },
+    "p-bmt21": {
+      kind: "practice",
+      slug: "2021-bmt-geometry-5",
+      answer: "56/9",
+      hints: [String.raw`Three circles matter: the two given ones, and one that you have to add because of the right angle.`],
+      solution: String.raw`Let line $PQ$ meet $AB$ at $M$. This line is the radical axis of the two circles, so $MA^2=MB^2$ and $M$ is the midpoint of $AB$.
+
+The right angle at $T$ adds a third circle, the one with diameter $AB=\sqrt{6^2+8^2}=10$. Its center is $M$, so $MT=MA=MB=5$.
+
+The tangent $AB$ is the one closer to $Q$, so the points on the line are in the order $M,Q,P$, and $T$ is between $Q$ and $P$. So $MP=MT+TP=5+4=9$. The power of $M$ is $MQ\cdot MP=MA^2=25$, so $MQ=\frac{25}9$ and $PQ=9-\frac{25}9=\frac{56}9$. Since $\frac{25}9<5<9$, the point $T$ does lie on segment $PQ$.`
     },
     "p-inc": {
       kind: "practice",

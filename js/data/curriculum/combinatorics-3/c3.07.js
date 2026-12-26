@@ -176,7 +176,9 @@ A loop is the usual way that a symmetry fixes nothing: if adjacent beads must di
 
 ### Practice
 
-{{item:p-proper6}}`
+{{item:p-proper6}}
+
+{{item:p-amc25}}`
     }
   },
   close: {
@@ -454,6 +456,23 @@ __Fixed counts.__ The rotations are named as for the cube, whose vertices the fa
 The average is $\frac{114+3\cdot18+8\cdot24}{24}=\frac{360}{24}=\boxed{15}$. {{ref:fig:octa}} shows why the octahedron's faces behave like a cube's vertices.
 
 {{fig:octa}}`
+    },
+    "p-amc25": {
+      kind: "practice",
+      slug: "2025-amc-10b-21",
+      prompt: "Enter the letter of your choice.",
+      answer: "C",
+      solution: String.raw`Changing red to blue, blue to yellow and yellow to red keeps the condition. A symmetry of the square fixes the center, so we count the classes with a red center and multiply by $3$.
+
+__What is forced.__ Name the outer squares by compass directions. The red center needs a blue neighbor. Turn the grid so that N is blue. It needs a yellow neighbor, which must be a corner, and by a reflection we may take NW. That yellow corner needs a red neighbor, and N is blue, so W is red. Now W needs a blue neighbor. The center is red and NW is yellow, so SW is blue. Finally SW needs a yellow neighbor, and W is red, so S is yellow.
+
+__What is left.__ The squares NE, E and SE remain. The conditions on them, and on E's own neighbors, allow the following:
+
+- E yellow: SE must be blue, and NE is red or blue.
+- E red: E needs a blue neighbor. NE would need a yellow E to be blue, so SE is blue. Then NE is red or yellow.
+- E blue: E needs a yellow corner beside it, but a yellow NE or SE would need a red neighbor and has none.
+
+__No class is counted twice.__ The four results can be turned into each other only by a symmetry that takes a blue edge square with a yellow corner beside it to another such pair. In the first three there is only one such pair, N with NW. In the fourth, with NE yellow and E red, the pair N with NE is the only other one, and the reflection that exchanges the two pairs leaves the coloring unchanged. So there are $4$ classes with a red center, and $3\cdot4=\boxed{12}$ in all, choice (C).`
     },
     "p-proper6": {
       kind: "practice",

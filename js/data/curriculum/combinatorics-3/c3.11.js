@@ -66,7 +66,9 @@ So a class of least period $d$ has a given statistic exactly when its block has 
 
 ### Practice
 
-{{item:p-mod}}`
+{{item:p-mod}}
+
+{{item:p-nine3}}`
     },
     "C3.11.3": {
       body: String.raw`### Exact answers, checked twice
@@ -94,7 +96,9 @@ A large count is trusted when two different routes agree on it. Three habits hel
     "C3.11.4": {
       body: String.raw`### A mixed set
 
-The problems of this section are not grouped by method. Before computing, decide what the sample space is, which distinctions can be dropped, and what a small case would show.
+The problems of this section are not grouped by method. Before computing, decide what the sample space is, which distinctions can be dropped, and what a small case would show. The first problem is worked in that order.
+
+{{item:e-dots}}
 
 ### Practice
 
@@ -208,6 +212,21 @@ __By fixed colorings.__ The rotation by $0$ fixes all $40$; by $1$ or $5$, the $
       q: String.raw`Among the rotation classes of $8$-site rings, how many classes of least period $4$ have exactly two black neighboring pairs?`,
       solution: String.raw`By {{ref:scale}} the block needs exactly one pair around a ring of $4$: the blocks $0011$, $0110$, $1100$, $1001$, which are rotations of one another and form $\boxed1$ class.`
     },
+    "p-nine3": {
+      kind: "practice",
+      title: "Three neighboring pairs",
+      answer: "11",
+      problem: String.raw`How many rotation classes of colorings of a ring of $9$ sites in black and white have exactly $3$ black neighboring pairs?`,
+      solution: String.raw`By {{ref:scale}}, a class of least period $d$ has $3$ pairs exactly when its block has $\frac d9\cdot3=\frac d3$ pairs around its own ring. So $d=1$ is impossible.
+
+- $d=3$: the block has one pair, so it is $011$ up to rotation: $1$ class, with $3$ colorings.
+- $d=9$: count all the colorings with $3$ pairs and remove those $3$.
+
+__All colorings.__ If the $m$ black sites form $r$ runs, there are $m-r$ pairs, so $m=r+3$. The $9-m=6-r$ white sites also form $r$ runs, so $r\le3$. Choose the lengths of the black and the white runs in order, and then where the first black run starts. Each coloring arises $r$ times, once for each run that can be called the first. The count is $\frac9r\binom{r+2}{r-1}\binom{5-r}{r-1}$:
+$$9\cdot1\cdot1=9,\qquad\tfrac92\cdot4\cdot3=54,\qquad3\cdot10\cdot1=30.$$
+
+The total is $93$, so $93-3=90$ colorings have least period $9$. They form $\frac{90}9=10$ classes. In all there are $10+1=\boxed{11}$.`
+    },
     "p-mod": {
       kind: "practice",
       title: "A multiple of four",
@@ -278,6 +297,27 @@ __$m=7$.__ The signs must be five and two; the four lines through exactly one mi
 __Total.__ $1+42+56+42+168+84=\boxed{393}$. Listing all $3^7$ tuples gives the same count, subtotal by subtotal.
 
 {{fig:fano}}`
+    },
+    "e-dots": {
+      kind: "example",
+      slug: "2023-hmmt-november-theme-7",
+      answer: "408",
+      title: "A grid without a one-colored rectangle",
+      solution: String.raw`__The sample space.__ There are $2^{12}$ colorings, too many to list but few enough to sort. Take each of the $4$ columns as one object with $3$ dots.
+
+__What can be dropped.__ A rectangle uses two columns and two rows. So the only thing that matters about a column is which pairs of its dots share a color, and which color that is. There are $3$ pairs of rows and $2$ colors, which makes $6$ possible __marks__. The condition says that no mark appears in two columns.
+
+A column with both colors has exactly one pair of equal dots, so it carries one mark, and each mark comes from exactly one such column. A column of one color carries all three marks of that color.
+
+__Counting.__ Sort by the number of one-colored columns.
+
+- None: the four columns carry different marks, $6\cdot5\cdot4\cdot3=360$ ways.
+- One: choose its place and its color, $4\cdot2$ ways. The other three columns must carry the three marks of the other color, in $3!$ orders. That makes $48$ ways.
+- Two or more: two columns of one color must have different colors, and then they use all $6$ marks. Nothing is left for the other columns.
+
+The total is $360+48=\boxed{408}$.
+
+__A small case.__ With $2$ columns the same argument gives $6\cdot5+2\cdot2\cdot3+2=44$. Directly: a first column with both colors rules out itself and the one-colored column that carries its mark, which leaves $6\cdot6=36$ pairs. A one-colored first column rules out itself and the three columns with two dots of its color, which leaves $2\cdot4=8$. The sum is again $44$.`
     },
     "p-aime14": {
       kind: "practice",

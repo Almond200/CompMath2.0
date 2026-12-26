@@ -154,4 +154,16 @@ seven = [p_ for p_ in permutations(range(7)) if all((p_[i_] - i_) % 7 > 1 for i_
 V["p-seven"] = len(seven); assert len(seven) % 7 == 5 == sum(1 for p_ in seven if len({(p_[i_] - i_) % 7 for i_ in range(7)}) == 1)
 assert [F(14, j_) * comb(13 - j_, j_ - 1) for j_ in range(1, 8)] == [14, 77, 210, 294, 196, 49, 2]
 
+# ---------------- added 2026-12-26: more practice for sections with one problem ----------------
+_c9 = [c for c in product((0, 1), repeat=9) if sum(c[i] & c[(i + 1) % 9] for i in range(9)) == 3]
+assert len(_c9) == 93
+V["p-nine3"] = len({min(c[i:] + c[:i] for i in range(9)) for c in _c9})
+
+# 2023 HMMT November Theme 7: 3 rows, n columns, no rectangle with four corners of one color.
+def _dots(n):
+    cols = list(product((0, 1), repeat=3)); ok = lambda a, b: not any(a[i] == a[j] == b[i] == b[j] for i, j in combinations(range(3), 2))
+    return sum(1 for g in product(cols, repeat=n) if all(ok(a, b) for a, b in combinations(g, 2)))
+assert _dots(2) == 44
+V["e-dots"] = _dots(4)
+
 finish("combinatorics-3/C3.11", V, LETTER)

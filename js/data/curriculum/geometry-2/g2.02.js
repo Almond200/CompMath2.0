@@ -82,11 +82,17 @@ Two consequences are what this chapter uses.
 
 {{item:c-other-arc}}
 
+{{item:ex-diam}}
+
 The habit to build now is to look at a chord and ask which points see it under the same angle. In the next section two crossing chords will produce two pairs of such angles, and those pairs will be exactly what makes two triangles similar.
 
 ### Practice
 
-{{item:pp-arcs}}`
+{{item:pp-arcs}}
+
+{{item:pp-pumac25}}
+
+{{item:pp-mbmt15}}`
     },
     "G2.2.2": {
       body: String.raw`Return to two chords through a point $P$ inside the circle: chord $AB$ and chord $CD$, crossing at $P$. The opening suggests that
@@ -732,6 +738,36 @@ __Two lines through $E$.__ The $x$-axis meets the circle at $D$ and at $D'$, the
 $$\begin{gathered}e(e+184)=17\cdot33=561,\\ e^2+184e-561=(e-3)(e+187)=0.\end{gathered}$$
 
 So $e=3$ and $CE=DC-DE=107-3=104$. The configuration is valid: $D$, $E$, $C$, $F$ are in this order, since $0<3<107<187$.`
+    },
+    "ex-diam": {
+      kind: "example",
+      slug: "2017-amc-10b-22",
+      title: "A right angle from a diameter",
+      solution: String.raw`$AB$ is a diameter and $C$ is on the circle, so $\angle ACB=90^\circ$. That is the angle the problem hides: $\triangle ABC$ is now a right triangle with hypotenuse $AB=4$.
+
+Triangle $ADE$ has a right angle at $D$ and shares the angle at $A$, so $\triangle ACB\sim\triangle ADE$. The larger triangle has legs $AD=4+3=7$ and $DE=5$. Its area is $\frac{35}2$ and the square of its hypotenuse is $AE^2=49+25=74$.
+
+Areas of similar triangles are in the ratio of the squares of matching sides, and the hypotenuses match. So the area of $\triangle ABC$ is
+$$\frac{AB^2}{AE^2}\cdot\frac{35}2=\frac{16}{74}\cdot\frac{35}2=\frac{140}{37},$$
+choice (D).
+
+Coordinates for $C$ would also work, but they need the second intersection of a line and a circle. The right angle makes that unnecessary.`
+    },
+    "pp-mbmt15": {
+      kind: "practice",
+      slug: "2015-mbmt-lower-geometry-7",
+      answer: "4",
+      solution: String.raw`The quadrilateral is concave at $D$, so $D$ is inside triangle $ABC$ and there $\angle ADC=360^\circ-240^\circ=120^\circ$. This is twice $\angle ABC=60^\circ$, which suggests a central angle and an inscribed angle.
+
+Let $O$ be the center of the circle through $A$, $B$ and $C$. The central angle on the same arc is $\angle AOC=120^\circ$, and $OA=OC$. Since $\angle ABC$ is acute, $O$ is on the same side of $AC$ as $B$, and so is $D$. Only one point on that side is equally far from $A$ and $C$ and sees $AC$ under $120^\circ$, so $D=O$. Then $BD$ is a radius too, and $BD=AD=4$.`
+    },
+    "pp-pumac25": {
+      kind: "practice",
+      slug: "2025-pumac-division-a-geometry-1",
+      answer: "3sqrt(7)",
+      solution: String.raw`Since $\angle AXY=90^\circ$ is an inscribed angle of $\omega_1$, the chord $AY$ is a diameter of $\omega_1$, so $AY=6$. In the same way $BY=4$ is a diameter of $\omega_2$.
+
+Triangle $ABY$ has sides $AB=4$, $BY=4$ and $AY=6$. It is isosceles with base $6$, and its height is $\sqrt{4^2-3^2}=\sqrt7$. The area is $\frac12\cdot6\cdot\sqrt7=3\sqrt7$.`
     },
     "pp-arcs": {
       kind: "practice",

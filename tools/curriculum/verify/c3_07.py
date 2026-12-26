@@ -266,4 +266,15 @@ for iid, slug in [("e-aime24", "2024-aime-i-11"), ("e-smt21", "2021-smt-combinat
     assert str(one(LIVE[slug])).strip('"') == str(V[iid]), (iid, LIVE[slug], V[iid])
 assert (V["e-open"], V["e-prim"], V["e-inventory"], V["e-bracelet"], V["e-cube3"], V["e-ring6"], V["e-proper6"]) == (14, 335, 80, 13, 57, 5, 14)
 
+# ---------------- added 2026-12-26: more practice for sections with one problem ----------------
+# 2025 AMC 10B 21: all colorings of the 3 x 3 grid up to the eight symmetries of the square.
+_nb = {i: [j for j in range(9) if abs(i // 3 - j // 3) + abs(i % 3 - j % 3) == 1] for i in range(9)}
+_ok = [c for c in product(range(3), repeat=9) if all(any(c[j] == (c[i] + 1) % 3 for j in _nb[i]) for i in range(9))]
+_G = [tuple(range(9))]
+for _ in range(3): _G.append(tuple(_G[-1][i] for i in (6, 3, 0, 7, 4, 1, 8, 5, 2)))
+_G += [tuple(g[i] for i in (2, 1, 0, 5, 4, 3, 8, 7, 6)) for g in _G]
+_cl = {min(tuple(c[g[i]] for i in range(9)) for g in _G) for c in _ok}
+assert sum(1 for c in _cl if c[4] == 0) == 4
+LETTER["2025-amc-10b-21"] = ("C", len(_cl)); V["p-amc25"] = "C"
+
 finish("combinatorics-3/C3.7", V, LETTER)

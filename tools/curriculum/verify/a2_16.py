@@ -332,4 +332,15 @@ assert near(mp.tan(D(225)), mp.tan(D(45))) and near(mp.tan(D(45)), 1) and not ne
 assert all(near(mp.tan(D(u)), mp.tan(D(u + 180 * k)), 1e-15) for u in range(-89, 90, 7) for k in (-2, -1, 1, 3))
 V["c-tanper"] = "C"
 
+# ---------------- added 2026-12-26: more practice for sections with one problem ----------------
+# 2010 HMMT February Geometry 1: the {7/3} star; a is the angle at the crossing of sides P1P4 and P2P6, towards P1 and P2.
+_z = lambda k: mp.e ** (2j * mp.pi * k / 7)
+_d1, _d2 = _z(1) - _z(4), _z(2) - _z(6)
+_a = abs(mp.arg(_d2 / _d1)); assert abs(_a - 3 * mp.pi / 7) < 1e-12; V["pp-hmmt10"] = 3 * sp.pi / 7
+# 2004 Columbus State 32: the angle between the tangent at the point of contact and an outer common tangent.
+# Centers (0,0), r = 9, and (12,0), r = 3; the outer tangent has unit normal (cos u, sin u) with 12 cos u = 9 - 3.
+_u = sp.acos(sp.Rational(9 - 3, 9 + 3)); _n1, _n2 = (sp.cos(_u), sp.sin(_u)), (1, 0)
+_A = sp.acos(abs(_n1[0] * _n2[0] + _n1[1] * _n2[1])); assert _A == sp.pi / 3
+LETTER["2004-columbus-state-tournament-32"] = ("D", _A); V["pp-columbus04"] = "D"
+
 finish("algebra-2/A2.16", V, LETTER)

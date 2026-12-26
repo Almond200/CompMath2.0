@@ -336,4 +336,13 @@ for slug, wv in (("2025-chmmc-individual-6", 2 / sp.pi), ("2018-lehigh-math-cont
     got = sp.sympify(str(one(LIVE[slug])).replace("^", "**"))
     assert abs(sp.N(got - wv, 40)) < 1e-35, slug
 assert str(one(LIVE["2006-amc-12b-24"])) == "C"
+
+# ---------------- added 2026-12-26: more practice for sections with one problem ----------------
+# 2002 AMC 12B 24: the bound (24+28)(32+45)/2 = 2002 is met only by right angles; coordinates on two perpendicular lines.
+_pts = [(24, 0), (0, 32), (-28, 0), (0, -45)]
+assert sp.Rational(abs(sum(_pts[i][0] * _pts[(i + 1) % 4][1] - _pts[(i + 1) % 4][0] * _pts[i][1] for i in range(4))), 2) == 2002
+_per = sum(sp.sqrt((_pts[i][0] - _pts[(i + 1) % 4][0]) ** 2 + (_pts[i][1] - _pts[(i + 1) % 4][1]) ** 2) for i in range(4))
+assert sp.simplify(_per - 4 * (36 + sp.sqrt(113))) == 0
+LETTER["2002-amc-12b-24"] = ("E", _per); V["p-amc02b"] = "E"
+
 finish("algebra-3/A3.8", V, LETTER)

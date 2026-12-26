@@ -384,4 +384,22 @@ for iid, slug in [("e-hmmt08", "2008-hmmt-february-combinatorics-7"), ("e-aime16
     assert str(one(LIVE[slug])).strip('"') == str(V[iid]), (iid, LIVE[slug], V[iid])
 assert (V["e-open"], V["e-stat"], V["e-tromino"], V["e-runs"], V["e-stress"], V["e-double"], V["e-hth"], V["e-ringpat"]) == (12, 90, 53, 30, 244, 500, 5, 90)
 
+# ---------------- added 2026-12-26: more practice for sections with one problem ----------------
+# 2026 BMT Discrete 8: the full search over colorings, with a flood fill, for 2 x n grids, n <= 5.
+def _triversible(n):
+    cnt = 0
+    for g in product(range(3), repeat=2 * n):
+        seen = {(0, 0), (1, 0)}; todo = list(seen)
+        while todo:
+            i, j = todo.pop()
+            for a, b in ((1 - i, j), (i, j + 1), (i, j - 1)):
+                if 0 <= b < n and (a, b) not in seen and g[2 * b + a] != g[2 * j + i]: seen.add((a, b)); todo.append((a, b))
+        cnt += any((i, n - 1) in seen for i in (0, 1))
+    return cnt
+_s = (6, 3, 0)
+for _n in range(2, 6):
+    _s = (5 * _s[0] + 6 * _s[1] + 4 * _s[2], _s[0] + 2 * _s[1], 2 * _s[0] + 2 * _s[2])
+    assert sum(_s) == _triversible(_n)
+V["p-bmt26"] = sum(_s)
+
 finish("combinatorics-3/C3.5", V, LETTER)

@@ -291,6 +291,18 @@ def same(a, b):
     out = subprocess.run(["node", "-e", f"const A=require('./js/learn-answer.js');process.stdout.write(String(A.same({json.dumps(str(a))},{json.dumps(str(b))})))"],
                          cwd=ROOT, capture_output=True, text=True)
     return out.stdout == "true"
+# ---------------- added 2026-12-26: more for Section G2.2.1 ----------------
+# 2017 AMC 10B 22: C is the second meeting of AE with the circle; area by coordinates.
+_t = sp.symbols("t"); _E = (7, 5)   # A at the origin, B = (4, 0), circle centered at (2, 0)
+_t0 = [t for t in sp.solve((7*_t - 2)**2 + (5*_t)**2 - 4, _t) if t != 0][0]
+LETTER["2017-amc-10b-22"] = ("D", sp.Rational(140, 37)); V["ex-diam"] = sp.Rational(4, 2) * 5 * _t0
+# 2015 MBMT Lower Geometry 7: triangle ABC with angle 60 at B; its circumcenter sees AC under 120 from inside, at distance 4.
+for _b in (50, 60, 80):
+    _w = [4 * sp.exp(sp.I * sp.pi * a / 180) for a in (0, 120, 120 + 2 * _b)]   # A, C, B on the circle about D
+    assert abs(sp.N(sp.arg((_w[1] - _w[2]) / (_w[0] - _w[2]))) - sp.N(sp.pi / 3)) < 1e-9
+V["pp-mbmt15"] = 4
+_h2 = 4**2 - sp.Rational(6, 2)**2; V["pp-pumac25"] = sp.Rational(6, 2) * sp.sqrt(_h2)
+
 for iid, it in items.items():
     if it["answer"] is None: continue
     if iid not in V: errors.append(f"{iid}: no independent verification"); continue

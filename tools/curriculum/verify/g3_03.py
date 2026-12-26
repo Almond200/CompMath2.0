@@ -494,4 +494,22 @@ assert N(Qc[0]+q)<28
 V["h-aime08"]=44+6*35
 
 assert (10 - 3, 10 + 3) == (7, 13); V["c-contacts"] = "7, 13"
+
+# ---------------- added 2026-12-26: more practice for sections with one problem ----------------
+_t = symbols("t", real=True)
+V["p-two-tangent"] = simplify(sum(sqrt(s**2 + 9) for s in solve((3*_t - 13)**2 - 25*(_t**2 + 9), _t)))
+_x, _r = symbols("x r", real=True)
+_s = solve([(_x + 1)**2 - _x**2 - (2 + _r)**2 + (3 - _r)**2, (_x - 2)**2 - _x**2 - (1 + _r)**2 + (3 - _r)**2], [_x, _r], dict=True)[0]
+assert _s[_r] == F(6, 7) and (3 - _s[_r])**2 - _s[_x]**2 > 0
+L["2017-amc-12a-16"] = ("B", F(6, 7)); V["p-amc17"] = "B"
+# 1995 AIME 4: big circle at the origin; the centers are (a, h+3), (b, h+6) above the line y = h.
+_h = symbols("h", real=True)
+# O is between the centers and twice as far from P, so a = -2b: compare the two values of a^2.
+_sols = [h for h in solve((36 - (_h + 3)**2) - 4*(9 - (_h + 6)**2), _h) if 36 - (h + 3)**2 > 0]
+assert _sols == [-5] and (sqrt(36 - 4) + sqrt(9 - 1))**2 + 3**2 == 81   # the two small circles touch
+V["p-aime95"] = 4 * (81 - _sols[0]**2)
+# 2021 BMT 5: M on AB with MQ*MP = 25, MT = 5, TP = 4.
+_p = symbols("p", positive=True)
+_mp = 5 + 4; V["p-bmt21"] = _mp - F(25, _mp)
+
 finish("geometry-3/G3.3",V,L)

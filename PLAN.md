@@ -18,9 +18,8 @@
 - **The problems** are filed in the topic tree, rated and, except for a few, keyed. Special:Statistics in the app has the current counts.
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
-**Running:** the fixes from the technical, learning and cleanup audit of 2026-12-26 (owner's request), in this order: technical and interface, then learning, then cleanup. Done: typed answers in the textbooks; search, addresses and tab titles. Open, in order:
-1. Learning: practice for the thinnest sections. Done: problem pages link their textbook solution; study links and starting books at the student's level.
-2. Cleanup: leftovers, then history folders and tools, then a fixed scale of styles. The shorter CLAUDE.md goes to the owner before it is merged.
+**Running:** the fixes from the technical, learning and cleanup audit of 2026-12-26 (owner's request), in this order: technical and interface, then learning, then cleanup. Done: technical and interface; learning (solution links, study suggestions, practice for the thinnest sections). Open:
+1. Cleanup: leftovers, then history folders and tools, then a fixed scale of styles. The shorter CLAUDE.md goes to the owner before it is merged.
 
 Finished before it, 2026-12-26: the friend's follow-up audit ([AUDITS.md](AUDITS.md#follow-up-audit-by-the-owners-friend-2026-12-26)), and before it brief solutions with the full treatment for all 232 problems that had neither a solution of ours nor a linked one ([PLAN-HISTORY.md](PLAN-HISTORY.md)).
 

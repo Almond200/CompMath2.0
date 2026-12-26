@@ -240,7 +240,9 @@ On a closed arc a continuous function reaches its largest and smallest values. O
 
 ### Practice
 
-{{item:p-own-arc}}` }
+{{item:p-own-arc}}
+
+{{item:p-amc02b}}` }
   },
   close: { body: String.raw`### What this chapter established
 
@@ -665,6 +667,19 @@ __The range__ is $\left[0,\frac43\right]$. The ends are reached: $m=0$ at $t=-1$
       q: String.raw`For the same $f$, what is the greatest lower bound of $f(\theta)$ for $0<\theta<\pi$?`,
       answer: "1/3",
       solution: String.raw`On $(0,\pi)$, $t$ runs over $(0,\infty)$. The value $m$ is taken there when the quadratic has a positive root. Near $t=0$, $f$ is close to $\frac13$, and $f(t)>\frac13$ for $t>0$ since $3(1+t)^2-(t^2+3)=2t^2+6t>0$. So the greatest lower bound is $\frac13$, approached as $\theta\to0$ but not reached.`
+    },
+    "p-amc02b": {
+      kind: "practice",
+      slug: "2002-amc-12b-24",
+      prompt: "Enter the letter of your choice.",
+      answer: "E",
+      solution: String.raw`Let the angles at $P$ between consecutive segments be $\alpha,\beta,\gamma,\delta$. The area of $ABCD$ is
+$$\begin{aligned}\tfrac12\big(&24\cdot32\sin\alpha+32\cdot28\sin\beta\\&+28\cdot45\sin\gamma+45\cdot24\sin\delta\big).\end{aligned}$$
+Each sine is at most $1$, so the area is at most
+$$\begin{aligned}&\tfrac12(24\cdot32+32\cdot28+28\cdot45+45\cdot24)\\&\quad=\tfrac12(24+28)(32+45)=2002.\end{aligned}$$
+The area is exactly $2002$, so equality holds in every term and all four angles are right angles. They add up to $360^\circ$, so this is possible.
+
+Now the sides are hypotenuses: $\sqrt{24^2+32^2}=40$, $\sqrt{32^2+28^2}=4\sqrt{113}$, $\sqrt{28^2+45^2}=53$ and $\sqrt{45^2+24^2}=51$. The perimeter is $144+4\sqrt{113}=4\left(36+\sqrt{113}\right)$, choice (E).`
     },
     "p-own-arc": {
       kind: "practice",
