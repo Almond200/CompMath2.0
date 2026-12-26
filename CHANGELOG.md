@@ -2,6 +2,12 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Degrees inside sin, cos and tan count in Learn too (Claude, 2026-12-26; from the friend's updated audits, asked for by the owner).** The textbooks marked sin(60°) wrong, or sent it back, where the key was √3/2. Learn, Practice and Arena now use one reader for degrees inside sin, cos and tan (`trigDegrees` in `js/learn-answer.js`; Practice had its own, which is gone).
+- *Also read now, in all three:* sin 60° without brackets, \sin 60^\circ, 2sin(60°), and an angle that mixes both, such as sin(π/6+30°).
+- *Unchanged:* sin(60) without a mark is in radians, and an answer that is itself an angle goes by its key.
+- *Two marks on one angle,* sin(60°°), are sent back without a try. Practice used to convert it twice and mark it wrong.
+- *The typeset answer* in Practice shows 60° instead of 60×π/180.
+
 **Scroll bars keep one color while dragged (Claude, 2026-12-26; asked for by the owner).** A scroll bar turned darker under the pointer, and darker again while it was dragged. Now it keeps the hover color, like an ordinary scroll bar.
 
 **A note when a card is starred (Claude, 2026-12-26; asked for by the owner).** Starring a card, with its star or in the + menu, shows "Added to Starred" at the foot of the screen. Taking a star off shows nothing, and neither does adding a card to another list. The note never replaces a more important one, and does not appear when the browser can't save the star.
