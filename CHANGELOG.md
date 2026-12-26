@@ -2,6 +2,11 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Review advice stays with its own problem (Claude, 2026-12-26; from the friend's updated audits, asked for by the owner).** After misses on two problems that share a card, a result could show one problem and the review task of the other, even one from a later set.
+- *Results* of Arena and Practice show the task chosen for that problem in that set, or only the link when none was chosen or it was cleared. The order of what to study still looks at every set.
+- *What to study* in Arena had the same mix-up. Where a recommendation names several problems, each task now says which one it is for.
+- *Also:* a mistake about a card that only another way of solving the problem uses (16 of 5,467 choices) can show on results now.
+
 **Degrees inside sin, cos and tan count in Learn too (Claude, 2026-12-26; from the friend's updated audits, asked for by the owner).** The textbooks marked sin(60°) wrong, or sent it back, where the key was √3/2. Learn, Practice and Arena now use one reader for degrees inside sin, cos and tan (`trigDegrees` in `js/learn-answer.js`; Practice had its own, which is gone).
 - *Also read now, in all three:* sin 60° without brackets, \sin 60^\circ, 2sin(60°), and an angle that mixes both, such as sin(π/6+30°).
 - *Unchanged:* sin(60) without a mark is in radians, and an answer that is itself an angle goes by its key.

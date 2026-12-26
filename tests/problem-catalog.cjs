@@ -70,7 +70,7 @@ for (const [slug, review] of Object.entries(reviews)) {
     if (id === 'none') {
       assert.deepEqual(recommendations, [], slug);
     } else {
-      const target = recommendations.find(row => row.reported && row.task === choice.task);
+      const target = recommendations.find(row => row.reported && arena.chosenTask(event,row) === choice.task);
       assert(target, slug + ' / ' + id);
       assert.equal(target.kind, choice.card ? 'card' : 'activity');
       assert.equal(target.id, choice.card || slug + '/' + id);
@@ -110,5 +110,18 @@ const reported = diagnosis => arena.studyRecommendations([{
 assert.equal(reported('concept')[0].id,'triangle-congruence');
 assert(reported('concept').find(r => r.kind === 'topic').recentMisses < reported(undefined).find(r => r.kind === 'topic').recentMisses);
 assert.deepEqual(reported('different').map(r => r.kind),['activity']);
-assert(reported('connect')[0].task.includes('equalities'));
+assert(arena.chosenTask({item:octagon.slug, diagnosis:'connect'},reported('connect')[0]).includes('equalities'));
 assert.deepEqual(reported('none'),[]);
+// Two misses on one card in two sets: each keeps its own task, whichever is newer, and clearing one leaves the other.
+const leapYears = '2014-smt-general-16', digitString = '2018-bmt-discrete-math-4';
+for (const [older, newer] of [[leapYears,digitString],[digitString,leapYears]]) {
+  const events = [older,newer].map((item,i) => ({kind:'problem', source:'arena', item, session:item, at:now + i, outcome:'incorrect',
+    mistakes:['carelessness'], diagnosis:'carelessness'}));
+  const shared = arena.studyRecommendations(events,slug => catalog.bySlug[slug],now + 2).find(row => row.kind === 'card' && row.examples.length === 2);
+  for (const event of events) {
+    const task = arena.chosenTask(event,shared);
+    assert(task && task === activity.guidanceFor(event.item).diagnostic.choices.carelessness.task, event.item);
+    assert(arena.eventTargets(event,catalog.bySlug[event.item]).some(({target}) => target.id === shared.id));
+    assert.equal(arena.chosenTask({...event, diagnosis:undefined},shared),'');
+  }
+}

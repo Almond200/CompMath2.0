@@ -922,6 +922,11 @@ window.AppPracticePage = function (app) {
     }
     return null;
   }
+  // The tasks of a recommendation that names one or more problems. With several, each task says which problem it is for.
+  function studyTasksHtml(examples) {
+    return examples.filter(([, task]) => task).map(([ref, task]) =>
+      (examples.length > 1 ? "For " + escapeAttr(refShort(ref)) + ": " : "") + escapeAttr(task));
+  }
   function resultStudyNotes(history, source, setId, outcomes, reviewUrl) {
     const relevantHistory = history.filter(event => event.source === source);
     const key = item => item.kind + ":" + item.id;
@@ -931,28 +936,27 @@ window.AppPracticePage = function (app) {
       if (event.session !== setId || !window.Arena.studyEvidence(event)) continue;
       const problem = app.PROBLEM_BY_SLUG[event.item], index = indices.get(event.item);
       if (!problem || index == null) continue;
-      for (const item of window.Arena.studyTargets(problem)) {
-        const id = key(item);
+      for (const {target} of window.Arena.eventTargets(event, problem)) {
+        const id = key(target);
         if (!localEvidence.has(id)) localEvidence.set(id, []);
-        localEvidence.get(id).push({problem, index, outcome:event.outcome});
+        localEvidence.get(id).push({problem, index, outcome:event.outcome, task:window.Arena.chosenTask(event, target)});
       }
     }
     const now = source === "practice" ? relevantHistory[0]?.at ?? Date.now() : Date.now();
-    // The task of a chosen mistake without a card of its own belongs to one problem, not to a topic or a card.
-    const taskHere = row => row.kind === "activity" && row.examples[0].session === setId && indices.has(row.examples[0].item);
+    // The ranking looks at every set, but what is shown comes from this one: its problems, and the tasks chosen for them.
     const rows = window.Arena.studyRecommendations(relevantHistory, slug => app.PROBLEM_BY_SLUG[slug], now,
-      row => (localEvidence.has(key(row)) || taskHere(row)) && studyItem(row)).slice(0, 3);
+      row => localEvidence.has(key(row)) && studyItem(row)).slice(0, 3);
     return rows.map(row => {
-      const item = studyItem(row), task = row.task ? " · " + escapeAttr(row.task) : "";
-      if (row.kind === "activity") return `<p data-study-result><strong>${item.kind} to revisit</strong> · ${item.link}${task}</p>`;
-      const evidence = localEvidence.get(key(row));
+      const item = studyItem(row), evidence = localEvidence.get(key(row));
+      const tasks = studyTasksHtml(evidence.map(({problem, task}) => [problem.ref, task])).map(task => " · " + task).join("");
+      if (row.kind === "activity") return `<p data-study-result><strong>${item.kind} to revisit</strong> · ${insightProblemLink(evidence[0].problem, reviewUrl(evidence[0].index))}${tasks}</p>`;
       const groups = [["incorrect","missed"],["correct","needed a second try"],["unanswered","unanswered"]];
       const examples = groups.map(([outcome, description]) => {
         const group = evidence.filter(event => event.outcome === outcome);
         return group.length ? `${group.length} ${description}: ${group.map(event =>
           insightProblemLink(event.problem, reviewUrl(event.index))).join(", ")}` : "";
       }).filter(Boolean);
-      return `<p data-study-result><strong>${item.kind} to revisit</strong> · ${item.link} · ${examples.join(" · ")}${task}</p>`;
+      return `<p data-study-result><strong>${item.kind} to revisit</strong> · ${item.link} · ${examples.join(" · ")}${tasks}</p>`;
     }).join("");
   }
   function highestSolveHtml(outcomes, reviewUrl) {
@@ -1657,7 +1661,7 @@ window.AppPracticePage = function (app) {
     mockPracticePanelHtml, wireMockPractice, savePractice, pausePractice, onPracticeSet, pullPractice,
     pastPracticeHtml, wirePracticeHistory, studyEventIncluded, studyReviewHash, mistakeReviewHtml,
     studyTypeFilterHtml, nextStepsHtml, wireMistakeReview, practiceExplanationHtml, practiceExactLabel,
-    practiceAnswerChoices, answerBreakdown, studyItem, notifyStudyUpdate, wireResultStudy, practiceInsightsHtml,
+    practiceAnswerChoices, answerBreakdown, studyItem, studyTasksHtml, notifyStudyUpdate, wireResultStudy, practiceInsightsHtml,
     practiceResultRow, practiceResultsHtml, oldNamesNote, renderTopicPracticeSet, markPaperProblems,
     answeredPracticeSlugs, wireTopicPractice, cardPracticePanelHtml, wireConceptPractice, wireCardPractice
   };

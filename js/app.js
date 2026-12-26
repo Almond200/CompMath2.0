@@ -4857,7 +4857,7 @@
     mockPracticePanelHtml, wireMockPractice, savePractice, pausePractice, onPracticeSet, pullPractice,
     pastPracticeHtml, wirePracticeHistory, studyEventIncluded, studyReviewHash, mistakeReviewHtml,
     studyTypeFilterHtml, nextStepsHtml, wireMistakeReview, oldNamesNote, practiceExplanationHtml, practiceExactLabel,
-    practiceAnswerChoices, answerBreakdown, studyItem, notifyStudyUpdate, wireResultStudy, practiceInsightsHtml,
+    practiceAnswerChoices, answerBreakdown, studyItem, studyTasksHtml, notifyStudyUpdate, wireResultStudy, practiceInsightsHtml,
     practiceResultRow, practiceResultsHtml, renderTopicPracticeSet, markPaperProblems,
     answeredPracticeSlugs, wireTopicPractice, cardPracticePanelHtml, wireConceptPractice, wireCardPractice
   } = window.AppPracticePage(app);
@@ -4959,7 +4959,7 @@
       notifyStudyUpdate, oldNames: oldNamesNote,
       reviewExplanation: practiceExplanationHtml,
       mistakeReviewHtml: (outcome, retry) => mistakeReviewHtml(activity.canMarkMistake(outcome, retry), {solvedOnRetry:outcome === "correct" && retry}),
-      nextStepsHtml, wireMistakeReview, studyTypeFilterHtml, studyItem,
+      nextStepsHtml, wireMistakeReview, studyTypeFilterHtml, studyItem, studyTasksHtml,
       studyCardPractice: (id, elo) => cardPracticeLink(id, "Practice this card", undefined, elo),
       loadExplanation: p => Promise.all(solutionRequirements([p.year])),
       showPrompt: (p, hideCredit) => showStatement(p, ".arena-st", true, hideCredit),
