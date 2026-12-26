@@ -17,7 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| | Nothing running | | | |
+| Claude | Brief solutions, with the full treatment, for the 232 problems that had none anywhere (PLAN.md, "What is left", 1) | `claude/ecstatic-ramanujan-iyg5te` | 2026-12-26 | In progress |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.
 
