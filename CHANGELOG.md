@@ -2,6 +2,12 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**One home for every rule (Claude, 2026-12-26; asked for by the owner).** Each rule is written out in one file, and CLAUDE.md, "Where a rule is kept", says which.
+- *CONVENTIONS:* the interface rules, which stood in four lists, are one section (§16), grouped by subject, with the long ones split into points. The rules without a section number moved to the section of their subject, and a table at the top says what to read for which work.
+- *Repeats removed:* the rules for cards from CONTRIBUTING and README, the arrangements from WHO-DOES-WHAT, the limits and the handoff rule from PLAN, the rules of the topic tree from CONVENTIONS. Those files point to the one that has the rule.
+- *Made clear or corrected:* references to a "rule 13" and "rule 17" that did not exist; section names no card uses; a "Not classified yet" label, a gray subtext and a Results overview button that the app no longer has; links "always blue", against the list of links that are not; three different statements of when to update the record and run the checks.
+- *Check:* `tools/check-md-links.cjs`, in the gates, also fails when a document, the code or a tool names a section of a rule file that does not exist.
+
 **A shorter CLAUDE.md (Claude, 2026-12-26; approved by the owner).** It keeps every current rule, grouped by subject and written out in full, in a third of the length.
 - *Moved unchanged:* how to run each check and how the app's code is laid out, to `CHECKS.md`; the interface rules, to CONVENTIONS §16.
 - *Settled by the owner:* a rule the owner asks to change is changed, and an agent asks first only when the owner is vague; the record is updated at the end of each step, and in long work about every 30 cards or 25 problems; any agent may edit the shared files; a pull request needs a comment only when it gets another push.

@@ -1,14 +1,14 @@
 # Competition Math Reference: status and plan
 
 **A new chat starts here.** Read "Current state", then "What is left". This file says what is open and in what order, and nothing else:
-- how things are done: `CONVENTIONS.md` (§13 holds the rules that used to live here);
+- the rules, and which file holds which: `CLAUDE.md`, "Where a rule is kept";
 - what changed and when: [the project changelog](CHANGELOG.md);
 - approvals waiting on the owner: `QUESTIONS.md`;
 - what each textbook, chapter and section contains: `curriculum/README.md`;
 - the topic tree and its rules: `TOPIC-TREE.md`;
 - finished work, with the procedures it used: [PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md). There is no need to read it first.
 
-**The handoff rule.** After every major change, every finished step, and the start of every new step: update "Current state", add an entry to `CHANGELOG.md`, commit and push. A finished entry moves to `docs/history/PLAN-HISTORY.md`, so that this file stays about two pages.
+How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand over". A finished entry moves to `docs/history/PLAN-HISTORY.md`, so that this file stays about two pages.
 
 ## Current state (updated 2026-12-26)
 
@@ -19,11 +19,12 @@
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
 **Running:** the fixes from the technical, learning and cleanup audit of 2026-12-26 (owner's request), in this order: technical and interface, then learning, then cleanup. Done: technical and interface; learning (solution links, study suggestions, practice for the thinnest sections). Open:
-1. Cleanup: a fixed scale of styles (text sizes, weights, corners, colors, screen widths), one area at a time with screenshots before and after. Done: leftovers, history folders, the shorter CLAUDE.md.
+1. Cleanup, the last item: a fixed scale of styles, one area at a time with screenshots before and after. `css/styles.css` has 77 different font-size values beside its nine tokens, 14 weights, 30 corner sizes and about 20 screen widths (2026-12-26). The aim is about 8 sizes, 4 weights, 4 corners and 4 widths, without a page looking different on purpose. The rules are in CONVENTIONS §16, "Text sizes, numbers and status colors".
+2. With it, look whether the books and Practice still need to share more of how they read a typed answer (`js/learn-answer.js`, `js/practice-sessions.js`). `LearnAnswer.tidy` has closed the known differences, so this may need nothing.
+
+Done: the leftovers, the history folders, the shorter CLAUDE.md, and one home for every rule.
 
 Finished before it, 2026-12-26: the friend's follow-up audit ([AUDITS.md](docs/history/audits/app.md#follow-up-audit-by-the-owners-friend-2026-12-26)), and before it brief solutions with the full treatment for all 232 problems that had neither a solution of ours nor a linked one ([PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md)).
-
-*How to work:* start no work the owner has not asked for, and never resume after a usage limit unless the owner says so (CLAUDE.md, "Start, and hand over"). Write and edit textbook pages to AUTHORING-STANDARD (§16 for house style). Push, open a pull request with a description, merge it yourself without running the test suites, and look at GitHub's checks now and then.
 
 ## What is left
 
@@ -44,14 +45,9 @@ A proof-writing book (2026-12-24); a study history page and links for sharing li
 
 **On hold indefinitely:** Flashcards, Quiz and Formula Web stay in Settings → Experimental and are not developed further, since the app is not about memorizing formulas (owner, 2026-12-25; `QUESTIONS.md`, LQ9).
 
-## Limits every step keeps
+## The model
 
-The model (the owner's blueprint, "Learn + Practice for Competition Math Reference"): **Reference** (the cards) stores the mathematics, **Learn** organizes how a student acquires it, and **Practice** is for solving problems on your own.
-
-- No separate problem search page or box, no general in-app find, no hints, no level filter. The exceptions, all asked for: a few problems found by their text inside the main search (2026-12-24), the search inside a book, and hints on the textbooks' hard problems (2026-11-29; `curriculum/AUTHORING-STANDARD.md` §14).
-- One fact, one home: the cards stay the compact statement of each fact. A lesson may define, derive and prove what a coherent explanation needs, links the card, and never copies its text.
-- Every number is checked by computation.
-- A lesson problem is chosen because its written route uses what the lesson teaches, never because of tags alone or LIVE's concepts.
+The owner's blueprint, "Learn + Practice for Competition Math Reference": **Reference** (the cards) stores the mathematics, **Learn** organizes how a student acquires it, and **Practice** is for solving problems on your own.
 
 ## Where things are
 
@@ -61,4 +57,3 @@ The model (the owner's blueprint, "Learn + Practice for Competition Math Referen
 - Helpers: `tools/add-cards.py`, `tools/add-to-list.py`, `tools/add-tag.js`, `tools/bump-versions.py --changed`, `tools/check-pages.js`, `tools/practice-scan.js`, `tools/show.js` (README, Structure).
 - The textbooks: the specification, tracker, batch plans and packets in `curriculum/` (start at `curriculum/README.md`); the books' data in `js/data/curriculum/` (chapter files, `matter.js`, `review.js`, figures); the app's code for them, `js/textbooks.js`; the curriculum tools in `tools/curriculum/` (checks, figure scripts, verification scripts).
 - LIVE's concept tags are in `tools/live-cache/`. Use them as hints only.
-- Plain writing goes ahead without asking. The owner is asked only about new cards, judgment calls in `QUESTIONS.md`, and real choices.

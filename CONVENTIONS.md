@@ -1,7 +1,15 @@
 # CONVENTIONS
 
-This file is the checklist you follow while adding or changing a card, a problem or a page. `CONTRIBUTING.md` holds the
-writing style and the working procedures.
+The rules for the cards, the problems and the interface, and the checklist you follow while adding or changing one. How to work, publish and hand over is in [CLAUDE.md](CLAUDE.md); the reasons behind these rules, and longer procedures, are in [CONTRIBUTING.md](CONTRIBUTING.md); how a textbook is written is in [AUTHORING-STANDARD.md](curriculum/AUTHORING-STANDARD.md).
+
+| You are working on | Read |
+|---|---|
+| a card | §0 to §6 (the new-card checklist is in §6), then §8, §9, §12 |
+| a figure | §4 |
+| a problem, its tags or its answer | §11, §15 |
+| the interface | §16, and §14 for Learn |
+| saved progress and settings | §10 |
+| the checks, and working safely | §7, §13 |
 
 The rules about cards were measured against the cards of their day. A count with a date is the evidence for its rule on that date, not the
 size of the app now: `python3 tools/scan-conventions.py` prints the current counts of the cards, and Special:Statistics in the app those of the problems.
@@ -27,7 +35,7 @@ size of the app now: `python3 tools/scan-conventions.py` prints the current coun
 - **Method:** one move you can say as an instruction ("Reflect one endpoint across the line", "Add all the equations"), with a few steps. Anything that describes a single solving step is a method, even when it reads like a situation ("when you see X, do Y" with one obvious Y): X belongs in the method's When to use, with its lookalikes.
 - **Pattern:** a recognizable configuration or situation named by what is in the statement, never by its solution ("Ellipse Tangent to a Line", "Quadrilateral Inscribed in a Circle", "Angle Bisector Extended to the Circumcircle", "A Term Far Down a Sequence"). Its card is a hub: the facts (formulas) that hold in the configuration, the moves (methods) it opens, and the clues and disguises that reveal it. A pattern earns a card only by disguise (it hides in several forms), choice (several methods could apply and the clues decide), or a toolkit (several facts hold in the configuration); otherwise it folds into its method.
 - **Honesty over completeness:** a list is never padded. A method may use no formula, and a pattern's Formulas to try may say "No particular formula is needed" (the scanner accepts that sentence). A link names only a card that is actually used, never one that is merely related or proved by the method.
-- **No red links:** when a card should exist, write it then; `placeholders` stays empty.
+- **No red links:** when a card should exist, write it then. `placeholders` may name a planned card only while its batch is being written, and is empty when the batch is finished.
 - **TRY in a pattern's box:** the pattern's top ideas, at most three, of either kind, in the optional `tryFirst` array; each must also appear under its Methods or Formulas to try (the scanner checks both). Without `tryFirst` the box shows the first three methods.
 - **The thumbnail (the `latex` box of a method or pattern) states the key idea in general form, never an instance.** Symmetric Substitution shows $s = x + y,\ p = xy$, not the worked line $x^2 + y^2 = s^2 - 2p$; Digit Manipulation shows the place-value expansion, not one reversal identity. A second or third line is allowed only for a second distinct key idea the card covers (Normalization: $a + b + c = 1$ or $abc = 1$; Invariants and Monovariants; SFFT with and without a coefficient on $xy$). An extra line is never an example and never another formula for the same idea (the Ptolemy and power-of-a-point lines once added to Quadrilateral Inscribed in a Circle were removed for that reason). At most three lines, symbols over `\text`, written as one `\begin{gathered}...\end{gathered}` block; the card-face splitter leaves an environment whole, so separators inside it do not break it apart.
 - **Depth: a card covers the full range of its idea, not only the famous case.** Symmetry Arguments gives $\frac{1 - P(A = B)}{2}$ as well as $\frac12$; SFFT covers $kxy + ax + by = c$; Forward-Backward Induction covers any forward jump whose sizes grow without bound, with doubling as the best-known case; Boxing a Tetrahedron covers the corner tetrahedron as well as the alternate-corner one.
@@ -45,10 +53,10 @@ problem never teaches a theorem.
 - each kind allows only its own `##` headings (formula: Key forms, Conditions, Why it works, Useful observations, Applications, Full proof, Contest profile; method: When to use, How, Why it works, Formulas it uses, Common traps, Full proof, Contest profile; pattern: Distinguishing clues, Methods and Formulas to Try, Common traps, Contest profile);
 - a method's write-up opens with "## When to use", above How: the situations that call for the move, in more detail than the box's one line, including rules of thumb from experience. The app lists under it, as "Suggested by patterns", the patterns whose `suggests` name the method ("None yet" until one does);
 - a method's "## Formulas it uses" is a list, one `- [[id]]: how it enters` bullet for each card in its `uses`, in the same order (the scanner checks both). Each line says what the formula does inside the move, so the reader is never left with a bare link. A fact that is not one of those formulas (how many rows a table has, why a construction reaches the bound) belongs in How or Why it works instead;
-- a pattern's "## Methods and Formulas to Try" may open with prose (and a figure), then holds two lists, `### Methods to try` and `### Formulas to try`, one `- [[id]]: explanation` bullet per card. The methods are exactly the pattern's `suggests`, in the same order, so the box and the section never disagree; each explanation says how the move applies to this shape. The formulas must be formula cards. A planned method (a placeholder id) is written the same way and shows as a red link, as a missing article does on Wikipedia;
+- a pattern's "## Methods and Formulas to Try" may open with prose (and a figure), then holds two lists, `### Methods to try` and `### Formulas to try`, one `- [[id]]: explanation` bullet per card. The methods are exactly the pattern's `suggests`, in the same order, so the box and the section never disagree; each explanation says how the move applies to this shape. The formulas must be formula cards. A planned method (a placeholder id, only until its batch is finished) is written the same way and shows as a red link;
 - it warns, without failing, on a method with more than six How steps or no `uses`, a pattern with more than four suggested methods, and a pattern tagged on fewer than two problems.
 
-**Re-sorting a card between kinds.** Moving a card to another kind (a formula-like pattern to Formulas, a pattern that is really one move to Methods) moves its object between data files and keeps its id, so links, lists, problems and stars follow it. A card that is both a fact and a move is split into a formula card and a method card that `uses` it, the method keeping the old id (Inclusion-Exclusion: the formula `inclusion-exclusion` and the method `pie`). Merging two cards keeps the stronger id, carries over the other's keywords and examples, retags its problems, and rewrites every list and link to the kept id. The dropped id goes into `MERGED_IDS` in `js/app.js`, so its old address still opens the kept card (Symmetric Substitution into Rewriting in Elementary Symmetric Polynomials, 2026-10-04). A card that names a category rather than one move (Auxiliary Lines, The 3D Playbook) is not a card: its content becomes the group's blurb and its moves become their own cards. After any re-sort, run `check-lists.py` (route completeness), rebuild the search index, and check the eval still holds.
+**Re-sorting a card between kinds.** Moving a card to another kind (a formula-like pattern to Formulas, a pattern that is really one move to Methods) moves its object between data files and keeps its id, so links, lists, problems and stars follow it. A card that is both a fact and a move is split into a formula card and a method card that `uses` it, the method keeping the old id (Inclusion-Exclusion: the formula `inclusion-exclusion` and the method `pie`). Merging two cards keeps the stronger id, carries over the other's keywords and examples, retags its problems, and rewrites every list and link to the kept id. The dropped id goes into `MERGED_IDS` in `js/app.js`, so its old address still opens the kept card (Symmetric Substitution into Rewriting in Elementary Symmetric Polynomials, 2026-10-04). A card that names a category rather than one move (Auxiliary Lines, The 3D Playbook) is not a card: its content becomes the group's blurb and its moves become their own cards. After any re-sort, run `check-lists.py` (route completeness), and rebuild the search index at the end of the step.
 
 Each route may mark several central ideas. List distinct card IDs in `mainCards` for the primary route or `alternateMainCards` for the alternate. Each ID must also appear in that route’s card list. Other substantive cards support the solution. The description of a method or pattern must not repeat its box: the box says when and what, the description says what the move or shape is and why it exists.
 
@@ -57,6 +65,8 @@ groups and pattern families for Methods and Patterns (`groups` in `patterns.js`)
 a one-sentence `blurb` saying what the group is, written to the prose rules (commas rather than em dashes, no bold,
 Oxford comma). The subject page shows each group under its heading with its blurb, and a group's
 title is slugged into its address, so renaming one changes a bookmarkable URL.
+
+**The app's purpose.** It is explanatory, useful and helpful: each card explains why its fact or move works, has a figure wherever a picture helps, covers the idea with its real depth and breadth (missing cases, variants, converses, where it fails), and nothing in the app is redundant.
 
 ---
 
@@ -126,7 +136,7 @@ A card's `tier` says where it is **first needed**; later stages still use the ea
 | field | measured |
 |---|---|
 | `importance` | five values: `high`, `medium`, `low`, `lower`, `lowest`, judged within the card's subsection (see "Tiers"); shown in the split oval beside the tier |
-| `tier` | the default label, one of `AMC`, `AIME Early`, `AIME Late`, `Olympiad` (see "Tiers" below); every card carries one, after `importance` and before `level` |
+| `tier` | the default label, one of `AMC`, `AIME Early`, `AIME Late`, `Olympiad` (see "Tiers"); every card carries one, after `importance` and before `level` |
 | `level` | drawn from `MATHCOUNTS`, `AMC10`, `AMC12`, `AIME`, `Olympiad`. No other string appears |
 | `keywords` | median 7, max 18. Four is the floor — never ship fewer |
 | `name` | median 25 characters, max 60 |
@@ -154,7 +164,7 @@ a good job of explaining it".
   description; the grid, search results, previews and the search index read it as plain text.
   See Cross-links below for the first-mention and capitalization rules.
 - **Search reads it.** Descriptions feed both search channels, so rebuild the index and run the
-  eval after every batch. A specialisation's intro must not paraphrase the general card's
+  eval once, at the end of the step (§7). A specialisation's intro must not paraphrase the general card's
   defining phrase: "The line through the circumcenter and the orthocenter..." on
   `euler-line-parallel-side` took "line through the circumcenter centroid and orthocenter" off
   `euler-line-ratio`, and "the circle that touches $AD$, touches $BC$..." on `sawayama-thebault`
@@ -204,6 +214,23 @@ One format, so every page reads alike (owner, 2026-10-03):
 The id does **not** have to resemble the name — `pie` is "Principle of Inclusion-Exclusion (PIE)".
 This is exactly why the duplicate check in §5 must search names, not ids.
 
+**One idea per card.** A card that would hold two is split (§0, "Re-sorting a card between kinds").
+
+### Formula lines (2026-10-11)
+
+A browsing card shows at most as many rows of its formulas as the Formula lines setting allows (1, 2, 3, or All; default 1), so write a thumbnail with the most important formula first. A row is one form (forms are separated by `\qquad`) or one row of a `gathered` block. The card's own page always shows every form.
+
+### A card's thumbnail and description stand on their own (2026-10-11)
+
+From the owner's review of the cards. The thumbnail (the formula box) and the description must be readable without the write-up: every symbol in the thumbnail is defined there or in the description (not only in the write-up: a $P$ or an $E$ that only Key forms defines is a bug); a formula that needs a hypothesis states it beside the formula (with or without replacement, $ab > -1$, $N$ independent of the terms or a stopping time, $n \ge 2$, an absolute value on an area, which unit a count is in); two counts that could be confused (unit triangles versus cells) get their unit named; `\gg` and `\ll` mean "much greater" and are never used for "at least 2 apart" (write $k_i \ge k_{i+1} + 2$); and a title and its description spell a name the same way. **One fact, one home:** a formula appears on the card that owns it and nowhere else, as a thumbnail form, a Key form, or a description sentence; other cards point to it with one link. A keyword is listed once per card. Mechanical checks in `tools/scan-conventions.py`: a tab or other control character in any `js/data` file, and a repeated keyword inside a card, both fail. `tools/find-duplicate-forms.py` lists formulas on two or more thumbnails and thumbnail formulas repeated in the card's own description, as candidates for a person to judge.
+
+- **A formula box that holds prose instead of a formula** is rewritten only after the owner approves the list of boxes to rewrite. A box that cannot be shortened stays as it is.
+- **Do not over-pack a formula box.** The old box of the British Flag Theorem was the example of too much.
+
+### Figures are reference cards (2026-10-11)
+
+A shape (a regular polygon of a given side, a cube, a tetrahedron, an equilateral triangle) is filed as a **formula card**, a reference of the facts that belong to the shape, in Polygons & Quadrilaterals or Solid Geometry (3D). It is not a pattern card: a shape is too broad for "what am I looking at" to tell you what to do. The basic facts of one shape live on one card, the general formulas (Quadrilateral Area from Diagonals, Regular Polygon Area, Polygon Angle Sums) stay separate, and no fact is stated on two cards: the other card links to the one that has it. A figure that does carry a real set of clues and moves, such as An Isosceles Trapezoid, stays a pattern.
+
 ---
 
 ## 2. The write-up — mandatory, in `js/data/details/<subject>-details.js`
@@ -222,7 +249,7 @@ pattern         ## Distinguishing clues, ## Methods and Formulas to Try,
 ```
 
 The denesting-radicals method also has a Key forms section for the general two-root identity. Key forms is optional on a formula card (all but three have it). `## Full proof` renders collapsed behind a "Show
-full proof" button. "Pattern and method anatomy" at the end of this file says what each section holds.
+full proof" button. "Pattern and method anatomy" below says what each section holds.
 
 - **Why it works explains; Full proof proves.** Open Why it works with the idea in one plain
   sentence, then the argument step by step at a strong AMC 12 reader's level, each step saying why
@@ -243,8 +270,8 @@ full proof" button. "Pattern and method anatomy" at the end of this file says wh
 
 ### Prose rules
 
-- **No `**bold**` anywhere.** Markdown emphasis is never processed; it reaches the reader as literal
-  asterisks. No write-up contains `**`. This rule is unbroken — do not be the first.
+- **No `**bold**` and no `*italics*` anywhere.** Markdown emphasis is never processed; it reaches the reader as literal
+  asterisks. No write-up contains `**`. (A widget's caption in `js/geo-interactive.js` or `js/math-tools.js` is raw HTML, so `<b>` works there.)
 - **Em dashes: a preference, not a rule** (owner, 2026-12-25: "just a suggestion for more natural writing, not something that
   is like a rigid rule"). Write naturally and prefer a comma, a colon, or a new sentence, but an em dash is fine where it
   reads best. Nobody needs to sweep for them. (The ` — ` in Key forms is a structural separator and does not count.)
@@ -252,7 +279,7 @@ full proof" button. "Pattern and method anatomy" at the end of this file says wh
   2026-09-27; 303 series were corrected by hand review (a pattern cannot tell a series from a
   pair inside a longer phrase, so there is no gate: "a sum or difference" and "right and up"
   take no comma).
-- **American spellings** everywhere: `center`, `-ize`, `canceled`. The cards and the textbooks were all brought to
+- **American spellings** everywhere: `center`, `color`, `recognize`, `canceled`, `labeled`, `toward`. The cards and the textbooks were all brought to
   them on 2026-12-25 (owner), so fix a British form where you meet one. Contest statements, published titles, and
   British search words in `keywords` stay as they are.
 - **Large numbers get a comma**, from four digits up, written `{,}` in math: `$1{,}274$` (owner, 2026-12-25).
@@ -283,8 +310,8 @@ full proof" button. "Pattern and method anatomy" at the end of this file says wh
 Always `[[card-id|display text]]`, never bare `[[card-id]]` in prose; the list bullets of "Formulas it uses" and "Methods to try" use `- [[id]]: ...` by design. A bare link renders the
 card's full Title Case name, which rarely fits a sentence.
 
-- **Link the first mention, once.** Read the page in order: the description, then Key forms, Why
-  it works, How to use it, On contests, Full proof. The first time another card is mentioned
+- **Link the first mention, once.** Read the page in order: the description, then the write-up's
+  sections in their order. The first time another card is mentioned
   carries the link, and later mentions stay plain. Adopted 2026-09-27, when a reader found
   "Fermat's Little Theorem" unlinked in an intro and linked two paragraphs later, and
   capitalized differently each time. 212 links were moved to their first mention (154 of them into
@@ -309,8 +336,6 @@ card's full Title Case name, which rarely fits a sentence.
   validator passes, and no red link (`.red-link`) shows because no link was ever produced. Write
   `[[trig-area|the sine area formula]] $\tfrac12ab\sin C$`, never `[[trig-area|$\tfrac12ab\sin C$]]`.
   Three occurrences existed when this was found; a corpus check is one grep for `\[\[[^\]]*\$`.
-- **No `*italics*` either.** Same reason as bold: markdown emphasis is not processed, so it reaches the
-  reader as literal asterisks.
 - **A description's links render on the card page only.** `js/app.js` keeps the linked text as
   `descriptionLinked` for `renderDetail` and replaces `description` with the plain text for every
   other use (grid, search, previews), `lab/lab-common.js` strips links for the lab pages, and
@@ -340,6 +365,69 @@ positives and should be rejected every time they reappear:
   revolution), Pappus' chain (a clause inside `arbelos`), and `pappus-hexagon` (the projective
   theorem) — so the bare alias "Pappus" is genuinely ambiguous and `build-cross-links.py` holds
   it back rather than guessing. That is the wanted behaviour: do not resolve it by hand.
+
+### The Contest profile is a role, not an example (2026-10-10)
+
+This is the rule for the `Contest profile` heading, which every formula, method and pattern card may have.
+
+The "Contest profile" line says in words how and where the card shows up in contests and what it
+is usually paired with. It never carries a worked example: no quoted sample problem, no computed
+value, no numbers-and-equals. A reader who wants an example has the Examples section. The gate in
+`tools/scan-conventions.py` ("worked examples or formulas in a Contest profile") flags a quoted
+phrase that contains a digit, a dollar sign, or starts with a task verb, and any formula that
+contains an equals sign with a digit; 62 profiles were rewritten into plain description when it
+was added.
+
+**What is computed around it (2026-11-11).** The authored sentence is the Role row. Everything else
+in the profile is computed from the card's tagged problems: five headline figures (problems, one
+in how many of all problems, rank among the cards of its kind, median rating, years seen), then
+the rows Contests (problems, share of that contest's problems, typical question number),
+Difficulty (median, middle half, range, and the ratings stacked by contest), Topics (the five tree
+nodes its problems are filed under most) and Over time (its share of each five-year period). Small
+numbers get less: under 5 problems a row is one line, under 8 the ratings are listed and not
+charted, under 30 there is no Over time row, and a contest with under 100 problems in the
+collection shows a count, not a share. Contest colours are the level tokens, as in the difficulty
+charts. Because the counts are computed, the Role sentence should not state one.
+
+**A topic has a profile too (T6, 2026-11-11).** On its Problems by topic page, under the subtopics:
+four figures (problems, one in how many, median rating, years seen), then a Topic profile with the
+same Contests, Difficulty and Over time rows computed from the problems filed under the topic and
+its subtopics, and a Cards row in place of Topics: the six cards those problems cite most. The same
+small-number rules apply. The profile folds away with its Hide button and stays folded while
+browsing; the figures stay. `profileParts` in `js/app.js` builds the shared parts for both.
+
+### Every claim is proved, or points to the card that proves it (2026-10-10)
+
+The owner's note on Lucas' Theorem and Odd Entries in a Row of Pascal's Triangle: the cards were
+"cool" but did not prove every idea they mentioned. The standard from now on: each Key form and
+each named corollary has an argument in Why it works (a lemma, the steps, the conclusion), or it
+is a cited theorem whose own card proves it. A long argument goes in a Full proof section. Short
+paragraphs stay under 500 characters, so a proof is written as a sequence of short steps. The
+proof-depth pass over every card was done in step E (finished 2026-10-25).
+
+### Break up big paragraphs of explanation (2026-10-10)
+
+A long explanation is never one block of prose with inline math. Put the key equation of each step on its own centered line (`$$...$$` as its own paragraph), add a figure where a picture helps (`{{figure:name}}`), and open a step with a plain lead-in ("Step 1, the lemma."; no markdown bold or italics, the scanner rejects them). Keep each paragraph under 500 characters. Applied first to Lucas' Theorem and Odd Entries in a Row of Pascal's Triangle; every new or rewritten card follows it, and the proof-depth pass (plan step E, finished 2026-10-25) applied it.
+
+### Pattern and method anatomy (2026-10-11)
+
+What a method card and a pattern card hold, section by section. The scanner reports the counts as warnings.
+
+**A pattern card (a configuration you recognize).**
+- The description opens with one plain sentence naming the situation ("This is the configuration of ...", "This is the problem where ..."), then says what is true of it and what the clues decide.
+- *Distinguishing clues* is a list of at most five clues, one per bullet, with the disguises (a hidden circle, a hidden rotation) and one near-miss that looks like the pattern and is not ("Not this pattern: ..."). A pattern never contains the solution.
+- *Methods and Formulas to Try* may open with the facts the figure carries (a few lines, one display), then lists at most four methods, each with one sentence saying how the move applies to this shape, and the formulas, each with the fact it contributes. `tryFirst` is the top three, in order of use.
+- *Common traps*: at most four. *Contest profile*: a role, never an example ("The Contest profile is a role" above).
+- The example does the plainest thing the pattern allows. A pattern that needs two examples is two cards.
+
+**A method card (a move you make).**
+- *When to use* names the situations, then the lookalikes where the move is the wrong one.
+- *How* is at most six steps, one imperative sentence each, then one short illustration that is not the card's Example.
+- *Why it works* says why the move is valid and where it stops being valid.
+- *Formulas it uses* has one bullet per card in `uses`, in order. *Common traps*: at most four.
+- The test: the move can be said without "and". A method that is two moves is split.
+
+**Shared.** One idea per bullet, no paragraph over 500 characters, plain lead-ins, no bold or italics, links once at first mention.
 
 ---
 
@@ -383,6 +471,8 @@ window.MATH_EXAMPLES["your-card-id"] = { q: String.raw`...`, s: String.raw`...` 
 
 Search the whole archive for real routes first (`node tools/few-tags.js`, LIVE's concept hints, the card's keywords); exercises are the fallback, not the default.
 
+---
+
 ## 4. The diagram — mandatory for geometry
 
 **Every geometry card has a diagram (all of `geometry.js`, and every geometry method in `patterns.js` too).** It is not a strong tendency, it is the rule: a
@@ -410,8 +500,8 @@ separately: a little over 200, on 182 cards, in every subject.
   is split at the step boundaries. `scan-conventions.py` fails over 500 characters, but only on the 216 cards that were
   rewritten first (`paragraphLimit` in `tools/data/rewrite-register.json`). On the other cards 205 paragraphs were longer on
   2026-12-25. They are complete and correct, only long; shorten one when its card is edited for another reason.
-- **Never name a specific problem on a card.** On contests, the write-up, the example and the
-  description describe problem types in general ("a cubic with no $x^2$ term", "two circles in a
+- **Never name a specific problem on a card.** The description, the write-up (its Contest profile included) and the example
+  describe problem types in general ("a cubic with no $x^2$ term", "two circles in a
   corner") and may quote the tag counts, but never cite "2024 AIME II Problem 4" or similar; the
   practice problems are listed under the card from `problem-db.js`, and that is where references
   live. `scan-conventions.py` fails on any card text that names one.
@@ -523,6 +613,16 @@ out of building the first two figures, and both were mistakes first:
 `angleArc(P, Q, R, radius, ...)` takes the **vertex first**. Passing the vertex second draws the arc
 centered on the wrong point, far from where its label sits.
 
+### Lines in figures run to where they meet (2026-10-12)
+
+From the owner's review of the Iran Lemma figure, whose bisector and contact chord stopped short of the point $K$ they meet at. A line that passes through a labeled point of the figure is drawn all the way to that point: never cut short of it, and never run far past it. Where a line leaves the triangle (or the main shape) to reach the point, the part inside the shape is solid and the part outside is dashed (`"5 4"`), ending at the point; the helper `segIn(P, Q, shape, colour)` in `geometry-diagrams.js` draws exactly that. A midline or a midpoint carries equal-segment tick marks (`ticksOn(P, Q, n, colour)`: one tick for one pair of equal halves, two for the next), so a reader can see that the line joins midpoints without reading the caption. Ticks are for when nothing else shows it (owner, 2026-10-12): where the equal parts are already plain from color, labels, or the caption's numbers, use judgment and leave them off. `check-diagrams.py` enforces the first half mechanically: it fails when a drawn line stops short of a dot lying on its extension (reviewed exceptions sit in `LINE_GAP_ALLOW` with a reason). It also fails on raw TeX in figure text: a label or caption is plain text, so a subscript goes in a `<tspan>` (`subT(base, sub)`) inside the figure and in `<sub>`/`<sup>` in a caption, never `d_b` or `e^(iθ)`. A figure placed in a write-up is introduced by the text before it: the paragraph says what the picture is and why it belongs there (the zigzag on the exterior-angle card had no lead-in).
+
+### What every figure owes the reader
+
+- A figure shows the fact, never a bare shape, and appears only where a picture helps, never as decoration.
+- Each figure carries a computed `ok` self-check.
+- Thin strips (a row of cards or numbers) may run up to 600 px wide.
+
 ---
 
 ## 5. Before you write anything: does it already exist?
@@ -580,14 +680,29 @@ caught only because the census read 554/556.
 - Afterwards, check that every other card still has its write-up and example.
   `scan-conventions.py` now fails on a card with no write-up (`cards with no write-up: must stay
   0`); it used to report the count and pass.
+- **Merging a card is more than deleting it.** Fold its best content into the survivor's write-up; point its problem tags at the survivor (a problem tagged with both keeps one); move it out of every list and route; retarget any Connected formulas entry; and point its search-benchmark queries at the survivor. The old name stays as an alias in `tools/data/link-aliases.json`, and the old id goes into `MERGED_IDS` (§0), so old links still open the kept card.
+
+### New cards are registered (2026-10-12)
+
+Every batch of new cards adds one entry to `js/data/new-cards.js` (a label, the date, and the ids in the order written) when it is written. `Special:NewCards` shows the latest batch with each card's kind, subject, and group, and `Special:NewCards/All` lists every batch, newest first, so the additions can be read through in the app. `tools/check-lists.py` fails on an id in a batch that is not a card.
+
+**The new-card checklist (2026-10-25).** A card is finished only when all of these hold; the gates check the ones marked (gate).
+
+1. Approved by the owner, in `QUESTIONS.md` or by asking for it directly (a candidate from practice goes in as the next P-number, at the top of the table; a card asked for directly is recorded there too). Its tier and importance are judged on evidence (problem tags, how often the idea is used) and shown to the owner in a short table before the card is written, never assigned by feel.
+2. The card object in its subject file or `patterns.js`, with every field of §1; written with `tools/add-cards.py`.
+3. The write-up (§2) with the headings of its kind, and a Why it works that gives a complete proof (a formula: Key forms, Conditions, Why it works, Useful observations, Applications, Contest profile; a method: When to use, How, Why it works, Formulas it uses, Common traps, Contest profile; a pattern: Distinguishing clues, Methods and Formulas to Try, Common traps, Contest profile).
+4. The worked example (§3), using the card's own method, every number checked by computation.
+5. A diagram if it is a geometry card (§4), with a computed `ok` self-check (gate: `check-diagrams.py`).
+6. A topic chip earned from its name, keywords or group (gate: `check-topics.py`).
+7. At least two practice problems (§3b) (gate: `practice-gaps.js --check`).
+8. Registered in `js/data/new-cards.js` and placed in every study route it belongs to (`tools/add-to-list.py`) (gate: `check-lists.py`).
+9. `?v=` bumped (`python3 tools/bump-versions.py --changed`), then `CHANGELOG.md`, "Current state" and a push. The search index is rebuilt once at the end of a step, not after each card (owner, 2026-10-25).
 
 ---
 
 ## 7. Verify, in this order
 
-**Check only what changed (owner, 2026-12-22).** Run the checks below that apply to the files you changed, not the whole list; GitHub runs the gates on the pull request, and you look at them once later ([CLAUDE.md](CLAUDE.md), "Publish a change").
-
-**The handoff rule (2026-10-16).** After every major change, every finished step, and the start of every new step, update "Current state" at the top of `PLAN.md`, add an entry to `CHANGELOG.md`, and push. New chats start from that block (`CLAUDE.md` sends them there), so it must never be stale.
+**When to run these.** CLAUDE.md, "Publish a change", decides: you don't run the whole list before a push, and GitHub runs the gates on `main`. This list says which check covers what in the card and problem data, for finding the cause of a red check, or for when the owner asks. [CHECKS.md](CHECKS.md) has the browser checks and how to run them in a cloud session.
 
 ```bash
 jsc js/data/<file>.js                    # a `window` ReferenceError means the parse SUCCEEDED
@@ -602,7 +717,7 @@ python3 tools/check-topics.py            # every card carries a topic chip, and 
 python3 tools/build-topic-tree.py --check # js/data/topic-tree.js matches TOPIC-TREE.md (§15)
 node tools/check-topic-tree.js           # the tree, every card's home, every problem's tree tags (§15)
 python3 tools/check-statements.py        # every statement and figure resolves, no stray markup
-python3 tools/find-duplicate-forms.py    # lists formulas stated twice (rule 17); a report, not a gate
+python3 tools/find-duplicate-forms.py    # lists formulas stated on two cards; a report, not a gate
 python3 tools/build-cross-links.py --seed && python3 tools/build-cross-links.py --report
 python3 tools/build-search-index.py      # in the environment described in §13
 ```
@@ -659,6 +774,8 @@ adding a subsection or a rule.
   rather than restating them, so the gate cannot drift from the app. Run it after touching a rule,
   adding a subsection, or renaming one.
 
+---
+
 ## 9. Built-in lists
 
 `js/data/built-in-lists.js` opens by promising that a route is "every card carrying that level and
@@ -682,6 +799,14 @@ The failure is invisible in the UI -- the route just quietly omits a card the re
   Conics section to the two geometry routes left it in "Coordinates & Transformations" as well: it
   rendered twice, under two headings, and every gate passed. `check-lists.py` now reports the card
   and both sections holding it, and it covers curated lists as well as routes.
+
+### List kinds (2026-10-11)
+
+Built-in lists have a `kind`: `route` (a complete syllabus for one tier and subject), `core` (Starting Points: every High-importance card of a subject, so its membership follows the importances and is not hand-picked; its sections and their order are written by hand in learning order, with the rarest cards last, so place a new High card by hand (owner, 2026-12-24)), `configuration`, `thinking`, and `curiosity`. (A `contest` kind, By Contest, existed from 2026-10-25 to 2026-10-31; the owner removed it because the study routes already cover it, and its old addresses open Learn.) A card that belongs to no list is a gap: add it where it fits (the audit found 17, all proof methods).
+
+### Study routes are additive (2026-10-11)
+
+A route is a complete syllabus for one contest tier and one subject, but each is built on the one below it. A card belongs to the route of the lowest tier among its levels (AMC 10 or 12, then AIME, then Olympiad), so the AIME route lists only what is new beyond AMC and the Olympiad route only what is new beyond AIME. A card may repeat in a higher route only when `tools/data/route-repeats.json` names it, for a card whose use at that level is broader (the pigeonhole principle at AIME versus at an olympiad). `tools/check-lists.py` fails on a missing card and on an unnamed repeat. There is no MATHCOUNTS route.
 
 ---
 
@@ -713,6 +838,8 @@ None of this is covered by a gate -- there is no way to assert it from a script.
 point one data file's `?v=` at a nonexistent path, click something, and confirm the stored lists
 are untouched.
 
+---
+
 ## 11. Tagging a problem
 
 `{ ref, cards, strategy }`, optionally `alternateStrategy` and `alternateCards`, and `tree` once the tagging pass has filed it (§15). The entry holds no statement. An AMC or AIME statement is fetched from LIVE by Po-Shen Loh into `js/data/problems/statements/<year>.js` by `tools/fetch-live-statements.py` (statements and answer choices only, never solutions or hints), keyed by the problem's slug, with its figures as SVG files under `js/data/problems/figures/`; Settings → Credits and attribution carries the shared MAA copyright, CC BY-NC-SA 4.0 license, LIVE/AoPS/PDF attribution and source links. Do not repeat credit paragraphs under statements or in previews. Preserve source metadata and credit headers in data files. Never import a solution. A statement is never added by hand, with one exception (owner, 2026-11-06): a paper so new that LIVE has not published it may be entered from another credited copy (the 2026 AMC 10A and 12A, from the Random Math wiki), with its answer key checked against a second published key and by computation, its source allowed for that paper alone in `check-statements.py` and `tests/answer-keys.cjs`, and LIVE's copy swapped in once it exists. For the owner-requested mixed-source mocks (2026-11-08), `mock-extras.js` separately supplies author-restated HMMT 2019 Geometry prompts and answer values verified against the official paper/solutions; no solution prose is imported. These are separately attributed in Settings, outside the MAA importer and license. Imported displays are unwrapped: LIVE cuts long equations by hand for a phone, and the importer joins a cut that only continues the line above (`unwrap_display` in `tools/fetch-live-statements.py`), keeping real systems, cases, and matrices. `tools/check-statements.py` is the gate: every key a known problem, every figure an SVG that exists, the credit header present.
@@ -735,10 +862,10 @@ are untouched.
   A sphere in such a figure is drawn with `sphereOutline` (its true outline under the oblique
   projection, an ellipse), never as a circle. A figure built from a length the conditions force
   (the answer shape) labels only the given numbers. (2026-10-17)
-- A trick-only card still lists the problem among its practice problems, with the row rendered
-  exactly like any other.
-- **Order of work inside a card:** AMC 10 and AMC 12 problems first, then AMC 8, then HMMT, with
-  AIME alongside the AMC 10/12 (owner, 2026-10-17).
+- A card that a problem uses only for a small step still lists the problem among its practice
+  problems, and its row looks like any other.
+- **When you work through a card's problems,** do the AMC 10, AMC 12 and AIME ones first, then AMC 8,
+  then HMMT (owner, 2026-10-17).
 - **AA similarity versus scaling.** Two triangles shown similar by their angles (parallel lines,
   a shared angle and a right angle) cite Triangle Similarity Criteria; Similar Figures is cited
   only where lengths, areas or volumes are scaled by a known ratio. A strategy states its
@@ -750,9 +877,31 @@ are untouched.
   same route in both entries** — it is one problem with one best solution, so writing a different
   strategy for the 10 than for the 12 would mean one of them is not the best route. Copy the entry
   and change only the `ref`.
-- Detect sharing by comparing the stored statements before writing, not after (`node tools/near-twins.js` lists AMC 12 problems whose statement nearly matches an AMC 10 one), and tag both with `node tools/add-tag.js`. `tools/scan-conventions.py`
+- An AMC 10 paper shares problems only with the AMC 12 paper of the same year and letter. Detect sharing by comparing the stored statements before writing, not after (`node tools/near-twins.js` lists AMC 12 problems whose statement nearly matches an AMC 10 one), and tag both with `node tools/add-tag.js`. `tools/scan-conventions.py`
   gates on the consequence: two entries with identical strategy text must carry identical `cards`.
 - **The same holds for every contest that asks one question in two papers** (2026-12-26): divisions of one day (MBMT, PUMaC, CMIMC, Utah, the CEMC contests, SMT's General round) and a question an organizer uses again in a later year. `problem-aliases.json` links the copies, so a set never holds both, an attempt on one counts for the other, and both contests keep their own copy. Copies share topics, cards, a brief solution where the wording allows it, an estimated rating, one review and one follow-up, kept under the problem the others link to. Only copies from one organizer are linked. A question that also appears in an unrelated contest is a separate problem there, with its own ID, attempts and follow-up, even word for word (owner, 2026-12-26). `node tools/check-twins.cjs` lists the copies that are not linked; `--check` is in `gates.sh`, and also fails on a link between unrelated contests. Two questions that differ in a number are two problems.
+
+### Writing a problem up
+
+- A problem page gets a strategy paragraph, plus "Alternatively, ..." when a second good route exists. The page shows it under Brief solution(s). Full written solutions are deferred (2026-10-16).
+- Problem figures fit one 420 by 280 box (thin strips up to 600 px wide).
+- The routine for one problem, all in one edit: re-solve it and check its statement and figures; tag the best route's specific cards; write the strategy with its intermediate values and a written-out last step (AMC: name the choice letter); check every number, intermediate ones too, with a Python/sympy script (a fresh container needs `pip install sympy scipy`); draw a figure if this section asks for one.
+- Tools: `node tools/practice-scan.js <card>` lists a card's problems (VAGUE = unchecked, or a bare final answer); `node tools/practice-card.js <card>` prints them in full; `node tools/practice-file.js <file>` gives a card file's counts; `node tools/practice-set.js <edits.json>` writes entries (built from Python raw strings) and keeps every field it is not given.
+- Citation decisions from the practice pass: a distance in space cites `distance-3d`; a 13-14-15 triangle cites `triangle-13-14-15`; a hexagonal row offset cites `equilateral-triangle-facts`; a fold cites `folded-paper`; a 45-45-90 diagonal cites `special-right-triangles`; grid distances cite `distance-midpoint`; lattice points on a circle cite `lattice-points-circle`; a product of chord pieces cites `power-of-a-point`; a dihedral angle cites `dihedral-angle`; an isosceles trapezoid cut by its altitudes cites the `isosceles-trapezoid` pattern; touching spheres cite `triangle-of-centers` (join the centers), with `cross-section-method` only where one plane holds the whole picture.
+- A statement only about a triangle's angles or a trigonometric identity, with no construction, gets no figure (2013 AIME II #15, 2014 AIME II #12).
+- Before drawing a figure, check `PROB["<slug>"]` does not exist (`check-statements.py` fails on a duplicate). A new helper used in `problem-diagrams.js` goes into its `GEO_KIT` import list (a missing `rotv` once made the whole file fail to load). `check-diagrams.py` fails when an `ok` self-check prints MISMATCH.
+- **On a card's page,** practice problems (owner, 2026-11-07) are grouped by contest, and within a contest run newest year first, then by problem number.
+
+### Answer keys
+
+- Use structured keys and retain per-paper source URLs. Import MAA keys with `tools/fetch-answer-keys.py`. Follow the [multiple-choice](tools/answer-keys/README.md) and [short-answer](tools/answer-keys/short-answers.md) audits for other sources, independent verification, review notes, self-check and voids. When a key comes from a rendered PDF, check the rendered formula and the last line of the derivation for split radicals, stacked fractions and exponents, confirm an equivalent form or the magnitude independently, and give a corrected key a grading test for the right form and the plausible mistranscription (AUDITS.md, "HMMT February 2026 answer-key corrections"). New sets may draw documented self-check questions. AIME grading compares integer values and accepts leading zeros. A question with distinct accepted alternatives earns full credit for any nonempty subset of them. A question that asks for all values requires a complete answer. Tests are in `tests/practice-sessions.cjs`, `tests/answer-keys.cjs` and `tests/short-answer-keys.cjs`.
+
+### Problem text and the Contests box (2026-10-11)
+
+- **Every AMC and AIME problem has its text**, imported from LIVE by `tools/fetch-live-statements.py` (run with `--all` to find new sittings), even when it has no strategy or tags yet. A problem that no card fits has `cards: []` and shows a dash in its boxes (above).
+- **The number beside a contest** counts all of its problems in the app. A contest still to come is listed in `js/data/problems/contests-planned.js`, is hidden until the reader presses Show unwritten contests, and carries no number. Proof-based competitions are not listed for now.
+- **Answer choices are blocks.** Each `(A)` to `(E)` line renders as its own block with vertical padding so a fraction can never touch its neighbor; a choice that is a picture is marked `@@ci:file|height@@` and shown small beside its letter.
+- **A statement unavailable during an import** can be added by hand in `MANUAL_STATEMENTS` in the importer and credited to the source it came from, never to LIVE: Fall 2021 AMC 10B #11 (the AoPS Wiki), and the Fall 2021 AMC 10A and 10B papers typed from the owner's PDFs (`tools/manual_statements.py`, credited to the MAA). The Fall 2021 AMC 12A and 12B come from LIVE, filed there as its 2021 C and D papers.
 
 ---
 
@@ -774,232 +923,16 @@ hand-written and means "these belong to this card". 18 hubs carry 96 links (2026
 - `tools/check-lists.py` fails on a hub or id that does not resolve, a hub listing itself, a
   repeated id, an empty note, and an em dash in a note.
 
+---
 
-## The Contest profile is a role, not an example (2026-10-10)
+## 13. Working safely, and the search index
 
-(This is the standing rule for the `Contest profile` heading allowed on every formula, method, and pattern card; see the template list near the top.)
-
-The "Contest profile" line says in words how and where the card shows up in contests and what it
-is usually paired with. It never carries a worked example: no quoted sample problem, no computed
-value, no numbers-and-equals. A reader who wants an example has the Examples section. The gate in
-`tools/scan-conventions.py` ("worked examples or formulas in a Contest profile") flags a quoted
-phrase that contains a digit, a dollar sign, or starts with a task verb, and any formula that
-contains an equals sign with a digit; 62 profiles were rewritten into plain description when it
-was added.
-
-**What is computed around it (2026-11-11).** The authored sentence is the Role row. Everything else
-in the profile is computed from the card's tagged problems: five headline figures (problems, one
-in how many of all problems, rank among the cards of its kind, median rating, years seen), then
-the rows Contests (problems, share of that contest's problems, typical question number),
-Difficulty (median, middle half, range, and the ratings stacked by contest), Topics (the five tree
-nodes its problems are filed under most) and Over time (its share of each five-year period). Small
-numbers get less: under 5 problems a row is one line, under 8 the ratings are listed and not
-charted, under 30 there is no Over time row, and a contest with under 100 problems in the
-collection shows a count, not a share. Contest colours are the level tokens, as in the difficulty
-charts. Because the counts are computed, the Role sentence should not state one.
-
-**A topic has a profile too (T6, 2026-11-11).** On its Problems by topic page, under the subtopics:
-four figures (problems, one in how many, median rating, years seen), then a Topic profile with the
-same Contests, Difficulty and Over time rows computed from the problems filed under the topic and
-its subtopics, and a Cards row in place of Topics: the six cards those problems cite most. The same
-small-number rules apply. The profile folds away with its Hide button and stays folded while
-browsing; the figures stay. `profileParts` in `js/app.js` builds the shared parts for both.
-
-
-## Every claim is proved, or points to the card that proves it (2026-10-10)
-
-The owner's note on Lucas' Theorem and Odd Entries in a Row of Pascal's Triangle: the cards were
-"cool" but did not prove every idea they mentioned. The standard from now on: each Key form and
-each named corollary has an argument in Why it works (a lemma, the steps, the conclusion), or it
-is a cited theorem whose own card proves it. A long argument goes in a Full proof section. Short
-paragraphs stay under 500 characters, so a proof is written as a sequence of short steps. The
-proof-depth pass over every card was done in step E (finished 2026-10-25).
-
-## Break up big paragraphs of explanation (2026-10-10)
-
-A long explanation is never one block of prose with inline math. Put the key equation of each step on its own centered line (`$$...$$` as its own paragraph), add a figure where a picture helps (`{{figure:name}}`), and open a step with a plain lead-in ("Step 1, the lemma."; no markdown bold or italics, the scanner rejects them). Keep each paragraph under 500 characters. Applied first to Lucas' Theorem and Odd Entries in a Row of Pascal's Triangle; every new or rewritten card follows it, and the proof-depth pass (plan step E, finished 2026-10-25) applied it.
-
-## Problem text and the Contests box (2026-10-11)
-
-- **Every AMC and AIME problem has its text**, imported from LIVE by `tools/fetch-live-statements.py` (run with `--all` to find new sittings), even when it has no strategy or tags yet. A problem with no card is an entry `{ ref, formulas: [] }` and its page says "Not classified yet"; tagging it is a later, separate step and only ever uses existing cards.
-- **The number beside a contest** counts all of its problems in the app. A contest still to come is listed in `js/data/problems/contests-planned.js`, is hidden until the reader presses Show unwritten contests, and carries no number. Proof-based competitions are not listed for now.
-- **Answer choices are blocks.** Each `(A)` to `(E)` line renders as its own block with vertical padding so a fraction can never touch its neighbor; a choice that is a picture is marked `@@ci:file|height@@` and shown small beside its letter.
-- **A statement unavailable during an import** can be added by hand in `MANUAL_STATEMENTS` in the importer and credited to the source it came from, never to LIVE: Fall 2021 AMC 10B #11 (the AoPS Wiki), and the Fall 2021 AMC 10A and 10B papers typed from the owner's PDFs (`tools/manual_statements.py`, credited to the MAA). The Fall 2021 AMC 12A and 12B come from LIVE, filed there as its 2021 C and D papers.
-
-## List kinds (2026-10-11)
-
-Built-in lists have a `kind`: `route` (a complete syllabus for one tier and subject), `core` (Starting Points: every High-importance card of a subject, so its membership follows the importances and is not hand-picked; its sections and their order are written by hand in learning order, with the rarest cards last, so place a new High card by hand (owner, 2026-12-24)), `configuration`, `thinking`, and `curiosity`. (A `contest` kind, By Contest, existed from 2026-10-25 to 2026-10-31; the owner removed it because the study routes already cover it, and its old addresses open Learn.) A card that belongs to no list is a gap: add it where it fits (the audit found 17, all proof methods).
-
-## Study routes are additive (2026-10-11)
-
-A route is a complete syllabus for one contest tier and one subject, but each is built on the one below it. A card belongs to the route of the lowest tier among its levels (AMC 10 or 12, then AIME, then Olympiad), so the AIME route lists only what is new beyond AMC and the Olympiad route only what is new beyond AIME. A card may repeat in a higher route only when `tools/data/route-repeats.json` names it, for a card whose use at that level is broader (the pigeonhole principle at AIME versus at an olympiad). `tools/check-lists.py` fails on a missing card and on an unnamed repeat. There is no MATHCOUNTS route.
-
-## Figures are reference cards (2026-10-11)
-
-A shape (a regular polygon of a given side, a cube, a tetrahedron, an equilateral triangle) is filed as a **formula card**, a reference of the facts that belong to the shape, in Polygons & Quadrilaterals or Solid Geometry (3D). It is not a pattern card: a shape is too broad for "what am I looking at" to tell you what to do. The basic facts of one shape live on one card, the general formulas (Quadrilateral Area from Diagonals, Regular Polygon Area, Polygon Angle Sums) stay separate, and no fact is stated on two cards: the other card links to the one that has it. A figure that does carry a real set of clues and moves, such as An Isosceles Trapezoid, stays a pattern.
-
-## Formula lines (2026-10-11)
-
-A browsing card shows at most as many rows of its formulas as the Formula lines setting allows (1, 2, 3, or All; default 1), so write a thumbnail with the most important formula first. A row is one form (forms are separated by `\qquad`) or one row of a `gathered` block. The card's own page always shows every form.
-
-## Pattern and method anatomy (2026-10-11)
-
-What a method card and a pattern card hold, section by section. The scanner reports the counts as warnings.
-
-**A pattern card (a configuration you recognize).**
-- The description opens with one plain sentence naming the situation ("This is the configuration of ...", "This is the problem where ..."), then says what is true of it and what the clues decide.
-- *Distinguishing clues* is a list of at most five clues, one per bullet, with the disguises (a hidden circle, a hidden rotation) and one near-miss that looks like the pattern and is not ("Not this pattern: ..."). A pattern never contains the solution.
-- *Methods and Formulas to Try* may open with the facts the figure carries (a few lines, one display), then lists at most four methods, each with one sentence saying how the move applies to this shape, and the formulas, each with the fact it contributes. `tryFirst` is the top three, in order of use.
-- *Common traps*: at most four. *Contest profile*: a role, never an example (rule 13).
-- The example does the plainest thing the pattern allows. A pattern that needs two examples is two cards.
-
-**A method card (a move you make).**
-- *When to use* names the situations, then the lookalikes where the move is the wrong one.
-- *How* is at most six steps, one imperative sentence each, then one short illustration that is not the card's Example.
-- *Why it works* says why the move is valid and where it stops being valid.
-- *Formulas it uses* has one bullet per card in `uses`, in order. *Common traps*: at most four.
-- The test: the move can be said without "and". A method that is two moves is split.
-
-**Shared.** One idea per bullet, no paragraph over 500 characters, plain lead-ins, no bold or italics, links once at first mention.
-
-## A card's thumbnail and description stand on their own (2026-10-11)
-From the owner's review of the cards. The thumbnail (the formula box) and the description must be readable without the write-up: every symbol in the thumbnail is defined there or in the description (not only in the write-up: a $P$ or an $E$ that only Key forms defines is a bug); a formula that needs a hypothesis states it beside the formula (with or without replacement, $ab > -1$, $N$ independent of the terms or a stopping time, $n \ge 2$, an absolute value on an area, which unit a count is in); two counts that could be confused (unit triangles versus cells) get their unit named; `\gg` and `\ll` mean "much greater" and are never used for "at least 2 apart" (write $k_i \ge k_{i+1} + 2$); and a title and its description spell a name the same way. **One fact, one home:** a formula appears on the card that owns it and nowhere else, as a thumbnail form, a Key form, or a description sentence; other cards point to it with one link. A keyword is listed once per card. Mechanical checks in `tools/scan-conventions.py`: a tab or other control character in any `js/data` file, and a repeated keyword inside a card, both fail. `tools/find-duplicate-forms.py` lists formulas on two or more thumbnails and thumbnail formulas repeated in the card's own description, as candidates for a person to judge.
-
-## Lines in figures run to where they meet (2026-10-12)
-
-From the owner's review of the Iran Lemma figure, whose bisector and contact chord stopped short of the point $K$ they meet at. A line that passes through a labeled point of the figure is drawn all the way to that point: never cut short of it, and never run far past it. Where a line leaves the triangle (or the main shape) to reach the point, the part inside the shape is solid and the part outside is dashed (`"5 4"`), ending at the point; the helper `segIn(P, Q, shape, colour)` in `geometry-diagrams.js` draws exactly that. A midline or a midpoint carries equal-segment tick marks (`ticksOn(P, Q, n, colour)`: one tick for one pair of equal halves, two for the next), so a reader can see that the line joins midpoints without reading the caption. Ticks are for when nothing else shows it (owner, 2026-10-12): where the equal parts are already plain from color, labels, or the caption's numbers, use judgment and leave them off. `check-diagrams.py` enforces the first half mechanically: it fails when a drawn line stops short of a dot lying on its extension (reviewed exceptions sit in `LINE_GAP_ALLOW` with a reason). It also fails on raw TeX in figure text: a label or caption is plain text, so a subscript goes in a `<tspan>` (`subT(base, sub)`) inside the figure and in `<sub>`/`<sup>` in a caption, never `d_b` or `e^(iθ)`. A figure placed in a write-up is introduced by the text before it: the paragraph says what the picture is and why it belongs there (the zigzag on the exterior-angle card had no lead-in).
-
-## New cards are registered (2026-10-12)
-
-Every batch of new cards adds one entry to `js/data/new-cards.js` (a label, the date, and the ids in the order written) when it is written. `Special:NewCards` shows the latest batch with each card's kind, subject, and group, and `Special:NewCards/All` lists every batch, newest first, so the additions can be read through in the app. `tools/check-lists.py` fails on an id in a batch that is not a card.
-
-**The new-card checklist (2026-10-25).** A card is finished only when all of these hold; the gates check the ones marked (gate).
-
-1. Approved by the owner, in `QUESTIONS.md` or by asking for it directly (a candidate from practice goes in as the next P-number, at the top of the table; a card asked for directly is recorded there too).
-2. The card object in its subject file or `patterns.js`, with every field of §1; written with `tools/add-cards.py`.
-3. The write-up (§2) with the headings of its kind, and a Why it works that gives a complete proof (a formula: Key forms, Conditions, Why it works, Useful observations, Applications, Contest profile; a method: When to use, How, Why it works, Formulas it uses, Common traps, Contest profile; a pattern: Distinguishing clues, Methods and Formulas to Try, Common traps, Contest profile).
-4. The worked example (§3), using the card's own method, every number checked by computation.
-5. A diagram if it is a geometry card (§4), with a computed `ok` self-check (gate: `check-diagrams.py`).
-6. A topic chip earned from its name, keywords or group (gate: `check-topics.py`).
-7. At least two practice problems (§3b) (gate: `practice-gaps.js --check`).
-8. Registered in `js/data/new-cards.js` and placed in every study route it belongs to (`tools/add-to-list.py`) (gate: `check-lists.py`).
-9. `?v=` bumped (`python3 tools/bump-versions.py --changed`), every gate passing, then `CHANGELOG.md`, "Current state" and a push. The search index is rebuilt once at the end of a step, not after each card (owner, 2026-10-25).
-
-## Rules recorded from the previous chat (2026-10-16)
-See `docs/history/MIGRATION-NOTES.md` for the full answers.
-- **Figures:**
-  - every figure shows the fact, never a bare shape;
-  - a figure appears only where a picture helps, never as decoration;
-  - each figure carries a computed `ok` self-check;
-  - thin strips (a row of cards or numbers) may run up to 600 px wide.
-- **Formula boxes** are not over-packed. The British Flag Theorem's old box was the example of too much.
-- **Dark mode** uses as little pure white as possible.
-- **Never re-add** a separate problem search (the main search finds a problem by its text, see "Problems by their text"), the in-app find, hints in the UI, a label setting, a level filter, or proof-based competitions.
-- **Merged cards** keep their old names as aliases (`tools/data/link-aliases.json`), so old links still resolve.
-
-## 13. Rules moved here from PLAN.md (2026-10-31)
-
-`PLAN.md` now holds only the steps ahead. These rules lived only there; each is still in force.
-
-**The app's purpose.** It is explanatory, useful and helpful: each card explains why its fact or move works, has a figure wherever a picture helps, covers the idea with its real depth and breadth (missing cases, variants, converses, where it fails), and nothing in the app is redundant.
-
-**Cards.**
-- Every new card's tier and importance are judged on evidence (problem tags, how often the idea is used) and shown to the owner in a short table before it is written, never assigned by feel. Importance has five values: high, medium, low, lower (marginal, about once in ten years), lowest (never used; there for completeness or beauty).
-- One idea per card. A card shows its kind and one split-oval tag (tier left, importance right), and level text is never repeated beside it.
-- Calculus uses an upright, thin-spaced differential: `\int A(h)\,\mathrm{d}h`.
-- Prose formula boxes are rewritten only after the owner approves the list; a box that cannot be shortened stays as it is.
-- LIVE's concept tags were compared with the cards on 2026-10-11, and the cards that were missing are written (`docs/history/notes/live-missing.md`).
-
-**Problems.**
-- A problem page gets a strategy paragraph, plus "Alternatively, ..." when a second good route exists. The page shows it under Brief solution(s). Full written solutions are deferred (2026-10-16).
-- Problem figures fit one 420 by 280 box (thin strips up to 600 px wide).
-- The routine for one problem, all in one edit: re-solve it and check its statement and figures; tag the best route's specific cards (§11); write the strategy with its intermediate values and a written-out last step (AMC: name the choice letter); check every number, intermediate ones too, with a Python/sympy script (a fresh container needs `pip install sympy scipy`); draw a figure if §11 asks for one.
-- Tools: `node tools/practice-scan.js <card>` lists a card's problems (VAGUE = unchecked, or a bare final answer); `node tools/practice-card.js <card>` prints them in full; `node tools/practice-file.js <file>` gives a card file's counts; `node tools/practice-set.js <edits.json>` writes entries (built from Python raw strings) and keeps every field it is not given.
-- Citation decisions from the practice pass: a distance in space cites `distance-3d`; a 13-14-15 triangle cites `triangle-13-14-15`; a hexagonal row offset cites `equilateral-triangle-facts`; a fold cites `folded-paper`; a 45-45-90 diagonal cites `special-right-triangles`; grid distances cite `distance-midpoint`; lattice points on a circle cite `lattice-points-circle`; a product of chord pieces cites `power-of-a-point`; a dihedral angle cites `dihedral-angle`; an isosceles trapezoid cut by its altitudes cites the `isosceles-trapezoid` pattern; touching spheres cite `triangle-of-centers` (join the centers), with `cross-section-method` only where one plane holds the whole picture.
-- A statement only about a triangle's angles or a trigonometric identity, with no construction, gets no figure (2013 AIME II #15, 2014 AIME II #12).
-- Before drawing a figure, check `PROB["<slug>"]` does not exist (`check-statements.py` fails on a duplicate). A new helper used in `problem-diagrams.js` goes into its `GEO_KIT` import list (a missing `rotv` once made the whole file fail to load). `check-diagrams.py` fails when an `ok` self-check prints MISMATCH.
-
-**Working safely.**
-- Don't run the test suites before a push; look at GitHub's results now and then (owner, 2026-12-25; CLAUDE.md, "Publish a change").
 - Never edit a source file with a slice-and-replace that is not checked afterwards (a mis-sliced edit to `js/app.js` once deleted a block). Check syntax (`node --check`, `new Function(text)` or `jsc`) after any large edit.
 - Serve pages with `python3 -m http.server 8765`, started and killed by PID inside one command, after `curl -s -o /dev/null -w '%{http_code}' localhost:8765/` prints `000` (the port is free). Never `pkill -f http.server`, which kills the calling shell.
 - `node tools/check-pages.js '#/f/<id>' ...` prints only light 1280 rows and FAIL rows, so no FAIL means all four modes passed.
 - **The search index in a cloud chat:** test `curl -sI https://huggingface.co` and `curl -sI https://us.aws.cdn.hf.co` (the weights also come from `cas-server.xethub.hf.co`), then `python3 -m venv <scratchpad>/buildenv && <scratchpad>/buildenv/bin/pip install torch --index-url https://download.pytorch.org/whl/cpu && <scratchpad>/buildenv/bin/pip install "model2vec[distill]==0.9.0"` (the CPU-only torch first: the default GPU build is several GB and stalled on 2026-10-30) and `SSL_CERT_FILE=/root/.ccr/ca-bundle.crt <scratchpad>/buildenv/bin/python tools/build-search-index.py --backend model2vec`. Otherwise it is rebuilt on the Mac. Then the warm eval (`tools/search-eval.html`, compared with the last run in §7) and `MathSemantic.info().cards` equal to the card count. `tests/search-index.cjs` also requires exact current card-id coverage and agreement between the JSON, binary and script-fallback artifacts, so a newly added card cannot silently miss the semantic index.
 
-
-**Interface rules from the seventeenth chat (owner, 2026-10-31):**
-- **The Settings preview is drawn by the pages' own code** (`problemDetailHtml`, `problemResultHtml`, `spaceHeadHtml`, `Textbooks.previewHtml`, `ArenaView.settingsPreview`), so it can never drift from the pages. No screen repeats another's content. Each screen carries its area (`.pv-inner[data-space]`), and its colors come from that area, never from the Settings page (owner, 2026-12-14). Every setting names in `settingRow`'s last argument the screens it changes, all of them and no others (owner, 2026-12-25); `tools/check-settings-preview.cjs` presses every option and compares the pictures. Only Scroll speed has none, since no still picture can show it. The Arena screen draws its recommendations from a made-up history of three missed problems, one each from Arena, a mock contest and a Practice set, so the two recommendation settings add their row. The arrows turn to a whole new set of three of the nine screens, never by one, and pointing at a setting turns to the set that holds its screen (owner, 2026-12-24).
-- **Every setting lists its default option first.** `SETTING_DEFAULTS` holds the defaults, and they are the loader's fallbacks.
-- **Problems by their text** (owner, 2026-12-24): the main search finds a problem from a few words of its statement, by the words and by their meaning, in a subtle form. At most three problems, each with the opening of its statement, and only for a query of three telling words or more. They lead when the query quotes or closely describes a problem; otherwise they stand after the first six results, so a search for a formula still opens with cards. No page, box, setting or filter of its own. Ranking is in `js/problem-text.js`; its data, `js/data/problems/problem-text-index.js` (about 0.4 MB compressed, loaded with the first such query), is rebuilt by the version tool when statements change. After a change to either, run `tools/check-problem-text.cjs`.
-- **Lessons in the main search** (owner, 2026-12-23): easy to find, never crowding out the cards. Ranking is in `js/lesson-search.js`; its data, `js/data/lesson-index.js`, is rebuilt by the version tool when a chapter changes, and by hand (`node tools/curriculum/build-lesson-index.cjs`) after the card search's vectors are rebuilt. After a change to either, run `tools/check-lesson-search.cjs`; a query that fails to find its lesson is added there.
-- **Topics in the main search** (owner, 2026-12-24): a topic of the topic tree shows only on strong evidence, when the query is its name or a clear part of it ("power of a point", "clock problems"). At most one, as the fifth result, after the first cards and the best lesson; it opens the topic's problems. Its box gives the topic's own figures: how many problems and from which years, the contests with most of them, the median rating with its middle half, and the cards they use most. A topic with subtopics lists those first and leaves out the cards. The word "topic" in the query asks for topics, and then up to three lead. A name of a formula ("vieta"), a word of a longer name or a vague word shows none. The rule is `find` in `js/practice-topics.js`. After a change to it or to the topic names, run `tools/check-topic-search.cjs`.
-- **What the main search finds by meaning** (owner, 2026-12-24): cards, lessons, problems described by their statement, topics and study lists. A described topic ("when do the clock hands overlap") needs two signs, being the closest topic in meaning and holding the first card in its branch (`topicByMeaning` in `js/learn-search.js`); a described list ("how to check my answer") has to be close and clearly ahead of the next list (`listByMeaning`), and stands after the topic, never first. Contests, years, problem references and books are matched by name only, because the nearest name in meaning is the wrong contest or book. After a change to either rule, run `tools/check-topic-search.cjs`.
-- **The settings search** finds a setting from its name, its everyday words (the `ALSO` map), its options and its description. A new setting gets its everyday words there.
-- **Printing** typesets every card first (`prepareMathForPrint`). Anything that floats or only works on screen is hidden in `@media print`: toasts, menus, drawers, card buttons. A new floating control joins that list.
-- **Our own problem figures** show only inside How this problem works, never with the statement, and with no "drawn for this app" note.
-- **Wide screens and phones are separate.** A phone change sits inside a phone media query and never alters the wide layout. Sticky elements need `overflow-x: clip`, never `hidden`, on `html` and `body`.
-- **Links** (owner, 2026-12-25; the shared rules are at the top of `css/styles.css`, and `tools/check-links.cjs` hovers one link of every kind on the main pages). *On hover and on keyboard focus:*
-  - A **text link** underlines, 3px under the text. It needs no rule: every link does it by default, and a button that looks like a link joins the list beside that rule. A link that also holds a number, a count or a note underlines only its name.
-  - A link that is a **box** (tile, row, button, chip, number, chart bar, navigation entry) never underlines. Its own rule says `text-decoration: none`, and its background or border changes.
-  - *Exception:* a **card's name in running text** (`.card-link`) gets no line, so a paragraph with several still reads as prose. Its color moves toward the text's (`--link-hover`).
-  - *Exception:* a **picture** that is a link (the Σ in the top bar, a book's cover over its pages) does nothing on hover.
-  - *Color at rest:* **blue** in sentences, for actions and for anything not listed here; the **text color** for names in lists, tables and headings (All cards, topics, contest and problem names); **gray** for small side links (a problem's source, the foot of a problem page's contest box, the links under home's Your library); the **section's or book's color** for lesson and chapter titles in a contents list and home's See all, Formulas, Methods and Patterns. Links that are not blue take the color of their place, or blue, on hover.
-- **Small action buttons** (the new-list +, Show / Hide) are solid tints that only brighten slightly on hover.
-- **Dialogs sit just above the middle of the screen** (owner, 2026-11-08): every modal dialog (Filters, Browse by tag, a space's About box, the new-list and Export dialogs, the app's confirmations from `appConfirm`) is centred across and sits slightly above the middle, by 6% of the screen's height (the space below it is 12vh more than the space above), never pinned near the top; one taller than the screen scrolls from its top. Popups tied to something stay by it: a dropdown under its box, a card preview beside its card, the list menu under its button, the lesson's card drawer at its side, and a brief note (the toast) at the foot of the screen.
-- **Numbers** (2026-12-25): a count is written with `.toLocaleString("en-US")` ("1,274 problems"), always with that locale; a rating is plain ("1635"), in Arena too.
-- **A fold-out's arrow is the thin one** (2026-12-25): a new `<details>` in Practice, Arena or a tool joins the list beside `.ct-group > summary` in `css/styles.css`, never the browser's own triangle. Settings and the sidebar keep the small filled one.
-- **Every contest has a color of its own** (2026-12-25): a new contest gets a `--level-` value for each theme, readable on its cards and unlike the others, named as `color` in its row in `js/contest-facts.js`.
-- **A destructive confirmation button is solid red** (owner, 2026-11-08): Clear and Delete's confirm buttons are filled with the app's red (`--level-oly`) with white text, not a red outline on the space's green.
-- **Visited, not Read** (2026-12-25): a textbook page counts as visited, and Continue leads back to it, once it has been open for 20 seconds or one of its problems is answered, so a quick look at another section leaves Continue where the work was. An Example's contest problem counts as met, which keeps it out of Arena and new practice sets, once it has been on the screen for a second.
-- **A graded answer has its own colors** (2026-12-25; red instead of orange: owner, 2026-12-26): green for right and red for wrong everywhere, in every book, never the book's color, which marks hovering and focus. Editing a checked answer puts its verdict away.
-- **The first pass through a long set** (2026-12-25): under Practice, the line about the flagged problems says how many the student has tried and links to the next one.
-- **Reset textbook** (owner, 2026-12-13): every textbook's contents page has a blue text button, Reset textbook, between its "N chapters" line and its Start or Continue button. It never resets at once: it opens the app's confirmation (`appConfirm`, the same popup as finishing a contest with unanswered questions) with Cancel and a red Reset, and says what goes. It forgets that book's answers, opened hints and pages read, and keeps the student's notes under the solutions (AUTHORING-STANDARD §7) and the record of which contest problems were met, which Arena uses. Display choices, like Show sections and examples, stay.
-- **One style per kind of button** (owner, 2026-12-13): a filled action button is `.hp-btn` (add a class only for its place or its color, as the lesson's Check does for Learn's green), never a copy of its rules; outlined buttons have the 9px corners (`--btn-radius`); every show-more button is `.show-more-btn`; a disabled button fades to `--btn-disabled` with the not-allowed cursor.
-- **One look per kind of control** (owner, 2026-12-14): checkboxes and radios use `accent-color: var(--btn-hi)`, and a slider draws its own track (`.rand-diff input`, filled by `fillSlider` in `js/practice-page.js`), since the browser's gray one looks olive on the dark theme (add-to-list's use the blue accent); every popup's backdrop is `--backdrop`, and every popup closes with an X (`.modal-close`; `appConfirm` and `appDialog` add one) and has no Cancel button beside it (a step inside a popup goes back with Back), except a red confirmation (`danger`: Delete, Reset), which keeps Cancel before its action and opens on Cancel (owner, 2026-12-15); one-line text fields use `--field-radius` and the card background; small menus use `--menu-radius`, a 1px border and 6px padding. A hover label is a `title` attribute: the app moves it to `data-hint` and shows it in `.app-tip`, so write `title` as usual and never `data-tip` (that one is for the charts' CSS labels). Hover labels show only when Settings, Hover captions is On; it is Off by default (owner, 2026-12-23), so a `title` never holds something a reader needs. A mouse press hides focus rings until the next key (`html[data-pointer]`). A popup or menu that opens from the top bar or belongs to no area (Browse by Tag, Filters, add-to-list, the search suggestions) carries `.app-wide`, which makes `--btn-hi` and `--space` the blue accent inside it. A link's text that may hold `$...$` math is typeset by `renderMath`, which also sweeps every link on the page for leftover math.
-- **Type scale and status colors** (designer review and UI/UX audit, 2026-12-15): font sizes come from nine tokens at the top of `css/styles.css`: `--fs-2xs` 10.5px, `--fs-xs` 11.5px, `--fs-sm` 12.5px, `--fs-ui` 13.5px (buttons and controls), `--fs-md` 14px, `--fs-body` 15px, `--fs-lg` 16px, `--fs-xl` 17px, `--fs-2xl` 18px. Use a token for anything from 10 to 18px; larger headings, SVG labels and the Large text overrides keep their own sizes. Words in a status color use the status tokens, never a contest tier: `--danger` (with `--danger-on` for text on a red fill), `--success`, and `--gold-ink` for gold words (the plain `--gold` is for stars and icons). Text on a filled area color uses `--btn-on`; every such pair reaches 4.5:1 in both themes, and `tools/check-ui-buttons.cjs` section 13 measures them. Faded text is never made with `opacity`; a lower importance shows in its word and weight.
-- **Hover and focus colours follow where a control lives** (owner, 2026-11-08): a tile or choice inside a space (Learn, Practice, a reference space) lights up in that space's colour, `--space` for the border with `--space-soft` for a tint: topic tiles, the lists in the Lists panel, the book page's steps, the New list dialog's choices and drop box (Learn's green). Controls that belong to the whole app, the same in every space (the top bar's buttons, the Settings button and By tag included, the add-to-list + and Copy buttons on cards, tags, filter chips, links), use the app's blue, `--accent`, on hover and when chosen, never the space colour (owner, 2026-12-13). Text links and text buttons that do something, like running an action (Clear answer, Reset) or scrolling to a spot on the page, stay blue in every space as a general standard (owner, 2026-12-13); navigation lists that show where you are (a space's section list, a page's contents list, the problem-number row) keep the space colour. Hovering an answer choice changes only its border, never its text (owner, 2026-12-13). A filled primary button in Learn, Practice and Arena uses the space colour. Practice and Arena use the soft space tint with a coloured border and text for a selected option. Their subject-wide choice reads “Mixed subjects.” A new control takes the colour of the controls beside it. Secondary soft buttons, including Cancel in every list and confirmation dialog and Practice navigation, hover in the app's blue, `--accent`, in every space. The list toolbar's inactive outline buttons (Rename, Ungroup, Change description, Export, Clear and Delete list) keep neutral text and borders on hover. A selected grouping mode stays blue to show its state. Filled destructive confirmation buttons stay rose, and keyboard focus indicators remain visible (owner, 2026-11-08). Disabled and read-only controls keep their normal colours on hover; enabled Move-to actions brighten like other editor actions.
-- **A page has an address** (owner, 2026-12-23). Anything that replaces the whole page is a route in `getRoute()`, so Back, Forward, reload and bookmarks work: a list's editor is `#/list/<id>/edit`. A part of a long page that others link to has one too (`#/learn/lists`, `#/practice/mock`, `#/practice/contests`). Dialogs, side panels and display choices have none, and neither do search results (owner's word).
-- **Dialogs are modal for the keyboard too.** A dialog opens with `trapModal(overlay, firstSelector)` and closes with `releaseModal(overlay, restore)`: the focus goes in, Tab stays inside, the "/" shortcut is off, and the focus returns to the opener, except after a link to a new page. Every popup closes when the address changes, and a question it asked counts as cancelled: use `.app-confirm` through `appConfirm` or `appDialog`, or add the popup to the `hashchange` handler beside `closeSpaceInfo`. A toggle chip carries `aria-pressed`.
-- **Import is all or nothing.** `importProgress` stages every value (lists merged on a copy) and keeps the old ones. If any write fails, everything is put back, and the message says whether the rollback worked. A new stored key joins `PROGRESS_KEYS` and follows the same path.
-- **The lab pages** (`lab/`): a page-wide key shortcut never takes Enter or Space from a focused link or button. A failed save shows a one-time notice instead of failing silently.
-
-- **Shared light shadows** (owner, 2026-11-09): floating menus, dialogs, drawers and tooltips use `--ui-shadow`, matching the Opened strategies reset toast in each theme. Small raised controls use the same `--ui-shadow-color`. Keep focus borders compact and keyboard indicators visible; do not add broad decorative focus halos. Existing contrast colours stay.
-
-### Keyboard access and motion (owner-requested, 2026-11-08)
-
-- Navigation links have real addresses; modified clicks retain native browser behavior. Collapsed navigation and the closed mobile drawer are inert. Buttons that expand navigation expose `aria-expanded` and `aria-controls`.
-- UI action/navigation symbols use SVG (`js/ui-icons.js` for shared symbols), inheriting `currentColor` and matching the existing shapes/weight. Keep both the SVG box and its drawn bounds centered; icon-only controls must not squeeze the icon with horizontal padding. Preserve control names, hit areas, state/hover colours and geometry across font families; decorative SVGs use `aria-hidden="true"` and `focusable="false"`. Mathematical notation, ordinary prose/list bullets and descriptive native-select text remain text/KaTeX.
-- Search fields keep their usual single blue focus border; do not add the shared outer ring or a second shadow to them (owner, 2026-11-08). Browse by Tag opens with focus on its heading, not its search input; Tab reaches the controls and `/` still explicitly focuses the main search. Other interactive controls retain their visible keyboard ring. Dense full-row links use an inward offset so adjacent rows do not overlap and panel boundaries do not cut the ring; preserve the content alignment and compact height. Ordinary buttons and inline text links retain their surrounding outline space.
-- Custom radio groups and paper tabs have accessible group names and one active Tab stop. Use the shared `js/accessibility.js` arrow/Home/End handling; disabled/read-only choices do not become interactive stops. Tab panels have matching labels/controls.
-- Creating a list without a name (empty or whitespace-only) uses the next available `Untitled list`, `Untitled list 2`, etc., through the shared `createList` fallback. The add-to-list popup adds its current card and closes as usual. Explicit names remain trimmed and unchanged; Learn’s blank-list action uses the same numbering (owner, 2026-11-09).
-- Compact text-entry controls use a single focused border or their inset editor underline, without a second outer ring (owner, 2026-11-09). The Practice answer input uses exactly one 1px blue border, without inset reinforcement; only its visible bounds accept touch focus, and its label spans its text rather than blank space (owner, 2026-11-09). Ordinary button/link keyboard outlines use a compact 1px gap; dense rows retain their inward ring. Card add-to-list + buttons are square, with centered SVGs and existing coarse-pointer target sizes. The list popover’s Create action uses the shared `hp-btn hp-btn-soft` treatment like Cancel: gray base, blue hover feedback, no solid blue hover fill.
-- Keep a visible blue `:focus-visible` ring on interactive controls. The first keyboard link skips to main without changing the route. After router navigation, focus the new content heading without disrupting saved scroll; do not autofocus on initial load or steal focus on ordinary input updates. Page titles identify the current content.
-- Faint text must meet 4.5:1 on the shared text backgrounds in both themes. Keep dense icon actions at least 24px and provide additional coarse-pointer room where needed, without enlarging their glyphs or treating 44px as a universal conformance requirement.
-- Honor reduced motion throughout CSS and explicit JavaScript scrolling. Use `AppAccessibility.scrollBehavior()` for new smooth-scroll actions. The shared browser check and measured findings are in AUDITS.md (Accessibility review).
-
-### Practice sessions and UI preferences (2026-11-04)
-
-- Practice topic search uses the Settings suggestion style with a highlighted first result and at most seven visible matches, without an internal scrollbar. Avoid triangle disclosure controls for attribution; the shared credits suffice (owner, 2026-11-04).
-
-- Use the existing app design for searchable suggestions and any dialogs that are needed. Avoid native datalists, select arrows on large topic searches, alerts and confirmation prompts in new practice flows. The topic combobox supports typing, arrow keys, Enter, Escape and blur dismissal.
-- **In a textbook on a phone, the app's top bar scrolls away; the page menu (with its arrows) and the book's search stay at the top** (owner, 2026-12-23). A jump inside the page stops 120px down, below them (`scroll-margin-top` on the page's content); the window's own `scroll-padding-top` stays 0 there, or a tap in the pinned search would move the page.
-- Every search box with suggestions under it uses `js/suggest-list.js` (2026-12-25); what differs on purpose (what Escape does once the list is closed, whether the arrow keys scroll the list) is an option there.
-- Page-local suggestion lists (Settings, Practice topics, both book-search fields) sit under the sticky navigation and stay open while their field scrolls out of view, so scrolling back finds the results (owner, 2026-11-06). They close on blur, Escape or a choice, or when the field stops rendering, never on scroll.
-- Book covers: a title word of twelve or more letters gets the `bk-name-long` size on every cover and at every width, so it never overflows; do not add per-book font overrides (2026-11-06).
-- The three Practice entry panels (Practice a concept, Mock a contest, Contests) share heading font/weight/size, panel padding and subtitle styling; use `.practice-panel-intro` for each subtitle, with 6px above and 12px below. Learn’s Textbooks and Lists panels both use `learn-note` subtitles. Keep one white header panel and one problem panel. Put statement text and figures directly in the problem panel, without another bordered box. Back to Practice uses the normal back-link style. Completed-set review also has “← Back to Results overview” above it, while retaining the Results overview button in the header (owner, 2026-11-08). Practice action buttons fit their single-line labels and omit arrows.
-- The session header says Practice set · Topic, with numbered problem navigation, answer count and Save and exit / Finish and review actions. Back to Practice intentionally duplicates Save and exit. Exiting saves without confirmation. Finish and review asks for confirmation only when non-voided questions remain unanswered; fully answered sets submit in one click (owner, 2026-11-09). Cancel/Escape leaves the set editable. Each active answer has a small Clear answer button below it, disabled when blank, updating the saved answer and question/count state; existing double-click/Delete/Backspace clearing remains available. Topic sets have no timer or timer setting. The owner explicitly requested a separate Mock a contest panel below Practice a concept: past papers in original order or generated mocks matching recent Elo curves, with a countdown that freezes on exit/tab hiding and auto-submits at zero. The paper field starts empty and shows suggestions only for a nonblank query, with no default paper or choose-a-paper prompt. Generated headings say Mock set · Generated AIME (or the chosen family), including saved sets. During a mock, questions say only Problem N; review adds the source beside that number using the usual linked heading. Score/time summaries stay on the results overview, without a duplicate line on individual problem review. MOCK-CONTESTS.md defines the source window, mixed-contest formats, HMMT exception, duration and scoring rules.
-- Store stable problem slugs, submitted answers, selected position and review flags in `mq-practice-sets`, managed by `js/practice-sessions.js`. Batch rapid input saves briefly, then flush on navigation, finish, pagehide or tab hiding. Saving failures must be visible. Resume a set and Completed sets below Contests hold unfinished and completed practice/mock sets separately. Mock records additionally store format, model window and remaining active time; restored/imported clocks discard the old deadline. Progress export/import merges sets by ID, keeping the latest update.
-- Apply contest, topic or card eligibility before dividing its Elo range into five intervals. Any includes all difficulties. Topic and Card sets sample matching unattempted identities first, then fill from repeats if needed. Sample without replacement and order each group by increasing Elo. Recognized contest aliases share a history. Saved sets retain their order and difficulty label. [Selection and eligibility](DIFFICULTY-RATINGS.md#selection)
-- Use structured keys and retain per-paper source URLs. Import MAA keys with `tools/fetch-answer-keys.py`. Follow the [multiple-choice](tools/answer-keys/README.md) and [short-answer](tools/answer-keys/short-answers.md) audits for other sources, independent verification, review notes, self-check and voids. When a key comes from a rendered PDF, check the rendered formula and the last line of the derivation for split radicals, stacked fractions and exponents, confirm an equivalent form or the magnitude independently, and give a corrected key a grading test for the right form and the plausible mistranscription (AUDITS.md, "HMMT February 2026 answer-key corrections"). New sets may draw documented self-check questions. AIME grading compares integer values and accepts leading zeros. A question with distinct accepted alternatives earns full credit for any nonempty subset of them. A question that asks for all values requires a complete answer. Tests are in `tests/practice-sessions.cjs`, `tests/answer-keys.cjs` and `tests/short-answer-keys.cjs`.
-- Each practice history group shows at most two rows at the current viewport width, with its own existing-style Show all / Show less bar when needed. Leave 12px between each history heading and the first row of cards (owner, 2026-11-08).
-- Completed sets open a results overview with score, outcome counts and per-problem review links; detailed review links back to the overview.
-- **Brief solution(s)** opens with the official solution's button and its note, wherever one is linked, on the problem page and in the review alike. A problem worked in the textbooks then has a line, *Full solution in the textbook*, that links the section and opens it at the problem; the build finds the place (`textbookPlace`, from `tools/build-problem-catalog.cjs`), and Study a concept more leaves that section out. Study links choose the volume nearest the level, the student's Arena rating where there is one, else the problem's rating (`Textbooks.volumeFor`: below 1600, 2100, above). Our own solutions follow, each directly above its Pattern, Method and Formulas boxes (owner, 2026-12-25). A box with no card shows a dash. An official answer key without solutions is linked only when we have no solution, or beside a grading note. An AMC or AIME problem has the button **Open the solutions on AoPS** in the same place, with its own note; it opens the same wiki page as **Open on AoPS** under the statement (owner, 2026-12-25).
-- Review separates the statement from the result and explanation. Keep the paper's choice labels visible with the submitted selection and typeset supported typed answers. Use **Incorrect** as the grade. Documented self-check questions show manual marking controls after submission. Voided items show the reason. The grading note, or a voided problem's ruling, also stands on the problem's own page, inside How this problem works beside the official solution (owner, 2026-12-22); it travels in the generated solution files, so rebuild the catalog after editing a note. The textbooks show no grading note. How this problem works reuses the problem page's strategy and Pattern/Method/Formulas chain, with matching blue Open in app and source buttons. In textbook solutions, keep Study a concept more links to other lessons and omit self-links using the canonical lesson address, including Introduction aliases. Omit the section when no links remain. Contest problem tiles count all cited kinds as “N cards”, with singular “1 card”.
-- Answered navigation buttons use a small checkmark, flagged problems use a corner dot, and the current problem uses a single blue border. Results tint Correct green and Incorrect red. Marking or answering updates controls in place without scrolling or re-rendering the statement.
-- The topic field starts empty with Search a topic… as its placeholder. Render LaTeX in suggestions, but retain the original string as the selected topic value. This applies only to topic search, not the main search.
-
-
-**A card's practice problems** (owner, 2026-11-07) are grouped by contest, and within a contest run newest year first, then by problem number.
+---
 
 ## 14. Learn: the twelve textbooks (rewritten 2026-12-23)
 
@@ -1040,7 +973,9 @@ An address of an old textbook opens the new book of the same subject: AMC books 
 
 **What stays out of the books:** Mark your mistake, and any link from a page to a textbook that is not one of the twelve.
 
-**Reset textbook**, the chapter sidebar setting, the card drawer and the interface rules for the book view are in §13.
+**Reset textbook** and the other interface rules for the book view are in §16.
+
+---
 
 ## 15. The topic tree (Step T, owner, 2026-11-06)
 
@@ -1051,37 +986,159 @@ One classification of contest mathematics, used by Practice sets, problem labels
 - `js/data/topic-tree.js` is generated from it by `tools/build-topic-tree.py` and never edited by hand: `[id, name, parent]` rows in reading order.
 - `js/data/topic-homes.js` is hand-written: every card's home node. A formula or pattern always has one; a method has one when it belongs to one area, and `null` when it is general-purpose (casework, induction, coordinate bashing).
 - A problem's nodes are the `tree` field of its entry in `problem-db.js`: one to three node ids.
-- **Calculus problems inside a mixed round (owner, 2026-11-21).** The app keeps no calculus tests and no Calculus area (2026-11-17), but a round that is only partly calculus (BMT Analysis 2013 to 2017) keeps its calculus problems so the paper has no gaps. Such an entry is `{ ref, formulas: [], strategy: "", offtree: "calculus" }` (`offtree` is `calculus`, `physics` or `trivia`, for the Columbus State physics and history questions): no `tree` (the Topic section reads "n/a", the paper page's Subjects note counts them), no cards, a rating, and a statement like any other problem. Tag a card only if a non-calculus technique is really the route.
+- **Calculus problems inside a mixed round (owner, 2026-11-21).** The app keeps no calculus tests and no Calculus area (2026-11-17), but a round that is only partly calculus (BMT Analysis 2013 to 2017) keeps its calculus problems so the paper has no gaps. Such an entry is `{ ref, cards: [], strategy: "", offtree: "calculus" }` (`offtree` is `calculus`, `physics` or `trivia`, for the Columbus State physics and history questions): no `tree` (the Topic section reads "n/a", the paper page's Subjects note counts them), no cards, a rating, and a statement like any other problem. Tag a card only if a non-calculus technique is really the route.
 - `js/practice-topics.js` indexes those filings by explicit ancestors for tree-only topic practice (owner, 2026-11-10). `index.html` loads it and the generated tree before `app.js`; `tests/practice-topics.cjs`, in the gates, checks every real pool. Picker options are tree nodes, not card names/keywords; available counts and set-size caps reflect answer eligibility and contextual difficulty. Stable `topicId` is saved on new sets; old sets still use their saved slugs. Separate Methods-card targets remain deferred.
 - Settings → Experimental → Topic tree (`lab/topic-tree.html`) reads `TOPIC-TREE.md` live, as an outline or as a drawn tree per subject.
 
-**The rules.**
-- A node is an archetype: a kind of problem that recurs, about five or more problems, never a node made for one problem. Thin nodes are reviewed for a meaningful merge into their nearest neighbour; fewer than five distinct examples is a review trigger, not a gate failure.
-- A node is a kind of problem, not a formula: cards attach to nodes, nodes do not mirror cards.
-- The tree says what a problem is about; the Methods cards say how it is solved (owner, 2026-11-07). A technique node (Casework or Complementary counting) is filed only when the technique is the whole problem, never as a second label on a problem whose subject lies elsewhere; there the card carries it. Technique practice draws from the problems citing the Methods card (`TOPIC-TREE.md`, rule 3b).
-- Ids are stable once problems are filed under them; names and parents may change within the same subject. Markdown indentation defines parentage; the generated explicit parent field defines ancestry, never the id's spelling. New ids use readable dotted names beginning with their subject. Parents precede children, parent links are acyclic, and a path has at most five levels. Category moves preserve ids; retired ids are never reused.
-- A problem lists the most specific nodes that describe it, never a node together with one of its ancestors. AMC 10 and 12 twins carry the same nodes.
-- A card's home only proposes nodes for its problems; the problem's nodes are chosen by reading it.
-- No node names a contest. Methods and Patterns are not trees.
+**The rules** for nodes, their ids and the filing of problems are in [TOPIC-TREE.md](TOPIC-TREE.md), "Rules for the tree" and "How problems get their nodes".
 
 **The gate.** `python3 tools/build-topic-tree.py --check` and `node tools/check-topic-tree.js`, both in `tools/gates.sh`: the tree is well formed, every card is in `topic-homes.js` with a real home (or `null` for a method), and every `tree` field lists one to three real nodes, none an ancestor of another, equal on twins.
 
-## 16. How the interface looks and behaves (the owner's rules, moved from CLAUDE.md 2026-12-26)
+---
 
-- No sticky headers: a page's header scrolls away with the page (a side rail may stay beside it) (owner, 2026-10-31). On a phone the top bar stays pinned, at the owner's word, except in a textbook, where it scrolls away and the page menu and the book's search stay (owner, 2026-12-23).
-- Every modal dialog is centred across and sits slightly above the middle of the screen (6vh up), never pinned near the top; popups tied to something (dropdowns, previews, menus, drawers) stay by it. A destructive confirmation button (Clear, Delete) is solid red (owner, 2026-11-08; CONVENTIONS, "Dialogs sit just above the middle of the screen").
-- UI action/navigation icons use SVG and inherit existing colours; shared symbols are in `js/ui-icons.js`. Center the drawn bounds and icon box, preserve accessible names and hit areas, and keep math notation as text/KaTeX.
-- Dense full-row links keep their keyboard outline inside their own bounds, preserving content alignment and row height; ordinary buttons and inline links keep visible surrounding focus space.
-- Compact text-entry fields use a single border or editor underline; the Practice answer input uses one 1px blue border with no inset reinforcement; blank space outside it must not focus it through expanded mobile touch targeting (owner, 2026-11-09). Ordinary keyboard outlines use a 1px gap. Keep the card + button square and popup Create in the shared soft-button style, like Cancel (owner, 2026-11-09).
-- Search fields use a single focus border, without the extra outer accessibility ring (owner, 2026-11-08). Browse by Tag focuses its heading on opening rather than auto-focusing search; explicit search shortcuts still work.
-- Secondary soft actions, including Cancel and Practice navigation, keep blue hover; inactive list toolbar buttons keep neutral hover. See CONVENTIONS for the explicit secondary-button rule.
-- Hover and focus colours follow where a control lives: inside a space (Learn, Practice, a reference space) a tile or choice lights up in the space's colour (`--space`, `--space-soft`); app-wide controls (top bar, tags, links) use the blue `--accent` (owner, 2026-11-08; CONVENTIONS, "Hover and focus colours follow where a control lives").
-- A brief note at the foot of the screen uses the app's toast (`toast()` in `js/app.js`, the look of "Opened strategies reset" in Settings), with a light shadow; no other bottom popup style, and no note for actions as frequent as Undo and Redo (owner, 2026-11-08).
-- Prefer app-styled searchable suggestions and dialogs to native browser dropdowns, prompts and confirmation popups. Practice sets save on exit without a confirmation; Finish and review submits directly when all non-voided questions are answered; otherwise it asks for confirmation (owner, 2026-11-09). Active answers have a small visible Clear answer button. Mock timeout always submits automatically and dismisses any pending manual-finish confirmation. Keep the top-left Back to Practice link and Save and exit during practice; do not duplicate the back link as a review button. Topic practice sets have no timer or timer setting (owner, 2026-11-05). The explicitly requested mock contests are timed, pause on exit/tab hiding, and auto-submit at zero (owner, 2026-11-08; MOCK-CONTESTS.md).
-- No boxes inside boxes: a subsection inside a panel is a heading over its content, not a second bordered box (owner, 2026-10-31).
-- Our own design language: rounded bordered cards, soft tints, pill buttons, hairlines. Take another site's structure when it is easier to use, never its look (owner, 2026-10-31).
-- Links are always the app's blue, never purple after a visit (owner, 2026-11-01).
-- No gradients on buttons (or other controls): solid colours only. The book covers are the one exception (owner, 2026-10-31).
-- Card order has two values, Curated and Most used; do not bring back "By contest tier". Ramsey $R(3,3)=6$ was removed on purpose (2026-10-23).
-- Problems are found by their text only inside the main search, in the subtle form of 2026-12-24 (owner): at most three, for a query of three telling words or more, leading only when the query quotes or closely describes a problem (CONVENTIONS, "Problems by their text"). Do not grow it into a problem search page or box.
-- Never re-add a separate problem search, the in-app find, hints, a label setting, or a level filter. Exception (owner, 2026-11-29): the textbooks may give a hard Practice, Review or Challenge Problem (only hard ones; most have none) one or two short hints, each behind a line reading Hint that toggles it (curriculum/AUTHORING-STANDARD.md §14); Practice and the archive stay hint-free. The book-scoped chapter search is explicitly requested (2026-11-06); keep it separate from the main reference search.
+## 16. How the interface looks and behaves
+
+The one home of the interface rules (put together 2026-12-26 from §13, §16 and CLAUDE.md). What a page of a textbook shows is in §14.
+
+### What stays out
+
+- **Never add or bring back:** a separate problem search (page or box), an in-app find, hints in Practice or the archive, a label setting, a level filter, or proof-based competitions.
+- **What was asked for and stays:** a few problems found by their text inside the main search (2026-12-24; "The main search" below), the search inside a textbook, kept separate from the main search (2026-11-06), and one or two short hints on a hard textbook problem (2026-11-29; `curriculum/AUTHORING-STANDARD.md` §14).
+
+### The look
+
+- **Our own design language** (owner, 2026-10-31): rounded bordered cards, soft tints, pill buttons, hairlines. Take another site's structure when it is easier to use, never its look.
+- **No boxes inside boxes** (owner, 2026-10-31): a subsection inside a panel is a heading over its content, not a second bordered box.
+- **No gradients** on buttons or other controls, only solid colors (owner, 2026-10-31). The book covers are the one exception.
+- **No sticky headers** (owner, 2026-10-31): a page's header scrolls away with the page. A side rail may stay beside it. On a phone the top bar stays at the top, except in a textbook ("Phones, wide screens and print" below).
+- **Dark mode** uses as little pure white as possible.
+- **Shared light shadows** (owner, 2026-11-09): floating menus, dialogs, drawers and tooltips use `--ui-shadow`, matching the Opened strategies reset toast in each theme. Small raised controls use the same `--ui-shadow-color`. Keep focus borders compact and keyboard indicators visible; do not add broad decorative focus halos. Existing contrast colours stay.
+
+### Text sizes, numbers and status colors
+
+- **Font sizes** (2026-12-15) come from nine tokens at the top of `css/styles.css`: `--fs-2xs` 10.5px, `--fs-xs` 11.5px, `--fs-sm` 12.5px, `--fs-ui` 13.5px (buttons and controls), `--fs-md` 14px, `--fs-body` 15px, `--fs-lg` 16px, `--fs-xl` 17px, `--fs-2xl` 18px. Use a token for anything from 10 to 18px. Larger headings, SVG labels and the Large text overrides keep their own sizes.
+- **Words in a status color** use the status tokens, never a contest tier's color: `--danger` (with `--danger-on` for text on a red fill), `--success`, and `--gold-ink` for gold words. The plain `--gold` is for stars and icons.
+- **Contrast.** Text on a filled area color uses `--btn-on`, and every such pair reaches 4.5:1 in both themes (`tools/check-ui-buttons.cjs`, section 13, measures them). Faint text reaches 4.5:1 on the shared text backgrounds too. Never make text faint with `opacity`: a lower importance shows in its word and its weight.
+- **Every contest has a color of its own** (2026-12-25): a new contest gets a `--level-` value for each theme, readable on its cards and unlike the others, named as `color` in its row in `js/contest-facts.js`.
+- **Numbers** (2026-12-25): a count is written with `.toLocaleString("en-US")` ("1,274 problems"), always with that locale; a rating is plain ("1635"), in Arena too.
+
+### Color on hover, focus and choice
+
+Which color a control lights up in depends on where it lives (owner, 2026-11-08 and 2026-12-13). A new control takes the color of the controls beside it.
+
+- **Inside a space** (Learn, Practice, a reference space), a tile or a choice lights up in the space's color: `--space` for the border, `--space-soft` for a tint. These are the topic tiles, the lists in the Lists panel, the book page's steps, and the New list dialog's choices and drop box (Learn's green). Lists that show where you are (a space's section list, a page's contents list, the row of problem numbers) keep the space's color.
+- **Controls of the whole app,** the same in every space, use the app's blue, `--accent`, on hover and when chosen, never the space's color: the top bar's buttons, the Settings and By tag buttons, the add-to-list + and Copy buttons on cards, tags, filter chips and links.
+- **Text links and text buttons that do something** (Clear answer, Reset, a jump to a spot on the page) are blue in every space.
+- **Secondary soft buttons** (Cancel in a red confirmation, the Practice navigation) hover in the app's blue in every space.
+- **The list toolbar's outline buttons** (Rename, Ungroup, Change description, Export, Clear, Delete list) keep neutral text and borders on hover while they are not active. A chosen grouping mode stays blue to show its state.
+- **Filled primary buttons** in Learn, Practice and Arena use the space's color. A chosen option in Practice and Arena has the soft space tint with a colored border and text.
+- **Buttons that delete or clear for good** are filled with the app's red (`--danger`) in their confirmation, with `--danger-on` for the text, never a red outline on the space's color.
+- **An answer choice** changes only its border on hover, never its text.
+- **Small action buttons** (the new-list +, Show and Hide) are solid tints that only brighten slightly on hover.
+- **Disabled and read-only controls** keep their normal colors on hover. Enabled Move-to actions brighten like the other editor actions.
+- **A graded answer has its own colors** (2026-12-25; red instead of orange: owner, 2026-12-26): green for right and red for wrong everywhere, in every book, never the book's color, which marks hovering and focus. Editing a checked answer puts its verdict away.
+
+- **Links** (owner, 2026-12-25; the shared rules are at the top of `css/styles.css`, and `tools/check-links.cjs` hovers one link of every kind on the main pages). *On hover and on keyboard focus:*
+  - A **text link** underlines, 3px under the text. It needs no rule: every link does it by default, and a button that looks like a link joins the list beside that rule. A link that also holds a number, a count or a note underlines only its name.
+  - A link that is a **box** (tile, row, button, chip, number, chart bar, navigation entry) never underlines. Its own rule says `text-decoration: none`, and its background or border changes.
+  - *Exception:* a **card's name in running text** (`.card-link`) gets no line, so a paragraph with several still reads as prose. Its color moves toward the text's (`--link-hover`).
+  - *Exception:* a **picture** that is a link (the Σ in the top bar, a book's cover over its pages) does nothing on hover.
+  - *Color at rest:* **blue** in sentences, for actions and for anything not listed here; the **text color** for names in lists, tables and headings (All cards, topics, contest and problem names); **gray** for small side links (a problem's source, the foot of a problem page's contest box, the links under home's Your library); the **section's or book's color** for lesson and chapter titles in a contents list and home's See all, Formulas, Methods and Patterns. Links that are not blue take the color of their place, or blue, on hover.
+  - *After a visit* a link keeps its color, never the browser's purple (owner, 2026-11-01).
+
+### Buttons and controls
+
+- **One style per kind of button** (owner, 2026-12-13): a filled action button is `.hp-btn` (add a class only for its place or its color, as the lesson's Check does for Learn's green), never a copy of its rules; outlined buttons have the 9px corners (`--btn-radius`); every show-more button is `.show-more-btn`; a disabled button fades to `--btn-disabled` with the not-allowed cursor.
+- **Checkboxes, radios and sliders** (owner, 2026-12-14). Checkboxes and radios use `accent-color: var(--btn-hi)` (add-to-list's use the blue accent). A slider draws its own track (`.rand-diff input`, filled by `fillSlider` in `js/practice-page.js`), since the browser's gray one looks olive on the dark theme.
+- **Text fields.** A one-line field uses `--field-radius` and the card background. While it is in use it has a single blue border or its editor's underline, with no second ring (owner, 2026-11-09). The Practice answer box has exactly one 1px blue border, and a touch on the empty space beside the box or its label must not focus it. Search fields follow the same rule (owner, 2026-11-08).
+- **Small menus** use `--menu-radius`, a 1px border and 6px padding.
+- **The card's add-to-list +** is a square button with a centered SVG. Create in its popup is a soft button (`hp-btn hp-btn-soft`): gray, with blue hover and never a solid blue fill (owner, 2026-11-09).
+- **Hover labels** are written as a `title`, never as `data-tip`, which is for the charts' CSS labels: the app moves the title to `data-hint` and shows it in `.app-tip`. They show only when Settings, Hover captions is On, and it is Off by default (owner, 2026-12-23), so a `title` never holds something a reader needs.
+- **A fold-out's arrow is the thin one** (2026-12-25): a new `<details>` in Practice, Arena or a tool joins the list beside `.ct-group > summary` in `css/styles.css`, never the browser's own triangle. Settings and the sidebar keep the small filled one.
+- **Icons** for actions and navigation are SVG, in `currentColor`, from `js/ui-icons.js` where they are shared, with the shapes and weight of the others. The drawing is centered in its box and the box in its button, and padding never squeezes an icon-only button. A decorative icon has `aria-hidden="true"` and `focusable="false"`; the button keeps its accessible name and its size. Math, list bullets and the text of a native select stay text or KaTeX.
+- **Math in a link's text** is typeset by `renderMath`, which also sweeps every link on the page for math left over.
+- **Avoid arrows that open and close credit lines:** the shared credits in Settings are enough (owner, 2026-11-04). Practice's action buttons fit on one line and have no arrows.
+
+### Dialogs, menus and notes
+
+- **The app's own dialogs and suggestion lists,** never the browser's alerts, confirmations, prompts, datalists or long native dropdowns.
+- **Dialogs sit just above the middle of the screen** (owner, 2026-11-08): every modal dialog (Filters, Browse by tag, a space's About box, the new-list and Export dialogs, the app's confirmations from `appConfirm`) is centred across and sits slightly above the middle, by 6% of the screen's height (the space below it is 12vh more than the space above), never pinned near the top; one taller than the screen scrolls from its top. Popups tied to something stay by it: a dropdown under its box, a card preview beside its card, the list menu under its button, the lesson's card drawer at its side, and a brief note (the toast) at the foot of the screen.
+- **How a popup closes** (owner, 2026-12-14 and 2026-12-15). Every popup has an X (`.modal-close`; `appConfirm` and `appDialog` add one) and no Cancel button beside it. A step inside a popup goes back with Back. The one exception is a red confirmation (`danger`: Delete, Reset): it has a Cancel button before the action, and opens with the focus on Cancel.
+- **Backdrop and color.** Every popup's backdrop is `--backdrop`. A popup or menu that opens from the top bar or belongs to no area (Browse by Tag, Filters, add-to-list, the search suggestions) carries `.app-wide`, which makes `--btn-hi` and `--space` the blue accent inside it.
+- **Dialogs are modal for the keyboard too.** A dialog opens with `trapModal(overlay, firstSelector)` and closes with `releaseModal(overlay, restore)`: the focus goes in, Tab stays inside, the "/" shortcut is off, and the focus returns to the opener, except after a link to a new page. Every popup closes when the address changes, and a question it asked counts as cancelled: use `.app-confirm` through `appConfirm` or `appDialog`, or add the popup to the `hashchange` handler beside `closeSpaceInfo`. A toggle chip carries `aria-pressed`.
+- **A brief note at the foot of the screen** is the app's toast (`toast()` in `js/app.js`, the look of "Opened strategies reset" in Settings), with a light shadow. There is no other popup at the bottom, and no note for actions as frequent as Undo and Redo (owner, 2026-11-08).
+- **Suggestions under a search box** come from `js/suggest-list.js` (2026-12-25); what differs on purpose (what Escape does once the list is closed, whether the arrow keys scroll the list) is an option there.
+- Page-local suggestion lists (Settings, Practice topics, both book-search fields) sit under the sticky navigation and stay open while their field scrolls out of view, so scrolling back finds the results (owner, 2026-11-06). They close on blur, Escape or a choice, or when the field stops rendering, never on scroll.
+
+### Keyboard, screen readers and motion
+
+- Navigation links have real addresses; modified clicks retain native browser behavior. Collapsed navigation and the closed mobile drawer are inert. Buttons that expand navigation expose `aria-expanded` and `aria-controls`.
+- **The focus ring.** Every interactive control shows a visible blue `:focus-visible` ring, with a 1px gap around ordinary buttons and links. Text fields have their border instead ("Buttons and controls"). In dense rows that are links, the ring sits inside the row, so that neighbors don't overlap and a panel's edge doesn't cut it; the row keeps its alignment and height. A mouse press hides the rings until the next key (`html[data-pointer]`).
+- **Where the focus goes.** The first keyboard link skips to the main content without changing the address. After a change of page the focus moves to the new heading, without disturbing the saved scroll position. Nothing takes the focus on the first load or while the reader types. Browse by Tag opens with the focus on its heading; Tab reaches its controls, and `/` goes to the main search.
+- Custom radio groups and paper tabs have accessible group names and one active Tab stop. Use the shared `js/accessibility.js` arrow/Home/End handling; disabled/read-only choices do not become interactive stops. Tab panels have matching labels/controls.
+- **Sizes.** Dense icon buttons are at least 24px, with more room for a finger where it is needed and the same glyph; 44px is not required everywhere.
+- Honor reduced motion throughout CSS and explicit JavaScript scrolling. Use `AppAccessibility.scrollBehavior()` for new smooth-scroll actions. The shared browser check and measured findings are in AUDITS.md (Accessibility review).
+- **Page titles** say what the page shows.
+
+### Pages and addresses
+
+- **A page has an address** (owner, 2026-12-23). Anything that replaces the whole page is a route in `getRoute()`, so Back, Forward, reload and bookmarks work: a list's editor is `#/list/<id>/edit`. A part of a long page that others link to has one too (`#/learn/lists`, `#/practice/mock`, `#/practice/contests`). Dialogs, side panels and display choices have none, and neither do search results (owner's word).
+- **The lab pages** (`lab/`): a page-wide key shortcut never takes Enter or Space from a focused link or button. A failed save shows a one-time notice instead of failing silently.
+- **Import is all or nothing.** `importProgress` stages every value (lists merged on a copy) and keeps the old ones. If any write fails, everything is put back, and the message says whether the rollback worked. A new stored key joins `PROGRESS_KEYS` and follows the same path.
+
+### Phones, wide screens and print
+
+- **Wide screens and phones are separate.** A phone change sits inside a phone media query and never alters the wide layout. Sticky elements need `overflow-x: clip`, never `hidden`, on `html` and `body`.
+- **In a textbook on a phone, the app's top bar scrolls away; the page menu (with its arrows) and the book's search stay at the top** (owner, 2026-12-23). A jump inside the page stops 120px down, below them (`scroll-margin-top` on the page's content); the window's own `scroll-padding-top` stays 0 there, or a tap in the pinned search would move the page.
+- **Printing** typesets every card first (`prepareMathForPrint`). Anything that floats or only works on screen is hidden in `@media print`: toasts, menus, drawers, card buttons. A new floating control joins that list.
+
+### The main search
+
+- **Problems by their text** (owner, 2026-12-24): the main search finds a problem from a few words of its statement, by the words and by their meaning, in a subtle form. At most three problems, each with the opening of its statement, and only for a query of three telling words or more. They lead when the query quotes or closely describes a problem; otherwise they stand after the first six results, so a search for a formula still opens with cards. No page, box, setting or filter of its own. Ranking is in `js/problem-text.js`; its data, `js/data/problems/problem-text-index.js` (about 0.4 MB compressed, loaded with the first such query), is rebuilt by the version tool when statements change. After a change to either, run `tools/check-problem-text.cjs`.
+- **Lessons in the main search** (owner, 2026-12-23): easy to find, never crowding out the cards. Ranking is in `js/lesson-search.js`; its data, `js/data/lesson-index.js`, is rebuilt by the version tool when a chapter changes, and by hand (`node tools/curriculum/build-lesson-index.cjs`) after the card search's vectors are rebuilt. After a change to either, run `tools/check-lesson-search.cjs`; a query that fails to find its lesson is added there.
+- **Topics in the main search** (owner, 2026-12-24): a topic of the topic tree shows only on strong evidence, when the query is its name or a clear part of it ("power of a point", "clock problems"). At most one, as the fifth result, after the first cards and the best lesson; it opens the topic's problems. Its box gives the topic's own figures: how many problems and from which years, the contests with most of them, the median rating with its middle half, and the cards they use most. A topic with subtopics lists those first and leaves out the cards. The word "topic" in the query asks for topics, and then up to three lead. A name of a formula ("vieta"), a word of a longer name or a vague word shows none. The rule is `find` in `js/practice-topics.js`. After a change to it or to the topic names, run `tools/check-topic-search.cjs`.
+- **What the main search finds by meaning** (owner, 2026-12-24): cards, lessons, problems described by their statement, topics and study lists. A described topic ("when do the clock hands overlap") needs two signs, being the closest topic in meaning and holding the first card in its branch (`topicByMeaning` in `js/learn-search.js`); a described list ("how to check my answer") has to be close and clearly ahead of the next list (`listByMeaning`), and stands after the topic, never first. Contests, years, problem references and books are matched by name only, because the nearest name in meaning is the wrong contest or book. After a change to either rule, run `tools/check-topic-search.cjs`.
+
+### Settings and lists
+
+- **The Settings preview is drawn by the pages' own code** (`problemDetailHtml`, `problemResultHtml`, `spaceHeadHtml`, `Textbooks.previewHtml`, `ArenaView.settingsPreview`), so it can never drift from the pages. No screen repeats another's content. Each screen carries its area (`.pv-inner[data-space]`), and its colors come from that area, never from the Settings page (owner, 2026-12-14). Every setting names in `settingRow`'s last argument the screens it changes, all of them and no others (owner, 2026-12-25); `tools/check-settings-preview.cjs` presses every option and compares the pictures. Only Scroll speed has none, since no still picture can show it. The Arena screen draws its recommendations from a made-up history of three missed problems, one each from Arena, a mock contest and a Practice set, so the two recommendation settings add their row. The arrows turn to a whole new set of three of the nine screens, never by one, and pointing at a setting turns to the set that holds its screen (owner, 2026-12-24).
+- **Every setting lists its default option first.** `SETTING_DEFAULTS` holds the defaults, and they are the loader's fallbacks.
+- **The settings search** finds a setting from its name, its everyday words (the `ALSO` map), its options and its description. A new setting gets its everyday words there.
+- Creating a list without a name (empty or whitespace-only) uses the next available `Untitled list`, `Untitled list 2`, etc., through the shared `createList` fallback. The add-to-list popup adds its current card and closes as usual. Explicit names remain trimmed and unchanged; Learn’s blank-list action uses the same numbering (owner, 2026-11-09).
+
+### Practice, mocks and review
+
+- **The three entry panels** (Practice a concept, Mock a contest, Contests) share heading font, weight and size, panel padding and subtitle style: `.practice-panel-intro` for each subtitle, 6px above and 12px below. Learn's Textbooks and Lists panels both use `learn-note` subtitles.
+- **Choosing a topic.** The topic field starts empty, with Search a topic… as its placeholder. Its suggestions look like those of Settings, with the first result highlighted and at most seven shown, without a scrollbar of their own; typing, the arrow keys, Enter, Escape and leaving the field all work. LaTeX is typeset in this field's suggestions (not in the main search's), and the original string stays the chosen value. The choice of a whole subject reads "Mixed subjects."
+- **During a set:**
+  - The header says Practice set · Topic, with the numbered problems, the count of answers, and Save and exit and Finish and review. The Back to Practice link at the top left does the same as Save and exit on purpose; keep both.
+  - One white panel holds the header and one the problem. The statement and its figures stand directly in the problem panel.
+  - Exiting saves, without a question. Finish and review submits at once when every question that is not voided is answered, and otherwise asks first (owner, 2026-11-09); closing the question leaves the set as it was.
+  - Each open answer has a small Clear answer button below it, disabled while the answer is empty. Double-click, Delete and Backspace clear a choice too.
+  - An answered problem has a small checkmark in the row of numbers, a flagged one a corner dot, and the current one a single blue border. Marking or answering changes the controls in place, without scrolling or drawing the statement again.
+  - A topic set has no timer and no timer setting (owner, 2026-11-05).
+- **Mocks** (owner, 2026-11-08) are the timed exception, in their own panel: past papers in their order, or generated ones that match recent Elo curves.
+  - The clock stops on exit and while the tab is hidden. At zero the mock is always submitted, and an open question about finishing is closed.
+  - The paper field starts empty and shows suggestions only once something is typed; no paper is chosen beforehand.
+  - A generated mock is headed Mock set · Generated AIME (or its family), saved ones included. During the mock a question says only Problem N; the review adds its source beside the number.
+  - MOCK-CONTESTS.md has the source window, the formats, the HMMT exception, the durations and the scoring.
+- **Results and review:**
+  - A finished set opens a results overview: score, counts of outcomes, and a link to the review of each problem. Results tint Correct green and Incorrect red. Score and time stand only there.
+  - A problem's review has "← Back to Results overview" above it. No second button does the same.
+  - The review separates the statement from the result and the explanation. The choice labels of the paper stay visible with the submitted choice, and a typed answer is typeset. The grade word is **Incorrect**.
+  - A problem marked for self-check shows its marking controls after submission. A voided one shows the reason.
+  - The grading note, or the ruling on a voided problem, also stands on the problem's own page, inside How this problem works, beside the official solution (owner, 2026-12-22). It travels in the generated solution files, so rebuild the catalog after editing a note. The textbooks show no grading note.
+  - How this problem works is the problem page's own strategy and Pattern, Method and Formulas chain, with the blue Open in app and source buttons. Study a concept more links other lessons and leaves out a link to the lesson the reader is in (an Introduction's other address included); without links the section goes.
+- **Brief solution(s)** opens with the official solution's button and its note, wherever one is linked, on the problem page and in the review alike. A problem worked in the textbooks then has a line, *Full solution in the textbook*, that links the section and opens it at the problem; the build finds the place (`textbookPlace`, from `tools/build-problem-catalog.cjs`), and Study a concept more leaves that section out. Study links choose the volume nearest the level, the student's Arena rating where there is one, else the problem's rating (`Textbooks.volumeFor`: below 1600, 2100, above). Our own solutions follow, each directly above its Pattern, Method and Formulas boxes (owner, 2026-12-25). A box with no card shows a dash. An official answer key without solutions is linked only when we have no solution, or beside a grading note. An AMC or AIME problem has the button **Open the solutions on AoPS** in the same place, with its own note; it opens the same wiki page as **Open on AoPS** under the statement (owner, 2026-12-25).
+- **Our own problem figures** show only inside How this problem works, never with the statement, and with no "drawn for this app" note.
+- Each practice history group shows at most two rows at the current viewport width, with its own existing-style Show all / Show less bar when needed. Leave 12px between each history heading and the first row of cards (owner, 2026-11-08).
+- **A contest problem's tile** counts all the cards it cites as "N cards", or "1 card".
+- **How a set is drawn.** The contest, topic or card is applied first, then its Elo range is divided into five intervals; Any includes all of them. Topic and card sets draw from matching problems the student has not tried, then fill up with repeats if needed. Problems are drawn without repeating one, in order of rising Elo. Recognized copies of a problem share a history. Saved sets keep their order and difficulty label. [Selection and eligibility](DIFFICULTY-RATINGS.md#selection)
+- Store stable problem slugs, submitted answers, selected position and review flags in `mq-practice-sets`, managed by `js/practice-sessions.js`. Batch rapid input saves briefly, then flush on navigation, finish, pagehide or tab hiding. Saving failures must be visible. Resume a set and Completed sets below Contests hold unfinished and completed practice/mock sets separately. Mock records additionally store format, model window and remaining active time; restored/imported clocks discard the old deadline. Progress export/import merges sets by ID, keeping the latest update.
+
+### Learn and the textbooks
+
+- **Visited, not Read** (2026-12-25): a textbook page counts as visited, and Continue leads back to it, once it has been open for 20 seconds or one of its problems is answered, so a quick look at another section leaves Continue where the work was. An Example's contest problem counts as met, which keeps it out of Arena and new practice sets, once it has been on the screen for a second.
+- **The first pass through a long set** (2026-12-25): under Practice, the line about the flagged problems says how many the student has tried and links to the next one.
+- **Reset textbook** (owner, 2026-12-13): every textbook's contents page has a blue text button, Reset textbook, between its "N chapters" line and its Start or Continue button. It never resets at once: it opens the app's confirmation (`appConfirm`, the same popup as finishing a contest with unanswered questions) with Cancel and a red Reset, and says what goes. It forgets that book's answers, opened hints and pages read, and keeps the student's notes under the solutions (AUTHORING-STANDARD §7) and the record of which contest problems were met, which Arena uses. Display choices, like Show sections and examples, stay.
+- Book covers: a title word of twelve or more letters gets the `bk-name-long` size on every cover and at every width, so it never overflows; do not add per-book font overrides (2026-11-06).

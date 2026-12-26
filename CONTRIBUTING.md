@@ -1,6 +1,6 @@
 # Contributing: reasons and procedures
 
-This file holds the reasons and working procedures behind the cards, the tags and the interface: how to upload and merge, how a write-up is written, how a problem is tagged, and what has gone wrong before. **Adding a card? Start with [CONVENTIONS.md](CONVENTIONS.md),** the short checklist. What is open is in [PLAN.md](PLAN.md). Finished work of September 2026 that used to stand here (the register of missing coverage, moves between subsections, search measurements) is in [CONTRIBUTING-HISTORY.md](docs/history/CONTRIBUTING-HISTORY.md).
+This file holds reasons and longer procedures: how to upload and merge, how a problem is tagged, how links and search work, and what has gone wrong before. **The rules themselves are in [CONVENTIONS.md](CONVENTIONS.md);** where this file and that one differ, CONVENTIONS is right. What is open is in [PLAN.md](PLAN.md). Finished work of September 2026 that used to stand here (the register of missing coverage, moves between subsections, search measurements) is in [CONTRIBUTING-HISTORY.md](docs/history/CONTRIBUTING-HISTORY.md).
 
 A count with a date is evidence of its day, not the size of the app now.
 
@@ -45,96 +45,9 @@ Claude and Codex both work on the repository. Who is doing what is recorded only
 
 A file marked `data-optional` in the template may fail to load without stopping its page.
 
-## Write-up style
+## Writing or editing a card
 
-**The headings depend on the card's kind** (CONVENTIONS §2 is the rule, and `scan-conventions.py`
-fails on any other heading): a formula uses Key forms, Conditions, Why it works, Useful
-observations, Applications, Contest profile, and optionally Full proof; a method uses When to use,
-How, Why it works, Formulas it uses, Common traps, Contest profile, and optionally Full proof; a
-pattern uses Distinguishing clues, Methods and Formulas to Try, Common traps, Contest profile.
-Every card has been in this format since 2026-10-16.
-
-- **Key forms belongs to formula cards.** It is the first section of nearly every formula write-up,
-  listing the forms the fact takes; methods put that material under How, patterns under Methods and
-  Formulas to Try (one method, `denesting-radicals`, has a Key forms section by exception).
-- Key forms lists the shapes a technique takes, not examples of it. This is now gated:
-  `scan-conventions.py` fails on a bullet that is mostly concrete digits. Exactly one existed
-  (`squared-binomial-sum` carried "row $n = 4$: $1+16+36+16+1=70$"), so the rule was being kept
-  by habit rather than by anything enforcing it.
-- **No bold in body prose.** Markdown emphasis is never processed — the body is inserted as HTML
-  and then typeset by KaTeX, so `**like this**` reaches the reader as literal asterisks. (A
-  widget caption in `js/geo-interactive.js` or `js/math-tools.js` is a different context: those
-  are raw HTML strings and `<b>` there does render, which is the existing precedent.)
-- **Em dashes: prefer commas, a colon, or a new sentence.** This is a suggestion for natural writing, not a rigid rule
-  (owner, 2026-12-25), so an em dash is fine where it reads best, and nobody needs to sweep for them. The ` — ` inside a
-  Key forms bullet is a structural separator and does not count.
-- **American spellings.** `center`, not `centre`. Likewise `-ize`, not `-ise`:
-  `recognize`, `normalize`, `minimize`; one `l` in `canceled`, `labeled`, `traveling`; `toward`,
-  not `towards`. Every card and textbook was brought to American spelling on 2026-12-25 (owner),
-  so fix a British form wherever you meet one in them. Leave contest statements, published
-  titles, and British search words in `keywords` as they are.
-
-## Checklist for a new or edited card
-
-Each item here is something that has actually gone wrong, not a hypothetical.
-
-1. **Check the subsection it landed in.** Inserting after a card's closing `},` puts the new
-   card in the *next* subsection whenever the anchor card is last in its own, because the brace
-   you matched closes the subsection rather than the card. The card now called `abs-value-relations` went into
-   "Rates, Work & Mixtures" this way. Verify with the subsection titles, do not assume:
-
-   ```python
-   subs = [(m.start(), m.group(1)) for m in re.finditer(r'title: "([^"]+)"', src)]
-   owner = [t for pos, t in subs if pos < src.index('id: "your-card"')][-1]
-   ```
-
-2. **Never put a raw `<` inside maths.** The write-up, the description and a problem's
-   `strategy` are all inserted as HTML before KaTeX runs, so `<` followed by a letter starts an
-   HTML tag and the browser silently eats everything up to the next `>`. The source looks
-   perfect and the sentence renders cut off halfway. Use `\lt` and `\gt`.
-   `tools/validate-problem-db.js` fails on this for strategies, and `scan-conventions.py` checks the math spans of every `String.raw` literal in the card, write-up and example files.
-
-3. **Bump `?v=` in `index.html` for every file you touched**, including files a build step
-   regenerated (`search-glossary.js`) and not only the ones you hand-edited. Without the bump a
-   returning reader gets the old data file out of cache and none of the change is visible. The
-   one exception is `search-vectors.{json,bin}`, which carry no `?v=` because
-   `js/search-semantic.js` revalidates them instead — see the cache section below.
-
-4. **No raw `"` inside a problem `strategy`.** It is a double-quoted JS string, so an unescaped
-   quote ends it and breaks the *whole file* — `validate-problem-db.js` then fails to load rather
-   than reporting a violation, which is the signal to look for this. Reword instead of escaping;
-   quoted phrases read badly in a strategy anyway.
-
-5. **Add the example to `examples-supplement.js`**, never to a card's dead `example:` field.
-   Those 143 fields were deleted precisely because they were shadowed and drifting.
-
-6. **A figure goes through the diagram DSL**, one canvas size for every panel on a card, and a
-   `cap()` on every panel. Then confirm on the rendered page that no text is drawn outside its
-   viewBox and that every panel has its caption.
-
-7. **Run, in order:** `jsc` each edited file (a `window` ReferenceError means the parse
-   succeeded); `jsc tools/validate-problem-db.js`; `python3 tools/build-cross-links.py --seed`
-   if you added or **renamed** a card, since the alias table is generated from card names and a
-   rename leaves it stale; `--report` and review every candidate in context; then rebuild the
-   index in the environment described in CONVENTIONS §13, once at the end of the step rather than after each card (owner, 2026-10-25). The full gate list, including `check-labels.py`, is CONVENTIONS §7.
-
-8. **Delete by exact span, never by pattern.** A merge removes the absorbed card's write-up and
-   example. A lazy regex ending in `` `,\n `` finds the end of an entry only when a comma follows
-   it, and the last entry of each `Object.assign` block has none, so the match runs into the next
-   block and takes the following entry with it. Two merges on 2026-09-27 each deleted a
-   neighbour's write-up this way, and the file still parsed. Locate the closing backtick by
-   index, and let `scan-conventions.py` (which now fails on a card with no write-up) confirm.
-
-9. **The example must use the card's method.** A correct answer by another route teaches the
-   other route. Write the example so the card's own step is the one that cracks it, choose the
-   simplest numbers that still need it, and do not reuse a neighbouring card's worked instance.
-
-10. **Merging a card is more than deleting it.** Fold its best content into the survivor's
-   write-up, point its problem tags at the survivor (a problem tagged with both keeps one), move
-   it out of every list and route, retarget any Connected formulas entry, and drop its search
-   eval queries onto the survivor. Then run every gate: `check-lists.py` catches a dangling list
-   id, `validate-problem-db.js` a dangling tag.
-
+The rules are in [CONVENTIONS.md](CONVENTIONS.md): the headings and the prose in §2, the example in §3, figures in §4, inserting and merging in §6 with the new-card checklist. They come from things that went wrong, and each is told there beside its rule.
 
 ## Tagging a problem in the database
 
@@ -173,10 +86,6 @@ Check the answer, tags and guidance for duplicate appearances. Record the deriva
 
 ### Failure modes seen in practice
 
-- **Every claim is proved.** Each Key form and each named corollary has an argument in Why it works, or points to the card that proves it (CONVENTIONS, last section).
-- **Contest profile is a role, not an example.** Say in words how and where the card shows up in contests and what it pairs with. No worked example, no quoted sample problem, no computed value (the scanner rejects them; CONVENTIONS, last section).
-- **Importance has five values** (high, medium, low, lower, lowest): Lower is marginal use (perhaps once in ten years), Lowest is never used on a contest and is here only for completeness or beauty (CONVENTIONS, "Tiers"). Judge it on evidence (tagged problems) and propose it before assigning.
-- **Break up big paragraphs.** Put each step's key equation on its own centered `$$...$$` line, add a figure where it helps, and open steps with a plain lead-in; no bold or italics (CONVENTIONS, last section).
 - **Tagging the object, not the method.** `rotation-trick` is the specific "rotate about a
   vertex of an equilateral triangle to fuse three distances" technique. It was attached three
   separate times to problems that merely *contain* a rotation.
@@ -186,23 +95,11 @@ Check the answer, tags and guidance for duplicate appearances. Record the deriva
   **two** adjacent, not no three consecutive.
 - **Tagging what merely suffices.** 1983 #5 was tagged `newtons-sums`, which would work, when
   AoPS sets $s=x+y$, $p=xy$ outright — that is `symmetric-polynomial-strategies` (then `sp-substitution`, since merged into it).
-- **Tagging from the wrong solution.** See rule 3.
+- **Tagging from the wrong solution.** See step 3 of "The rule, in order" above.
 
-### AMC 10 and AMC 12 share problems
+### One problem in two papers
 
-The later problems of an AMC 10 and the earlier problems of the AMC 12 of the same letter overlap,
-so one problem can sit in the database twice under two refs. Both entries must carry the **same tag
-set** — a solver landing on either page is looking at one problem, and drift between them is a
-defect no per-entry review can see.
-
-The stored statements show it: `node tools/near-twins.js` lists AMC 12 problems whose statement
-nearly matches an AMC 10 one, `node tools/add-tag.js` tags both entries at once, and
-`scan-conventions.py` fails when two entries with the same strategy carry different cards (596 such
-pairs on 2026-10-30, none mismatched). When this was first written only four pairs were known
-(2023 10A #16 = 12A #13 among them), and one of the four had drifted.
-
-Collisions are only possible between the same year *and* letter, so a 10B entry can only ever
-collide with a 12B entry.
+The rule is in CONVENTIONS §11: the copies carry the same cards, the same route and the same topics. It exists because a solver on either page is looking at one problem, and a review of one entry at a time cannot see that the two have drifted apart. When it was written, one of the four known pairs had.
 
 ### Where new cards go
 
@@ -344,6 +241,8 @@ write-up, no duplicate ids, and the breadcrumb on the rendered page reads as int
 
 ## Writing a cross-link
 
+The rules are in CONVENTIONS §2, "Cross-links". This is how the links work and why the rules are what they are.
+
 `linkifyCards` (`js/app.js`) renders `[[id|label]]` with **`label` verbatim**. The visible
 text therefore has nothing to do with the target's name, and never did. Two hard constraints:
 
@@ -354,7 +253,8 @@ text therefore has nothing to do with the target's name, and never did. Two hard
 - **A label may not contain another link.** The label pattern `([^\]]*)` stops at the first `]]`,
   so a nested link prints its own markup. There was exactly one of these and it is now fixed.
 - `[[id]]` with no label prints the card's **full formal name**, which is usually too long to sit
-  in a sentence. Nothing in the corpus uses that form; prefer `[[id|natural phrase]]`.
+  in a sentence, so prose uses `[[id|natural phrase]]`. Only the list bullets of "Formulas it uses"
+  and "Methods to try" use the bare form, on purpose.
 
 ### The rule
 
@@ -509,8 +409,7 @@ text wherever a picture explains, and an example that uses the card's own method
 
 ## The interface, and what the redesign taught (2026-10-02)
 
-README, "Four main areas", describes the pages and addresses; CONVENTIONS §13 and §14 hold the current rules for
-the interface and the textbooks. The reasons behind some of the behavior, worth knowing before changing it:
+README, "Four main areas", describes the pages and addresses; CONVENTIONS §16 holds the current rules for the interface and §14 those for the textbooks. The reasons behind some of the behavior, worth knowing before changing it:
 
 - **No link lands partway down a page without context.** A group link opens the subject's single
   scrolling page with that group's heading placed just under the top bar (`scrollForRoute`), and
