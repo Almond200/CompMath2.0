@@ -444,8 +444,39 @@
     return 0;
   }
   const FOLLOW_UP_WEIGHTS = {concept:2, starting:1.7, recognition:1.7, carelessness:1.3, timing:1.15, unsure:1.1};
+  // The mistake the learner chose for this result, and the task it leads to when that mistake is about this card or is an
+  // activity of its own. Read from the result itself, so a task never moves to another problem or another set.
+  const chosenMistake = event => (root.LearningActivity || activity).diagnosticChoice(event.item, event.diagnosis);
+  function chosenTask(event, row) {
+    const choice = chosenMistake(event);
+    return choice?.task && (row.kind === 'activity' ? !choice.card : row.kind === 'card' && choice.card === row.id) ? choice.task : '';
+  }
+  // What one result is evidence about: the problem's topics and cards, the cards the learner named in the follow-up
+  // questions (`direct`), and a chosen mistake that has a task but no card.
+  function eventTargets(event, problem, includeCards = true) {
+    const diagnosis = chosenMistake(event), targets = studyTargets(problem, includeCards), reported = new Map();
+    if (includeCards) {
+      // Direct reports override inferred supporting-card weights. Timing or uncertainty
+      // is weaker evidence than a missing concept. Count each skill once per attempt.
+      for (const [reason, cards] of Object.entries(diagnosis ? {} : event.followUps || {})) {
+        for (const id of cards) reported.set(id, Math.max(reported.get(id) || 0, FOLLOW_UP_WEIGHTS[reason] || 1));
+      }
+      if (diagnosis?.card) reported.set(diagnosis.card, FOLLOW_UP_WEIGHTS[event.diagnosis] || 1);
+      if (diagnosis?.task && !diagnosis.card) targets.push({kind:'activity',id:(problem.identity || event.item) + '/' + event.diagnosis,weight:1});
+      for (const id of reported.keys()) {
+        if (!targets.some(t => t.kind === 'card' && t.id === id)) targets.push({kind:'card', id, weight:1});
+      }
+    }
+    return targets.map(({weight, ...target}) => {
+      const direct = target.kind === 'activity' || (target.kind === 'card' && reported.get(target.id));
+      return {target, direct, weight:direct || weight * (diagnosis || reported.size ? 0.25 : 1)};
+    }).filter(({target, direct}) =>
+      // An unknown route cannot supply evidence for route-specific cards. Skipping a
+      // target also avoids crediting it as a successful attempt or erasing older evidence here.
+      !(diagnosis && !direct && (!diagnosis.card || target.kind === 'card' && problem.alternateCards?.includes(target.id) && !problem.cards.includes(target.id))));
+  }
   function evidenceRows(history, lookup, now, {includeCards = false, includePracticeSkips = false} = {}) {
-    const { mistakeBoost, diagnosticChoice } = root.LearningActivity || activity;
+    const { mistakeBoost } = root.LearningActivity || activity;
     const usable = history.filter(e => e.kind === 'problem' && Number.isFinite(e.at) && (answered(e) || studyEvidence(e,includePracticeSkips)));
     const latest = new Map();
     for (const e of usable.sort((a,b) => a.at - b.at)) {
@@ -461,26 +492,7 @@
       const age = Math.max(0, now - e.at) / DAY;
       const weight = 0.5 ** (age / 30);
       const evidence = studyEvidence(e,includePracticeSkips);
-      const targets = studyTargets(p,includeCards);
-      const diagnosis = diagnosticChoice(e.item,e.diagnosis);
-      const reported = new Map();
-      if (includeCards) {
-        // Direct reports override inferred supporting-card weights. Timing or uncertainty
-        // is weaker evidence than a missing concept. Count each skill once per attempt.
-        for (const [reason, cards] of Object.entries(diagnosis ? {} : e.followUps || {})) {
-          for (const id of cards) reported.set(id, Math.max(reported.get(id) || 0, FOLLOW_UP_WEIGHTS[reason] || 1));
-        }
-        if (diagnosis?.card) reported.set(diagnosis.card, FOLLOW_UP_WEIGHTS[e.diagnosis] || 1);
-        if (diagnosis?.task && !diagnosis.card) targets.push({kind:'activity',id:(p.identity || e.item) + '/' + e.diagnosis,weight:1});
-        for (const id of reported.keys()) {
-          if (!targets.some(t => t.kind === 'card' && t.id === id)) targets.push({kind:'card', id, weight:1});
-        }
-      }
-      for (const {weight: specificity, ...target} of targets) {
-        const direct = target.kind === 'activity' || (target.kind === 'card' && reported.get(target.id));
-        // An unknown route cannot supply evidence for route-specific cards. Skipping a
-        // target also avoids crediting it as a successful attempt or erasing older evidence here.
-        if (diagnosis && !direct && (!diagnosis.card || target.kind === 'card' && p.alternateCards?.includes(target.id) && !p.cards.includes(target.id))) continue;
+      for (const {target, direct, weight: relevance} of eventTargets(e,p,includeCards)) {
         const key = target.kind + ':' + target.id;
         if (!rows.has(key)) rows.set(key, {...target, attempts:0, misses:0, recentAttempts:0,
           recentMisses:0, recentStruggles:0, examples:[]});
@@ -489,9 +501,8 @@
         row.recentAttempts += weight;
         if (!evidence) continue;
         if (e.outcome === 'incorrect') row.misses++;
-        if (direct && diagnosis && !row.task) row.task = diagnosis.task;
         if (direct) row.reported = true;
-        row.recentMisses += weight * evidence * (direct || specificity * (diagnosis || reported.size ? 0.25 : 1)) * (1 + mistakeBoost(e.mistakes));
+        row.recentMisses += weight * evidence * relevance * (1 + mistakeBoost(e.mistakes));
         if (age <= 45) row.recentStruggles++;
         row.missedSlug ||= e.item;
         if (row.examples.length < 3) row.examples.push(e);
@@ -524,7 +535,7 @@
     }
     return selected;
   }
-  const api = { KEY, PLACEMENT_SIZE, SUBJECT_PROVISIONAL, PACES, LENGTHS, canonical, read, merge, change, saveDraft, start, remaining, remainingMs, roundComplete, submissionAt, openRound, placementIndex, placementStats, placementLength, advancePlacement, checkRoundAnswer, submitRound, placeAnswer, finishProblem, problemMinutes, ratings, targetRating, suggestedSubject, choose, recommendations, studyTargets, studyEvidence, studyRecommendations, setCardWeight };
+  const api = { KEY, PLACEMENT_SIZE, SUBJECT_PROVISIONAL, PACES, LENGTHS, canonical, read, merge, change, saveDraft, start, remaining, remainingMs, roundComplete, submissionAt, openRound, placementIndex, placementStats, placementLength, advancePlacement, checkRoundAnswer, submitRound, placeAnswer, finishProblem, problemMinutes, ratings, targetRating, suggestedSubject, choose, recommendations, studyTargets, eventTargets, chosenTask, studyEvidence, studyRecommendations, setCardWeight };
   if (typeof module !== 'undefined') module.exports = api;
   else root.Arena = api;
 })(typeof window === 'undefined' ? globalThis : window);

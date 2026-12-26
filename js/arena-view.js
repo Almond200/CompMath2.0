@@ -240,8 +240,9 @@
       const lesson = r.kind === 'topic' ? ctx.studyLink(r.id, r.missedSlug, ctx.studyRating?.(r.id)) : '';
       const practice = r.kind === 'topic' ? ctx.practiceLink(r.id, undefined, ctx.studyRating?.(r.id)) :
         r.kind === 'card' ? ctx.studyCardPractice(r.id, ctx.studyRating?.(window.MATH_TOPIC_HOMES[r.id])) : '';
+      const tasks = ctx.studyTasksHtml(r.examples.map(event => [ctx.lookup(event.item)?.ref || event.item, A.chosenTask(event,r)]));
       return `<article class="arena-study-row"><div><h4>${item.kind} to revisit · ${item.link}</h4>
-        <p class="arena-note">${studyReasonHtml(ctx,r.examples)}${r.task ? " " + ctx.escape(r.task) : r.reported ? " You also selected this skill in a follow-up." : ""}</p></div>
+        <p class="arena-note">${studyReasonHtml(ctx,r.examples)}${tasks.length ? " " + tasks.join(" ") : r.reported ? " You also selected this skill in a follow-up." : ""}</p></div>
         <ul class="study-links">
           ${lesson ? `<li><span>Study</span>${lesson}</li>` : ''}
           ${practice ? `<li><span>Practice</span>${practice}</li>` : ''}

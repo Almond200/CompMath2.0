@@ -2,6 +2,11 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Review advice stays with its own problem (Claude, 2026-12-26; from the friend's updated audits, asked for by the owner).** After misses on two problems that share a card, a result could show one problem and the review task of the other, even one from a later set.
+- *Results* of Arena and Practice show the task chosen for that problem in that set, or only the link when none was chosen or it was cleared. The order of what to study still looks at every set.
+- *What to study* in Arena had the same mix-up. Where a recommendation names several problems, each task now says which one it is for.
+- *Also:* a mistake about a card that only another way of solving the problem uses (16 of 5,467 choices) can show on results now.
+
 **Seven red browser checks (Claude, 2026-12-26; asked for by the owner).** The newest finished run on `main` had 7 of 25 browser checks red, all since the clearer words of the same day (pull requests #866 and #868). Longer words had broken three things in the app, and the rest of the checks expected the old words.
 - *Card pages on phones:* on the narrowest phones (320 pixels) Copy formula code and Copy drawing code ran past the edge of the screen. They wrap to a second line now. The lines "1 in every 67 AIME problems" were too long for half a phone, so "Show 20 more contests" and the end of the longer lines were cut off on phones as wide as an iPhone 15 Pro and narrower. These lines stand below the other figures now, over the full width, on card pages and topic pages.
 - *Answer box:* the longer line above the answer box wraps on phones, and a tap on the empty space after its last word opened the keyboard, against CONVENTIONS §16, "Text fields". Only its words answer a tap now, in Practice and Arena.
