@@ -354,8 +354,11 @@
       ? "What you entered is right, but something is missing." : "Check your work and try again, or show the solution.") : "";
   // A contest multiple-choice answer given as a letter is compared as a letter; an answer that is an
   // expression in a variable (the item names it) by sampling; any other answer through the shared exact comparison.
+  const letterKey = it => !it.choices && /^[A-E]$/.test(it.answer);
+  // The letter in "E", "(e)", "E." or "Choice E"; "" when something else was typed, such as the choice's value.
+  const choiceLetter = a => (/^(?:(?:choice|option|answer)\b[\s:]*)?\(?([A-Z])\)?[.:]?$/i.exec(a.trim()) || ["", ""])[1].toUpperCase();
   const grade = (it, a) => it.choices ? a === it.answer
-    : /^[A-E]$/.test(it.answer) ? a.trim().replace(/^\(|\)$/g, "").toUpperCase() === it.answer
+    : letterKey(it) ? choiceLetter(a) === it.answer
     : it.variable ? !!(root.LearnAnswer && root.LearnAnswer.sameExpression(a, it.answer, it.variable))
     : typedRight(it, a);
   function typedRight(it, a) {
@@ -365,7 +368,9 @@
   // was corrected does not stand. What is saved stays as it was, and showing a page is no new attempt.
   function savedFor(id, it) {
     const saved = progress().checks[answerKey(id)] || {};
-    return it.proof || !saved.a || saved.ok === undefined ? saved : Object.assign({}, saved, { ok: grade(it, saved.a) });
+    if (it.proof || !saved.a || saved.ok === undefined) return saved;
+    // A value typed where a letter was asked for was marked wrong before 2026-12-26; it has no verdict now.
+    return Object.assign({}, saved, { ok: letterKey(it) && !choiceLetter(saved.a) ? undefined : grade(it, saved.a) });
   }
   function answerBlock(id, it) {
     const saved = savedFor(id, it);
@@ -1177,9 +1182,11 @@
     const it = chapter && chapter.items[id]; if (!it) return;
     // A typed answer the reader cannot parse is reported as unreadable, as on the live Learn pages,
     // and is not recorded as a wrong attempt.
-    if (!it.choices && !/^[A-E]$/.test(it.answer) && root.LearnAnswer) {
-      try { root.LearnAnswer.read(a, it); }
-      catch (err) {
+    if (!it.choices && root.LearnAnswer) {
+      try {
+        if (!letterKey(it)) root.LearnAnswer.read(a, it);
+        else if (!choiceLetter(a)) throw new Error("Enter the letter of your choice, not its value.");
+      } catch (err) {
         const res = art.querySelector(`[data-cp-result="${id}"]`);
         if (res) { res.hidden = false; res.className = "lc-result lc-unread"; res.textContent = "This answer cannot be read yet. " + err.message; }
         return;

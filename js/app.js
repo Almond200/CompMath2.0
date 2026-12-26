@@ -4928,8 +4928,18 @@
       loadExplanation: p => Promise.all(solutionRequirements([p.year])),
       showPrompt: (p, hideCredit) => showStatement(p, ".arena-st", true, hideCredit),
       choices: practiceAnswerChoices, exactLabel: practiceExactLabel, keypad: practiceMathKeysHtml, wireKeys: wirePracticeMathKeys, watchAnswerForm,
-      answerHtml: exactAnswerHtml, renderMath, confirm: appConfirm, openDialog: appDialog, refresh: render
+      answerHtml: exactAnswerHtml, renderMath, confirm: appConfirm, openDialog: appDialog, refresh: render, toast
     };
+  }
+  // Arena's pages watch the clock of a rated set once one of them has opened. After a reload somewhere else,
+  // a set still running is watched from here, so that it is graded, and the student told, on any page.
+  async function watchRunningSet() {
+    try {
+      const { session } = await window.Arena.read();
+      if (!session?.round || session.closed || session.placement) return;
+      await Promise.all([loadProblems(), loadAssets("practice"), loadAssets("arena")]);
+      window.ArenaView.watchDeadline(arenaContext(), session);
+    } catch (err) {}   // not loaded or not readable: the next visit to Arena grades the set
   }
   function renderSpaceHome(name, route) {
     if (route.practiceMode) practiceConceptMode = route.practiceMode;
@@ -6892,6 +6902,7 @@
   };
   window.addEventListener("hashchange", () => window.KeepProgress.ask());
   setTimeout(() => { window.KeepProgress.ask(); window.KeepProgress.remind(text => toast(text, 9000)); }, 4000);
+  watchRunningSet();
   if ("requestIdleCallback" in window) requestIdleCallback(warmProblems, { timeout: 5000 });
   else setTimeout(warmProblems, 2000);
 

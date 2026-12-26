@@ -53,7 +53,7 @@ The tree turns a hard-sounding question into a short computation, and it guards 
 
 {{fig:tree}}
 
-The tree of {{ref:fig:tree}} shows why. The test never misses an ill person, but ill people are so rare that the false alarms, a small share of a large group, outnumber them ten to one. The prior $\frac1{500}$ is called the __base rate__, and the error of ignoring it, answering "about $98\%$" because the test is $98\%$ accurate, has a name too: the base-rate fallacy. Counting people instead of probabilities ("of $25{,}000$ people, $50$ are ill, \dots") is the same computation and is often the quickest way to see it.
+The tree of {{ref:fig:tree}} shows why. The test never misses an ill person, but ill people are so rare that the false alarms, a small share of a large group, outnumber them ten to one. The prior $\frac1{500}$ is called the __base rate__, and the error of ignoring it, answering "about $98\%$" because the test is $98\%$ accurate, has a name too: the base-rate fallacy. Counting people instead of probabilities ("of $25{,}000$ people, $50$ are ill, ...") is the same computation and is often the quickest way to see it.
 
 {{item:c-tree}}
 

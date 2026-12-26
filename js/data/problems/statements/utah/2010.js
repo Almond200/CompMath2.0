@@ -16,7 +16,7 @@ Object.assign(window.MATH_STATEMENTS = window.MATH_STATEMENTS || {}, {
 "2010-utah-state-math-contest-junior-5": { s: String.raw`What is the sum of all integers, $M$, for which $M^2-8M-20$ is a prime number?
 
 (a) $2$  (b) $4$  (c) $6$  (d) $8$  (e) $10$`, u: "https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2010_Junior_Exam.pdf" },
-"2010-utah-state-math-contest-junior-6": { s: String.raw`Yarrrrrggghhhh! Literary critics complain that $80\%$ of all fictional pirate captains have an eye-patch, $75\%$ have a hook-hand, $67\%$ have a peg-leg, and $90\%$ have a pet parrot. By this accounting, at least what percent of these pirate captains must have an eye-patch, a hook-hand, a peg-leg \emph{and} a parrot?
+"2010-utah-state-math-contest-junior-6": { s: String.raw`Yarrrrrggghhhh! Literary critics complain that $80\%$ of all fictional pirate captains have an eye-patch, $75\%$ have a hook-hand, $67\%$ have a peg-leg, and $90\%$ have a pet parrot. By this accounting, at least what percent of these pirate captains must have an eye-patch, a hook-hand, a peg-leg $\textit{and}$ a parrot?
 
 (a) $7\%$  (b) $12\%$  (c) $18\%$  (d) $26\%$  (e) $36\%$`, u: "https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2010_Junior_Exam.pdf" },
 "2010-utah-state-math-contest-junior-7": { s: String.raw`Let $|U-10|=V$, given that $U<10$. What is the value of $U-V$?
@@ -172,7 +172,7 @@ Object.assign(window.MATH_STATEMENTS = window.MATH_STATEMENTS || {}, {
 "2010-utah-state-math-contest-senior-15": { s: String.raw`How many ordered pairs of positive integers $(c,d)$, where $c>d$, have the property of having their squares differ by $48$?
 
 (a) $3$  (b) $4$  (c) $6$  (d) $8$  (e) $12$`, u: "https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2010_Senior_Exam.pdf" },
-"2010-utah-state-math-contest-senior-16": { s: String.raw`Yarrrrrggghhhh! Literary critics complain that $80\%$ of all fictional pirate captains have an eye-patch, $75\%$ have a hook-hand, $67\%$ have a peg-leg, and $90\%$ have a pet parrot. By this accounting, at least what percent of these pirate captains must have an eye-patch, a hook-hand, a peg-leg \emph{and} a parrot?
+"2010-utah-state-math-contest-senior-16": { s: String.raw`Yarrrrrggghhhh! Literary critics complain that $80\%$ of all fictional pirate captains have an eye-patch, $75\%$ have a hook-hand, $67\%$ have a peg-leg, and $90\%$ have a pet parrot. By this accounting, at least what percent of these pirate captains must have an eye-patch, a hook-hand, a peg-leg $\textit{and}$ a parrot?
 
 (a) $7\%$  (b) $12\%$  (c) $18\%$  (d) $26\%$  (e) $36\%$`, u: "https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2010_Senior_Exam.pdf" },
 "2010-utah-state-math-contest-senior-17": { s: String.raw`A trail going up Mount Olympus maintains at a steady grade of $6\%$. Over the course of this trail, a traveler would rise in elevation by $270$ meters. How much longer would the trail be if the trail had a $4\%$ grade?

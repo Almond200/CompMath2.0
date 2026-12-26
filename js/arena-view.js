@@ -745,6 +745,16 @@
       return A.submitRound(st,id,gradeAnswer);
     });
   }
+  // Time ran out while the student was on another page (owner, 2026-12-26). The set's own pages show the results
+  // instead, and a hidden tab says it when the student comes back to it.
+  function noteTimeUp(ctx, id) {
+    if (document.hidden) {
+      document.addEventListener('visibilitychange',() => noteTimeUp(ctx,id),{once:true});
+      return;
+    }
+    if (location.hash === sessionUrl || location.hash.startsWith(sessionUrl + '/') || location.hash.startsWith(reviewUrl(id))) return;
+    ctx.toast('Time is up. Your rated set has been graded. See the results in Arena.',9000);
+  }
   let expiryTimer;
   function watchDeadline(ctx, session) {
     clearTimeout(expiryTimer);
@@ -756,6 +766,8 @@
         const saved = await expireRatedSet(session.id);
         if (saved.session?.id === session.id && saved.session.closed) {
           ctx.notifyStudyUpdate();
+          // Not for a set that was submitted in time, or whose problems were all finished.
+          if (!A.roundComplete(saved.session) && saved.events.some(e => e.session === session.id && e.timedOut)) noteTimeUp(ctx,session.id);
           if (location.hash === homeUrl || location.hash === sessionUrl || location.hash.startsWith(sessionUrl + '/')) ctx.refresh();
         }
       } catch {
@@ -1023,5 +1035,5 @@
       <section class="sh-section">${studyHeading}${studyHtml(ctx,rows)}</section>
       <section class="sh-section"><h3>Problem 1</h3>${questionPrompt(ctx,p,external)}</section></div></div>`;
   }
-  window.ArenaView = { render, ratingPreview, settingsPreview };
+  window.ArenaView = { render, watchDeadline, ratingPreview, settingsPreview };
 })();
