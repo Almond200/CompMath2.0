@@ -660,7 +660,7 @@
       <button type="button" class="practice-answer-clear" data-clear ${locked || !slot.draft ? 'disabled' : ''}>Clear answer</button>
       <div class="arena-actions"><button type="submit" class="hp-btn arena-primary" ${locked || !slot.draft.trim() ? 'disabled' : ''}>Submit answer</button>
         ${isPlacement ? '<button type="button" class="hp-btn hp-btn-soft" data-giveup>Give up</button>' : ''}</div>
-      <p id="arena-answer-status" class="arena-status arena-result-status" data-result="${locked ? slot.outcome : retry ? 'incorrect' : ''}" role="status">${locked ? statusLabel(slot.outcome) : ''}</p></form>`;
+      <p id="arena-answer-status" class="arena-status arena-result-status" data-result="${locked ? slot.outcome : retry ? 'retry' : ''}" role="status">${locked ? statusLabel(slot.outcome) : ''}</p></form>`;
     if (locked) {
       const form = response.querySelector('form'), input = form.querySelector('#practice-answer');
       form.querySelectorAll('button').forEach(button => button.disabled = true);

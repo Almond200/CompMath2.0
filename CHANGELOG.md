@@ -2,6 +2,13 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Five inconsistencies in the interface, and a rule for the textbooks (Claude, 2026-12-26; asked for by the owner).** The written interface rules were compared with the pages in both themes, on a laptop and a phone.
+- *Search box:* its text is in the app's own font. It was the only field in Arial.
+- *Arena:* the clock turns red in the last minute, as a mock's does, instead of orange. "Incorrect" is red, as "Correct" is green; the reminder after a first wrong try stays neutral.
+- *Faint words* that missed 4.5:1 now reach it: the card counts on Learn's list links on a phone, the chosen topic and its count under Problems by topic, and errors in the math tools, one of which had a red of its own.
+- *Headings:* the section headings on contest, topic and difficulty pages are 17px, as on other pages (15px before), and the title of a practice or Arena set is 26px, as other page titles are (24px before).
+- *Textbooks* may look different where it suits the book, and each difference is marked as an exception, in CONVENTIONS §16 and in the stylesheet. The first three are the Check button, the answer box in use and the answer choices.
+
 **Three repairs from the student walk-through (Claude, 2026-12-26; asked for by the owner).** The app was used as a beginner, an AMC student and an AIME student would.
 - *Recommended practice* starts at the student's level. The links in Home's Recommended for you and Arena's What to study opened Practice at Any difficulty, so a student rated 777 got problems up to 3400. They open at the difficulty nearest the student's rating now, and the slider can still be moved.
 - *A timed Arena set that is still running* is the first row under Continue studying on the home page, with the time left. Its clock ran on unseen before, and unanswered problems cost rating.

@@ -673,7 +673,7 @@
     function build() {
       var raw = host.querySelector(".av-eq").value;
       try { stages = chain(parse(raw)); } catch (e) {
-        host.querySelector(".av-cap").innerHTML = '<span style="color:#dc2626">Could not read that. Use x, numbers, + - * / ^, brackets, |…| and sqrt( ).</span>';
+        host.querySelector(".av-cap").innerHTML = '<span class="tool-err">Could not read that. Use x, numbers, + - * / ^, brackets, |…| and sqrt( ).</span>';
         return false;
       }
       i = 0;                      // a new expression starts at step 1, not at the finished graph

@@ -1036,12 +1036,12 @@ Which color a control lights up in depends on where it lives (owner, 2026-11-08 
 - **Text links and text buttons that do something** (Clear answer, Reset, a jump to a spot on the page) are blue in every space.
 - **Secondary soft buttons** (Cancel in a red confirmation, the Practice navigation) hover in the app's blue in every space.
 - **The list toolbar's outline buttons** (Rename, Ungroup, Change description, Export, Clear, Delete list) keep neutral text and borders on hover while they are not active. A chosen grouping mode stays blue to show its state.
-- **Filled primary buttons** in Learn, Practice and Arena use the space's color. A chosen option in Practice and Arena has the soft space tint with a colored border and text.
+- **Filled primary buttons** in Learn, Practice and Arena use the space's color (Check in a textbook: "Where the textbooks look different" below). A chosen option in Practice and Arena has the soft space tint with a colored border and text.
 - **Buttons that delete or clear for good** are filled with the app's red (`--danger`) in their confirmation, with `--danger-on` for the text, never a red outline on the space's color.
-- **An answer choice** changes only its border on hover, never its text.
+- **An answer choice** changes only its border on hover, never its text (a textbook's: "Where the textbooks look different" below).
 - **Small action buttons** (the new-list +, Show and Hide) are solid tints that only brighten slightly on hover.
 - **Disabled and read-only controls** keep their normal colors on hover. Enabled Move-to actions brighten like the other editor actions.
-- **A graded answer has its own colors** (2026-12-25; red instead of orange: owner, 2026-12-26): green for right and red for wrong everywhere, in every book, never the book's color, which marks hovering and focus. Editing a checked answer puts its verdict away.
+- **A graded answer has its own colors** (2026-12-25; red instead of orange: owner, 2026-12-26): green for right and red for wrong everywhere, in Arena and in every book, never the book's color, which marks hovering and focus. Editing a checked answer puts its verdict away.
 
 - **Links** (owner, 2026-12-25; the shared rules are at the top of `css/styles.css`, and `tools/check-links.cjs` hovers one link of every kind on the main pages). At rest no link is underlined; its color marks it. *On hover and on keyboard focus:*
   - A **text link** underlines, 3px under the text. It needs no rule: every link does it by default, and a button that looks like a link joins the list beside that rule. A link that also holds a number, a count or a note underlines only its name.
@@ -1051,11 +1051,21 @@ Which color a control lights up in depends on where it lives (owner, 2026-11-08 
   - *Color at rest:* **blue** in sentences, for actions and for anything not listed here; the **text color** for names in lists, tables and headings (All cards, topics, contest and problem names); **gray** for small side links (a problem's source, the foot of a problem page's contest box, the links under home's Your library); the **subject's or book's color** for section and chapter titles in a contents list and home's See all, Formulas, Methods and Patterns. Links that are not blue take the color of their place, or blue, on hover.
   - *After a visit* a link keeps its color, never the browser's purple (owner, 2026-11-01).
 
+### Where the textbooks look different
+
+A textbook's pages may differ from the rest of the app where it makes the book look better (owner, 2026-12-26). Every difference is an exception that is marked twice: a line in the list below, and a comment that begins "Textbook exception" beside its rule in the stylesheet. A difference that isn't marked is a mistake: mark it if it is wanted, or else make it follow the shared rule. An exception changes only the look. Contrast, the keyboard focus ring and the green and red of a graded answer stay as they are everywhere.
+
+- **The Check button** has the book's color. Start and Continue on the book's own page keep Learn's green.
+- **An answer box in use** has a border in the book's color, not blue; so has the box for a written proof.
+- **An answer choice** takes the book's color on its border on hover, and its background changes too.
+
+Exceptions that stand with their own subject: the covers' gradients ("The look"), the book's color on chapter titles in a contents list ("Links") and the top bar on a phone ("Phones, wide screens and print").
+
 ### Buttons and controls
 
-- **One style per kind of button** (owner, 2026-12-13): a filled action button is `.hp-btn` (add a class only for its place or its color, as Check in a textbook does for Learn's green), never a copy of its rules; outlined buttons have the 9px corners (`--btn-radius`); every show-more button is `.show-more-btn`; a disabled button fades to `--btn-disabled` with the not-allowed cursor.
+- **One style per kind of button** (owner, 2026-12-13): a filled action button is `.hp-btn` (add a class only for its place or its color, as Check in a textbook does for the book's color), never a copy of its rules; outlined buttons have the 9px corners (`--btn-radius`); every show-more button is `.show-more-btn`; a disabled button fades to `--btn-disabled` with the not-allowed cursor.
 - **Checkboxes, radios and sliders** (owner, 2026-12-14). Checkboxes and radios use `accent-color: var(--btn-hi)` (add-to-list's use the blue accent). A slider draws its own track (`.rand-diff input`, filled by `fillSlider` in `js/practice-page.js`), since the browser's gray one looks olive on the dark theme.
-- **Text fields.** A one-line field uses `--field-radius` and the card background. While it is in use it has a single blue border or its editor's underline, with no second ring (owner, 2026-11-09). The Practice answer box has exactly one 1px blue border, and a touch on the empty space beside the box or its label must not focus it. Search fields follow the same rule (owner, 2026-11-08).
+- **Text fields.** A one-line field uses `--field-radius` and the card background. While it is in use it has a single blue border or its editor's underline, with no second ring (owner, 2026-11-09; a textbook's answer box: "Where the textbooks look different" below). The Practice answer box has exactly one 1px blue border, and a touch on the empty space beside the box or its label must not focus it. Search fields follow the same rule (owner, 2026-11-08).
 - **Small menus** use `--menu-radius`, a 1px border and 6px padding.
 - **The card's add-to-list +** is a square button with a centered SVG. Create in its popup is a soft button (`hp-btn hp-btn-soft`): gray, with blue hover and never a solid blue fill (owner, 2026-11-09).
 - **Hover labels** are written as a `title`, never as `data-tip`, which is for the charts' CSS labels: the app moves the title to `data-hint` and shows it in `.app-tip`. They show only when Settings, Hover captions is On, and it is Off by default (owner, 2026-12-23), so a `title` never holds something a reader needs.
