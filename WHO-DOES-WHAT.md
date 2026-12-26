@@ -25,6 +25,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | A clear edge instead of a fade in the quiz and flashcard popups | 889 | 2026-12-26 |
 | Claude | Vercel publishes only main; Quizzes and Flashcards marked final | CHANGELOG | 2026-12-26 |
 | Claude | The app's name for Google's search results, in place of "Vercel" | CHANGELOG | 2026-12-26 |
 | Claude | The friend's audits, updated again: Arena drafts in two tabs, quizzes on small screens, a list's search | CHANGELOG | 2026-12-26 |
