@@ -142,7 +142,7 @@ All twelve decisions are made. Each now governs the work; AUTHORING-STANDARD.md 
 | D9 | **End-of-book Notes.** Generate useful indexes, glossaries and references for the new books. |
 | D10 | **Think Academy PDFs.** The owner supplies them when needed; never claim to have reviewed what is unavailable; never publish them. All 22 were supplied on 2026-11-27 and are not in the repository. Only their structure guides us, never their text or exercises. (YEAR2-SOURCES.md) |
 | D11 | **Repeated sections.** Keep the IDs; give each section a distinct purpose (synthesis, contrast, independent application); do not repeat definitions and derivations. (CR-7) |
-| D12 | **Branches.** Redesign work stays isolated on `claude/textbook-redesign`; new implementation is not merged without approval. Pull requests are opened for review and not merged. *Replaced 2026-12-22: each agent merges its own pull request (CLAUDE.md, "Standing preferences").* |
+| D12 | **Branches.** Redesign work stays isolated on `claude/textbook-redesign`; new implementation is not merged without approval. Pull requests are opened for review and not merged. *Replaced 2026-12-22: each agent merges its own pull request (CLAUDE.md, "Publish a change").* |
 
 **Status of §2.** All resolved under change control (§4): 2.1 by D1; 2.2 by CR-1; 2.3 by CR-2; 2.4 on `main` (TEXTBOOK-REVISION.md now says 595); 2.5 by CR-3; 2.6 by CR-7; 2.7 by CR-4 (the existence of primitive roots is cited, not proved; the curriculum is not expanded for it); 2.8 by CR-5; 2.9 by CR-8; 2.10 stays a Phase 3 task (recompute the coverage tables); 2.11 by D10; 2.12 by D8 and CR-6. The frozen import in `source/` is untouched.
 
@@ -178,6 +178,8 @@ All twelve decisions are made. Each now governs the work; AUTHORING-STANDARD.md 
 
 - **2026-12-14, CR-13 · Tier I architecture for review.** The [audit](history/TIER-I.md) and [assessment forms](TIER-I-ASSESSMENTS.md) revise the 38 proposed first-volume chapters against the written second volumes. Six end sections were removed or absorbed. The current shelf has 139 chapters and 817 sections, including 207 in Tier I. The original import remains historical. No Tier I chapters or contest placements have been published.
 
+*The owner approved every plan below, CR-11, CR-12 and CR-13 included, on 2026-12-17. "Pending", "proposed" and "for review" in an entry are of its date.*
+
 - **2026-12-14, CR-11 · Geometry III architecture proposed, pending owner review.** The [audit](history/G3-AUDIT.md) found substantial overlap with the approved G2. The first proposal at 003e69b2 kept all ten chapter and 55 section IDs. It moved the first signed area coordinates to G3.2, centered G3.4 on spiral similarity, rebuilt G3.6 around inverse and restricted problems, and made spatial feasibility central in the original G3.9. The original G3.7 kept two linked parts. G3.10 tested new intermediate claims before timing. Each chapter must demonstrate both a mathematical and a strategic advance under §12.1. [Competition checks](history/G3-STRESS-TESTS.md) inform the proposal. G3.1 has targeted refinements in preview. Further drafting awaits review. No changes to G2, the frozen import or the volume counts.
 
 - **CR-11 revised after independent review · pending owner approval.** The [revised sequence and crosswalk](history/G3-ARCHITECTURE.md) supersede the ten-chapter allocation. The affine part stays in G3.7 and complex geometry moves to G3.8. Inversion moves to G3.9, geometric optimization occupies G3.10, spatial reasoning moves to G3.11 and synthesis to G3.12. At bfa23413 the proposal had 12 G3 chapters with 75 sections and 139 chapters with 817 sections across the shelf. Counts describe this revision and can change under review. The [expanded checks](history/G3-STRESS-TESTS.md#testing-the-expanded-plan) do not place problems. Preserve the frozen source, approved G2 and written G3.1. Further drafting awaits review.
@@ -195,3 +197,11 @@ All twelve decisions are made. Each now governs the work; AUTHORING-STANDARD.md 
 - **CR-17 · Final audit of Volume I before it is written (owner's request, 2026-12-22).** [Findings](history/FLOW-REVIEW.md#cr-17--final-audit-of-volume-i-before-it-is-written-2026-12-22). All 38 plans checked against the written second and third volumes; missing facts added inside existing sections. Chapter order, section titles and IDs are unchanged.
 
 - **2026-12-17, final structure review (owner's request).** Every book was checked for citations, "Builds on" order, numbering, chapter sizes, READMEs, the tracker, the index and the Volume III plans against their chapter files ([report](history/FLOW-REVIEW.md#final-structure-review-2026-12-17)). Changes: G3.2.3 cites G2.8.6; the tracker's section counts for A1.3, G1.7, N1.9 and C1.6 now match CR-13. No section ID, count or title changed.
+
+- **2026-12-22, CR-18 · Section order in A1.1.** Arithmetic fluency comes first, as A1.1.1, and the other five sections follow in their old order ([details](history/FLOW-REVIEW.md#cr-18--section-order-in-a11-2026-12-22)).
+
+- **2026-12-23, CR-19 · Flow between the three volumes (owner's request).** Twelve sections name the earlier section they return to, prerequisite lists name sections instead of whole books, and one use of integrals was removed. No section moved ([details](history/FLOW-REVIEW.md#cr-19--flow-between-the-three-volumes-after-all-twelve-books-were-written-2026-12-23)).
+
+- **2026-12-24, CR-20 · What an outside reader recommended (owner's request).** Four new sections, C1.10.5, C2.4.7, N1.7.6 and N3.9.6 (optional), and five topics added inside existing sections; 821 sections ([details](history/FLOW-REVIEW.md#cr-20--what-an-outside-reader-recommended-2026-12-24)).
+
+- **2026-12-26, no change of structure.** The owner decided that a card needs no section of its own, that a section written mostly for one card is optional unless other sections rely on it, and that every section stays as it is (AUTHORING-STANDARD §3).

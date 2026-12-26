@@ -18,7 +18,7 @@ How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand 
 - **The problems** are filed in the topic tree, rated and, except for a few, keyed. Special:Statistics in the app has the current counts.
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
-**Running:** nothing. The technical, learning and cleanup audit of 2026-12-26 is worked through ([PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md)). Its small remaining points are done too (CHANGELOG, first entry of 2026-12-26): practice for the thin sections, a worked example for A2.1.7 and the corrected key of 2018 CMIMC Computer Science #8. The owner decided the choices from the scan of the textbooks on 2026-12-26: every section stays as it is.
+**Running:** nothing. The technical, learning and cleanup audit of 2026-12-26 is worked through ([PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md)). Its small remaining points are done too (pull requests #825 to #831, in CHANGELOG): practice for the thin sections, a worked example for A2.1.7, the corrected key of 2018 CMIMC Computer Science #8, a card for Landau's Theorem, and the full width of search, tag pages and Settings. Then every guide was read against the others and against the app, and corrected (CHANGELOG, "Every guide read in full"). The owner decided the choices from the scan of the textbooks on 2026-12-26: every section stays as it is.
 
 Finished before it, 2026-12-26: the friend's follow-up audit ([AUDITS.md](docs/history/audits/app.md#follow-up-audit-by-the-owners-friend-2026-12-26)), and before it brief solutions with the full treatment for all 232 problems that had neither a solution of ours nor a linked one ([PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md)).
 
@@ -33,14 +33,14 @@ The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior an
 ### Long term, when the owner asks
 
 1. **Brief solutions for the rest of the archive.** AMC 8, AMC 10, AMC 12 and AIME are complete; about 14,300 problems, mostly of the other contests and the AHSME, have an answer key and no brief solution (2026-12-25). Full written solutions are deferred (owner, 2026-10-16).
-2. **The problem diagnostics** (re-solving problems and writing Mark your mistake follow-ups), paused at 840 reviewed problems (PR #515; with those done since for other reasons, the register has 1,057 on 2026-12-26) ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
+2. **The problem diagnostics** (re-solving problems and writing Mark your mistake follow-ups), paused at 840 reviewed problems (PR #515; with those done since for other reasons, the register has 1,062 on 2026-12-26) ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
 3. **More practice in the thin textbook sections** (owner, 2026-12-26). 71 sections of Volumes II and III have only two Practice Problems; none has one. Add a problem only where it teaches or tests something the section's others don't, from the archive first and otherwise our own, at the volume's level and with a full solution (AUTHORING-STANDARD §11).
 
 ### Not wanted (owner)
 
-A proof-writing book (2026-12-24); a study history page and links for sharing lists, since Completed sets, Arena's contest history and a list's Export already do the job (2026-12-25); separate screen reader descriptions for the figures in contest statements (2026-12-25); proof-based contests, rankings and accounts; a chapter on limits, continuity and convergence (planned as A2.22; 2026-12-25; what else the books leave out is in [curriculum/WRITE-LATER.md](curriculum/history/WRITE-LATER.md)).
+A proof-writing book (2026-12-24); a study history page and links for sharing lists, since Completed sets, Arena's contest history and a list's Export already do the job (2026-12-25); separate screen reader descriptions for the figures in contest statements (2026-12-25); proof-based contests, rankings and accounts; a chapter on limits, continuity and convergence (planned as A2.22; 2026-12-25; what else the books leave out is in [WRITE-LATER.md](curriculum/history/WRITE-LATER.md)).
 
-**On hold indefinitely:** Flashcards, Quiz and Formula Web stay in Settings → Experimental and are not developed further, since the app is not about memorizing formulas (owner, 2026-12-25; `QUESTIONS.md`, LQ9).
+**On hold indefinitely:** Flashcards, Quiz and Formula Web stay in Settings → Experimental and are not developed further, since the app is not about memorizing formulas (owner, 2026-12-25; [LQ9](docs/history/QUESTIONS-SETTLED.md)).
 
 ## The model
 

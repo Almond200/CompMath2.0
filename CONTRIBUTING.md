@@ -22,7 +22,7 @@ Do not include another task's staged changes accidentally. Deployment depends on
 
 ## Shared files and merges
 
-Claude and Codex both work on the repository. Who is doing what is recorded only in [WHO-DOES-WHAT.md](WHO-DOES-WHAT.md); each agent adds its row there when it starts a piece of work and updates it when it finishes or stops. Before pushing, fetch `main` and check for the other agent's newest changes. When a branch is brought up to date with `main`:
+Claude and Codex both work on the repository. Who is doing what is recorded only in [WHO-DOES-WHAT.md](WHO-DOES-WHAT.md) (CLAUDE.md, rule 5). Before pushing, fetch `main` and check for the other agent's newest changes. When a branch is brought up to date with `main`:
 
 - **Keep both sides' source changes.** Never resolve a conflict by taking one side of a whole file.
 - **`index.html` asset versions:** keep both sides' bumps, then run `python3 tools/bump-versions.py --changed` on the result and `python3 tools/sync-lab-versions.py`, so every changed asset has a new `?v=` and the lab pages agree.
@@ -61,13 +61,23 @@ Use `cards` for the substantive tools in the primary solution and `mainCards` fo
 
 After solving, identify a decision where a student's account changes the next learning activity. Author the optional question and concrete exercises in `js/data/problems/review-guidance.js`. For example, recognizing when to draw a right triangle calls for a different exercise from solving the quadratic after the diagram is complete. Provide a way to report a different route and a way to decline the suggested explanations. An unselected answer supplies no evidence of mastery. Feedback informs study recommendations independently of Elo. Practice contributes to Arena according to the student's settings.
 
-Check the answer, tags and guidance for duplicate appearances. Record the derivation and each completed review in `tools/data/diagnostic-reviews.json`. Rebuild with `node tools/build-problem-catalog.cjs` after changing problem data, then run `node tests/problem-catalog.cjs` and the other checks that apply to the change (CLAUDE.md, "Publish a change").
+Check the answer, tags and guidance for duplicate appearances. Record the derivation and each completed review in `tools/data/diagnostic-reviews.json`. Rebuild with `node tools/build-problem-catalog.cjs` after changing problem data. The tests run on GitHub (CLAUDE.md, "Publish a change").
 
 ### Adding a contest, or a follow-up for an edited problem
 
-- **A new contest round** goes in with `tools/add-problems.py` (its opening comment has the format): one block per problem with its cards, topic, rating, answer, brief solution and follow-up. It checks the blocks and writes the database, ratings, keys, paper links, twins, follow-ups and the review register. Then rebuild the catalog and bump the versions. `--followups-only` adds follow-ups to problems already in the archive. `--finish` completes problems in the archive that have no solution: the brief solution, corrected tags and rating where needed, the follow-up and the register.
-- **Statements** come from `tools/statements/` (`build.py` for most contests; `cemc-import.py` for a year of the Pascal, Cayley and Fermat). Open a few of the new problems in Practice afterwards: a contest or year the app does not know shows only a link to its paper.
-- **An edited problem gets a follow-up by default (owner, 2026-12-24).** Whoever corrects or changes a problem's key, statement, solution or tags also re-solves it, checks its tags, rating and solution, writes its Mark your mistake follow-up if it has none (or updates it), and records it in the review register. A bulk change, such as moving or renaming many problems, topics or cards at once, does not call for one on each problem: check that the move is right, and write follow-ups only where an answer, statement or solution really changed. Voided problems and spelling fixes need none either (owner, 2026-12-25).
+Whether a contest is added is the owner's decision. Only individual rounds with short answers or choices are taken: no team, guts or proof rounds, and no calculus tests. A calculus question inside a mixed round stays, outside the tree (CONVENTIONS §15). A new contest or a new year comes in with everything that goes with it (owner, 2026-12-24):
+
+1. **Read the official paper and its solutions,** from the organizer's own archive. Where a PDF's text comes out garbled, read the page images.
+2. **A contest that the app doesn't know** gets its row in `js/contest-facts.js` (the opening comment lists the fields), a color for each theme in `css/styles.css`, its credits paragraph in `js/settings-page.js`, and the addresses of its papers in `js/contest-sources.js`.
+3. **Write one block per problem** for `tools/add-problems.py` (its opening comment has the format): topic, cards, rating, answer, brief solution and follow-up. Solve each problem yourself and check every number by computation. The script checks the blocks and writes the database, ratings, keys, paper links, twins, follow-ups and the review register.
+4. **Ratings** are on the AMC scale, each with a one-line reason (DIFFICULTY-RATINGS.md). An HMMT round from 2010 on is rated from the official results instead: `python3 tools/hmmt-results.py`, then `python3 tools/import-live-ratings.py`.
+5. **Copies:** `node tools/check-twins.cjs` lists the questions that the same organizer has used in another paper (CONVENTIONS §11).
+6. **Statements,** where the contest has given permission, come from `tools/statements/` ([its page](tools/statements/README.md) has the steps; `cemc-import.py` is for a year of the Pascal, Cayley and Fermat).
+7. **Rebuild the catalog, bump the versions,** and open a few of the new problems in Practice: a contest or year the app does not know shows only a link to its paper.
+
+`--followups-only` adds follow-ups to problems already in the archive. `--finish` completes problems in the archive that have no solution: the brief solution, corrected tags and rating where needed, the follow-up and the register.
+
+**An edited problem** gets a follow-up too, and which edits don't call for one is in CLAUDE.md, "Problems and answers". While you are there, solve the problem again and check its tags, rating and solution, and record the review in the register.
 
 ### The rule, in order
 
@@ -111,7 +121,7 @@ new cards and registers them (CONVENTIONS, "New cards are registered").
 
 ### Recording missing coverage
 
-A missing formula, method or pattern found while tagging goes in `QUESTIONS.md`, "Open questions", as the next P-row, with every problem that needs it, so the owner can judge it; a missing kind of problem goes there as a topic-tree candidate (the next TQ-row). How a problem is filed is in `docs/history/PLAN-HISTORY.md`, "The tagging pass (T3)". The first bar below still applies: a candidate must be statable without the problem that produced it.
+A missing formula, method or pattern found while tagging goes in `QUESTIONS.md`, "Open questions", as the next P-row, with every problem that needs it, so the owner can judge it; a missing kind of problem goes there as a topic-tree candidate (the next TQ-row). How a problem is filed is in TOPIC-TREE.md, "How problems get their nodes".
 
 When a problem's best solution uses something the library has no card for, **record it there**
 before moving on, with the sighting that produced it. Two bars it has to clear first.
@@ -199,8 +209,8 @@ load and the derived thing is then empty.
   and returns intact when the data does. Displayed counts now use `liveCount()`, which filters for
   display only and leaves storage alone.
 - **`saveSettings()` rebuilt `out.sections` from `SECTION_IDS`.** Same derivation, same failure:
-  on a page where the data did not load it wrote `sections: {}` and erased all six per-section
-  filters, on the reader's first click. It now reads the stored object and merges into it, so keys
+  on a page where the data did not load it wrote `sections: {}` and erased the filters that each section
+  had then (there is one global filter now), on the reader's first click. It now reads the stored object and merges into it, so keys
   the current page cannot see survive.
 
 Two smaller failure paths were closed at the same time, both of which failed **silently**, which is
@@ -340,7 +350,7 @@ Two related findings from the same audit:
 ## Auto-sectioning a saved list: what the scoring has to defend against
 
 A saved list is a flat array, so `autoSections()` in `js/list-editor.js` matches it against headings already
-written by hand — the built-in lists' 228 sections, the 25 `TAG_GROUPS` families, then the library's
+written by hand — the built-in lists' sections (247 on 2026-12-26), the `TAG_GROUPS` families, then the library's
 own subsections. Two things about it were learned the hard way and should not be undone:
 
 - **Do not merge same-titled sections across tiers.** The first version did, to improve coverage.
@@ -386,7 +396,7 @@ Three rules from the search work of September 2026 still hold:
 
 Cards in `patterns.js` carry `type` and `subject`; cards in the four subject files carry neither. So moving a card between subsections of one file is cheap, while moving it to another file changes its kind and needs a rebuild of the search index. `tools/check-topics.py` fails if a subsection's title gives a card a topic chip it does not deserve (CONVENTIONS §8), and `tools/check-lists.py` if a card appears twice in one list. The reorganization of September 2026, with what breaks when a subsection is renamed, is in [CONTRIBUTING-HISTORY.md](docs/history/CONTRIBUTING-HISTORY.md).
 
-## Learning features, and why Connected formulas looks like Related
+## Learning features, and why Connected formulas is a plain row of links
 
 The reference began as a lookup: find the formula, read it, leave. From 2026-09-25 it is also
 meant to teach, and that changed what gets built. The card rewrite (finished 2026-10-25; CONVENTIONS §1 and §2) was the
@@ -399,17 +409,16 @@ text wherever a picture explains, and an example that uses the card's own method
   formula web, so an experiment cannot break the app.
 - **Special pages** give Wikipedia-style ways to wander: a random card or problem, what links to
   a card, every card from A to Z, the cards nothing links to.
-- **Connected formulas** make the structure of a topic visible on its broadest card. Related
-  answers "what else is near this"; Connected answers "what is this made of". The first version
-  put a line of explanation under each name. It was replaced within the day by Related's chips,
-  because two stacked sections in two visual styles read as two different kinds of thing and the
-  notes repeated what the cards themselves say one click away. The notes stayed in the data as
-  the editor's justification for each link.
+- **Connected formulas** (`connected.js`, headed Related formulas, methods or patterns on the page)
+  show what a broad card is made of. The first version put a line of explanation under each name.
+  It was replaced within the day, because the notes repeated what the cards themselves say one
+  click away. The notes stayed in the data as the editor's justification for each link. A computed
+  row of nearby cards, once beside it, was removed.
 
 
 ## The interface, and what the redesign taught (2026-10-02)
 
-README, "Four main areas", describes the pages and addresses; CONVENTIONS §16 holds the current rules for the interface and §14 those for the textbooks. The reasons behind some of the behavior, worth knowing before changing it:
+README, "The parts of the app", describes the pages and addresses; CONVENTIONS §16 holds the current rules for the interface and §14 those for the textbooks. The reasons behind some of the behavior, worth knowing before changing it:
 
 - **No link lands partway down a page without context.** A group link opens the subject's single
   scrolling page with that group's heading placed just under the top bar (`scrollForRoute`), and
@@ -497,22 +506,19 @@ README, "Four main areas", describes the pages and addresses; CONVENTIONS §16 h
   top bar is opaque rather than a translucent blur; together they cut Geometry's scrolling cost
   by about nine times. A card's contents are clipped to its box (paint containment), so menus
   and previews attach to the page body.
-- **A card page is one article, not tabs.** Sections run in reading order: summary, figures,
-  Key forms, the write-up, the formulas a method uses ("Formulas it uses" lists each card in
-  `uses` with the authored line saying how it enters), Common traps, the widget, Contest profile,
-  Examples, and Practice Problems, then the links outward (Used by methods / Suggested by
-  patterns, Related formulas from `connected.js`, Tags; the computed Related row was removed). Every section heading carries a one-line note (`SECTION_NOTES` in
-  `js/app.js`), and the sidebar lists the sections under "On this page" (`buildPageToc`). The
-  co-occurrence statistic in Contest profile is called "Often used with", so it is not mistaken
-  for the formulas a method depends on. Every paragraph and list item on card and problem pages
-  shares one size and colour (the summary's), lists are plain bullets, and the name, kind, level
-  range and importance sit on one line.
-- **Contest profile is labelled rows:** Problems, Difficulty (the median, middle half and range of its
-  problems' ratings), Contests (each contest's count, share and typical question number), how its share changed over time, Role (the authored sentence plus how often the card is the recorded main idea), and the common
-  partners: a formula lists Common methods; a method lists Common patterns and "Often used with"
-  (formulas that appear beside it in problems, kept distinct from "Formulas it uses"); a pattern
-  lists "Often used with" formulas only, since its methods are already in "Methods and Formulas
-  to Try". Converted methods, like patterns, show a formula on the browsing card as a thumbnail;
-  a method's own page leaves it out.
-  Pattern cards show their formula on the browsing card for the gist; the
-  Look for / Try box leads their own page.
+- **A card page is one article, not tabs.** Sections run in reading order: the formula box, the
+  Overview box of a method or pattern, the summary, figures, the write-up with the headings of its
+  kind (CONVENTIONS §0), the interactive figure, Contest profile, Examples and Practice problems,
+  then the links outward: Used by methods (a formula), Related formulas, methods or patterns
+  (`connected.js`), the textbook sections and Tags. A section heading may carry a one-line note
+  (`SECTION_NOTES` in `js/app.js`), and the sidebar lists the sections under "On this page"
+  (`buildPageToc`). Every paragraph and list item on card and problem pages shares one size and
+  color (the summary's), lists are plain bullets, and the name, kind, level range and importance
+  sit on one line.
+- **Contest profile** is a strip of headline figures, then labelled rows: Contests, Difficulty,
+  Topics, Over time and Role (an authored sentence), then the cards that appear beside this one in
+  problems: Common methods on a formula, Common patterns and Related Methods on a method, Related
+  Patterns on a pattern. Those are counted, not chosen, so they are kept apart from "Formulas it
+  uses" and from the hand-made Related row.
+- **A method's or pattern's formula** shows on its browsing card and at the top of its own page, above
+  the Overview box (CONVENTIONS §0).

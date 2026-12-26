@@ -1623,7 +1623,7 @@
     if (m) return problemsReady && m[1] && !FAM_BY_SLUG[m[1]] && m[1] !== "chmmc" ? { type: "missing" }
       : { type: "problems", fam: m[1] || null, year: m[2] ? +m[2] : null, paper: m[3] || null };
     m = location.hash.match(/^#\/browse\/(topics|difficulty)(?:\/([\w.-]+)(?:\/(\d+))?)?$/);
-    if (m && m[1] === "topics" && m[2] && !TOPIC_NODES.has(m[2])) return { type: "missing" };
+    if (m && m[2] && (m[1] === "topics" ? !TOPIC_NODES.has(m[2]) : !m[3] && !/^\d+$/.test(m[2]))) return { type: "missing" };
     if (m) return m[1] === "topics" ? { type: "browse", kind: "topics", node: m[2] || null } : { type: "browse", kind: "difficulty", bin: m[3] ? +m[3] : /^\d+$/.test(m[2] || "") ? +m[2] : null };
     m = location.hash.match(/^#\/problem\/([\w-]+)$/);
     if (m && (!problemsReady || PROBLEM_BY_SLUG[m[1]])) return { type: "problem", slug: m[1] };

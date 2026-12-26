@@ -4,7 +4,7 @@ This is the one place that records which agent is doing which work (owner, 2026-
 
 ## The rule for every agent
 
-Every agent, Claude or Codex, keeps this file current:
+Every agent, Claude or Codex, keeps this file current (CLAUDE.md, rule 5):
 
 1. **Before you start** a piece of work, read this file. Don't take work that another agent has In progress unless the owner hands it to you. Then add a row under "Current work" with the agent, the work, the branch, the start date and the status In progress.
 2. **While you work**, change the row when the status changes: a pull request opened, waiting on the owner, or stopped.
@@ -25,25 +25,26 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
-| Claude | A card for Landau's Theorem; the owner's decisions on the scan recorded; the full width of search, tag pages and Settings restored; the search box keeps your place; a device check | [#828](https://github.com/Almond200/CompMath2.0/pull/828) to [#829](https://github.com/Almond200/CompMath2.0/pull/829), and the one after [#830](https://github.com/Almond200/CompMath2.0/pull/830) | 2026-12-26 |
-| Claude | The last small points of the audit: practice for thin textbook sections, proof problems, one corrected key; and a read-only scan for sections that only house a card | [#825](https://github.com/Almond200/CompMath2.0/pull/825) and the one after it | 2026-12-26 |
-| Claude | The technical, learning and cleanup audit, and its fixes | [#810](https://github.com/Almond200/CompMath2.0/pull/810) to [#823](https://github.com/Almond200/CompMath2.0/pull/823) and the one after it | 2026-12-26 |
-| Claude | The follow-up audit by the owner's friend: each finding checked, and what holds fixed | [#807](https://github.com/Almond200/CompMath2.0/pull/807) and the one after it | 2026-12-26 |
-| Claude | Brief solutions, with the full treatment, for the 232 problems that had none anywhere | [#803](https://github.com/Almond200/CompMath2.0/pull/803), [#804](https://github.com/Almond200/CompMath2.0/pull/804), [#805](https://github.com/Almond200/CompMath2.0/pull/805) and the one after it | 2026-12-26 |
-| Claude | The audit by the owner's friend: each finding checked, and what holds fixed | [#798](https://github.com/Almond200/CompMath2.0/pull/798) and the one after it | 2026-12-26 |
-| Claude | Duke Math Meet 2023 to 2025 added; AMC and AIME problems link to the AoPS solutions | the one after [#796](https://github.com/Almond200/CompMath2.0/pull/796) | 2026-12-25 |
-| Claude | The 2026 papers: Duke Math Meet added, Math Prize for Girls checked against its official solutions, HMMT November rated from its results | the one after [#793](https://github.com/Almond200/CompMath2.0/pull/793) | 2026-12-25 |
-| Claude | A walk through the app as a student, mending what got in the way | [#792](https://github.com/Almond200/CompMath2.0/pull/792) and the one after | 2026-12-25 |
-| Claude | The figure pass, second round: Geometry I to III, and the visual problems of algebra, combinatorics and number theory | [#789](https://github.com/Almond200/CompMath2.0/pull/789), [#790](https://github.com/Almond200/CompMath2.0/pull/790) and the one after | 2026-12-25 |
+| Claude | Every guide read in full: contradictions, repeats and outdated statements corrected; what was left of the audit checked against the app | [#832](https://github.com/Almond200/CompMath2.0/pull/832) | 2026-12-26 |
+| Claude | A card for Landau's Theorem; the owner's decisions on the scan recorded; the full width of search, tag pages and Settings restored; the search box keeps your place; a device check | [#828](https://github.com/Almond200/CompMath2.0/pull/828) to [#831](https://github.com/Almond200/CompMath2.0/pull/831) | 2026-12-26 |
+| Claude | The last small points of the audit: practice for thin textbook sections, proof problems, one corrected key; and a read-only scan for sections that only house a card | [#825](https://github.com/Almond200/CompMath2.0/pull/825) to [#827](https://github.com/Almond200/CompMath2.0/pull/827) | 2026-12-26 |
+| Claude | The technical, learning and cleanup audit, and its fixes | [#810](https://github.com/Almond200/CompMath2.0/pull/810) to [#824](https://github.com/Almond200/CompMath2.0/pull/824) | 2026-12-26 |
+| Claude | The follow-up audit by the owner's friend: each finding checked, and what holds fixed | [#807](https://github.com/Almond200/CompMath2.0/pull/807) and [#808](https://github.com/Almond200/CompMath2.0/pull/808) | 2026-12-26 |
+| Claude | Brief solutions, with the full treatment, for the 232 problems that had none anywhere | [#803](https://github.com/Almond200/CompMath2.0/pull/803), [#804](https://github.com/Almond200/CompMath2.0/pull/804), [#805](https://github.com/Almond200/CompMath2.0/pull/805) and [#806](https://github.com/Almond200/CompMath2.0/pull/806) | 2026-12-26 |
+| Claude | The audit by the owner's friend: each finding checked, and what holds fixed | [#798](https://github.com/Almond200/CompMath2.0/pull/798) and [#799](https://github.com/Almond200/CompMath2.0/pull/799) | 2026-12-26 |
+| Claude | Duke Math Meet 2023 to 2025 added; AMC and AIME problems link to the AoPS solutions | [#797](https://github.com/Almond200/CompMath2.0/pull/797) | 2026-12-25 |
+| Claude | The 2026 papers: Duke Math Meet added, Math Prize for Girls checked against its official solutions, HMMT November rated from its results | [#794](https://github.com/Almond200/CompMath2.0/pull/794) | 2026-12-25 |
+| Claude | A walk through the app as a student, mending what got in the way | [#792](https://github.com/Almond200/CompMath2.0/pull/792) and [#793](https://github.com/Almond200/CompMath2.0/pull/793) | 2026-12-25 |
+| Claude | The figure pass, second round: Geometry I to III, and the visual problems of algebra, combinatorics and number theory | [#789](https://github.com/Almond200/CompMath2.0/pull/789), [#790](https://github.com/Almond200/CompMath2.0/pull/790) and [#791](https://github.com/Almond200/CompMath2.0/pull/791) | 2026-12-25 |
 | Claude | The documentation brought up to date: the Markdown files checked against the app, and the false "216 of 793 cards" removed at its source | [#787](https://github.com/Almond200/CompMath2.0/pull/787) and [#788](https://github.com/Almond200/CompMath2.0/pull/788) | 2026-12-25 |
 | Claude | The contest finder reads a year that is still being typed | [#786](https://github.com/Almond200/CompMath2.0/pull/786) | 2026-12-25 |
-| Claude | The card search index rebuilt, 60 new benchmark searches, and GitHub's checks on `main` | [#780](https://github.com/Almond200/CompMath2.0/pull/780), [#781](https://github.com/Almond200/CompMath2.0/pull/781) and the one after | 2026-12-25 |
-| Claude | The interface audit's remaining fixes, then browser checks for Flashcards, Quiz, the math tools, printing and Firefox | [#765](https://github.com/Almond200/CompMath2.0/pull/765) and the one after | 2026-12-25 |
+| Claude | The card search index rebuilt, 60 new benchmark searches, and GitHub's checks on `main` | [#780](https://github.com/Almond200/CompMath2.0/pull/780), [#781](https://github.com/Almond200/CompMath2.0/pull/781) and [#783](https://github.com/Almond200/CompMath2.0/pull/783) | 2026-12-25 |
+| Claude | The interface audit's remaining fixes, then browser checks for Flashcards, Quiz, the math tools, printing and Firefox | [#765](https://github.com/Almond200/CompMath2.0/pull/765) and [#766](https://github.com/Almond200/CompMath2.0/pull/766) | 2026-12-25 |
 | Claude | Code clean-up: styles set twice, styles and code nothing uses, notes that point to the wrong place; one list of contest facts; one suggestion list for the search boxes | [#760](https://github.com/Almond200/CompMath2.0/pull/760), [#762](https://github.com/Almond200/CompMath2.0/pull/762), [#763](https://github.com/Almond200/CompMath2.0/pull/763), [#764](https://github.com/Almond200/CompMath2.0/pull/764), [#772](https://github.com/Almond200/CompMath2.0/pull/772) | 2026-12-25 |
 | Claude | The 22 contest typos, checked against the official papers: 20 are the contests' own, 2 fixed | [#758](https://github.com/Almond200/CompMath2.0/pull/758) | 2026-12-25 |
 | Claude | One style for the choice buttons in Practice and Arena; the new rule on checks | CHANGELOG | 2026-12-25 |
 | Claude | A preview for every setting that can show one | CHANGELOG | 2026-12-25 |
-| Claude | Quick content fixes: wrong lines, wording, study lists, card openings, Ceva outside the triangle | [#755](https://github.com/Almond200/CompMath2.0/pull/755), [#756](https://github.com/Almond200/CompMath2.0/pull/756) and the one after | 2026-12-25 |
+| Claude | Quick content fixes: wrong lines, wording, study lists, card openings, Ceva outside the triangle | [#755](https://github.com/Almond200/CompMath2.0/pull/755), [#756](https://github.com/Almond200/CompMath2.0/pull/756) and [#757](https://github.com/Almond200/CompMath2.0/pull/757) | 2026-12-25 |
 | Claude | Style pass: titles, dashes, contractions, American spelling, AM–GM, commas in large numbers | CHANGELOG | 2026-12-25 |
 | Claude | Four fixes from the interface and storage audit: keeping saved progress, backups without Arena's storage, dropped connections, popups on Back | CHANGELOG | 2026-12-25 |
 | Claude | The content review's fixes: ratings of ten contests, Volume I practice order, a way in for beginners, study lists, a marked first pass | CHANGELOG | 2026-12-24 |

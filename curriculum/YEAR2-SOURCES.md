@@ -2,7 +2,7 @@
 
 # Think Academy Year 2 materials: what was received and how they are used
 
-**Status (2026-11-27; table updated 2026-12-12).** The owner supplied all 22 lessons of Think Olympiad Year 2, Term A, as PDFs in this session: Lessons 1 and 2 as workbooks, Lessons 3 to 22 as annotated class slides. They are copyrighted. They are **not** in the repository and must never be committed, quoted, paraphrased or adapted. Their text, exercises, examples and figures are not reproduced anywhere in this curriculum (owner, 2026-11-27).
+**Status (2026-11-27; table updated 2026-12-12).** The owner supplied all 22 lessons of Think Olympiad Year 2, Term A, as PDFs in the session of that day: Lessons 1 and 2 as workbooks, Lessons 3 to 22 as annotated class slides. They are copyrighted. They are **not** in the repository and must never be committed, quoted, paraphrased or adapted. Their text, exercises, examples and figures are not reproduced anywhere in this curriculum (owner, 2026-11-27).
 
 **How they are used.** Only as a general guide to the sequence of topics and the shape of a lesson, which the specification already summarises for the 22 anchor chapters. Every explanation, example and exercise in the new books is our own or comes from the contest archive.
 
@@ -24,8 +24,8 @@
 | 13–14 Cyclic Quadrilaterals I–II | G2.3–G2.4 | Slides | Lesson 14 yes (G2.4 packet); Lesson 13 no (G2.3 packet) |
 | 15 Ptolemy and Stewart | G2.5 | Slides | Yes (G2.5 packet) |
 | 16 Lines and Circles | G2.6 | Slides | Yes (G2.6 packet) |
-| 17 Enumeration Basics | C2.1 | Slides | No (C2.1 not written) |
-| 18 Inclusion–Exclusion | C2.2 | Slides | No (C2.2 not written) |
+| 17 Enumeration Basics | C2.1 | Slides | No (C2.1 packet: written 2026-12-12 without the lesson) |
+| 18 Inclusion–Exclusion | C2.2 | Slides | No (C2.2 packet: written 2026-12-12 without the lesson) |
 | 19 Counting with Recurrences | C2.5 | Slides | Yes (C2.5 packet) |
 | 20 Introduction to Trigonometry | A2.15 | Slides | Not recorded (A2.15 packet names the lesson only) |
 | 21–22 Trigonometric Identities I–II | A2.16–A2.17 | Slides | Not recorded (A2.16, A2.17 packets name the lessons only) |

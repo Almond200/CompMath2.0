@@ -2,6 +2,20 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Every guide read in full, and compared with the others and the app (Claude, 2026-12-26; owner's request).** All the Markdown files that hold rules or say how things stand were read from beginning to end. A sentence that no longer matched the app was corrected from the app, not from memory.
+- *Two files said different things.* These now agree:
+  - A problem that waits for a new card cites only the cards its solution really uses. CLAUDE.md had said "the nearest card", CONVENTIONS §11 "never a card the problem does not use".
+  - All practice of a textbook section stands under its one Practice heading. AUTHORING-STANDARD §11 still allowed it beside an Example.
+  - Each finished chapter has its own pull request, merged at once. AUTHORING-STANDARD §15.2 still sent it to one open pull request for the volume.
+  - Most textbook problems have no hint; §15.3 read as if nearly every Challenge Problem needs one.
+  - Two papers' copies of a problem are linked only within one organizer, in README too.
+  - The tests are not run after changing problem data; CONTRIBUTING still said to.
+  - Figures on cards are not only for geometry, and a paragraph aims for 450 characters with 500 as the limit; both stood in two versions.
+  - CLAUDE.md's list of what never to add names proof-based competitions, as CONVENTIONS §16 did.
+- *Procedures that lay in the history* are in the guides: how a contest is added (CONTRIBUTING), and what to do when no topic fits a problem (TOPIC-TREE). The finished part of TOPIC-TREE.md moved to `docs/history/audits/topic-tree-building.md`, which halves the file.
+- *Out of date, corrected:* README's front page and problem page, the parts of a card page and of its Contest profile, the counts of formulas, problems, statements and sections, the books' approval in the tracker, three missing entries in the curriculum's change log, and links that led to a list instead of to the record itself.
+- *The audit, checked again:* one small point was still open. A wrong address under Problems by difficulty opens "We couldn't find that page", like every other wrong address.
+
 **Escape in the search box keeps your place, and four solutions name their letter (Claude, 2026-12-26; owner's request).**
 - *Search:* pressing Escape about a seventh of a second after the results appeared could open the page behind at its top. The app saves the scroll place a moment after each scroll, and a save still waiting wrote the place of the results into the page gone back to. Going back now cancels it. The fault is older than the audit.
 - *Back:* a page opened within a second and a half of Back, without a click or a key (a second Back, a screen reader), took over the scroll place of the page before. It opens at its own place now.
