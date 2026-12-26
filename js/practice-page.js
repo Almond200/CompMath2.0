@@ -42,7 +42,8 @@ window.AppPracticePage = function (app) {
     .map(app.statementFile))].map(app.loadStatements));
   const hasPracticePrompt = p => isVoidedProblem(p) || paperProblem(p) || externalPracticePrompt(p) ||
     !!(window.MATH_STATEMENTS?.[p.slug] || window.MATH_MOCK_EXTRAS?.[p.slug]);
-  // "Only questions in this format" for a generated mock (owner, 2026-11-15): multiple choice for
+  const SELF_CHECK_NOTE = "The app can’t grade a few of them: after you finish, you compare your answer with the solution and mark it right or wrong.";
+  // "Only problems in this format" for a generated mock (owner, 2026-11-15): multiple choice for
   // the AMC formats, short answer for the AIME.
   const sameAnswerFormat = (p, family) => multipleChoice(p) === (family !== "AIME");
   // The contests a topic or card set may draw from, kept between visits.
@@ -53,7 +54,7 @@ window.AppPracticePage = function (app) {
     const on = fams.filter(f => !practiceOff.has(f)).length;
     const sum = on === fams.length ? "All contests" : on ? `${on} of ${fams.length} contests` : "No contest";
     return `<details class="pr-fams"><summary><span class="pr-fams-label">Contests</span><span class="pr-fams-sum">${sum}</span></summary>
-      <p class="pr-fams-note">Choose the contests to draw from. Some questions open in their source paper or on AoPS. You can mark self-check questions during review.</p>
+      <p class="pr-fams-note">Choose the contests to draw from. Some problems open in the original paper on another site. ${SELF_CHECK_NOTE}</p>
       <div class="fam-bulk"><button type="button" class="fam-bulk-btn" data-pr-all="on"${on === fams.length ? " disabled" : ""}>Select all</button><button type="button" class="fam-bulk-btn" data-pr-all="off"${on ? "" : " disabled"}>Deselect all</button></div>
       <div class="fam-chips" role="group" aria-label="Contests to draw from">${fams.map(f => `<button type="button" class="fam-chip" data-pr-fam="${escapeAttr(f)}" aria-pressed="${!practiceOff.has(f)}">${app.famDot(f)}${f}</button>`).join("")}</div></details>`;
   }
@@ -255,30 +256,30 @@ window.AppPracticePage = function (app) {
   function mockPracticePanelHtml() {
     return `<section class="sh-section" id="pr-mock">
       <h3>Mock a contest</h3>
-      <p class="practice-panel-intro">Search for a past paper, or generate a mock modeled on recent papers.</p>
+      <p class="practice-panel-intro">Take a past paper, or generate a new mock like the recent papers.</p>
       <form id="mock-contest-form"><fieldset aria-label="Mock contest options">
         <div class="rand-btns mock-modes" role="radiogroup" aria-label="Mock type">
-          <button type="button" role="radio" aria-checked="true" data-mock-mode="paper">Past contest</button>
+          <button type="button" role="radio" aria-checked="true" data-mock-mode="paper">Past paper</button>
           <button type="button" role="radio" aria-checked="false" data-mock-mode="generated">Generate a mock</button>
         </div>
         <div class="mock-format-field" hidden>
           <span class="mock-field-label">Contest format</span>
           <div class="rand-btns" role="radiogroup" aria-label="Mock contest">${Object.keys(window.MockContests.formats).map((f,i)=>`<button type="button" role="radio" aria-checked="${i===0}" data-mock-family="${f}">${f}</button>`).join('')}</div>
         </div>
-        <label class="mock-same-format" hidden><input type="checkbox" id="mock-same-format"> <span id="mock-same-format-text">Only multiple-choice questions, like the AMC</span></label>
+        <div class="mock-source-field" hidden></div>
+        <label class="mock-same-format" hidden><input type="checkbox" id="mock-same-format"> <span id="mock-same-format-text">Only multiple-choice problems, like the AMC</span></label>
         <div class="mock-paper-field">
           <label for="mock-paper-name">Past paper</label>
           <div class="mock-paper-search"><input id="mock-paper-name" class="set-find-input" type="search" placeholder="Find a contest, year or round" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mock-paper-options">
-          <div id="mock-paper-options" class="set-find-list" role="listbox" aria-label="Past contests" hidden></div></div>
+          <div id="mock-paper-options" class="set-find-list" role="listbox" aria-label="Past papers" hidden></div></div>
         </div>
         <label class="mock-check" data-mock-check="trig" hidden><input type="checkbox" id="mock-no-trig"> <span>No trigonometry</span></label>
         <label class="mock-check" data-mock-check="calc" hidden><input type="checkbox" id="mock-no-calc"> <span>No calculus</span></label>
-        <label class="mock-check" data-mock-check="statements" hidden><input type="checkbox" id="mock-statements"> <span>Only problems whose statement is shown in the app</span></label>
-        <div class="mock-source-field" hidden></div>
+        <label class="mock-check" data-mock-check="statements" hidden><input type="checkbox" id="mock-statements"> <span>Only problems shown in the app</span></label>
         <div class="mock-advanced-field" hidden></div>
-        <p class="mock-generation-info" hidden>Questions come from your selected contests and keep their original answer formats. You can mark self-check questions during review.</p>
+        <p class="mock-generation-info" hidden></p>
         <p id="mock-contest-info" class="prob-note"></p><p id="mock-contest-status" role="status"></p>
-        <button type="submit" class="hp-btn">Start paper</button>
+        <button type="submit" class="hp-btn">Start mock</button>
       </fieldset></form>
     </section>`;
   }
@@ -295,24 +296,34 @@ window.AppPracticePage = function (app) {
     const trigBox=form.querySelector('#mock-no-trig'), calcBox=form.querySelector('#mock-no-calc'), stmtBox=form.querySelector('#mock-statements');
     try{sameBox.checked=localStorage.getItem('mq-mock-same-format')==='1';}catch(e){}
     // Settings under the format buttons (owner, 2026-11-21): no trigonometry (AMC 8 and 10), no calculus, and a closed
-    // "More settings" panel: contest and subject variety, and difficulty. "Only problems whose statement is shown in the app"
+    // "More settings" panel: contest and subject variety, and difficulty. "Only problems shown in the app"
     // sits with the other checkboxes (owner, 2026-11-22); it is still saved as adv.statementsOnly.
     const ADV_DEFAULT={contestVariety:'any',subjectVariety:'any',statementsOnly:false,difficulty:0};
     let adv={...ADV_DEFAULT};
-    try{const saved=JSON.parse(localStorage.getItem('mq-mock-options')||'{}');adv={...ADV_DEFAULT,...saved.adv};trigBox.checked=!!saved.noTrig;calcBox.checked=!!saved.noCalc;}catch(e){}
+    // Where a generated mock's problems come from: the contest's own papers ('own', the default since 2026-12-26) or the
+    // contests the student chose ('chosen'). A choice of contests saved before that date stands.
+    let sourceMode=sourceOff.size?'chosen':'own',openSources=false;
+    try{const saved=JSON.parse(localStorage.getItem('mq-mock-options')||'{}');adv={...ADV_DEFAULT,...saved.adv};trigBox.checked=!!saved.noTrig;calcBox.checked=!!saved.noCalc;if(saved.sources==='own'||saved.sources==='chosen')sourceMode=saved.sources;}catch(e){}
     stmtBox.checked=!!adv.statementsOnly;
-    const saveOptions=()=>{try{localStorage.setItem('mq-mock-options',JSON.stringify({adv,noTrig:trigBox.checked,noCalc:calcBox.checked}));}catch(e){}};
+    const saveOptions=()=>{try{localStorage.setItem('mq-mock-options',JSON.stringify({adv,noTrig:trigBox.checked,noCalc:calcBox.checked,sources:sourceMode}));}catch(e){}};
     const trigApplies=()=>family==='AMC 8'||family==='AMC 10';
     const isTrig=p=>p.tree.some(id=>/^(alg\.trig|geo\.tri\.trig)(\.|$)/.test(id));
     const isCalc=p=>p.offtree==='calculus';
     const inApp=p=>!externalPracticePrompt(p)&&(!paperProblem(p)||!!app.archiveStatement(p));
     const areaOf=p=>p.tree[0]?p.tree[0].split('.')[0]:(p.offtree||'other');
     const DIFFICULTY_STEPS=[['Easier',-300],['Recent papers',0],['Harder',300]];
-    const advChanged=()=>(adv.contestVariety!==ADV_DEFAULT.contestVariety)+(adv.subjectVariety!==ADV_DEFAULT.subjectVariety)+(adv.difficulty!==ADV_DEFAULT.difficulty);
-    const genOptions=()=>({difficultyShift:adv.difficulty,contestVariety:adv.contestVariety,subjectVariety:adv.subjectVariety,areaOf});
-    // The questions a generated mock may use: eligible, and in the chosen format's answer style when asked.
-    const mockEligible=p=>practiceEligible(p)&&(!sameBox.checked||sameAnswerFormat(p,family))&&!(trigBox.checked&&trigApplies()&&isTrig(p))&&!(calcBox.checked&&isCalc(p))&&(!adv.statementsOnly||inApp(p));
-    const chosenSources=()=>app.FAMILIES.filter(f=>!sourceOff.has(f));
+    const own=()=>sourceMode==='own';
+    const contestVariety=()=>own()?'any':adv.contestVariety;   // one contest has no variety to balance
+    const advChanged=()=>(contestVariety()!==ADV_DEFAULT.contestVariety)+(adv.subjectVariety!==ADV_DEFAULT.subjectVariety)+(adv.difficulty!==ADV_DEFAULT.difficulty);
+    // Problems the student hasn't tried go first. In a mock from the contest's own papers, papers under its old name
+    // (AHSME, AJHSME) come after that, then problems tried before, and other contests last (ownSources below).
+    const rankOf=worked=>p=>{const tried=worked.has(p.identity);return !own()?Number(tried):p.fam!==family?3:tried?2:window.ContestFacts.oldNames([p.ref]).length?1:0;};
+    const genOptions=worked=>({difficultyShift:adv.difficulty,contestVariety:contestVariety(),subjectVariety:adv.subjectVariety,areaOf,rank:rankOf(worked)});
+    // The problems a generated mock may use: eligible, and in the chosen format's answer style when asked.
+    const mockEligible=p=>practiceEligible(p)&&(!(sameBox.checked||own())||sameAnswerFormat(p,family))&&!(trigBox.checked&&trigApplies()&&isTrig(p))&&!(calcBox.checked&&isCalc(p))&&(!adv.statementsOnly||inApp(p));
+    // The contest alone, or every contest when its own papers can't fill a mock with these settings.
+    const ownPool=model=>window.MockContests.sourcePool(app.PROBLEM_DB,model,mockEligible,isVoidedProblem,[family]);
+    const mockSources=model=>!own()?app.FAMILIES.filter(f=>!sourceOff.has(f)):ownPool(model).length<window.MockContests.formats[family].count?app.FAMILIES.slice():[family];
     const menu=window.SuggestList(input,options,{suggest,choose:(row,i)=>{input.value=choices[i].label;update();input.focus();menu.close();}});
     function suggest(){
       const q=input.value.trim().toLowerCase();
@@ -333,37 +344,47 @@ window.AppPracticePage = function (app) {
       const model=mode==='generated'?window.MockContests.curve(modelCatalog,family,isVoidedProblem):null;
       form.querySelector('.mock-paper-field').hidden=mode!=='paper';form.querySelector('.mock-generation-info').hidden=mode!=='generated';sourceBox.hidden=mode!=='generated';
       form.querySelector('.mock-format-field').hidden=mode!=='generated';
-      form.querySelector('.mock-same-format').hidden=mode!=='generated';
+      form.querySelector('.mock-same-format').hidden=mode!=='generated'||own();
       form.querySelector('[data-mock-check="trig"]').hidden=mode!=='generated'||!trigApplies();form.querySelector('[data-mock-check="calc"]').hidden=mode!=='generated';form.querySelector('[data-mock-check="statements"]').hidden=mode!=='generated';advBox.hidden=mode!=='generated';
-      form.querySelector('#mock-same-format-text').textContent=family==='AIME'?'Only short-answer questions, like the AIME':'Only multiple-choice questions, like the AMC';
+      form.querySelector('#mock-same-format-text').textContent=family==='AIME'?'Only typed-answer problems, like the AIME':'Only multiple-choice problems, like the AMC';
       const selfChecks=paper?.problems.filter(paperProblem).length;
       const pairs=paper?.minutesPerPair ? ' · '+paper.minutesPerPair+' minutes per pair' : '';
       info.textContent=mode==='paper'
-        ? paper ? `${paper.problems.length} problems · ${paper.minutes ? paper.minutes+' minutes' : 'Untimed'}${pairs}${selfChecks ? ' · '+selfChecks+' self-checked' : ''}` : ''
-        : `${f.count} problems · ${f.minutes} minutes · Modeled on ${model.startYear}–${model.endYear}`;
+        ? paper ? `${paper.problems.length} problems · ${paper.minutes ? paper.minutes+' minutes' : 'Untimed'}${pairs}${selfChecks ? ' · '+selfChecks+' you check yourself' : ''}` : ''
+        : `${f.count} problems · ${f.minutes} minutes · ${adv.difficulty<0?'Easier than':adv.difficulty>0?'Harder than':'As hard as'} the ${model.startYear}–${model.endYear} papers`;
       info.hidden=!info.textContent;
-      let pool=[];
+      let pool=[],ownShort=false;
       if(model){
         const available=window.MockContests.sourcePool(app.PROBLEM_DB,model,mockEligible,isVoidedProblem);
         const fams=app.FAMILIES.filter(f=>available.some(p=>p.fam===f)),on=fams.filter(f=>!sourceOff.has(f)).length;
-        const open=sourceBox.querySelector('details')?.open;
-        sourceBox.innerHTML=`<details class="pr-fams"${open?' open':''}><summary><span class="pr-fams-label">Question sources</span><span class="pr-fams-sum">${on===fams.length?'All contests':on?`${on} of ${fams.length} contests`:'No contests'}</span></summary>
+        const open=openSources||sourceBox.querySelector('details')?.open;openSources=false;
+        const choice=(value,text)=>`<button type="button" role="radio" aria-checked="${sourceMode===value}" data-mock-sources="${value}">${text}</button>`;
+        sourceBox.innerHTML=`<span class="mock-field-label" id="mock-sources-label">Problems from</span>
+          <div class="rand-btns" role="radiogroup" aria-labelledby="mock-sources-label">${choice('own',family+' only')}${choice('chosen','Contests you choose')}</div>
+          ${own()?'':`<details class="pr-fams"${open?' open':''}><summary><span class="pr-fams-label">Contests</span><span class="pr-fams-sum">${on===fams.length?'All contests':on?`${on} of ${fams.length} contests`:'No contests'}</span></summary>
           <div class="fam-bulk"><button type="button" class="fam-bulk-btn" data-mock-source-all="on"${on===fams.length?' disabled':''}>Select all</button><button type="button" class="fam-bulk-btn" data-mock-source-all="off"${on?'':' disabled'}>Deselect all</button></div>
-          <div class="fam-chips" role="group" aria-label="Mock question sources">${fams.map(f=>`<button type="button" class="fam-chip" data-mock-source="${escapeAttr(f)}" aria-pressed="${!sourceOff.has(f)}">${app.famDot(f)}${f}</button>`).join('')}</div></details>`;
-        pool=window.MockContests.sourcePool(app.PROBLEM_DB,model,mockEligible,isVoidedProblem,chosenSources());
+          <div class="fam-chips" role="group" aria-label="Contests to draw from">${fams.map(f=>`<button type="button" class="fam-chip" data-mock-source="${escapeAttr(f)}" aria-pressed="${!sourceOff.has(f)}">${app.famDot(f)}${f}</button>`).join('')}</div></details>`}`;
+        const sources=mockSources(model),oldName=window.ContestFacts.contest(family).was;
+        ownShort=own()&&sources.length>1;
+        pool=window.MockContests.sourcePool(app.PROBLEM_DB,model,mockEligible,isVoidedProblem,sources);
+        form.querySelector('.mock-generation-info').textContent=own()
+          ? `The problems come from older ${family} papers${oldName?` (called ${oldName[0]} until ${oldName[1]})`:''}, starting with ones you haven’t tried. The ${model.startYear}–${model.endYear} papers are left out, so you can still take those as mocks.`
+          : `The problems come from the contests you choose, starting with ones you haven’t tried, and keep their own kind of answer. ${SELF_CHECK_NOTE}`;
       }
       if(mode==='generated'){
         const openAdv=advBox.querySelector('details')?.open, n=advChanged();
         const seg=(key,label,values)=>`<div class="mock-adv-row"><span class="mock-adv-label" id="mock-adv-${key}">${label}</span><div class="rand-btns" role="radiogroup" aria-labelledby="mock-adv-${key}">${values.map(([text,v])=>`<button type="button" role="radio" aria-checked="${adv[key]===v}" data-mock-adv="${key}" data-value="${v}">${text}</button>`).join('')}</div></div>`;
         advBox.innerHTML=`<details class="pr-fams"${openAdv?' open':''}><summary><span class="pr-fams-label">More settings</span><span class="pr-fams-sum">${n?n+' changed':'Default'}</span></summary>
-          <div class="mock-adv-body">${seg('contestVariety','Contest variety',[['Any mix','any'],['Balanced','balanced']])}${seg('subjectVariety','Subject variety',[['Any mix','any'],['Balanced','balanced']])}
-          <p class="mock-adv-note">Balanced keeps any one contest, or any one subject (algebra, geometry, counting and probability, number theory), to at most 40% of the paper when the pool allows it.</p>
+          <div class="mock-adv-body">${own()?'':seg('contestVariety','Contest variety',[['Any mix','any'],['Balanced','balanced']])}${seg('subjectVariety','Subject variety',[['Any mix','any'],['Balanced','balanced']])}
+          <p class="mock-adv-note">Balanced mixes ${own()?'the subjects, so that no one subject':'contests or subjects, so that no single one'} fills more than 40% of the mock where possible.</p>
           ${seg('difficulty','Difficulty',DIFFICULTY_STEPS.map(([t,v])=>[t,v]))}</div></details>`;
       }
-      submit.textContent=mode==='paper'?(paper?.minutes?'Start mock':'Start paper'):'Generate mock';submit.disabled=busy||(mode==='paper'?!paper:pool.length<f.count);
+      submit.textContent=mode==='paper'?'Start mock':'Generate mock';submit.disabled=busy||(mode==='paper'?!paper:pool.length<f.count);
       if(!busy&&clearStatus){
-        status.textContent=mode==='generated'?`${pool.length.toLocaleString("en-US")} eligible questions in the selected contests.${pool.length<f.count?` Choose more contests to reach ${f.count} questions.`:''}`:'';
-        if(model&&pool.length>=f.count&&model.targets.some(t=>!pool.some(p=>Math.abs(p.elo-t-(Number(adv.difficulty)||0))<=350)))status.textContent+=' The selected sources do not cover the full target difficulty; the closest available questions will be used.';
+        status.textContent=mode!=='generated'?'':ownShort
+          ? `${ownPool(model).length} ${family} problems fit these settings. A mock needs ${f.count}, so the rest come from other contests.`
+          : `${pool.length.toLocaleString("en-US")} ${own()?family+' ':''}problems to choose from.${pool.length<f.count?` Choose more contests to reach ${f.count} problems.`:''}`;
+        if(model&&pool.length>=f.count&&model.targets.some(t=>!pool.some(p=>Math.abs(p.elo-t-(Number(adv.difficulty)||0))<=350)))status.textContent+=` Some of the ${f.count} have no problem of the right difficulty, so the closest one is used.`;
       }
     }
     advBox.addEventListener('click',e=>{
@@ -373,6 +394,11 @@ window.AppPracticePage = function (app) {
     });
     stmtBox.addEventListener('change',()=>{adv.statementsOnly=stmtBox.checked;saveOptions();update();});
     [trigBox,calcBox].forEach(b=>b.addEventListener('change',()=>{saveOptions();update();}));
+    sourceBox.addEventListener('click',e=>{
+      const b=e.target.closest('[data-mock-sources]');if(!b||b.dataset.mockSources===sourceMode)return;
+      sourceMode=b.dataset.mockSources;openSources=!own();saveOptions();update();
+      sourceBox.querySelector(`[data-mock-sources="${sourceMode}"]`)?.focus({preventScroll:true});
+    });
     form.addEventListener('click',e=>{
       const one=e.target.closest('[data-mock-source]'),all=e.target.closest('[data-mock-source-all]');if(!one&&!all)return;
       if(one){const f=one.dataset.mockSource;sourceOff.has(f)?sourceOff.delete(f):sourceOff.add(f);}
@@ -393,7 +419,8 @@ window.AppPracticePage = function (app) {
       const paper=selectedPaper();if(mode==='paper'&&!paper)return;
       busy=true;form.querySelector('fieldset').disabled=true;status.textContent='Loading mock problems...';
       try{
-        const plan=mode==='paper'?{problems:paper.problems}:window.MockContests.generate(app.PROBLEM_DB,modelCatalog,family,mockEligible,isVoidedProblem,Math.random,chosenSources(),genOptions());
+        const sources=mode==='paper'?null:mockSources(window.MockContests.curve(modelCatalog,family,isVoidedProblem));
+        const plan=mode==='paper'?{problems:paper.problems}:window.MockContests.generate(app.PROBLEM_DB,modelCatalog,family,mockEligible,isVoidedProblem,Math.random,sources,genOptions(await workedProblems()));
         await loadPracticeStatements(plan.problems);
         if(!form.isConnected)return;
         if(plan.problems.some(p=>!hasPracticePrompt(p)))throw Error('Some statements could not be loaded. Try again.');
@@ -402,7 +429,7 @@ window.AppPracticePage = function (app) {
           ? {mode,family:paper.family,durationMs:paper.minutes ? paper.minutes*60000 : null}
           : {mode,family,durationMs:window.MockContests.formats[family].minutes*60000};
         if (mode === 'paper' && paper.minutesPerPair) mock.pairDurationMs = paper.minutesPerPair * 60000;
-        if(plan.model){mock.modelStartYear=plan.model.startYear;mock.modelEndYear=plan.model.endYear;mock.targets=plan.model.targets;mock.sources=chosenSources();mock.usedSources=plan.sources;mock.hmmtException=true;if(sameBox.checked)mock.sameFormat=true;mock.options={noTrig:trigBox.checked&&trigApplies(),noCalc:calcBox.checked,...adv};}
+        if(plan.model){mock.modelStartYear=plan.model.startYear;mock.modelEndYear=plan.model.endYear;mock.targets=plan.model.targets;mock.sources=sources;mock.usedSources=plan.sources;mock.hmmtException=true;if(sameBox.checked||own())mock.sameFormat=true;mock.options={noTrig:trigBox.checked&&trigApplies(),noCalc:calcBox.checked,...adv,contestVariety:contestVariety()};}
         app.topicPracticeSet=practiceSessions.createMock(label,plan.problems.map(p=>p.slug),mock);markPaperProblems(app.topicPracticeSet,plan.problems);savePractice();location.hash='#/practice/set/'+app.topicPracticeSet.id;
       }catch(err){status.textContent=err.message;}finally{busy=false;form.querySelector('fieldset').disabled=false;update(false);}
     });
@@ -485,8 +512,8 @@ window.AppPracticePage = function (app) {
         const pending = results.filter(isPending).length, correct = results.filter(result => result === 'Correct').length;
         const status = score ? `${score.points}/${score.max} points${pending ? ' so far' : ''}` : finished
           ? pending ? `${correct} correct, ${pending} to check` : `${practiceCorrectFraction(correct, answerable.length)} correct`
-          : `${answerable.filter(id => s.answers[id]).length}/${answerable.length} answered`;
-        const kind = s.clock ? 'Mock' : isMock(s) ? 'Past contest' : 'Practice';
+          : `${answerable.filter(id => s.answers[id]).length}/${answerable.length} answered${s.clock ? ' · ' + mockTime(practiceSessions.timeLeft(s)) + ' left' : ''}`;
+        const kind = isMock(s) ? s.mock.mode === 'paper' ? 'Past paper' : 'Mock' : 'Practice';
         return `<a class="pl-item" href="#/practice/set/${encodeURIComponent(s.id)}"><span>${escapeAttr(practiceSetLabel(s))}<small class="practice-history-meta">${kind} · ${total} problem${total === 1 ? '' : 's'} · ${new Date(s.created).toLocaleDateString()}</small></span><span class="pl-n">${status}</span></a>`;
       }).join('');
       return `<div class="pl-list practice-history-list" id="${listId}">${rows}</div><button type="button" class="show-more-btn practice-history-more" aria-controls="${listId}" aria-expanded="false" hidden>Show all</button>`;
@@ -524,7 +551,7 @@ window.AppPracticePage = function (app) {
     concept: ["Missing concept", "I didn’t know a concept, formula, or theorem I needed."],
     starting: ["Had no clue where to start", "I couldn’t think of a first step to try."],
     recognition: ["Choosing a strategy", "I understood the concepts but couldn’t choose an approach or put the steps together."],
-    carelessness: ["Careless mistake", "I misread the question, missed a condition, or made a calculation or logic slip."],
+    carelessness: ["Careless mistake", "I misread the problem, missed a condition, or made a calculation or logic slip."],
     timing: ["Ran out of time", "I had a workable approach and could likely have solved it with more time."],
     unsure: ["Something else or not sure", "None of these fits, or I haven’t found where I got stuck."]
   };
@@ -810,18 +837,19 @@ window.AppPracticePage = function (app) {
     if (!p) return '';
     const ruling = practiceSessions.voidReason(p.slug);
     const note = ruling || practiceGradingNote(p.slug);
-    const fallback = !p.solUrl && !ruling && (note || (practiceSessions.exactKey(p.slug) && p.url
-      ? 'The answer was checked independently from the official problem paper.' : ''));
-    return `<div class="practice-explanation"><h4>How this problem works</h4>
-      ${fallback ? `<p class="prob-note">${escapeAttr(fallback)}</p>` : ''}
-      ${app.chainInnerHtml(p, solutionLinksHtml(p, showSource && !p.solAops), {includeStudy:false, gradingNote:note})}</div>`;
+    const alone = !p.solUrl && !ruling;   // no official solution for the note to stand beside
+    return `<div class="practice-explanation"><h4>Solution and topics</h4>
+      ${alone && note ? `<p class="prob-note">${escapeAttr(note)}</p>` : ''}
+      ${app.chainInnerHtml(p, solutionLinksHtml(p, showSource && !p.solAops), {includeStudy:false, gradingNote:note})}
+      ${alone && !note && practiceSessions.exactKey(p.slug) && p.url ? '<p class="prob-note">We worked out and checked this answer ourselves, from the official paper.</p>' : ''}</div>`;
   }
-  // Open in app and Open in AoPS under a solution's three columns (practice review, textbooks).
+  // The problem's own page and its source, under a solution's three columns (practice review, textbooks).
   function solutionLinksHtml(p, showSource = true) {
-    const ext = showSource && p.url ? `<a class="hp-btn hp-btn-soft aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${p.urlLabel === "archive" ? "Open in archive" : "Open in AoPS"} ${uiIcon("arrow-up-right")}</a>` : "";
-    return `<div class="practice-solution-links"><a class="hp-btn hp-btn-soft aops-btn" href="#/problem/${p.slug}">Open in app</a>${ext}</div>`;
+    const ext = showSource && p.url ? `<a class="hp-btn hp-btn-soft aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${app.problemSourceLabel(p)} ${uiIcon("arrow-up-right")}</a>` : "";
+    return `<div class="practice-solution-links"><a class="hp-btn hp-btn-soft aops-btn" href="#/problem/${p.slug}">Open the problem page</a>${ext}</div>`;
   }
-  function practiceExactLabel(exact) {
+  function practiceExactLabel(exact, p) {
+    if (!exact && /AIME/.test(p?.fam)) return 'Whole number from 0 to 999';
     const alternativeLabel = exact?.alternatives ? (exact.format === 'sequence'
       ? 'Separate values within a list with commas and separate complete lists with a semicolon.'
       : 'Enter one or more answers. Separate answers with commas (spaces optional). Write numbers without commas.') : '';
@@ -845,7 +873,7 @@ window.AppPracticePage = function (app) {
       'tuple-set': 'All tuples, for example (2, 3), (4, 5)', text: 'Short answer',
       percent: exact?.notation === 'percent-change' ? 'Percentage change. Use a negative value for a decrease.' : 'Percentage (% is optional)' }[exact?.format] ||
       (exact?.notation === 'ratio' ? 'Ratio, for example 2:3 or 2/3' :
-        exact?.notation === 'angle' ? 'Angle. For degrees, use ° or deg.' : 'Exact value (fractions, sqrt, pi, !)');
+        exact?.notation === 'angle' ? 'Angle. For degrees, use ° or deg.' : 'Type a number, fraction or expression, like 12, 3/4, 2sqrt(3) or 5pi');
   }
   function practiceChoiceLabels(slug) {
     const statement = window.MATH_STATEMENTS?.[slug]?.s || '';
@@ -865,8 +893,10 @@ window.AppPracticePage = function (app) {
     const total = attempted + unanswered + pending;
     if (!total) return '';
     const percent = (count, base) => base ? Math.round(count * 100 / base) + '%' : '—';
-    const stats = [[percent(correct,attempted),accuracyLabel]];
-    if (second !== null) stats.unshift([percent(first,attempted),'First-try accuracy']);
+    // Blank answers are left out of these percentages, so the label says so where there are some.
+    const only = pending ? ' (graded answers only)' : unanswered ? ' (answered problems only)' : '';
+    const stats = [[percent(correct,attempted),accuracyLabel + only]];
+    if (second !== null) stats.unshift([percent(first,attempted),'Solved on the first try' + only]);
     const groups = second === null ? [['right','Correct',first]] : [['right','Correct on first try',first],['retry','Correct on second try',second]];
     groups.push(['wrong','Incorrect',incorrect],['blank','Unanswered',unanswered]);
     if (pending) groups.push(['pending',pendingLabel,pending]);
@@ -979,7 +1009,7 @@ window.AppPracticePage = function (app) {
   }
   function practiceInsightsHtml(set, outcomes, counts, reviewUrl, breakdown) {
     const accuracy = breakdown ?? answerBreakdown({first:counts.Correct, incorrect:counts.Incorrect, unanswered:counts.Unanswered,
-      pending:(counts['Answer unavailable'] || 0) + (counts['Check yourself'] || 0), pendingLabel:pendingLabel(counts)}, 'Accuracy on graded answers');
+      pending:(counts['Answer unavailable'] || 0) + (counts['Check yourself'] || 0), pendingLabel:pendingLabel(counts)}, 'Accuracy');
     const styles = { Correct: 'right', Incorrect: 'wrong', Unanswered: 'blank', Voided: 'void', 'Check yourself': 'pending', 'Answer unavailable': 'pending', 'Previously seen': 'void' };
     const subjects = new Map();
     const sequence = outcomes.map(([slug, result], i) => {
@@ -1025,6 +1055,12 @@ window.AppPracticePage = function (app) {
       </section>
       <section class="sh-section"><h3>Your results</h3><div class="practice-results-list">${rows}</div></section></div>`;
   }
+  // A level is relative to what the set was drawn from: Easy in a hard topic can still be hard.
+  const levelText = set => set.difficulty === 'Any' || !(set.topicId || set.cardId) ? set.difficulty + ' difficulty'
+    : `${set.difficulty} for this ${set.cardId ? 'card' : 'topic'}`;
+  // "AHSME is the AMC 12’s old name.", for a list of problems that shows such a name.
+  const oldNamesNote = slugs => window.ContestFacts.oldNames(slugs.map(slug => app.PROBLEM_BY_SLUG[slug]?.ref || ''))
+    .map(([old, now]) => `${old} is the ${now}’s old name.`).join(' ');
   function renderPracticeResults(set) {
     const total = set.slugs.length;
     const counts = { Correct: 0, Incorrect: 0, Unanswered: 0, 'Answer unavailable': 0, Voided: 0, 'Check yourself': 0 };
@@ -1036,7 +1072,11 @@ window.AppPracticePage = function (app) {
     const gradedTotal = practiceAnswerableSlugs(set).length;
     const pending = outcomes.filter(([, result]) => isPending(result)).length, toCheck = outcomes.findIndex(([, result]) => result === 'Check yourself');
     const stats = [[practiceCorrectFraction(counts.Correct, gradedTotal), 'Correct'], [counts.Incorrect, 'Incorrect'], [counts.Unanswered, 'Unanswered']];
-    if (score) stats.unshift([score.points+'/'+score.max,pending?'Score so far':'Mock score']);
+    if (score) {
+      const mark = score.points + '/' + score.max;
+      if (mark === stats[0][0]) stats.shift();   // one point a problem: the score is the number correct
+      stats.unshift([mark, pending ? 'Score so far' : 'Mock score']);
+    }
     // No percentage while an answer has no verdict: it would count as wrong.
     else if (pending) stats.splice(0, 1, [counts.Correct, 'Correct'], [pending, pendingLabel(counts)]);
     else if (!mock && gradedTotal) stats.splice(1, 0, [Math.round(100 * counts.Correct / gradedTotal) + '%', 'Score']);
@@ -1054,12 +1094,13 @@ window.AppPracticePage = function (app) {
       set.clock ? mockTimeSummary(set) : '',
       counts['Answer unavailable'] ? counts['Answer unavailable'] + ' awaiting an answer key' : '',
       counts['Check yourself'] ? `${counts['Check yourself']} for self-check. <a href="${detailUrl(toCheck)}">Open ${counts['Check yourself'] === 1 ? 'it' : 'the first'} in the review</a> and mark your answer right or wrong.` : '',
-      counts.Voided ? counts.Voided + ' voided' + (score ? ' · Full credit awarded' : '') : ''
+      counts.Voided ? counts.Voided + ' voided' + (score ? ' · Full credit awarded' : '') : '',
+      oldNamesNote(set.slugs)
     ].filter(Boolean).map(value => `<p class="practice-results-meta">${value}</p>`).join('');
     $content.innerHTML = practiceResultsHtml({
       back:`<a class="back-link" href="#/practice">${uiIcon("arrow-left")} Back to Practice</a>`,
       title:mock ? 'Mock complete' : 'Practice complete',
-      subtitle:`${escapeAttr(practiceSetLabel(set))} · ${total} problem${total === 1 ? '' : 's'}${mock ? ' · '+(set.mock.mode==='paper'?'Past contest':'Generated mock') : ' · '+escapeAttr(set.difficulty)+' difficulty'}`,
+      subtitle:`${escapeAttr(practiceSetLabel(set))} · ${total} problem${total === 1 ? '' : 's'}${mock ? (set.mock.mode==='paper' ? ' · Past paper' : '') : ' · '+escapeAttr(levelText(set))}`,
       intro:'<p id="practice-save-status" role="status"></p>', meta, stats, insights:practiceInsightsHtml(set,outcomes,counts,detailUrl), reviewUrl, rows
     });
     renderMath($content);
@@ -1109,7 +1150,7 @@ window.AppPracticePage = function (app) {
     const inlinePaper = paper && app.archiveStatement(p);
     const external = p && !paper && externalPracticePrompt(p);
     const typedAnswer = aime || exact || paper;
-    const exactLabel = aime ? 'Whole number from 0 to 999' : practiceExactLabel(exact);
+    const exactLabel = practiceExactLabel(aime ? null : exact, p);
     const paperNum = paper ? (p.ref.match(/Problem\s+(\d+)$/) || [])[1] : null, paperWhere = paper && /artofproblemsolving/.test(p.url) ? "AoPS" : "the official paper";
     const acceptedChoices = practiceSessions.choiceAnswers(slug);
     const correct = voidNote ? '' : !paper && exact ? exact.answers.map(value => exactAnswerHtml(value, exact)).join(' or ') :
@@ -1123,11 +1164,14 @@ window.AppPracticePage = function (app) {
       return `<button type="button" class="cn-num${i === set.current ? ' cn-here' : ''}${reviewed ? ' practice-reviewed' : ''}${!reviewed && set.answers[id] ? ' practice-answered' : ''}${set.marks[id] ? ' practice-marked' : ''}" data-result="${reviewed ? result : ''}" data-practice-index="${i}" aria-current="${i === set.current ? 'step' : 'false'}" aria-label="Problem ${number}, ${suffix}${set.marks[id] ? ', marked for review' : ''}"${locked ? ' disabled' : ''}>${number}</button>`;
     }).join('');
     app.shownIds = [];
+    // A mock hides where its problems come from until it is finished, so it doesn't explain their names either.
+    const setNote = [set.clock && !finished ? 'The clock stops when you leave.' : '', finished ? '' : 'Your answers are checked when you finish.',
+      mock ? '' : oldNamesNote(set.slugs)].filter(Boolean).join(' ');
     $content.innerHTML = `<div class="space-home practice-session practice-play">
       ${finished ? `<a class="back-link practice-back-results" href="#/practice/set/${encodeURIComponent(set.id)}">${uiIcon("arrow-left")} Back to Results overview</a>` : ''}
       <a class="back-link" href="#/practice">${uiIcon("arrow-left")} Back to Practice</a>
       <section class="sh-section">
-        <div class="practice-session-top"><div><h1>${mock ? 'Mock set' : 'Practice set'} · ${escapeAttr(practiceSetLabel(set))}</h1><p>${set.slugs.length} problem${set.slugs.length === 1 ? '' : 's'}${mock ? (set.clock ? ' · '+set.clock.limitMs/60000+' minutes' : ' · Untimed') : ' · '+escapeAttr(set.difficulty)+' difficulty'}${finished ? ' · Review' : ''}</p></div>
+        <div class="practice-session-top"><div><h1>${mock ? 'Mock set' : 'Practice set'} · ${escapeAttr(practiceSetLabel(set))}</h1><p>${set.slugs.length} problem${set.slugs.length === 1 ? '' : 's'}${mock ? (set.clock ? ' · '+set.clock.limitMs/60000+' minutes' : ' · Untimed') : ' · '+escapeAttr(levelText(set))}${finished ? ' · Review' : ''}</p>${setNote ? `<p>${setNote}</p>` : ''}</div>
           ${set.clock && !finished ? `<div class="mock-clock" role="timer" aria-label="${pair ? `Time remaining for pair ${pair.number} of ${pair.count}` : 'Time remaining'}"><span>${pair ? `Pair ${pair.number} of ${pair.count}` : 'Time remaining'}</span><strong class="mock-clock-value">${mockTime(pair?.remainingMs ?? practiceSessions.timeLeft(set))}</strong></div>` : ''}</div>
         <nav class="cn-nums" aria-label="Practice problems">${nav}</nav>
         ${finished ? '' : `<div class="practice-session-actions"><span>${answeredSummary()}</span><div><a class="hp-btn hp-btn-soft" href="#/practice">Save and exit</a><button type="button" class="hp-btn${canSubmitPair ? ' hp-btn-soft' : ''}" id="finish-practice">Finish and review</button>${canSubmitPair ? '<button type="button" class="hp-btn" id="submit-practice-pair">Submit pair</button>' : ''}</div></div>`}
@@ -1180,8 +1224,8 @@ window.AppPracticePage = function (app) {
         const controller = new AbortController();
         practiceFinishConfirm = controller;
         const confirmed = await app.appConfirm({
-          title: `${onlyPair ? 'Submit pair' : 'Finish'} with ${remaining} unanswered question${remaining === 1 ? '' : 's'}?`,
-          text: onlyPair ? 'Submitting opens the next pair. You can revisit these answers in review.' : 'Finishing submits this set and makes your answers read-only.',
+          title: `${onlyPair ? 'Submit pair' : 'Finish'} with ${remaining} unanswered problem${remaining === 1 ? '' : 's'}?`,
+          text: onlyPair ? 'The next pair opens, and you can’t change these answers after this.' : 'You can’t change your answers after this.',
           ok: onlyPair ? 'Submit pair' : 'Finish and review', signal: controller.signal
         });
         if (practiceFinishConfirm === controller) practiceFinishConfirm = null;
@@ -1318,7 +1362,8 @@ window.AppPracticePage = function (app) {
     } catch (error) { return []; }
   }
 
-  async function drawPracticeProblems(pool, requested, form) {
+  // The problems the student has already worked on, anywhere in the app.
+  async function workedProblems() {
     const worked = new Set(app.textbookProblems().map(window.Arena.canonical));
     // Read each source independently so an unavailable history cannot disable the picker.
     try {
@@ -1334,7 +1379,10 @@ window.AppPracticePage = function (app) {
         if (item && (item.firstMiss || item.draft || item.outcome === "seen")) worked.add(window.Arena.canonical(item.slug));
       }
     } catch (error) { console.warn("Arena history unavailable", error); }
-
+    return worked;
+  }
+  async function drawPracticeProblems(pool, requested, form) {
+    const worked = await workedProblems();
     const fresh = [], repeats = [], problems = [];
     for (const p of pool) (worked.has(p.identity) ? repeats : fresh).push(p);
     for (const candidates of [fresh, repeats]) {
@@ -1415,7 +1463,7 @@ window.AppPracticePage = function (app) {
       difficulty.setAttribute("aria-valuetext", difficultyLabel());
       form.querySelector("#topic-band-note").textContent = match
         ? problemDifficulty.describe(selectedPool(match.id), DIFFS[difficulty.valueAsNumber], "this topic") + levelNote(elo, leveled !== difficulty.value || match.id !== initialId, pool)
-        : "Choose a topic to see five similar Elo intervals for the selected contests.";
+        : "Choose a topic to see what each difficulty means.";
       let timerNote = "";
       if (similar) {
         const minutes = new Set(pool.filter(p => Number.isFinite(p.elo)).map(p => window.Arena.problemMinutes(p.elo)));
@@ -1485,7 +1533,7 @@ window.AppPracticePage = function (app) {
         <div class="practice-topic-search"><input id="card-practice-name" class="set-find-input" type="search" placeholder="Search the reference's cards…" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="card-practice-options" aria-describedby="card-practice-status">
         <div id="card-practice-options" class="set-find-list" role="listbox" aria-label="Cards" hidden></div></div>
         ${practiceFamsHtml()}
-        <div class="rand-diff"><label for="card-count">Questions</label>
+        <div class="rand-diff"><label for="card-count">Problems</label>
           <input id="card-count" type="range" min="1" max="30" value="5"><output id="card-count-value" for="card-count">5</output></div>
         <div class="rand-diff"><label for="card-band">Difficulty</label>
           <input id="card-band" type="range" min="0" max="5" value="0"><output id="card-band-value" for="card-band">Any</output></div>
@@ -1573,7 +1621,7 @@ window.AppPracticePage = function (app) {
       band.setAttribute("aria-valuetext", level());
       form.querySelector("#card-band-note").textContent = chosen
         ? problemDifficulty.describe(selectedPool(chosen), DIFFS[band.valueAsNumber], "this card") + levelNote(elo, leveled !== band.value || chosen !== initialId, ps)
-        : "Choose a card to see five similar Elo intervals for the selected contests.";
+        : "Choose a card to see what each difficulty means.";
       status.textContent = chosen ? `${ps.length.toLocaleString("en-US")} matching problem${ps.length === 1 ? "" : "s"} available.` : input.value.trim() ? "Choose a card from the suggestions." : "";
       submit.disabled = generating || !ps.length;
     }
@@ -1612,7 +1660,7 @@ window.AppPracticePage = function (app) {
     pastPracticeHtml, wirePracticeHistory, studyEventIncluded, studyReviewHash, mistakeReviewHtml,
     studyTypeFilterHtml, nextStepsHtml, wireMistakeReview, practiceExplanationHtml, practiceExactLabel,
     practiceAnswerChoices, answerBreakdown, studyItem, notifyStudyUpdate, wireResultStudy, practiceInsightsHtml,
-    practiceResultRow, practiceResultsHtml, renderTopicPracticeSet, markPaperProblems,
+    practiceResultRow, practiceResultsHtml, oldNamesNote, renderTopicPracticeSet, markPaperProblems,
     answeredPracticeSlugs, wireTopicPractice, cardPracticePanelHtml, wireConceptPractice, wireCardPractice
   };
 };

@@ -32,6 +32,8 @@ const problems=new Map(window.MATH_PROBLEM_DB.map(p=>[problemSlug(p.ref),p]));
     await page.click('[data-mock-family="AIME"]');assert.equal(await visible('#mock-no-trig'),false);
     await page.click('[data-mock-family="AMC 10"]');
     await page.click('.mock-advanced-field summary');
+    assert.equal(await visible('[data-mock-adv="contestVariety"]'),false,'contest variety only with Contests you choose');
+    await page.click('[data-mock-sources="chosen"]');
     await page.click('[data-mock-adv="contestVariety"][data-value="balanced"]');
     await page.click('[data-mock-adv="subjectVariety"][data-value="balanced"]');
     await page.click('[data-mock-adv="difficulty"][data-value="300"]');

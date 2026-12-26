@@ -60,15 +60,15 @@
     if (!available.length) return 'No rated problems are available for this selection.';
     if (available.length === 1) {
       const rating = available[0].low;
-      return `All matching problems have the same Elo rating of ${rating}. Choose Medium or Any.`;
+      return `All of these problems have the same rating, ${rating}. Choose Medium or Any.`;
     }
-    const explanation = 'The five levels cover similar Elo intervals, recalculated for your selection.';
-    if (!id || id === 'any') return explanation + ' Any includes every matching problem.';
+    const explanation = `The higher the rating, the harder the problem. The levels change with ${scope.replace(/^this /, 'the ')}.`;
+    if (!id || id === 'any') return `Any means every rating, from ${available[0].low} to ${available.at(-1).high}. ${explanation}`;
     if (!label) return '';
     const band = range(pool, id);
-    if (!band) return `${label} has no Elo interval in this selection. Choose another difficulty or Any.`;
-    const empty = !pool.some(p => Number.isFinite(p.elo) && p.elo >= band.low && p.elo <= band.high);
-    return `${label} in ${scope}: ${band.low}–${band.high} Elo. ${explanation}${empty ? ' No problems fall in this interval; choose another difficulty or Any.' : ''}`;
+    if (!band || !pool.some(p => Number.isFinite(p.elo) && p.elo >= band.low && p.elo <= band.high))
+      return `No problem of ${scope} is at this level. Choose another difficulty or Any.`;
+    return `${label} here means problems rated ${band.low} to ${band.high}. ${explanation}`;
   }
   function pick(pool, level = '', random = Math.random) {
     const eligible = filter(pool, level);

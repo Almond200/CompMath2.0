@@ -134,7 +134,7 @@ async function verifyFallback(page) {
 
       await page.goto(base + '/#/problem/1998-pascal-contest-3');
       await page.locator('#prob-st img').waitFor();
-      assert.equal(await page.getByRole('link', { name: 'Open in archive', exact: true }).count(), 1);
+      assert.equal(await page.getByRole('link', { name: 'Open the original paper', exact: true }).count(), 1);
       assert.equal(requested.filter(path => path === problemIndex).length, 1);
       assert.deepEqual(errors, []);
       await page.close();

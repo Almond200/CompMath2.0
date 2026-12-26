@@ -74,20 +74,20 @@ window.AppContestPages = function (app) {
     const papers = famPapers(fam, round), me = paperKey(ps[0]), sit = sitOf(ps[0]);
     const sits = [...new Set(papers.map(x => x.sit))], at = sits.indexOf(sit);
     const of = ss => papers.filter(x => ss.includes(x.sit));
-    // The choices are named plainly ("Past 10 AMCs"; owner, 2026-11-11) and the exact years
+    // The choices are named plainly ("Past 10 AMC 8s"; owner, 2026-11-11 and 2026-12-26) and the exact years
     // are given in the line under the chart. "Past 10" is whole sittings, newest first, until
     // there are ten papers (five years of A and B papers, ten years of the AMC 8).
-    const noun = /^AMC/.test(fam) ? "AMC" : /^AIME/.test(fam) ? "AIME" : "paper";
+    const noun = /^AMC/.test(fam) ? fam : /^AIME/.test(fam) ? "AIME" : "paper";
     const past = n => n === 1 ? `Last ${noun}` : `Past ${n} ${noun}s`, onPast = n => n === 1 ? `on the last ${noun}` : `on the past ${n} ${noun}s`;
     let recent = [];
     for (let i = at - 1; i >= 0 && of(recent).length < 10; i--) recent = [sits[i], ...recent];
     const prev = at > 0 ? [sits[at - 1]] : [], twins = papers.filter(x => x.sit === sit && x.key !== me);
     const nR = of(recent).length, nP = of(prev).length;
     return [
-      papers.length >= 3 ? { id: "all", label: "All years", papers, than: "usual", key: `the usual rating at that question, over all ${papers.length} ${escapeAttr(series)} papers (${sitSpan([sits[0], sits[sits.length - 1]])})` } : null,
-      nR > nP ? { id: "recent", label: past(nR), papers: of(recent), than: onPast(nR), key: `the usual rating at that question ${onPast(nR)} (${sitSpan(recent)})` } : null,
-      nP ? { id: "prev", label: past(nP), papers: of(prev), than: onPast(nP), key: `the ${nP > 1 ? "usual " : ""}rating at that question ${onPast(nP)} (${sitLabel(prev[0])})` } : null,
-      twins.length === 1 ? { id: "twin", label: escapeAttr(twins[0].cname.replace(/^(Spring|Fall) /, "")), papers: twins, than: `on the ${escapeAttr(twins[0].cname.replace(/^(Spring|Fall) /, ""))}`, key: `the rating at that question on the ${sitLabel(sit)} ${escapeAttr(twins[0].cname.replace(/^(Spring|Fall) /, ""))}` } : null
+      papers.length >= 3 ? { id: "all", label: "All years", papers, than: "usual", key: `the usual rating at that problem number, over all ${papers.length} ${escapeAttr(series)} papers (${sitSpan([sits[0], sits[sits.length - 1]])})` } : null,
+      nR > nP ? { id: "recent", label: past(nR), papers: of(recent), than: onPast(nR), key: `the usual rating at that problem number ${onPast(nR)} (${sitSpan(recent)})` } : null,
+      nP ? { id: "prev", label: past(nP), papers: of(prev), than: onPast(nP), key: `the ${nP > 1 ? "usual " : ""}rating at that problem number ${onPast(nP)} (${sitLabel(prev[0])})` } : null,
+      twins.length === 1 ? { id: "twin", label: escapeAttr(twins[0].cname.replace(/^(Spring|Fall) /, "")), papers: twins, than: `on the ${escapeAttr(twins[0].cname.replace(/^(Spring|Fall) /, ""))}`, key: `the rating at that problem number on the ${sitLabel(sit)} ${escapeAttr(twins[0].cname.replace(/^(Spring|Fall) /, ""))}` } : null
     ].filter(Boolean);
   }
   // One paper's page (owner, 2026-11-11): headline figures, the problems as plain tiles (a number
@@ -98,8 +98,8 @@ window.AppContestPages = function (app) {
     const rated = ps.filter(p => Number.isFinite(p.elo));
     const sec = (title, body, action = "") => `<section class="pp-sec">${action ? `<div class="pp-head"><h3 class="pp-h">${title}</h3>${action}</div>` : `<h3 class="pp-h">${title}</h3>`}${body}</section>`;
     const mockable = pastPapers().find(g => g.label === paperKey(ps[0]));
-    const mock = mockable ? `<a class="hp-btn hp-btn-soft pp-mock" href="#/practice/mock/${escapeAttr(encodeURIComponent(mockable.label))}" data-goto="pr-mock">${mockable.minutes ? "Mock this paper" : "Practice this paper"}</a>` : "";
-    const tiles = `<div class="br-list pp-tiles">${ps.map(p => `<a class="br-row" href="#/problem/${p.slug}"><span class="br-ref">Problem ${p.num}</span>${Number.isFinite(p.elo) ? `<span class="br-elo">${p.elo}</span>` : ""}</a>`).join("")}</div>`;
+    const mock = mockable ? `<a class="hp-btn hp-btn-soft pp-mock" href="#/practice/mock/${escapeAttr(encodeURIComponent(mockable.label))}" data-goto="pr-mock">Take as a mock</a>` : "";
+    const tiles = `${ps.some(p => Number.isFinite(p.elo)) ? '<p class="pp-words pp-rated">The number beside each problem is its Elo rating. Higher is harder.</p>' : ""}<div class="br-list pp-tiles">${ps.map(p => `<a class="br-row" href="#/problem/${p.slug}"><span class="br-ref">Problem ${p.num}</span>${Number.isFinite(p.elo) ? `<span class="br-elo">${p.elo}</span>` : ""}</a>`).join("")}</div>`;
     if (!rated.length) return sec("Problems", tiles, mock);
     const round = roundOf(ps[0]), series = round ? `${fam} ${round}` : fam;
     const papers = famPapers(fam, round), bases = paperBases(fam, ps);
@@ -116,7 +116,7 @@ window.AppContestPages = function (app) {
     const stats = `<div class="pf-stats pp-stats">${[
       stat(ps.length, "problems"),
       stat(med, "median rating"),
-      ...ends.map(([lo, hi]) => { const xs = rated.filter(p => p.num >= lo && p.num <= hi).map(p => p.elo).sort((x, y) => x - y); return xs.length ? stat(quantile(xs, 0.5), `median of questions ${lo}&ndash;${hi}`) : ""; }),
+      ...ends.map(([lo, hi]) => { const xs = rated.filter(p => p.num >= lo && p.num <= hi).map(p => p.elo).sort((x, y) => x - y); return xs.length ? stat(quantile(xs, 0.5), `median of problems ${lo}&ndash;${hi}`) : ""; }),
       recent ? stat(signed(med - paperBaseline(recent.papers).med), `median rating against the ${recent.label.toLowerCase().replace(/amc/, "AMC").replace(/aime/, "AIME")}`) : "",
       papers.length >= 3 && me ? stat(ordinal(1 + papers.filter(x => paperHarder(x, me)).length), `hardest of all ${papers.length} ${escapeAttr(series)} papers`, "By median rating. A tie goes to the paper whose hardest problem is rated higher, then to the one whose second hardest is, and so on.") : ""
     ].join("")}</div>`;
@@ -135,9 +135,9 @@ window.AppContestPages = function (app) {
     const off = cmp ? rated.filter(p => cmp.usual[p.num]).map(p => ({ p, d: p.elo - cmp.usual[p.num] })).filter(x => Math.abs(x.d) >= 300).sort((x, y) => Math.abs(y.d) - Math.abs(x.d)) : [];
     const listed = xs => { const t = xs.slice(0, 4).map(x => `<a href="#/problem/${x.p.slug}">#${x.p.num}</a> (${signed(x.d)})`); return t.length < 3 ? t.join(" and ") : `${t.slice(0, -1).join(", ")} and ${t[t.length - 1]}`; };
     const harder = off.filter(x => x.d > 0), easier = off.filter(x => x.d < 0);
-    const versus = !cmp ? "" : !off.length ? `Every question is within 300 points of its rating ${base.than === "usual" ? "in the usual paper" : base.than}.`
+    const versus = !cmp ? "" : !off.length ? `Every problem is within 300 points of its rating ${base.than === "usual" ? "in the usual paper" : base.than}.`
       : [harder.length ? `Harder than ${base.than}: ${listed(harder)}.` : "", easier.length ? `Easier than ${base.than}: ${listed(easier)}.` : ""].filter(Boolean).join(" ");
-    const curve = sec("Difficulty by question", `${chips}<div class="pq" style="--pq:${famColor(fam)}"><div class="pq-plot"><div class="pq-grid" aria-hidden="true">${lines.map(y => `<span class="pq-line" style="bottom:${(y / top * 100).toFixed(1)}%"><em>${y}</em></span>`).join("")}</div><div class="pq-bars${ps.length > 15 ? " pq-many" : ""}">${bars}</div></div></div>
+    const curve = sec("Difficulty by problem", `${chips}<div class="pq" style="--pq:${famColor(fam)}"><div class="pq-plot"><div class="pq-grid" aria-hidden="true">${lines.map(y => `<span class="pq-line" style="bottom:${(y / top * 100).toFixed(1)}%"><em>${y}</em></span>`).join("")}</div><div class="pq-bars${ps.length > 15 ? " pq-many" : ""}">${bars}</div></div></div>
       ${cmp ? `<p class="pp-note" style="--pq:${famColor(fam)}"><span class="pq-key"><i></i>this paper</span><span class="pq-key"><b></b>${base.key}</span></p><p class="pp-words">${versus}</p>` : ""}`);
 
     // Subjects: where the paper's problems are filed first, against the same yardstick.
@@ -263,6 +263,7 @@ window.AppContestPages = function (app) {
         ${newer ? `<a class="ct-yb-step" href="${ystep(newer)}" data-step-year="${newer}" aria-label="${newer}">${stepChevron(1)}</a>` : `<span class="ct-yb-step is-off" aria-hidden="true">${stepChevron(1)}</span>`}
       </div>
       ${gnames.length > 1 ? `<div class="ct-papers" role="tablist" aria-label="Contest papers">${gnames.map((gn, k) => `<button type="button" role="tab" id="ct-paper-tab-${k}" aria-controls="ct-paper-panel-${k}" data-g="${k}" aria-selected="${k === shownG}">${escapeAttr(gn.replace(new RegExp("^" + year + "\\s*"), "").replace(/^(Spring|Fall) AMC /, "$1 ").replace(new RegExp(`^(?:${nameRe(c => c.rounds || c.byRound)}) (.+)$`), (_, r) => r))}</button>`).join("")}</div>${twoSittings ? `<p class="pp-twice">${escapeAttr(fam)} was held twice in 2021: in spring, the contest moved from fall 2020, and again in fall.</p>` : ""}` : ""}
+      ${window.ContestFacts.oldNames(gnames).map(([old, now, until]) => `<p class="pp-twice">The ${now} was called the ${old} until ${until}.</p>`).join("")}
       ${body}
       <nav class="topic-nav" aria-label="Neighbouring years">
         ${older ? `<a class="topic-step" href="${ystep(older)}" data-step-year="${older}"><span class="ts-dir">${uiIcon("arrow-left")} Earlier</span><span class="ts-name">${escapeAttr(fam)} ${older}</span></a>` : "<span></span>"}
@@ -312,7 +313,7 @@ window.AppContestPages = function (app) {
         <div class="cn-head"><a href="${famHref}">${escapeAttr(p.year + " " + p.cname)}</a></div>
         <div class="cn-sides">${side("Preceded by", prev)}${side("Followed by", next)}</div>
         <div class="cn-nums">${cells.join("")}</div>
-        <div class="cn-foot"><a href="${famHref}">All ${escapeAttr(p.fam)} problems</a></div>
+        <div class="cn-foot"><a href="${famHref}">All of this paper</a></div>
       </nav>`;
   }
 
@@ -323,7 +324,7 @@ window.AppContestPages = function (app) {
   const AHSME_STATEMENTS = { dir: "ahsme", credit: MAA_CREDIT };
   function problemSourceLabel(p) {
     if (p.sourceMirror) return "Open the original paper (mirror)";
-    return p.urlLabel === "archive" ? "Open in archive" : "Open on AoPS";
+    return p.urlLabel === "archive" ? "Open the original paper" : "Open on AoPS (Art of Problem Solving)";
   }
   function archiveStatement(p) {
     if (/\bAHSME\b/.test(p.ref)) return AHSME_STATEMENTS;
@@ -431,7 +432,7 @@ window.AppContestPages = function (app) {
   }
   // ---------- Topics and difficulty (owner, 2026-11-11) ----------
   // The topic tree (js/data/topic-tree.js) and the Elo ratings feed three places: the Topic and
-  // Difficulty sections of How this problem works, and the two pages opened from Practice's
+  // Difficulty sections of Solution and topics, and the two pages opened from Practice's
   // Contests panel, Problems by topic and Problems by difficulty. A problem files under one to
   // three tree nodes; a branch holds everything filed under it or below it.
   const TOPIC_NODES = new Map((window.MATH_TOPIC_TREE || []).map(([id, name, parent], order) =>
@@ -733,7 +734,7 @@ window.AppContestPages = function (app) {
       if (!list.length) return "";
       const shown = app.browseOpen.has(f) ? list : list.slice(0, BROWSE_PAGE);
       return `<section class="br-group"><h3 class="br-group-h">${famDot(f)}${f}<span class="br-count">${list.length.toLocaleString("en-US")} problem${list.length === 1 ? "" : "s"}</span></h3>
-        <div class="br-list">${shown.map(p => `<a class="br-row" href="#/problem/${p.slug}" title="${escapeAttr(refShort(p.ref))}"><span class="br-ref">${refInGroup(p.ref)}</span><span class="br-elo">${Number.isFinite(p.elo) ? p.elo : "–"}</span></a>`).join("")}</div>
+        ${window.ContestFacts.oldNames(shown.map(p => p.ref)).map(([old, now]) => `<p class="pp-words">${old} is the ${now}’s old name.</p>`).join("")}<div class="br-list">${shown.map(p => `<a class="br-row" href="#/problem/${p.slug}" title="${escapeAttr(refShort(p.ref))}"><span class="br-ref">${refInGroup(p.ref)}</span><span class="br-elo">${Number.isFinite(p.elo) ? p.elo : "–"}</span></a>`).join("")}</div>
         ${list.length > shown.length ? `<button type="button" class="show-more-btn" data-br-more="${escapeAttr(f)}">Show ${list.length - shown.length} more problem${list.length - shown.length === 1 ? "" : "s"}</button>`
           : list.length > BROWSE_PAGE ? `<button type="button" class="show-more-btn" data-br-less="${escapeAttr(f)}">Show fewer</button>` : ""}</section>`;
     }).join("");
@@ -825,7 +826,7 @@ window.AppContestPages = function (app) {
         const crumbs = [`<a href="#/browse/topics">Topics</a>`, ...topicPath(node.id).slice(0, -1).map(n => `<a href="${topicHash(n.id)}">${topicHtml(n)}</a>`)].join(` <span aria-hidden="true">›</span> `);
         main = `<div class="br-crumbs">${crumbs}</div>
           <div class="detail-head"><h1 class="card-name">${node.name}</h1></div>
-          <p class="practice-panel-intro">${all.length.toLocaleString("en-US")} problem${all.length === 1 ? "" : "s"}${kids.length ? ", including its subtopics" : ""}. Each contest's problems run from easiest to hardest.</p>
+          <p class="practice-panel-intro">${all.length.toLocaleString("en-US")} problem${all.length === 1 ? "" : "s"}${kids.length ? ", including its subtopics" : ""}. Each contest's problems run from easiest to hardest, by the Elo rating beside them.</p>
           ${kids.length ? `<div class="br-kids"><span class="br-kids-l">Subtopics</span>${kids.map(c => `<a class="br-kid" href="${topicHash(c.id)}">${topicHtml(c)}<span class="br-count">${topicProblems(c.id).length.toLocaleString("en-US")}</span></a>`).join("")}</div>` : ""}
           ${topicProfileHtml(node, all)}
           ${topicLessonsHtml(node.id)}
@@ -900,7 +901,7 @@ window.AppContestPages = function (app) {
     });
   }
 
-  // The "How this problem works" box. With Settings -> Practice -> Strategy on "Click to show",
+  // The "Solution and topics" box. With Settings -> Practice -> Strategy on "Click to show",
   // its contents wait behind a button so the reader can try the problem first.
   // A figure we drew for a problem printed without one is help a contestant would not have, so it
   // shows only here, with the solution: under the box's title, above the strategy (owner, 2026-10-31).
@@ -908,7 +909,7 @@ window.AppContestPages = function (app) {
     const fig = (window.MATH_PROBLEM_DIAGRAMS || {})[p.slug];
     return fig ? `<div class="diagram prob-own-figure">${fig}</div>` : "";
   }
-  // How this problem works in sections (owner, 2026-11-11), each headed like Study a concept
+  // Solution and topics in sections (owner, 2026-11-11), each headed like Study a concept
   // more: Topic (where it sits in the topic tree), Difficulty (its Elo among its contest's),
   // Brief solution(s), then Study a concept more.
   const chainSec = (title, body) => `<div class="chain-study chain-sec"><h4 class="chain-study-h">${title}</h4>${body}</div>`;
@@ -1067,7 +1068,7 @@ window.AppContestPages = function (app) {
     const key = "problem-" + p.slug;
     const open = (!preview ? savedStrategy(key) : undefined) ?? (state.strategy !== "click");
     const hide = can && !open;
-    return `<div class="prob-chain"><div class="chain-head"><h4>How this problem works</h4>${can ? `<button type="button" class="chain-toggle" ${preview ? "" : `data-solution-key="${key}"`} aria-expanded="${!hide}">${uiIcon(hide ? "plus" : "minus")} ${hide ? "Show" : "Hide"}</button>` : ""}</div>
+    return `<div class="prob-chain"><div class="chain-head"><h4>Solution and topics</h4>${can ? `<button type="button" class="chain-toggle" ${preview ? "" : `data-solution-key="${key}"`} aria-expanded="${!hide}">${uiIcon(hide ? "plus" : "minus")} ${hide ? "Show" : "Hide"}</button>` : ""}</div>
         <div class="chain-body"${hide ? " hidden" : ""}>${inner}</div>
       </div>`;
   }
@@ -1079,8 +1080,8 @@ window.AppContestPages = function (app) {
   // go back along, and its statement and solution boxes carry classes instead of the page's ids.
   function problemDetailHtml(p, pv) {
     // The topic chips once under the heading are retired (owner, 2026-11-11): the Topic section
-    // of How this problem works shows the problem's place in the topic tree instead.
-    // How this problem works sits near the bottom of the page: the problem itself, and thinking
+    // of Solution and topics shows the problem's place in the topic tree instead.
+    // Solution and topics sits near the bottom of the page: the problem itself, and thinking
     // about it, come first.
     const chainHtml = chainBoxHtml(p, pv);
     // A geometry problem printed without a figure gets one drawn for the app
@@ -1099,6 +1100,7 @@ window.AppContestPages = function (app) {
         <div class="detail-head">
           <${pv ? "h2" : "h1"} class="card-name">${refShort(p.ref)}</${pv ? "h2" : "h1"}>
         </div>
+        ${window.ContestFacts.oldNames([p.ref]).map(([old, now, until]) => `<p class="prob-note">The ${now} was called the ${old} until ${until}.</p>`).join("")}
         ${hasProblemStatement(p) ? `<section class="prob-st${pv ? " pv-st" : ""}"${pv ? "" : ` id="prob-st"`} data-slug="${p.slug}" hidden>
           <div class="prob-statement"></div>
 

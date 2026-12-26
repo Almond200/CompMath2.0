@@ -378,7 +378,7 @@
   function answerBlock(id, it) {
     const saved = savedFor(id, it);
     const open = isOpen(saved), res = saved.ok === true ? "right" : saved.a && saved.ok === false ? "wrong" : "";
-    const show = `<button type="button" class="hp-btn hp-btn-soft cp-show${open ? " is-open" : ""}" data-cp-show="${id}" aria-expanded="${open}"${saved.a || open ? "" : " disabled"}>${solveLabel(open)}</button>`;
+    const show = `<button type="button" class="hp-btn hp-btn-soft cp-show${open ? " is-open" : ""}" data-cp-show="${id}" aria-expanded="${open}"${saved.a || open ? "" : ' aria-disabled="true"'}>${solveLabel(open)}</button>`;
     // A proof problem has no answer to check: the student writes the argument, and the solution
     // becomes available once something is written.
     if (it.proof) {
@@ -387,6 +387,7 @@
           <textarea aria-describedby="proof-help-${id}" class="cp-proof" rows="3" data-cp-proof="${id}" aria-label="Your proof for ${esc(labels[id] || "this problem")}" placeholder="Write your proof here.">${esc(saved.a || "")}</textarea>
           <span class="cp-btns">${show}</span>
         </div>
+      <p class="lc-result lc-unread" data-cp-result="${id}" role="status" hidden></p>
       <div class="lp-sol cp-sol" data-cp-sol="${id}"${open ? "" : " hidden"}><p class="lp-sol-title">Solution:</p>${text(it.solution)}${noteHtml(id)}</div>`;
     }
     const work = it.choices
@@ -885,7 +886,7 @@
     if (practice.length && !contest.length) facts.push(["Drawn from", "Written for this book"]);
     if (sources.length) facts.push(["Drawn from", sources.slice(0, 4).map(([fam, n]) => `${esc(fam)} (${n})`).join(", ") + (more ? `, others (${more})` : "")]);
     if (ratings.length) {
-      facts.push(["Ratings", ratings.length === 1 ? String(ratings[0]) : `${ratings[0]} to ${ratings[ratings.length - 1]}, middle ${ratings[ratings.length >> 1]}`]);
+      facts.push(["Problem difficulty", ratings.length === 1 ? `Elo ${ratings[0]}` : `Elo ${ratings[0]} to ${ratings[ratings.length - 1]}, typically about ${ratings[ratings.length >> 1]}`]);
       facts.push(["Time to solve them", minutesText(ratings.reduce((sum, elo) => sum + kit.minutes(elo), 0) * practice.length / ratings.length)]);
     }
     facts.push(["In the text", [of("example") && plural(of("example"), "Example"), of("checkpoint") && plural(of("checkpoint"), "Checkpoint")].filter(Boolean).join(", ") || "No Examples"]);
@@ -1220,7 +1221,7 @@
     res.hidden = false;
     res.className = "lc-result lc-" + (ok ? "right" : "wrong");
     res.innerHTML = resultHtml(ok ? "right" : "wrong", a, it);
-    art.querySelector(`[data-cp-show="${id}"]`).disabled = false;
+    lockShow(art.querySelector(`[data-cp-show="${id}"]`), false);
     art.querySelectorAll(`[data-cp-pick="${id}"]`).forEach(btn => {
       const picked = btn.dataset.choice === a;
       btn.classList.toggle("is-right", picked && ok); btn.classList.toggle("is-wrong", picked && !ok);
@@ -1241,8 +1242,17 @@
       btn.classList.remove("is-right", "is-wrong"); btn.setAttribute("aria-pressed", "false");
     });
     setOpen(id, art, false);
-    const show = art.querySelector(`[data-cp-show="${id}"]`); if (show) show.disabled = true;
+    const show = art.querySelector(`[data-cp-show="${id}"]`); if (show) lockShow(show, true);
     updatePass(id, art);
+  }
+  // Before the first answer, Show Solution looks disabled but can still be pressed: it then says what unlocks it
+  // (2026-12-26). A line beside every problem would only fill the page.
+  function lockShow(btn, locked) { if (locked) btn.setAttribute("aria-disabled", "true"); else btn.removeAttribute("aria-disabled"); }
+  const isLocked = btn => btn.getAttribute("aria-disabled") === "true";
+  function sayLocked(id, art) {
+    const res = art.querySelector(`[data-cp-result="${id}"]`), it = chapter && chapter.items[id]; if (!res || !it) return;
+    res.hidden = false; res.className = "lc-result lc-unread";
+    res.textContent = `${it.proof ? "Write your proof" : it.choices ? "Choose an answer" : "Check an answer"} first to unlock the solution.`;
   }
   function check(id, art) {
     const input = art.querySelector(`[data-cp-input="${id}"]`);
@@ -1704,7 +1714,8 @@
         if (e.detail === 2 && p === pickedBefore.btn && pickedBefore.was) clearAnswer(p.dataset.cpPick, art);
         else if (e.detail < 2) { pickedBefore = { btn: p, was: p.getAttribute("aria-pressed") === "true" }; record(p.dataset.cpPick, p.dataset.choice, art); }
       }
-      else if (s && !s.disabled) setOpen(s.dataset.cpShow, art, !s.classList.contains("is-open"));
+      else if (s && isLocked(s)) sayLocked(s.dataset.cpShow, art);
+      else if (s) setOpen(s.dataset.cpShow, art, !s.classList.contains("is-open"));
       else if (ref) {
         // A cross-reference on the same page scrolls to its target; on another page it opens there.
         const el = document.getElementById(ref.dataset.cpAnchor), see = /^cp-(ix|gl)-/.test(ref.dataset.cpAnchor);
@@ -1764,7 +1775,8 @@
     document.addEventListener("input", e => {
       const box = e.target.closest && e.target.closest(".cp-root [data-cp-proof]"); if (!box) return;
       const id = box.dataset.cpProof, art = box.closest(".cp-root"), btn = art.querySelector(`[data-cp-show="${id}"]`);
-      if (btn && !btn.classList.contains("is-open")) btn.disabled = !box.value.trim();
+      if (btn && !btn.classList.contains("is-open")) lockShow(btn, !box.value.trim());
+      const said = art.querySelector(`[data-cp-result="${id}"]`); if (said && box.value.trim()) said.hidden = true;
       box.style.height = "auto"; box.style.height = box.scrollHeight + "px";
       const key = answerKey(id);
       const checks = progress().checks;
