@@ -25,7 +25,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
-| Claude | An answer in the wrong form is never saved, with one wording in Practice, AIME sets and Arena | PRNUM | 2026-12-26 |
+| Claude | An answer in the wrong form is never saved, with one wording in Practice, AIME sets and Arena | [#842](https://github.com/Almond200/CompMath2.0/pull/842) | 2026-12-26 |
 | Claude | A third Practice Problem for 69 of the 70 textbook sections that had two (Volumes II and III) | [#838](https://github.com/Almond200/CompMath2.0/pull/838), [#839](https://github.com/Almond200/CompMath2.0/pull/839), [#840](https://github.com/Almond200/CompMath2.0/pull/840) | 2026-12-26 |
 | Claude | One red line for an answer in the wrong form, in Practice and Arena, in place of the gray tip; Arena doesn't let it be submitted | [#837](https://github.com/Almond200/CompMath2.0/pull/837) | 2026-12-26 |
 | Claude | The third set of audits by the owner's friend, checked and worked through | [#836](https://github.com/Almond200/CompMath2.0/pull/836) | 2026-12-26 |
