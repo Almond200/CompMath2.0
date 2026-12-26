@@ -97,7 +97,12 @@ check('2025-bmt-algebra-6', '1/(10pi-1)', 'Incorrect');
 
 function check(slug, value, verdict) {
   const set = practice.create('Short-answer check', 'Any', [slug]);
-  assert(practice.answer(set, slug, value, false), slug + ' rejected ' + value);
+  if (!practice.answer(set, slug, value, false)) {
+    // An answer in the wrong form is left unsaved instead of being marked incorrect.
+    assert.equal(verdict, 'Incorrect', slug + ' rejected ' + value);
+    assert.equal(practice.result(set, slug), 'Unanswered', slug + ' saved ' + value);
+    return;
+  }
   assert.equal(practice.result(set, slug), verdict, slug + ' with ' + value);
 }
 

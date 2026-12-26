@@ -123,21 +123,21 @@ assert(P.submitPair(exhausted,0,2000));
 P.checkpoint(exhausted,12000);
 assert.equal(exhausted.timedOut,true);
 assert.equal(exhausted.clock.limitMs-exhausted.clock.skippedMs,11000);
-// Practice saves symbolic input for review and grades against the numeric key.
+// An answer in the wrong form isn't saved, and clears the one before it.
 const h='2019-hmmt-february-geometry-5',e=P.create('HMMT','Any',[h]);
 assert(P.answer(e,h,'(sqrt(2)-1)/2',false));
 assert.equal(P.result(e,h),'Correct');
 assert(P.answer(e,h,'(1+sqrt(2))/2',false));
 assert.equal(P.result(e,h),'Correct');
-assert(P.answer(e,h,'y=2x',false));
-assert.equal(P.result(e,h),'Incorrect');
+assert(!P.answer(e,h,'y=2x',false));
+assert.equal(P.result(e,h),'Unanswered');
 for(const wordy of ['12 ways','y=2x','8 liters'])assert(P.wantsNumberOnly(h,wordy),wordy+' is in the wrong form');
 for(const plain of ['','x=12','12','sqrt(2)/2','pi/3'])assert(!P.wantsNumberOnly(h,plain),plain+' is a number');
 for(const partial of ['3/','sqrt','sqrt(','p','x','\\frac'])assert(P.unfinishedAnswer(h,partial),partial+' may still become an answer');
 for(const wrong of ['12 ways','12 w','1/0'])assert(!P.unfinishedAnswer(h,wrong),wrong+' is wrong at once');
 assert(!P.answer(e,h,'alert(1);',false));
 assert(!P.answer(e,h,'1/0',false));
-assert.equal(e.answers[h],'y=2x');
+assert.equal(e.answers[h],'');
 for(const [id,x] of Object.entries(c.window.MATH_MOCK_EXTRAS)){assert.ok(problems.some(p=>p.slug===id));for(const a of x.answers){const e=P.create('Extra','Any',[id]);assert(P.answer(e,id,a,false));assert.equal(P.result(e,id),'Correct');}}
 const score=M.score({mock:{family:'AMC 10'},slugs:['a','b','c','d']},s=>({a:'Correct',b:'Incorrect',c:'Unanswered',d:'Voided'})[s]);assert.equal(score.points,13.5);assert.equal(score.max,24);
 assert.equal(M.score({mock:{family:'AMC 8'},slugs:['a','b']},s=>s==='a'?'Correct':'Unanswered').points,1);

@@ -1556,6 +1556,23 @@
       return value != null && value >= 0n && value <= 999n ? Number(value) : null;
     } catch (err) { return null; }
   }
+  // Keys made only of numbers, where a unit, a word or a variable ("12 ways", "y=2x") can't be right.
+  const NUMBER_FORMATS = [undefined, 'set', 'sequence', 'tuple', 'tuple-set', 'percent', 'complex', 'complex-set'];
+  const SHAPED_NUMBERS = ['ratio-list', 'numeral', 'prime-factorization', 'factored-number', 'set-set', 'quadratic-radical', 'natural-exponential', 'formal-log'];
+  const NAMED_NOTATIONS = ['letter-list', 'fibonacci', 'smt-2014-recurrence'];
+  const numbersOnly = exact => [...NUMBER_FORMATS, ...SHAPED_NUMBERS].includes(exact.format) && !Array.isArray(exact.notation) && !NAMED_NOTATIONS.includes(exact.notation);
+  // Keys with a variable in them, such as 2n-3. Any expression with a variable is saved and graded.
+  const keyHasVariable = exact => exact.notation === 'smt-2014-recurrence' ||
+    /^(?:symbolic-|polynomial|integer-polynomial|rational-function|exponential-function|inverse-tangent)/.test(exact.format);
+  function readsAsKey(exact, text) {
+    try {
+      const parts = exact.alternatives ? splitExactList(text, exact.format === 'sequence' ? ';' : ',') : [text];
+      parts.forEach(part => exactValues(part, exact.format, exact.notation));
+      return true;
+    } catch (err) { return false; }
+  }
+  // Saves the answer. Text in the wrong form clears the answer instead, so the problem counts as
+  // unanswered and an earlier answer that is no longer on screen isn't graded.
   function answer(set, slug, value, aime, now = Date.now()) {
     if (set.kind === 'mock') checkpoint(set,now);
     if (set.status === 'finished' || voidReason(slug)) return false;
@@ -1564,37 +1581,29 @@
     let text = String(value).trim();
     // A problem read in its official paper (set.selfCheck) takes any short answer; the solver
     // checks it against the official solution at review.
-    const exact = exactKey(slug);
-    if (needsSelfCheck(set, slug)) { if (text.length > 60) return false; }
-    else if (exact?.format === 'text') { if (text.length > 120) return false; }
+    const exact = exactKey(slug), wrongForm = () => { set.answers[slug] = ''; return false; };
+    if (needsSelfCheck(set, slug)) { if (text.length > 60) return wrongForm(); }
+    else if (exact?.format === 'text') { if (text.length > 120) return wrongForm(); }
     else if (exact) {
-      if (text) {
-        try {
-          const parts = exact.alternatives ? splitExactList(text, exact.format === 'sequence' ? ';' : ',') : [text];
-          parts.forEach(part => exactValues(part, exact.format, exact.notation));
-        }
-        catch (err) { if (!symbolicTex(text)) return false; }
-      }
-    } else if (allowsMultipleChoices(slug) && text) {
+      if (text && !readsAsKey(exact, text) && !(keyHasVariable(exact) && symbolicTex(text))) return wrongForm();
+    } else if (aime) { if (text && aimeValue(text) == null) return wrongForm(); }
+    else if (allowsMultipleChoices(slug) && text) {
       const letters = new Set(text);
       if (!/^[A-F]{1,6}$/.test(text) || letters.size !== text.length) return false;
       text = [...letters].sort().join('');
-    } else if (!(text === '' || (aime ? aimeValue(text) != null : (/-columbus-state-tournament-/.test(slug) ? /^[A-F]$/ : /^[A-E]$/).test(text)))) return false;
+    } else if (!(text === '' || (/-columbus-state-tournament-/.test(slug) ? /^[A-F]$/ : /^[A-E]$/).test(text))) return false;
     set.answers[slug] = text;
     return true;
   }
-  // A number typed with a unit, a word or a variable ("12 ways", "y=2x") for a key made only of
-  // numbers. Practice and Arena say so under the answer box; Arena doesn't let it be submitted.
-  const NUMBER_FORMATS = [undefined, 'set', 'sequence', 'tuple', 'tuple-set', 'percent', 'complex', 'complex-set'];
-  const NAMED_NOTATIONS = ['letter-list', 'fibonacci', 'repunit', 'smt-2014-recurrence'];
+  // An unreadable answer to a number problem that has a unit, a word or a variable in it, so that the
+  // line under the answer box can say what to leave out. Names such as sqrt and pi don't count.
+  const NUMBER_NAMES = /^(?:pi|sqrt|cbrt|root|choose|ln|log|exp|arctan|sin|cos|tan|fib|frac|infinity|e)+$/i;
   function wantsNumberOnly(slug, value) {
     const exact = exactKey(slug), text = String(value || '').trim();
-    if (!text || !exact || !NUMBER_FORMATS.includes(exact.format) || Array.isArray(exact.notation) || NAMED_NOTATIONS.includes(exact.notation)) return false;
-    try {
-      const parts = exact.alternatives ? splitExactList(text, exact.format === 'sequence' ? ';' : ',') : [text];
-      parts.forEach(part => exactValues(part, exact.format, exact.notation));
-      return false;
-    } catch (err) { return !!symbolicTex(text); }
+    if (!text || (exact ? !numbersOnly(exact) || readsAsKey(exact, text) :
+      !/^\d+$/.test(officialKey(slug) || '') || aimeValue(text) != null)) return false;
+    const words = text.replace(/^[A-Za-z]\s*=(?=.)/, '').replace(/\\[A-Za-z]+/g, ' ').match(/\p{L}+/gu) || [];
+    return words.some(word => word !== 'π' && !NUMBER_NAMES.test(word));
   }
   // Typing that stops in the middle of something readable: a sign, a bracket, a LaTeX command, the
   // start of a name ("sq", "an") or of "x = 12". The line about the form waits for a pause then.

@@ -194,7 +194,7 @@ window.AppPracticePage = function (app) {
   // The red line under the answer box, the same in Practice and Arena, for an answer whose form can't
   // be right. It shows at once, or after a pause when the typing may be on its way to a good answer.
   // Leaving the box doesn't hurry it: a line that appears during a press moves the button being pressed.
-  // Returns a function to call after each change: whether the answer could be read, and a note to add.
+  // Returns a function to call after each change: whether the answer could be read.
   function watchAnswerForm(input, slug) {
     const line = $content.querySelector('#practice-answer-error');
     let timer, text = '';
@@ -202,13 +202,12 @@ window.AppPracticePage = function (app) {
       clearTimeout(timer);
       if (input.isConnected) line.textContent = text;
     };
-    return (readable, note = '') => {
+    return readable => {
       clearTimeout(timer);
-      const wordy = practiceSessions.wantsNumberOnly(slug, input.value), wrong = wordy || !readable;
-      input.setAttribute('aria-invalid', String(wrong));
-      text = !wrong ? '' : 'This answer isn’t in the right form and can’t be marked correct.' +
-        (wordy ? ' Leave out units, words and variables.' : '') + note;
-      if (wrong && practiceSessions.unfinishedAnswer(slug, input.value)) {
+      input.setAttribute('aria-invalid', String(!readable));
+      text = readable ? '' : 'This answer isn’t in the right form and can’t be marked correct. ' +
+        (practiceSessions.wantsNumberOnly(slug, input.value) ? 'Leave out units, words and variables. ' : '') + 'This value has not been saved.';
+      if (!readable && practiceSessions.unfinishedAnswer(slug, input.value)) {
         line.textContent = '';
         timer = setTimeout(show, 700);
       } else show();
@@ -1059,6 +1058,9 @@ window.AppPracticePage = function (app) {
     if (!document.hidden) practiceSessions.resume(set);
     const mock = isMock(set);
     const finished = set.status === 'finished';
+    // Sets begun before 2026-12-26 may hold an answer such as "12 ways", which isn't saved any more.
+    if (!finished) for (const id of set.slugs)
+      if (!set.selfCheck?.[id] && practiceSessions.wantsNumberOnly(id, set.answers[id])) set.answers[id] = '';
     if (finished && !practiceReview) { renderPracticeResults(set); return; }
     if (finished && practiceReviewIndex != null && set.slugs[practiceReviewIndex]) set.current = practiceReviewIndex;
     // A review number past the set (or 0) shows the problem it was on, and the address names that
@@ -1149,16 +1151,12 @@ window.AppPracticePage = function (app) {
       if (set.status === 'finished' || practiceFinishConfirm) return;
       const slots = onlyPair ? set.slugs.slice(pair.start, pair.end) : set.slugs;
       const remaining = answerable.filter(id => slots.includes(id) && !set.answers[id]).length;
-      const wordy = answerable.filter(id => slots.includes(id) && !set.selfCheck?.[id] && practiceSessions.wantsNumberOnly(id, set.answers[id]))
-        .map(id => set.slugs.indexOf(id) + 1);
-      if (remaining || wordy.length) {
+      if (remaining) {
         const controller = new AbortController();
         practiceFinishConfirm = controller;
         const confirmed = await app.appConfirm({
-          title: remaining ? `${onlyPair ? 'Submit pair' : 'Finish'} with ${remaining} unanswered question${remaining === 1 ? '' : 's'}?` :
-            onlyPair ? 'Submit this pair?' : 'Finish this set?',
-          text: (wordy.length ? (wordy.length === 1 ? `Your answer to Problem ${wordy[0]} has a unit, a word or a variable where only numbers are read, so it would be marked incorrect. ` :
-            `Your answers to Problems ${wordy.join(', ')} have units, words or variables where only numbers are read, so they would be marked incorrect. `) : '') + (onlyPair ? 'Submitting opens the next pair. You can revisit these answers in review.' : 'Finishing submits this set and makes your answers read-only.'),
+          title: `${onlyPair ? 'Submit pair' : 'Finish'} with ${remaining} unanswered question${remaining === 1 ? '' : 's'}?`,
+          text: onlyPair ? 'Submitting opens the next pair. You can revisit these answers in review.' : 'Finishing submits this set and makes your answers read-only.',
           ok: onlyPair ? 'Submit pair' : 'Finish and review', signal: controller.signal
         });
         if (practiceFinishConfirm === controller) practiceFinishConfirm = null;
@@ -1231,13 +1229,12 @@ window.AppPracticePage = function (app) {
     $content.querySelector('#practice-answer')?.addEventListener('input', e => {
       const valid = practiceSessions.answer(set, slug, e.target.value, aime);
       if(sessionAdvanced())return;
-      if (showAnswerForm) showAnswerForm(valid, !valid && set.answers[slug] ? ' Your previous answer is still saved.' : '');
+      if (showAnswerForm) showAnswerForm(valid);
       else {
         e.target.setAttribute('aria-invalid', String(!valid));
         $content.querySelector('#practice-answer-error').textContent = valid ? '' : 'Use at most 60 characters. This value has not been saved.';
       }
-      if (valid) { schedulePracticeSave(); syncAnswerUI(); }
-      else if (clearAnswer) clearAnswer.disabled = !e.target.value && !set.answers[slug];
+      schedulePracticeSave(); syncAnswerUI();
     });
     if (answerInput) wirePracticeMathKeys(answerInput, paper ? undefined : exact);
     clearAnswer?.addEventListener('click', () => {

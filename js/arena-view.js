@@ -447,7 +447,7 @@
     if (!draft.trim()) return null;
     const numeric = !grade.exactKey(slug) && /^\d+$/.test(grade.officialKey(slug) || '');
     const set = {answers:{}, status:'active'};
-    if (grade.wantsNumberOnly(slug, draft) || !grade.answer(set, slug, draft, numeric)) return null;
+    if (!grade.answer(set, slug, draft, numeric)) return null;
     const outcome = grade.result(set, slug).toLowerCase();
     return ['correct','incorrect'].includes(outcome) ? {outcome, answer:set.answers[slug]} : null;
   }
@@ -642,7 +642,9 @@
   function showQuestion(ctx, box, id, p, slot, commit, isPlacement = false) {
     const exact = grade.exactKey(p.slug), numeric = !exact && /^\d+$/.test(grade.officialKey(p.slug) || '');
     const locked = !!slot.outcome, retry = !!slot.firstMiss;
-    const visibleAnswer = slot.draft || (locked && slot.firstMiss) || '';
+    // A draft in the wrong form, saved before 2026-12-26, isn't shown: nothing is saved in that form now.
+    const typed = exact || numeric, savedDraft = locked || !typed || gradeAnswer(p.slug,slot.draft) ? slot.draft : '';
+    const visibleAnswer = savedDraft || (locked && slot.firstMiss) || '';
     let response = box.querySelector('.arena-response');
     const opened = !response;
     if (opened) {
@@ -657,7 +659,7 @@
       ${exact || numeric ? `<label for="practice-answer">${ctx.escape(ctx.exactLabel(exact))}</label>
         <input id="practice-answer" type="text" maxlength="120" autocomplete="off" value="${ctx.escape(visibleAnswer)}" aria-describedby="arena-answer-status practice-answer-error" ${locked ? 'readonly' : ''}>${ctx.keypad()}` :
         ctx.choices({answers:{[p.slug]:visibleAnswer}},p.slug,locked)}
-      <button type="button" class="practice-answer-clear" data-clear ${locked || !slot.draft ? 'disabled' : ''}>Clear answer</button>
+      <button type="button" class="practice-answer-clear" data-clear ${locked || !savedDraft ? 'disabled' : ''}>Clear answer</button>
       <div class="arena-actions"><button type="submit" class="hp-btn arena-primary" ${locked || !gradeAnswer(p.slug, slot.draft) ? 'disabled' : ''}>Submit answer</button>
         ${isPlacement ? '<button type="button" class="hp-btn hp-btn-soft" data-giveup>Give up</button>' : ''}</div>
       <p id="arena-answer-status" class="arena-status arena-result-status" data-result="${locked ? slot.outcome : retry ? 'retry' : ''}" role="status">${locked ? statusLabel(slot.outcome) : ''}</p></form>`;
@@ -676,11 +678,12 @@
     const choices = [...form.querySelectorAll('[data-practice-answer]')], multi = grade.allowsMultipleChoices(p.slug);
     const clear = form.querySelector('[data-clear]');
     if (!opened) (input || choices[0])?.focus({preventScroll:true});
-    let draft = slot.draft, busy = false;
-    // An answer in the wrong form can't be submitted, so it never uses up a try.
+    let draft = savedDraft, busy = false;
+    // An answer in the wrong form can't be submitted, so it never uses up a try, and it isn't saved.
     const showAnswerForm = input && ctx.watchAnswerForm(input, p.slug);
     const canSubmit = () => !!gradeAnswer(p.slug, draft);
     const showForm = () => showAnswerForm?.(!draft.trim() || canSubmit());
+    const saveDraft = () => A.saveDraft(id, p.slug, !input || canSubmit() ? draft : '', retry);
     showForm();
     function writeDraft(value) {
       draft = value;
@@ -689,7 +692,7 @@
       status.textContent = '';
       showForm();
       choices.forEach(b => b.setAttribute('aria-checked', String(draft.includes(b.dataset.practiceAnswer))));
-      A.saveDraft(id, p.slug, value, retry).catch(() => saveError(form));
+      saveDraft().catch(() => saveError(form));
     }
     for (const button of choices) button.onclick = () => {
       const letter = button.dataset.practiceAnswer;
@@ -724,7 +727,7 @@
       if (await ctx.confirm({title:'Give up on this problem?', text:'This ends your tries for this question.', ok:'Give up'}))
         finish({outcome:'incorrect', answer:''});
     };
-    if (isPlacement) return () => A.saveDraft(id,p.slug,draft,retry);
+    if (isPlacement) return saveDraft;
   }
   function estimatedDifficulty(items) {
     const average = items.reduce((sum,item) => sum + item.elo,0) / items.length;
