@@ -25,7 +25,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
-| Claude | Five inconsistencies in the interface, and the rule that marks where the textbooks look different | PRLINK | 2026-12-26 |
+| Claude | Five inconsistencies in the interface, and the rule that marks where the textbooks look different | [#835](https://github.com/Almond200/CompMath2.0/pull/835) | 2026-12-26 |
 | Claude | The student walk-through and its four repairs: recommended practice at the student's level, a running rated set on Home, the first suggested topic, a tip for number answers with units or words | [#833](https://github.com/Almond200/CompMath2.0/pull/833), [#834](https://github.com/Almond200/CompMath2.0/pull/834) | 2026-12-26 |
 | Claude | Every guide read in full: contradictions, repeats and outdated statements corrected; what was left of the audit checked against the app | [#832](https://github.com/Almond200/CompMath2.0/pull/832) | 2026-12-26 |
 | Claude | A card for Landau's Theorem; the owner's decisions on the scan recorded; the full width of search, tag pages and Settings restored; the search box keeps your place; a device check | [#828](https://github.com/Almond200/CompMath2.0/pull/828) to [#831](https://github.com/Almond200/CompMath2.0/pull/831) | 2026-12-26 |
