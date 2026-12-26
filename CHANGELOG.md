@@ -2,6 +2,10 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**A quick check of the day's new features, with two repairs (Claude, 2026-12-26; asked for by the owner).** The features of pull requests #833 to #848 were tried together in the app, in the orders a student might meet them: leaving a set halfway, reloading, two tabs, full storage, and importing the same file twice.
+- *Home:* a rated set whose problems were all finished still said "Resume rated set" with a running clock when the student left within the three seconds before it is submitted. The line now reads "View rated set results", with "Finished", or "Time is up" when the time has run out.
+- *Results with a self-check:* the same answer was "Awaiting self-check" at the top and "Awaiting grading" in the bar below. Both say "Awaiting self-check" now.
+
 **Deleting an answer in the textbooks works (Claude, 2026-12-26; asked for by the owner).**
 - *Typed answers:* emptying an answer box now deletes the saved answer, its feedback and its open solution. Before, only the feedback was hidden, and the old answer came back after a reload. An answer that is changed but not checked is still not saved, so a reload brings back the last checked one.
 - *The first pass line* changes as soon as an answer is deleted, for example from 6 of 6 to 5 of 6. It counts only answers that were marked right or wrong.
