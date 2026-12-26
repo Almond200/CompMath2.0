@@ -303,6 +303,8 @@ for _b in (50, 60, 80):
 V["pp-mbmt15"] = 4
 _h2 = 4**2 - sp.Rational(6, 2)**2; V["pp-pumac25"] = sp.Rational(6, 2) * sp.sqrt(_h2)
 
+# The app compares fractions exactly, so a rational value is given as it is, not as a rounded decimal.
+num = lambda v: v if isinstance(v, sp.Rational) else sp.N(v, 15)
 for iid, it in items.items():
     if it["answer"] is None: continue
     if iid not in V: errors.append(f"{iid}: no independent verification"); continue
@@ -310,7 +312,7 @@ for iid, it in items.items():
         want = V[iid] if isinstance(V[iid], str) else LETTER.get(it["slug"], (None,))[0]
         if it["answer"] != want: errors.append(f"{iid}: chapter choice {it['answer']} != verified {V[iid]}")
         continue
-    if not same(it["answer"], sp.N(V[iid], 15)): errors.append(f"{iid}: chapter answer {it['answer']} != verified {V[iid]}")
+    if not same(it["answer"], num(V[iid])): errors.append(f"{iid}: chapter answer {it['answer']} != verified {V[iid]}")
 for iid, it in items.items():
     if it["slug"]:
         live = keys.get(it["slug"])
@@ -324,7 +326,7 @@ for iid, it in items.items():
             letter, val = MC[it["slug"]]
             if live != letter: errors.append(f"{iid}: live key {live} != {letter}")
             if iid in V and sp.simplify(V[iid] - val) != 0: errors.append(f"{iid}: verified value disagrees with choice {letter}")
-        elif not same(live, sp.N(V[iid], 15)): errors.append(f"{iid}: live key {live} != verified {V[iid]}")
+        elif not same(live, num(V[iid])): errors.append(f"{iid}: live key {live} != verified {V[iid]}")
 for e_ in errors: print("ERROR:", e_)
 print(f"{len(V)} values verified; {sum(1 for i in items.values() if i['answer'])} answered items; {'failed' if errors else 'passed'}")
 sys.exit(1 if errors else 0)

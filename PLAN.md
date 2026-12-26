@@ -18,7 +18,7 @@ How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand 
 - **The problems** are filed in the topic tree, rated and, except for a few, keyed. Special:Statistics in the app has the current counts.
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
-**New on Learn:** Quizzes (six, of ten questions) and Flashcards (four packs, of eight formulas), approved and asked for by the owner on 2026-12-26 (CONVENTIONS §16, "Quizzes and Flashcards"). The owner expects to refine them later; start nothing more on them, new sets included, until asked.
+**New on Learn:** 14 Quizzes of ten questions and 12 Flashcard packs of eight formulas, asked for by the owner on 2026-12-26 (CONVENTIONS §16, "Quizzes and Flashcards"). Their second version, with a page before each set, options and See all, is from the same day. The owner has not called them final; start nothing more on them, new sets included, until asked.
 
 **Running:** nothing here. Other chats' work is in WHO-DOES-WHAT.md. The four repairs from the student walk-through of 2026-12-26 are done, and so are the tests of what it left out, with three repairs (CHANGELOG); only Safari itself is still untried.
 

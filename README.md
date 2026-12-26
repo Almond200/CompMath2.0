@@ -182,7 +182,7 @@ js/data/problems/mock-extras.js  ten separately attributed HMMT prompts/answer v
 js/data/topic-tree.js          the topic tree, generated from TOPIC-TREE.md by tools/build-topic-tree.py
 js/textbooks.js                the textbooks (Learn): pages, answers and book search
 js/textbook-progress.js        the textbooks' saved progress
-js/study-sets.js               Quizzes and Flashcards (Learn): their panels and pages
+js/study-sets.js               Quizzes and Flashcards (Learn): their panels, See all, the page before a set, and the set
 js/data/study-sets.js          their questions, answers and formulas
 js/arena.js, js/arena-view.js  Arena: its ratings and choice of problems, and its pages
 js/learning-activity.js        one record of what was practised, across Practice and the experimental Flashcards and Quiz
