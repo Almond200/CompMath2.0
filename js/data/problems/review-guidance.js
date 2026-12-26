@@ -37700,5 +37700,1706 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "1999-ahsme-3": {
+    "insight": "Halfway between two numbers means their average, not the fraction with the average denominator.",
+    "check": "1/8 = 10/80 and 1/10 = 8/80, and 9/80 sits exactly between them.",
+    "diagnostic": {
+      "question": "Which step in finding the midpoint needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Turning halfway into an average",
+          "task": "Write the number halfway between 3 and 11 as a calculation, then do the same with the two fractions."
+        },
+        "carelessness": {
+          "label": "Adding the fractions",
+          "task": "Write both fractions over 80 before you add them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your answer with 1/8 and 1/10 as decimals and check that it is equally far from both."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-ahsme-5": {
+    "practiceCard": "percent-change",
+    "insight": "Each discount acts on the price before it, so the factors multiply.",
+    "check": "For a suggested price of 100 dollars, the marked price is 70 and Alice paid 35.",
+    "diagnostic": {
+      "question": "Which step in following the two discounts needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning a discount into a factor",
+          "task": "Write the price after a 30% discount as a multiple of the old price.",
+          "card": "percent-change"
+        },
+        "carelessness": {
+          "label": "Taking half of the right price",
+          "task": "Start with 100 dollars and write down the price after each step."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method on a book with a suggested price of 100 dollars."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-ahsme-9": {
+    "practiceCard": "palindromes",
+    "insight": "The speed limit bounds the distance, and the largest palindrome inside that bound gives the greatest average.",
+    "check": "211 miles in 3 hours is under 225, while the next palindrome, 30103, would need 311 miles.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest average speed needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Listing the next palindromes",
+          "task": "Raise the middle digit of 29792 step by step, and say what happens after 29992.",
+          "card": "palindromes"
+        },
+        "starting": {
+          "label": "Bounding the distance",
+          "task": "Find the farthest she can drive in three hours at 75 miles per hour.",
+          "card": "average-speed"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your final reading is a palindrome and that the trip is at most 225 miles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-ahsme-19": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The Pythagorean theorem becomes a product of two integers equal to 57, which leaves only two cases.",
+    "check": "With AD = 8 and AB = 11, BD squared is 121 - 64 = 57.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the equal sides",
+          "task": "Mark AD = x and CD = y, and write AB with them.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Turning the equation into a product",
+          "task": "Expand (x + y)^2 = x^2 + 57 and factor what is left.",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "Checking every factor pair",
+          "task": "List both ways to write 57 as a product and solve for x and y each time."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your AC with the right triangle ABD, whose leg BD squared is 57."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-ahsme-20": {
+    "practiceCard": "averages-to-totals",
+    "insight": "A term equal to the current mean leaves the mean as it was, so the sequence is constant from the third term on.",
+    "check": "The mean of 19 and 179 is 99, and the mean of 19, 179 and 99 is 99 again.",
+    "diagnostic": {
+      "question": "Which step in finding the second term needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing that the sequence stops changing",
+          "task": "Take first terms 2 and 10 and work out the next three terms."
+        },
+        "concept": {
+          "label": "Working from a mean to a total",
+          "task": "If two numbers have mean 99, say what their sum is.",
+          "card": "averages-to-totals"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Start with your second term and compute the sequence up to the ninth term."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-ahsme-26": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "The angle condition factors into a short list of polygons, and each shared side is lost twice from the perimeter.",
+    "check": "Two regular 12-gons and a triangle have angles 150 + 150 + 60 = 360 and perimeter 12 + 12 + 3 - 6 = 21.",
+    "diagnostic": {
+      "question": "Which step in finding the largest perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the angle condition",
+          "task": "Write the interior angle of a regular n-gon and add the three angles at A.",
+          "card": "polygon-angle-sums"
+        },
+        "concept": {
+          "label": "Solving in integers",
+          "task": "Clear the denominators in 4/n + 2/k = 1 and factor.",
+          "card": "sfft"
+        },
+        "carelessness": {
+          "label": "Counting the shared sides",
+          "task": "Sketch three polygons around a point and count how many sides lie inside the figure."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your three interior angles add to 360 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-ahsme-1": {
+    "practiceCard": "forced-entries",
+    "insight": "Only three pairs can stand side by side, and only one chain of three can fill the top row.",
+    "check": "Read the finished figure: 7 and 7, then 4 and 4 in the top row, 3 and 3 below, and 0 and 0, 8 and 8 between the rows.",
+    "diagnostic": {
+      "question": "Which step in placing the rectangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Matching right sides with left sides",
+          "task": "List the right label of each rectangle and look for the same number among the left labels.",
+          "card": "forced-entries"
+        },
+        "concept": {
+          "label": "Building the row of three",
+          "task": "Join the matching pairs into a chain and see which rectangles it uses."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check every shared side in your arrangement, including the two between the rows."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-ahsme-2": {
+    "practiceCard": "placing-digits-extremes",
+    "insight": "The numerator and the denominator use different digits here, so each can be made extreme on its own.",
+    "check": "17/1 = 17, and no choice has a larger numerator or a smaller denominator.",
+    "diagnostic": {
+      "question": "Which step in making the fraction largest needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Making the denominator small",
+          "task": "Find two different digits with the smallest possible sum.",
+          "card": "placing-digits-extremes"
+        },
+        "carelessness": {
+          "label": "Keeping the four digits different",
+          "task": "List the four digits you used and check that none repeats."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare the value of your fraction with (9 + 8)/(1 + 0)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-ahsme-4": {
+    "practiceCard": "defined-operation",
+    "insight": "Each inner bracket is a single number, and all three of them equal 1.",
+    "check": "In each inner bracket the third number is the sum of the first two, so its value is 1.",
+    "diagnostic": {
+      "question": "Which step in evaluating the nested symbol needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Starting with the inner brackets",
+          "task": "Replace each inner bracket with its value before you touch the outer one."
+        },
+        "concept": {
+          "label": "Reading the definition",
+          "task": "Say which entry is the denominator, then work out [5,3,4].",
+          "card": "defined-operation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Work out the three inner values again and put them in the definition one at a time."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-ahsme-10": {
+    "insight": "The side of the large square is a length plus a width, which is half a rectangle's perimeter.",
+    "check": "With rectangles 5 by 2, the small square is 3 by 3 and 4 * 10 + 9 = 49.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the large square needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading the side of the large square",
+          "task": "Follow the top edge in the figure and name the two pieces it consists of."
+        },
+        "recognition": {
+          "label": "Seeing that l and w are not needed",
+          "task": "Say what 2(l + w) = 14 tells you about l + w."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your answer with rectangles that are 4 by 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-ahsme-11": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Each pair of vertices gives a circle, but the two diagonals give the same one.",
+    "check": "The centers are the midpoints of the four sides and the center of the rectangle, five points in all.",
+    "diagnostic": {
+      "question": "Which step in counting the circles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Listing the diameters",
+          "task": "Write down every pair of vertices of the rectangle ABCD.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Finding circles counted twice",
+          "task": "Compare the midpoints and the lengths of the two diagonals."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Name the center of each circle you counted and check that no two circles agree."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-ahsme-15": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "A regular hexagon is six equilateral triangles, and areas of similar figures go with the square of the side.",
+    "check": "(sqrt(3)/4) * 6 = (3 sqrt(3))/2, which is the area of a regular hexagon of side 1.",
+    "diagnostic": {
+      "question": "Which step in comparing the two sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Splitting the hexagon",
+          "task": "Join the center of the hexagon to its vertices and name the triangles you see.",
+          "card": "regular-hexagon-area"
+        },
+        "concept": {
+          "label": "Going from areas to lengths",
+          "task": "If one equilateral triangle has 9 times the area of another, compare their sides.",
+          "card": "similar-figures-ratios"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take a hexagon of side 1, find its area, and solve for the side of the triangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-ahsme-16": {
+    "practiceCard": "circle-basics",
+    "insight": "Each region is half of the large circle with one semicircle added and the other taken away.",
+    "check": "For a = b the two regions are the same shape, and the ratio is 1.",
+    "diagnostic": {
+      "question": "Which step in comparing the two regions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Describing each region with semicircles",
+          "task": "Say which semicircle is added to the upper half and which is taken away."
+        },
+        "concept": {
+          "label": "Using the area of a semicircle",
+          "task": "Write the area of a semicircle with diameter d, not radius d.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Simplifying the ratio",
+          "task": "Expand (a + b)^2 - b^2 + a^2 and factor out 2a."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try a = 2 and b = 4 and compute both areas."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-ahsme-27": {
+    "practiceCard": "casework-method",
+    "insight": "The surface has two kinds of squares: faces of the small cubes that can still be seen, and walls inside their tunnels.",
+    "check": "Glue 20 pieces of surface 72: 1440 minus twice the 24 hidden contacts of 8 squares, 1440 - 384 = 1056.",
+    "diagnostic": {
+      "question": "Which step in counting the surface needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Solving one small cube first",
+          "task": "Find the surface of a 3 by 3 by 3 cube after its seven middle cubes are removed."
+        },
+        "concept": {
+          "label": "Using the same count on the large scale",
+          "task": "Count the 3 by 3 faces that are visible after the first step."
+        },
+        "carelessness": {
+          "label": "Losing the middle squares",
+          "task": "Say how many unit squares are left on a 3 by 3 face after the second step."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the hidden contacts between the 20 small cubes and subtract them from 20 separate surfaces."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-ahsme-29": {
+    "practiceCard": "distance-midpoint",
+    "insight": "The lattice points just outside the square hold its sides back, and tilting the square lets each side reach as far as it can.",
+    "check": "The square of side sqrt(5) has area 5, more than the area 4 of the largest upright one.",
+    "diagnostic": {
+      "question": "Which step in finding the largest square needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing the three points",
+          "task": "Draw three lattice points in an L and mark the lattice points around them."
+        },
+        "concept": {
+          "label": "Bounding the side",
+          "task": "Find the distance between two outside points that lie beyond opposite sides.",
+          "card": "distance-midpoint"
+        },
+        "recognition": {
+          "label": "Tilting the square",
+          "task": "Compare an upright square with one whose sides have slopes 1/2 and -2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw your square on grid paper and count the lattice points strictly inside it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-ahsme-4": {
+    "practiceCard": "percent-change",
+    "insight": "The two percents are measured from c, so they cannot be subtracted to compare a with b.",
+    "check": "With c = 100, a is 150 and b is 125, and 20% of 125 is 25.",
+    "diagnostic": {
+      "question": "Which step in comparing a with b needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing a percent increase as a factor",
+          "task": "Write a and b as multiples of c.",
+          "card": "percent-change"
+        },
+        "recognition": {
+          "label": "Choosing the right base",
+          "task": "Say which number is the 100% in the sentence \"a is what percent larger than b\"."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method with c = 100."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-ahsme-5": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "The width of the large rectangle can be read in two ways, and that fixes the shape of the small ones.",
+    "check": "The small rectangles are 16 by 24, and the large one is 48 by 40 with perimeter 176.",
+    "diagnostic": {
+      "question": "Which step in finding the small perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading one side in two ways",
+          "task": "Write the top edge and the bottom edge of the large rectangle with w and l."
+        },
+        "concept": {
+          "label": "Using the ratio of the sides",
+          "task": "From 3w = 2l, write w and l as multiples of one number k.",
+          "card": "setting-up-proportions"
+        },
+        "carelessness": {
+          "label": "Finding the height",
+          "task": "Say which sides of the small rectangles add up to the height of the figure."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the figure with your numbers and check that its perimeter is 176."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-ahsme-6": {
+    "practiceCard": "alternating-sum-grouping",
+    "insight": "Neighboring terms with opposite signs add to -1, so the sum only needs the number of pairs.",
+    "check": "The average of the first two terms is -0.5 already, and so is the average of the first four.",
+    "diagnostic": {
+      "question": "Which step in finding the average needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Pairing the terms",
+          "task": "Add the first two terms, then the next two, and compare.",
+          "card": "alternating-sum-grouping"
+        },
+        "carelessness": {
+          "label": "Counting pairs and terms",
+          "task": "Say how many pairs 200 terms make, and by which number you divide at the end."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the average of the first 6 terms with your method and by adding directly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-ahsme-19": {
+    "practiceCard": "tangent-facts",
+    "insight": "The point of tangency splits the hypotenuse into two tangent lengths that can also be read on the axes.",
+    "check": "The hypotenuse splits into 1.366 and 0.634, which add to 2.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Marking the tangent lengths",
+          "task": "Mark the points where the circle touches the axes and write their distances from A, B and C with r.",
+          "card": "tangent-facts"
+        },
+        "concept": {
+          "label": "Finding the sides of the triangle",
+          "task": "Write the three sides of a 30-60-90 triangle whose short leg is 1.",
+          "card": "special-right-triangles"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that the center (r, r) has distance r from the line through B and C."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-ahsme-21": {
+    "practiceCard": "log-rules",
+    "insight": "The logarithm is rational for every power of 2, not only for the powers of 8.",
+    "check": "log base 8 of 4 is 2/3, because 8 to the power 2/3 is 4.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Finding the numbers that count",
+          "task": "Decide whether log base 8 of 2, 4, 6 and 8 is rational."
+        },
+        "concept": {
+          "label": "Evaluating the logarithm of a power of 2",
+          "task": "Write 2^k as a power of 8.",
+          "card": "log-rules"
+        },
+        "carelessness": {
+          "label": "Stopping at the right power",
+          "task": "List the powers of 2 up to 1997 and count them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your sum with the numbers up to 16 by listing every nonzero f(n)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-ahsme-23": {
+    "practiceCard": "cube-nets",
+    "insight": "Three squares and three half squares are the faces of a cube with one corner sliced off.",
+    "check": "The slice has sides sqrt(2), the diagonals of the unit squares, as the triangle G needs.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Recognizing the solid",
+          "task": "Say what the three right triangles would be if their missing halves were added.",
+          "card": "cube-nets"
+        },
+        "concept": {
+          "label": "Finding the volume of the corner",
+          "task": "Choose a right triangle as the base of the cut corner and find the height over it.",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Sketch a cube, mark three neighbors of one vertex, and cut along the triangle they form."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-ahsme-26": {
+    "practiceCard": "inscribed-angle-theorem",
+    "insight": "An angle that is half of a central angle puts C on the circle around P.",
+    "check": "The diameter through D is cut into pieces 1 and 5, and 1 * 5 = 5.",
+    "diagnostic": {
+      "question": "Which step in finding the product AD * CD needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the circle",
+          "task": "Say what an angle of half the size of APB, standing on AB, tells you about C.",
+          "card": "inscribed-angle-theorem"
+        },
+        "concept": {
+          "label": "Using the product along chords",
+          "task": "Extend BP to a diameter and find the two pieces that D cuts it into.",
+          "card": "power-of-a-point"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the circle around P with radius 3 and measure AD and CD for one choice of A."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-ahsme-29": {
+    "practiceCard": "digit-sum-carries",
+    "insight": "Without carrying, each digit of 1/7 counts the summands that have a 1 in that place.",
+    "check": "The largest digit in the period 142857 is 8, so seven summands are too few and eight are enough.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number of summands needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Dividing by 7",
+          "task": "Write the numbers 0.7, 7.07 and 1 after dividing each by 7."
+        },
+        "concept": {
+          "label": "Ruling out carries",
+          "task": "Say how large the total in one decimal place can be with seven summands.",
+          "card": "digit-sum-carries"
+        },
+        "carelessness": {
+          "label": "Showing that eight are enough",
+          "task": "Write eight numbers with digits 0 and 1 whose sum starts 0.142857."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your summands place by place against 0.142857."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1996-ahsme-2": {
+    "practiceCard": "assume-all-one-kind",
+    "insight": "Start from ten ordinary days and see how much each exceptional day adds.",
+    "check": "Three days at 5 dollars and seven at 3 dollars make 15 + 21 = 36.",
+    "diagnostic": {
+      "question": "Which step in counting the exceptional days needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Starting from ordinary days only",
+          "task": "Find what Walter would earn if none of his days were exceptional.",
+          "card": "assume-all-one-kind"
+        },
+        "carelessness": {
+          "label": "Using the difference",
+          "task": "Say how much more an exceptional day pays, not how much it pays."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your two kinds of days add to 10 days and 36 dollars."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1996-ahsme-3": {
+    "insight": "The inner factorial comes first: (3!)! is 6!, which is 720.",
+    "check": "720/6 = 120.",
+    "diagnostic": {
+      "question": "Which step in evaluating the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Working from the inside",
+          "task": "Replace 3! with its value in the numerator and in the denominator."
+        },
+        "concept": {
+          "label": "Cancelling in a factorial",
+          "task": "Write 6! as 6 times another factorial."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the numerator and the denominator separately, then divide."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1996-ahsme-4": {
+    "practiceCard": "mean-median-mode",
+    "insight": "The three unknown numbers do the most for the median when they all stand above it.",
+    "check": "With 9, 9, 9 added, the list is 3, 5, 5, 7, 8, 9, 9, 9, 9 and its middle number is 8.",
+    "diagnostic": {
+      "question": "Which step in making the median as large as possible needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the middle place",
+          "task": "Say which place in the ordered list is the median of nine numbers.",
+          "card": "mean-median-mode"
+        },
+        "starting": {
+          "label": "Choosing the unknown numbers",
+          "task": "Decide whether the unknown numbers should be small or large, and why."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the full ordered list of nine numbers and mark the middle one."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1996-ahsme-8": {
+    "practiceCard": "exponent-laws",
+    "insight": "Dividing the equations removes the unknown factor k and leaves one power of 2.",
+    "check": "With 2^r = 5, k = 3/5 and k * 4^r = (3/5) * 25 = 15.",
+    "diagnostic": {
+      "question": "Which step in solving for r needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Removing k",
+          "task": "Divide one equation by the other and simplify the left side."
+        },
+        "concept": {
+          "label": "Dividing the powers",
+          "task": "Write 4^r as a power of 2 and divide by 2^r.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Writing the exponent as a logarithm",
+          "task": "Solve 2^x = 7 with a logarithm.",
+          "card": "log-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find k from your r and check both equations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1996-ahsme-11": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Every segment reaches the same distances from the center, so together they fill a ring.",
+    "check": "The ring's area is pi times the square of half the segment, 1 * 1, whatever the radius of the circle is.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the region needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the farthest points",
+          "task": "Draw one segment and find how far its endpoints are from the center.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Seeing the region",
+          "task": "Imagine the segment turning around the circle and describe the points it covers."
+        },
+        "concept": {
+          "label": "Finding the area of the ring",
+          "task": "Subtract the areas of the two circles.",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that no point of a segment lies inside the circle of radius 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1996-ahsme-15": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "Each triangle's height is half of the other side of the rectangle, so the rectangle's sides cancel.",
+    "check": "The diagonals cut the rectangle into four equal triangles. A is one n-th of one of them and B is one m-th.",
+    "diagnostic": {
+      "question": "Which step in comparing the triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the height from the center",
+          "task": "Say how far the center is from each side of an s by t rectangle."
+        },
+        "concept": {
+          "label": "Writing both areas",
+          "task": "Use the base s/n for A and t/m for B.",
+          "card": "triangle-area-standard"
+        },
+        "carelessness": {
+          "label": "Keeping the ratio the right way up",
+          "task": "With more parts, a triangle gets smaller. Check this against your ratio."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try a 5 by 7 rectangle with n = 5 and m = 7 and compute both areas."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1996-ahsme-18": {
+    "practiceCard": "tangent-facts",
+    "insight": "The two radii make similar right triangles, which locate the point where the tangent meets the x-axis.",
+    "check": "The line x + 2 sqrt(2) y = 8 has distance 6/3 = 2 from (2, 0) and 3/3 = 1 from (5, 0).",
+    "diagnostic": {
+      "question": "Which step in finding the y-intercept needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing the radii",
+          "task": "Draw the radii to both points of tangency and mark the right angles.",
+          "card": "tangent-facts"
+        },
+        "concept": {
+          "label": "Finding where the line meets the x-axis",
+          "task": "Compare the two right triangles that share the angle at that point.",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "Finding the slope",
+          "task": "Use the right triangle with hypotenuse 6 and leg 2 to find the third side.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your line has distance 2 from (2, 0) and distance 1 from (5, 0)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1996-ahsme-20": {
+    "practiceCard": "tangent-facts",
+    "insight": "A string pulled tight around the circle follows two tangents and the arc between them.",
+    "check": "The path is about 22.6, a little more than the straight distance 20.",
+    "diagnostic": {
+      "question": "Which step in finding the shortest path needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the shape of the path",
+          "task": "Imagine a string pulled tight from one point to the other around the circle, and draw it."
+        },
+        "starting": {
+          "label": "Finding the tangent length",
+          "task": "Use the radius to the point of tangency as a leg of a right triangle.",
+          "card": "tangent-facts"
+        },
+        "concept": {
+          "label": "Finding the angle of the arc",
+          "task": "Take the two angles of the right triangles away from the straight angle at the center.",
+          "card": "special-right-triangles"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your length with the straight distance 20 and with the path over the point (6, 8) shifted by a radius."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1996-ahsme-21": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Both angles depend on the angle at A, and that dependence cancels when they are added.",
+    "check": "For an angle of 40 degrees at A, C is 70 and D is 65, which add to 135.",
+    "diagnostic": {
+      "question": "Which step in adding the two angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Naming one angle",
+          "task": "Call the angle BAC x and mark every angle you can write with it."
+        },
+        "concept": {
+          "label": "Using the equal sides",
+          "task": "Write the base angles of an isosceles triangle with its apex angle.",
+          "card": "isosceles-triangle"
+        },
+        "carelessness": {
+          "label": "Choosing the right base angles",
+          "task": "Say which vertex is the apex in each of the two isosceles triangles."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Choose an angle at A, work out C and D as numbers, and add them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1996-ahsme-30": {
+    "practiceCard": "law-cosines-60-120",
+    "insight": "A side 3 and a side 5 together take up a third of the circle, which fixes the radius.",
+    "check": "360/49 is about 7.35, longer than 5 and shorter than the diameter, about 8.08.",
+    "diagnostic": {
+      "question": "Which step in finding the dividing chord needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the arcs",
+          "task": "Add the six arcs and find how much one side 3 and one side 5 take up together."
+        },
+        "concept": {
+          "label": "Finding the radius",
+          "task": "Put a side 3 next to a side 5 and find the third side of that triangle.",
+          "card": "law-cosines-60-120"
+        },
+        "recognition": {
+          "label": "Reaching the chord of three equal arcs",
+          "task": "Write the chord with the sine of three times an angle and expand it.",
+          "card": "triple-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the angles as decimals and check that the six arcs add to 360 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1995-ahsme-1": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Points above the old average are spread over all the scores, the new one included.",
+    "check": "258 + 90 = 348, and 348/4 = 87.",
+    "diagnostic": {
+      "question": "Which step in finding the change needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the old average",
+          "task": "Add the three scores and divide by 3.",
+          "card": "averages-to-totals"
+        },
+        "carelessness": {
+          "label": "Dividing by the new count",
+          "task": "Say how many scores the new average is taken over."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute both averages from the totals and subtract."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1995-ahsme-3": {
+    "insight": "Prices just below a round number are easier to add as the round number less a few cents.",
+    "check": "29.98 * 3 = 89.94, and 89.94 + 9.98 = 99.92.",
+    "diagnostic": {
+      "question": "Which step in comparing the two prices needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rounding each price up",
+          "task": "Write each amount as a round number of dollars less some cents."
+        },
+        "carelessness": {
+          "label": "Counting the missing cents",
+          "task": "Say how many of the four amounts are 2 cents short."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add the four amounts directly and subtract from 99.99."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1995-ahsme-4": {
+    "practiceCard": "percent-change",
+    "insight": "Both M and N can be written as multiples of P, which then cancels.",
+    "check": "With P = 100, Q = 20, M = 6 and N = 50, and 6/50 = 3/25.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing one quantity for all",
+          "task": "Write Q, then M, as a multiple of P.",
+          "card": "percent-change"
+        },
+        "carelessness": {
+          "label": "Dividing the fractions",
+          "task": "Divide 3/50 by 1/2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take P = 100 and work out Q, M and N."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1995-ahsme-5": {
+    "practiceCard": "estimating-answers",
+    "insight": "The conversion factor for area is 144, the square of 12.",
+    "check": "The exact product is 51,840,000.",
+    "diagnostic": {
+      "question": "Which step in estimating the number of ants needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Converting an area",
+          "task": "Draw a square foot, mark the inches on two sides, and count the square inches."
+        },
+        "starting": {
+          "label": "Estimating the product",
+          "task": "Round each factor and count the zeros.",
+          "card": "estimating-answers"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Convert the two sides of the field to inches first and multiply those."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1995-ahsme-21": {
+    "practiceCard": "thales-theorem",
+    "insight": "Every other diameter of the circle on the given diagonal completes a rectangle.",
+    "check": "The five other diagonals end at (5,0), (0,5), (3,4), (-3,4) and (-4,3) and their opposites.",
+    "diagnostic": {
+      "question": "Which step in counting the rectangles needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Finding where the other vertices lie",
+          "task": "Say what a right angle over the given diagonal tells you about the vertex.",
+          "card": "thales-theorem"
+        },
+        "concept": {
+          "label": "Listing lattice points",
+          "task": "Find all integer solutions of x^2 + y^2 = 25.",
+          "card": "circle-equation"
+        },
+        "carelessness": {
+          "label": "Counting rectangles, not points",
+          "task": "Each rectangle uses two of the points. Pair them up."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check one of your rectangles by multiplying the slopes of two neighboring sides."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1995-ahsme-22": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The two legs of the missing corner are differences between sides, and 5, 12, 13 shows up among them.",
+    "check": "Around the pentagon the sides are 31, 20, 13, 19, 25, and 20 + 5 = 25, 19 + 12 = 31.",
+    "diagnostic": {
+      "question": "Which step in rebuilding the rectangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing the cut corner",
+          "task": "Sketch the rectangle, cut a corner, and label which sides keep their full length."
+        },
+        "concept": {
+          "label": "Finding the legs",
+          "task": "Look for two differences of the given lengths that make a right triangle with a third length.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Subtracting the right area",
+          "task": "Compute the area of the triangle that was cut off.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that opposite sides of your rectangle are equal once the corner is put back."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1995-ahsme-23": {
+    "practiceCard": "triangle-inequality",
+    "insight": "Either k or 15 can be the side opposite the obtuse angle.",
+    "check": "k = 10 gives 121 + 100 = 221 < 225, and k = 11 gives 242 > 225. k = 18 gives 324 < 346, and k = 19 gives 361 > 346.",
+    "diagnostic": {
+      "question": "Which step in counting the obtuse triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the possible k",
+          "task": "Use the triangle inequality to find the smallest and largest k.",
+          "card": "triangle-inequality"
+        },
+        "concept": {
+          "label": "Testing for an obtuse angle",
+          "task": "Compare the square of the longest side with the sum of the other two squares.",
+          "card": "triangle-type-by-sides"
+        },
+        "recognition": {
+          "label": "Remembering the second case",
+          "task": "Say which side is the longest when k is 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Go through k = 5 to 25 and mark each triangle as acute, right or obtuse."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1995-ahsme-28": {
+    "practiceCard": "chord-length",
+    "insight": "The distance of each chord from the center fixes the circle, and then the middle chord follows.",
+    "check": "25 + 25 = 50 and 49 + 1 = 50. The middle chord, about 13.6, lies between 10 and 14.",
+    "diagnostic": {
+      "question": "Which step in finding the middle chord needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing the half chords",
+          "task": "Draw the radius to an end of each chord and the perpendicular from the center.",
+          "card": "chord-length"
+        },
+        "concept": {
+          "label": "Finding the center",
+          "task": "Write the radius squared in two ways and solve for the distance d."
+        },
+        "carelessness": {
+          "label": "Going back to the full chord",
+          "task": "The right triangle gives half of the chord. Square the whole chord."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that both given chords lead to the same radius."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1994-ahsme-2": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Both rows are cut by the same line, so the areas in both rows have the same ratio.",
+    "check": "The products along the diagonals agree: 6 * 35 = 210 = 14 * 15.",
+    "diagnostic": {
+      "question": "Which step in finding the missing area needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the common ratio",
+          "task": "Compare the widths of the two top rectangles with their areas."
+        },
+        "concept": {
+          "label": "Using it in the second row",
+          "task": "Set up a proportion with 35 and the missing area.",
+          "card": "setting-up-proportions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Choose lengths for the sides that fit the three given areas and compute the fourth."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1994-ahsme-8": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Equal sides that meet at right angles split the figure into equal squares.",
+    "check": "The seven rows have seven squares in the middle, and 1 + 3 + 5 + 7 + 5 + 3 + 1 = 25.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the side length",
+          "task": "Divide the perimeter by the number of sides."
+        },
+        "concept": {
+          "label": "Cutting the figure into squares",
+          "task": "Draw horizontal lines through the corners and count the squares in each row.",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "Using the area of one square",
+          "task": "Say what area a square with side 2 has."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put a large square around the figure and subtract the four missing corners."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1994-ahsme-10": {
+    "practiceCard": "defined-operation",
+    "insight": "The order a < b < c < d < e decides each comparison, one pair at a time.",
+    "check": "With the values 1 to 5 the expression is M(M(1, 2), m(4, 1)) = M(2, 1) = 2.",
+    "diagnostic": {
+      "question": "Which step in evaluating the expression needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Starting inside",
+          "task": "Replace m(b, c) and m(a, e) with single letters first."
+        },
+        "concept": {
+          "label": "Keeping M and m apart",
+          "task": "Say in words what M and m do, then work out M(3, 8) and m(3, 8).",
+          "card": "defined-operation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put in the numbers 1, 2, 3, 4, 5 and evaluate again."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1994-ahsme-11": {
+    "practiceCard": "fit-copies",
+    "insight": "Each pair of cubes can hide at most one full face of the smaller one, and all three pairs can do so together.",
+    "check": "The big face has 9 unit squares, 4 under the middle cube, so there is room for the small one beside it.",
+    "diagnostic": {
+      "question": "Which step in making the surface small needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Adding the separate surfaces",
+          "task": "Find the side and the surface of each cube."
+        },
+        "concept": {
+          "label": "Counting what gluing hides",
+          "task": "Say how much surface disappears when two faces share an area of 4.",
+          "card": "fit-copies"
+        },
+        "recognition": {
+          "label": "Using all three contacts",
+          "task": "Look for a place where the smallest cube touches both of the others."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Sketch your arrangement and add the areas of the faces that can still be seen."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1994-ahsme-13": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Three isosceles triangles let every angle be written with the angle at A.",
+    "check": "The angles 36, 72, 72 add to 180, and triangle PCB has angles 72, 72, 36.",
+    "diagnostic": {
+      "question": "Which step in finding angle A needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Marking the equal sides",
+          "task": "Mark AP = PC = CB and AB = AC, and name the three isosceles triangles.",
+          "card": "isosceles-triangle"
+        },
+        "concept": {
+          "label": "Passing angles along",
+          "task": "Write the angle CPB with x by using triangle APC.",
+          "card": "angle-chasing"
+        },
+        "carelessness": {
+          "label": "Using the angle sum",
+          "task": "Write all three angles of triangle ABC with x and add them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw a triangle with angles 36, 72, 72 and check the three equal lengths."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1994-ahsme-14": {
+    "practiceCard": "arithmetic-series",
+    "insight": "The number of terms is one more than the number of steps.",
+    "check": "3030 is 101 times 30, while 100 terms would give the wrong value 3000.",
+    "diagnostic": {
+      "question": "Which step in summing the series needs practice?",
+      "choices": {
+        "carelessness": {
+          "label": "Counting the terms",
+          "task": "Count the steps from 20 to 21, then the terms, and compare the two numbers."
+        },
+        "concept": {
+          "label": "Using the average term",
+          "task": "Average the first and last terms and multiply by the number of terms.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Multiply every term by 5 and add the whole numbers from 100 to 200."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1994-ahsme-16": {
+    "practiceCard": "linear-elimination",
+    "insight": "Each sentence gives the remaining total as a multiple of the remaining red marbles.",
+    "check": "With 4 red of 22: 3 of 21 is one-seventh, and 4 of 20 is one-fifth.",
+    "diagnostic": {
+      "question": "Which step in finding the number of marbles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Turning the sentences into equations",
+          "task": "Write how many red marbles and how many marbles in all are left in each case."
+        },
+        "concept": {
+          "label": "Solving the system",
+          "task": "Remove n from your two equations.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Removing blue marbles",
+          "task": "Say what happens to the number of red marbles in the second case."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test each answer choice: both 1 less and 2 less must divide as the problem says."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1994-ahsme-20": {
+    "practiceCard": "geometric-series",
+    "insight": "Both conditions become one quadratic in r, and one of its roots is ruled out.",
+    "check": "x = 9, y = 3, z = 1 gives 9, 6, 3, which is arithmetic.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the common ratio",
+          "task": "Write y and z with x and r.",
+          "card": "geometric-series"
+        },
+        "concept": {
+          "label": "Writing the arithmetic condition",
+          "task": "Say how the middle one of three terms in arithmetic sequence compares with the other two.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Choosing the right root",
+          "task": "Find both roots and check each against x not equal to y."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try x = 9 with your ratio and check the sequence x, 2y, 3z."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1994-ahsme-23": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Below the line lie a triangle and the whole small rectangle.",
+    "check": "The triangle has area 7/2, and 7/2 + 2 = 11/2 is half of 11.",
+    "diagnostic": {
+      "question": "Which step in finding the slope needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding half of the area",
+          "task": "Cut the L into two rectangles and add their areas.",
+          "card": "area-by-pieces"
+        },
+        "concept": {
+          "label": "Writing the area under the line",
+          "task": "Find where the line y = mx meets the side x = 3 and use the triangle there.",
+          "card": "line-forms"
+        },
+        "recognition": {
+          "label": "Checking which pieces the line cuts",
+          "task": "Say whether the line through (3, 1) leaves more or less than half below it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the area above your line and compare it with 5.5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1994-ahsme-29": {
+    "practiceCard": "inscribed-angle-theorem",
+    "insight": "The arc gives the angle at A, and the ratio of two sides is the ratio of the sines of the opposite angles.",
+    "check": "The value is about 2.02, close to the ratio 2 of a diameter to a radius, as a short arc BC should give.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Turning the arc into an angle",
+          "task": "Find the central angle of an arc whose length equals the radius, then the inscribed angle.",
+          "card": "inscribed-angle-theorem"
+        },
+        "concept": {
+          "label": "Comparing sides with angles",
+          "task": "Write AB/BC with the sines of angles C and A.",
+          "card": "law-of-sines"
+        },
+        "recognition": {
+          "label": "Matching the answer choices",
+          "task": "Write sin(1/2) with half of that angle.",
+          "card": "double-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute your ratio as a decimal and compare it with the five choices."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-1": {
+    "practiceCard": "defined-operation",
+    "insight": "Each letter is both a base and an exponent, so the order of the three numbers matters.",
+    "check": "The three terms are 1, 1 and 2.",
+    "diagnostic": {
+      "question": "Which step in evaluating the symbol needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Putting in the numbers",
+          "task": "Write a, b and c above the three numbers before you replace them.",
+          "card": "defined-operation"
+        },
+        "carelessness": {
+          "label": "Handling the signs",
+          "task": "Compute (-1)^2 and then subtract it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the three powers one at a time and combine them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-9": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "The world totals are the same for both countries, so they cancel.",
+    "check": "If d doubles, a citizen of A is twice as rich, and if c doubles, half as rich. The formula agrees.",
+    "diagnostic": {
+      "question": "Which step in comparing the two citizens needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the wealth of one citizen",
+          "task": "Say which number to divide by which to find one person's share."
+        },
+        "concept": {
+          "label": "Forming the ratio",
+          "task": "Divide the fraction d/c by the fraction f/e.",
+          "card": "setting-up-proportions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try c = 10, d = 20, e = 10, f = 10, where a citizen of A should be twice as rich."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-13": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The corner triangles are 3-4-5, and the farthest corner is across the outer square.",
+    "check": "The distances from one inner vertex to the four corners are 3, 4, sqrt(58) and sqrt(65).",
+    "diagnostic": {
+      "question": "Which step in finding the greatest distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding where the inner square touches",
+          "task": "Write the two pieces of a side as x and 7 - x and use the inner side 5.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Finding the farthest corner",
+          "task": "From one inner vertex, compare the distances to all four outer corners."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put the outer square in coordinates with a corner at (0, 0) and compute the distances."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-17": {
+    "practiceCard": "special-right-triangles",
+    "insight": "A quarter of the square is two of the triangles and one of the quadrilaterals.",
+    "check": "t is about 0.289 and q about 0.423, a ratio of about 1.46.",
+    "diagnostic": {
+      "question": "Which step in comparing the two areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Taking a quarter of the square",
+          "task": "Draw the quarter between 12 and 3 o'clock and name its three pieces."
+        },
+        "concept": {
+          "label": "Finding the triangle",
+          "task": "Use the angle of 30 degrees at the center to find the short leg.",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "Finding the quadrilateral",
+          "task": "Subtract the two triangles from the quarter square.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute both areas as decimals for a square with side 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-21": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Each sum gives one term of the sequence directly, the middle one.",
+    "check": "a_1 = 7 - 8 * 2/3 = 5/3, and a_18 = 5/3 + 17 * 2/3 = 13.",
+    "diagnostic": {
+      "question": "Which step in finding k needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using the middle term",
+          "task": "Say which term is in the middle of a_4 to a_14, and how it is related to the sum.",
+          "card": "arithmetic-series"
+        },
+        "concept": {
+          "label": "Finding the common difference",
+          "task": "Divide the difference of a_9 and a_7 by the number of steps between them."
+        },
+        "carelessness": {
+          "label": "Counting the steps to 13",
+          "task": "Count the steps of 2/3 from 7 to 13 and add them to the right index."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write out the first term and check both sums."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-23": {
+    "practiceCard": "perpendicular-bisector-locus",
+    "insight": "The figure is symmetric about the diameter, so all angles in triangle ABX are known.",
+    "check": "The value is about 0.669, more than half of the diameter, as the figure shows.",
+    "diagnostic": {
+      "question": "Which step in finding AX needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using the symmetry",
+          "task": "Say why the diameter through X halves the angles BAC and BXC.",
+          "card": "perpendicular-bisector-locus"
+        },
+        "starting": {
+          "label": "Finding AB",
+          "task": "Draw BD and use the right angle at B.",
+          "card": "thales-theorem"
+        },
+        "concept": {
+          "label": "Solving triangle ABX",
+          "task": "List its three angles and compare AX with AB.",
+          "card": "law-of-sines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the angles of triangle ABX and check that they add to 180 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-25": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "An angle of 60 degrees at P can be turned freely and still cuts equal lengths from the two rays.",
+    "check": "The quadrilateral with corners P, M, N and the vertex has angles 90, 120, 90 and 60.",
+    "diagnostic": {
+      "question": "Which step in counting the triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Starting from the symmetric triangle",
+          "task": "Drop perpendiculars from P to both rays and find the angle between them.",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "Turning the triangle",
+          "task": "Turn both perpendiculars by 10 degrees in the same direction and compare the new lengths.",
+          "card": "triangle-congruence"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw two different equilateral triangles with vertex P by accurate measurement."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-27": {
+    "practiceCard": "right-triangle-inradius",
+    "insight": "The center of the rolling circle traces a triangle similar to ABC with the same incenter.",
+    "check": "The inner triangle has sides 3, 4 and 5.",
+    "diagnostic": {
+      "question": "Which step in finding the distance traveled needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the path of the center",
+          "task": "Draw the circle in several positions along one side and mark its center each time."
+        },
+        "starting": {
+          "label": "Finding the inradius",
+          "task": "Find the radius of the circle inscribed in the 6-8-10 triangle.",
+          "card": "right-triangle-inradius"
+        },
+        "concept": {
+          "label": "Comparing the triangles",
+          "task": "Use the two inradii to find the ratio of the sides.",
+          "card": "similar-figures-ratios"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put the right angle at (0, 0) and find the three vertices of the path of P."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-30": {
+    "practiceCard": "floor-basics",
+    "insight": "The rule keeps only the fractional part, so five steps are the same as multiplying by 32 once.",
+    "check": "x = 1/31 goes to 2/31, 4/31, 8/31, 16/31, and then 32/31 - 1 = 1/31.",
+    "diagnostic": {
+      "question": "Which step in counting the starting values needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Describing one step in words",
+          "task": "Write what the rule does to 0.3 and to 0.8, and name the operation.",
+          "card": "floor-basics"
+        },
+        "concept": {
+          "label": "Turning x_5 = x_0 into an equation",
+          "task": "Say what it means that 32x and x differ by an integer."
+        },
+        "carelessness": {
+          "label": "Counting the values",
+          "task": "List the fractions k/31 that are at least 0 and less than 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Start with 3/31 and carry out the five steps."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

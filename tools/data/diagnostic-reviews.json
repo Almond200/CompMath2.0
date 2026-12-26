@@ -14266,5 +14266,437 @@
       "elo": 2100,
       "reason": "Keep 2100: three substitutions into one identity, and a short case split."
     }
+  },
+  "1999-ahsme-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(1/8 + 1/10)/2 = 9/80 with exact fractions."
+  },
+  "1999-ahsme-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "0.7 * 0.5 = 0.35."
+  },
+  "1999-ahsme-9": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Listed every palindrome from 29793 to 30017 by computer: 29892, 29992, 30003. 211/3 = 70 1/3."
+  },
+  "1999-ahsme-19": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search over all integers x, y up to 200 with (x+y)^2 - x^2 = 57: (28,1) and (8,3) only."
+  },
+  "1999-ahsme-20": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Ran the recurrence from 19, 179 with exact fractions: the ninth term is 99."
+  },
+  "1999-ahsme-26": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search over n, k up to 1000 finds only the four pairs; perimeters 14, 12, 14, 21."
+  },
+  "1998-ahsme-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 120 placements tried by computer: only I to V = E, D, A, B, C works."
+  },
+  "1998-ahsme-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All choices of four different digits tried by computer: the largest integer value is 17, with A + B = 17."
+  },
+  "1998-ahsme-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computed: [1,1,1] = 2.",
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1998"
+    ]
+  },
+  "1998-ahsme-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For l = 5, w = 2 and l = 4, w = 3 the total area is 49 both times."
+  },
+  "1998-ahsme-11": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Centers and radii listed for a 3 by 2 rectangle and for a square: 5 different circles each time."
+  },
+  "1998-ahsme-15": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact areas: sqrt(3)/4 * 6 = 3 sqrt(3)/2."
+  },
+  "1998-ahsme-16": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Symbolic: ((a+b)^2 - b^2 + a^2)/((a+b)^2 - a^2 + b^2) = a/b."
+  },
+  "1998-ahsme-27": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Built the solid from unit cubes by computer and counted the exposed faces: 1056."
+  },
+  "1998-ahsme-29": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical search over all tilts and centers: the supremum is 5, at slope 1/2 and center (0.9, 0.7), with (1,1), (1,0), (0,1) inside and (0,0), (2,1), (2,0), (1,2) on the boundary."
+  },
+  "1997-ahsme-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1.5/1.25 = 1.2."
+  },
+  "1997-ahsme-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Solved the linear system: w = 16, l = 24, perimeter 80."
+  },
+  "1997-ahsme-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct sum of the 200 terms: -100, average -0.5."
+  },
+  "1997-ahsme-19": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Distance from (r, r) to the line through (1,0) and (0, sqrt 3) equals r for r = (3 + sqrt 3)/2 = 2.366."
+  },
+  "1997-ahsme-21": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Summed k/3 over all powers of 2 up to 1997: 55/3."
+  },
+  "1997-ahsme-23": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Volume of the unit cube with x + y + z at most 2: 5/6."
+  },
+  "1997-ahsme-26": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates with random A, B and C on the circle of radius 3 around P: the product is 5 each time."
+  },
+  "1997-ahsme-29": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Built the eight summands with exact fractions over 999999; their sum times 7 is 1."
+  },
+  "1996-ahsme-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "3*5 + 7*3 = 36."
+  },
+  "1996-ahsme-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "factorial(6)/6 = 120."
+  },
+  "1996-ahsme-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All triples of extra integers from 0 to 20 tried by computer: the largest median is 8."
+  },
+  "1996-ahsme-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numeric check with r = log2(5), k = 0.6: 3 and 15."
+  },
+  "1996-ahsme-11": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Distances from the center run from 2 to sqrt(4 + 1); area pi(5 - 4) = pi."
+  },
+  "1996-ahsme-15": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Symbolic: (st/4n)/(st/4m) = m/n."
+  },
+  "1996-ahsme-18": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The line x + 2 sqrt(2) y = 8 has distance 2 from (2,0) and 1 from (5,0), and y-intercept 2 sqrt 2."
+  },
+  "1996-ahsme-20": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numeric: 2*sqrt(100 - 25) + 5*(pi - 2 arccos(1/2)) = 22.556 = 10 sqrt 3 + 5 pi/3."
+  },
+  "1996-ahsme-21": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Symbolic: 90 - x/2 + 45 + x/2 = 135; also checked with coordinates for x = 40 and 70 degrees."
+  },
+  "1996-ahsme-30": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact: 2R = 14/sqrt 3, 3*3 - 4*27/(2R)^2 = 360/49; numeric chord 7.3469."
+  },
+  "1995-ahsme-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "258/3 = 86 and 348/4 = 87."
+  },
+  "1995-ahsme-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "99.99 - (3*29.98 + 9.98) = 0.07."
+  },
+  "1995-ahsme-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "0.3*0.2/0.5 = 0.12 = 3/25."
+  },
+  "1995-ahsme-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "300*400*144*3 = 51,840,000."
+  },
+  "1995-ahsme-21": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search over all integer pairs: 5 rectangles."
+  },
+  "1995-ahsme-22": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All assignments of the five lengths tried by computer: only the cut 13 with legs 5 and 12 works; area 745."
+  },
+  "1995-ahsme-23": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct count over k: 13."
+  },
+  "1995-ahsme-28": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Solved exactly: d = 5, R^2 = 50, a = 184."
+  },
+  "1994-ahsme-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Widths 3 and 7, heights 2 and 5 give areas 6, 14, 15, 35.",
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1994"
+    ]
+  },
+  "1994-ahsme-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "25 squares of area 4; the bounding 14 by 14 square less four corners of 6 squares each is 196 - 96 = 100."
+  },
+  "1994-ahsme-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Evaluated with a..e = 1..5: 2, which is b.",
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1994"
+    ]
+  },
+  "1994-ahsme-11": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Built from unit cubes by computer: 72; each pairwise contact is at its largest possible value."
+  },
+  "1994-ahsme-13": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with coordinates: for x = 36 degrees AP = PC = CB."
+  },
+  "1994-ahsme-14": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact sum of 101 terms: 3030.",
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1994"
+    ]
+  },
+  "1994-ahsme-16": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Solved exactly: r = 4, n = 22."
+  },
+  "1994-ahsme-20": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Roots of 3r^2 - 4r + 1: 1/3 and 1."
+  },
+  "1994-ahsme-23": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact integration of the region under y = 7x/9: 11/2."
+  },
+  "1994-ahsme-29": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates on the unit circle: AB/BC = 2.02099 = csc(1/4)/2."
+  },
+  "1993-ahsme-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1 - 1 + 2 = 2."
+  },
+  "1993-ahsme-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Symbolic: (d/c)/(f/e) = de/(cf)."
+  },
+  "1993-ahsme-13": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates (3, 0) and corners of a 7 by 7 square: largest distance sqrt 65."
+  },
+  "1993-ahsme-17": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact areas by the shoelace formula: q/t = 2 sqrt 3 - 2 = 1.4641."
+  },
+  "1993-ahsme-21": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact: a_1 = 5/3, d = 2/3 satisfy both sums, and a_18 = 13."
+  },
+  "1993-ahsme-23": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates on the circle of diameter 1: AX = 0.66913 = cos 6 sin 12 / sin 18."
+  },
+  "1993-ahsme-25": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates for turns of 5, 10 and 25 degrees: PQ = PR = QR each time."
+  },
+  "1993-ahsme-27": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates: the lines at distance 1 inside the triangle bound a 3-4-5 triangle."
+  },
+  "1993-ahsme-30": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Ran the map on all k/31 with exact fractions: all 31 return after five steps, and 31x must be an integer."
   }
 }

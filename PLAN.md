@@ -22,7 +22,7 @@ How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand 
 
 **Clear instructions (2026-12-26):** every point of the instructions audit is fixed (CHANGELOG, "Clearer words across the app"); CONVENTIONS §16, "One name for each thing", has the names to use.
 
-**Running:** nothing here. Other chats' work is in WHO-DOES-WHAT.md. Only Safari itself is still untried.
+**Running:** brief solutions for the problems that have none on their page or in a lesson ("Asked for" below). Other chats' work is in WHO-DOES-WHAT.md. Only Safari itself is still untried.
 
 **Finished audits:** every audit and review of December 2026 is worked through, the friend's latest included, and nothing from them is open. What each found and what was done is in [PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md#the-audits-of-december-26-as-recorded-in-the-plan-2026-12-26). The owner's decision on the scan of the textbooks stands: every section stays as it is (2026-12-26).
 
@@ -30,13 +30,14 @@ How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand 
 
 ### Asked for
 
-Nothing at the moment.
+**Brief solutions for the problems with none anywhere** (owner, 2026-12-26). 7,549 problems had none on their page or in a textbook lesson, not counting voided ones. The owner's order: HMMT, PUMaC, SMT and BMT, then the rest of the AHSME; the other contests after that. Each gets a solution, checked cards and topic, a Mark your mistake follow-up and a register entry (`tools/add-problems.py --finish`). Done so far:
+- AHSME 1993 to 1999: 60 problems.
 
 The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior and MATHCOUNTS National; the 2026 BMT, BmMT and MMATHS have no official solutions yet.
 
 ### Long term, when the owner asks
 
-1. **Brief solutions for the rest of the archive.** AMC 8, AMC 10, AMC 12 and AIME are complete; about 14,300 problems, mostly of the other contests and the AHSME, have an answer key and no brief solution (2026-12-25). Full written solutions are deferred (owner, 2026-10-16).
+1. **Brief solutions for the rest of the archive.** AMC 8, AMC 10, AMC 12 and AIME are complete; about 14,300 problems, mostly of the other contests and the AHSME, have an answer key and no brief solution (2026-12-25); those without a textbook solution either are running ("Asked for"). Full written solutions are deferred (owner, 2026-10-16).
 2. **The problem diagnostics** (re-solving problems and writing Mark your mistake follow-ups), paused at 840 reviewed problems (PR #515; with those done since for other reasons, the register has 1,068 on 2026-12-26) ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
 
 ### Not wanted (owner)
