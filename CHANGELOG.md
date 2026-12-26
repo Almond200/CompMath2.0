@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Radians practice, Rarer trig values, and a heading in See all (Claude, 2026-12-26; asked for by the owner).** A new quiz, Radians practice, asks 30 sine, cosine and tangent values with every angle in radians: the common angles all the way around the circle, and rarer ones such as π/12 and π/5. Trig values is now called Rarer trig values, at the same address. Radians and the unit circle gave its ten plain values to the new quiz and keeps 16 questions; its name is Radians, arcs and waves. That makes 16 quizzes with 388 questions. In See all quizzes and See all flashcards, a heading under the search box says what is listed, in the look of Browse by tag, and the tiles scroll away below it instead of running into the search box.
+
 **Clearer flashcards, drawings, and one size for every card (Claude, 2026-12-26; asked for by the owner).** The last part of the round that made quizzes and flashcards quick.
 - *Drawings:* 21 cards and 7 quiz questions have one, such as Ceva's theorem, the tangent and secant, and the circle in the gap between two others. It shows on the page before a set, on both sides of the card and at the end.
 - *One size:* every card is as large as every other, front and back, in all packs, before a pack starts and while it runs. A new browser check measures all of them at four window sizes.

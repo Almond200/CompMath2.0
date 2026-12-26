@@ -26,6 +26,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 |---|---|---|---|
 | Claude | Clear instructions across the app; generated mocks from their own contest | CHANGELOG | 2026-12-26 |
 | Claude | Wording that claimed more than the app knows | CHANGELOG | 2026-12-26 |
+| Claude | Radians practice, Rarer trig values, and a heading in See all | CHANGELOG | 2026-12-26 |
 | Claude | Quick quizzes and flashcards: instant recall, clearer cards, drawings, one card size | CHANGELOG | 2026-12-26 |
 | Claude | Flashcards: a sideways flip, the top card goes to the back, honest words | CHANGELOG | 2026-12-26 |
 | Claude | Longer quizzes and flashcard packs, no fixed length | CHANGELOG | 2026-12-26 |

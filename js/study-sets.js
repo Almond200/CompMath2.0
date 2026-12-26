@@ -59,6 +59,7 @@ window.AppStudySets = function (app) {
         <div><h2>${title}</h2><button type="button" class="modal-close" aria-label="Close">${uiIcon("close")}</button></div></header>
       <div class="study-filters"><input type="search" class="set-find-input" placeholder="${hint}" aria-label="${hint}" autocomplete="off"${matchMedia("(hover: hover)").matches ? " autofocus" : ""}>
           <select class="study-filter" aria-label="Subject"><option value="all">All subjects</option>${Object.entries(SUBJECTS).map(([id, label]) => `<option value="${id}">${escapeAttr(label)}</option>`).join("")}</select></div>
+      <div class="adv-pick-label"></div>
       <div class="arena-study-dialog-body" aria-live="polite"></div>`, dialog => {
       dialog.classList.add("arena-study-dialog", "qf-dialog");
       dialog.querySelector(".modal-close").onclick = () => dialog.close();
@@ -67,6 +68,7 @@ window.AppStudySets = function (app) {
         const words = plainWords(find.value).split(" ").filter(Boolean);
         const found = sets.filter(set => (subject.value === "all" || subject.value === set.subject) && words.every(word => wordsOf(set).includes(" " + word)));
         body.innerHTML = found.length ? `<div class="qf-all">${found.map(set => tileHtml(kind, set)).join("")}</div>` : '<p class="arena-note">Nothing matches. Try another word or subject.</p>';
+        dialog.querySelector(".adv-pick-label").textContent = `${words.length || subject.value !== "all" ? "Matching" : "All"} ${title.toLowerCase()}`;
         body.scrollTop = 0;
       };
       find.oninput = subject.onchange = refresh;
