@@ -1,6 +1,6 @@
 # The app in a real browser: every tools/check-*.cjs browser check, on main (owner, 2026-12-24). It runs apart
-# from checks.yml and never holds up a merge; a newer push replaces a run still going. Once a week, and
-# when started by hand with "pages", it also opens every page of every textbook.
+# from checks.yml and never holds up a merge; a newer push replaces a run still going, so every
+# night one full run finishes whatever was pushed that day (2026-12-26). Once a week, and when started by hand with "pages", it also opens every page of every textbook.
 name: Browser checks
 on:
   push:
@@ -8,6 +8,7 @@ on:
     paths: ['js/**', 'css/**', 'lab/**', 'vendor/**', 'index.html', 'tools/**.cjs', '.github/workflows/browser.yml']
   schedule:
     - cron: '0 9 * * 0'
+    - cron: '0 6 * * *'
   workflow_dispatch:
     inputs:
       what:
@@ -35,7 +36,7 @@ jobs:
           "$RUNNER_TEMP/browser/node_modules/.bin/playwright" install --with-deps chromium webkit firefox
       - name: Browser checks
         env:
-          WHAT: ${{ github.event_name == 'schedule' && 'pages' || github.event.inputs.what || 'app' }}
+          WHAT: ${{ github.event.schedule == '0 9 * * 0' && 'pages' || github.event.inputs.what || 'app' }}
           UI_ARTIFACT_DIR: ${{ runner.temp }}/shots
         run: |
           mkdir -p "$UI_ARTIFACT_DIR"

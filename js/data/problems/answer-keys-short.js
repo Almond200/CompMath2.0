@@ -7935,7 +7935,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2025-mathcounts-national-target-8": {"answers": ["219.85"], "external": true},
     "2025-mathcounts-national-team-1": {"answers": ["30"], "external": true},
     "2025-mathcounts-national-team-10": {"answers": ["2sqrt(561)"], "external": true},
-    "2025-mathcounts-national-team-2": {"format": "text", "answers": ["Floor 18","18"], "external": true},
+    "2025-mathcounts-national-team-2": {"format": "text", "answers": ["Floor 18", "18th floor","18"], "external": true},
     "2025-mathcounts-national-team-3": {"answers": ["13"], "external": true},
     "2025-mathcounts-national-team-4": {"answers": ["32"], "external": true},
     "2025-mathcounts-national-team-5": {"answers": ["16665"], "external": true},

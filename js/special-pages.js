@@ -50,7 +50,7 @@ window.AppSpecialPages = function (app) {
   const specialHref = (name, arg) => "#/special/" + name.toLowerCase() + (arg ? "/" + encodeURIComponent(arg) : "");
   const cardLinks = entries => `<ul class="wiki-list">${entries
     .slice().sort((a, b) => plainName(a.formula.name).localeCompare(plainName(b.formula.name)))
-    .map(e => `<li><a href="#/f/${e.formula.id}">${e.formula.name}</a></li>`).join("")}</ul>`;
+    .map(e => `<li><a href="#/f/${e.formula.id}"${/^\$[^$]*\$$/.test(e.formula.name) ? ` aria-label="${escapeAttr(plainName(e.formula.name))}"` : ""}>${e.formula.name}</a></li>`).join("")}</ul>`;
   // A long list is laid out like the wiki index: one heading per letter, "#" first, with a row
   // of letters at the top that jumps to each heading.
   const cardIndex = entries => {

@@ -1530,8 +1530,13 @@
       });
     } catch (err) { return false; }
   }
-  const normalizeTextAnswer = value => String(value).normalize('NFKC').trim()
-    .replace(/\s+/g, ' ').replace(/\s*([,<])\s*/g, '$1').toLowerCase();
+  // Words, times and dates are compared without spaces, commas or full stops ("7:40 p.m."), with the names of
+  // months and days cut to three letters ("Thu", "Jan. 18") and the day after its month ("2 Feb 2008").
+  const normalizeTextAnswer = value => String(value).normalize('NFKC').trim().toLowerCase()
+    .replace(/\.(?!\d)/g, ' ').replace(/(\d)(?:st|nd|rd|th)\b/g, '$1')
+    .replace(/\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|mon|tue|wed|thu|fri|sat|sun)(?:uary|ruary|ch|il|e|y|ust|t|tember|ober|ember|day|s|sday|nesday|r|rs|rsday|urday)?\b/g, '$1')
+    .replace(/\b(\d{1,2})\s+([a-z]{3})\b(?=\s+\d{4}|$)/g, '$2 $1')
+    .replace(/[\s,]+/g, '');
   function matchesShortAnswer(text, { answers, format, notation, alternatives }) {
     const matches = part => answers.some(key => format === 'text'
       ? normalizeTextAnswer(key) === normalizeTextAnswer(part)

@@ -883,7 +883,7 @@
         const x = pageInfo(chapter, ch, pg); if (!x) return "";
         return `<li class="lb-lesson"><a href="${hashFor(b, ch, pg)}"><span class="lb-code">${esc(x.code || "")}</span><span class="lb-title">${esc(x.title)}</span>${read[chapterKey + "/" + pg] ? '<span class="lb-n cp-read">Visited</span>' : ""}</a></li>`;
       }).join("");
-      return `${note}<header class="ch-open"><span class="ch-open-n">${esc(num)}</span><span class="ch-open-txt"><span class="ch-open-k">Chapter ${esc(num)}</span><span class="ch-open-t">${esc(ch.title)}</span></span></header>
+      return `${note}<header class="ch-open"><span class="ch-open-n">${esc(num)}</span><h1 class="ch-open-txt"><span class="ch-open-k">Chapter ${esc(num)}</span><span class="ch-open-t">${esc(ch.title)}</span></h1></header>
         <div class="detail-body lp-body">${text(info.body)}</div>
         <h3 class="lp-h3">In this chapter</h3>
         <ol class="lb-lessons lb-chapter-page">${rows}</ol>`;

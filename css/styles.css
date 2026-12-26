@@ -909,7 +909,7 @@ body.nav-open .nav-backdrop { opacity: 1; }
   /* One row on a tablet: the menu, the logo, the spaces, the search and the tools (owner,
      2026-10-31: the search stays in the top bar instead of taking a row of its own). */
   .space-switch { order: 2; }
-  .space-switch > button { padding: 0 9px; }
+  .space-switch > a { padding: 0 9px; }
   .search-wrap { order: 3; flex: 1 1 90px; min-width: 0; max-width: none; }
   .search-kbd { display: none; }
   .topbar-tools { order: 4; margin-left: 0; flex: none; }
@@ -1288,7 +1288,7 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
 .topic-chip {
   font-size: var(--fs-2xs);
   font-weight: 500;
-  color: var(--accent);
+  color: var(--accent-ink);
   background: var(--accent-soft);
   border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
   border-radius: 999px;
@@ -1969,7 +1969,7 @@ select.tool-in { cursor: pointer; }
    "Special:Random" and friends, run from Settings or the search box (see renderSpecial). */
 .command-box { display: flex; gap: var(--sp-2); margin-top: var(--sp-1); }
 .command-input {
-  flex: 1; font: inherit; font-size: var(--fs-md); padding: 9px 12px;
+  flex: 1; min-width: 0; font: inherit; font-size: var(--fs-md); padding: 9px 12px;
   color: var(--text); background: var(--bg-card);
   border: 1px solid var(--border); border-radius: 9px;
 }
@@ -2108,7 +2108,7 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
 .chain-body[hidden] { display: none; }
 .chain-head + .chain-body[hidden] { margin: 0; }
 .prob-chain:has(.chain-body[hidden]) .chain-head { margin-bottom: 0; }
-.chain-toggle { display: inline-flex; align-items: center; height: 24px; padding: 0 9px; border: none; border-radius: 6px; background: var(--space-soft, var(--bg-panel)); color: var(--space, var(--accent));
+.chain-toggle { display: inline-flex; align-items: center; height: 24px; padding: 0 9px; border: none; border-radius: 6px; background: var(--space-soft, var(--bg-panel)); color: var(--space-ink, var(--accent));
   font: inherit; font-size: var(--fs-sm); font-weight: 750; line-height: 1; cursor: pointer; }
 .chain-label {
   width: 78px; flex: none; font-size: var(--fs-2xs); font-weight: 750; letter-spacing: 0.08em;
@@ -2142,10 +2142,10 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
 .nsh-label { font-size: var(--fs-sm); font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--space); }
 .nsh-ask { font-size: var(--fs-sm); color: var(--text-faint); }
 .nav-group[hidden] { display: none; }
-.nav-section-btn.active { background: var(--space-soft); color: var(--space); }
+.nav-section-btn.active { background: var(--space-soft); color: var(--space-ink); }
 .nav-space-toggle .ui-icon { width: 16px; height: 16px; }
 .nav-space-toggle[aria-expanded="true"] .ui-icon { transform: rotate(90deg); }
-.nav-section-btn.active .nav-count { color: var(--space); }
+.nav-section-btn.active .nav-count { color: var(--space-ink); }
 .nav-sub-link.active { color: var(--space); border-left-color: var(--space); font-weight: 650; }
 .book-eyebrow { color: var(--space); }
 .lead-box { border-left-color: var(--space); }
@@ -2219,6 +2219,10 @@ body[data-space="arena"] { --space: var(--c-arena); --space-soft: var(--cs-arena
 body[data-space="practice"] { --space: var(--c-practice); --space-soft: var(--cs-practice); }
 body[data-space="learn"] { --space: var(--c-learn); --space-soft: var(--cs-learn); }
 body[data-space="none"] { --space: var(--text-dim); --space-soft: var(--bg-panel); }
+/* Words in a space's color on its own soft tint: the color alone is about 4:1, this shade is 4.8:1 or better
+   in both themes. --accent-ink is the same for the app's blue. */
+:root { --accent-ink: color-mix(in srgb, var(--accent) 74%, var(--text)); }
+body, .hm-progress, .app-wide, .listmenu, .cmd-suggest { --space-ink: color-mix(in srgb, var(--space) 74%, var(--text)); }
 /* The button color follows the area; pages with no area use the accent. Set where --space is set,
    so a block with its own area color (the book preview, the home progress) carries it too. */
 body, .pv-shell, .pv-inner, .hm-progress { --btn-hi: var(--space); --btn-hi-soft: var(--space-soft); }
@@ -2240,20 +2244,21 @@ body[data-space="none"] { --btn-hi: var(--accent); --btn-hi-soft: var(--accent-s
   flex: 0 0 auto; display: flex; align-items: stretch; gap: 2px; height: 40px; box-sizing: border-box; padding: 3px;
   border-radius: 10px; background: var(--bg-panel); border: 1px solid var(--border);
 }
-.space-switch button {
+.space-switch :is(a, button) {
+  display: inline-flex; align-items: center; justify-content: center; text-decoration: none;
   font: inherit; font-weight: 650; border-radius: 7px; border: none;
   background: transparent; color: var(--text-dim); cursor: pointer; white-space: nowrap;
   transition: background 0.12s, color 0.12s;
 }
-.space-switch button:hover { color: var(--text); }
+.space-switch :is(a, button):hover { color: var(--text); text-decoration: none; }
 /* A mouse click leaves no focus ring; keyboard focus still shows one. */
-.space-switch button:focus:not(:focus-visible) { outline: none; }
+.space-switch :is(a, button):focus:not(:focus-visible) { outline: none; }
 body[data-space="formulas"] [data-space-go="formulas"],
 body[data-space="methods"] [data-space-go="methods"],
 body[data-space="patterns"] [data-space-go="patterns"],
 body[data-space="arena"] [data-space-go="arena"],
 body[data-space="practice"] [data-space-go="practice"],
-body[data-space="learn"] [data-space-go="learn"] { background: var(--space-soft); color: var(--space); }
+body[data-space="learn"] [data-space-go="learn"] { background: var(--space-soft); color: var(--space-ink); }
 #search-input { height: 40px; box-sizing: border-box; padding-top: 0; padding-bottom: 0; }
 .topbar-tools .tool-btn {
   height: 40px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center;
@@ -2274,26 +2279,26 @@ body[data-space="learn"] [data-space-go="learn"] { background: var(--space-soft)
   .topbar-tools .tool-btn, .topbar-tools #settings-btn { width: 38px; height: 38px; padding: 0; }
   .nav-toggle { width: 38px; height: 38px; }
   .space-switch { order: 5; width: 100%; }
-  .space-switch > button { flex: 1; }
+  .space-switch > a { flex: 1; }
 }
 /* Formulas, Methods and Patterns sit behind one Reference menu at every width (owner,
    2026-11-11; it began as the narrow-phone layout, 2026-10-31). The button takes the look of
-   its neighbours from `.space-switch button`; the menu marks the space you are in. */
+   its neighbours from `.space-switch :is(a, button)`; the menu marks the space you are in. */
 .space-ref { display: flex; position: relative; }
 .space-ref-btn { display: inline-flex; align-items: center; justify-content: center; gap: 5px; }
 .space-ref-caret { font-size: var(--fs-2xs); }
-body[data-space="formulas"] .space-ref-btn, body[data-space="methods"] .space-ref-btn, body[data-space="patterns"] .space-ref-btn { background: var(--space-soft); color: var(--space); }
+body[data-space="formulas"] .space-ref-btn, body[data-space="methods"] .space-ref-btn, body[data-space="patterns"] .space-ref-btn { background: var(--space-soft); color: var(--space-ink); }
 .space-ref-menu { position: absolute; left: -4px; top: calc(100% + 8px); z-index: 70; min-width: 168px; display: flex; flex-direction: column; gap: 2px; padding: 6px;
   border: 1px solid var(--border); border-radius: 10px; background: var(--bg-card); box-shadow: var(--ui-shadow); }
 .space-ref-menu[hidden] { display: none; }
-.space-switch .space-ref-menu button { text-align: left; padding: 0 var(--sp-3); height: 36px; border-radius: 8px; }
-.space-switch .space-ref-menu button:hover { background: var(--bg-panel); }
+.space-switch .space-ref-menu a { justify-content: flex-start; padding: 0 var(--sp-3); height: 36px; border-radius: 8px; }
+.space-switch .space-ref-menu a:hover { background: var(--bg-panel); }
 body[data-space="formulas"] .space-ref-menu [data-space-go="formulas"], body[data-space="methods"] .space-ref-menu [data-space-go="methods"],
-body[data-space="patterns"] .space-ref-menu [data-space-go="patterns"] { background: var(--space-soft); color: var(--space); }
+body[data-space="patterns"] .space-ref-menu [data-space-go="patterns"] { background: var(--space-soft); color: var(--space-ink); }
 @media (max-width: 760px) {
   .space-ref { flex: 1; }
   .space-switch .space-ref-btn { flex: 1; padding: 0 6px; font-size: var(--fs-ui); }
-  .space-switch .space-ref-menu button { height: 44px; padding: 0 14px; font-size: var(--fs-ui); }
+  .space-switch .space-ref-menu a { height: 44px; padding: 0 14px; font-size: var(--fs-ui); }
 }
 
 /* ---------- One group's page ---------- */
@@ -2535,7 +2540,7 @@ body.is-landing .layout { max-width: none; }
 .cy-grid tbody tr:last-child th, .cy-grid tbody tr:last-child td { border-bottom: none; }
 .cy-grid thead th { font-size: var(--fs-sm); font-weight: 700; color: var(--text-faint); }
 .cy-grid tbody th { text-align: left; font-weight: 700; }
-.cy-grid td a { font-weight: 650; display: inline-block; min-width: 30px; padding: 2px 8px; border-radius: 7px; background: var(--space-soft); color: var(--space); text-decoration: none; }
+.cy-grid td a { font-weight: 650; display: inline-block; min-width: 30px; padding: 2px 8px; border-radius: 7px; background: var(--space-soft); color: var(--space-ink); text-decoration: none; }
 .cy-grid td a:hover { filter: brightness(1.15); }
 /* On a phone the study routes are one row per subject with a chip per level, not a table that
    scrolls sideways (owner, 2026-10-31). */
@@ -2547,7 +2552,7 @@ body.is-landing .layout { max-width: none; }
   .route-card:last-child { border-bottom: none; }
   .route-card-t { margin-bottom: 7px; font-size: var(--fs-md); font-weight: 700; }
   .route-card-links { display: flex; flex-wrap: wrap; gap: 6px; }
-  .route-card-links a { display: inline-flex; align-items: baseline; gap: 6px; padding: 7px 12px; border-radius: 8px; background: var(--space-soft); color: var(--space); font-size: var(--fs-ui); font-weight: 650; text-decoration: none; }
+  .route-card-links a { display: inline-flex; align-items: baseline; gap: 6px; padding: 7px 12px; border-radius: 8px; background: var(--space-soft); color: var(--space-ink); font-size: var(--fs-ui); font-weight: 650; text-decoration: none; }
   .route-card-n { font-size: var(--fs-sm); font-weight: 600; opacity: 0.75; }
 }
 .cy-none { color: var(--text-faint); }
@@ -2613,7 +2618,7 @@ details[open] > summary.set-panel-title::after { transform: rotate(90deg); }
 }
 .seg button:hover { color: var(--text); }
 .seg button[aria-checked="true"] { background: var(--bg-card); color: var(--accent); box-shadow: 0 1px 3px var(--ui-shadow-color); }
-:root[data-theme="dark"] .seg button[aria-checked="true"] { background: var(--accent-soft); box-shadow: none; }
+:root[data-theme="dark"] .seg button[aria-checked="true"] { background: var(--accent-soft); color: var(--accent-ink); box-shadow: none; }
 .set-body { padding: 0 0 var(--sp-3); }
 .set-body .lab-row { margin-top: 10px; }
 @media (max-width: 620px) {
@@ -2621,6 +2626,12 @@ details[open] > summary.set-panel-title::after { transform: rotate(90deg); }
   /* Long choices wrap inside their buttons instead of running past the screen. */
   .seg { flex: 0 1 auto; max-width: 100%; }
   .seg button { white-space: normal; }
+}
+/* The narrowest phones (320px). */
+@media (max-width: 360px) {
+  .seg button { padding: 6px 7px; }
+  .pf-table.pp-table :is(th, td) { padding-left: 6px; }
+  .pf-table.pp-table tbody th { padding-left: 14px; }
 }
 
 /* ---------- Practice: every contest year one click away, and the study lists inline ---------- */
@@ -2670,7 +2681,7 @@ details[open] > summary.set-panel-title::after { transform: rotate(90deg); }
 .ct-years a {
   border: 1px solid transparent; font-variant-numeric: tabular-nums;
   font-size: var(--fs-sm); font-weight: 650; padding: 3px 8px; border-radius: 7px; text-decoration: none;
-  background: var(--space-soft); color: var(--space);
+  background: var(--space-soft); color: var(--space-ink);
 }
 .ct-years a:hover { filter: brightness(1.15); }
 /* In a row of year links the show-more button sits in line, with the same look as every other
@@ -2699,12 +2710,12 @@ a.card-result { color: var(--text); text-decoration: none; }
 .rs-more { margin-top: var(--sp-4); }
 
 /* ---------- Top bar: larger labels and icons in the 40px controls ---------- */
-.space-switch button { font-size: var(--fs-md); padding: 0 13px; }
+.space-switch :is(a, button) { font-size: var(--fs-md); padding: 0 13px; }
 .topbar-tools .tool-btn { font-size: var(--fs-md); gap: 7px; }
 .topbar-tools .tool-btn .tb-icon { margin-right: 0; }
 .topbar-tools .tool-btn .tb-icon svg { width: 18px; height: 18px; vertical-align: middle; }
 #search-input { font-size: var(--fs-body); }
-@media (max-width: 760px) { .space-switch > button { font-size: var(--fs-ui); padding: 0 var(--sp-1); } }
+@media (max-width: 760px) { .space-switch > a { font-size: var(--fs-ui); padding: 0 var(--sp-1); } }
 
 /* ---------- Round 2 polish ---------- */
 
@@ -2744,7 +2755,7 @@ a.card-result { color: var(--text); text-decoration: none; }
 .grp { scroll-margin-top: calc(var(--topbar-h, 66px) + 14px); margin-top: 34px; }
 .section-header + .grp { margin-top: 18px; }
 .grp-title { display: flex; align-items: baseline; gap: 10px; margin: 0; font-size: 20px; font-weight: 780; color: var(--text); }
-.grp-n { font-size: var(--fs-sm); font-weight: 650; color: var(--space); background: var(--space-soft); padding: 1px 9px; border-radius: 999px; }
+.grp-n { font-size: var(--fs-sm); font-weight: 650; color: var(--space-ink); background: var(--space-soft); padding: 1px 9px; border-radius: 999px; }
 .grp-blurb { margin: var(--sp-1) 0 var(--sp-3); max-width: 760px; font-size: calc(14px * var(--tx)); line-height: 1.5; color: var(--text-dim); }
 .ct-years-page { margin: var(--sp-1) 0 var(--sp-2); }
 /* A toggle between the year's papers, at every width (owner, 2026-11-11): one paper shows at a
@@ -3384,7 +3395,7 @@ html[data-density="spacious"] .page-tools { margin: -24px 0 -140px; padding-top:
   background: transparent; color: var(--text-dim); cursor: pointer; white-space: nowrap; }
 .pt-seg button:hover { color: var(--text); }
 .pt-seg button[aria-checked="true"] { background: var(--bg-card); color: var(--accent); box-shadow: 0 1px 3px var(--ui-shadow-color); }
-:root[data-theme="dark"] .pt-seg button[aria-checked="true"] { background: var(--accent-soft); box-shadow: none; }
+:root[data-theme="dark"] .pt-seg button[aria-checked="true"] { background: var(--accent-soft); color: var(--accent-ink); box-shadow: none; }
 @media (max-width: 1100px) {
   .detail-with-tools { grid-template-columns: 1fr; }
   .page-tools { margin: 0; padding: var(--sp-4) 0 0; border-left: 0; border-top: 1px solid var(--border); }
@@ -3607,7 +3618,7 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
    it, and a rule in the book's colour under both. */
 .ch-open { display: flex; align-items: flex-end; gap: var(--sp-4); margin: 4px 0 22px; padding-bottom: 14px; border-bottom: 3px solid var(--bk-ink); }
 .ch-open-n { flex: 0 0 auto; font-size: 72px; font-weight: 800; line-height: 0.8; color: var(--bk-ink); font-variant-numeric: tabular-nums; }
-.ch-open-txt { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ch-open-txt { margin: 0; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .ch-open-k { display: flex; align-items: center; gap: var(--sp-2); font-size: var(--fs-sm); font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--bk-ink); }
 .ch-open-t { font-size: 28px; font-weight: 800; line-height: 1.15; color: var(--text); }
 @media (max-width: 600px) { .ch-open-n { font-size: 54px; } .ch-open-t { font-size: 22px; } }
@@ -4688,7 +4699,7 @@ body:is([data-space="practice"], [data-space="arena"]) .rand-btns button, .arena
 :root body:is([data-space="practice"], [data-space="arena"]) .rand-btns button:is([aria-checked="true"], [aria-pressed="true"], [aria-selected="true"]),
 .arena-options input:checked + span,
 body[data-space="practice"] .ct-years a[aria-current="page"] {
-  color: var(--space); background: var(--space-soft); border: 1px solid var(--space);
+  color: var(--space-ink); background: var(--space-soft); border: 1px solid var(--space);
 }
 /* Dark mode: the area's color on its own tint is about 4:1, so the words take a lighter shade
    of it (5:1 or better). */

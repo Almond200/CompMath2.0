@@ -19,10 +19,9 @@
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
 **Running:** the fixes from the technical, learning and cleanup audit of 2026-12-26 (owner's request), in this order: technical and interface, then learning, then cleanup. Done: typed answers in the textbooks; search, addresses and tab titles. Open, in order:
-1. Word answers in Practice, contrast and headings, the formula sheet's theme, narrow screens, a full browser check every night.
-2. Interface consistency: page titles, results and review pages, wording, icons.
-3. Learning: problem pages name the textbook section that solves them, study links at the student's level, a starting volume after placement, practice for the thinnest sections.
-4. Cleanup: leftovers, then history folders and tools, then a fixed scale of styles. The shorter CLAUDE.md goes to the owner before it is merged.
+1. Interface consistency: page titles, results and review pages, wording, icons.
+2. Learning: problem pages name the textbook section that solves them, study links at the student's level, a starting volume after placement, practice for the thinnest sections.
+3. Cleanup: leftovers, then history folders and tools, then a fixed scale of styles. The shorter CLAUDE.md goes to the owner before it is merged.
 
 Finished before it, 2026-12-26: the friend's follow-up audit ([AUDITS.md](AUDITS.md#follow-up-audit-by-the-owners-friend-2026-12-26)), and before it brief solutions with the full treatment for all 232 problems that had neither a solution of ours nor a linked one ([PLAN-HISTORY.md](PLAN-HISTORY.md)).
 
