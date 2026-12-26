@@ -1250,8 +1250,7 @@ window.AppPracticePage = function (app) {
     const answerInput = $content.querySelector('#practice-answer');
     // Use the original tap location when the browser snaps a nearby touch to the input or label.
     const outsideControl = (control, {clientX, clientY}) => {
-      const r = control.getBoundingClientRect();
-      return clientX < r.left || clientX > r.right || clientY < r.top || clientY > r.bottom;
+      return [...control.getClientRects()].every(r => clientX < r.left || clientX > r.right || clientY < r.top || clientY > r.bottom);
     };
     answerInput?.addEventListener('pointerdown', e => {
       if (e.pointerType === 'touch' && outsideControl(e.currentTarget, e)) e.preventDefault();

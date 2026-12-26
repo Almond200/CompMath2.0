@@ -37,7 +37,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
   assert.match(stats[1][0],/^\d+(st|nd|rd|th)$/);assert.match(stats[1][1],/^most used of \d+ (formula|method|pattern)s$/);
   assert.deepEqual(stats[2],[String(e.med),'median rating']);assert.deepEqual(stats[3],[e.years.join('–'),'years seen']);
   // The odds are given per contest, not as one figure across contests of different sizes.
-  const odds=await pf.locator('.pf-odds .pf-odd').allTextContents();assert(odds.length>=3);assert(odds.includes('1 in '+e.aimeOdds+'AIME'),JSON.stringify(odds));
+  const odds=await pf.locator('.pf-odds .pf-odd').allTextContents();assert(odds.length>=3);assert(odds.includes('1 in every '+e.aimeOdds+'AIME problems'),JSON.stringify(odds));
   assert.equal(await pf.locator('.pf-stat').nth(1).evaluate(el=>el.classList.contains('pf-odds')),true);assert.doesNotMatch(await pf.locator('.pf-stats').innerText(),/of all problems/);
   assert.deepEqual(await pf.locator('.pf-k').allInnerTexts().then(x=>x.slice(0,4)),['Contests:','Difficulty:','Topics:','Over time:']);
   const contests=rowOf(pf,'Contests'),aime=contests.locator('tbody tr').filter({hasText:'AIME'}).locator('td');
@@ -48,7 +48,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
   const counted=await contests.locator('tbody tr td:nth-child(3)').allInnerTexts();assert.equal(counted.reduce((a,b)=>a+ +b,0),e.n,'the contests add up to the problems');
   if(await contests.locator('.fam-more-btn').count()){await contests.locator('.fam-more-btn').click();await contests.locator('.fam-more-btn[aria-expanded="false"]').waitFor();}
   const words=await rowOf(pf,'Difficulty').locator('.pf-words').innerText();
-  assert.equal(words,`Median rating ${e.med}. Half of its problems are rated ${e.q1} to ${e.q3}; the full range is ${e.min} to ${e.max}. The median is harder than ${e.harder}% of all problems.`);
+  assert.equal(words,`Median rating ${e.med}. Half of its problems are rated ${e.q1} to ${e.q3}; the full range is ${e.min} to ${e.max}. The median is harder than ${e.harder}% of the problems in this app.`);
   const chart=rowOf(pf,'Difficulty').locator('.elo-chart');assert.equal(await chart.locator('.elo-bar').count(),NB);assert.deepEqual(await chart.locator('a.elo-bar').evaluateAll(xs=>xs.map(x=>x.getAttribute('href'))),Array.from({length:NB},(_,i)=>'#/browse/difficulty/'+(LO+200*i)),'every bar opens its range');assert.equal(await chart.evaluate(el=>el.classList.contains('has-cur')),false,'no bar is singled out');assert.equal(await chart.locator('.elo-mark').count(),1);
   const topics=rowOf(pf,'Topics');assert.equal(await topics.locator('tbody tr').count(),5);assert.equal(await topics.locator('tbody tr').first().locator('td').nth(1).innerText(),String(e.top));
   const tn=(await topics.locator('tbody tr td:nth-child(3)').allInnerTexts()).map(Number);assert.deepEqual(tn,[...tn].sort((a,b)=>b-a),'most used topic first');
@@ -79,9 +79,9 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
   const stats=await tp.locator('.pf-stat:not(.pf-odds)').evaluateAll(xs=>xs.map(x=>[x.querySelector('b').textContent,x.querySelector('span').textContent]));
   assert.deepEqual(stats,[[ps.length.toLocaleString('en-US'),'problems'],[String(med),'median rating'],[Math.min(...ps.map(p=>p.year))+'–'+Math.max(...ps.map(p=>p.year)),'years seen']]);
   const aimeAll=db.filter(p=>/ AIME\b/.test(p.ref)).length,aimeHere=ps.filter(p=>/ AIME\b/.test(p.ref)).length;
-  assert((await tp.locator('.pf-odds .pf-odd').allTextContents()).includes('1 in '+Math.round(aimeAll/aimeHere)+'AIME'));
+  assert((await tp.locator('.pf-odds .pf-odd').allTextContents()).includes('1 in every '+Math.round(aimeAll/aimeHere)+'AIME problems'));
   assert.deepEqual(await tp.locator('.pf-k').allInnerTexts(),['Contests:','Difficulty:','Over time:','Cards:']);
-  assert.equal(await rowOf(tp,'Difficulty').locator('.pf-words').innerText(),`Median rating ${med}. Half of its problems are rated ${q(elos,.25)} to ${q(elos,.75)}; the full range is ${Math.min(...elos)} to ${Math.max(...elos)}. The median is harder than ${Math.round(db.filter(p=>p.elo<med).length/db.length*100)}% of all problems.`);
+  assert.equal(await rowOf(tp,'Difficulty').locator('.pf-words').innerText(),`Median rating ${med}. Half of its problems are rated ${q(elos,.25)} to ${q(elos,.75)}; the full range is ${Math.min(...elos)} to ${Math.max(...elos)}. The median is harder than ${Math.round(db.filter(p=>p.elo<med).length/db.length*100)}% of the problems in this app.`);
   const aimeN=ps.filter(p=>/ AIME\b/.test(p.ref)).length;assert.equal(await rowOf(tp,'Contests').locator('tbody tr').filter({hasText:'AIME'}).locator('td').nth(1).innerText(),String(aimeN));
   const cards=rowOf(tp,'Cards').locator('tbody tr');assert.equal(await cards.count(),6);assert.equal(await cards.first().locator('td').nth(1).innerText(),Math.max(...Object.values(cited)).toLocaleString('en-US'));
   assert.match(await cards.first().locator('a').getAttribute('href'),/^#\/f\/[\w-]+$/);assert.equal(await rowOf(tp,'Difficulty').locator('.elo-chart a.elo-bar').count(),NB);
