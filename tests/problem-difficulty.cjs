@@ -17,11 +17,13 @@ assert.equal(problems.filter(p => p.source === 'manual').length, data.meta.manua
 for (const p of problems) assert.ok(Number.isFinite(p.elo) && p.elo >= 0 && p.elo <= 10000, p.ref);
 for (const id of Object.keys(data.ratings)) assert.ok(problems.some(p => p.slug === id), 'no orphan rating: ' + id);
 assert.equal(D.ratingFor('unknown', data), null);
-// A recommended set opens at the nearest level that can fill it.
+// A recommended set opens at the level closest to the rating. A level that can fill the set is preferred
+// only when its problems are not much farther away.
 const spread = [800,820,840,860,880,1300,1700,2100,2500,2800].map((elo,i) => ({slug:'s' + i, elo}));
 assert.equal(D.levelNear(spread,777),1);
-assert.equal(D.levelNear(spread,2790),1,'only the first interval holds five');
-assert.equal(D.levelNear(spread,2790,1),5);
+assert.equal(D.levelNear(spread,2790),5,'two problems near the rating, not five that are 1,900 below it');
+assert.equal(D.levelNear([1120,1140,2550,2610,2800,2850,3000].map((elo,i) => ({slug:'t' + i, elo})),1208),1,'nor five far above it');
+assert.equal(D.levelNear([1000,1010,1101,1110,1120,1130,1140,1500].map((elo,i) => ({slug:'v' + i, elo})),1050,4),2,'a full level close by goes first');
 assert.equal(D.levelNear(spread,NaN),0);
 assert.equal(D.levelNear([],777),0);
 // Published ratings are not silently replaced with paper-position estimates.

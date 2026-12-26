@@ -56,14 +56,14 @@ For technical review (owner, 2026-11-28). The new curriculum's preview grades an
 | `sqrt(x-6)` against itself | rejected | defined at only one sample point ($7.29$), fewer than three |
 | `sqrt(x-3)` against itself | accepted | defined at exactly three points |
 | `abs(x)` against itself | rejected | the parser has no absolute value (nor `|x|`) |
-| `x^(1/3)` against `-((-x)^(1/3))` | rejected | odd roots of negative numbers evaluate as undefined, so the two differ in where they are defined |
+| `x^(1/3)` against `-((-x)^(1/3))` | accepted since 2026-12-26 | before, odd roots of negative numbers evaluated as undefined |
 | `x+10^-12` against `x` | accepted | within the relative tolerance $10^{-9}$ |
 | `x` against `x` plus a multiple of $\prod(x-t_i)$ over the seven points | accepted | the sample points are fixed and public; an adversarial answer can agree at all of them |
 | `(3x+1)/(4x+1)` against `(6x+2)/(8x+2)` | accepted | equal as functions, as intended |
 
 **Consequences and rules.** No learner is likely to type an expression of the adversarial kind, and the tolerance case cannot arise from a sensible answer, so these two are recorded but not fixed. The two that matter are domain differences (a non-simplified or domain-changing answer is accepted) and restricted-domain answers (a correct answer can be rejected). The authoring standard (§11, "Answers that are expressions") therefore requires the expected answer to be defined at three or more sample points, and says that a domain or a required form must be asked for separately. The five expression answers placed so far ($\frac{3x+1}{4x+1}$ and $\frac{27}{3+x}$ in A2.8; $55x+34$, $y^2-2$ and $100x-99$ in A3.3) are all polynomials or rational functions defined at all seven points.
 
-**Possible later improvements**, not made now because the owner asked for documentation only: random sample points per check; exact rational evaluation of polynomial and rational answers; comparing the sets of points where each side is undefined; adding absolute value and real odd roots to the parser.
+**Possible later improvements**, not made now because the owner asked for documentation only: random sample points per check; exact rational evaluation of polynomial and rational answers; comparing the sets of points where each side is undefined; adding absolute value to the parser. (Real odd roots were added on 2026-12-26.)
 
 ## Pilot review corrections (2026-11-28)
 

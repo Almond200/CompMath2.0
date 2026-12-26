@@ -350,7 +350,7 @@
   const solveLabel = open => open ? "Hide Solution" : "Show Solution";
   function isOpen(saved) { return saved.open === true || (saved.ok === true && saved.open !== false); }
   const resultHtml = (res, a, it) => res === "right" ? "<strong>Correct.</strong>"
-    : res === "wrong" ? "<strong>Not correct yet.</strong> " + (it && !it.choices && !it.ordered && !it.variable && root.LearnAnswer && root.LearnAnswer.incomplete(root.LearnAnswer.tidy(a, it.answer), it.answer)
+    : res === "wrong" ? "<strong>Not correct yet.</strong> " + (it && !it.choices && !it.ordered && !it.variable && partly(it, a)
       ? "What you entered is right, but something is missing." : "Check your work and try again, or show the solution.") : "";
   // A contest multiple-choice answer given as a letter is compared as a letter; an answer that is an
   // expression in a variable (the item names it) by sampling; any other answer through the shared exact comparison.
@@ -361,6 +361,9 @@
     : letterKey(it) ? choiceLetter(a) === it.answer
     : it.variable ? !!(root.LearnAnswer && root.LearnAnswer.sameExpression(a, it.answer, it.variable))
     : typedRight(it, a);
+  function partly(it, a) {
+    try { return root.LearnAnswer.incomplete(root.LearnAnswer.read(a, it), it.answer); } catch (e) { return false; }
+  }
   function typedRight(it, a) {
     try { return root.LearnAnswer.same(root.LearnAnswer.read(a, it), it.answer, it.ordered); } catch (e) { return false; }
   }
@@ -494,11 +497,14 @@
   const marksHtml = id => [essential.has(id) ? "essential" : "", starsOf(id)].filter(Boolean).map(markHtml).join("");
   // A practice set with essential problems says so at its top; the stars have no such line (owner, 2026-12-24).
   const essentialNote = () => essential.size ? `<p class="learn-note cp-marks-note">This is a long set. Do the problems marked ${markSign("essential")} on your first pass, and come back later for the rest. <span class="cp-pass" role="status">${passHtml()}</span></p>` : "";
-  // How far the first pass has come, with the next essential problem not tried yet.
+  // How far the first pass has come, with the next essential problem not tried yet, or once all are tried,
+  // the first one whose answer is not correct yet.
   function passHtml() {
     const ids = [...essential], left = ids.filter(id => { const c = progress().checks[answerKey(id)] || {}; return !c.a && !c.open; });
-    return left.length === ids.length ? `Start with ${passLink(left[0])}.`
-      : `You have tried ${ids.length - left.length} of ${ids.length}. ${left.length ? `Next: ${passLink(left[0])}.` : ""}`;
+    if (left.length === ids.length) return `Start with ${passLink(left[0])}.`;
+    const missed = ids.filter(id => savedFor(id, chapter.items[id]).ok === false);
+    return `You have tried ${ids.length - left.length} of ${ids.length}. ${left.length ? `Next: ${passLink(left[0])}.`
+      : missed.length ? `${missed.length} ${missed.length === 1 ? "is" : "are"} not correct yet. Go back to ${passLink(missed[0])}.` : ""}`;
   }
   const passLink = id => `<a class="cp-ref" href="${hashFor(book, chap, curPage)}" data-cp-anchor="cp-${id}">${esc(labels[id])}</a>`;
   function itemHtml(id) {

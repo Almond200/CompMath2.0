@@ -24,6 +24,8 @@ The technical, learning and cleanup audit of 2026-12-26 is worked through ([PLAN
 
 A third set of audits by the friend is worked through too (2026-12-26; [AUDITS.md](docs/history/audits/app.md#third-set-of-audits-by-the-owners-friend-2026-12-26)): answer checking in the textbooks, Arena restore, links to an exercise, 11 repeated questions linked, and repairs to the tools.
 
+The friend's final set is worked through as well (2026-12-26; [AUDITS.md](docs/history/audits/app.md#final-set-of-audits-by-the-owners-friend-2026-12-26)): exact answers in the textbooks, importing practice sets, failed saves, the starting level of recommended sets and scores that wait for a self-check.
+
 Finished before it, 2026-12-26: the friend's follow-up audit ([AUDITS.md](docs/history/audits/app.md#follow-up-audit-by-the-owners-friend-2026-12-26)), and before it brief solutions with the full treatment for all 232 problems that had neither a solution of ours nor a linked one ([PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md)).
 
 ## What is left

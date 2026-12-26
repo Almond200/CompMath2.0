@@ -245,6 +245,27 @@ The owner’s shadow follow-up retains contrast colours and visible keyboard ind
 A problem counts as multiple choice when its official key is a letter, or, without a key, when its contest's papers are five-option multiple choice (`MC_FAMS`: AMC 8, 10, 12, the three UKMT challenges, Pascal, Cayley, Fermat, UMD HSMC Part I, Columbus State, Utah State; Utah's instructions say so, the others were read when they were filed). Exact-value extras and AIME keys are short answer. With the box ticked, the AMC formats draw only multiple-choice questions and the AIME only short-answer ones (15,490 eligible questions become 9,521 and 5,969 at the time of writing). Paper-only multiple-choice questions (UKMT, CEMC and the others linked to their papers) are still answered by typing the paper's answer and checked against the official solution, as before. Checked in light and dark: the box shows only for Generate a mock, its label follows the format, the source chips narrow, a generated set opens; `tests/mock-contests.cjs`, `check-accessibility.cjs`, `check-practice-actions.cjs` and `check-contest-page.cjs` pass.
 
 
+## Final set of audits by the owner's friend (2026-12-26)
+
+Three files (technical and interface, learning, repository cleanup), written against caa2e0f with a follow-up against 911a3b3. The cleanup file repeats the findings of the other two and adds which tests to write. Each finding was reproduced in the app on `main` first, and tried again afterwards.
+
+| Finding | Correct? | Outcome |
+|---|---|---|
+| T1, R1 importing a file with a later, empty copy of a set replaces the finished one | yes | `PracticeSessions.mergeImported`: finished work stays, and different answers are kept as two sets instead of asking |
+| T2, L1 the textbooks accept 0 for 1/2^2012, and seven more | yes, all eight | rational values are compared exactly. The arithmetic moved from `practice-sessions.js` to `learn-answer.js`, so both use the same |
+| L1 (-243)^(-3/5) is refused though the book teaches it | yes | read, in Practice too; 1/0 and (-4)^(1/2) are sent back without a try |
+| T3, L2 a student rated 1208 gets problems from 2550 to 3000 "near your rating" | yes | `levelNear` goes by the distance of the problems; the note gives the size of a short set. On 218 to 433 cards at five ratings, no set starts 400 or more away while a problem within 150 exists (before, 10 to 24) |
+| L2 name the counts of both choices in the note | taste | not done: the slider and the count show them as it moves |
+| T4, L3 results leave out the task of a chosen mistake | yes, where the choice has no card | shown with its problem and text; a card's task is shown too |
+| T5, R4 results look saved when storage is full | yes | a red line with Save again on the set, its results and its review |
+| T5 a way to copy unsaved work | the answers already stand on the results page | not done |
+| T6, L5 1500% counts for 15 | yes, in all three items that ask for a percentage | a percent sign there only repeats the unit |
+| T7, L5 the quadratic tool says "no real roots" for 0.1, 0.6, 0.9 | yes | the discriminant is worked out in whole numbers |
+| T8, L4 a self-check answer shows as 0% | yes | "Awaiting self-check" with a link to it, and no percentage; Completed sets say "1 to check" |
+| L4 no way back to missed essential problems | yes | the line under Practice links to the first |
+| A2.1.7 has two exercises | on purpose | nothing changed |
+| R5 tests for all this | yes | in `tests/answer-keys.cjs`, `practice-sessions.cjs`, `problem-difficulty.cjs`, `check-math-tools.cjs` and `check-practice-actions.cjs` |
+
 ## Third set of audits by the owner's friend (2026-12-26)
 
 Three files (technical and interface, learning, repository cleanup), written against 3fbe520. Each finding was reproduced on `main` at 40763fe first.

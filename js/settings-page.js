@@ -507,7 +507,11 @@ window.AppSettingsPage = function (app) {
     if (d["mq-practice-sets"] != null) {
       const incoming = app.practiceSessions.read({ getItem: () => JSON.stringify(d["mq-practice-sets"]) });
       const merged = new Map(app.practiceSessions.read(localStorage).map(s => [s.id, s]));
-      for (const set of incoming) if (!merged.has(set.id) || set.updated > merged.get(set.id).updated) merged.set(set.id, set);
+      for (const set of incoming) {
+        const [kept, copy] = merged.has(set.id) ? app.practiceSessions.mergeImported(merged.get(set.id), set) : [set];
+        merged.set(set.id, kept);
+        if (copy && !merged.has(copy.id)) merged.set(copy.id, copy);
+      }
       // Sets this version can't read, here or in the file, come along as they are, as when a set is saved.
       const own = JSON.parse(localStorage.getItem("mq-practice-sets") || "[]"), unread = new Map();
       for (const set of own.concat(d["mq-practice-sets"])) {

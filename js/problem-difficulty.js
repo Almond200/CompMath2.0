@@ -42,15 +42,17 @@
     const band = range(pool, id);
     return band ? pool.filter(p => Number.isFinite(p.elo) && p.elo >= band.low && p.elo <= band.high) : [];
   }
-  // The level to start a student rated `elo` at, as its place in `levels`: the nearest interval that
-  // can fill a set of `size`, else the nearest with any problem, else Any.
+  // The level to start a student rated `elo` at, as its place in `levels`: the one whose problems are
+  // closest to the rating on average. A level that can fill a set of `size` goes first, unless that puts
+  // its problems more than 300 Elo farther away: a short set at the right level beats a full one far above it.
   function levelNear(pool, elo, size = 5) {
     if (!Number.isFinite(elo)) return 0;
-    const bands = ranges(pool).map((band, i) => band && { i, count: filter(pool, levels[i + 1].id).length,
-      gap: Math.max(band.low - elo, elo - band.high, 0) }).filter(band => band?.count);
-    const full = bands.filter(band => band.count >= size);
-    const best = (full.length ? full : bands).sort((a, b) => a.gap - b.gap || a.i - b.i)[0];
-    return best ? best.i + 1 : 0;
+    const bands = levels.slice(1).map(({ id }, i) => {
+      const problems = filter(pool, id);
+      return { i, count: problems.length, off: problems.reduce((sum, p) => sum + Math.abs(p.elo - elo), 0) / problems.length };
+    }).filter(band => band.count).sort((a, b) => a.off - b.off || a.i - b.i);
+    if (!bands.length) return 0;
+    return (bands.find(band => band.count >= size && band.off <= bands[0].off + 300) || bands[0]).i + 1;
   }
   function describe(pool, level, scope = 'this selection') {
     const id = normalize(level), label = levels.find(l => l.id === id)?.label;

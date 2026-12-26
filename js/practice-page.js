@@ -15,9 +15,10 @@ window.AppPracticePage = function (app) {
   }
   const isMock = set => set.kind === 'mock';
   function practiceSetLabel(set) {
-    if (isMock(set) && set.mock.mode === 'generated') return 'Generated ' + set.mock.family;
-    if (!isMock(set) && set.label === 'Mixed' && !set.cardId) return window.PracticeTopics.mixedLabel;
-    return set.label;
+    const label = isMock(set) && set.mock.mode === 'generated' ? 'Generated ' + set.mock.family
+      : !isMock(set) && set.label === 'Mixed' && !set.cardId ? window.PracticeTopics.mixedLabel : set.label;
+    // A progress file held the same set with other answers (js/practice-sessions.js, mergeImported).
+    return set.copy ? label + ' (other copy)' : label;
   }
   const practiceProblemNumber = (set, index) => set.mock?.mode === 'paper'
     ? app.PROBLEM_BY_SLUG[set.slugs[index]]?.num ?? index + 1 : index + 1;
@@ -419,9 +420,20 @@ window.AppPracticePage = function (app) {
     if (!app.topicPracticeSet) return;
     practiceSessions.checkpoint(app.topicPracticeSet);
     try { if (practiceSessions.save(localStorage, app.topicPracticeSet)) showPulledPractice(); app.practiceSaveFailed = false; }
-    catch (err) { app.practiceSaveFailed = true; }
-    const status = $content.querySelector('#practice-save-status');
-    if (status) { status.hidden = !app.practiceSaveFailed; status.textContent = app.practiceSaveFailed ? 'Saving is unavailable in this browser. Keep this tab open to retain your set.' : ''; }
+    catch (err) { app.practiceSaveFailed = app.topicPracticeSet.id; }
+    showSaveStatus();
+  }
+  // The line on the set, its results and its review while the last save of this set has failed.
+  function showSaveStatus() {
+    const status = $content.querySelector('#practice-save-status'), set = app.topicPracticeSet;
+    if (!status || !set) return;
+    const failed = app.practiceSaveFailed === set.id;
+    if (failed === !!status.firstChild) return;
+    status.innerHTML = failed ? `This ${set.status === 'finished' ? 'result' : 'set'} is not saved: this browser’s storage is full or blocked. Keep this tab open until it is saved. <button type="button" class="hp-btn hp-btn-soft">Save again</button>` : '';
+    status.querySelector('button')?.addEventListener('click', () => {
+      savePractice();
+      toast(app.practiceSaveFailed ? 'It still could not be saved.' : 'Saved.');
+    });
   }
   function pausePractice() {
     if (!app.topicPracticeSet) return;
@@ -448,6 +460,8 @@ window.AppPracticePage = function (app) {
   function practiceAnswerableSlugs(set) {
     return set.slugs.filter(slug => !practiceSessions.voidReason(slug));
   }
+  // An answer that has no verdict yet: it is neither right nor wrong in a score.
+  const isPending = result => result === 'Check yourself' || result === 'Answer unavailable';
   function practiceCorrectFraction(correct, total) {
     return total ? `${correct}/${total}` : '—';
   }
@@ -466,8 +480,10 @@ window.AppPracticePage = function (app) {
         const score = finished ? mockScore(s) : null;
         const total = s.slugs.length;
         const answerable = practiceAnswerableSlugs(s);
-        const status = score ? `${score.points}/${score.max} points` : finished
-          ? `${practiceCorrectFraction(answerable.filter(id => practiceSessions.result(s, id) === 'Correct').length, answerable.length)} correct`
+        const results = finished ? answerable.map(id => practiceSessions.result(s, id)) : [];
+        const pending = results.filter(isPending).length, correct = results.filter(result => result === 'Correct').length;
+        const status = score ? `${score.points}/${score.max} points${pending ? ' so far' : ''}` : finished
+          ? pending ? `${correct} correct, ${pending} to check` : `${practiceCorrectFraction(correct, answerable.length)} correct`
           : `${answerable.filter(id => s.answers[id]).length}/${answerable.length} answered`;
         const kind = s.clock ? 'Mock' : isMock(s) ? 'Past contest' : 'Practice';
         return `<a class="pl-item" href="#/practice/set/${encodeURIComponent(s.id)}"><span>${escapeAttr(practiceSetLabel(s))}<small class="practice-history-meta">${kind} · ${total} problem${total === 1 ? '' : 's'} · ${new Date(s.created).toLocaleDateString()}</small></span><span class="pl-n">${status}</span></a>`;
@@ -893,17 +909,21 @@ window.AppPracticePage = function (app) {
       }
     }
     const now = source === "practice" ? relevantHistory[0]?.at ?? Date.now() : Date.now();
+    // The task of a chosen mistake without a card of its own belongs to one problem, not to a topic or a card.
+    const taskHere = row => row.kind === "activity" && row.examples[0].session === setId && indices.has(row.examples[0].item);
     const rows = window.Arena.studyRecommendations(relevantHistory, slug => app.PROBLEM_BY_SLUG[slug], now,
-      row => localEvidence.has(key(row)) && studyItem(row)).slice(0, 3);
+      row => (localEvidence.has(key(row)) || taskHere(row)) && studyItem(row)).slice(0, 3);
     return rows.map(row => {
-      const item = studyItem(row), evidence = localEvidence.get(key(row));
+      const item = studyItem(row), task = row.task ? " · " + escapeAttr(row.task) : "";
+      if (row.kind === "activity") return `<p data-study-result><strong>${item.kind} to revisit</strong> · ${item.link}${task}</p>`;
+      const evidence = localEvidence.get(key(row));
       const groups = [["incorrect","missed"],["correct","needed a second try"],["unanswered","unanswered"]];
       const examples = groups.map(([outcome, description]) => {
         const group = evidence.filter(event => event.outcome === outcome);
         return group.length ? `${group.length} ${description}: ${group.map(event =>
           insightProblemLink(event.problem, reviewUrl(event.index))).join(", ")}` : "";
       }).filter(Boolean);
-      return `<p data-study-result><strong>${item.kind} to revisit</strong> · ${item.link} · ${examples.join(" · ")}</p>`;
+      return `<p data-study-result><strong>${item.kind} to revisit</strong> · ${item.link} · ${examples.join(" · ")}${task}</p>`;
     }).join("");
   }
   function highestSolveHtml(outcomes, reviewUrl) {
@@ -1013,8 +1033,11 @@ window.AppPracticePage = function (app) {
     const detailUrl = i => reviewUrl + '/' + (i + 1);
     const mock = isMock(set), score = mockScore(set);
     const gradedTotal = practiceAnswerableSlugs(set).length;
+    const pending = outcomes.filter(([, result]) => isPending(result)).length, toCheck = outcomes.findIndex(([, result]) => result === 'Check yourself');
     const stats = [[practiceCorrectFraction(counts.Correct, gradedTotal), 'Correct'], [counts.Incorrect, 'Incorrect'], [counts.Unanswered, 'Unanswered']];
-    if (score) stats.unshift([score.points+'/'+score.max,counts['Check yourself']||counts['Answer unavailable']?'Score so far':'Mock score']);
+    if (score) stats.unshift([score.points+'/'+score.max,pending?'Score so far':'Mock score']);
+    // No percentage while an answer has no verdict: it would count as wrong.
+    else if (pending) stats.splice(0, 1, [counts.Correct, 'Correct'], [pending, counts['Answer unavailable'] ? 'Awaiting grading' : 'Awaiting self-check']);
     else if (!mock && gradedTotal) stats.splice(1, 0, [Math.round(100 * counts.Correct / gradedTotal) + '%', 'Score']);
     const rows = outcomes.map(([slug, result], i) => {
         const p = app.PROBLEM_BY_SLUG[slug];
@@ -1029,16 +1052,17 @@ window.AppPracticePage = function (app) {
     const meta = [
       set.clock ? mockTimeSummary(set) : '',
       counts['Answer unavailable'] ? counts['Answer unavailable'] + ' awaiting an answer key' : '',
-      counts['Check yourself'] ? counts['Check yourself'] + ' for self-check. Open ' + (counts['Check yourself'] === 1 ? 'it' : 'each') + ' in the review and mark your answer right or wrong.' : '',
+      counts['Check yourself'] ? `${counts['Check yourself']} for self-check. <a href="${detailUrl(toCheck)}">Open ${counts['Check yourself'] === 1 ? 'it' : 'the first'} in the review</a> and mark your answer right or wrong.` : '',
       counts.Voided ? counts.Voided + ' voided' + (score ? ' · Full credit awarded' : '') : ''
     ].filter(Boolean).map(value => `<p class="practice-results-meta">${value}</p>`).join('');
     $content.innerHTML = practiceResultsHtml({
       back:`<a class="back-link" href="#/practice">${uiIcon("arrow-left")} Back to Practice</a>`,
       title:mock ? 'Mock complete' : 'Practice complete',
       subtitle:`${escapeAttr(practiceSetLabel(set))} · ${total} problem${total === 1 ? '' : 's'}${mock ? ' · '+(set.mock.mode==='paper'?'Past contest':'Generated mock') : ' · '+escapeAttr(set.difficulty)+' difficulty'}`,
-      meta, stats, insights:practiceInsightsHtml(set,outcomes,counts,detailUrl), reviewUrl, rows
+      intro:'<p id="practice-save-status" role="status"></p>', meta, stats, insights:practiceInsightsHtml(set,outcomes,counts,detailUrl), reviewUrl, rows
     });
     renderMath($content);
+    showSaveStatus();
     wireResultStudy($content, "practice", set.id, outcomes, detailUrl, () => activity.practiceReviewHistory(set.id));
   }
   function renderTopicPracticeSet() {
@@ -1106,7 +1130,7 @@ window.AppPracticePage = function (app) {
           ${set.clock && !finished ? `<div class="mock-clock" role="timer" aria-label="${pair ? `Time remaining for pair ${pair.number} of ${pair.count}` : 'Time remaining'}"><span>${pair ? `Pair ${pair.number} of ${pair.count}` : 'Time remaining'}</span><strong class="mock-clock-value">${mockTime(pair?.remainingMs ?? practiceSessions.timeLeft(set))}</strong></div>` : ''}</div>
         <nav class="cn-nums" aria-label="Practice problems">${nav}</nav>
         ${finished ? '' : `<div class="practice-session-actions"><span>${answeredSummary()}</span><div><a class="hp-btn hp-btn-soft" href="#/practice">Save and exit</a><button type="button" class="hp-btn${canSubmitPair ? ' hp-btn-soft' : ''}" id="finish-practice">Finish and review</button>${canSubmitPair ? '<button type="button" class="hp-btn" id="submit-practice-pair">Submit pair</button>' : ''}</div></div>`}
-        <p class="prob-note" id="practice-save-status" role="status"></p>
+        <p id="practice-save-status" role="status"></p>
       </section>
       <section class="sh-section practice-question"><h3>Problem ${practiceProblemNumber(set, set.current)}${p && (!mock || finished) ? ' · ' + (finished ? `<a class="practice-prob-link" href="#/problem/${p.slug}">${escapeAttr(refShort(p.ref))}</a>` : escapeAttr(refShort(p.ref))) : ''}</h3>
         ${paper ? `${inlinePaper ? `<div class="practice-set-st" data-slug="${p.slug}" hidden><div class="prob-statement"></div></div>` : ''}
@@ -1335,7 +1359,13 @@ window.AppPracticePage = function (app) {
   const fillSlider = el => el.style.setProperty("--at", (el.value - el.min) / (el.max - el.min || 1));
 
   // Opened from a recommendation, a set starts at the student's level until they move the slider.
-  const levelNote = (elo, moved) => Number.isFinite(elo) && !moved ? ` Set near your rating of ${elo}.` : "";
+  // The note says so when that level has fewer problems than a usual set, or none near the rating.
+  function levelNote(elo, moved, pool) {
+    if (!Number.isFinite(elo) || moved || !pool.length) return "";
+    if (Math.min(...pool.map(p => Math.abs(p.elo - elo))) > 300) return ` This is the closest level to your rating of ${elo}, but it has no problem near it.`;
+    const few = pool.length < 5 ? ` Only ${pool.length === 1 ? "1 problem is" : pool.length + " problems are"} at this level. For a longer set, choose another difficulty or Any.` : "";
+    return ` Set near your rating of ${elo}.${few}`;
+  }
   function wireTopicPractice(root, initialId, similarTo, elo) {
     const form = root.querySelector("#topic-practice-form");
     if (!form) return;
@@ -1383,7 +1413,7 @@ window.AppPracticePage = function (app) {
       form.querySelector("#topic-band-value").textContent = difficultyLabel();
       difficulty.setAttribute("aria-valuetext", difficultyLabel());
       form.querySelector("#topic-band-note").textContent = match
-        ? problemDifficulty.describe(selectedPool(match.id), DIFFS[difficulty.valueAsNumber], "this topic") + levelNote(elo, leveled !== difficulty.value || match.id !== initialId)
+        ? problemDifficulty.describe(selectedPool(match.id), DIFFS[difficulty.valueAsNumber], "this topic") + levelNote(elo, leveled !== difficulty.value || match.id !== initialId, pool)
         : "Choose a topic to see five similar Elo intervals for the selected contests.";
       let timerNote = "";
       if (similar) {
@@ -1541,7 +1571,7 @@ window.AppPracticePage = function (app) {
       form.querySelector("#card-band-value").textContent = level();
       band.setAttribute("aria-valuetext", level());
       form.querySelector("#card-band-note").textContent = chosen
-        ? problemDifficulty.describe(selectedPool(chosen), DIFFS[band.valueAsNumber], "this card") + levelNote(elo, leveled !== band.value || chosen !== initialId)
+        ? problemDifficulty.describe(selectedPool(chosen), DIFFS[band.valueAsNumber], "this card") + levelNote(elo, leveled !== band.value || chosen !== initialId, ps)
         : "Choose a card to see five similar Elo intervals for the selected contests.";
       status.textContent = chosen ? `${ps.length.toLocaleString("en-US")} matching problem${ps.length === 1 ? "" : "s"} available.` : input.value.trim() ? "Choose a card from the suggestions." : "";
       submit.disabled = generating || !ps.length;

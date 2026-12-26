@@ -557,6 +557,16 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  await p.locator('#finish-practice').click();
  await dialog.locator('[value="ok"]').click();
  assert.equal(await p.locator('[data-result-index="0"] [data-result]').innerText(),'Correct');
+ // A save that fails is shown on the set and on its results, and Save again keeps the answers and the finish.
+ const unsaved=await set(['2018-amc-10a-1']);
+ await p.evaluate(()=>{const real=Storage.prototype.setItem;Storage.prototype.setItem=function(k,v){if(window.storageFull&&k==='mq-practice-sets')throw new DOMException('full','QuotaExceededError');return real.call(this,k,v);};window.storageFull=true;});
+ await p.locator('[data-practice-answer="A"]').click();await p.locator('#practice-save-status button').waitFor();
+ await p.locator('#finish-practice').click();await p.locator('.practice-results').waitFor();
+ assert.match(await p.locator('#practice-save-status').innerText(),/This result is not saved/);
+ assert.notEqual((await stored(unsaved)).status,'finished');
+ await p.evaluate(()=>{window.storageFull=false;});await p.locator('#practice-save-status button').click();
+ assert.equal(await p.locator('#practice-save-status').innerText(),'');
+ assert.equal((await stored(unsaved)).status,'finished');assert.equal((await stored(unsaved)).answers['2018-amc-10a-1'],'A');
  const timed=await set(['2018-amc-10a-1'],true,60000);await p.locator('#finish-practice').click();await dialog.waitFor();await p.clock.fastForward(61000);await p.locator('.practice-results').waitFor();await dialog.waitFor({state:'detached'});assert.equal(await dialog.count(),0,'expiry dismisses stale manual confirmation');assert.equal((await stored(timed)).timedOut,true);
  const left=await set(['2018-amc-10a-1']);await p.locator('#finish-practice').click();await dialog.waitFor();await p.evaluate(()=>location.hash='#/practice');await p.locator('#pr-topic').waitFor();await dialog.waitFor({state:'detached'});assert.equal(await dialog.count(),0,'leaving the route dismisses the confirmation');assert.notEqual((await stored(left)).status,'finished');
  const voided=await set(['2018-amc-10a-1','2025-amc-12a-25']);await p.locator('[data-practice-answer="A"]').click();await p.locator('#finish-practice').click();await p.locator('.practice-results').waitFor();assert.equal(await dialog.count(),0,'voided questions do not require an answer');assert.equal((await stored(voided)).status,'finished');

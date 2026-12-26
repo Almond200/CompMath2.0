@@ -96,6 +96,29 @@
     remember(set, snapshot);
     return merged;
   }
+  // One set stored here and in a progress file. The file may be older or newer, and just opening a set
+  // updates its time, so the time alone doesn't decide: a finished set stays finished, and an answer that
+  // only one copy has is kept. Returns the set to store, and a second one, under an id of its own, when the
+  // copies hold different answers; importing the same file again gives that copy the same id.
+  function mergeImported(own, file) {
+    const done = set => set.status === 'finished';
+    const [main, other] = done(own) !== done(file) ? (done(own) ? [own, file] : [file, own]) :
+      file.updated > own.updated ? [file, own] : [own, file];
+    const given = set => Object.entries(set.answers).filter(([, answer]) => answer);
+    const answers = Object.fromEntries([...given(other), ...given(main)]);
+    const both = key => main[key] || other[key] ? { [key]: { ...other[key], ...main[key] } } : {};
+    const merged = { ...main, ...both('marks'), ...both('self'), ...both('selfCheck') };
+    if (!done(main)) {
+      merged.answers = answers;
+      if (main.clock && other.clock) merged.clock = { ...main.clock, remainingMs: Math.min(main.clock.remainingMs, other.clock.remainingMs) };
+    }
+    const differs = given(other).some(([slug, answer]) => (done(main) || main.answers[slug]) && main.answers[slug] !== answer) ||
+      (done(other) && given(main).length !== given(other).length);
+    if (!differs) return [merged];
+    let hash = 0;
+    for (const c of JSON.stringify([other.status, given(other).sort()])) hash = (hash * 31 + c.charCodeAt(0)) >>> 0;
+    return [merged, { ...other, id: other.id + '-' + hash.toString(36), copy: true }];
+  }
   function create(label, difficulty, slugs, now = Date.now()) {
     return { id: now.toString(36) + '-' + Math.random().toString(36).slice(2, 9), label, difficulty,
       slugs, answers: {}, marks: {}, current: 0, status: 'active',
@@ -514,280 +537,8 @@
       return range;
     });
   }
-  function integerRoot(value, degree) {
-    if (value < 0n) {
-      if (degree === 2n) return null;
-      const root = integerRoot(-value, degree);
-      return root == null ? null : -root;
-    }
-    if (value < 2n) return value;
-    let root = 1n << ((BigInt(value.toString(2).length) + degree - 1n) / degree);
-    while (true) {
-      const next = ((degree - 1n) * root + value / root ** (degree - 1n)) / degree;
-      if (next >= root) return root ** degree === value ? root : null;
-      root = next;
-    }
-  }
-  function rationalRoot(numerator, denominator, degree) {
-    const [a, b] = reduceFraction(numerator, denominator);
-    const n = integerRoot(a, degree), d = integerRoot(b, degree);
-    return n == null || d == null ? null : [n, d];
-  }
-  function reduceFraction(numerator, denominator) {
-    if (denominator < 0n) { numerator = -numerator; denominator = -denominator; }
-    if (denominator === 1n) return [numerator, denominator];
-    if (numerator === 0n) return [0n, 1n];
-    const magnitude = numerator < 0n ? -numerator : numerator;
-    if ((denominator & (denominator - 1n)) === 0n) {
-      const power = magnitude & -magnitude;
-      const divisor = power < denominator ? power : denominator;
-      return [numerator / divisor, denominator / divisor];
-    }
-    let divisor = magnitude, remainder = denominator;
-    while (remainder) [divisor, remainder] = [remainder, divisor % remainder];
-    return [numerator / divisor, denominator / divisor];
-  }
-  function ungroup(node) {
-    while (node?.op === '()') node = node.a;
-    return node;
-  }
-  function sameExpression(a, b) {
-    a = ungroup(a);
-    b = ungroup(b);
-    if (!a || !b) return a === b;
-    return a.op === b.op && a.v === b.v && sameExpression(a.a, b.a) && sameExpression(a.b, b.b);
-  }
-  const signOf = value => value < 0 ? -1 : value > 0 ? 1 : 0;
-  const EXACT_FACTORIAL_LIMIT = 4096n, EXACT_POWER_LIMIT = 16384n, EXACT_BIT_LIMIT = 131072;
-  const EAGER_REDUCTION_BITS = 16384;
-  const integerValue = fraction => fraction && fraction[0] % fraction[1] === 0n ? fraction[0] / fraction[1] : null;
-  // Prove that a term is defined before removing it. Integer powers can have a known
-  // sign even when computing the full value would exceed the size budget.
-  function knownSign(node) {
-    node = ungroup(node);
-    if (node.op === 'pi' || node.op === 'e') return 1;
-    if (node.op === '!') {
-      const input = integerValue(rational(node.a));
-      return input != null && input >= 0n && input <= EXACT_FACTORIAL_LIMIT ? 1 : null;
-    }
-    if (node.op === 'neg' || node.op === 'sqrt' || node.op === 'cbrt') {
-      const sign = knownSign(node.a);
-      if (sign == null || (node.op === 'sqrt' && sign < 0)) return null;
-      return node.op === 'neg' ? -sign : sign;
-    }
-    if (node.op === '*' || node.op === '/') {
-      const a = knownSign(node.a), b = knownSign(node.b);
-      return a == null || b == null || (node.op === '/' && b === 0) ? null : a * b;
-    }
-    if (node.op === '^') {
-      const power = integerValue(rational(node.b)), base = knownSign(node.a);
-      if (base != null && power != null) {
-        if (power < -EXACT_POWER_LIMIT || power > EXACT_POWER_LIMIT || (base === 0 && power <= 0n)) return null;
-        if (power === 0n || (base !== 0 && power % 2n === 0n)) return 1;
-        return base;
-      }
-    }
-    const fraction = rational(node);
-    return fraction ? signOf(fraction[0]) : null;
-  }
-  function collectFactors(node, inverse, top, bottom) {
-    node = ungroup(node);
-    if (node.op === '*' || (node.op === '/' && (!inverse || knownSign(node.b)))) {
-      collectFactors(node.a, inverse, top, bottom);
-      collectFactors(node.b, node.op === '/' ? !inverse : inverse, top, bottom);
-    } else (inverse ? bottom : top).push(node);
-  }
-  function cancelFactors(node) {
-    const top = [], bottom = [];
-    collectFactors(node, false, top, bottom);
-    if (!bottom.length) return null;
-    const remaining = top.filter(factor => {
-      const index = bottom.findIndex(candidate => sameExpression(factor, candidate));
-      if (index < 0 || !knownSign(factor)) return true;
-      bottom.splice(index, 1);
-      return false;
-    });
-    if (remaining.length === top.length) return null;
-    const product = terms => terms.reduce((a, b) => a ? { op: '*', a, b } : b, null) || { op: 'num', v: '1' };
-    const numerator = product(remaining);
-    return bottom.length ? { op: '/', a: numerator, b: product(bottom) } : numerator;
-  }
-  function cancelPower(node) {
-    const a = ungroup(node.a), b = ungroup(node.b);
-    if (a.op !== '^' || b.op !== '^' || !sameExpression(a.a, b.a) || !knownSign(a.a)) return null;
-    const left = integerValue(rational(a.b)), right = integerValue(rational(b.b));
-    if (left == null || right == null) return null;
-    if ([left, right].some(power => power < -EXACT_POWER_LIMIT || power > EXACT_POWER_LIMIT)) return null;
-    const base = rational(a.a);
-    return base && rationalOperation('^', base, [left - right, 1n]);
-  }
-  function collectTerms(node, negative = false) {
-    node = ungroup(node);
-    if (node.op === '+' || node.op === '-') return [
-      ...collectTerms(node.a, negative), ...collectTerms(node.b, node.op === '-' ? !negative : negative)
-    ];
-    if (node.op === 'neg') return collectTerms(node.a, !negative);
-    return [{ node, negative }];
-  }
-  function cancelTerms(node) {
-    const terms = collectTerms(node), remaining = [];
-    for (const term of terms) {
-      const match = remaining.findIndex(other => other.negative !== term.negative && sameExpression(other.node, term.node));
-      if (match < 0 || knownSign(term.node) == null) remaining.push(term);
-      else remaining.splice(match, 1);
-    }
-    if (remaining.length === terms.length) return null;
-    let sum = [0n, 1n];
-    for (const term of remaining) {
-      const value = rational(term.node);
-      if (!value || !sum) return null;
-      sum = rationalOperation(term.negative ? '-' : '+', sum, value);
-    }
-    return sum;
-  }
-  function piMultiple(node) {
-    node = ungroup(node);
-    if (node.op === 'pi') return [1n, 1n];
-    if (!['neg', '+', '-', '*', '/'].includes(node.op)) return null;
-    const a = piMultiple(node.a);
-    if (node.op === 'neg') return a && [-a[0], a[1]];
-    if (node.op === '+' || node.op === '-') {
-      const b = piMultiple(node.b);
-      return a && b && rationalOperation(node.op, a, b);
-    }
-    if (a) {
-      const b = rational(node.b);
-      return b && rationalOperation(node.op, a, b);
-    }
-    if (node.op !== '*') return null;
-    const b = piMultiple(node.b), scale = rational(node.a);
-    return b && scale && rationalOperation('*', b, scale);
-  }
-  const sineHalves = { 0: 0n, 2: 1n, 6: 2n, 10: 1n, 12: 0n, 14: -1n, 18: -2n, 22: -1n };
-  const integerTangents = { 0: 0n, 3: 1n, 9: -1n, 12: 0n, 15: 1n, 21: -1n };
-  function rationalTrig(node) {
-    const multiple = piMultiple(node.a);
-    if (!multiple) return rational(node.a)?.[0] === 0n ? [node.op === 'cos' ? 1n : 0n, 1n] : null;
-    if ((12n * multiple[0]) % multiple[1]) return null;
-    const turns = 12n * multiple[0] / multiple[1] + (node.op === 'cos' ? 6n : 0n);
-    const phase = (turns % 24n + 24n) % 24n;
-    if (node.op === 'tan') {
-      if (phase === 6n || phase === 18n) throw Error('Tangent is undefined at this angle');
-      return integerTangents[phase] == null ? null : [integerTangents[phase], 1n];
-    }
-    return sineHalves[phase] == null ? null : reduceFraction(sineHalves[phase], 2n);
-  }
-  // Compare rational expressions without rounding, including powers beyond Number's range.
-  function rational(node) {
-    node = ungroup(node);
-    if (node.op === 'num') {
-      const [whole, decimal = ''] = node.v.split('.');
-      return reduceFraction(BigInt(whole + decimal), 10n ** BigInt(decimal.length));
-    }
-    if (node.op === 'pi' || node.op === 'e') return null;
-    if (node.op === 'ln') {
-      const input = rational(node.a);
-      return input && input[0] === input[1] ? [0n, 1n] : null;
-    }
-    if (node.op === 'exp' || node.op === 'arctan') {
-      return rational(node.a)?.[0] === 0n ? [node.op === 'exp' ? 1n : 0n, 1n] : null;
-    }
-    if (['sin', 'cos', 'tan'].includes(node.op)) return rationalTrig(node);
-    if (node.op === '+' || node.op === '-') {
-      const canceled = cancelTerms(node);
-      if (canceled) return canceled;
-    }
-    if (node.op === '*' || node.op === '/') {
-      const canceled = cancelFactors(node);
-      if (canceled) return rational(canceled);
-    }
-    if (node.op === '/') {
-      const power = cancelPower(node);
-      if (power) return power;
-    }
-    const base = ungroup(node.a), other = ungroup(node.b);
-    if (base.op === 'sqrt' || base.op === 'cbrt') {
-      const degree = base.op === 'sqrt' ? 2n : 3n;
-      const a = rational(base.a);
-      if (a && (degree === 3n || a[0] >= 0n)) {
-        if (node.op === '^' && other.op === 'num' && other.v === String(degree)) return a;
-        if ((node.op === '*' || node.op === '/') && other.op === base.op) {
-          const b = rational(other.a);
-          if (b && (degree === 3n || b[0] >= 0n)) {
-            const combined = rationalOperation(node.op, a, b);
-            if (combined) return rationalRoot(...combined, degree);
-          }
-        }
-      }
-    }
-    const left = rational(node.a);
-    if (!left) return null;
-    const [a, b] = left;
-    if (node.op === 'neg') return [-a, b];
-    if (node.op === 'fib') {
-      if (a % b) return null;
-      const value = math.fibonacci(a / b);
-      return value == null ? null : [value, 1n];
-    }
-    if (node.op === 'sqrt' || node.op === 'cbrt') return rationalRoot(a, b, node.op === 'sqrt' ? 2n : 3n);
-    if (node.op === '!') {
-      const k = a / b;
-      if (a % b || k < 0n || k > EXACT_FACTORIAL_LIMIT) return null;
-      let result = 1n;
-      for (let i = 2n; i <= k; i++) result *= i;
-      return [result, 1n];
-    }
-    const right = rational(node.b);
-    if (!right) return null;
-    return rationalOperation(node.op, left, right);
-  }
-  function rationalOperation(op, [a, b], [c, d]) {
-    let n, denominator;
-    switch (op) {
-      case '+': n = a * d + b * c; denominator = b * d; break;
-      case '-': n = a * d - b * c; denominator = b * d; break;
-      case '*': n = a * c; denominator = b * d; break;
-      case '/': n = a * d; denominator = b * c; break;
-      case 'choose': {
-        if (a % b || c % d) return null;
-        const count = math.binomial(a / b, c / d);
-        return count == null ? null : [count, 1n];
-      }
-      case '^': {
-        const exponent = c / d;
-        const magnitude = exponent < 0n ? -exponent : exponent;
-        if (c % d || magnitude > EXACT_POWER_LIMIT || (a === 0n && exponent <= 0n) ||
-          BigInt(Math.max(a.toString(2).length, b.toString(2).length)) * magnitude > BigInt(EXACT_BIT_LIMIT)) return null;
-        [n, denominator] = exponent < 0n ? [b ** magnitude, a ** magnitude] : [a ** magnitude, b ** magnitude];
-        break;
-      }
-    }
-    if (!denominator) return null;
-    if (denominator < 0n) { n = -n; denominator = -denominator; }
-    const sizes = [n.toString(2).length, denominator.toString(2).length];
-    // Large in-budget fractions can stay unreduced and compare by cross-product.
-    // Avoid a GCD over two full factorial products on each input event.
-    if (Math.min(...sizes) > EAGER_REDUCTION_BITS && Math.max(...sizes) <= EXACT_BIT_LIMIT) return [n, denominator];
-    const reduced = reduceFraction(n, denominator);
-    return reduced.some(part => part.toString(2).length > EXACT_BIT_LIMIT) ? null : reduced;
-  }
-  function fractionValue([numerator, denominator]) {
-    if (numerator === 0n) return 0;
-    const sign = numerator < 0n ? -1 : 1;
-    const magnitude = numerator < 0n ? -numerator : numerator;
-    const numeratorShift = Math.max(0, magnitude.toString(2).length - 53);
-    const denominatorShift = Math.max(0, denominator.toString(2).length - 53);
-    return sign * (Number(magnitude >> BigInt(numeratorShift)) / Number(denominator >> BigInt(denominatorShift))) *
-      2 ** (numeratorShift - denominatorShift);
-  }
-  function evaluatedValue(fraction, value) {
-    if (!fraction && !Number.isFinite(value)) throw Error('Expected a finite number');
-    return { fraction, value: fraction ? fractionValue(fraction) : value };
-  }
-  function evaluated(node) {
-    const fraction = rational(node);
-    return evaluatedValue(fraction, fraction ? 0 : math.value(node, child => evaluated(child).value));
-  }
+  // Exact arithmetic with rational numbers is shared with the textbooks (js/learn-answer.js).
+  const { rationalRoot, reduceFraction, ungroup, sameExpression, signOf, integerValue, piMultiple, rational, rationalOperation, fractionValue, evaluatedValue, evaluated, EXACT_POWER_LIMIT } = math.exact;
   const zero = { fraction: [0n, 1n], value: 0 }, one = { fraction: [1n, 1n], value: 1 };
   const two = { fraction: [2n, 1n], value: 2 };
   const isZero = ({ fraction, value }) => fraction ? fraction[0] === 0n : value === 0;
@@ -1642,7 +1393,7 @@
     if (verdict) set.self[slug] = verdict; else delete set.self[slug];
     return true;
   }
-  const api = { KEY, read, open, sync, save, create, createMock, checkpoint, pause, resume, finish, timeLeft, pairWindow, submitPair, exactKey, voidReason,
+  const api = { KEY, read, open, sync, save, mergeImported, create, createMock, checkpoint, pause, resume, finish, timeLeft, pairWindow, submitPair, exactKey, voidReason,
     officialKey, choiceAnswers, allowsMultipleChoices, needsSelfCheck, exactTex, answer, wantsNumberOnly, unfinishedAnswer, result, selfMark };
   if (typeof module !== 'undefined') module.exports = api;
   else root.PracticeSessions = api;
