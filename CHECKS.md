@@ -42,6 +42,7 @@ $JSC tools/validate-problem-db.js
 
 - **All the browser checks:** `node tools/browser-checks.cjs` runs them with its own server (no names: all; a name such as `check-browse`: that one; `pages 1/6`: a share of every textbook page). GitHub runs them on every push to `main` that touches the app (`.github/workflows/browser.yml`, started by hand with `gh workflow run browser.yml --ref <branch>`), so a session without a browser reads the result there.
 - **Styles:** `node tools/check-doubled-styles.cjs` after changing `css/` (no browser, about a second; also in `gates.sh`) fails when a later rule sets the same property again for the same style, so that the earlier value never applies. Change the value where it stands instead of adding a second one.
+- **Devices:** `tools/check-devices.cjs` opens eleven kinds of pages on phones, tablets, a folding phone and large screens and tries a search, in every browser engine that is installed.
 - **Phone width:** `tools/check-phone.cjs` opens every kind of page at 375 px in both themes.
 - **Two tabs, search addresses:** `tools/check-two-tabs.cjs` after changing how lists, settings or practice sets are saved; `tools/check-search-address.cjs` after changing the search box or `getRoute`.
 - **Flashcards, Quiz, the cards' tools, printing, Firefox:** `tools/check-study-pages.cjs`, `check-math-tools.cjs`, `check-print.cjs` and `check-firefox.cjs`, each after a change to what its name says.

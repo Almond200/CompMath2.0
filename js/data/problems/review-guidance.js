@@ -37419,5 +37419,75 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2022-amc-10a-15": {
+    "practiceCard": "cyclic-opposite-angles",
+    "insight": "In a cyclic quadrilateral opposite angles add to 180 degrees, so their cosines are opposite. Writing the diagonal twice settles the angle, and with it the circle.",
+    "check": "7² + 24² = 625 = 15² + 20², so the diagonal is 25 in both triangles, and both right angles face the same diameter.",
+    "diagnostic": {
+      "question": "Which step in finding the area outside the quadrilateral needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing which diagonal to draw",
+          "task": "For each diagonal, list the two pairs of sides it separates and add the squares in each pair. Which diagonal gives the same sum twice?"
+        },
+        "concept": {
+          "label": "Turning the cyclic condition into an equation",
+          "task": "Write AC² with cos B and again with cos D. Then replace cos D by the value the circle forces.",
+          "card": "cyclic-opposite-angles"
+        },
+        "recognition": {
+          "label": "Seeing where the center is",
+          "task": "A right triangle with legs 7 and 24 has its corners on a circle. Say which side is a diameter and give the radius.",
+          "card": "thales-theorem"
+        },
+        "carelessness": {
+          "label": "Reading off a, b and c",
+          "task": "Put 625π/4 − 234 over one denominator before naming the three numbers. Check that b is 4 · 234, not 234."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area with Brahmagupta's formula and compare it with the sum of the two right triangles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-amc-10a-22": {
+    "practiceCard": "perpendicular-bisector-locus",
+    "insight": "Each tangency becomes a distance between centers: subtract the radii when one circle is inside the other, and add them when they touch from outside.",
+    "check": "With radius 3/28 the center of C₄ is at height 3/4 + 3/28 = 6/7. Then 1/16 + 36/49 = 625/784, whose square root 25/28 is 1 − 3/28.",
+    "diagnostic": {
+      "question": "Which step in finding the radius of the small circle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing the centers",
+          "task": "Put the two given centers at (−1/4, 0) and (1/4, 0). Explain why a circle that touches both unit circles from inside has its center on the y-axis.",
+          "card": "perpendicular-bisector-locus"
+        },
+        "concept": {
+          "label": "Inside or outside tangency",
+          "task": "Two circles have radii 1 and r, with r less than 1. Write the distance between their centers when the small one touches from inside, and again when it touches from outside.",
+          "card": "tangent-circles"
+        },
+        "recognition": {
+          "label": "Finding the largest circle first",
+          "task": "Write the radius of a circle centered at (0, y) that touches both unit circles from inside. Which y makes it largest?"
+        },
+        "carelessness": {
+          "label": "Expanding the two squares",
+          "task": "Expand (3/4 + ρ)² and (1 − ρ)² on separate lines and cancel ρ². Then put your answer into the equation as it stood before you expanded."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Name the triangle of centers your route uses, and check its three sides with radius 3/28."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
