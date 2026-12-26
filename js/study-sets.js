@@ -30,13 +30,13 @@ window.AppStudySets = function (app) {
   function studyPanelsHtml() {
     return `<section class="sh-section" id="learn-quizzes">
         <h3>Quizzes</h3>
-        <p class="learn-note">Ten quick questions in each quiz, with four answers to pick from. Know it, or find the one idea that gives it.</p>
+        <p class="learn-note">Quick questions with four answers to pick from. Know it, or find the one idea that gives it.</p>
         <div class="qf-quizzes">${quizzes.map(set => tileHtml("quiz", set)).join("")}</div>
         ${seeAllHtml("quiz")}
       </section>
       <section class="sh-section" id="learn-cards">
         <h3>Flashcards</h3>
-        <p class="learn-note">Eight formulas in each pack. Recall one yourself, then turn the card over to check.</p>
+        <p class="learn-note">Formulas to know by heart. Recall one yourself, then turn the card over to check.</p>
         <div class="qf-packs">${packs.map(set => tileHtml("cards", set)).join("")}</div>
         ${seeAllHtml("cards")}
       </section>`;
