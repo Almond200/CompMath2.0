@@ -437,7 +437,7 @@ async function checkPoolAndSubmission(browser) {
   await page.getByRole('button',{name:'Submit set'}).click();
   await page.getByRole('dialog').getByRole('button',{name:'Submit set'}).click();
   await page.waitForURL(url => url.hash === '#/arena/review/' + partial.session.id);
-  assert.match(await page.locator('.answer-breakdown-stats').innerText(), /0%\s+Accuracy on submitted answers\s+50%\s+Unanswered/);
+  assert.match(await page.locator('.answer-breakdown-stats').innerText(), /0%\s+Solved within two tries\s+50%\s+Unanswered/);
   assert.match(await page.locator('.practice-result-row').first().innerText(), /No second answer submitted/);
   await page.close();
 }

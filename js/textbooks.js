@@ -349,10 +349,23 @@
   const answerKey = id => chapterKey + "#" + id;
   const solveLabel = open => open ? "Hide Solution" : "Show Solution";
   function isOpen(saved) { return saved.open === true || (saved.ok === true && saved.open !== false); }
-  const resultHtml = res => res === "right" ? "<strong>Correct.</strong>"
-    : res === "wrong" ? "<strong>Not correct yet.</strong> Check your work and try again, or show the solution." : "";
-  function answerBlock(id, it) {
+  const resultHtml = (res, a, it) => res === "right" ? "<strong>Correct.</strong>"
+    : res === "wrong" ? "<strong>Not correct yet.</strong> " + (it && !it.choices && !it.ordered && !it.variable && root.LearnAnswer && root.LearnAnswer.incomplete(a, it.answer)
+      ? "What you entered is right, but something is missing." : "Check your work and try again, or show the solution.") : "";
+  // A contest multiple-choice answer given as a letter is compared as a letter; an answer that is an
+  // expression in a variable (the item names it) by sampling; any other answer through the shared exact comparison.
+  const grade = (it, a) => it.choices ? a === it.answer
+    : /^[A-E]$/.test(it.answer) ? a.trim().replace(/^\(|\)$/g, "").toUpperCase() === it.answer
+    : it.variable ? !!(root.LearnAnswer && root.LearnAnswer.sameExpression(a, it.answer, it.variable))
+    : !!(root.LearnAnswer && root.LearnAnswer.same(a, it.answer, it.ordered));
+  // A checked answer is graded again whenever it is shown, so a verdict saved before a key or the grading
+  // was corrected does not stand. What is saved stays as it was, and showing a page is no new attempt.
+  function savedFor(id, it) {
     const saved = progress().checks[answerKey(id)] || {};
+    return it.proof || !saved.a || saved.ok === undefined ? saved : Object.assign({}, saved, { ok: grade(it, saved.a) });
+  }
+  function answerBlock(id, it) {
+    const saved = savedFor(id, it);
     const open = isOpen(saved), res = saved.ok === true ? "right" : saved.a && saved.ok === false ? "wrong" : "";
     const show = `<button type="button" class="hp-btn hp-btn-soft cp-show${open ? " is-open" : ""}" data-cp-show="${id}" aria-expanded="${open}"${saved.a || open ? "" : " disabled"}>${solveLabel(open)}</button>`;
     // A proof problem has no answer to check: the student writes the argument, and the solution
@@ -375,7 +388,7 @@
           <span class="cp-btns"><button type="button" class="hp-btn cp-go" data-cp-check="${id}">Check</button>${show}</span>
         </div>`;
     return `${work}
-      <p class="lc-result${res ? " lc-" + res : ""}" data-cp-result="${id}" role="status"${res ? "" : " hidden"}>${resultHtml(res)}</p>
+      <p class="lc-result${res ? " lc-" + res : ""}" data-cp-result="${id}" role="status"${res ? "" : " hidden"}>${resultHtml(res, saved.a, it)}</p>
       <div class="lp-sol cp-sol" data-cp-sol="${id}"${open ? "" : " hidden"}><p class="lp-sol-title">Solution:</p>${text(it.solution)}${noteHtml(id)}</div>`;
   }
   // A note of the student's own (owner, 2026-12-23), at the very bottom of every solution: a blue line,
@@ -952,13 +965,14 @@
 
   let pendingAnchor = null, pendingFlash = false;
   let reviewTrip = null;
-  // A page counts as visited, and Continue leads back to it, once it has been open for this long or one of
-  // its problems is answered. A quick look at another section leaves Continue where the work was.
+  // A page counts as visited, and Continue leads back to it, once it has been open for this long, one of
+  // its problems is answered or a proof is begun on it. A quick look at another section leaves Continue where the work was.
   const VISIT = 20000;
-  let visitTimer, exampleWatch = null;
+  let visitTimer, visited = false, exampleWatch = null;
   function noteVisit() {
     clearTimeout(visitTimer);
     if (!chap) return;
+    visited = true;
     progress().read[chapterKey + "/" + (curPage || "intro")] = Date.now();
     save();
   }
@@ -1007,6 +1021,7 @@
       watchExamples(art);
       save();
       clearTimeout(visitTimer);
+      visited = false;
       visitTimer = setTimeout(() => { if (art.isConnected) noteVisit(); }, VISIT);
       if (info.code && !info.items) kit.opened(info.code, !again);
     }
@@ -1027,16 +1042,20 @@
   }
   function watchExamples(art) {
     if (exampleWatch) exampleWatch.disconnect();
-    // On the screen for a second: an Example that only passes by while the page loads or jumps is not met.
+    // Its statement has been on the screen for a second, most of it or as much as fills half the window: an
+    // Example that only passes by, or whose edge shows at the bottom of the window, is not met.
     const here = chapter.items, waits = new Map();
-    exampleWatch = new IntersectionObserver(entries => entries.forEach(({ target, isIntersecting }) => {
-      clearTimeout(waits.get(target));
-      if (isIntersecting) waits.set(target, setTimeout(() => {
-        if (!target.isConnected) return;
-        exampleWatch.unobserve(target); meet(here[target.id.slice(3)]); save();
+    exampleWatch = new IntersectionObserver(entries => entries.forEach(({ target, isIntersecting, intersectionRatio, intersectionRect, rootBounds }) => {
+      const inView = isIntersecting && (intersectionRatio >= 0.6 || !!rootBounds && intersectionRect.height >= rootBounds.height / 2);
+      if (inView && waits.has(target)) return;
+      clearTimeout(waits.get(target)); waits.delete(target);
+      if (inView) waits.set(target, setTimeout(() => {
+        waits.delete(target);
+        if (!target.isConnected || document.hidden) return;
+        exampleWatch.unobserve(target); meet(here[target.closest(".cp-ex").id.slice(3)]); save();
       }, 1000));
-    }));
-    art.querySelectorAll(".cp-ex[id]").forEach(el => { if ((here[el.id.slice(3)] || {}).slug) exampleWatch.observe(el); });
+    }), { threshold: [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1] });
+    art.querySelectorAll(".cp-ex[id]").forEach(el => { if ((here[el.id.slice(3)] || {}).slug) exampleWatch.observe(el.querySelector(".cp-given")); });
   }
   // "Show sections and examples" reads every chapter's file.
   function fillDetail() {
@@ -1150,12 +1169,7 @@
         return;
       }
     }
-    // A contest multiple-choice answer given as a letter is compared as a letter; an answer that is an
-    // expression in a variable (the item names it) by sampling; any other answer through the shared exact comparison.
-    const ok = it.choices ? a === it.answer
-      : /^[A-E]$/.test(it.answer) ? a.trim().replace(/^\(|\)$/g, "").toUpperCase() === it.answer
-      : it.variable ? !!(root.LearnAnswer && root.LearnAnswer.sameExpression(a, it.answer, it.variable))
-      : !!(root.LearnAnswer && root.LearnAnswer.same(a, it.answer, it.ordered));
+    const ok = grade(it, a);
     const key = answerKey(id);
     progress().checks[key] = Object.assign({}, progress().checks[key], { a, ok });
     if (it.slug) progress().problems[it.slug] ||= Date.now();
@@ -1165,7 +1179,7 @@
     const res = art.querySelector(`[data-cp-result="${id}"]`);
     res.hidden = false;
     res.className = "lc-result lc-" + (ok ? "right" : "wrong");
-    res.innerHTML = resultHtml(ok ? "right" : "wrong");
+    res.innerHTML = resultHtml(ok ? "right" : "wrong", a, it);
     art.querySelector(`[data-cp-show="${id}"]`).disabled = false;
     art.querySelectorAll(`[data-cp-pick="${id}"]`).forEach(btn => {
       const picked = btn.dataset.choice === a;
@@ -1693,11 +1707,12 @@
     // checked answer again brings it back.
     document.addEventListener("input", e => {
       const box = e.target.closest && e.target.closest(".cp-root [data-cp-input]"); if (!box) return;
-      const id = box.dataset.cpInput, saved = progress().checks[answerKey(id)] || {}, a = box.value.trim();
+      const id = box.dataset.cpInput, it = chapter && chapter.items[id]; if (!it) return;
+      const saved = savedFor(id, it), a = box.value.trim();
       const res = box.closest(".cp-root").querySelector(`[data-cp-result="${id}"]`); if (!res) return;
       const back = !!a && a === saved.a && saved.ok !== undefined;
       res.hidden = !back;
-      if (back) { res.className = "lc-result lc-" + (saved.ok ? "right" : "wrong"); res.innerHTML = resultHtml(saved.ok ? "right" : "wrong"); }
+      if (back) { res.className = "lc-result lc-" + (saved.ok ? "right" : "wrong"); res.innerHTML = resultHtml(saved.ok ? "right" : "wrong", a, it); }
     });
     // A proof's text is kept as it is typed; Show Solution is available once it is not empty.
     root.addEventListener("pagehide", flushProofs);
@@ -1711,6 +1726,7 @@
       const key = answerKey(id);
       const checks = progress().checks;
       checks[key] = { ...checks[key], a: box.value };
+      if (!visited && box.value.trim()) noteVisit();
       clearTimeout(proofTimer);
       proofTimer = setTimeout(flushProofs, 300);
     });

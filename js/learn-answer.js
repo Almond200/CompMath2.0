@@ -359,6 +359,18 @@
       Math.abs(v - y[i]) <= (Number.isInteger(y[i]) ? Math.min(1e-6, slack * Math.max(1, Math.abs(y[i]))) : 1e-9 * Math.max(1, Math.abs(v), Math.abs(y[i]))));
   }
 
+  // Some, but not all, of the values of a list, and nothing else: 13 for the key "13, 7".
+  function incomplete(a, b) {
+    try {
+      const rest = readValues(b), given = readValues(a, false);
+      if (entries(b) || rest.length < 2 || given.length >= rest.length) return false;
+      return given.every(v => {
+        const i = rest.findIndex(w => isFinite(v) && Math.abs(v - w) <= 1e-9 * Math.max(1, Math.abs(w)));
+        return i >= 0 && rest.splice(i, 1).length > 0;
+      });
+    } catch (e) { return false; }
+  }
+
   // Two expressions in one variable agree when they agree at several sample points (used by the new
   // curriculum's preview for answers such as (3x+1)/(4x+1); "same" above is unchanged). Points where
   // both are undefined are skipped; at least three points must be compared. This is a numerical test of
@@ -381,7 +393,7 @@
     return compared >= 3;
   }
 
-  const api = { parse, value, values, toTex, toSymbolicTex, closeOpen, same, sameExpression, entries, binomial, fibonacci };
+  const api = { parse, value, values, toTex, toSymbolicTex, closeOpen, same, incomplete, sameExpression, entries, binomial, fibonacci };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.LearnAnswer = api;
 })(typeof window !== "undefined" ? window : this);

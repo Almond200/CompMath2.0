@@ -2185,6 +2185,7 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
   --c-arena: #ff986c; --cs-arena: rgba(255, 152, 108, 0.14);
   --c-practice: #9d7bff; --cs-practice: rgba(157, 123, 255, 0.15);
   --c-learn: #8fd16a; --cs-learn: rgba(143, 209, 106, 0.15);
+  --right-ink: var(--c-learn); --wrong-ink: var(--c-patterns);
 }
 :root[data-theme="light"] {
   --c-methods: #10806f; --cs-methods: rgba(16, 128, 111, 0.12);
@@ -2192,6 +2193,8 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
   --c-arena: #ae4828; --cs-arena: rgba(174, 72, 40, 0.10);
   --c-practice: #6d48df; --cs-practice: rgba(109, 72, 223, 0.12);
   --c-learn: #387f19; --cs-learn: rgba(56, 127, 25, 0.12);
+  /* The words Correct and Not correct yet on their tints: darker than the area colors, so small text has 5 to 1. */
+  --right-ink: #2b6512; --wrong-ink: #934405;
 }
 /* ---------- Buttons: shared sizes and colors (owner, 2026-12-13) ----------
    Five styles share these values: Primary (filled), Secondary (outlined), Show more, Chip and
@@ -2404,9 +2407,9 @@ body.is-landing .layout { max-width: none; }
 
 .lc-result { margin-top: 10px; padding: var(--sp-2) var(--sp-3); border-radius: 8px; line-height: 1.6; font-size: var(--fs-md); }
 .lc-right { background: var(--cs-learn); }
-.lc-right strong { color: var(--c-learn); }
+.lc-right strong { color: var(--right-ink); }
 .lc-wrong { background: var(--cs-patterns); }
-.lc-wrong strong { color: var(--c-patterns); }
+.lc-wrong strong { color: var(--wrong-ink); }
 .lc-unread { background: var(--bg-panel); color: var(--text-dim); }
 
 /* The solution opens inside the problem's box: a hairline, an italic label, then the strategy. */
