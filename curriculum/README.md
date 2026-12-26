@@ -12,9 +12,9 @@ For Geometry III, [the G2 to G3 authoring standard](AUTHORING-STANDARD.md#121-fr
 
 The aim is genuine teaching resources, not explanatory encyclopedias (spec/overview.md, spec/authoring-standards.md).
 
-## Current state (updated 2026-12-25)
+## Current state (updated 2026-12-26)
 
-- **The structure is final, and the owner approved every plan on 2026-12-17.** After the flow review (CR-14, three passes) and Codex's CR-15 and CR-16, a final structure review on 2026-12-17 checked every book: 139 chapters and 817 sections (821 since CR-20, 2026-12-24), every one of the 7,518 section citations resolves, every "Builds on" line in Volumes II and III cites only earlier sections, numbering is unbroken in every chapter, and each book's README, the tracker and `data/index.json` agree with the chapter files. [Report](history/FLOW-REVIEW.md#final-structure-review-2026-12-17). The approvals are recorded in [QUESTIONS.md](../docs/history/QUESTIONS-SETTLED.md#decisions-that-let-the-curriculum-move-forward-2026-12-17).
+- **The structure is final, and the owner approved every plan on 2026-12-17.** After the flow review (CR-14, three passes) and Codex's CR-15 and CR-16, a final structure review on 2026-12-17 checked every book: 139 chapters and 817 sections (821 since CR-20, 2026-12-24), every one of the 7,518 section citations resolves, every "Builds on" line in Volumes II and III cites only earlier sections, numbering is unbroken in every chapter, and each book's README, the tracker and `data/index.json` agree with the chapter files. [Report](history/FLOW-REVIEW.md#final-structure-review-2026-12-17). The approvals are recorded in [QUESTIONS-SETTLED.md](../docs/history/QUESTIONS-SETTLED.md#decisions-that-let-the-curriculum-move-forward-2026-12-17).
 - **Volume II is written and approved.** Geometry II (owner, 2026-12-05) is the model volume ([AUTHORING-STANDARD §15](AUTHORING-STANDARD.md)). Algebra II (21 core chapters; A2.22 deferred, D8), Combinatorics & Probability II (12 chapters, with CR-10's C2.6) and Number Theory II (11 chapters, finished in PR #582, [Batch 25](batches/B25-number-theory-ii-review.md)) were approved by the owner on 2026-12-17. All four volumes have front and back matter and a review set, and their chapters are at S5. Each volume's batch plans and review note are in [`batches/`](batches/).
 - **Volume III is written, approved "for now" (S5, 2026-12-23) and live.** The plans were approved on 2026-12-17: Geometry III's twelve chapters (CR-11: [plan](history/G3-ARCHITECTURE.md), [audit](history/G3-AUDIT.md), [competition checks](history/G3-STRESS-TESTS.md), [pilots](history/G3-PILOTS.md)) and the [series audit and chapter map](history/VOLUME-III.md) (CR-12) for [Algebra III](history/A3-STRESS-TESTS.md), [Number Theory III](history/N3-STRESS-TESTS.md) and [Combinatorics & Probability III](history/C3-STRESS-TESTS.md). Claude wrote all four books (Algebra III rewritten from Codex's drafts), each with front and back matter, a Review set and a read-through of the whole book, and reviewed them together ([log](reviews/Volume-III-review.md)); the chapter reviews are in [`reviews/`](reviews/). `python3 tools/old/check-volume-iii.py` and `check-g3-architecture.py` run the design checks.
 - **All twelve books have had the final consistency audit (2026-12-23)** ([findings](reviews/consistency-audit.md); house rules in [AUTHORING-STANDARD §16](AUTHORING-STANDARD.md)). The figure pass, for visual problems without a diagram, is finished (2026-12-23 and 2026-12-25; [the guide](../tools/curriculum/figures/pass/README.md) says how to draw another).
@@ -24,6 +24,8 @@ The aim is genuine teaching resources, not explanatory encyclopedias (spec/overv
 - **Branches and pull requests:** [CLAUDE.md](../CLAUDE.md), "Branches and shared files" and "Publish a change".
 
 ## Layout
+
+The `spec/` files are the plan of November 2026, kept as it was adopted. Where they differ from AUTHORING-STANDARD.md or from the books (the number of sections, problems per section, partly worked examples, hints), the standard and the books are right.
 
 | Path | What it holds |
 |---|---|
@@ -63,4 +65,4 @@ The book IDs are `algebra-1`…`algebra-3`, `geometry-1`…`geometry-3`, `number
 
 ## Ownership
 
-Who writes which book is recorded only in [WHO-DOES-WHAT.md](../WHO-DOES-WHAT.md) (owner, 2026-12-14): Claude writes the books (D2, owner 2026-11-27; since 2026-12-17 all textbook work goes to Claude, including Geometry III and the rewrite of Algebra III). Every agent records its work there when it starts and finishes. Every issue an agent finds, in a chapter or in the problem database, that agent fixes and marks (a changed answer key gets a grading note, AUTHORING-STANDARD §11), by the established revision procedure (CLAUDE.md, "Problems and answers").
+Textbook work goes to Claude (CLAUDE.md, "Branches and shared files"), and who is doing what is recorded in [WHO-DOES-WHAT.md](../WHO-DOES-WHAT.md). An issue found in a chapter or in the problem database is fixed by the agent that finds it (CLAUDE.md, "Problems and answers").

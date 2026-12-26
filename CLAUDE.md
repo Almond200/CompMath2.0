@@ -50,7 +50,7 @@ The app is complete in its main parts: the cards, the twelve textbooks (live in 
   4. write the follow-up in `js/data/problems/review-guidance.js`;
   5. rebuild the catalog with `node tools/build-problem-catalog.cjs`.
 - **Every number is checked by computation,** not only by reading.
-- How a contest is added: [PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md), "The order of work", step 0.
+- How a contest is added: [CONTRIBUTING.md](CONTRIBUTING.md), "Adding a contest". How a problem is filed: [TOPIC-TREE.md](TOPIC-TREE.md), "How problems get their nodes".
 
 ## Cards, tags and topics
 
@@ -59,7 +59,7 @@ The app is complete in its main parts: the cards, the twelve textbooks (live in 
 - **Every card has at least two practice problems:** linked contest problems, or else exercises in `extra-problems.js`. `gates.sh` fails otherwise. A new card follows the checklist in CONVENTIONS, "New cards are registered".
 - **A tag** on a problem is a formula, method or pattern card that it cites (`cards`, `alternateCards`). Tag a card only where the problem's route really uses it, never to give a new card a problem. A tag on a problem shared by an AMC 10 and an AMC 12 goes on both.
 - **Be critical, not passive.** When you tag or file a problem, look for errors and say so. If no card or topic really fits, or a strategy, tag, card or topic is wrong, fix it or add a row to `QUESTIONS.md`. Don't settle for the best-fitting tag.
-- **A missing formula or card** found on the way goes into `QUESTIONS.md` for approval, with the next P-number, newest first. Until it is decided, the problem cites the nearest card.
+- **A missing formula or card** found on the way goes into `QUESTIONS.md` for approval, with the next P-number, newest first. Until it is decided, the problem cites only the cards that its route really uses, or none (CONVENTIONS §11).
 - **Filter candidates with common sense first.** Propose what AMC, AIME or olympiad problems actually use. A result used only in olympiads belongs when it is shown to matter there: name the kind of problem it solves. A result never used in contests, such as Dirac's theorem or the Prime Number Theorem estimate, stays out.
 - **LIVE's concept tags** (`tools/live-cache/`) are hints for finding problems and gaps, never a source of tags or text.
 - **Search.** Rebuild the search index once, at the end of a step, not after each small card edit. Don't correct every search that ranks badly: change the search or a card's keywords when a result is off by a lot, or when the change helps many searches. The benchmark doesn't have to be perfect.
@@ -79,7 +79,7 @@ The app is complete in its main parts: the cards, the twelve textbooks (live in 
 - **Never put the owner's name in the app's files.**
 - **Never copy from the Think Academy Year 2 PDFs** that the owner supplies: no text, exercises or figures, and never commit them. They are copyrighted; use them only as a guide to structure.
 - **Never load, link to, edit or delete `archive/old-textbooks/`,** where the thirteen old books are kept.
-- **Never bring back** a separate problem search, the in-app find, a label setting, a level filter, or hints in Practice and the archive. The search inside a textbook was asked for: keep it, separate from the main search. Problems found by their text stay a small part of the main search (CONVENTIONS §16).
+- **Never bring back** a separate problem search, the in-app find, a label setting, a level filter, or hints in Practice and the archive. Never add proof-based competitions. The search inside a textbook was asked for: keep it, separate from the main search. Problems found by their text stay a small part of the main search (CONVENTIONS §16).
 - **Never bring back** the card order "By contest tier" (the orders are Curated and Most used), or the card for Ramsey $R(3,3)=6$, which was removed on purpose.
 
 ## Where a rule is kept

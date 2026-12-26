@@ -411,7 +411,7 @@
   // both are undefined are skipped; at least three points must be compared. This is a numerical test of
   // equality as functions at seven fixed points, not a proof of identity; its known limits (domain
   // differences ignored, restricted-domain answers rejected, no abs(), real odd roots of negatives
-  // undefined, fixed points and tolerance) are recorded in AUDITS.md, "Expression answers: limits of the
+  // undefined, fixed points and tolerance) are recorded in docs/history/audits/textbooks.md, "Expression answers: limits of the
   // numerical check". Authors follow curriculum/AUTHORING-STANDARD.md §11, "Answers that are expressions".
   function sameExpression(a, b, variable) {
     let pa, pb;

@@ -1,12 +1,12 @@
 # Problem difficulty ratings
 
-Every problem has an Elo rating. Practice, the random problem, mocks, Arena, contest profiles and the textbooks' order of problems use it. Practice offers Any and five levels: Very easy, Easy, Medium, Hard and Very hard. A level is one of **five intervals of similar Elo width within the pool the reader chose** ("Selection" below), so the same problem can be Hard in one pool and Medium in another. (The first version, 2026-11-08, used five groups with equally many problems.)
+Every problem has an Elo rating. Practice, the random problem, mocks, Arena, contest profiles and the textbooks' order of problems use it. Practice offers Any and five levels: Very easy, Easy, Medium, Hard and Very hard. A level is one of **five intervals of similar Elo width within the pool the reader chose** ("Selection" below), so the same problem can be Hard in one pool and Medium in another.
 
 ## Data and provenance
 
 `js/data/problems/difficulty-ratings.js` is the app's generated backend rating file. Every record has a numeric `elo` and a `source` (`live` or `manual`); all sources use the same selection code. The app shows a problem's rating on its page, under Difficulty.
 
-**On 2026-12-25 all 19,637 problems are rated: 6,600 with LIVE's values and 13,037 with manual ones** (official results or author estimates, by the rules below). The paragraphs below record how each contest was rated, in order of date; their counts are of that date.
+**On 2026-12-26 all 19,677 problems are rated: 6,600 with LIVE's values and 13,077 with manual ones** (official results or author estimates, by the rules below). The paragraphs below record how each contest was rated, in order of date; their counts are of that date.
 
 The first snapshot (2026-11-08) held 4,725 problems, 4,665 of them with LIVE values. The importer checked all 6,500 records published across the 18 bands of [LIVE's difficulty archive](https://live.poshenloh.com/past-contests/difficulty), then matched exact contest, year/sitting and problem-number keys. AJHSME maps to AMC 8; Spring 2021 A/B and Fall 2021 C/D are mapped separately for both AMC 10 and AMC 12. Ratings are a dated snapshot of LIVE's evolving estimates, not a network request made while choosing a problem.
 
@@ -85,14 +85,9 @@ Contest profiles on cards show the ratings of the card's problems (median, middl
 ```sh
 python3 tools/import-live-ratings.py --refresh
 python3 tools/import-live-ratings.py --check
-node --test tests/*.cjs
 ```
 
-The importer uses public embedded page data, needs no account/API key, caches under `/tmp/compmath-live-ratings` by default and accepts `--cache PATH`. It validates band counts, source totals, rating bounds, duplicate source identities and manual-reference validity before writing. `--check` compares a rebuild with the saved file without changing its retrieval date. A fresh import may legitimately change ratings, so review its diff and bump the data asset version before publishing.
-
-The following records the original Elo batch’s validation in PR #298; the repository now has five regression suites, including mock contests.
-
-`tests/problem-difficulty.cjs` covers rating coverage/provenance, shared estimates, uniform Any, rank groups across 125 pool sizes, ties, tiny topics, early high-rated questions and distinct contest-relative ranges. The source refresh was also checked independently against a freshly downloaded set of all 18 bands. All repository gates, all four regression suites, generated-notes/shelf checks and the cached/fresh-source import checks passed. Chromium passed 228 UI checks at 1280/375 pixels in light/dark plus 53 independent topic-pool/route checks, covering all six slider positions, all contest families, topic generation/reload, tiny topics, no-match states, uniform-Any endpoints and paper-specific/legacy routes. No page errors, KaTeX errors or horizontal overflow were observed. The browser topic audit captured the actual topic-filtered pool, independently calculated its Elo bounds and checked the selected members. A further 13 ten-question generation/reload checks verified ascending Elo at every difficulty level, across default subjects and both widths/themes, with no duplicates and saved order preserved. Screenshots of both themes and widths were inspected.
+The importer uses public embedded page data, needs no account/API key, caches under `/tmp/compmath-live-ratings` by default and accepts `--cache PATH`. It validates band counts, source totals, rating bounds, duplicate source identities and manual-reference validity before writing. `--check` compares a rebuild with the saved file without changing its retrieval date. A fresh import may legitimately change ratings, so review its diff and bump the data asset version before publishing. `tests/problem-difficulty.cjs`, which GitHub runs, covers the ratings and the selection; when to run a check yourself is in CLAUDE.md, "Publish a change".
 
 ## Personal Arena ratings
 

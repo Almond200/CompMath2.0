@@ -1,7 +1,7 @@
 # Competition Math Reference
 
 A searchable reference for AMC 10/12, AIME and olympiad training: 794 cards covering formulas,
-methods, and patterns (560 formulas, 183 methods, 50 patterns); twelve textbooks (138 chapters); and a database of past contest
+methods, and patterns (561 formulas, 183 methods, 50 patterns); twelve textbooks (138 chapters); and a database of past contest
 problems from 1950 to 2026, every one rated, most filed in a topic tree and linked to the cards their solutions
 use, and most with their statements shown in the app. **Special:Statistics in the app has the current counts.** How
 the textbooks are planned and written is in `curriculum/README.md`.
@@ -16,14 +16,14 @@ For a numbered problem, enter its contest, paper or round and number in the main
 
 ## Updating the archive
 
-Edit the existing problem, rating, contest-paper and lesson sources. Run
+Edit the existing problem, rating, contest-paper and textbook sources. Run
 `node tools/build-problem-catalog.cjs` after changing them, or use
 `python3 tools/bump-versions.py --changed`. Commit the generated catalog, solution files
 and updated URLs together. The repository checks catch stale generated files.
 
 `js/data/problems/problem-aliases.json` maps known shared problems to a canonical slug.
 Keep each appearance's slug for its URL, rating and answer key. Add a new alias only
-when the appearances contain the same mathematical problem.
+when one organizer has used the same mathematical problem in two papers (CONVENTIONS §11).
 
 ## Practice a concept
 
@@ -61,7 +61,7 @@ Each rated result changes the subjects the problem covers. First-try solves earn
 
 Arena excludes previously opened or rated problems and known duplicate appearances recorded by the app. Expand a subject row to see recent results, its latest set’s Elo change and its rating chart. Both the overall and subject charts show dated ratings and the Elo change for the selected month, three months, year or all-time view. What to study gives recent misses and retries more weight, considers unanswered rated problems, and links directly to the saved Arena review. Arena and Practice show the answer breakdown for graded responses and separate unanswered problems. Open See all to filter recommendations by subject. Arena draws automatically graded problems with in-app statements by default. Settings → Arena can include automatically graded problems with external statements. Arena results, active sets and shared study activity live in IndexedDB. **Settings → Your progress** exports them and merges unique results on import.
 
-## Four main areas
+## The parts of the app
 
 > Formulas tell you what is true; Methods tell you what you can do; Patterns tell you what you
 > are looking at; Problems teach you to connect the three.
@@ -74,7 +74,7 @@ the material into textbooks and lists. The top bar has Arena, Reference (the thr
 | **Formulas** | one fact: a theorem, identity or standard result | Theorems and identities | blue |
 | **Methods** | one reusable move, made once you are inside a problem | Moves that make progress | teal |
 | **Patterns** | one recurring problem shape, recognizable from the statement | Problem shapes to recognize | amber |
-| **Learn** | textbooks (books, chapters, lessons) and the study lists | Textbooks, lesson by lesson | green |
+| **Learn** | textbooks (books, chapters, sections) and the study lists | Textbooks, section by section | green |
 | **Practice** | real contest problems | Real contest problems | purple |
 | **Arena** | adaptive rated problems and personal progress | Track your solving strength | burnt orange |
 
@@ -85,12 +85,11 @@ CONVENTIONS §0 has the full model.
 
 **Pages.**
 
-- **Front page** (no hash): the top bar, a one-line title, a strip of the four main areas, then a main
-  column (Recently opened, the Problem of the day with its statement, Newest cards, Practice at a glance
-  with See all) and a rail (Textbooks with See all, the Card of the day, Did you know?, your
-  library), divided by hairlines. On a phone it is one column in its own order: Recently opened, Did you
-  know?, your library, the Problem of the day, the Card of the day, Newest cards, the contests,
-  Textbooks.
+- **Front page** (no hash): the title, a strip with Arena, Reference, Learn and Practice, then a main
+  column (Continue studying, Recommended for you, the Problem of the day, Recently opened, Newest
+  cards, Practice at a glance) and a rail (Your progress, Textbooks, the Card of the day, Did you
+  know?, Your library). On a phone it is one column, with Your progress and Textbooks right after
+  Continue studying.
 - **No main page for Formulas, Methods or Patterns.** `#/formulas`, `#/methods` and `#/patterns`
   (and the switcher buttons) open the subject last visited in that space, Geometry the first
   time. The small "i" beside the space's name in the sidebar opens a centered dialog, like
@@ -100,10 +99,11 @@ CONVENTIONS §0 has the full model.
   `blurb`. A group's address (`#/formulas/geometry/circles`) opens the subject at that heading;
   so do the sidebar's group links. The sidebar shows only the current space; clicking the open
   subject's header folds it.
-- **Problem pages** (`#/problem/<slug>`): a subject chip and topic chips, the statement with its
-  figures (a contest whose statements the app may not show links to its paper), then "How this problem
-  works", opened and closed with "+ Show" / "− Hide" beside its heading, which holds any figure we
-  drew, the strategy, and the chain of cards the problem uses (Pattern → Method → Formulas).
+- **Problem pages** (`#/problem/<slug>`): the statement with its figures (a contest whose statements
+  the app may not show links to its paper) and the link to its source, then "How this problem works",
+  opened and closed with Show and Hide beside its heading: the topic, the difficulty, any figure we
+  drew, the solutions with the cards they use (Pattern, Method, Formulas), and the textbook sections
+  for studying more. Beside it stand the problems before and after it in the paper.
 - **Learn** (`#/learn`) opens with the twelve textbooks: Algebra, Geometry, Number Theory, and
   Combinatorics & Probability, each in three volumes. Below them,
   Lists holds your own lists and the built-in study lists. Use the green + to create a list.
@@ -126,16 +126,16 @@ CONVENTIONS §0 has the full model.
   and study lists, each labelled), shown full width with no space highlighted. So are tag pages
   and special pages. A query naming a paper without a problem number ("2025 AIME I") leads with
   a CONTEST result that opens that paper (`#/problems/aime/2025/aime-i`). A textbook named in
-  the query ("Algebra 2", "geometry textbook") is a BOOK result listing its first chapters. Lessons are found by
+  the query ("Algebra 2", "geometry textbook") is a BOOK result listing its first chapters. Textbook sections are found by
   title, by what they teach and by their text, typos and plain descriptions included: the best one
   follows the card or two the query names, and at most two more come a few cards later. They come
-  first when the query says "lesson", "section" or "chapter" (or is a lesson number such as C2.5.3). Their results show their place as a breadcrumb, as cards do.
+  first when the query says "lesson", "section" or "chapter" (or is a section number such as C2.5.3). Their results show their place as a breadcrumb, as cards do.
 The browser loads the reference shell first. Textbook contents use a small generated summary, and opening a section fetches its chapter. Searching within a book fetches that whole book. The contest catalog loads when a page needs it or the problem of the day comes into view.
 Run the startup browser check with `COMPMATH_URL=http://localhost:8688 CHROME=/usr/bin/chromium node tools/check-startup.cjs`.
 
 ## Structure
 
-Start with `CLAUDE.md` and `PLAN.md` (`TOPIC-TREE.md` holds the topic tree, its rules and its test filings). `PLAN.md` says where things stand and what is left; it is updated after every major change, so a new chat can pick up from it.
+Start with `CLAUDE.md` and `PLAN.md` (`TOPIC-TREE.md` holds the topic tree and its rules). `PLAN.md` says where things stand and what is left; it is updated after every major change, so a new chat can pick up from it.
 
 ```
 index.html                     HTML fallback, startup scripts, and versioned on-demand assets
@@ -189,9 +189,9 @@ js/keep-progress.js            asks the browser to keep saved progress, and remi
 js/tab-sync.js                 keeps two open tabs in step
 js/data/textbook-summary.js    each section's opening, cards and topics, generated from the chapter files
 js/learn-answer.js             answer comparison
-js/lesson-search.js            ranks the lessons in the main search
+js/lesson-search.js            ranks the textbook sections in the main search
 js/problem-text.js             finds a problem by the words of its statement in the main search
-js/data/lesson-index.js        what it knows about each lesson, generated by tools/curriculum/build-lesson-index.cjs
+js/data/lesson-index.js        what it knows about each section, generated by tools/curriculum/build-lesson-index.cjs
 js/data/curriculum/            the textbooks: shelf.js (generated), and per book its chapter files, figures, matter.js and review.js
 curriculum/                    the textbooks' specification, tracker, batch plans and packets (start at curriculum/README.md)
 tools/curriculum/              its checks (spec, shelf, summary, chapters, matter, pages), figure scripts and verification scripts

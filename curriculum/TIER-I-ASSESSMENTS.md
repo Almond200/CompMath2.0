@@ -4,7 +4,7 @@
 
 [Audit and progression](history/TIER-I.md) · [Author checks](../tools/old/check-tier-i.py)
 
-**Proposed forms for review.** The student blocks below are original. Give one subject at a time after its entire core, including C1.10 for counting. Use an unmarked sketch or let the student draw. Ask for a first move, an exact answer and enough reasoning to check it. No multiple-choice options, section headings, solution sketches or hints on the first attempt. If a prompt was needed, record what it supplied. Save the separate return problem for another session.
+The student blocks below are original. Give one subject at a time after its entire core, including C1.10 for counting. Use an unmarked sketch or let the student draw. Ask for a first move, an exact answer and enough reasoning to check it. No multiple-choice options, section headings, solution sketches or hints on the first attempt. If a prompt was needed, record what it supplied. Save the separate return problem for another session.
 
 Each short form samples four skills. For the full review interleave the four tasks with two of the unplaced AMC problems below, choosing one from each paper level. Offer a checked AIME problem for stretch after core work. Change the order between groups. Do not publish the route notes or source labels beside the questions. Confirm availability under the placement rule before writing a packet.
 

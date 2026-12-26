@@ -8,6 +8,6 @@ Settled questions are in [docs/history/QUESTIONS-SETTLED.md](docs/history/QUESTI
 
 ## Open questions
 
-**None (2026-12-26).** Everything below is settled and kept as the record of what was decided. Words such as "waits for the owner's review", "in preview" or "proposed" inside an entry are of its date.
+**None (2026-12-26).**
 
-A new question goes here, under this heading. A new card takes the next free number, **P89**, and a new topic-tree node **TQ22**, in the tables of "Settled, November and December 2026", newest first.
+A new question goes here, under this heading, newest first. The next free number for a new card is **P89**, and for a new topic-tree node **TQ22**. When the owner has decided, move the row to the tables of "Settled, November and December 2026" in the file of settled questions, and raise the number here.
