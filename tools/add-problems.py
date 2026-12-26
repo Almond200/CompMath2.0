@@ -40,7 +40,7 @@ papers.json: {"2026 BMT Algebra": {"url": ..., "solUrl": ..., "place": "before 2
 The script writes problem-db.js, manual-difficulty-ratings.json, difficulty-ratings.js (its manual rows only; the
 LIVE snapshot is untouched), the answer keys, contest-papers.js, problem-aliases.json, review-guidance.js and
 diagnostic-reviews.json. Then run tools/build-problem-catalog.cjs, tools/check-twins.cjs (is a new problem already here
-in another paper?) and the tests in CLAUDE.md. --check only validates; with --finish it also puts every file together and
+in another paper?) and the tests in CHECKS.md. --check only validates; with --finish it also puts every file together and
 writes none of them.
 """
 import json, re, sys, argparse

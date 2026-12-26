@@ -2,6 +2,11 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**A shorter CLAUDE.md (Claude, 2026-12-26; approved by the owner).** It keeps every current rule, grouped by subject and written out in full, in a third of the length.
+- *Moved unchanged:* how to run each check and how the app's code is laid out, to `CHECKS.md`; the interface rules, to CONVENTIONS §16.
+- *Settled by the owner:* a rule the owner asks to change is changed, and an agent asks first only when the owner is vague; the record is updated at the end of each step, and in long work about every 30 cards or 25 problems; any agent may edit the shared files; a pull request needs a comment only when it gets another push.
+- *Removed as out of date:* the arrangements for the branch `claude/channel-1`.
+
 **History folders (Claude, 2026-12-26; owner's request).** The files at the top level hold only what is current. Nothing was deleted or reworded.
 - `docs/history/` has the finished plans, the changelog of earlier months, the settled questions, and the audits in five files by subject. `CHANGELOG.md` keeps the current month and `AUDITS.md` lists the audits.
 - `curriculum/history/` has sixteen finished plans and reviews of the textbooks, and `tools/old/` seven scripts of finished work.

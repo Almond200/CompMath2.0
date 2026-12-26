@@ -585,7 +585,7 @@ caught only because the census read 554/556.
 
 ## 7. Verify, in this order
 
-**Check only what changed (owner, 2026-12-22).** Run the checks below that apply to the files you changed, not the whole list; GitHub runs the gates on the pull request, and you look at them once later ([CLAUDE.md](CLAUDE.md), "Running the checks in a cloud session").
+**Check only what changed (owner, 2026-12-22).** Run the checks below that apply to the files you changed, not the whole list; GitHub runs the gates on the pull request, and you look at them once later ([CLAUDE.md](CLAUDE.md), "Publish a change").
 
 **The handoff rule (2026-10-16).** After every major change, every finished step, and the start of every new step, update "Current state" at the top of `PLAN.md`, add an entry to `CHANGELOG.md`, and push. New chats start from that block (`CLAUDE.md` sends them there), so it must never be stale.
 
@@ -920,7 +920,7 @@ See `docs/history/MIGRATION-NOTES.md` for the full answers.
 - Before drawing a figure, check `PROB["<slug>"]` does not exist (`check-statements.py` fails on a duplicate). A new helper used in `problem-diagrams.js` goes into its `GEO_KIT` import list (a missing `rotv` once made the whole file fail to load). `check-diagrams.py` fails when an `ok` self-check prints MISMATCH.
 
 **Working safely.**
-- Don't run the test suites before a push; look at GitHub's results now and then (owner, 2026-12-25; CLAUDE.md, "Running the checks in a cloud session").
+- Don't run the test suites before a push; look at GitHub's results now and then (owner, 2026-12-25; CLAUDE.md, "Publish a change").
 - Never edit a source file with a slice-and-replace that is not checked afterwards (a mis-sliced edit to `js/app.js` once deleted a block). Check syntax (`node --check`, `new Function(text)` or `jsc`) after any large edit.
 - Serve pages with `python3 -m http.server 8765`, started and killed by PID inside one command, after `curl -s -o /dev/null -w '%{http_code}' localhost:8765/` prints `000` (the port is free). Never `pkill -f http.server`, which kills the calling shell.
 - `node tools/check-pages.js '#/f/<id>' ...` prints only light 1280 rows and FAIL rows, so no FAIL means all four modes passed.
@@ -1065,3 +1065,23 @@ One classification of contest mathematics, used by Practice sets, problem labels
 - No node names a contest. Methods and Patterns are not trees.
 
 **The gate.** `python3 tools/build-topic-tree.py --check` and `node tools/check-topic-tree.js`, both in `tools/gates.sh`: the tree is well formed, every card is in `topic-homes.js` with a real home (or `null` for a method), and every `tree` field lists one to three real nodes, none an ancestor of another, equal on twins.
+
+## 16. How the interface looks and behaves (the owner's rules, moved from CLAUDE.md 2026-12-26)
+
+- No sticky headers: a page's header scrolls away with the page (a side rail may stay beside it) (owner, 2026-10-31). On a phone the top bar stays pinned, at the owner's word, except in a textbook, where it scrolls away and the page menu and the book's search stay (owner, 2026-12-23).
+- Every modal dialog is centred across and sits slightly above the middle of the screen (6vh up), never pinned near the top; popups tied to something (dropdowns, previews, menus, drawers) stay by it. A destructive confirmation button (Clear, Delete) is solid red (owner, 2026-11-08; CONVENTIONS, "Dialogs sit just above the middle of the screen").
+- UI action/navigation icons use SVG and inherit existing colours; shared symbols are in `js/ui-icons.js`. Center the drawn bounds and icon box, preserve accessible names and hit areas, and keep math notation as text/KaTeX.
+- Dense full-row links keep their keyboard outline inside their own bounds, preserving content alignment and row height; ordinary buttons and inline links keep visible surrounding focus space.
+- Compact text-entry fields use a single border or editor underline; the Practice answer input uses one 1px blue border with no inset reinforcement; blank space outside it must not focus it through expanded mobile touch targeting (owner, 2026-11-09). Ordinary keyboard outlines use a 1px gap. Keep the card + button square and popup Create in the shared soft-button style, like Cancel (owner, 2026-11-09).
+- Search fields use a single focus border, without the extra outer accessibility ring (owner, 2026-11-08). Browse by Tag focuses its heading on opening rather than auto-focusing search; explicit search shortcuts still work.
+- Secondary soft actions, including Cancel and Practice navigation, keep blue hover; inactive list toolbar buttons keep neutral hover. See CONVENTIONS for the explicit secondary-button rule.
+- Hover and focus colours follow where a control lives: inside a space (Learn, Practice, a reference space) a tile or choice lights up in the space's colour (`--space`, `--space-soft`); app-wide controls (top bar, tags, links) use the blue `--accent` (owner, 2026-11-08; CONVENTIONS, "Hover and focus colours follow where a control lives").
+- A brief note at the foot of the screen uses the app's toast (`toast()` in `js/app.js`, the look of "Opened strategies reset" in Settings), with a light shadow; no other bottom popup style, and no note for actions as frequent as Undo and Redo (owner, 2026-11-08).
+- Prefer app-styled searchable suggestions and dialogs to native browser dropdowns, prompts and confirmation popups. Practice sets save on exit without a confirmation; Finish and review submits directly when all non-voided questions are answered; otherwise it asks for confirmation (owner, 2026-11-09). Active answers have a small visible Clear answer button. Mock timeout always submits automatically and dismisses any pending manual-finish confirmation. Keep the top-left Back to Practice link and Save and exit during practice; do not duplicate the back link as a review button. Topic practice sets have no timer or timer setting (owner, 2026-11-05). The explicitly requested mock contests are timed, pause on exit/tab hiding, and auto-submit at zero (owner, 2026-11-08; MOCK-CONTESTS.md).
+- No boxes inside boxes: a subsection inside a panel is a heading over its content, not a second bordered box (owner, 2026-10-31).
+- Our own design language: rounded bordered cards, soft tints, pill buttons, hairlines. Take another site's structure when it is easier to use, never its look (owner, 2026-10-31).
+- Links are always the app's blue, never purple after a visit (owner, 2026-11-01).
+- No gradients on buttons (or other controls): solid colours only. The book covers are the one exception (owner, 2026-10-31).
+- Card order has two values, Curated and Most used; do not bring back "By contest tier". Ramsey $R(3,3)=6$ was removed on purpose (2026-10-23).
+- Problems are found by their text only inside the main search, in the subtle form of 2026-12-24 (owner): at most three, for a query of three telling words or more, leading only when the query quotes or closely describes a problem (CONVENTIONS, "Problems by their text"). Do not grow it into a problem search page or box.
+- Never re-add a separate problem search, the in-app find, hints, a label setting, or a level filter. Exception (owner, 2026-11-29): the textbooks may give a hard Practice, Review or Challenge Problem (only hard ones; most have none) one or two short hints, each behind a line reading Hint that toggles it (curriculum/AUTHORING-STANDARD.md §14); Practice and the archive stay hint-free. The book-scoped chapter search is explicitly requested (2026-11-06); keep it separate from the main reference search.

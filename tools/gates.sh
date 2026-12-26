@@ -1,5 +1,5 @@
 #!/bin/sh
-# Every gate in CLAUDE.md, in order; stops at the first failure.
+# Every gate in CHECKS.md, in order; stops at the first failure.
 export JSC=${JSC:-$PWD/tools/jsc-node} CHROME=${CHROME:-/opt/pw-browsers/chromium}
 set -e
 python3 tools/scan-conventions.py > /tmp/gate-scan.txt || { tail -30 /tmp/gate-scan.txt; exit 1; }

@@ -19,11 +19,11 @@
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
 **Running:** the fixes from the technical, learning and cleanup audit of 2026-12-26 (owner's request), in this order: technical and interface, then learning, then cleanup. Done: technical and interface; learning (solution links, study suggestions, practice for the thinnest sections). Open:
-1. Cleanup: a shorter CLAUDE.md, then a fixed scale of styles. Done: leftovers, history folders. The shorter CLAUDE.md goes to the owner before it is merged.
+1. Cleanup: a fixed scale of styles (text sizes, weights, corners, colors, screen widths), one area at a time with screenshots before and after. Done: leftovers, history folders, the shorter CLAUDE.md.
 
 Finished before it, 2026-12-26: the friend's follow-up audit ([AUDITS.md](docs/history/audits/app.md#follow-up-audit-by-the-owners-friend-2026-12-26)), and before it brief solutions with the full treatment for all 232 problems that had neither a solution of ours nor a linked one ([PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md)).
 
-*How to work:* start no work the owner has not asked for, and never resume after a usage limit unless the owner says so (CLAUDE.md, Standing preferences). Write and edit textbook pages to AUTHORING-STANDARD (§16 for house style). Push, open a pull request with a description, merge it yourself without running the test suites, and look at GitHub's checks now and then.
+*How to work:* start no work the owner has not asked for, and never resume after a usage limit unless the owner says so (CLAUDE.md, "Start, and hand over"). Write and edit textbook pages to AUTHORING-STANDARD (§16 for house style). Push, open a pull request with a description, merge it yourself without running the test suites, and look at GitHub's checks now and then.
 
 ## What is left
 
@@ -56,7 +56,7 @@ The model (the owner's blueprint, "Learn + Practice for Competition Math Referen
 ## Where things are
 
 - Project: the current repository checkout, on the branch the session names.
-- Code and data: a static JS site with `js/app.js` and the area files beside it (README.md lists them), `css/styles.css`, data in `js/data/`, write-ups in `js/data/details/`, and the gates in `tools/` (`./tools/gates.sh` runs them; the list is in `CLAUDE.md`).
+- Code and data: a static JS site with `js/app.js` and the area files beside it (README.md lists them), `css/styles.css`, data in `js/data/`, write-ups in `js/data/details/`, and the gates in `tools/` (`./tools/gates.sh` runs them; the list is in `CHECKS.md`).
 - The app's addresses: https://almond200.github.io/CompMath2.0/ (repo `Almond200/CompMath2.0`) and https://competition-math-reference.vercel.app/.
 - Helpers: `tools/add-cards.py`, `tools/add-to-list.py`, `tools/add-tag.js`, `tools/bump-versions.py --changed`, `tools/check-pages.js`, `tools/practice-scan.js`, `tools/show.js` (README, Structure).
 - The textbooks: the specification, tracker, batch plans and packets in `curriculum/` (start at `curriculum/README.md`); the books' data in `js/data/curriculum/` (chapter files, `matter.js`, `review.js`, figures); the app's code for them, `js/textbooks.js`; the curriculum tools in `tools/curriculum/` (checks, figure scripts, verification scripts).

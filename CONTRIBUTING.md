@@ -27,7 +27,7 @@ Claude and Codex both work on the repository. Who is doing what is recorded only
 - **Keep both sides' source changes.** Never resolve a conflict by taking one side of a whole file.
 - **`index.html` asset versions:** keep both sides' bumps, then run `python3 tools/bump-versions.py --changed` on the result and `python3 tools/sync-lab-versions.py`, so every changed asset has a new `?v=` and the lab pages agree.
 - **Generated textbook files** (`js/data/textbook-summary.js`, `js/data/lesson-index.js`, `js/data/problems/lesson-links.js`): never pick a side. Regenerate with `node tools/curriculum/build-summary.cjs`, then `node tools/curriculum/build-lesson-index.cjs` and `node tools/build-problem-catalog.cjs`.
-- **Don't rerun the checks**; read over any place where you settled a conflict, and let GitHub test the result (CLAUDE.md, "Running the checks in a cloud session").
+- **Don't rerun the checks**; read over any place where you settled a conflict, and let GitHub test the result (CLAUDE.md, "Publish a change").
 - **Additive commits only** on a branch that is already shared: a merge commit or a new commit, never an amend, rebase or force-push over pushed commits.
 
 ### How each file reaches the browser
@@ -148,7 +148,7 @@ Use `cards` for the substantive tools in the primary solution and `mainCards` fo
 
 After solving, identify a decision where a student's account changes the next learning activity. Author the optional question and concrete exercises in `js/data/problems/review-guidance.js`. For example, recognizing when to draw a right triangle calls for a different exercise from solving the quadratic after the diagram is complete. Provide a way to report a different route and a way to decline the suggested explanations. An unselected answer supplies no evidence of mastery. Feedback informs study recommendations independently of Elo. Practice contributes to Arena according to the student's settings.
 
-Check the answer, tags and guidance for duplicate appearances. Record the derivation and each completed review in `tools/data/diagnostic-reviews.json`. Rebuild with `node tools/build-problem-catalog.cjs` after changing problem data, then run `node tests/problem-catalog.cjs` and the other checks that apply to the change (CLAUDE.md, "Running the checks in a cloud session").
+Check the answer, tags and guidance for duplicate appearances. Record the derivation and each completed review in `tools/data/diagnostic-reviews.json`. Rebuild with `node tools/build-problem-catalog.cjs` after changing problem data, then run `node tests/problem-catalog.cjs` and the other checks that apply to the change (CLAUDE.md, "Publish a change").
 
 ### Adding a contest, or a follow-up for an edited problem
 
