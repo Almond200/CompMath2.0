@@ -29,7 +29,8 @@ it copies cards, tree, rating, answer and solution, and adds the alias.
 --finish completes problems that are already in the archive: `s:` becomes their brief solution, and `cards:`, `main:`,
 `alt:`/`as:`, `tree:`, `elo:`, `ans:` and `note:` replace what is there when given (left out, they stay). The follow-up is
 added, or replaced when the block has steps; a problem that has one may leave it out. The register records the review,
-with the old rating beside a changed one. It refuses a problem that has a solution already, unless `redo: yes`.
+with the old rating beside a changed one. `also:` completes the same problem in other papers; its copies must end up
+with the same cards, topics and rating, so give them where they differ now. It refuses a problem that has a solution already, unless `redo: yes`.
 
 papers.json: {"2026 BMT Algebra": {"url": ..., "solUrl": ..., "place": "before 2025 BMT Algebra", "links": true,
 "ratingUrl": ...}}. `place` says where the paper's block goes in problem-db.js ("before X" or "after X");
@@ -119,6 +120,7 @@ def finish(blocks, check):
     guide = (DATA / 'review-guidance.js').read_text(); reg_f = ROOT / 'tools/data/diagnostic-reviews.json'; reg = json.loads(reg_f.read_text())
     man_f = ROOT / 'tools/data/manual-difficulty-ratings.json'; manual = json.loads(man_f.read_text())
     err = lambda b, t: problems.append(f'{b["ref"]}: {t}')
+    blocks += [{**b, 'ref': r, 'twin': b['ref']} for b in blocks for r in filter(None, b.get('also', '').split(' | '))]
     urls = {}
     for f in (DATA / 'statements').rglob('*.js'):
         t = f.read_text()
@@ -126,7 +128,7 @@ def finish(blocks, check):
             m = re.search(r'^"?' + re.escape(slug(b['ref'])) + r'"?: \{.*?\bu: "([^"]+)"', t, re.M)
             if m: urls[b['ref']] = m.group(1)
     ids = lambda row, k: re.findall(r'"([^"]+)"', (re.search(r'(?<![A-Za-z])' + k + r': \[([^\]]*)\]', row) or re.match('()', '')).group(1))
-    ratings, new, short, notes = {}, {}, {}, {}
+    new, short, notes = {}, {}, {}
     if len({b['ref'] for b in blocks}) < len(blocks): raise SystemExit('a problem has two blocks')
     for b in blocks:
         s = b['slug'] = slug(b['ref'])
@@ -134,7 +136,7 @@ def finish(blocks, check):
         if not m: err(b, 'not in the database'); continue
         row = m.group(0); b['row'] = row
         if re.search(r'strategy: "[^"]', row) and 'redo' not in b: err(b, 'has a solution already')
-        if 'also' in b or 'same' in b: err(b, 'same: and also: do not go with --finish')
+        if 'same' in b: err(b, 'same: does not go with --finish; use also:')
         if 's' not in b: err(b, 'missing s')
         b['have'] = [c for c in b['cards'].split() if c != 'none'] if 'cards' in b else ids(row, 'cards')
         b['nodes'] = b['tree'].split() if 'tree' in b else ids(row, 'tree')
@@ -143,6 +145,11 @@ def finish(blocks, check):
             if c not in cards: err(b, 'unknown card ' + c)
         for n in b['nodes']:
             if n not in nodes: err(b, 'unknown topic ' + n)
+        b['level'] = b['elo'].split()[0] if 'elo' in b else str((manual['ratings'].get(b['ref']) or [''])[0])
+        if 'twin' in b:
+            lead = next(x for x in blocks if x['ref'] == b['twin'])
+            for k in ('have', 'nodes', 'level'):
+                if b[k] != lead.get(k): err(b, f'differs from {b["twin"]} in {k}: {lead.get(k)} and {b[k]}')
         if ('alt' in b) != ('as' in b): err(b, 'alt: and as: go together')
         if not b['nodes'] and 'sub' not in b: err(b, 'has no topic: give sub:')
         for k in ('s', 'as'):
