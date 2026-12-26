@@ -245,6 +245,18 @@ The owner’s shadow follow-up retains contrast colours and visible keyboard ind
 A problem counts as multiple choice when its official key is a letter, or, without a key, when its contest's papers are five-option multiple choice (`MC_FAMS`: AMC 8, 10, 12, the three UKMT challenges, Pascal, Cayley, Fermat, UMD HSMC Part I, Columbus State, Utah State; Utah's instructions say so, the others were read when they were filed). Exact-value extras and AIME keys are short answer. With the box ticked, the AMC formats draw only multiple-choice questions and the AIME only short-answer ones (15,490 eligible questions become 9,521 and 5,969 at the time of writing). Paper-only multiple-choice questions (UKMT, CEMC and the others linked to their papers) are still answered by typing the paper's answer and checked against the official solution, as before. Checked in light and dark: the box shows only for Generate a mock, its label follows the format, the source chips narrow, a generated set opens; `tests/mock-contests.cjs`, `check-accessibility.cjs`, `check-practice-actions.cjs` and `check-contest-page.cjs` pass.
 
 
+## Update of the final audits by the owner's friend (2026-12-26)
+
+The three files of the final set, each with a new last part against 9fee53e that replaces its earlier priorities. Both new findings are real; each was reproduced on `main` first and tried again afterwards.
+
+| Finding | Correct? | Outcome |
+|---|---|---|
+| T9, L6, R6 Learn rejects sin(60°) where the key has no π | yes, in all four exercises | one reader for Learn, Practice and Arena, `trigDegrees` in `learn-answer.js` (PR 876). It also reads sin 60° and 2sin(60°), which Practice marked wrong |
+| T10, L7, R7 an old result shows the task of another problem | yes | the task is read from the result itself, on results and in Arena's What to study, which had the same mix-up (PR 878) |
+| T1 to T8 are fixed | yes | tried again on `main`: both import orders, the eight wrong values, the starting level, the trapezoid's task, a full storage with Save again, percentages, 100 double roots and the waiting self-check |
+| L4 a link back to missed essentials works | yes, read in the code | nothing to do |
+| L1 A2.1.7 has two exercises | yes, called low priority | left: every section stays as it is (owner, 2026-12-26) |
+
 ## Final set of audits by the owner's friend (2026-12-26)
 
 Three files (technical and interface, learning, repository cleanup), written against caa2e0f with a follow-up against 911a3b3. The cleanup file repeats the findings of the other two and adds which tests to write. Each finding was reproduced in the app on `main` first, and tried again afterwards.

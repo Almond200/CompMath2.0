@@ -17,7 +17,6 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | The friend's updated audits: degrees in Learn, review advice per problem, a second look at the older findings | claude/audit-fixes | 2026-12-26 | In progress |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.
 
@@ -25,6 +24,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | The friend's updated audits: degrees in Learn, review advice per problem, a second look at the older findings | 876, 878 | 2026-12-26 |
 | Claude | Seven red browser checks: three repairs on phones, and checks that expected the old words | CHANGELOG | 2026-12-26 |
 | Claude | Clear instructions across the app; generated mocks from their own contest | CHANGELOG | 2026-12-26 |
 | Claude | Wording that claimed more than the app knows | CHANGELOG | 2026-12-26 |
