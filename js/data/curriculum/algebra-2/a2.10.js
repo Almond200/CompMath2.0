@@ -245,7 +245,9 @@ In each model, the recurrence came from a statement about one step: the largest 
 
 {{item:p-cmimc18}}
 
-{{item:p-amc23}}`
+{{item:p-amc23}}
+
+{{item:p-fermat21}}`
     },
     "A2.10.7": {
       body: String.raw`Many problems ask what a sequence approaches. A sequence $a_n$ __converges__ to $L$, or has __limit__ $L$, if $\lvert a_n-L\rvert$ becomes and stays smaller than any positive number we name. This volume uses only the facts Chapter A1.9 used for infinite geometric series: if $0\le\lvert p\rvert<1$, then $p^n$ tends to $0$; and a sequence that is __increasing and bounded above__ (or decreasing and bounded below) converges. The second fact is a property of the real numbers; we use it without proof.
@@ -676,6 +678,21 @@ $a_6=\frac{729+3}4=183$. Check small cases: $a_1=0$ and $a_2=3$, the passes away
       kind: "practice", slug: "2018-cmimc-computer-science-2",
       answer: "176", prompt: "Enter the number of calls.",
       solution: String.raw`Let $T(n)$ be the number of times FIB is called while FIB$(n)$ is evaluated, counting that call itself. Then $T(0)=T(1)=1$ and $T(n)=1+T(n-1)+T(n-2)$. The constant $-1$ is a fixed point, so $U(n)=T(n)+1$ obeys the Fibonacci rule $U(n)=U(n-1)+U(n-2)$, with $U(0)=U(1)=2$. Hence $U(n)=2F_{n+1}$, so $U(10)=2\cdot89=178$ and $T(10)=177$. The recursive calls are all the calls except the first: $176$.`
+    },
+    "p-fermat21": {
+      kind: "practice", slug: "2021-fermat-contest-23",
+      answer: "B", prompt: "Enter the letter of your choice.",
+      solution: String.raw`__The size.__ One side of Figure $1$ has $2$ dots, and each figure is twice as wide as the one before, so a side of Figure $n$ has $2^n$ dots.
+
+__The recurrence.__ Let $s_n$ be the number of shaded dots, so $s_1=0$. Figure $n$ holds three copies of Figure $n-1$ and an inverted triangle in the gap. The gap lies between two copies whose sides have $2^{n-1}$ dots, so its longest row has $m=2^{n-1}-1$ dots (for $n=2$ this is $1$, as shown). Hence
+$$s_n=3s_{n-1}+\tfrac12\,m(m+1)\quad\text{with }m=2^{n-1}-1.$$
+The first values are $s_2=1$ and $s_3=3+6=9$.
+
+__A shorter way to run it.__ The unshaded dots only triple, so there are $3^n$ of them. All the dots together form a full triangle with $2^n$ in each side. So
+$$s_n=\tfrac12\cdot2^n\left(2^n+1\right)-3^n,$$
+which agrees with $s_2=10-9$ and $s_3=36-27$. It also satisfies the recurrence, because the total of Figure $n$ is made of the same three copies and the same gap.
+
+Now $s_8=128\cdot257-6{,}561=26{,}335$ and $s_9=256\cdot513-19{,}683=111{,}645$. The numbers $s_n$ increase, so the smallest $n$ is $9$: choice (B).`
     },
     "p-amc23": {
       kind: "practice", slug: "2023-amc-12a-20",

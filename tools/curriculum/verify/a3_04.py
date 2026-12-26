@@ -391,4 +391,18 @@ for iid, slug in (("e-hmmt03", "2003-hmmt-february-algebra-1"), ("e-mbmt", "2018
     assert sp.simplify(got - sp.sympify(V[iid])) == 0, (iid, LIVE[slug], V[iid])
 assert str(one(LIVE["1999-ahsme-28"])).strip('"') == "E"
 assert str(one(LIVE["2000-amc-10-20"])).strip('"') == "C"
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+_lo = 1e9
+for i in range(1, 4000):
+    r = i / 100; s = 10 / r; q = (69 - r * r - s * s) / 4
+    if abs(q) < 10: _lo = min(_lo, 2 * (r + s))
+assert 14 < _lo < 14.02
+for eps in (1e-3, 1e-6):   # values just above 14 occur, with nonreal roots
+    S = 7 + eps; r = (S + math.sqrt(S * S - 40)) / 2; s = 10 / r; q = (69 - r * r - s * s) / 4; assert 0 < q < 10
+    assert r * r + s * s + 4 * q - 69 < 1e-9
+V["p-chmmc26"] = 14
+_m = min(((a ** 3 + b ** 3 + c ** 3 + 6 * a * b * c), (a, b, c)) for a in range(0, 121) for b in range(0, 121 - a) for c in [120 - a - b])
+assert F(_m[0], 120 ** 3) == F(1, 4) and sorted(_m[1]) == [0, 60, 60]; V["p-sixabc"] = F(1, 4)
+
 finish("algebra-3/A3.4", V, LETTER)

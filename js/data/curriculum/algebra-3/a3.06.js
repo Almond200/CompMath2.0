@@ -257,7 +257,9 @@ The coefficient of a growing mode depends on the starting values, and one choice
 
 {{item:p-ahsme65}}
 
-{{item:p-duke09}}` }
+{{item:p-duke09}}
+
+{{item:p-bmt22}}` }
   },
   close: { body: String.raw`### What this chapter established
 
@@ -705,6 +707,20 @@ __Compare.__ The values of $I$ are $14$, $7$, $35$, $33$ and $32$. Choice (C) ha
       solution: String.raw`Each perpendicular is a leg of a right triangle whose hypotenuse is the previous perpendicular (see {{ref:fig:ahsme65}}), with the same acute angle between the lines every time, so each length is the previous one times the same ratio. That ratio is $\frac ba$. The lengths are $a,b,\frac{b^2}a,\ldots$, a geometric series with ratio $\frac ba<1$, whose sum is $\dfrac a{1-\frac ba}=\dfrac{a^2}{a-b}$, choice $\boxed{\text{(E)}}$.
 
 {{fig:ahsme65}}`
+    },
+    "p-bmt22": {
+      kind: "practice", slug: "2022-bmt-algebra-9",
+      answer: "10",
+      hints: [String.raw`The first three terms are tangents of familiar angles. How are the three angles related?`],
+      solution: String.raw`__The hidden state.__ The starting terms are $\tan60^\circ$, $\tan(-45^\circ)$ and $\tan15^\circ$, and $15=60-45$. This suggests writing $x_n=\tan\theta_n$ with $\theta_n=\theta_{n-1}+\theta_{n-2}$.
+
+__The rule matches.__ Let $a=\tan\alpha=x_{n-1}$ and $b=\tan\beta=x_{n-2}$, and suppose $x_{n-3}=\tan(\alpha-\beta)$, as the angles say. The addition formulas give
+$$\begin{aligned}&\tan(\alpha+\beta)+\tan(\alpha-\beta)\\&=\frac{a+b}{1-ab}+\frac{a-b}{1+ab}=\frac{2a\left(1+b^2\right)}{1-a^2b^2}.\end{aligned}$$
+This is the given recurrence, so $x_n=\tan(\alpha+\beta)$ as long as $1-a^2b^2\ne0$. Now $1-a^2b^2=0$ means $ab=1$ or $ab=-1$, that is, $\alpha+\beta$ or $\alpha-\beta$ is $90^\circ$ up to a multiple of $180^\circ$. The angle $\alpha-\beta=\theta_{n-3}$ already has a tangent, so the only way to fail is that $\theta_n=\alpha+\beta$ has none. Then the left side of the recurrence is $0$ and the right side, $2a\left(1+b^2\right)$, is not, so no value of $x_n$ works.
+
+__Running the angles.__ In degrees they are
+$$\begin{gathered}60,\ -45,\ 15,\ -30,\ -15,\\-45,\ -60,\ -105,\ -165,\ -270.\end{gathered}$$
+The first nine have tangents, and $\tan(-270^\circ)$ is undefined. So $m=10$.`
     },
     "p-duke09": {
       kind: "practice",

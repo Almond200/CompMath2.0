@@ -49,7 +49,9 @@ For an irrational exponent, such as $x^{\sqrt2}$, the power is defined only for 
 
 {{item:p-domain}}
 
-{{item:p-twelfths}}`
+{{item:p-twelfths}}
+
+{{item:p-fifthroot}}`
     },
     "A2.2.2": {
       body: String.raw`{{ref:fig:powers}} shows four power functions for $x>0$. Every one of them passes through $(1,1)$, because $1^\alpha=1$.
@@ -88,7 +90,9 @@ When $q$ is even the function is not defined for $x<0$ and is neither. Chapter A
 
 {{item:p-ahsme60}}
 
-{{item:p-cube}}`
+{{item:p-cube}}
+
+{{item:p-threemeet}}`
     },
     "A2.2.3": {
       body: String.raw`Competition problems often ask which of several enormous numbers is largest, and computing them is out of the question. {{ref:thm-power}} gives two ways to compare powers, and every method in this section reduces to one of them:
@@ -203,7 +207,9 @@ We state this as a fact; its proof belongs to the theory of limits. The exponent
 
 {{item:p-ahsme70}}
 
-{{item:p-triple}}`
+{{item:p-triple}}
+
+{{item:p-cultures}}`
     },
     "A2.2.6": {
       body: String.raw`{{ref:fig:exps}} shows $2^x$, $3^x$ and their mirror images $\left(\tfrac12\right)^x=2^{-x}$ and $\left(\tfrac13\right)^x=3^{-x}$.
@@ -315,6 +321,15 @@ For $m=-1$ the exponent is $1+2-3=0$, and $f(x)=x^0=1$ for $x\ne0$, a constant f
 
 So $m=2$. The first condition alone would have given two answers; the coefficient fixes the candidates, and the monotonicity chooses among them.`
     },
+    "p-fifthroot": {
+      kind: "practice",
+      answer: "-1/27",
+      problem: String.raw`A power function $f$ satisfies $f(32)=\frac18$. Find $f(-243)$.`,
+      solution: String.raw`Let $f(x)=x^\alpha$. Since $32=2^5$ and $\frac18=2^{-3}$, the condition is $2^{5\alpha}=2^{-3}$, so $\alpha=-\frac35$.
+
+This is in lowest terms with an odd denominator, so $f$ is defined for every $x\ne0$, and $f(x)=\left(\sqrt[5]x\right)^{-3}$. Hence
+$$f(-243)=(-3)^{-3}=-\frac1{27}.$$`
+    },
     "p-twelfths": {
       kind: "practice",
       answer: "15",
@@ -358,6 +373,18 @@ A tempting shortcut is to raise both sides to the sixth power, giving $x^4>x^3$,
       kind: "practice", slug: "1960-ahsme-17",
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`The number $N(x)=8\cdot10^8\,x^{-3/2}$ of individuals with income above $x$ is a decreasing power function of $x$. It equals $800$ when $x^{-3/2}=10^{-6}$, that is, $x^{3/2}=10^6$, so $x=(10^6)^{2/3}=10^4$. For every $x\le10^4$ at least $800$ people earn more than $x$, so each of the wealthiest $800$ earns at least $10^4$ dollars: choice (A).`
+    },
+    "p-threemeet": {
+      kind: "practice",
+      answer: "11",
+      problem: String.raw`For how many integers $k$ with $1\le k\le100$ does the equation $x^{k/12}=x^2$ have exactly three real solutions?`,
+      solution: String.raw`If $k=24$, the two sides are the same and every real $x$ is a solution. So let $k\ne24$, and let $f(x)=x^{k/12}$.
+
+__For $x\ge0$.__ Both sides are $0$ at $x=0$ and $1$ at $x=1$. The exponents differ, so by {{ref:thm-power}}, part 2, the powers differ at every other positive $x$. This gives exactly two solutions, $0$ and $1$.
+
+__For $x<0$.__ If $f$ is not defined there, or if $f$ is odd, then there is no solution, because $x^2>0$ while an odd $f$ is negative for $x<0$. If $f$ is even, both graphs are symmetric in the $y$-axis, and the solution $1$ gives exactly one more, $-1$.
+
+So there are three solutions exactly when $f$ is even: in lowest terms, $\frac k{12}$ has an even numerator and an odd denominator. The denominator is odd when $4$ divides $k$, and the numerator is then even when $8$ divides $k$. There are $12$ multiples of $8$ up to $100$, and $k=24$ is excluded, so the answer is $11$.`
     },
     "p-cube": {
       kind: "practice",
@@ -521,6 +548,16 @@ The time is a little less than $3\tfrac13$ half-lives, since $2^{10/3}$ is just 
       kind: "practice", slug: "1970-ahsme-3",
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`$2^p=x-1$, and $2^{-p}=\dfrac1{2^p}=\dfrac1{x-1}$. So $y=1+\dfrac1{x-1}=\dfrac x{x-1}$: choice (C).`
+    },
+    "p-cultures": {
+      kind: "practice",
+      answer: "16",
+      problem: String.raw`The number of cells in culture $A$ doubles every $3$ hours, and the number in culture $B$ halves every $6$ hours. At the start $B$ has $64$ times as many cells as $A$. After how many hours does $A$ have $4$ times as many cells as $B$?`,
+      solution: String.raw`Let $A$ start with $N$ cells. After $t$ hours $A$ has $N\cdot2^{t/3}$ cells and $B$ has $64N\cdot2^{-t/6}$. The condition is
+$$2^{t/3}=4\cdot64\cdot2^{-t/6}=2^{8-t/6}.$$
+So $\frac t3+\frac t6=8$, that is, $\frac t2=8$ and $t=16$.
+
+As a check, the ratio of $A$ to $B$ is multiplied by $2^{1/3}\cdot2^{1/6}=\sqrt2$ every hour. It has to grow from $\frac1{64}$ to $4$, a factor of $2^8=\left(\sqrt2\right)^{16}$.`
     },
     "p-triple": {
       kind: "practice",

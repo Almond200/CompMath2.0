@@ -313,4 +313,15 @@ V["ch-hmmt15"] = sp.Rational(25, 9)
 c0 = sp.Rational(20, 3); a0 = b0 = sp.Rational(5, 3)
 assert a0 + b0 + c0 == 10 and a0 * b0 + b0 * c0 + c0 * a0 == 25 and min(a0 * b0, b0 * c0, c0 * a0) == sp.Rational(25, 9)
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _f71(x): return x + 4 if x < 0 else (x - 2) ** 2
+_s = [-7, -3, 1, 3, -1, 2 + sp.sqrt(3), 2 - sp.sqrt(3)]
+assert all(sp.simplify(_f71(_f71(sp.sympify(x))) - 1) == 0 for x in _s)
+_g = [(-12 + 0.0007 * k) for k in range(40000)]; _h = [_f71(_f71(x)) - 1 for x in _g]   # crossings, counted on a grid (the jumps of f f are left out)
+assert sum(1 for i in range(len(_g) - 1) if _h[i] * _h[i + 1] < 0 and abs(_h[i] - _h[i + 1]) < .1) == 7
+V["p-twolevels"] = len(set(_s))
+_a = lambda t: max(6 * math.cos(t), 6 * math.sin(t)) ** 2 <= 27 + 1e-12
+_N = 720000; _arc = sum(_a(2 * math.pi * (k + .5) / _N) for k in range(_N)) / _N * 12 * math.pi
+assert abs(_arc - 8 * math.pi) < 1e-3; V["p-arml18"] = 8 * math.pi + 12
+
 finish("algebra-2/A2.7", V, LETTER)

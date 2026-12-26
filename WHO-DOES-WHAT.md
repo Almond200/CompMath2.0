@@ -17,7 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| | Nothing is running | | | |
+| Claude | More practice for the 70 textbook sections with two Practice Problems (Volumes II and III), one pull request per subject | `claude/project-thread-re0tbs` | 2026-12-26 | In progress: Algebra done |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.
 

@@ -171,7 +171,9 @@ Raise the second degree from $3$ to $4$. The difference $k=2$ is now even, and e
 
 {{item:p-hmmt00}}
 
-{{item:p-aime25}}`
+{{item:p-aime25}}
+
+{{item:p-folium}}`
     },
     "A3.1.4": {
       body: String.raw`### Two quantities on one curve
@@ -542,6 +544,22 @@ __The shorter route.__ The system is symmetric, so $s=x+y$ and $p=xy$ are natura
       slug: "2000-hmmt-february-advanced-topics-7",
       answer: "108",
       solution: String.raw`The ratios fix the directions: $a=3k$, $c=4k$, $b=3m$, $d=4m$ for positive integers $k$ and $m$. Then $\sqrt{a^2+c^2}=5k$ and $\sqrt{b^2+d^2}=5m$, so $k-m=3$. The target factors: $ac+bd-ad-bc=(a-b)(c-d)=3(k-m)\cdot4(k-m)=12\cdot9=\boxed{108}$.`
+    },
+    "p-folium": {
+      kind: "practice",
+      answer: "4",
+      problem: String.raw`How many ordered pairs of integers $(x,y)$ satisfy $x^3+y^3=14xy$?`,
+      solution: String.raw`__Direction and scale.__ If $x=0$ then $y=0$, and the reverse, so $(0,0)$ is one solution. Otherwise let $\frac yx=\frac qp$ in lowest terms, with $p>0$ and $q\ne0$. Then $x=kp$ and $y=kq$ for a nonzero integer $k$, and the equation, of degree $3$ on the left and $2$ on the right, gives
+$$k\left(p^3+q^3\right)=14pq.$$
+A common prime factor of $p^3+q^3$ and $p$ would divide $q$, so $p^3+q^3$ has no common factor with $p$, and none with $q$. Therefore $p^3+q^3$ divides $14$. (It is not $0$, because the right side is not.)
+
+__The directions.__ Factor $p^3+q^3=(p+q)N$ with $N=p^2-pq+q^2$. Since $p$ and $q$ are not both even, $N$ is odd, and it is positive, so $N$ is $1$ or $7$. Use $4N=(2p-q)^2+3q^2$.
+- $N=1$: $3q^2\le4$ gives $q=\pm1$ and $2p-q=\pm1$. With $p>0$ only $(p,q)=(1,1)$ remains, and $p^3+q^3=2$ divides $14$.
+- $N=7$: $3q^2\le28$ gives $|q|\le3$, and with $p>0$ the pairs are $(3,1)$, $(1,3)$, $(3,2)$, $(2,3)$, $(1,-2)$ and $(2,-1)$. Now $p+q$ must divide $2$, which leaves $(1,-2)$ and $(2,-1)$.
+
+__The scale.__ From $k=\frac{14pq}{p^3+q^3}$, the direction $(1,1)$ has $k=7$, the direction $(1,-2)$ has $k=\frac{-28}{-7}=4$, and $(2,-1)$ has $k=\frac{-28}7=-4$. The solutions are
+$$(0,0),\quad(7,7),\quad(4,-8),\quad(-8,4),$$
+so there are $4$.`
     },
     "p-aime25": {
       kind: "practice",

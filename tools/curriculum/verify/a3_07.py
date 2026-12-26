@@ -313,4 +313,7 @@ def _add():
     return r.numerator + r.denominator
 V["p-amc26b"] = _add(); LETTER["2026-amc-12b-21"] = ("D", 17)
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+_S = sum((m * math.cos(n) ** 2 + n * math.sin(m) ** 2) / (3.0 ** (m + n) * (m + n)) for m in range(1, 60) for n in range(1, 60)); assert abs(_S - .125) < 1e-12; V["p-mmaths18"] = F(1, 8)
+
 finish("algebra-3/A3.7", V, LETTER)

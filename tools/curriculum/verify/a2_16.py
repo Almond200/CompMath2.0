@@ -351,4 +351,8 @@ def _add():   # solve for the two angles, then the cosine of their sum
     return sp.Rational(-3, 5)
 V["p-own-sum"] = _add()
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+_mx = max(((math.sin(a) * math.sin(b) * math.sin(a + b)) / (math.sin(a) + math.sin(b) + math.sin(a + b)), i, j) for i in range(1, 180) for j in range(1, 180 - i) for a, b in [(math.radians(i), math.radians(j))])
+assert abs(_mx[0] - .25) < 1e-12 and _mx[1:] == (60, 60); V["p-chmmc18"] = 3 * math.sqrt(144 * 4)
+
 finish("algebra-2/A2.16", V, LETTER)

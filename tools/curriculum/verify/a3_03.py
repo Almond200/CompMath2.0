@@ -294,4 +294,16 @@ _rt = sp.Poly(x**3 - 4*x + 1, x).nroots(n=30); assert abs(sum(1/(2 - r) for r in
 assert sp.expand((x**3 - x + 1).subs(x, -1 + _t)) == 1 + 2*_t - 3*_t**2 + _t**3
 V["p-omega"] = sp.nsimplify(sp.re(sum(1/(2 - r) for r in sp.Poly(x**5 - 1, x).nroots(n=30))), rational=True, tolerance=1e-20)
 V["p-smt18"] = sp.Rational(sum(range(1, 2019)), 2018 - 1345)
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+_x = sp.symbols("x"); _f = 12 * _x ** 5 - 15 * _x ** 4 - 40 * _x ** 3 + 540 * _x ** 2 - 2160 * _x + 1
+_r = sp.roots(sp.diff(_f, _x)); assert len(_r) == 4 and all(sp.rem(sp.expand(_f - _f.subs(_x, q)), sp.expand((_x - q) ** 2), _x).expand() == 0 for q in _r)
+assert sp.simplify(sum(sp.Abs(q) for q in _r) - sp.sqrt(25) - sp.sqrt(24)) == 0; V["p-pumac21"] = 49
+_a, _b, _c = sp.symbols("a b c"); _P = lambda t: _a * t ** 2 + _b * t + _c
+_ss = sp.solve([_P(1) - _a, _P(_a) - _b, _P(_b) - _c], [_a, _b, _c], dict=True)
+_vals = {sp.simplify(_P(_c).subs(s)) for s in _ss}; assert _vals == {sp.Integer(0), sp.Rational(1, 9)}; V["p-hmmt23"] = max(_vals)
+import mpmath as _mp
+_mp.mp.dps = 60; _r = sorted(_mp.polyroots([1, 0, -1, _mp.mpf(10) ** -6], maxsteps=300, extraprec=200), key=lambda z: z.real)
+_n = [int(_mp.nint(z.real * 10 ** 8)) for z in _r]; assert _n == [-10 ** 8 - 50, 100, 10 ** 8 - 50]; V["p-bmt14"] = "(-10^8-50,100,10^8-50)"
+
 finish("algebra-3/A3.3", V, LETTER)

@@ -37669,5 +37669,36 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2023-hmmt-february-algebra-and-number-theory-4": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "The three coefficients are values of P, so substituting each of them gives an equation between them.",
+    "check": "For -t^2 - t/3 + 1/3 the values are P(1) = -1, P(-1) = -1/3 and P(-1/3) = 1/3, the three coefficients. Then P(1/3) = 1/9.",
+    "diagnostic": {
+      "question": "Which step in finding the polynomial needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Naming the repeated values",
+          "task": "Write a for P(1), b for P(a) and c for P(b), and write P(t) with them.",
+          "card": "substitute-repeated-block"
+        },
+        "concept": {
+          "label": "Turning the identity into equations",
+          "task": "Put t = 1, t = a and t = b into P(t) = at^2 + bt + c.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Counting the nested values",
+          "task": "Say which of a, b and c equals P(P(P(1))), then apply P once more."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your polynomial takes the values P(1), P(P(1)) and P(P(P(1))) that its coefficients claim."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

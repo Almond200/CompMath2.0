@@ -422,4 +422,14 @@ assert str(one(LIVE["2002-lehigh-math-contest-31"])).replace(" ", "") == "n^2+n+
 from sympy.parsing.sympy_parser import parse_expr, standard_transformations, implicit_multiplication_application
 TR = standard_transformations + (implicit_multiplication_application,)
 assert sp.simplify(parse_expr(str(one(LIVE["2025-smt-algebra-9"])).replace("^", "**"), transformations=TR) - target) == 0
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+import sympy as _sp
+_q = [_sp.sqrt(3), _sp.Integer(-1), 2 - _sp.sqrt(3)]
+while True:
+    _d = _sp.radsimp(_sp.expand(1 - _q[-1] ** 2 * _q[-2] ** 2))
+    if _sp.simplify(_d) == 0: assert _sp.simplify(_q[-1]) != 0; break
+    _q.append(_sp.radsimp(_sp.simplify(2 * _q[-1] * (1 + _q[-2] ** 2) / _d - _q[-3])))
+V["p-bmt22"] = len(_q) + 1
+
 finish("algebra-3/A3.6", V, LETTER)

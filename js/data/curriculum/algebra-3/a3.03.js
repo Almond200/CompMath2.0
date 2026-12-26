@@ -153,7 +153,9 @@ __When equality has two explanations.__ On $0\le x\le2$ the polynomial $x(x-1)^2
 
 {{item:p-ahsme80}}
 
-{{item:p-own-k}}` },
+{{item:p-own-k}}
+
+{{item:p-pumac21}}` },
     "A3.3.3": { body: String.raw`A polynomial of degree at most $n$ is pinned down by its values at $n+1$ points. Two consequences carry most problems: an unknown polynomial can be rebuilt from values, and the difference of two candidates is a polynomial with many known roots.
 
 :::theorem thm-interp | Lagrange interpolation | = Lagrange interpolation
@@ -277,7 +279,9 @@ A useful way to see the freedom is to choose one value on each progression $t+\m
 
 {{item:p-ahsme87}}
 
-{{item:p-amc23}}` },
+{{item:p-amc23}}
+
+{{item:p-hmmt23}}` },
     "A3.3.6": { body: String.raw`This section collects the transformations that are not shifts or reciprocals: polynomials whose roots are radicals, polynomials equal to their own reversal, and transformations such as $r\mapsto\pm\sqrt r$ that are not one-to-one.
 
 ### Minimal polynomials of radicals
@@ -355,7 +359,9 @@ First isolate a single root of $g$ in an interval with opposite endpoint signs. 
 
 {{item:p-amc21f}}
 
-{{item:p-own-roots}}` },
+{{item:p-own-roots}}
+
+{{item:p-bmt14}}` },
   },
   close: { body: String.raw`### What this chapter established
 
@@ -530,6 +536,20 @@ __Evaluate.__ $P(5)=3-\tfrac34\cdot9\cdot4=-24$. {{ref:fig:smt12}} shows $P$ and
       prompt: "Enter the letter of your choice.",
       solution: String.raw`Write $8x^3-4x^2-42x+45=(x-r)^2(8x-s)$. Comparing coefficients: $-(16r+s)=-4$, $8r^2+2rs=-42$, $-r^2s=45$. From the first, $s=4-16r$; then $8r^2+8r-32r^2=-42$, so $24r^2-8r-42=0$, $12r^2-4r-21=0$, $r=\tfrac32$ or $-\tfrac76$. Only $r=\tfrac32$ satisfies the last equation ($s=-20$, $-\tfrac94\cdot(-20)=45$). So $r=1.5$, closest to $1.52$, choice (D). Indeed $8x^3-4x^2-42x+45=(2x-3)^2(2x+5)$.`,
     },
+    "p-pumac21": {
+      kind: "practice", slug: "2021-pumac-division-a-algebra-6",
+      answer: "49",
+      solution: String.raw`The condition says that $f(x)-f(p)$ has $p$ as a root of multiplicity at least $2$. By {{ref:thm-double}}, write $f(x)-f(p)=(x-p)Q(x)$; the condition is $Q(p)=0$.
+
+__Computing $Q(p)$.__ For each power, $x^n-p^n=(x-p)\left(x^{n-1}+x^{n-2}p+\cdots+p^{n-1}\right)$, and the last factor equals $np^{n-1}$ at $x=p$. So
+$$\begin{aligned}Q(p)&=60p^4-60p^3-120p^2\\&\quad+1{,}080p-2{,}160\\&=60\left(p^4-p^3-2p^2+18p-36\right).\end{aligned}$$
+
+__Its roots.__ At $p=2$ the quartic is $16-8-8+36-36=0$, and at $p=-3$ it is $81+27-18-54-36=0$. Dividing by $(p-2)(p+3)=p^2+p-6$ gives
+$$\begin{aligned}&p^4-p^3-2p^2+18p-36\\&\quad=(p-2)(p+3)\left(p^2-2p+6\right).\end{aligned}$$
+The last factor has the roots $1\pm i\sqrt5$, each of absolute value $\sqrt6$.
+
+The four numbers are distinct, and the sum of their absolute values is $2+3+2\sqrt6=\sqrt{25}+\sqrt{24}$. So $a+b=49$.`
+    },
     "p-own-k": {
       kind: "practice",
       problem: String.raw`Find the positive number $k$ for which $x^3-3x+k$ has a repeated root.`,
@@ -669,6 +689,21 @@ __Check and evaluate.__ $P(x)=x^2+x+1008$ satisfies the identity, and $P(1)=1010
       prompt: "Enter the letter of your choice.",
       solution: String.raw`__Degree.__ If $\deg f=d$, then $f(f(x))$ has degree $d^2$ and $f(x)^2$ degree $2d$: $d=2$. __Leading coefficient.__ $f(x^2)=f(x)^2$ gives $a=a^2$, $a=1$. __Coefficients.__ $(x^2+bx+c)^2=x^4+bx^2+c$ forces $2b=0$, then $2c=0$: $f(x)=x^2$. __Check.__ $f(f(x))=x^4$ as well. Exactly one function, choice (B).`,
     },
+    "p-hmmt23": {
+      kind: "practice", slug: "2023-hmmt-february-algebra-and-number-theory-4",
+      answer: "1/9",
+      solution: String.raw`Let $a=P(1)$, $b=P(a)$ and $c=P(b)$. The identity says $P(t)=at^2+bt+c$, and each of the three names is a value of $P$, so substitute each one.
+- $t=1$: $a=a+b+c$, so $c=-b$.
+- $t=a$: $b=a^3+ab+c=a^3+ab-b$, so $a^3=b(2-a)$.
+- $t=b$: $c=ab^2+b^2+c$, so $b^2(a+1)=0$.
+
+If $b=0$, then $a^3=0$ and $c=0$, so $P$ is the zero polynomial and the requested value is $0$. If $a=-1$, then $-1=3b$, so $b=-\frac13$ and $c=\frac13$:
+$$P(t)=-t^2-\tfrac13t+\tfrac13.$$
+
+__Check.__ Here $P(1)=-1$, $P(-1)=-1+\frac13+\frac13=-\frac13$ and $P\left(-\frac13\right)=-\frac19+\frac19+\frac13=\frac13$, which are the three coefficients. So this polynomial is a solution.
+
+The requested value is $P(c)=P\left(\frac13\right)=-\frac19-\frac19+\frac13=\frac19$. It is larger than $0$, so the answer is $\frac19$.`
+    },
     "p-amc23": {
       kind: "practice",
       slug: "2023-amc-10a-21",
@@ -772,6 +807,25 @@ So the answer is (B).`,
       prompt: "Enter the letter of your choice.",
       hints: [String.raw`Can all the solutions of $P(z)Q(z)=R(z)$ be the same number?`],
       solution: String.raw`The equation is $R-PQ=0$, a polynomial of degree $6$ (since $PQ$ has degree $5$) with constant term $3-2=1$. It has at least one complex root, so $N\ge1$. All six roots can coincide: choose $R=PQ+(z-1)^6$, which has degree $6$, real coefficients and constant term $2+1=3$. Then the only solution is $z=1$, so $N=1$, choice (B).`,
+    },
+    "p-bmt14": {
+      kind: "practice", slug: "2014-bmt-analysis-10",
+      answer: "(-10^8-50,100,10^8-50)", prompt: String.raw`Enter the triple in the form $(a,b,c)$.`,
+      hints: [String.raw`For small $h$, how does $f(1-h)$ compare with $10^{-6}-2h$?`],
+      solution: String.raw`Let $f(x)=x^3-x+10^{-6}$. The three roots of $x^3-x=x(x-1)(x+1)$ move only slightly, so look near $-1$, $0$ and $1$. To name the nearest integer to $10^8x$, trap the root between two half-integers divided by $10^8$.
+
+__Near $0$.__ At $x=99.5\cdot10^{-8}$, $f(x)=x^3+0.5\cdot10^{-8}>0$. At $x=100.5\cdot10^{-8}$, $f(x)=x^3-0.5\cdot10^{-8}$, and $x^3<2\cdot10^{-18}$, so $f(x)<0$.
+
+__Near $1$.__ Expanding, $f(1-h)=10^{-6}-2h+3h^2-h^3$. For $h=49.5\cdot10^{-8}$ the first two terms give $10^{-8}$, and $3h^2-h^3>0$, so $f>0$. For $h=50.5\cdot10^{-8}$ they give $-10^{-8}$, and $3h^2<10^{-12}$, so $f<0$.
+
+__Near $-1$.__ Likewise $f(-1-h)=10^{-6}-2h-3h^2-h^3$. For $h=49.5\cdot10^{-8}$ this is more than $10^{-8}-2\cdot10^{-12}>0$, and for $h=50.5\cdot10^{-8}$ it is less than $-10^{-8}<0$.
+
+These are three sign changes on separate intervals, and a cubic has at most three roots, so each interval holds exactly one. Therefore
+- $10^8x_1$ lies between $-10^8-50.5$ and $-10^8-49.5$;
+- $10^8x_2$ lies between $99.5$ and $100.5$;
+- $10^8x_3$ lies between $10^8-50.5$ and $10^8-49.5$.
+
+The nearest integers are $\left(-10^8-50,\ 100,\ 10^8-50\right)$.`
     },
     "p-own-roots": {
       kind: "practice",

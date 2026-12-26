@@ -153,6 +153,8 @@ A double sum over pairs $(a,b)$ can be grouped by the value of $ab$. The pairs w
 
 {{item:p-pumac11}}
 
+{{item:p-mmaths18}}
+
 {{item:p-hmmt08}}` },
     "A3.7.4": { body: String.raw`### Shift and subtract
 
@@ -488,6 +490,17 @@ __What inversion costs.__ The formula for $g(n)$ uses every value $f(0),\ldots,f
       q: String.raw`In the previous example, change $f(2)$ from $4$ to $5$ and keep every other value of $f$. What is $g(5)$ now?`,
       answer: "-5",
       solution: String.raw`By {{ref:invert}}, $g(5)$ changes by $(-1)^{5-2}\binom52\cdot1=-10$, so it becomes $5-10=-5$.`
+    },
+    "p-mmaths18": {
+      kind: "practice", slug: "2018-mmaths-individual-8",
+      answer: "1/8",
+      solution: String.raw`Call the sum $S$. Every term is at least $0$, and each is at most $\frac1{3^{m+n}}$, because $m\cos^2n+n\sin^2m\le m+n$. So the sum converges, and its terms may be added in any order.
+
+__Exchange the names.__ Interchanging $m$ and $n$ runs over the same pairs, so
+$$S=\sum_{m=1}^\infty\sum_{n=1}^\infty\frac{n\cos^2m+m\sin^2n}{3^{m+n}(m+n)}.$$
+Add this to the original. In the numerator $m$ is multiplied by $\cos^2n+\sin^2n=1$, and $n$ by $\sin^2m+\cos^2m=1$. The numerator is $m+n$, which cancels:
+$$2S=\sum_{m=1}^\infty\sum_{n=1}^\infty\frac1{3^{m+n}}=\left(\sum_{m=1}^\infty\frac1{3^m}\right)^2=\left(\frac12\right)^2.$$
+So $S=\frac18$.`
     },
     "p-hmmt08": {
       kind: "practice",

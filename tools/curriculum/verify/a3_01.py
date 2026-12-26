@@ -332,4 +332,8 @@ for iid, slug in [("e-hmmt11", "2011-hmmt-november-general-5"), ("e-hmmt18", "20
 for iid, slug, letter in [("e-amc05", "2005-amc-12b-23", "B"), ("e-amc19", "2019-amc-10a-19", "B")]:
     assert str(one(LIVE[slug])).strip('"') == letter
 print("factorization of the 2019 UMD polynomial:", fac)
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+V["p-folium"] = sum(1 for x in range(-600, 601) for y in range(-600, 601) if x ** 3 + y ** 3 == 14 * x * y)
+
 finish("algebra-3/A3.1", V, LETTER)

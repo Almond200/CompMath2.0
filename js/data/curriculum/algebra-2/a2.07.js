@@ -62,7 +62,9 @@ For part 2, if $g(c)\le h(c)$ then every $x<c$ has $g(x)<g(c)\le h(c)$. If inste
 
 {{item:p-ahsme97}}
 
-{{item:p-own-three}}`
+{{item:p-own-three}}
+
+{{item:p-twolevels}}`
     },
     "A2.7.2": {
       body: String.raw`The absolute value is the simplest piecewise function: $|x|=x$ for $x\ge0$ and $|x|=-x$ for $x<0$. Volume I read $|x-a|$ as the distance from $x$ to $a$ (A1.8.3) and solved equations with two absolute values by cutting the line at their breakpoints (A1.8.5). This section builds graphs out of absolute values, and minimizes sums of any number of distances.
@@ -260,7 +262,9 @@ The maximum of two increasing functions is increasing, and so is their minimum: 
 
 {{item:p-lehigh25}}
 
-{{item:p-own-minmax}}`
+{{item:p-own-minmax}}
+
+{{item:p-arml18}}`
     }
   },
   close: {
@@ -347,6 +351,21 @@ Each step produced one candidate per piece, and each candidate had to satisfy th
       kind: "practice", slug: "1997-ahsme-8",
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Within each tier the cost increases with $n$, so the cheapest way to buy more than $n$ books is $n+1$ books or the first number of a later tier, $25$ or $49$. Now $C(25)=275$ and $C(49)=490$. In the first tier, $12n>275$ for $n=23$ and $24$ ($276$ and $288$). In the second tier, $11n>490$ for $n=45$, $46$, $47$, $48$ ($495$ to $528$). In the first tier $12n\le288<490$, so $49$ books never help there. That is $2+4=6$ values: choice (D).`
+    },
+    "p-twolevels": {
+      kind: "practice",
+      answer: "7",
+      problem: String.raw`Let
+$$f(x)=\begin{cases}x+4,&x<0,\\(x-2)^2,&x\ge0.\end{cases}$$
+How many real solutions does $f(f(x))=1$ have?`,
+      solution: String.raw`__First $f(y)=1$.__ On the left piece $y+4=1$ gives $y=-3$, which is negative. On the right piece $(y-2)^2=1$ gives $y=1$ and $y=3$, both at least $0$. So $f(x)$ must be $-3$, $1$ or $3$.
+
+__Then $f(x)=y$ for each value.__ The left piece gives $x=y-4$ whenever $y<4$, and the right piece gives $x=2\pm\sqrt y$ when $y\ge0$, as long as $x\ge0$.
+- $f(x)=-3$: only $x=-7$, since a square is not negative.
+- $f(x)=1$: $x=-3$, $x=1$ and $x=3$.
+- $f(x)=3$: $x=-1$ and $x=2\pm\sqrt3$, and $2-\sqrt3>0$.
+
+Different values of $f(x)$ come from different $x$, so there are $1+3+3=7$ solutions.`
     },
     "p-own-three": {
       kind: "practice",
@@ -643,6 +662,22 @@ The total is $63+32+32=127$.`
       kind: "practice", slug: "2025-lehigh-math-contest-5",
       answer: "17", prompt: "Enter the integer answer.",
       solution: String.raw`From $\min(a,b)=3$, both $a,b\ge3$ ({{ref:thm-maxmin}}, part 3). Then $b>0$, so $\min(b,c)=0$ forces $c=0$. Now $\max(a,0)=3$ gives $a=3$, and $\max(0,d)=6$ gives $d=6$. Finally $b\ge3$ is distinct from $3$, $0$ and $6$, so $b$ is $4$, $5$, $7$, $8$, and so on, and $a+b+c+d=9+b$ takes the values $13$, $14$, $16$, $17$, $\dots$. The fourth smallest is $17$.`
+    },
+    "p-arml18": {
+      kind: "practice", slug: "2018-arml-individual-7",
+      answer: "8pi+12",
+      solution: String.raw`The second condition says $-3\sqrt3\le\max\{x,y\}\le3\sqrt3$.
+
+__The upper bound.__ By {{ref:thm-maxmin}}, part 3, $\max\{x,y\}\le3\sqrt3$ means $x\le3\sqrt3$ and $y\le3\sqrt3$. Each line cuts a piece off the disk of radius $6$ ({{ref:fig:p-arml18}}).
+
+{{fig:p-arml18}}
+
+__The lower bound.__ It fails only where $x$ and $y$ are both less than $-3\sqrt3$. There $x^2+y^2>54>36$, so no point of the disk is lost.
+
+__The perimeter.__ The line $x=3\sqrt3$ meets the circle where $y^2=36-27=9$, at $(3\sqrt3,3)$ and $(3\sqrt3,-3)$. The chord has length $6$, equal to the radius, so with the center it forms an equilateral triangle, and it cuts off an arc of $60^\circ$. The line $y=3\sqrt3$ does the same. The two arcs are separate: one ends at $30^\circ$ and the other begins at $60^\circ$.
+
+So the boundary has $360^\circ-2\cdot60^\circ=240^\circ$ of the circle and two chords, and its length is
+$$\tfrac23\cdot12\pi+2\cdot6=8\pi+12.$$`
     },
     "p-own-minmax": {
       kind: "practice",

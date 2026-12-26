@@ -266,7 +266,9 @@ The last observation in that Example, that an even function with period $4$ is a
 
 {{item:p-columbus09}}
 
-{{item:p-gcd-own}}`
+{{item:p-gcd-own}}
+
+{{item:p-humps}}`
     },
     "A2.5.6": {
       body: String.raw`Contest problems rarely state a period. They state a relation, and the period has to be found. The opening's relation $f(x+3)=-f(x)$ is the simplest kind: applying it twice undoes the sign.
@@ -632,6 +634,19 @@ In both cases periodicity moved the input near $0$ and evenness moved it into $[
       kind: "practice", slug: "2009-columbus-state-tournament-45",
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Replacing $x$ by $x+2$ in $f(x+2)=f(x-2)$ gives $f(x+4)=f(x)$: period $4$. With evenness, $f(4-x)=f(-x)=f(x)$, so the graph is symmetric in $x=2$, and the roots in $[0,4]$ come in pairs $r$, $4-r$. Since $4$ is a root, so is $0$. The third root must be its own partner, so it is $2$. The roots are therefore exactly the even integers, and in $(-8,10]$ they are $-6,-4,\dots,10$: nine roots, choice (D).`
+    },
+    "p-humps": {
+      kind: "practice",
+      answer: "10",
+      problem: String.raw`The function $f$ has period $4$, and $f(x)=x(4-x)$ for $0\le x\le4$. How many real solutions does $f(x)=\frac x5$ have?`,
+      solution: String.raw`On $[0,4]$ the values of $f$ run from $0$ to $4$ (the largest is $f(2)$), and by periodicity this holds everywhere. So a solution needs $0\le\frac x5\le4$, that is, $0\le x\le20$: only the five periods from $0$ to $20$ matter ({{ref:fig:p-humps}}).
+
+{{fig:p-humps}}
+
+Write $x=4n+u$ with $0\le u<4$ and $n=0,1,2,3,4$. Then $f(x)=u(4-u)$, and the equation becomes
+$5u(4-u)=4n+u$, that is,
+$$g(u)=5u^2-19u+4n=0.$$
+Now $g(0)=4n\ge0$, $g(2)=4n-18<0$ and $g(4)=4n+4>0$. So $g$ has exactly one root between $2$ and $4$, and one root with $0\le u<2$ (it is $u=0$ when $n=0$). Each period gives two solutions, and $x=20$ gives none, since $f(20)=0$. The total is $5\cdot2=10$.`
     },
     "p-gcd-own": {
       kind: "practice",

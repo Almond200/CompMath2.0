@@ -55,7 +55,9 @@ To find all six ratios from one, draw any right triangle with that ratio, comple
 
 {{item:p-lehigh06}}
 
-{{item:pp-alt}}`
+{{item:pp-alt}}
+
+{{item:p-fermat22}}`
     },
     "A2.15.2": {
       body: String.raw`Two triangles give the values at $30^\circ$, $45^\circ$ and $60^\circ$. Half a square, cut along a diagonal, has legs $1$, $1$ and hypotenuse $\sqrt2$, with two $45^\circ$ angles. Half an equilateral triangle of side $2$, cut along an altitude, has hypotenuse $2$, short leg $1$ opposite the $30^\circ$ angle and long leg $\sqrt3$ opposite the $60^\circ$ angle (G1.4). Reading the ratios:
@@ -326,6 +328,17 @@ The legs $a^2-b^2$, $2ab$ and hypotenuse $a^2+b^2$ form the familiar parametriza
       kind: "practice", slug: "2006-lehigh-math-contest-11",
       answer: "sqrt(5)/3", prompt: "Enter the exact value.",
       solution: String.raw`The two shortest sides are the legs, and the hypotenuse is $\sqrt{4+5}=3$. The smallest angle is opposite the shortest side $2$, so its adjacent side is $\sqrt5$, and $\cos\alpha=\frac{\sqrt5}3$.`
+    },
+    "p-fermat22": {
+      kind: "practice", slug: "2022-fermat-contest-22",
+      answer: "67",
+      solution: String.raw`Let the lowest corner be $P$, let $Q$ be the corner that is $20$ cm above the line, with $PQ=100$, and let $\theta$ be the angle that $PQ$ makes with the horizontal. Then $\sin\theta=\frac{20}{100}=\frac15$.
+
+{{fig:p-fermat22}}
+
+The side $QZ=150$ is perpendicular to $PQ$, so it makes the angle $\theta$ with the vertical ({{ref:fig:p-fermat22}}). From $Q$ to $Z$ the height therefore rises by $150\cos\theta$, the leg adjacent to $\theta$. A right triangle with opposite side $1$ and hypotenuse $5$ has the other leg $\sqrt{24}$, so $\cos\theta=\frac{2\sqrt6}5$ and the height of $Z$ is
+$$20+150\cdot\frac{2\sqrt6}5=20+60\sqrt6\approx166.97.$$
+To the nearest centimeter this is $167=100+67$, so $x=67$.`
     },
     "pp-alt": {
       kind: "practice",

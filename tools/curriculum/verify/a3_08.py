@@ -345,4 +345,10 @@ _per = sum(sp.sqrt((_pts[i][0] - _pts[(i + 1) % 4][0]) ** 2 + (_pts[i][1] - _pts
 assert sp.simplify(_per - 4 * (36 + sp.sqrt(113))) == 0
 LETTER["2002-amc-12b-24"] = ("E", _per); V["p-amc02b"] = "E"
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _bp2(c):   # C = (c, 0), A = (9, 0), B = (-9, 0)
+    tx = 81 / c; ty = math.sqrt(81 - tx * tx); dx, dy = tx - c, ty; L = dx * dx + dy * dy; k = ((9 - c) * dx) / L
+    px, py = c + k * dx, k * dy; return (px + 9) ** 2 + py ** 2
+_best = max((_bp2(9 + i / 100), 9 + i / 100) for i in range(1, 20000)); assert abs(_best[0] - 432) < 1e-6 and abs(_best[1] - 27) < .02; V["p-aime08"] = 432
+
 finish("algebra-3/A3.8", V, LETTER)
