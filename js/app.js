@@ -633,7 +633,7 @@
   };
   const SPACE_SECTIONS = {
     arena: [["arena-overview", "Your rating"], ["arena-session", "Rated session"], ["arena-subjects", "Subject ratings"], ["arena-study", "What to study"], ["arena-history", "Contest history"]],
-    learn: [["learn-books", "Textbooks"], ["learn-quizzes", "Quizzes"], ["learn-cards", "Flashcards"], ["pr-study", "Lists"]],
+    learn: [["learn-books", "Textbooks"], ["pr-study", "Lists"], ["learn-quizzes", "Quizzes"], ["learn-cards", "Flashcards"]],
     practice: [["pr-concept", "Practice a concept"],
       ["pr-mock", "Mock a contest"], ["pr-contests", "Contests"],
       ["resume-practice-sets", "Resume a set"], ["past-practice-sets", "Completed sets"]]
@@ -4792,7 +4792,7 @@
     formulas: `Formulas are the facts: theorems, identities, and standard results, each with why it holds and worked examples. <a href="#/methods">Methods</a> rely on them, and every card lists the <a href="#/practice">contest problems</a> where it appears.`,
     methods: `Methods are the moves you make once you are inside a problem. Each one names the <a href="#/formulas">formulas</a> it relies on, and <a href="#/patterns">patterns</a> tell you when it is worth trying.`,
     patterns: `Patterns are the problem shapes worth recognizing before you start. Each one points to the <a href="#/methods">methods</a> worth trying, and those lead to the <a href="#/formulas">formulas</a> they use.`,
-    learn: `Textbooks teach each subject in order: a section explains an idea, works through examples, and gives problems to try, most of them from contests. Each links the formulas, methods, and patterns it uses. Quizzes and flashcards are for learning facts and formulas by heart. Lists gather cards by contest level or by theme, and your own lists keep the cards you choose.`,
+    learn: `Textbooks teach each subject in order: a section explains an idea, works through examples, and gives problems to try, most of them from contests. Each links the formulas, methods, and patterns it uses. Lists gather cards by contest level or by theme, and your own lists keep the cards you choose. Quizzes and flashcards are for learning facts and formulas by heart.`,
     practice: `Real contest problems, organized by topic and difficulty, with the reference cards they use and links to their sources and solutions.`
   };
   const KINDS_OF_SPACE = { formulas: ["formula"], methods: ["method"], patterns: ["pattern"], learn: ["lesson"], practice: ["problem"] };
@@ -4965,7 +4965,6 @@
       const listLink = l => `<a class="pl-item" href="#/list/${l.id}"><span>${escapeAttr(l.name)}</span><span class="pl-n">${liveCount(l)}</span></a>`;
       if (name === "learn") body += `
         ${textbookShelfHtml()}
-        ${studyPanelsHtml()}
         <section class="sh-section" id="pr-study">
           <h3>Lists</h3>
           <p class="learn-note">Browse study lists by level and topic, or make your own collection of cards.</p>
@@ -4993,7 +4992,8 @@
             const ls = BUILTIN_LISTS.filter(l => l.kind === k);
             return ls.length ? `<div class="pl-kind"><div class="pl-kind-title">${label}</div><div class="pl-list">${ls.map(listLink).join("")}</div></div>` : "";
           }).join("")}</div>
-        </section>`;
+        </section>
+        ${studyPanelsHtml()}`;
       else body += `
         <section class="sh-section" id="pr-concept">
           <h3>Practice a concept</h3>
