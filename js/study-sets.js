@@ -7,8 +7,8 @@ window.AppStudySets = function (app) {
   const { $content, uiIcon, escapeAttr, mathHtml, BY_ID } = app;
   const { quizzes, packs } = window.MATH_STUDY_SETS;
   const KINDS = {
-    quiz: { sets: quizzes, panel: "learn-quizzes", title: "Quizzes", item: "Question", find: "Search by name, topic or question" },
-    cards: { sets: packs, panel: "learn-cards", title: "Flashcards", item: "Card", find: "Search by name, topic or formula" }
+    quiz: { sets: quizzes, panel: "learn-quizzes", title: "Quizzes", item: "question", find: "Search by name, topic or question" },
+    cards: { sets: packs, panel: "learn-cards", title: "Flashcards", item: "card", find: "Search by name, topic or formula" }
   };
   const SUBJECTS = { algebra: "Algebra", geometry: "Geometry", "number-theory": "Number Theory", counting: "Counting & Probability" };
   const COLORS = Object.keys(SUBJECTS);   // the four answers take the subjects' colors, in this order
@@ -18,7 +18,7 @@ window.AppStudySets = function (app) {
     const [thin, line, dots] = set.art;
     return `<span class="qf-icon qf-${set.subject}" aria-hidden="true"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="${thin}" stroke-width="2.6" opacity=".6"></path><path d="${line}" stroke-width="4.6"></path><path d="${dots}" stroke-width="10"></path></svg></span>`;
   };
-  const TOUCH = matchMedia("(hover: none)").matches, POINTER = TOUCH ? "Tap" : "Click";
+  const POINTER = matchMedia("(hover: none)").matches ? "Tap" : "Click";
   const big = tex => mathHtml("$\\displaystyle " + tex + "$");
 
   // ---------- The two panels on Learn ----------
@@ -52,11 +52,11 @@ window.AppStudySets = function (app) {
   function openAll(kind) {
     const { sets, title, find: hint } = KINDS[kind];
     app.appDialog(`<header class="arena-study-dialog-head">
-        <div><h2>${title}</h2><button type="button" class="modal-close" aria-label="Close">${uiIcon("close")}</button></div>
-        <div class="study-filters"><input type="search" class="set-find-input" placeholder="${hint}" aria-label="${hint}" autocomplete="off"${matchMedia("(hover: hover)").matches ? " autofocus" : ""}>
-          <select class="study-filter" aria-label="Subject"><option value="all">All subjects</option>${Object.entries(SUBJECTS).map(([id, label]) => `<option value="${id}">${escapeAttr(label)}</option>`).join("")}</select></div></header>
+        <div><h2>${title}</h2><button type="button" class="modal-close" aria-label="Close">${uiIcon("close")}</button></div></header>
+      <div class="study-filters"><input type="search" class="set-find-input" placeholder="${hint}" aria-label="${hint}" autocomplete="off"${matchMedia("(hover: hover)").matches ? " autofocus" : ""}>
+          <select class="study-filter" aria-label="Subject"><option value="all">All subjects</option>${Object.entries(SUBJECTS).map(([id, label]) => `<option value="${id}">${escapeAttr(label)}</option>`).join("")}</select></div>
       <div class="arena-study-dialog-body" aria-live="polite"></div>`, dialog => {
-      dialog.classList.add("arena-study-dialog");
+      dialog.classList.add("arena-study-dialog", "qf-dialog");
       dialog.querySelector(".modal-close").onclick = () => dialog.close();
       const find = dialog.querySelector("input"), subject = dialog.querySelector("select"), body = dialog.querySelector(".arena-study-dialog-body");
       const refresh = () => {
@@ -94,13 +94,13 @@ window.AppStudySets = function (app) {
         <div class="qf-columns">
           <section class="sh-section qf-about">
             ${artHtml(set)}<h1>${escapeAttr(set.name)}</h1><p>${escapeAttr(set.about)}</p>
-            <p class="qf-size">${set.items.length} ${KINDS[kind].item.toLowerCase()}s &middot; ${escapeAttr(SUBJECTS[set.subject])}</p>
-            <div class="qf-options"><div class="rand-diff"><label for="qf-count">${KINDS[kind].item}s</label>
-                <input id="qf-count" type="range" min="${FEWEST}" max="${set.items.length}" value="${Math.min(chosen[kind].count, set.items.length)}"><output for="qf-count"></output></div>
+            <p class="qf-size">${set.items.length} ${KINDS[kind].item}s &middot; ${escapeAttr(SUBJECTS[set.subject])}</p>
+            <div class="qf-options"><div class="qf-amount"><label for="qf-count">Number of ${KINDS[kind].item}s</label><output for="qf-count"></output>
+                <div class="rand-diff"><input id="qf-count" type="range" min="${FEWEST}" max="${set.items.length}" value="${Math.min(chosen[kind].count, set.items.length)}"></div></div>
               ${OPTIONS[kind].map(([name, label, values]) => `<div><span id="qf-option-${name}">${label}</span>
               <div class="rand-btns" role="radiogroup" aria-labelledby="qf-option-${name}">${values.map(([value, text]) => `<button type="button" role="radio" data-qf-option="${name}" data-qf-value="${value}">${text}</button>`).join("")}</div></div>`).join("")}</div>
             <div class="qf-start">${going ? `<a class="hp-btn" href="${address(kind, set)}/play">Continue, ${place}</a>` : ""}
-              <button type="button" class="hp-btn${going ? " hp-btn-soft" : ""}" data-qf="start">${going ? "Start over" : quiz ? "Start quiz" : "Start cards"}</button></div>
+              <button type="button" class="hp-btn${going ? " hp-btn-soft" : ""}" data-qf="start">${going ? "Start over" : quiz ? "Start quiz" : "Start flashcards"}</button></div>
           </section>
           <div class="qf-inside">${quiz ? "" : `<section class="sh-section qf-browse" aria-label="Look through the cards"></section>`}
             <section class="sh-section qf-list"></section></div>
@@ -114,7 +114,7 @@ window.AppStudySets = function (app) {
     $content.querySelectorAll("[data-qf-option]").forEach(button => button.setAttribute("aria-checked", String(chosen[shown.kind][button.dataset.qfOption] === button.dataset.qfValue)));
     const slider = $content.querySelector("#qf-count");
     slider.style.setProperty("--at", (slider.value - slider.min) / (slider.max - slider.min));
-    slider.nextElementSibling.textContent = slider.value;
+    $content.querySelector(".qf-amount output").textContent = slider.value;
   }
   function choose(button) {
     chosen[shown.kind][button.dataset.qfOption] = button.dataset.qfValue;
@@ -129,7 +129,7 @@ window.AppStudySets = function (app) {
     const row = item => quiz
       ? `<li><div class="qf-row"><span>${set.ask ? big(item.q) : mathHtml(item.q)}${choices(item)}</span>${answers ? `<strong>${big(item.a[0])}</strong>` : ""}</div>${answers ? `<p>${mathHtml(item.why)}</p>` : ""}</li>`
       : `<li><div class="qf-row"><span>${BY_ID[item.card] ? `<a href="#/f/${item.card}">${escapeAttr(item.name)}</a>` : escapeAttr(item.name)}</span>${answers ? `<strong class="qf-fit">${big(item.f)}</strong>` : ""}</div></li>`;
-    $content.querySelector(".qf-list").innerHTML = `<header><h2>${quiz ? set.ask ? escapeAttr(set.ask) : "Questions" : "Cards"}</h2>
+    $content.querySelector(".qf-list").innerHTML = `<header><h2>${quiz ? set.ask ? escapeAttr(set.ask) : "Questions" : "Formulas in this pack"}</h2>
         <button type="button" class="hp-btn hp-btn-soft" data-qf="answers" aria-pressed="${answers}">${answers ? "Hide" : "Show"} ${quiz ? "answers" : "formulas"}</button></header>
       <ol>${set.items.map(row).join("")}</ol>`;
     fitMath();
@@ -256,7 +256,7 @@ window.AppStudySets = function (app) {
     const verdict = $content.querySelector(".qf-verdict");
     verdict.classList.add(right ? "qf-good" : "qf-bad");
     verdict.firstElementChild.innerHTML = `<strong>${right ? "Correct" : run.picked < 0 ? "Time’s up" : "Not quite"}</strong><p>${mathHtml(item.why)}</p>`;
-    verdict.insertAdjacentHTML("beforeend", `<p class="qf-on">${TOUCH ? "Tap anywhere" : "Click anywhere or press Enter"} ${run.at + 1 < run.queue.length ? "to go on" : "to see your score"}</p>`);
+    verdict.insertAdjacentHTML("beforeend", `<p class="qf-on">${POINTER} anywhere ${run.at + 1 < run.queue.length ? "to go on" : "to see your score"}</p>`);
     markSteps();
   }
   // `choice` is the place of the answer in the data, 0 for the right one, or -1 when the time ran out.
@@ -292,10 +292,9 @@ window.AppStudySets = function (app) {
     card.querySelector(".qf-front").setAttribute("aria-hidden", String(turned));
     card.querySelector(".qf-back").setAttribute("aria-hidden", String(!turned));
   }
-  const rateHtml = () => (run.turned
+  const rateHtml = () => run.turned
     ? '<button type="button" class="hp-btn hp-btn-soft" data-qf="again">Again</button><button type="button" class="hp-btn" data-qf="got">Got it</button>'
-    : '<button type="button" class="hp-btn" data-qf="turn">Show the formula</button>')
-    + (TOUCH ? "" : `<p>${run.turned ? "Keys: left arrow for Again, right arrow for Got it, Space to turn it back" : "Keys: Space to turn the card"}</p>`);
+    : '<button type="button" class="hp-btn" data-qf="turn">Show the formula</button>';
   const cardHtml = () => `<div class="qf-stage" tabindex="-1" data-qf-focus>${flipHtml(run.set, current(), run.front, run.turned, "turn", "Say it or write it down first")}
       <div class="qf-rate">${rateHtml()}</div></div>`;
   function turn() {
