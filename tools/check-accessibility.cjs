@@ -245,7 +245,7 @@ const contrast = (a, b) => (Math.max(luminance(a), luminance(b)) + .05) / (Math.
       const side = page.locator(`#sidebar .nav-group[data-group="${space}"]`);
       const toggle = side.getByRole('button', { name: label, exact: true });
       const links = side.locator('.nav-space-link');
-      assert.deepEqual(await links.allInnerTexts(), space === 'learn' ? ['Textbooks','Lists'] :
+      assert.deepEqual(await links.allInnerTexts(), space === 'learn' ? ['Textbooks','Lists','Quizzes','Flashcards'] :
         ['Practice a concept','Mock a contest','Contests','Resume a set','Completed sets']);
       await toggle.press('Enter');
       assert.equal(await toggle.getAttribute('aria-expanded'), 'false');

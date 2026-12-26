@@ -13,6 +13,7 @@
     get ANGLE_MODES() { return ANGLE_MODES; },
     get appConfirm() { return appConfirm; },
     get arenaContext() { return arenaContext; },
+    get appDialog() { return appDialog; },
     get applyLayout() { return applyLayout; },
     get applyTheme() { return applyTheme; },
     get archiveStatement() { return archiveStatement; },
@@ -1580,8 +1581,8 @@
     const sec = SECTIONS.find(x => bookOf(x) === name);
     return sec ? sectionHash(sec.id, { sub: 0 }) : "#/practice";
   }
-  // One quiz or flashcard pack: #/learn/quiz/trig-values, #/learn/cards/area-formulas.
-  const STUDY_SET_HASH = /^#\/learn\/(quiz|cards)\/([\w-]+)$/;
+  // One quiz or flashcard pack: #/learn/quiz/trig-values, #/learn/cards/area-formulas. With /play it is running.
+  const STUDY_SET_HASH = /^#\/learn\/(quiz|cards)\/([\w-]+?)(\/play)?$/;
   function legacyRedirect() {
     const h = location.hash;
     let to, m;
@@ -1687,7 +1688,7 @@
     if (location.hash === "#/practice") return { type: "space", name: "practice" };
     if (location.hash === "#/learn") return { type: "space", name: "learn" };
     m = location.hash.match(STUDY_SET_HASH);
-    if (m) return studySet(m[1], m[2]) ? { type: "space", name: "learn", studySet: { kind: m[1], id: m[2] } } : { type: "missing" };
+    if (m) return studySet(m[1], m[2]) ? { type: "space", name: "learn", studySet: { kind: m[1], id: m[2], play: !!m[3] } } : { type: "missing" };
     const page = Textbooks.parse(location.hash);
     if (page) return page;
     m = location.hash.match(/^#\/special\/([^/]+)(?:\/(.*))?$/);
@@ -4950,7 +4951,6 @@
   }
   function renderSpaceHome(name, route) {
     if (route.practiceMode) practiceConceptMode = route.practiceMode;
-    if (name === "learn") endStudyRun();
     shownIds = [];
     let body = spaceHeadHtml(name);
     {
@@ -5067,7 +5067,7 @@
     loadLessonIndex, bookMatches, problemResultHtml, renderSearchResults
   } = window.AppLearnSearch(app);
   // Learn's Quizzes and Flashcards: their panels, and the page of one quiz or pack. In js/study-sets.js.
-  const { studyPanelsHtml, studySet, renderStudySet, endStudyRun } = window.AppStudySets(app);
+  const { studyPanelsHtml, studySet, renderStudySet } = window.AppStudySets(app);
 
   // ---------- Advanced search: browse by tag ----------
   // A precise tag picker. Choose one or more tags and see every formula that carries

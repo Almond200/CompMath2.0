@@ -184,7 +184,8 @@ rs = sp.Poly(x ** 3 - x ** 2 + x - 2, x).nroots(n=40); p3 = complex(sum(r ** 3 f
 assert near(p3, 4, 1e-20); V["r-ahsme75"] = "E"; LETTER["1975-ahsme-27"] = ("E", 0)
 V["r-smt19"] = sp.nsimplify(round(numval(lambda r: (r[0] + r[1] + r[2]) * (r[0] + r[1] + r[3]) * (r[0] + r[2] + r[3]) * (r[1] + r[2] + r[3]), 36 * x ** 4 - 36 * x ** 3 - x ** 2 + 9 * x - 2).real, 25))
 V["r-pumac10"] = sp.Integer(round(numval(lambda r: sum(1 / (t - 2) ** 2 for t in r), 3 * x ** 3 - 5 * x ** 2 + 2 * x - 6).real))
-V["r-bmt22"] = sp.nsimplify(round(numval(lambda r: sum(1 / (1 - t ** 2) for t in r), x ** 3 - 2022 * x ** 2 + 2022 * x + 2022).real, 25))
+_bmt = numval(lambda r: sum(1 / (1 - t ** 2) for t in r), x ** 3 - 2022 * x ** 2 + 2022 * x + 2022).real
+V["r-bmt22"] = sp.Rational(_bmt).limit_denominator(10 ** 5); assert near(V["r-bmt22"], _bmt, 1e-13)
 assert sp.expand(sp.rem(x ** 100, x ** 2 - 3 * x + 2, x) - (2 ** 100 * (x - 1) - (x - 2))) == 0
 V["r-ahsme69"] = "B"; LETTER["1969-ahsme-34"] = ("B", 0)
 a_, b_ = sp.symbols("a b"); s88 = sp.solve(sp.Poly(sp.rem(a_ * x ** 3 + b_ * x ** 2 + 1, x ** 2 - x - 1, x), x).all_coeffs(), [a_, b_])
