@@ -1112,7 +1112,7 @@
   }
   // Turning a phone or resizing the window changes the lines' width, so the formulas are measured again.
   let fitTimer, fitWidth = root.innerWidth;
-  root.addEventListener("resize", () => {
+  root.addEventListener?.("resize", () => {
     clearTimeout(fitTimer);
     fitTimer = setTimeout(() => {
       const art = document.querySelector(".cp-root");
