@@ -62,8 +62,9 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  for(let i=0;i<5;i++){
   await page.locator('#topic-band').fill(String(i+1));
   const lo=Math.ceil(low+i*span/5),hi=Math.ceil(low+(i+1)*span/5)-1;
-  const note=await page.locator('#topic-band-note').innerText();assert(note.includes(`${lo}–${hi} Elo`));assert(!note.includes('one fifth'));
   const expected=ratings.filter(e=>e>=lo&&e<=hi).length;
+  const note=await page.locator('#topic-band-note').innerText();
+  assert(note.includes(expected?`means problems rated ${lo} to ${hi}.`:'No problem of this topic is at this level.'),note);
   assert.equal(parseInt(await page.locator('#topic-practice-status').innerText()),expected);
   assert.equal(await submit.isDisabled(),expected===0);
  }
@@ -74,7 +75,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  assert(set.slugs.every(s=>/amc-8|ajhsme/.test(s)),'selected contest only');
  await home();await select('Algebra','alg');await page.locator('#topic-band').fill('5');
  const algebra=ratingsFor(await page.evaluate(()=>MATH_PRACTICE_POOL('alg')));
- assert((await page.locator('#topic-band-note').innerText()).includes(`${Math.ceil(Math.min(...algebra)+4*(Math.max(...algebra)-Math.min(...algebra)+1)/5)}–${Math.max(...algebra)} Elo`),'changing topic recomputes the interval');
+ assert((await page.locator('#topic-band-note').innerText()).includes(`rated ${Math.ceil(Math.min(...algebra)+4*(Math.max(...algebra)-Math.min(...algebra)+1)/5)} to ${Math.max(...algebra)}.`),'changing topic recomputes the interval');
  // Year expanders report the hidden count, including singular/plural, and can fold back.
  const group=page.locator('#pr-contests .ct-group').filter({has:page.locator('.ct-years-more')}).first();
  if (!await group.evaluate(el=>el.open)) await group.locator('summary').click();

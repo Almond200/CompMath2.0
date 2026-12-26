@@ -28,7 +28,7 @@ function expected(paper,family){
   const u=pool.filter(p=>p.subject==='alg').length/keys.length;
   return {count:keys.length,med:med(keys.map(k=>med(fam.filter(p=>p.paper===k).map(p=>p.elo)))),off:ps.filter(p=>Math.abs(p.elo-usual(p.num))>=300).map(p=>p.num).sort((a,b)=>a-b),algUsual:Number.isInteger(u)?String(u):u.toFixed(1)};};
  const perSit=sits.map(s=>{const ks=papers.filter(k=>sitOf(k)===s);return Math.round(ks.reduce((n,k)=>n+med(fam.filter(p=>p.paper===k).map(p=>p.elo)),0)/ks.length);});
- return {n:ps.length,med:m,rank:1+papers.filter(harder).length,tied:meds.filter(x=>x===m).length-1,papers:papers.length,lo,hi,elos:ps.sort((a,b)=>a.num-b.num).map(p=>p.elo),
+ return {name:paper.match(/AMC \d+|AIME/)[0],n:ps.length,med:m,rank:1+papers.filter(harder).length,tied:meds.filter(x=>x===m).length-1,papers:papers.length,lo,hi,elos:ps.sort((a,b)=>a.num-b.num).map(p=>p.elo),
   alg:ps.filter(p=>p.subject==='alg').length,sits:sits.length,sitMed:perSit[at],twin:papers.filter(k=>sitOf(k)===sitOf(paper)).length===2,
   all:against(sets.all),recent:sets.recent.length?against(sets.recent):null,prev:sets.prev.length?against(sets.prev):null};
 }
@@ -46,7 +46,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
   // The three medians sit together: the paper's, its opening questions', its closing five's.
   const open=e.n>=20?10:5,mid=(a,b)=>String(med(e.elos.slice(a-1,b)));
   assert.deepEqual(stats[2],[mid(1,open),`median of problems 1–${open}`]);assert.deepEqual(stats[3],[mid(e.n-4,e.n),`median of problems ${e.n-4}–${e.n}`]);
-  const d=e.med-e.recent.med;assert.equal(stats[4][0],(d>0?'+':d<0?'−':'')+Math.abs(d));assert.match(stats[4][1],new RegExp('^median rating against the past '+e.recent.count+' (AMC|AIME)s$'));
+  const d=e.med-e.recent.med;assert.equal(stats[4][0],(d>0?'+':d<0?'−':'')+Math.abs(d));assert.match(stats[4][1],new RegExp('^median rating against the past '+e.recent.count+' '+e.name+'s$'));
   assert.equal(stats[5][0],ord(e.rank));assert.match(stats[5][1],new RegExp('^hardest of all '+e.papers+' '));
   // Tiles: a number and a rating, nothing else.
   assert.deepEqual(await g.locator('.pp-tiles .br-row').allInnerTexts().then(x=>x.map(t=>t.replace(/\s+/g,' '))),e.elos.map((r,i)=>`Problem ${i+1} ${r}`));
@@ -58,7 +58,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
   // Compare with: the past ten papers by default (papers have grown harder), every year, or the
   // sitting before; the marks, the sentence and the Subjects column follow the choice.
   const chips=g.locator('[data-pp-base]');assert.equal(await g.locator('[data-pp-base][aria-pressed="true"]').getAttribute('data-pp-base'),'recent');
-  assert.equal(await chips.nth(0).innerText(),'All years');assert.match(await chips.nth(1).innerText(),new RegExp('^Past '+e.recent.count+' (AMC|AIME)s$'));
+  assert.equal(await chips.nth(0).innerText(),'All years');assert.match(await chips.nth(1).innerText(),new RegExp('^Past '+e.recent.count+' '+e.name+'s$'));
   assert.doesNotMatch((await chips.allInnerTexts()).join(' '),/\d{4}/,'the choices carry no years');assert.match(await g.locator('.pp-note').innerText(),/\(\w* ?\d{4}(–\w* ?\d{4})?\)/,'the years are in the line under the chart');
   for(const id of ['all','prev','recent']){
    await shown().locator(`[data-pp-base="${id}"]`).scrollIntoViewIfNeeded();const y0=await page.evaluate(()=>scrollY);await shown().locator(`[data-pp-base="${id}"]`).click();const b=e[id];
@@ -111,10 +111,10 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  await page.goto(base+'/#/problems/amc-8/2024');await page.locator('.pp-tiles').waitFor();await page.goto(base+'/#/practice');await page.locator('#mock-contest-form').waitFor();assert.equal(await page.locator('#mock-paper-name').inputValue(),'');
  assert.equal(await page.locator('.rand-picker').count(),0);
  // Practice a topic measures a level inside the chosen topic, and says so.
- assert.equal(await page.locator('#topic-band-note').innerText(),'Choose a topic to see five similar Elo intervals for the selected contests.');
- await page.locator('#topic-band').fill('4');assert.equal(await page.locator('#topic-band-note').innerText(),'Choose a topic to see five similar Elo intervals for the selected contests.');
+ assert.equal(await page.locator('#topic-band-note').innerText(),'Choose a topic to see what each difficulty means.');
+ await page.locator('#topic-band').fill('4');assert.equal(await page.locator('#topic-band-note').innerText(),'Choose a topic to see what each difficulty means.');
  await page.locator('#practice-topic-name, [name="topic"]').first().fill('Geometry');await page.locator('.practice-topic-option').first().click();
- const tn=await page.locator('#topic-band-note').innerText();assert.match(tn,/^Hard in this topic: \d+–\d+ Elo\. The five levels cover similar Elo intervals, recalculated for your selection\./);
+ const tn=await page.locator('#topic-band-note').innerText();assert.match(tn,/^Hard here means problems rated \d+ to \d+\. The higher the rating, the harder the problem\. The levels change with the topic\./);
  const [tlo,thi]=tn.match(/\d+/g).map(Number);assert(tlo<thi&&tlo>300&&thi<3800);
  await fits();
  // A linked paper opens on that paper; a year with one paper has no toggle.

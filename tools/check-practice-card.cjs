@@ -14,7 +14,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  await page.goto(base+'/#/practice');const form=page.locator('#card-practice-form');await page.locator('#concept-card-tab').click();await form.waitFor();
  const heads=await page.locator('.sh-section > h3').allInnerTexts();assert.deepEqual(heads.slice(heads.indexOf('Practice a concept'),heads.indexOf('Practice a concept')+2),['Practice a concept','Mock a contest'],'one concept area sits before Mock a contest');
  assert.equal(await form.locator('[data-card-kind]').count(),0,'one search, no kind buttons');assert.match(await page.locator('#pr-card .practice-panel-intro').innerText(),/reference's cards/);assert.equal(await form.locator('[type="submit"]').isDisabled(),true);
- assert.match(await page.locator('#card-band-note').innerText(),/^Choose a card to see five similar Elo intervals/);
+ assert.match(await page.locator('#card-band-note').innerText(),/^Choose a card to see what each difficulty means\.$/);
  // Nothing is offered until something is typed; then the matching cards, most problems first.
  const input=page.locator('#card-practice-name'),opts=page.locator('#card-practice-options button');
  await input.click();assert.equal(await page.locator('#card-practice-options').isVisible(),false);assert.equal(await opts.count(),0);
@@ -26,7 +26,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  const counts=(await opts.locator('.practice-topic-context').allInnerTexts()).map(num);await input.press('ArrowDown');await input.press('ArrowUp');await input.press('Enter');
  assert.equal(await input.inputValue(),'Pythagorean Theorem');assert.equal(await page.locator('#card-practice-options').isVisible(),false);
  const avail=parseInt(await page.locator('#card-practice-status').innerText());assert.equal(avail,counts[0]);assert.equal(await form.locator('[type="submit"]').isEnabled(),true);
- await page.locator('#card-band').fill('5');const note=await page.locator('#card-band-note').innerText();assert.match(note,/^Very hard in this card: \d+–\d+ Elo\./);
+ await page.locator('#card-band').fill('5');const note=await page.locator('#card-band-note').innerText();assert.match(note,/^Very hard here means problems rated \d+ to \d+\./);
  const few=parseInt(await page.locator('#card-practice-status').innerText());assert(few>0&&few<avail);
  await page.locator('#card-count').fill('7');assert.equal(await page.locator('#card-count-value').innerText(),'7');
  // The set: seven problems, each citing the card, no shared AMC 10/12 problem twice, saved with the card's id.
@@ -34,7 +34,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  assert.match(await page.locator('.practice-session-top h1').innerText(),/^Practice set · Pythagorean Theorem$/);
  const set=await page.evaluate(()=>JSON.parse(localStorage.getItem('mq-practice-sets')).find(s=>location.hash.endsWith(s.id)));
  assert.equal(set.cardId,'pythagorean-theorem');assert.equal(set.slugs.length,7);assert.equal(new Set(set.slugs).size,7);
- const [lo,hi]=note.match(/(\d+)–(\d+) Elo/).slice(1).map(Number);
+ const [lo,hi]=note.match(/rated (\d+) to (\d+)/).slice(1).map(Number);
  const drawn=set.slugs.map(s=>window.MATH_PROBLEM_RATINGS.ratings[s].elo);
  assert(drawn.every(e=>e>=lo&&e<=hi),'card set follows the displayed Elo interval');
  for(const s of set.slugs)assert(cites.get(s)?.cards.has('pythagorean-theorem'),s+' cites the card');

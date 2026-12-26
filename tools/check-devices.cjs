@@ -20,7 +20,7 @@ const fits = (engine, name) => engine === 'chromium' || !/iP|Pixel|phone|tablet/
 const look = () => {
   const wide = document.documentElement.clientWidth, cut = [];
   const inScroller = e => { for (let a = e.parentElement; a && a !== document.body; a = a.parentElement) if (/auto|scroll|hidden|clip/.test(getComputedStyle(a).overflowX)) return true; return false; };
-  for (const e of document.querySelectorAll('#content button, #content input, #content select, #content a, .topbar button, .topbar input, .topbar a')) {
+  for (const e of document.querySelectorAll('#content button, #content input, #content select, #content a, #content .pf-odd, .topbar button, .topbar input, .topbar a')) {
     const r = e.getBoundingClientRect();
     if (r.width && r.height && getComputedStyle(e).visibility !== 'hidden' && (r.right > wide + 1 || r.left < -1) && !inScroller(e)) cut.push((e.id || e.className || e.textContent).toString().trim().slice(0, 40));
   }
@@ -55,6 +55,13 @@ const look = () => {
             if (seen.over > 1) say(`scrolls sideways by ${seen.over}px`);
             if (seen.broken) say(`${seen.broken} broken formulas`);
             if (seen.cut.length) say('cut off at the edge: ' + seen.cut.join(', '));
+            // A card's odds name three contests; opened in full they hold the longest names.
+            const more = page.locator('.pf-odds .fam-more-btn');
+            if (await more.count()) {
+              await more.evaluate(button => button.click());
+              const all = await page.evaluate(look);
+              if (all.over > 1 || all.cut.length) say('with every contest open, cut off at the edge: ' + all.cut.join(', '));
+            }
             if (shots) await page.screenshot({ path: path.join(shots, `${engine}-${name}-${hash}`.replace(/[^\w-]+/g, '_') + '.png') });
           }
           where = 'search';

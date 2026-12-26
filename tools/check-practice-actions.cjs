@@ -242,7 +242,9 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
   assert.notEqual(await input.getAttribute('inputmode'),'numeric');
   await input.scrollIntoViewIfNeeded();
   const r=await input.boundingBox();
-  for(const [x,y] of [[r.x-4,r.y+r.height/2],[r.x+r.width+4,r.y+r.height/2],[r.x+r.width/2,r.y-4],[r.x+r.width/2,r.y+r.height+4],[r.x+r.width-5,r.y-15]]){
+  // The label can be longer than the box and wrap on a phone: the empty space beside it starts where its last line ends.
+  const end=await p.locator('label[for="practice-answer"]').evaluate(el=>{const words=document.createRange();words.selectNodeContents(el);const last=[...words.getClientRects()].at(-1);return {x:last.right,y:last.top+last.height/2};});
+  for(const [x,y] of [[r.x-4,r.y+r.height/2],[r.x+r.width+4,r.y+r.height/2],[r.x+r.width/2,r.y-4],[r.x+r.width/2,r.y+r.height+4],[end.x+8,end.y]]){
    await input.evaluate(el=>el.blur());
    if(width===375)await p.touchscreen.tap(x,y);else await p.mouse.click(x,y);
    assert.equal(await input.evaluate(el=>el===document.activeElement),false,'space outside the answer border/label must not focus the input');
@@ -593,7 +595,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  assert.equal(await p.locator('.practice-session-actions > span').innerText(),'0 of 11 answered');
  await p.getByRole('link',{name:'Save and exit',exact:true}).click();
  const mmathsResume=p.locator(`#resume-practice-sets a[href="${mmathsRoute}"]`);
- assert.equal(await mmathsResume.locator('.pl-n').innerText(),'0/11 answered');
+ assert.match(await mmathsResume.locator('.pl-n').innerText(),/^0\/11 answered · (?:75:00|74:5\d) left$/);
  await mmathsResume.click();
  await p.locator('#finish-practice').click();
  assert.match(await dialog.innerText(),/11 unanswered problems/);

@@ -34,7 +34,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  assert(lis.length>=3);
  assert.equal(await page.locator('.elo-box .elo-num').innerText(),'2840');assert.match(await page.locator('.elo-note').innerText(),/of AIME problems/);assert.doesNotMatch(await page.locator('.prob-chain').innerText(),/LIVE/);
  assert.equal(await page.locator('.elo-box .elo-bar.is-cur').count(),1);
- await page.locator('[data-elo-fam="all"]').click();assert.match(await page.locator('.elo-note').innerText(),/of all problems/);assert.equal(await page.locator('[data-elo-fam][aria-pressed="true"]').count(),1);
+ await page.locator('[data-elo-fam="all"]').click();assert.match(await page.locator('.elo-note').innerText(),/of the problems in this app$/);assert.equal(await page.locator('[data-elo-fam][aria-pressed="true"]').count(),1);
  // A column answers the pointer over its whole height: hovering above a short bar tints the
  // column and shows its range and count at once.
  if(width===1280){
