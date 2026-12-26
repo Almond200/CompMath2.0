@@ -2,7 +2,7 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
-**Brief solutions for HMMT (Claude, 2026-12-26; asked for by the owner).** The problems of 2024 to 2026 that had a solution neither on their page nor in a lesson, 72 in all, now have a brief solution, a Mark your mistake follow-up and a register entry. Each answer was solved for again and checked by computation, and no key was wrong. Cards changed on 18 problems, to the ones the solution uses. Ratings are unchanged. The older years follow.
+**Brief solutions for HMMT (Claude, 2026-12-26; asked for by the owner).** The problems of 2018 to 2026 that had a solution neither on their page nor in a lesson, 184 in all, now have a brief solution, a Mark your mistake follow-up and a register entry. Each answer was solved for again and checked by computation, and no key was wrong. Cards changed on 51 problems, to the ones the solution uses. Ratings are unchanged. The older years follow.
 
 **Brief solutions for the AHSME of 1993 to 1999 (Claude, 2026-12-26; asked for by the owner).** The first 60 of the 7,549 problems that had a solution neither on their page nor in a textbook lesson. Each was solved again and its key confirmed, its cards and topic were checked, and it has a brief solution and a Mark your mistake follow-up now. No key was wrong. On 16 problems the cards changed to those the solution uses. The figure of 1993 AHSME #17 showed a clock face with its lines in the wrong places; it is drawn again.
 
