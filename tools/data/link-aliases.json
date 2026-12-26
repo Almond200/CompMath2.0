@@ -985,6 +985,9 @@
    "Feuerbachs",
    "Feuerbach’s"
   ],
+  "fibonacci-doubling": [
+   "Fibonacci Doubling Formulas"
+  ],
   "figure-symmetries": [
    "Symmetries of a Figure"
   ],
@@ -1385,6 +1388,13 @@
    "Lagranges",
    "Lagrange’s"
   ],
+  "landaus-theorem": [
+   "Landau",
+   "Landau's",
+   "Landau's Theorem",
+   "Landaus",
+   "Landau’s"
+  ],
   "largest-odd-divisor-sum": [
    "Sum of Largest Odd Divisors"
   ],
@@ -1510,6 +1520,9 @@
   ],
   "mass-points": [
    "Mass Points"
+  ],
+  "matrix-geometric-series": [
+   "Matrix Geometric Series"
   ],
   "matrix-inverse": [
    "Inverse of a Matrix"
@@ -1768,6 +1781,11 @@
   "parallel-lines-distance": [
    "Distance Between Parallel Lines"
   ],
+  "parallel-lines-height-change": [
+   "Height Changes",
+   "Parallel Lines",
+   "Parallel Lines and Height Changes"
+  ],
   "parallel-sided-hexagon": [
    "Equilateral Hexagon with Opposite Sides Parallel"
   ],
@@ -1915,8 +1933,8 @@
    "Equation of a Plane from Its Intercepts"
   ],
   "plane-regions": [
-   "Regions from Lines, Circles",
-   "Regions from Lines, Circles and Chords"
+   "Regions from Lines",
+   "Regions from Lines and Circles"
   ],
   "point-in-equilateral": [
    "Point Inside an Equilateral Triangle"
@@ -2311,7 +2329,11 @@
    "Distance Between Skew Lines"
   ],
   "small-cases-pattern": [
-   "Small Cases, Then the Pattern"
+   "Engineer",
+   "Engineer's",
+   "Engineer's Induction",
+   "Engineers",
+   "Engineer’s"
   ],
   "smoothing-method": [
    "Smoothing"
@@ -2342,7 +2364,7 @@
    "Sperner’s"
   ],
   "sphere-formulas": [
-   "Sphere"
+   "Sphere Formulas"
   ],
   "spheres-two-planes": [
    "Spheres Tangent to Two Planes"
@@ -2635,11 +2657,18 @@
   "trig-ceva": [
    "Trigonometric Ceva"
   ],
+  "trig-power-reduction": [
+   "Trigonometric Power-Reduction Formulas"
+  ],
   "trig-substitution": [
    "Trigonometric Substitution"
   ],
   "trig-telescoping-product": [
    "Telescoping Cosine Products"
+  ],
+  "trigonometric-sums-products": [
+   "Trigonometric Sums",
+   "Trigonometric Sums and Products"
   ],
   "triple-angle": [
    "Triple Angle Formulas"
@@ -2906,6 +2935,10 @@
   "pappus’s": [
    "pappus-centroid",
    "pappus-hexagon"
+  ],
+  "parallel lines": [
+   "parallel-exterior-angles",
+   "parallel-lines-height-change"
   ],
   "schur": [
    "schurs-inequality",

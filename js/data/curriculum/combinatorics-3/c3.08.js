@@ -250,6 +250,7 @@ Chapter C3.10 changes the objective from feasibility to the expected number of w
 - [[cayleys-formula]] Counting labeled trees.
 - [[graph-coloring]] Proper colorings of a graph.
 - [[turans-theorem]] The most edges with no triangle, and beyond.
+- [[landaus-theorem]] Which lists of wins a round robin can have.
 - [[round-robin-tournaments]] Wins and scores in a round robin.`
   },
   items: {

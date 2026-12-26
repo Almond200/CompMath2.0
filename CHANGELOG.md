@@ -2,6 +2,11 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**A card for Landau's Theorem (Claude, 2026-12-26; asked for by the owner).** It says which lists of wins a round robin can have. Until now only the optional section C3.8.6 had it.
+- *The card* is a formula in Graph Theory (Olympiad, Lower), with a full proof through Hall's Marriage Theorem, a worked example and two exercises, all checked by listing every tournament of up to six players. No contest problem in the archive needs the full theorem, so none is tagged with it.
+- *Where it is linked:* the pattern Round-Robin Tournaments, section C3.8.6 and its chapter's card list, the glossary of Combinatorics & Probability III, and the route Olympiad Counting & Probability.
+- *The scan of the textbooks is settled:* the owner keeps every section as it is. A section that is there mostly for a card is fine when it is marked optional, and G3.10.3 stays a main section because G3.10.4 uses it.
+
 **More practice for thin textbook sections, and the last small points of the audit (Claude, 2026-12-26; asked for by the owner).**
 - *Practice:* 57 problems in sections that had one or two, each with a full solution: 26 from contests, 22 of our own where the archive had nothing good, and 9 proofs in Number Theory III and Combinatorics III at the level of a hard AIME. Every answer is recomputed in the chapter's verify script.
 - *Optional section A2.1.7 (Russell's paradox)* has a worked example, three rules for a barber.

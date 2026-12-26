@@ -884,6 +884,16 @@ window.MATH_SECTIONS.push({
           level: ["Olympiad"]
         },
         {
+          id: "landaus-theorem",
+          name: "Landau's Theorem",
+          latex: String.raw`s_1 \le \cdots \le s_n \text{ are the wins in a round robin} \iff s_1 + \cdots + s_k \ge \binom k2 \ (1 \le k \le n), \text{ with equality at } k = n`,
+          description: String.raw`Landau's Theorem says exactly which lists of wins can come out of a round robin, in which every two of the $n$ players meet once and no game is tied. Use it to decide whether a list of results is possible, or how many players can tie for a place, without building the tournament. Here $s_1, \ldots, s_n$ are the numbers of games won, whole numbers written from lowest to highest. The $\binom k2$ games among any $k$ players are all won by one of them, so the $k$ lowest totals can never add up to less. The theorem says that nothing else can go wrong. For totals, ties, and points in a [[round-robin-tournaments|round robin]] in general, start from that pattern.`,
+          keywords: ["landaus theorem", "score sequence", "score list", "tournament scores", "possible win totals", "which records are possible", "round robin wins list", "tied for first in a round robin"],
+          importance: "lower",
+          tier: "Olympiad",
+          level: ["Olympiad"]
+        },
+        {
           id: "konigs-theorem",
           name: "Kőnig's Theorem",
           latex: String.raw`G \text{ bipartite} \implies \nu(G) = \tau(G) \qquad \nu = \text{largest matching},\ \tau = \text{smallest vertex cover}`,

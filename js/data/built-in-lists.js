@@ -398,11 +398,11 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["beatty-theorem"] }
     ] },
   { id: "route-olympiad-counting", name: "Olympiad Counting & Probability", kind: "route", tier: "Olympiad", subject: "Counting & Probability",
-    blurb: "Builds on the AIME counting and probability route: only the cards that are new at this level, so each list stays short. 26 cards across 7 sections, with a few older cards repeated because this level uses them in a broader way.",
+    blurb: "Builds on the AIME counting and probability route: only the cards that are new at this level, so each list stays short. 27 cards across 7 sections, with a few older cards repeated because this level uses them in a broader way.",
     sections: [
       { title: "Graph Theory",
         note: "The olympiad graph results. Most combinatorics problems about a network are one of these.",
-        ids: ["halls-marriage", "konigs-theorem", "turans-theorem", "matrix-tree-theorem", "lgv-lemma"] },
+        ids: ["halls-marriage", "konigs-theorem", "turans-theorem", "matrix-tree-theorem", "lgv-lemma", "landaus-theorem"] },
       { title: "Symmetry & Burnside",
         note: "Counting arrangements up to a symmetry group, which is where naive counting overcounts.",
         ids: ["burnsides-lemma", "polya-enumeration"] },
