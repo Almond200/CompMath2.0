@@ -317,9 +317,9 @@
     return s + ")".repeat(depth);
   }
 
-  // Whole-number answers require equality. Noninteger results retain the relative tolerance.
   // Compare lists as sets, so "9, 4" matches "4, 9" and "6/8" matches "3/4".
-  function values(src) { return parse(src).map(node => value(node)).sort((x, y) => x - y); }
+  const readValues = (src, groupThousands) => parse(src, groupThousands).map(node => value(node));
+  function values(src) { return readValues(src).sort((x, y) => x - y); }
   // The entries of a point or ordered tuple such as (2, 3sqrt(5)); null for anything else.
   function entries(src) {
     const s = String(src).trim();
@@ -332,21 +332,31 @@
     }
     return depth === 0 && out.length > 1 ? out : null;
   }
-  function same(a, b) {
-    if (sameValues(a, b)) return true;
+  // `b` is the key. A list whose places have names ("Enter r and s") is `ordered`: 5, 4 is not 4, 5.
+  function same(a, b, ordered = false) {
+    if (sameValues(a, b, ordered)) return true;
     const p = entries(a), q = entries(b);
     return !!p && !!q && p.length === q.length && p.every((v, i) => sameValues(v, q[i]));
   }
-  function sameValues(a, b) {
+  // Whole-number answers require equality, except for the rounding of arithmetic: sqrt(2)^2 - 1 comes
+  // out as 1.0000000000000004. A bare decimal such as 1.0001 gets no slack. Other results have a relative tolerance.
+  const worked = /[^\s\d.,−-]/;
+  function sameValues(a, b, ordered) {
     // Compare decimal integer literals before Number rounds adjacent large counts together.
     const integer = /^[+-]?(?:\d+|\d{1,3}(?:,\d{3})+)$/;
     const left = String(a).trim(), right = String(b).trim();
     if (integer.test(left) && integer.test(right)) return BigInt(left.replace(/,/g, "")) === BigInt(right.replace(/,/g, ""));
     let x, y;
-    try { x = values(a); y = values(b); } catch (e) { return false; }
+    try {
+      y = readValues(b); x = readValues(a);
+      // "161,529" may be one number or two. The key says which: a list is written with spaces ("161, 529").
+      if (y.length > 1 && x.length !== y.length) x = readValues(a, false);
+    } catch (e) { return false; }
     if (x.length !== y.length) return false;
+    if (!ordered) [x, y].forEach(list => list.sort((p, q) => p - q));
+    const slack = worked.test(left) ? 1e-12 : 0;
     return x.every((v, i) => isFinite(v) && isFinite(y[i]) &&
-      (Number.isInteger(y[i]) ? v === y[i] : Math.abs(v - y[i]) <= 1e-9 * Math.max(1, Math.abs(v), Math.abs(y[i]))));
+      Math.abs(v - y[i]) <= (Number.isInteger(y[i]) ? slack : 1e-9) * Math.max(1, Math.abs(v), Math.abs(y[i])));
   }
 
   // Two expressions in one variable agree when they agree at several sample points (used by the new

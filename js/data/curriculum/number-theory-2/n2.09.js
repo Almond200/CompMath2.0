@@ -370,7 +370,7 @@ A decimal search, trying the best numerator for each $q$ from $8$ to $99$, also 
     "c-cf": {
       kind: "checkpoint",
       q: String.raw`$\frac{43}{30}=[1;a_1,a_2,a_3]$ with $a_3\ge2$. Find $a_1+a_2+a_3$.`,
-      answer: "9", prompt: "Enter the number.",
+      answer: "9",
       solution: String.raw`Euclidean algorithm: $43=1\cdot30+13$, $30=2\cdot13+4$, $13=3\cdot4+1$, $4=4\cdot1$. So $\frac{43}{30}=[1;2,3,4]$ ({{ref:thm-finite}}) and $2+3+4=9$.`
     },
     "ex-col18": {
@@ -474,7 +474,7 @@ Decimals would also settle it, but only with enough digits of $\sqrt3$ to be sur
     "c-pell12": {
       kind: "checkpoint",
       q: String.raw`$\sqrt{12}=\left[3;\overline{2,6}\right]$. What is the smallest positive $x$ for which $x^2-12y^2=1$ has a solution in positive integers $y$?`,
-      answer: "7", prompt: "Enter the number.",
+      answer: "7",
       solution: String.raw`The period is $r=2$, so by {{ref:thm-pellcf}} the fundamental solution is $\left(p_1,q_1\right)$. The convergents are $\frac31$ and $\frac{2\cdot3+1}2=\frac72$, and $7^2-12\cdot2^2=1$. A direct check agrees: $y=1$ gives $13$, not a square. So $x=7$.`
     },
     "ex-pell7": {
@@ -561,7 +561,7 @@ Expanding $\left(\sqrt3+\sqrt2\right)^6$ by the binomial theorem gives $485+198\
     },
     "p-lehigh07": {
       kind: "practice", slug: "2007-lehigh-math-contest-38",
-      answer: "49,288", prompt: "Enter all values, separated by commas.",
+      answer: "49, 288", prompt: "Enter all values, separated by commas.",
       solution: String.raw`$1+\cdots+n=\frac{n(n+1)}2=m^2$ means $(2n+1)^2-2(2m)^2=1$ (N2.9.5). The solutions $(3,2)$, $(17,12)$, $(99,70)$, $(577,408)$ give $n=1,8,49,288$, and since every solution is in this list (N2.8.3), there are no others in between. The next two are $49$ and $288$.`
     },
     "p-near": {

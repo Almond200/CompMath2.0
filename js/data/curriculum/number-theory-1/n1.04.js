@@ -1246,7 +1246,7 @@ The probability is $\frac{36}{792}=\frac1{22}$. The sum is $23$, choice (E).`
     "c-couple": {
       kind: "checkpoint",
       q: String.raw`The divisors of $2^3\cdot3^2\cdot5$ are $2^a3^b5^c$. For how many of them is $a\ge b$?`,
-      answer: "18", prompt: "Enter a number.",
+      answer: "18",
       solution: String.raw`The condition connects $a$ and $b$. For $b=0$ there are $4$ values of $a$, for $b=1$ there are $3$, and for $b=2$ there are $2$. These are $9$ pairs. The exponent $c$ is free, so there are $18$. The answer $12$ would come from one fixed choice for $b$, and $24$ is the number of all divisors.`
     },
     "h-620": {

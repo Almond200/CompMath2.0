@@ -4,7 +4,7 @@
 //
 // The links come from curriculum/data/section-links.json, which is edited by hand: every section has
 // an entry; "cards" are the cards it teaches (each card in the list that closes its chapter has a
-// section there), "topics" are nodes of TOPIC-TREE.md, most relevant first, "needs" are the sections
+// section there), "related" are cards it touches on without teaching them, "topics" are nodes of TOPIC-TREE.md, most relevant first, "needs" are the sections
 // that lead into it and "needCards" the cards to understand before it. A mixed section that belongs
 // to no topic has an empty list. The rest is read from the chapters.
 //
@@ -82,7 +82,8 @@ for (const book of shelf.books) {
         assert(cardIds.has(id), `${section.id} needs the unknown card ${id}`);
         assert(!link.cards.includes(id), `${section.id} both needs and teaches the card ${id}`);
       }
-      const body = data.sections[section.id].body, mentioned = new Set();
+      const body = data.sections[section.id].body, mentioned = new Set(link.related || []);
+      for (const id of link.related || []) assert(cardIds.has(id) && !link.cards.includes(id), `${section.id}: ${id} is not a card, or the section teaches it`);
       for (const match of body.matchAll(/\[\[([\w-]+)\]\]/g)) if (!link.cards.includes(match[1])) mentioned.add(match[1]);
       const lead = leadOf(body);
       if (!lead) missingLead.push(section.id);

@@ -90,7 +90,7 @@ __The largest.__ A six-digit candidate above $987546$ must begin $987$, and then
     },
     "rv-smt14": {
       kind: "review", slug: "2014-smt-advanced-8", uses: ["N3.3", "N3.9"],
-      answer: "1007, 671", prompt: "Write $a_{2014}=2^x3^y$. Enter $x$ and $y$, separated by a comma.",
+      answer: "1007, 671", ordered: true, prompt: "Write $a_{2014}=2^x3^y$. Enter $x$ and $y$ in that order, separated by a comma.",
       solution: String.raw`The smallest number divisible by each of several numbers is their lcm, and an lcm is computed one prime at a time: its exponent is a maximum of exponents ({{go:N3.3.1|valuation algebra}}). Each exponent sequence then solves a small optimization over splittings of $n$ ({{go:N3.9.3|discrete optimization}}).
 
 __The recursion.__ For $n\ge4$, $a_n=\operatorname{lcm}_{1\le i\le n-1}\left(a_ia_{n-i}\right)$, the term $i=0$ being automatic. So for each prime $p$, $e_n=v_p(a_n)$ satisfies

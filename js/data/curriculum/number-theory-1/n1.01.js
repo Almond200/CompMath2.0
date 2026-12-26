@@ -1074,7 +1074,7 @@ Now $9\mid12+3B$ gives $3\mid4+B$, so $B$ is $2$, $5$ or $8$. The numbers $26$, 
       solution: String.raw`The number is $\overline{ab23}$. The digit sum $a+b+5$ must be a multiple of $3$, so the two-digit number $\overline{ab}$ leaves the remainder $1$ on division by $3$. These are $10,13,\dots,97$, and there are $\frac{97-10}3+1=30$, choice (B).`
     },
     "d-05l": {
-      kind: "practice", slug: "2005-lehigh-math-contest-36", answer: "285,600,915", prompt: "Enter all numbers, separated by commas.",
+      kind: "practice", slug: "2005-lehigh-math-contest-36", answer: "285, 600, 915", prompt: "Enter all numbers, separated by commas.",
       solution: String.raw`Since $5$ and $9$ divide the number, $45$ does. And $45$ and $7$ give $315$, because $13\cdot7-2\cdot45=1$ (see {{ref:thm-both}}).
 
 Divide: $579000=1838\cdot315+30$. So the first multiple after $579000$ is $579000+285$. The next ones are $315$ greater each time. This gives $285$, $600$ and $915$.`
@@ -1121,7 +1121,7 @@ This is $7+M-T$. So $M-T$ is $4$ or $-7$. The sum and the difference of $T$ and 
     "c-count": {
       kind: "checkpoint",
       q: String.raw`How many multiples of $6$ are there from $24$ to $60$, both included?`,
-      answer: "7", prompt: "Enter a number.",
+      answer: "7",
       solution: String.raw`$\lfloor\frac{60}6\rfloor-\lfloor\frac{23}6\rfloor=10-3=7$. The numbers are $24,30,36,42,48,54,60$. With $\lfloor\frac{24}6\rfloor=4$ one would lose the number $24$. Without counting the ends, $\frac{60-24}6=6$ is the number of steps and not of terms.`
     },
     "ex-91": {

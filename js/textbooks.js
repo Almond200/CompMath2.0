@@ -371,7 +371,7 @@
           return `<button type="button" class="cp-choice${picked ? (saved.ok ? " is-right" : " is-wrong") : ""}" data-cp-pick="${id}" data-choice="${L}" aria-pressed="${picked}"><span class="cp-choice-l">${L}</span><span class="cp-choice-t">${inline(c)}</span></button>`;
         }).join("")}</div><div class="cp-work cp-work-choice">${show}</div>`
       : `<div class="cp-work">
-          <input class="cp-input" type="text" inputmode="text" autocomplete="off" spellcheck="false" data-cp-input="${id}" aria-label="Your answer to ${esc(labels[id] || "this problem")}" value="${esc(saved.a || "")}" placeholder="Your answer">
+          <input class="cp-input" type="text" inputmode="text" autocomplete="off" spellcheck="false" data-cp-input="${id}"${it.prompt ? ` aria-describedby="prompt-${id}"` : ""} aria-label="Your answer to ${esc(labels[id] || "this problem")}" value="${esc(saved.a || "")}" placeholder="Your answer">
           <span class="cp-btns"><button type="button" class="hp-btn cp-go" data-cp-check="${id}">Check</button>${show}</span>
         </div>`;
     return `${work}
@@ -472,13 +472,21 @@
   const starsOf = id => { const m = (chapter && chapter.marks) || {}; return (m.veryHard || []).includes(id) ? "veryHard" : (m.hard || []).includes(id) ? "hard" : ""; };
   const marksHtml = id => [essential.has(id) ? "essential" : "", starsOf(id)].filter(Boolean).map(markHtml).join("");
   // A practice set with essential problems says so at its top; the stars have no such line (owner, 2026-12-24).
-  const essentialNote = () => essential.size ? `<p class="learn-note cp-marks-note">This is a long set. Do the problems marked ${markSign("essential")} on your first pass, and come back later for the rest.</p>` : "";
+  const essentialNote = () => essential.size ? `<p class="learn-note cp-marks-note">This is a long set. Do the problems marked ${markSign("essential")} on your first pass, and come back later for the rest. <span class="cp-pass" role="status">${passHtml()}</span></p>` : "";
+  // How far the first pass has come, with the next essential problem not tried yet.
+  function passHtml() {
+    const ids = [...essential], left = ids.filter(id => { const c = progress().checks[answerKey(id)] || {}; return !c.a && !c.open; });
+    return left.length === ids.length ? `Start with ${passLink(left[0])}.`
+      : `You have tried ${ids.length - left.length} of ${ids.length}. ${left.length ? `Next: ${passLink(left[0])}.` : ""}`;
+  }
+  const passLink = id => `<a class="cp-ref" href="${hashFor(book, chap, curPage)}" data-cp-anchor="cp-${id}">${esc(labels[id])}</a>`;
   function itemHtml(id) {
     const it = chapter.items[id];
     if (!it) return `<p class="prob-note">[Missing item: ${esc(id)}]</p>`;
     const label = esc(labels[id] || KIND[it.kind] || "Problem");
+    const prompt = it.prompt && !it.choices ? `<p class="cp-prompt" id="prompt-${id}">${inline(it.prompt)}</p>` : "";
     if (it.kind === "checkpoint") {
-      return `<div class="cp-try" id="cp-${id}"><p class="cp-try-h"><strong class="cp-k">${label}</strong></p>${text(it.q)}${answerBlock(id, it)}</div>`;
+      return `<div class="cp-try" id="cp-${id}"><p class="cp-try-h"><strong class="cp-k">${label}</strong></p>${text(it.q)}${prompt}${answerBlock(id, it)}</div>`;
     }
     if (it.kind === "example") {
       return `<div class="cp-ex" id="cp-${id}"><h5 class="try-sub body-sub cp-ex-h"><span class="cp-k">${label}</span>${it.title ? ` <span class="cp-ex-t">${inline(it.title)}</span>` : ""}</h5>
@@ -487,7 +495,6 @@
         <p class="lp-sol-title">Solution:</p>${text(it.solution)}${noteHtml(id)}</div>`;
     }
     const head = `<div class="lp-prob-head cp-prob-head"><span class="lp-prob-n">${label}</span>${marksHtml(id)}${sourceHtml(it)}</div>`;
-    const prompt = it.prompt ? `<p class="cp-prompt">${inline(it.prompt)}</p>` : "";
     return `<div class="lp-prob cp-prob" id="cp-${id}">${head}${givenHtml(it)}${hintHtml(id, it)}${prompt}${answerBlock(id, it)}</div>`;
   }
 
@@ -636,12 +643,12 @@
     };
     const unit = c => {
       if (c.matter) return `<li class="bk-toc-ch cp-toc-matter"><a class="bk-toc-chh" href="${hashFor(b, c, "")}"><span class="lb-code">${esc(c.tab)}</span><span class="bk-toc-t">${esc(c.title)}</span></a>
-          <ol class="lb-lessons">${c.pages.map(p => `<li class="lb-lesson"><a href="${hashFor(b, c, p.slug)}"><span class="lb-title">${esc(p.title)}</span>${read[b.id + "/" + c.id + "/" + p.slug] ? '<span class="lb-n cp-read">Read</span>' : ""}</a></li>`).join("")}</ol></li>`;
+          <ol class="lb-lessons">${c.pages.map(p => `<li class="lb-lesson"><a href="${hashFor(b, c, p.slug)}"><span class="lb-title">${esc(p.title)}</span>${read[b.id + "/" + c.id + "/" + p.slug] ? '<span class="lb-n cp-read">Visited</span>' : ""}</a></li>`).join("")}</ol></li>`;
       const L = labelsOf(b, c);
       return `<li class="bk-toc-ch"><a class="bk-toc-chh" href="${hashFor(b, c, "")}"><span class="lb-code">${esc(c.id)}</span><span class="bk-toc-t">${esc(c.title)}</span><span class="bk-toc-meta"><span class="lb-n">${pageCount(b, c)} sections</span></span></a>
           <ol class="lb-lessons">${pagesOf(c).map(pg => {
             const x = pageInfo(null, c, pg);
-            return `<li class="lb-lesson cp-toc-s"><a href="${hashFor(b, c, pg)}"><span class="lb-code">${esc(x.code)}</span><span class="lb-title">${esc(x.title)}</span>${read[b.id + "/" + c.id + "/" + (pg || "intro")] ? '<span class="lb-n cp-read">Read</span>' : ""}</a>${isSection(pg) ? sectionDetail(c, L, +pg - 1) : ""}</li>`;
+            return `<li class="lb-lesson cp-toc-s"><a href="${hashFor(b, c, pg)}"><span class="lb-code">${esc(x.code)}</span><span class="lb-title">${esc(x.title)}</span>${read[b.id + "/" + c.id + "/" + (pg || "intro")] ? '<span class="lb-n cp-read">Visited</span>' : ""}</a>${isSection(pg) ? sectionDetail(c, L, +pg - 1) : ""}</li>`;
           }).join("")}</ol></li>`;
     };
     const nSec = b.chapters.reduce((a, c) => a + pageCount(b, c), 0);
@@ -861,7 +868,7 @@
       const read = progress().read;
       const rows = pagesOf(ch).slice(1).map(pg => {
         const x = pageInfo(chapter, ch, pg); if (!x) return "";
-        return `<li class="lb-lesson"><a href="${hashFor(b, ch, pg)}"><span class="lb-code">${esc(x.code || "")}</span><span class="lb-title">${esc(x.title)}</span>${read[chapterKey + "/" + pg] ? '<span class="lb-n cp-read">Read</span>' : ""}</a></li>`;
+        return `<li class="lb-lesson"><a href="${hashFor(b, ch, pg)}"><span class="lb-code">${esc(x.code || "")}</span><span class="lb-title">${esc(x.title)}</span>${read[chapterKey + "/" + pg] ? '<span class="lb-n cp-read">Visited</span>' : ""}</a></li>`;
       }).join("");
       return `${note}<header class="ch-open"><span class="ch-open-n">${esc(num)}</span><span class="ch-open-txt"><span class="ch-open-k">Chapter ${esc(num)}</span><span class="ch-open-t">${esc(ch.title)}</span></span></header>
         <div class="detail-body lp-body">${text(info.body)}</div>
@@ -945,6 +952,16 @@
 
   let pendingAnchor = null, pendingFlash = false;
   let reviewTrip = null;
+  // A page counts as visited, and Continue leads back to it, once it has been open for this long or one of
+  // its problems is answered. A quick look at another section leaves Continue where the work was.
+  const VISIT = 20000;
+  let visitTimer, exampleWatch = null;
+  function noteVisit() {
+    clearTimeout(visitTimer);
+    if (!chap) return;
+    progress().read[chapterKey + "/" + (curPage || "intro")] = Date.now();
+    save();
+  }
   let shown = null;   // the last render's place and hash, so a reset can draw the page again
   const use = appKit => { kit = Object.freeze(appKit); };
   function render($content, at) {
@@ -986,9 +1003,11 @@
       typeset(art);
       const key = chapterKey + "/" + (page || "intro"), last = continueIn();
       const again = progress().read[key] && last && last.ch === chap && last.page === page;
-      progress().read[key] = Date.now();
-      noteSeen(info);
+      noteSeen();
+      watchExamples(art);
       save();
+      clearTimeout(visitTimer);
+      visitTimer = setTimeout(() => { if (art.isConnected) noteVisit(); }, VISIT);
       if (info.code && !info.items) kit.opened(info.code, !again);
     }
     const target = pendingAnchor && document.getElementById(pendingAnchor);
@@ -997,15 +1016,27 @@
     pendingFlash = false;
   }
   // The contest problems the learner has met here, so Arena and Practice do not offer them as new: one
-  // whose answer was checked or whose solution was opened, and one worked as an Example on an opened page.
-  function noteSeen(info) {
-    const p = progress(), seen = p.problems, checks = p.checks;
-    const note = (it, t) => { if (it && it.slug && !seen[it.slug]) seen[it.slug] = t; };
+  // whose answer was checked or whose solution was opened, and one worked as an Example that has been on the screen (watchExamples).
+  const meet = it => { if (it && it.slug) progress().problems[it.slug] ||= Date.now(); };
+  function noteSeen() {
+    const checks = progress().checks;
     for (const [id, it] of Object.entries(chapter.items)) {
       const c = it.slug && checks[answerKey(id)];
-      if (c && (c.a || c.open)) note(it, Date.now());
+      if (c && (c.a || c.open)) meet(it);
     }
-    if (info.body) info.body.replace(/\{\{item:([\w-]+)\}\}/g, (m, id) => { if ((chapter.items[id] || {}).kind === "example") note(chapter.items[id], Date.now()); });
+  }
+  function watchExamples(art) {
+    if (exampleWatch) exampleWatch.disconnect();
+    // On the screen for a second: an Example that only passes by while the page loads or jumps is not met.
+    const here = chapter.items, waits = new Map();
+    exampleWatch = new IntersectionObserver(entries => entries.forEach(({ target, isIntersecting }) => {
+      clearTimeout(waits.get(target));
+      if (isIntersecting) waits.set(target, setTimeout(() => {
+        if (!target.isConnected) return;
+        exampleWatch.unobserve(target); meet(here[target.id.slice(3)]); save();
+      }, 1000));
+    }));
+    art.querySelectorAll(".cp-ex[id]").forEach(el => { if ((here[el.id.slice(3)] || {}).slug) exampleWatch.observe(el); });
   }
   // "Show sections and examples" reads every chapter's file.
   function fillDetail() {
@@ -1061,12 +1092,22 @@
   // ("OP=" / "10") is hard to read, so one no wider than a short phrase stays on one line; longer
   // ones keep their break points, so nothing overflows a phone's column. Hidden math (a closed
   // solution or hint) has no width yet and is measured when it opens.
+  const lineOf = el => el.parentElement.closest("p, li, td, th, dd, figcaption, h2, h3, h4, h5, div");
   function keepShortMath(el) {
     el.querySelectorAll(".katex:not(.cp-nobr)").forEach(k => {
       if (k.closest(".katex-display")) return;
       const col = (k.closest(".lp-body") || el).clientWidth || 0;
       let w = 0; for (const b of k.querySelectorAll(".katex-html > .base")) w += b.getBoundingClientRect().width;
       if (w && w <= Math.min(Math.max(160, 0.25 * col), 0.45 * col)) k.classList.add("cp-nobr");
+      // Where one unbroken piece, such as a long list of numbers, is wider than its line, the formula scrolls.
+      const line = lineOf(k), widest = line ? Math.max(...[...k.querySelectorAll(".katex-html > .base")].map(b => b.getBoundingClientRect().width)) : 0;
+      if (line && line.clientWidth && widest > line.clientWidth) k.classList.add("cp-wide");
+    });
+    // A formula is tied to the mark after it (.cp-nw). Where the two are wider than their line, they may break,
+    // since a phone would cut off the end.
+    el.querySelectorAll(".cp-nw").forEach(tie => {
+      const line = lineOf(tie);
+      if (line && line.clientWidth && tie.getBoundingClientRect().width > line.clientWidth) tie.classList.remove("cp-nw");
     });
   }
   // Archive statements arrive after the page renders (the app's own loader): treat their math the same way.
@@ -1101,11 +1142,13 @@
     const ok = it.choices ? a === it.answer
       : /^[A-E]$/.test(it.answer) ? a.trim().replace(/^\(|\)$/g, "").toUpperCase() === it.answer
       : it.variable ? !!(root.LearnAnswer && root.LearnAnswer.sameExpression(a, it.answer, it.variable))
-      : !!(root.LearnAnswer && root.LearnAnswer.same(a, it.answer));
+      : !!(root.LearnAnswer && root.LearnAnswer.same(a, it.answer, it.ordered));
     const key = answerKey(id);
     progress().checks[key] = Object.assign({}, progress().checks[key], { a, ok });
     if (it.slug) progress().problems[it.slug] ||= Date.now();
     kit.answered(key, ok);
+    noteVisit();
+    const pass = art.querySelector(".cp-pass"); if (pass) pass.innerHTML = passHtml();
     const res = art.querySelector(`[data-cp-result="${id}"]`);
     res.hidden = false;
     res.className = "lc-result lc-" + (ok ? "right" : "wrong");
@@ -1632,6 +1675,16 @@
       setNote(box.dataset.cpNoteBox, box.value);
       clearTimeout(proofTimer);
       proofTimer = setTimeout(flushProofs, 300);
+    });
+    // A verdict belongs to the answer that was checked: editing the box puts it away, and typing the
+    // checked answer again brings it back.
+    document.addEventListener("input", e => {
+      const box = e.target.closest && e.target.closest(".cp-root [data-cp-input]"); if (!box) return;
+      const id = box.dataset.cpInput, saved = progress().checks[answerKey(id)] || {}, a = box.value.trim();
+      const res = box.closest(".cp-root").querySelector(`[data-cp-result="${id}"]`); if (!res) return;
+      const back = !!a && a === saved.a && saved.ok !== undefined;
+      res.hidden = !back;
+      if (back) { res.className = "lc-result lc-" + (saved.ok ? "right" : "wrong"); res.innerHTML = resultHtml(saved.ok ? "right" : "wrong"); }
     });
     // A proof's text is kept as it is typed; Show Solution is available once it is not empty.
     root.addEventListener("pagehide", flushProofs);

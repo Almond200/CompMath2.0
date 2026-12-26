@@ -388,7 +388,7 @@ __The intersection.__ On $(-\infty,-3)$ all three hold; $x=-3$ is not in $C$; $0
       solution: String.raw`__Listing the set by its structure.__ A digit sum of $2$ means either one digit $2$ and the rest $0$, or two digits $1$ and the rest $0$. In set-builder form, $A=\{10^i+10^j: 0\le i\le j\}$ with the bound $n\le10000$; the case $i=j$ gives $2\cdot10^i$. Since $10000$ itself has digit sum $1$, the positions are $0$ to $3$, and $A$ has $4+\binom42=10$ elements:
 $$\begin{aligned}A=\{&2,11,20,101,110,\\&200,1001,1010,1100,2000\}.\end{aligned}$$
 
-Their squares are $4,121,400,10201,12100,40000,1002001,1020100,1210000,4000000$, whose sum is $7294927$.`
+Their squares are $4$, $121$, $400$, $10201$, $12100$, $40000$, $1002001$, $1020100$, $1210000$, $4000000$, whose sum is $7294927$.`
     },
     "c-subsets3": {
       kind: "checkpoint",

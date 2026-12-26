@@ -982,7 +982,9 @@ window.AppContestPages = function (app) {
   }
   function cardPracticeResource(id) {
     const link = cardPracticeLink(id, "Build a practice set for this card");
-    return link ? resourceList([link]) : '<p class="sec-note">No linked contest problems yet.</p>';
+    const broader = link.includes("data-topic-preview");
+    return link ? (broader ? '<p class="sec-note">No contest problems are linked to this card. For broader practice, use its topic:</p>' : "") + resourceList([link])
+      : '<p class="sec-note">No linked contest problems yet.</p>';
   }
   function cardLessonsHtml(fid) {
     const lessons = lessonsForCard(fid);
@@ -991,7 +993,7 @@ window.AppContestPages = function (app) {
     const resources = (BY_ID[fid].formula.resources || []).filter(r => /^https?:\/\//i.test(r.url));
     const external = resources.map(r => `<a href="${escapeAttr(r.url)}">${escapeAttr(r.title)}</a>`);
     return `<section class="related try-block card-resources"><h4>Additional resources</h4>
-      <h5 class="try-sub">Learn more</h5>${items.length ? resourceList(items) : '<p class="sec-note">No textbook section teaches this card yet.</p>'}
+      <h5 class="try-sub">Learn more</h5>${items.length ? (taught.length ? "" : '<p class="sec-note">Related sections, which touch on this card:</p>') + resourceList(items) : '<p class="sec-note">No textbook section teaches this card yet.</p>'}
       <h5 class="try-sub">Practice more</h5><div data-resource-practice>${cardPracticeResource(fid)}</div>
       ${external.length ? `<h5 class="try-sub">Also check out</h5>${inlineStudyLinks(external)}` : ""}</section>`;
   }
@@ -999,9 +1001,11 @@ window.AppContestPages = function (app) {
   function sectionPracticeHtml(code) {
     const { cards, mentioned, topics } = sectionSummary(code);
     const links = [...cards, ...mentioned].filter(id => BY_ID[id]).map(id => cardPracticeLink(id, BY_ID[id].formula.name));
-    const options = [...new Set([...topics.map(topicPracticeLink), ...links].filter(Boolean))].slice(0, 4);
+    // Four at first, two of them cards where the section has some; the rest open under them.
+    const byTopic = [...new Set(topics.map(topicPracticeLink).filter(Boolean))], byCard = [...new Set(links.filter(Boolean))].filter(x => !byTopic.includes(x));
+    const few = byTopic.slice(0, Math.max(2, 4 - byCard.length)), options = [...few, ...byCard, ...byTopic.slice(few.length)], more = options.slice(4);
     return `<section class="lesson-practice"><h3 class="lp-h3">Practice this more</h3>${options.length
-      ? `<p class="learn-note">Choose a focus for a contest problem set.</p>${resourceList(options)}`
+      ? `<p class="learn-note">Choose a focus for a contest problem set.</p>${resourceList(options.slice(0, 4))}${more.length ? `<details class="practice-more"><summary>${more.length} more</summary>${resourceList(more)}</details>` : ""}`
       : resourceList(['<a href="#/practice">Choose a topic in Practice</a>'])}</section>`;
   }
   function studyMoreHtml(p) {

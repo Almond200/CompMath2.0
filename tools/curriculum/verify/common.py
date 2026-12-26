@@ -66,14 +66,15 @@ def finish(chapter_key, V, LETTER=None, KNOWN_KEY_ISSUES=None, KEY_FORMS=None):
     LETTER = LETTER or {}; KNOWN_KEY_ISSUES = KNOWN_KEY_ISSUES or {}; KEY_FORMS = KEY_FORMS or {}
     items, keys, errors = _items(chapter_key), live_keys(), []
     checks = []   # (kind, item id, a, b, variable)
-    vstr = lambda iid, it: str(V[iid]).replace("**", "^") if it.get("variable") else num(V[iid])
+    spaced = lambda x: re.sub(r",\s*", ", ", x) if isinstance(x, str) else x   # a list has spaces: "161,529" is one number
+    vstr = lambda iid, it: str(V[iid]).replace("**", "^") if it.get("variable") else spaced(num(V[iid]))
     for iid, it in items.items():
         if it["kind"] == "example" or it["proof"]: continue
         if not it["answer"]: errors.append(f"{iid}: no answer"); continue
         if iid not in V: errors.append(f"{iid}: no independent verification"); continue
         if it["choices"] or isinstance(V[iid], str) or re.fullmatch(r"[A-E]", it["answer"]):
             want = V[iid] if isinstance(V[iid], str) else LETTER.get(it["slug"], (None,))[0]
-            if it["answer"] != want: errors.append(f"{iid}: chapter letter {it['answer']} != verified {want}")
+            if spaced(it["answer"]) != spaced(want): errors.append(f"{iid}: chapter letter {it['answer']} != verified {want}")
         else:
             checks.append(("chapter", iid, it["answer"], vstr(iid, it), it.get("variable")))
         slug = it["slug"]

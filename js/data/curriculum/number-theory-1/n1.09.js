@@ -393,7 +393,7 @@ So one factor $7$ disappears in four steps. For four of them we need $16$ steps,
       solution: String.raw`Taking $\frac12$ removes a factor $2$. Taking $\frac13$ replaces a factor $3$ by a factor $2$. So from $2^a3^b$ (times other factors that do not help) at most $a+2b$ people can take candy: each $3$ is used twice. We want $a+2b$ large with $2^a3^b<1000$. A $3$ counts for two and is smaller than $2^2$. $3^6=729$ gives $12$. For $13$ we would need for example $2\cdot3^6=1458$, and every other choice is larger. So the answer is $12$.`
     },
     "a-17l": {
-      kind: "practice", slug: "2017-lehigh-math-contest-20", answer: "77,78,79", prompt: "Enter an exact value.",
+      kind: "practice", slug: "2017-lehigh-math-contest-20", answer: "77, 78, 79", prompt: "Enter the numbers, separated by commas.",
       hints: [String.raw`How many factors can there be if the last digit is $4$?`],
       solution: String.raw`A product of five or more consecutive integers is a multiple of $10$. A product of two neighbors ends in $0$, $2$ or $6$. So there are three or four factors. Four: $24\cdot25\cdot26\cdot27$ ends in $0$, and so does $25\cdot26\cdot27\cdot28$. The first is $421200$ and the second is $491400$, so nothing lies between. Three: the middle one is near the cube root of $474000$, which is about $78$. $77\cdot78\cdot79=474474$ fits, and the neighbors $76\cdot77\cdot78=456456$ and $78\cdot79\cdot80=492960$ do not. So the integers are $77,78,79$.`
     },

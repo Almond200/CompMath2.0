@@ -710,6 +710,12 @@
         input?.focus();
         return;
       }
+      // Pressing Submit again on the first answer would only throw the second try away.
+      if (retry && result.answer.replace(/\s/g,'') === slot.firstMiss.replace(/\s/g,'')) {
+        status.textContent = 'That was your first try. Change your answer before you submit again.';
+        input?.focus();
+        return;
+      }
       finish(result);
     };
     if (isPlacement) form.querySelector('[data-giveup]').onclick = async () => {

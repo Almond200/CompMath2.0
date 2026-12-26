@@ -291,13 +291,13 @@ Chapter N2.9 finds the fundamental solution of Pell's equation with continued fr
     "open-xy": {
       kind: "checkpoint",
       q: String.raw`How many ordered pairs of positive integers $(x,y)$ satisfy $xy=2x+3y$?`,
-      answer: "4", prompt: "Enter the number.",
+      answer: "4",
       solution: String.raw`$xy-2x-3y=0$ becomes $(x-3)(y-2)=6$ ({{ref:thm-sfft}}). With $x,y$ positive, $x-3\ge-2$ and $y-2\ge-1$, so a negative factor pair would need $(x-3)(y-2)\le2$; it cannot reach $6$. The positive pairs $1\cdot6$, $2\cdot3$, $3\cdot2$, $6\cdot1$ give $(4,8)$, $(5,5)$, $(6,4)$, $(9,3)$: $4$ solutions.`
     },
     "c-recip12": {
       kind: "checkpoint",
       q: String.raw`How many ordered pairs of positive integers $(x,y)$ satisfy $\frac1x+\frac1y=\frac1{12}$?`,
-      answer: "15", prompt: "Enter the number.",
+      answer: "15",
       solution: String.raw`By {{ref:thm-recip}}, the count is $\tau\left(144\right)=\tau\left(2^4\cdot3^2\right)=5\cdot3=15$.`
     },
     "ex-hmmt98": {
@@ -329,7 +329,7 @@ Chapter N2.9 finds the fundamental solution of Pell's equation with continued fr
     "c-frob": {
       kind: "checkpoint",
       q: String.raw`A game awards $4$ points or $7$ points per goal. What is the largest score that cannot be reached?`,
-      answer: "17", prompt: "Enter the number.",
+      answer: "17",
       solution: String.raw`$4$ and $7$ are coprime, so by {{ref:thm-frob}} the answer is $4\cdot7-4-7=17$. Indeed $18=4+7+7$, $19=4\cdot3+7$, $20=4\cdot5$ and $21=7\cdot3$, and adding $4$ reaches everything above.`
     },
     "ex-mcnugget": {
@@ -378,7 +378,7 @@ with remainders $0,4,10,8,1,7,12,5,11,3,4,9,2,7,8,0,1$. Every class except $6$ a
     "c-pell2": {
       kind: "checkpoint",
       q: String.raw`The solutions of $x^2-2y^2=1$ in positive integers begin $(3,2)$, $(17,12)$, $(99,70)$, $(577,408)$. What is $x$ in the next one?`,
-      answer: "3363", prompt: "Enter the number.",
+      answer: "3363",
       solution: String.raw`By {{ref:thm-pell}}, $x_5=3\cdot577+2\cdot2\cdot408=3{,}363$ and $y_5=2\cdot577+3\cdot408=2{,}378$. Check: $3{,}363^2-2\cdot2{,}378^2=11{,}309{,}769-11{,}309{,}768=1$.`
     },
     "ex-lehigh04": {
@@ -426,7 +426,7 @@ For $x$ alone: $x_{k+1}+y_{k+1}\sqrt3$ and $x_{k-1}+y_{k-1}\sqrt3$ are $\left(2+
     "c-egypt": {
       kind: "checkpoint",
       q: String.raw`How many ordered triples of positive integers $(a,b,c)$ satisfy $\frac1a+\frac1b+\frac1c=1$?`,
-      answer: "10", prompt: "Enter the number.",
+      answer: "10",
       solution: String.raw`The text found the sorted solutions $(3,3,3)$, $(2,4,4)$, $(2,3,6)$. They have $1$, $3$ and $6$ orderings: $10$ in all.`
     },
     "ex-pumac11": {
@@ -480,7 +480,7 @@ Since $x^2+xy+y^2\ge0$, $d^2+3xy\ge0$, so $xy\ge-\frac{d^2}3$. For $d\ge4$, $61-
     "c-11": {
       kind: "checkpoint",
       q: String.raw`How many ordered pairs of integers $(x,y)$, positive or not, satisfy $xy+x+y=11$?`,
-      answer: "12", prompt: "Enter the number.",
+      answer: "12",
       solution: String.raw`$(x+1)(y+1)=12$ ({{ref:thm-sfft}}). The number $12$ has $6$ positive divisors, so there are $6$ ordered factorizations into positive integers and $6$ into negative ones: $12$ pairs.`
     },
     "ex-duke16": {
@@ -562,7 +562,7 @@ Each satisfies both original equations: $3$ triples, choice (B).`
     "c-27": {
       kind: "checkpoint",
       q: String.raw`How many pairs of positive integers $(m,n)$ satisfy $3^m=2^n+7$?`,
-      answer: "1", prompt: "Enter the number.",
+      answer: "1",
       solution: String.raw`If $n\ge3$, then $3^m\equiv7\pmod8$, but a power of $3$ is $1$ or $3$ modulo $8$. So $n\le2$: $n=1$ gives $9=3^2$, and $n=2$ gives $11$, not a power of $3$. The only pair is $(2,1)$.`
     },
     "ex-smt18": {

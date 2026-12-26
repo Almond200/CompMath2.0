@@ -35,7 +35,7 @@ Most statements in this chapter are about every member of a set: every $x$, ever
 
 ### Hypotheses do work
 
-In a correct proof, every hypothesis is used somewhere. If a proof does not use one, either the statement is stronger than it needs to be or the proof is wrong. Conversely, a true statement usually becomes false when a hypothesis is removed, and finding the case that breaks it shows what the hypothesis was for.
+Each hypothesis of a statement should have something to do. If your proof never uses one, check the reasoning carefully. If the proof still works, you can drop that hypothesis, and the theorem covers more cases. For example, "if $n$ is positive and even, then $n^2$ is even" does not need $n$ to be positive. Often, though, a true statement becomes false when a hypothesis is removed, and finding the case that breaks it shows what the hypothesis was for.
 
 {{item:ex-oddzero}}
 
@@ -304,7 +304,7 @@ Sometimes one element makes the result independent of the other input. A long ch
   close: {
     body: String.raw`### What this chapter established
 
-An implication can be true while its converse is false, a single counterexample refutes a "for every" statement, and a proof uses every hypothesis. Induction proves a statement for every integer from a base case and a step ({{ref:thm-induction}}), and strong induction allows the step to use every earlier case ({{ref:thm-strong}}). A functional equation is solved by choosing inputs, by solving the systems that substitutions produce, and, for $f(x+y)=f(x)+f(y)$ on the rationals, by {{ref:thm-cauchy}}. Shift relations are telescoped, alternated or multiplied out. An equation in $f\circ f$ yields to {{ref:thm-ff}}, and $f$ sends fixed points to fixed points. Candidates from necessary conditions are solutions only after they are checked. A defined operation is tested property by property, and is often ordinary arithmetic in disguise.
+An implication can be true while its converse is false, a single counterexample refutes a "for every" statement, and a hypothesis that a proof never uses is a reason to check the proof. Induction proves a statement for every integer from a base case and a step ({{ref:thm-induction}}), and strong induction allows the step to use every earlier case ({{ref:thm-strong}}). A functional equation is solved by choosing inputs, by solving the systems that substitutions produce, and, for $f(x+y)=f(x)+f(y)$ on the rationals, by {{ref:thm-cauchy}}. Shift relations are telescoped, alternated or multiplied out. An equation in $f\circ f$ yields to {{ref:thm-ff}}, and $f$ sends fixed points to fixed points. Candidates from necessary conditions are solutions only after they are checked. A defined operation is tested property by property, and is often ordinary arithmetic in disguise.
 
 ### Signals to look for
 
@@ -850,7 +850,7 @@ which is the formula for $n+1$.`
 __Backward.__ A value below $1$ comes from an odd $n$, and $t_{n-1}$ is its reciprocal; a value above $1$ comes from an even $n$, and $t_{n/2}$ is $1$ less. Starting from $\frac{19}{87}$, the values run back
 $$\begin{gathered}\tfrac{19}{87},\tfrac{87}{19},\tfrac{68}{19},\tfrac{49}{19},\tfrac{30}{19},\tfrac{11}{19},\\\tfrac{19}{11},\tfrac8{11},\tfrac{11}8,\tfrac38,\tfrac83,\tfrac53,\\\tfrac23,\tfrac32,\tfrac12,2,1.\end{gathered}$$
 
-__Forward again.__ The value $1$ is $t_1$. Reading the chain from the end, each step either doubles the index or adds $1$: the indices are $1,2,3,6,7,14,28,29,58,59,118,119,238,476,952,1904,1905$. So $n=1905$, whose digit sum is $15$, choice (A).`
+__Forward again.__ The value $1$ is $t_1$. Reading the chain from the end, each step either doubles the index or adds $1$: the indices are $1$, $2$, $3$, $6$, $7$, $14$, $28$, $29$, $58$, $59$, $118$, $119$, $238$, $476$, $952$, $1904$, $1905$. So $n=1905$, whose digit sum is $15$, choice (A).`
     },
     "ch-hmmt07": {
       kind: "practice", slug: "2007-hmmt-february-algebra-8",

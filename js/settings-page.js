@@ -402,7 +402,7 @@ window.AppSettingsPage = function (app) {
     a.download = prefix + out.exported.slice(0, 10) + ".json";
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-    window.KeepProgress.exported();
+    if (complete) window.KeepProgress.exported();   // a file without Arena and study history does not put the reminder off
     return complete;
   }
   // Returns a message for the reader; throws on a file that is not a progress file, or when the

@@ -534,7 +534,7 @@ There are $4+4+1=\boxed9$ lists.`
     "p-tie": {
       kind: "practice",
       title: "Four tied leaders",
-      answer: "4,5",
+      answer: "4, 5", prompt: "Enter all values, separated by commas.",
       problem: String.raw`Eight players play a round robin. Exactly four of them tie for the highest score $x$. Find all possible values of $x$.`,
       solution: String.raw`The scores add up to $\binom82=28$, so the other four add up to $28-4x$, and each of them is at most $x-1$.
 

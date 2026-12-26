@@ -941,6 +941,7 @@ window.AppPracticePage = function (app) {
       const desc = `Problem ${num}, ${result}${set.marks[slug] ? ', marked for review' : ''}`;
       return `<a class="insight-cell insight-${styles[result]}" href="${reviewUrl(i)}" aria-label="${desc}" title="${desc}">${num}</a>`;
     }).join('');
+    const overlap = [...subjects.values()].reduce((sum, row) => sum + row.total, 0) > outcomes.filter(([, result]) => styles[result] !== 'void').length;
     const legend = Object.keys(counts).filter(k => counts[k]).map(k =>
       `<span><i class="insight-${styles[k]}"></i>${escapeAttr(k)}</span>`).join('');
     const bars = [...subjects].sort(([a], [b]) => a.order - b.order).map(([subject, row]) => {
@@ -950,7 +951,7 @@ window.AppPracticePage = function (app) {
       return `<div class="insight-bar-row"><span>${app.topicLabel(subject)}</span><span class="insight-track" role="img" aria-label="${desc}" title="${desc}">${segments}</span><strong>${row.right}/${row.total}</strong></div>`;
     }).join('');
     return `<div class="practice-insights">${accuracy}<div class="insight-charts">
-      ${bars ? `<section><h3>Correct by subject</h3>${bars}</section>` : ''}
+      ${bars ? `<section><h3>Correct by subject</h3>${bars}${overlap ? '<p class="insight-bars-note">A problem in more than one subject counts in each.</p>' : ''}</section>` : ''}
       <section><h3>Results by problem</h3><div class="insight-cells">${sequence}</div></section></div>
       <div class="insight-legend">${legend}</div><div class="insight-notes"><div data-result-study hidden>
         <p class="study-update" data-study-update role="status" hidden><em>Recommendations updated</em></p>

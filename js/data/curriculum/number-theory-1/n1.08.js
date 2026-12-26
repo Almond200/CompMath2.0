@@ -765,7 +765,7 @@ In each case the sum of the factors is a multiple of $4$, so $m$ is an integer. 
       solution: String.raw`$(a-b)(a+b)=2020=4\cdot505$. Both factors are even, so each contains the factor $2$ exactly once. So $a+b$ is never a multiple of $4$. There are $0$ pairs, choice (E).`
     },
     "b-14l": {
-      kind: "practice", slug: "2014-lehigh-math-contest-13", answer: "9,169", prompt: "Enter an exact value.",
+      kind: "practice", slug: "2014-lehigh-math-contest-13", answer: "9, 169", prompt: "Enter all values, separated by commas.",
       solution: String.raw`The last number is $27$ larger than the first. So $y^2-x^2=27$, and the factors are $1\cdot27$ or $3\cdot9$. They give $x=13$ and $x=3$. So the first number is $9$ or $169$.`
     },
     "b-13c": {
@@ -1170,7 +1170,7 @@ Now $y^2+z^2=(y+z)^2-2yz=(217-x)^2-2(4410-7x)$. This is equal to $49+x^2$. The s
       solution: String.raw`$c=a+1$, so $b^2=c^2-a^2=(c-a)(c+a)=c+a$, choice (C).`
     },
     "d-10c": {
-      kind: "practice", slug: "2010-chmmc-winter-individual-9", answer: "17, 25, 39, 113", prompt: "Enter an exact value.",
+      kind: "practice", slug: "2010-chmmc-winter-individual-9", answer: "17, 25, 39, 113", prompt: "Enter all values, separated by commas.",
       solution: String.raw`The angle at $B$ is a right angle, because $AC$ is a diameter ({{ref:fig:circle}}). With $AC=2r$ and $BC=k$ we get $4r^2-k^2=900$. So $k$ is even, $k=2s$, and $r^2-s^2=225$. The factor pairs are $1\cdot225,3\cdot75,5\cdot45,9\cdot25$. (For $15\cdot15$ the length $BC$ would be $0$.) They give $r=113,39,25,17$.
 
 {{fig:circle}}`

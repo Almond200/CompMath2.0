@@ -1,5 +1,12 @@
 # Changelog
 
+**The friend's audit, technical and learning parts (Claude, 2026-12-25; owner's request).** Each finding was checked first; nearly all were right. The table is in AUDITS.md, "Audit by the owner's friend". The main changes:
+- *Answers in the textbooks:* lists such as "161, 529" are read correctly, answers with named places must be in order, and `sqrt(2)^2-1` counts as 1. Checkpoints show their instructions. Editing a checked answer puts "Correct" away. Right is green and wrong is orange in every book.
+- *Reading:* a page says Visited after 20 seconds or an answer, and Continue no longer jumps to a page only looked at. Long practice sets say how many essential problems were tried and link to the next. Formulas too wide for a phone break or scroll.
+- *Practice and Arena:* pressing Submit twice no longer uses up the second try, results say when a problem counts in two subjects, and Practice opens even if the Mark your mistake file can't load.
+- *A2.9.1* no longer says that a correct proof uses every hypothesis.
+- *Cards:* six more cards lead to a textbook section, and a card without contest problems says that its topic is broader practice.
+
 **Duke Math Meet 2023, 2024 and 2025 (Claude, 2026-12-25; owner's request).** The three Individual rounds are in: 30 problems with their statements, topics, cards, ratings, brief solutions, follow-ups and links to the official solutions, so the meet now runs from 2007 to 2026 without a gap. Every answer was worked out independently. Two needed a decision:
 - *2024 #1* is keyed 10, with a grading note. The official 9 assumes that the sum stays the same when two numbers are replaced by one average, and 10, 11, 12, 13, 14 also leads to 11.
 - *2024 #3* is voided, as it was at the contest: its lengths and its area contradict each other.
