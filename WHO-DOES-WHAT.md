@@ -25,6 +25,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | Quizzes and Flashcards compared with every interface rule: back links, titles, list names, boxes, popup | CHANGELOG | 2026-12-26 |
 | Claude | No outline left behind on dropdowns and graphs after a click; search below the line in See all | CHANGELOG | 2026-12-26 |
 | Claude | Quizzes and Flashcards, polished: own drawings, keys, flipping both ways, a slider and buttons for the options, See all for each kind | CHANGELOG | 2026-12-26 |
 | Claude | Quizzes and Flashcards, second version: a page before each set, options, calmer tiles, eight more of each, See all | CHANGELOG | 2026-12-26 |
