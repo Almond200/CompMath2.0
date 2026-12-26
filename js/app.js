@@ -385,6 +385,17 @@
     cs: "cauchy schwarz inequality",
     pie: "inclusion exclusion"
   };
+  // Other names for a card's subject that share no telling word with it, or whose words lead elsewhere:
+  // the British names of the triangle laws, and the ways to type a binomial coefficient or a factorization.
+  const OTHER_NAMES = [
+    [/^(?:n\s*choose\s*[kr]|n\s*c\s*[kr]|binomial coefficient)$/i, "combinations"],
+    [/^n\s*p\s*[kr]$/i, "permutations"],
+    [/\b(?:cosine rule|rule of cosines)\b/i, "law of cosines"],
+    [/\b(?:sine rule|rule of sines)\b/i, "law of sines"],
+    [/\bhighest common (?:factor|divisor)/i, "greatest common divisor"],
+    [/^([a-z])\s*(?:\^\s*2|²)\s*[-−–]\s*([a-z])\s*(?:\^\s*2|²)$/i, "difference of squares"]
+  ];
+  const otherName = query => OTHER_NAMES.reduce((q, [name, usual]) => q.replace(name, usual), query);
 
   // Grammar words dropped from queries before scoring — they carry no signal
   // and would otherwise sink descriptive searches into "partial match" mode.
@@ -1606,8 +1617,10 @@
     if (m && anyList(m[1])) return { type: "list", listId: m[1], edit: !!m[2] && !!getList(m[1]) };
     if (/^#\/lists$/.test(location.hash)) return { type: "lists" };
     m = location.hash.match(/^#\/problems(?:\/([a-z0-9-]+)\/(\d{4})(?:\/([a-z0-9-]+))?)?$/);
-    if (m) return { type: "problems", fam: m[1] || null, year: m[2] ? +m[2] : null, paper: m[3] || null };
+    if (m) return problemsReady && m[1] && !FAM_BY_SLUG[m[1]] && m[1] !== "chmmc" ? { type: "missing" }
+      : { type: "problems", fam: m[1] || null, year: m[2] ? +m[2] : null, paper: m[3] || null };
     m = location.hash.match(/^#\/browse\/(topics|difficulty)(?:\/([\w.-]+)(?:\/(\d+))?)?$/);
+    if (m && m[1] === "topics" && m[2] && !TOPIC_NODES.has(m[2])) return { type: "missing" };
     if (m) return m[1] === "topics" ? { type: "browse", kind: "topics", node: m[2] || null } : { type: "browse", kind: "difficulty", bin: m[3] ? +m[3] : /^\d+$/.test(m[2] || "") ? +m[2] : null };
     m = location.hash.match(/^#\/problem\/([\w-]+)$/);
     if (m && (!problemsReady || PROBLEM_BY_SLUG[m[1]])) return { type: "problem", slug: m[1] };
@@ -2337,7 +2350,8 @@
   // survives, so searching inside a 141-card list is not silently cut off by the global
   // top-60 before the filter ever runs.
   function searchFormulas(rawQuery, opts) {
-    let raw = rawQuery.trim();
+    rawQuery = otherName(rawQuery.trim());
+    let raw = rawQuery;
     if (ABBREV[raw.toLowerCase()]) raw = ABBREV[raw.toLowerCase()];   // whole query is an abbreviation
     const queryLower = spellOperators(raw.toLowerCase());
     let tokens = wordsOf(queryLower).filter(t => !STOPWORDS.has(t));
@@ -5586,7 +5600,7 @@
     if (route.type === "list" && pendingRename === route.listId) { pendingRename = null; startListRename(route.listId); }
     // Showing or hiding the sidebar changes the card width, so the formulas are fitted again.
     fitCardFormulas($content);
-    updatePageTitle(route);
+    updatePageTitle(getRoute());   // a page may have corrected its address while it was drawn
     document.body.classList.remove("app-pending");
     document.documentElement.classList.remove("startup-loading");
     return true;
@@ -5616,8 +5630,10 @@
     else if (route.edit) label = "Edit " + getList(route.listId).name;
     else if (route.type === "problem") label = refShort(PROBLEM_BY_SLUG[route.slug].ref);
     else if (route.type === "problems") {
-      const selected = $content.querySelector('.ct-papers [aria-selected="true"]');
-      label = paper ? (/^\d{4}/.test(paper) ? paper : route.year + " " + paper) : (selected && (route.paper || selected.getClientRects().length) ? route.year + " " + selected.textContent : route.year + " " + (FAM_BY_SLUG[route.fam] || route.fam));
+      // The paper's tab may name only the round ("Algebra"), so the contest's name goes before it.
+      const selected = $content.querySelector('.ct-papers [aria-selected="true"]'), fam = FAM_BY_SLUG[route.fam] || route.fam;
+      const name = paper || (selected && (route.paper || selected.getClientRects().length) ? selected.textContent.trim() : fam);
+      label = /^\d{4}/.test(name) ? name : route.year + " " + (name.includes(fam) ? name : fam + " " + name);
     } else if (route.type === "learn") label = route.title;
     else if (route.practiceSet && topicPracticeSet) label = [topicPracticeSet.status === 'finished' ? route.practiceReview ? 'Review' : 'Results' : null, isMock(topicPracticeSet) ? 'Mock set' : 'Practice set', practiceSetLabel(topicPracticeSet)].filter(Boolean).join(' · ');
     else label = $content.querySelector("h1, h2")?.textContent || SPACES[state.space]?.label;

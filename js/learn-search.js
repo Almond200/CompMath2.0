@@ -320,6 +320,7 @@ window.AppLearnSearch = function (app) {
       .split(/[\s,#.:;()\/-]+/).filter(Boolean);
     const out = { fam: null, ver: null, year: null, num: null, fall: false, rest: [] };
     const NUMWORD = /^(problem|problems|prob|p|no|number|num|q|question)$/;
+    const isNum = x => /^\d{1,2}$/.test(x), aime = t.includes("aime"), dated = t.some(x => /^(19[5-9]\d|20\d\d)$/.test(x));
     for (let i = 0; i < t.length; i++) {
       const w = t[i], nx = t[i + 1];
       if (/^(19[5-9]\d|20\d\d)$/.test(w) && !out.year) { out.year = +w; continue; }
@@ -332,6 +333,11 @@ window.AppLearnSearch = function (app) {
         else if ((nx === "1" || nx === "2") && (t.slice(i + 2).some(x => /^\d{1,2}$/.test(x)) || NUMWORD.test(t[i + 2] || ""))) { out.ver = nx === "1" ? "I" : "II"; i++; }
         continue;
       }
+      // A version after the year: "aime 2015 ii 7", and "aime 2015 2 7" when another number follows.
+      if (aime && !out.ver && (w === "i" || w === "ii")) { out.ver = w.toUpperCase(); continue; }
+      if (out.fam === "AIME" && !out.ver && !out.num && (w === "1" || w === "2") && t[i - 1] === String(out.year) && t.slice(i + 1).some(isNum)) { out.ver = w === "1" ? "I" : "II"; continue; }
+      // "2015 10b 12": only the AMC has a paper named 10 or 12 with a letter.
+      if (!out.fam && dated && !aime && /^(10|12)$/.test(w) && /^[ab]$/.test(nx || "")) { out.fam = "AMC " + w; out.ver = nx.toUpperCase(); i++; continue; }
       if (w === "hmmt") { out.fam = "HMMT"; continue; }
       if (w === "putnam") { out.fam = "Putnam"; continue; }
       if (w === "fall") { out.fall = true; continue; }

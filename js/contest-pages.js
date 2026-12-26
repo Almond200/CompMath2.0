@@ -218,9 +218,10 @@ window.AppContestPages = function (app) {
     const fam = route && route.fam && app.FAM_BY_SLUG[route.fam] ? app.FAM_BY_SLUG[route.fam] : null;
     if (!fam || !app.DB_TREE[fam]) { history.replaceState(null, "", "#/practice"); render(); return; }
     const years = Object.keys(app.DB_TREE[fam]).map(Number).sort((a, b) => b - a);
-    // A year the archive doesn't have shows the latest year, and the address and tab title say
-    // so instead of naming the missing year (audit item 131).
+    // A year the archive doesn't have shows the latest year, and a note, the address and the tab
+    // title say so instead of naming the missing year (audit item 131).
     if (route.year && !app.DB_TREE[fam][route.year]) {
+      app.toast(`The app has no ${fam} papers from ${route.year}. This is ${years[0]}.`, 5000);
       history.replaceState(null, "", `#/problems/${route.fam}/${years[0]}`);
       route = getRoute();
     }

@@ -1,5 +1,11 @@
 # Changelog
 
+**Fixes from the audit of 2026-12-26, part 2: search, addresses, tab titles (Claude, 2026-12-26; owner's request).**
+- *Search:* "n choose k", "nCr", "cosine rule", "sine rule", "highest common factor", "binomial coefficient" and "x^2-y^2" put the right card first (`OTHER_NAMES` in `js/app.js`). The 247 benchmark searches rank as before.
+- *Contests in the search:* a version is read after the year too ("aime 2015 ii 7", "aime 2015 2 7"), and "2015 10b 12" is the AMC 10B.
+- *Addresses:* an unknown contest, book or topic shows "We couldn't find that page" instead of another page. A year without papers opens the latest year and says so.
+- *Tab titles* on contest pages name the contest ("2019 BMT Algebra"), and follow an address that was corrected.
+
 **Fixes from the audit of 2026-12-26, part 1: typed answers in the textbooks (Claude, 2026-12-26; owner's request).** The books' answer box now takes what Practice takes: a list in brackets or with semicolons (`{9, 169}` was marked wrong for 9, 169), a degree mark, a percent sign and a mixed number such as `5 1/2`. A comma inside brackets no longer gives the message "A bracket is not closed." The rule is `LearnAnswer.tidy`; its cases are in `tests/answer-keys.cjs`.
 
 **The friend's follow-up audit, last part (Claude, 2026-12-26; owner's request).** The table of every finding is in AUDITS.md, "Follow-up audit by the owner's friend".
