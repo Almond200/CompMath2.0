@@ -18,7 +18,7 @@ How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand 
 - **The problems** are filed in the topic tree, rated and, except for a few, keyed. Special:Statistics in the app has the current counts.
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
-**Running:** a tip for typed answers with a unit, a word or a variable ("12 ways"), which Arena and Practice mark wrong without a word. The owner sees a screenshot before it is merged. It is the last of four repairs from the student walk-through of 2026-12-26; the other three are done (CHANGELOG).
+**Running:** nothing here; other chats' work is in WHO-DOES-WHAT.md. The four repairs from the student walk-through of 2026-12-26 are done (CHANGELOG).
 
 The technical, learning and cleanup audit of 2026-12-26 is worked through ([PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md)). Its small remaining points are done too (pull requests #825 to #831, in CHANGELOG): practice for the thin sections, a worked example for A2.1.7, the corrected key of 2018 CMIMC Computer Science #8, a card for Landau's Theorem, and the full width of search, tag pages and Settings. Then every guide was read against the others and against the app, and corrected (CHANGELOG, "Every guide read in full"). The owner decided the choices from the scan of the textbooks on 2026-12-26: every section stays as it is.
 

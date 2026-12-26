@@ -17,7 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | The four repairs from the student walk-through: three are merged, the tip for answers with units or words waits for the owner's look at a screenshot | `claude/project-thread-79xy7t` | 2026-12-26 | In progress |
+| | Nothing is running | | | |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.
 
@@ -25,6 +25,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | The student walk-through and its four repairs: recommended practice at the student's level, a running rated set on Home, the first suggested topic, a tip for number answers with units or words | [#833](https://github.com/Almond200/CompMath2.0/pull/833), [#834](https://github.com/Almond200/CompMath2.0/pull/834) | 2026-12-26 |
 | Claude | Every guide read in full: contradictions, repeats and outdated statements corrected; what was left of the audit checked against the app | [#832](https://github.com/Almond200/CompMath2.0/pull/832) | 2026-12-26 |
 | Claude | A card for Landau's Theorem; the owner's decisions on the scan recorded; the full width of search, tag pages and Settings restored; the search box keeps your place; a device check | [#828](https://github.com/Almond200/CompMath2.0/pull/828) to [#831](https://github.com/Almond200/CompMath2.0/pull/831) | 2026-12-26 |
 | Claude | The last small points of the audit: practice for thin textbook sections, proof problems, one corrected key; and a read-only scan for sections that only house a card | [#825](https://github.com/Almond200/CompMath2.0/pull/825) to [#827](https://github.com/Almond200/CompMath2.0/pull/827) | 2026-12-26 |
