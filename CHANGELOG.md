@@ -8,6 +8,14 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 - *Arena* keeps Submit answer off until the form is right, so such an answer never uses up a try. Moving on, giving up in placement and the end of the time work as before.
 - *Checked:* none of 9,123 typed answers, every key and every accepted spelling in the grading tests, gets the line when complete.
 
+**A third set of audits from the owner's friend, checked and worked through (Claude, 2026-12-26; asked for by the owner).** Each point was reproduced before anything was changed.
+- *Answers in the textbooks:* "s=4, r=5" counted as right when the answer was r=4 and s=5, because the names were dropped. Names are now matched to the ones the question asks for, in either order; a missing or repeated name is sent back without a try. "8%" and "8°" no longer count for a difference of 8, nor "1%00" and "1$00" for 100. The three questions that ask for a percentage say so in their prompt and take both 15 and 15%.
+- *Arena:* restoring an old backup could drop one answer of a finished placement, when two of its problems had since been linked as the same question, and placement then opened again. Both answers now stay.
+- *Links from a problem to its place in a textbook* name the exercise in the address, so a new tab, a copied link and a reload open there. The line also says that an exercise shows its solution after a try.
+- *Questions stored twice:* the check for copies read only a quarter of the statements. It reads all 18,152 now, says how many it compared, and found 11 questions that an organizer used again (12 copies: Utah State, Columbus State, Pascal), which are linked. Six of them had different topics, cards or ratings in their papers; those were solved again, given one rating, a brief solution and Mark your mistake follow-ups.
+- *C3.5.6* has an exercise about carries between a problem that has none and a very hard one: the three-digit numbers with the same digit sum as their double (80).
+- *Tools:* `add-problems.py` puts files back if it can't finish writing them, refuses a letter key that isn't there or isn't A to E, and no longer changes another paper's review by accident. An edit to `js/app.js` checks both search indexes. `check-devices.cjs` fails on GitHub when a browser doesn't start, and anywhere when an address leads to no page.
+
 **Five inconsistencies in the interface, and a rule for the textbooks (Claude, 2026-12-26; asked for by the owner).** The written interface rules were compared with the pages in both themes, on a laptop and a phone.
 - *Search box:* its text is in the app's own font. It was the only field in Arial.
 - *Arena:* the clock turns red in the last minute, as a mock's does, instead of orange. "Incorrect" is red, as "Correct" is green; the reminder after a first wrong try stays neutral.

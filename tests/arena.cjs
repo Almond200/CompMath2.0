@@ -93,6 +93,16 @@ const other = {version:1, session:null, events:[twin]};
 assert.deepEqual(A.merge(other,state).events,A.merge(state,other).events);
 assert.equal(A.merge(state,other).events.filter(e=>e.slug.includes('amc')).length,1);
 assert.equal(A.merge(state,other).events.find(e=>e.slug.includes('amc')).outcome,'correct');
+// Two problems answered in one placement and linked as one question later: merging keeps both, so the placement stays complete.
+const linkedLater = { version:1, session:null, events: ['amc10-original','amc12-copy',...Array.from({length:13},(_,i)=>'old-'+i)].map((slug,i) =>
+  ({session:'old-placement', identity:slug, slug, elo:1500, subjects:['alg'], outcome:i%2?'correct':'incorrect', answer:'A', at:1000+i, placement:true, placementSize:15})) };
+MATH_PROBLEM_CATALOG.aliases['amc12-copy'] = 'amc10-original';
+for (const again of [A.merge(null,linkedLater), A.merge(linkedLater,linkedLater), A.merge(A.merge(null,linkedLater),linkedLater)]) {
+  assert.equal(again.events.length,15);
+  assert.equal(A.ratings(again.events).baseline.rating, A.ratings(linkedLater.events).baseline.rating);
+}
+const unfinished = {...linkedLater, events:linkedLater.events.slice(0,14)};
+assert.equal(A.ratings(A.merge(unfinished,unfinished).events).baseline,null,'an unfinished placement stays unfinished');
 assert.throws(()=>A.merge(state,{version:2,events:[]}));
 assert.throws(()=>A.merge(state,{version:1,events:[{slug:'bad'}]}));
 async function checkHistory() {

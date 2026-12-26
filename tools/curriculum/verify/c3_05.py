@@ -293,6 +293,7 @@ def S08(limit):
         frontier = nx
     return sum(1 for x in S if 0 <= x < limit)
 V["p-hmmt08"] = S08(2008)
+V["p-digitsum"] = sum(1 for N in range(100, 1000) if sum(map(int, str(N))) == sum(map(int, str(2 * N))))
 def peacocks():
     cnt = 0
     for p in permutations("0123456789"):

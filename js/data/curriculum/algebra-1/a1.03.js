@@ -1168,7 +1168,7 @@ This is the lever for two mixtures at once. The equations with amounts of acid w
       solution: String.raw`The average $168$ is $12$ below $180$ and $8$ above $160$. So grade $9$ to grade $7$ is $8:12=2:3$. With $72$ students of grade $9$ there are $108$ of grade $7$.`
     },
     "p-13e": {
-      kind: "practice", slug: "2013-lehigh-math-contest-4", answer: "82", prompt: "Enter a number.",
+      kind: "practice", slug: "2013-lehigh-math-contest-4", answer: "82", prompt: "Enter the percentage.",
       solution: String.raw`The numbers of questions are in the ratio $1:2:3$. The average is
 $$\frac{75+2\cdot81+3\cdot85}6=\frac{492}6=82$$
 percent.`
@@ -1206,7 +1206,7 @@ percent.`
       solution: String.raw`Take $100$ flowers. There are $60$ pink ones, and two thirds of them are carnations: $40$. There are $40$ red ones, and three fourths of them are carnations: $30$. Together $70$ percent, choice (E).`
     },
     "p-03y": {
-      kind: "practice", slug: "2003-lehigh-math-contest-19", answer: "84", prompt: "Enter a number.",
+      kind: "practice", slug: "2003-lehigh-math-contest-19", answer: "84", prompt: "Enter the percentage.",
       solution: String.raw`Let $Y$ and $N$ be the numbers of the two answers. There are as many juniors as seniors:
 $$0.3Y+0.8N=0.7Y+0.2N.$$
 So $0.6N=0.4Y$, and we may take $Y=30$ and $N=20$. Then there are $25$ seniors, and $21$ of them said Yes. This is $84$ percent.`
