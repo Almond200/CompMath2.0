@@ -13,7 +13,7 @@
 const tex = String.raw;
 window.MATH_STUDY_SETS = {
   quizzes: [
-    { id: "sine-and-cosine", name: "Sine and cosine", about: "The basic angles from 0° to 180°", subject: "algebra", art: tex`\sin`, ask: "What is the exact value?",
+    { id: "sine-and-cosine", name: "Sine and cosine", about: "Sine, cosine and tangent, 0° to 180°", subject: "algebra", art: tex`\sin`, ask: "What is the exact value?",
       items: [
         { q: tex`\sin 30^\circ`, a: [tex`\frac12`, tex`\frac{\sqrt2}2`, tex`\frac{\sqrt3}2`, tex`\frac13`],
           why: "In a 30-60-90 triangle, the shortest side is half the hypotenuse." },
