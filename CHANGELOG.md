@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**The app's icon is round (Claude, 2026-12-26; asked for by the owner).** `favicon.svg` is a dark circle with the gold sigma in its center, in place of a rounded square, which looked boxed in inside the round frame that Google puts around it. Google adds the pale ring itself, so the ring stays. Browser tabs use the same icon. Google shows the new one after it next visits the home page, which can take days or weeks.
+
 **A quick check of the day's new features, with two repairs (Claude, 2026-12-26; asked for by the owner).** The features of pull requests #833 to #848 were tried together in the app, in the orders a student might meet them: leaving a set halfway, reloading, two tabs, full storage, and importing the same file twice.
 - *Home:* a rated set whose problems were all finished still said "Resume rated set" with a running clock when the student left within the three seconds before it is submitted. The line now reads "View rated set results", with "Finished", or "Time is up" when the time has run out.
 - *Results with a self-check:* the same answer was "Awaiting self-check" at the top and "Awaiting grading" in the bar below. Both say "Awaiting self-check" now.
