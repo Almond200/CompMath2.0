@@ -20,6 +20,7 @@ window.AppStudySets = function (app) {
     return `<span class="qf-icon qf-${set.subject}" aria-hidden="true"><svg viewBox="0 0 100 100" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">${area ? `<path d="${area}" fill="currentColor" stroke="none" opacity=".3"></path>` : ""}<path d="${thin}" stroke-width="4" opacity=".75"></path><path d="${line}" stroke-width="6"></path><path d="${dots}" stroke-width="11"></path></svg></span>`;
   };
   const POINTER = matchMedia("(hover: none)").matches ? "Tap" : "Click";
+  const figHtml = item => item.fig ? `<span class="qf-fig">${window.MATH_STUDY_FIGURES[item.fig]}</span>` : "";
   const big = tex => mathHtml("$\\displaystyle " + tex + "$");
 
   // ---------- The two panels on Learn ----------
@@ -103,7 +104,7 @@ window.AppStudySets = function (app) {
             <div class="qf-start">${going ? `<a class="hp-btn" href="${address(kind, set)}/play">Continue, ${place}</a>` : ""}
               <button type="button" class="hp-btn${going ? " hp-btn-soft" : ""}" data-qf="start">${going ? "Start over" : quiz ? "Start quiz" : "Start flashcards"}</button></div>
           </section>
-          <div class="qf-inside">${quiz ? "" : `<section class="qf-browse" aria-label="Look through the cards"></section>`}
+          <div class="qf-inside">${quiz ? "" : `<section class="qf-browse${set.items.some(item => item.fig) ? " qf-tall" : ""}" aria-label="Look through the cards"></section>`}
             <section class="sh-section qf-list"></section></div>
         </div>
       </div>`;
@@ -128,7 +129,7 @@ window.AppStudySets = function (app) {
     // "Which of these" says nothing without the choices, so they are listed too, in size order.
     const choices = item => /^Which of these/.test(item.q) ? `<small>${item.a.slice().sort((x, y) => x - y).join(", ")}</small>` : "";
     const row = item => quiz
-      ? `<li><div class="qf-row"><span>${set.ask ? big(item.q) : mathHtml(item.q)}${choices(item)}</span>${answers ? `<strong>${big(item.a[0])}</strong>` : ""}</div>${answers ? `<p>${mathHtml(item.why)}</p>` : ""}</li>`
+      ? `<li><div class="qf-row"><span>${set.ask ? big(item.q) : mathHtml(item.q)}${figHtml(item)}${choices(item)}</span>${answers ? `<strong>${big(item.a[0])}</strong>` : ""}</div>${answers ? `<p>${mathHtml(item.why)}</p>` : ""}</li>`
       : `<li><div class="qf-row"><span>${BY_ID[item.card] ? `<a href="#/f/${item.card}">${escapeAttr(item.name)}</a>` : escapeAttr(item.name)}</span>${answers ? `<strong class="qf-fit">${big(item.f)}</strong>` : ""}</div></li>`;
     $content.querySelector(".qf-list").innerHTML = `<header><h2>${quiz ? set.ask ? escapeAttr(set.ask) : "Questions" : "Formulas in this pack"}</h2>
         <button type="button" class="hp-btn hp-btn-soft" data-qf="answers" aria-pressed="${answers}">${answers ? "Hide" : "Show"} ${quiz ? "answers" : "formulas"}</button></header>${quiz ? "" : `
@@ -232,7 +233,7 @@ window.AppStudySets = function (app) {
     return `<section class="sh-section qf-quiz">
         <div class="qf-ask">${run.set.ask
           ? `<h2 class="qf-lead" tabindex="-1" data-qf-focus>${escapeAttr(run.set.ask)}<span class="qf-big qf-fit">${big(item.q)}</span></h2>`
-          : `<h2 class="qf-plain" tabindex="-1" data-qf-focus>${mathHtml(item.q)}</h2>`}
+          : `<h2 class="qf-plain" tabindex="-1" data-qf-focus>${mathHtml(item.q)}${figHtml(item)}</h2>`}
           <div class="qf-verdict" tabindex="-1"><div aria-live="polite"></div></div></div>
         <div class="qf-answers">${run.orders[run.at].map((choice, i) => `<button type="button" class="qf-answer qf-${COLORS[i]}" data-qf-pick="${choice}">
           <span class="qf-key">${"ABCD"[i]}</span><span class="qf-fit">${big(item.a[choice])}</span></button>`).join("")}</div>
@@ -288,8 +289,8 @@ window.AppStudySets = function (app) {
   // Both sides of a card lie on top of each other, and css/styles.css turns them over (qf-turned) in either direction.
   function flipHtml(set, item, front, turned, action, tip) {
     return `<button type="button" class="qf-card qf-${set.subject}${turned ? " qf-turned" : ""}" data-qf="${action}"><span class="qf-sides">
-        <span class="qf-side qf-front" aria-hidden="${turned}"><span class="qf-plain">${front === "name" ? escapeAttr(item.name) : mathHtml(item.q)}</span>${item.given ? `<span class="qf-given qf-fit">${big(item.given)}</span>` : ""}<span class="qf-tip">${tip}</span></span>
-        <span class="qf-side qf-back" aria-hidden="${!turned}"><strong>${escapeAttr(item.name)}</strong><span class="qf-formula qf-fit">${big(item.f)}</span><span class="qf-note">${mathHtml(item.note)}</span></span></span></button>`;
+        <span class="qf-side qf-front" aria-hidden="${turned}"><span class="qf-plain">${front === "name" ? escapeAttr(item.name) : mathHtml(item.q)}</span>${figHtml(item)}${item.given ? `<span class="qf-given qf-fit">${big(item.given)}</span>` : ""}<span class="qf-tip">${tip}</span></span>
+        <span class="qf-side qf-back" aria-hidden="${!turned}"><strong>${escapeAttr(item.name)}</strong>${figHtml(item)}<span class="qf-formula qf-fit">${big(item.f)}</span><span class="qf-note">${mathHtml(item.note)}</span></span></span></button>`;
   }
   function turnCard(turned) {
     const card = $content.querySelector(".qf-card");
@@ -325,7 +326,7 @@ window.AppStudySets = function (app) {
     const rows = missed.map(i => {
       const item = set.items[i], card = !quiz && BY_ID[item.card];
       const name = quiz ? set.ask ? big(item.q) : mathHtml(item.q) : card ? `<a href="#/f/${item.card}">${escapeAttr(item.name)}</a>` : escapeAttr(item.name);
-      return `<li${quiz && !set.ask ? ' class="qf-words"' : ""}><span>${name}</span><span class="qf-fact qf-fit">${big(quiz ? item.a[0] : item.f)}</span></li>`;
+      return `<li${quiz && !set.ask ? ' class="qf-words"' : ""}><span>${name}${figHtml(item)}</span><span class="qf-fact qf-fit">${big(quiz ? item.a[0] : item.f)}</span></li>`;
     }).join("");
     return `<section class="sh-section qf-done">
         <h2 tabindex="-1" data-qf-focus>${quiz ? `${n - missed.length} of ${n} correct` : n === 1 ? "1 card done" : `All ${n} cards done`}</h2>

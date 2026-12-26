@@ -4952,6 +4952,17 @@ html .content:has(> .qf-page) { padding-bottom: 24px; }
 .qf-card .qf-plain { max-width: 28ch; font-size: calc(var(--fs-6xl) * var(--tx)); }
 .qf-given { width: 100%; font-size: var(--fs-7xl); }
 .qf-tip { color: var(--text-dim); font-size: calc(var(--fs-ui) * var(--tx)); }
+/* A drawing on a card or question (js/data/study-figures.js), at its own size or smaller. */
+.qf-fig { display: block; max-width: 100%; line-height: 0; }
+.qf-plain .qf-fig { margin-top: var(--sp-4); }
+.sf { max-width: 100%; height: auto; overflow: visible; fill: none; stroke: var(--text); stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+.sf .sf-blue { stroke: var(--accent); stroke-width: 2.2; }
+.sf .sf-thin { stroke: var(--text-dim); stroke-width: 1.4; }
+.sf .sf-dot { fill: var(--text); stroke: none; }
+.sf text { fill: var(--text); stroke: none; font: italic 17px KaTeX_Math, serif; text-anchor: middle; dominant-baseline: central; }
+:is(.qf-list, .qf-done) .sf { width: 170px; }
+:is(.qf-list, .qf-done) .qf-fig { margin: var(--sp-2) 0 4px; }
+.qf-browse.qf-tall .qf-card { height: 400px; }
 .qf-back { background: color-mix(in srgb, var(--qf-fill) 9%, var(--bg-card)); }
 :root[data-theme="dark"] .qf-back { background: color-mix(in srgb, var(--qf-fill) 20%, var(--bg-card)); }
 .qf-back strong { color: var(--qf-ink); font-size: calc(var(--fs-xl) * var(--tx)); font-weight: 700; }
