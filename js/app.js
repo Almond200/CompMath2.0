@@ -1738,6 +1738,9 @@
     clearTimeout(scrollSaveTimer);
     scrollSaveTimer = setTimeout(saveScrollPlace, 150);
   }, { passive: true });
+  // Going back changes the address a moment before the page is drawn. A save still waiting then would
+  // write the place of the page being left into the entry gone back to, which opened at the top.
+  window.addEventListener("popstate", () => clearTimeout(scrollSaveTimer));
   function openFormula(id) {
     location.hash = "#/f/" + id;
   }
@@ -4302,10 +4305,10 @@
       place();
       const again = () => { if (!done) place(); };
       // Re-place on every frame while the page settles (math, fonts, a problem statement loading),
-      // so a layout change is corrected in the frame it happens; stop after a moment or at the
-      // reader's first input.
-      const stop = () => { if (done) return; done = true; ["wheel", "touchstart", "keydown", "mousedown"].forEach(t => window.removeEventListener(t, stop, true)); };
-      ["wheel", "touchstart", "keydown", "mousedown"].forEach(t => window.addEventListener(t, stop, true));
+      // so a layout change is corrected in the frame it happens; stop after a moment, at the
+      // reader's first input, or when another page opens (a second Back, or a screen reader's click).
+      const stop = () => { if (done) return; done = true; ["wheel", "touchstart", "keydown", "mousedown", "hashchange"].forEach(t => window.removeEventListener(t, stop, true)); };
+      ["wheel", "touchstart", "keydown", "mousedown", "hashchange"].forEach(t => window.addEventListener(t, stop, true));
       const t0 = performance.now();
       const tick = () => { again(); if (!done && performance.now() - t0 < 1500) requestAnimationFrame(tick); else stop(); };
       requestAnimationFrame(tick);

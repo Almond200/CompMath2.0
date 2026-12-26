@@ -1043,7 +1043,7 @@ Which color a control lights up in depends on where it lives (owner, 2026-11-08 
 - **Disabled and read-only controls** keep their normal colors on hover. Enabled Move-to actions brighten like the other editor actions.
 - **A graded answer has its own colors** (2026-12-25; red instead of orange: owner, 2026-12-26): green for right and red for wrong everywhere, in every book, never the book's color, which marks hovering and focus. Editing a checked answer puts its verdict away.
 
-- **Links** (owner, 2026-12-25; the shared rules are at the top of `css/styles.css`, and `tools/check-links.cjs` hovers one link of every kind on the main pages). *On hover and on keyboard focus:*
+- **Links** (owner, 2026-12-25; the shared rules are at the top of `css/styles.css`, and `tools/check-links.cjs` hovers one link of every kind on the main pages). At rest no link is underlined; its color marks it. *On hover and on keyboard focus:*
   - A **text link** underlines, 3px under the text. It needs no rule: every link does it by default, and a button that looks like a link joins the list beside that rule. A link that also holds a number, a count or a note underlines only its name.
   - A link that is a **box** (tile, row, button, chip, number, chart bar, navigation entry) never underlines. Its own rule says `text-decoration: none`, and its background or border changes.
   - *Exception:* a **card's name in running text** (`.card-link`) gets no line, so a paragraph with several still reads as prose. Its color moves toward the text's (`--link-hover`).

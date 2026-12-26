@@ -2,6 +2,13 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Escape in the search box keeps your place, and four solutions name their letter (Claude, 2026-12-26; owner's request).**
+- *Search:* pressing Escape about a seventh of a second after the results appeared could open the page behind at its top. The app saves the scroll place a moment after each scroll, and a save still waiting wrote the place of the results into the page gone back to. Going back now cancels it. The fault is older than the audit.
+- *Back:* a page opened within a second and a half of Back, without a click or a key (a second Back, a screen reader), took over the scroll place of the page before. It opens at its own place now.
+- *Solutions:* 2018 AMC 10B #17, 2022 AMC 10A #15 and 2023 AMC 10A #22 (also 12A #18) say which choice the answer is. All 3,726 multiple-choice problems with a brief solution do now. The answers were computed again, and the two without a Mark your mistake follow-up have one.
+- *Devices:* the new `tools/check-devices.cjs` opens eleven kinds of pages and tries a search on phones, tablets, a folding phone and large screens, in Chrome's, Safari's and Firefox's engines where they are installed.
+- *Rules:* a card doesn't need a textbook section that teaches it (AUTHORING-STANDARD §3; the old wording could be read the other way). CONVENTIONS §16 says outright that links are not underlined at rest. More practice for the 71 sections with two problems is a long-term goal in `PLAN.md`.
+
 **Search, tag pages and Settings have their full width back (Claude, 2026-12-26; reported by the owner).**
 - *What went wrong:* the audit gave every page without a sidebar the same narrow column (1080px), so that titles would line up. That squeezed search results, tag pages and Special pages, dropped tag pages from three cards in a row to two on a wide screen, and shrank the previews beside Settings to about half their size. It was checked on a 1280px window only, where tag pages show two cards in a row either way, and not compared with the page before.
 - *Repair:* the rule is removed, so these pages are as they were before the audit. The new text sizes of headings stay.
