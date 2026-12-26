@@ -4,6 +4,8 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 
 **Vercel publishes only `main` (Claude, 2026-12-26; approved by the owner).** Vercel also made a preview of every pushed branch, and these used up the 100 deployments a day of its free plan, so the live address fell behind. `vercel.json` now turns the previews off. A branch made before this needs `main` merged into it before the setting counts there. The Quizzes and Flashcards on Learn are final (owner, 2026-12-26), and PLAN.md says so.
 
+**The site's name for Google (Claude, 2026-12-26; asked for by the owner).** Google shows "Vercel" above the app's search results. The home page now has a short `WebSite` record, which nobody sees in the app, that gives the name as Competition Math Reference. Google decides which name it shows, and may take days or weeks to change it.
+
 **Arena in two tabs, and three repairs to quizzes (Claude, 2026-12-26; from the friend's updated audits, asked for by the owner).**
 - *Arena:* with one rated set open in two tabs, a tab could show 8 while the other had saved 7, and Submit set graded the 7. A tab now shows the answer saved last, when it changes, when the reader comes back to the tab, and before Submit set asks. Answers typed in one tab are never undone by the other.
 - *The numbers above an Arena set* say Draft saved or Unanswered as soon as an answer is typed or cleared, in color and to a screen reader. Before, they changed only on the next visit to the problem.
