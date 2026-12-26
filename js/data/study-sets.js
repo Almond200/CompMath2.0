@@ -16,7 +16,7 @@ window.MATH_STUDY_SETS = {
         { q: tex`\sin 30^\circ`, a: [tex`\frac12`, tex`\frac{\sqrt3}2`, tex`\frac{\sqrt2}2`, tex`\frac{\sqrt3}3`],
           why: "In a 30-60-90 triangle, the side across from 30° is half the hypotenuse." },
         { q: tex`\cos 36^\circ`, a: [tex`\frac{\sqrt5+1}4`, tex`\frac{\sqrt5-1}4`, tex`\frac{\sqrt5-1}2`, tex`\frac{3+\sqrt5}8`],
-          why: "It is half the golden ratio. The one with a minus sign is cos 72°." },
+          why: "It is half the golden ratio. The answer with a minus sign is cos 72°." },
         { q: tex`\tan 60^\circ`, a: [tex`\sqrt3`, tex`\frac{\sqrt3}3`, tex`\frac{\sqrt3}2`, "2"],
           why: tex`tan 30° is the reciprocal, $\frac{\sqrt3}3$.` },
         { q: tex`\sin 15^\circ`, a: [tex`\frac{\sqrt6-\sqrt2}4`, tex`\frac{\sqrt6+\sqrt2}4`, tex`\frac{\sqrt3-\sqrt2}2`, tex`\frac{\sqrt3-1}4`],
@@ -26,7 +26,7 @@ window.MATH_STUDY_SETS = {
         { q: tex`\tan 15^\circ`, a: [tex`2-\sqrt3`, tex`2+\sqrt3`, tex`\sqrt3-1`, tex`\frac{\sqrt3}6`],
           why: tex`tan 75° is $2+\sqrt3$, and the two multiply to 1.` },
         { q: tex`\sin 18^\circ`, a: [tex`\frac{\sqrt5-1}4`, tex`\frac{\sqrt5+1}4`, tex`\frac{\sqrt5-1}2`, tex`\frac{3-\sqrt5}4`],
-          why: "It equals cos 72°. The one with a plus sign is cos 36°." },
+          why: "It equals cos 72°. The answer with a plus sign is cos 36°." },
         { q: tex`\cos 45^\circ`, a: [tex`\frac{\sqrt2}2`, tex`\frac12`, tex`\frac{\sqrt3}2`, tex`\sqrt2`],
           why: "At 45°, sine and cosine are equal." },
         { q: tex`\sin 75^\circ`, a: [tex`\frac{\sqrt6+\sqrt2}4`, tex`\frac{\sqrt6-\sqrt2}4`, tex`\frac{\sqrt3+\sqrt2}4`, tex`\frac{\sqrt3+1}4`],
@@ -57,7 +57,7 @@ window.MATH_STUDY_SETS = {
         { q: "A 45-45-90 triangle has legs of 1. How long is the hypotenuse?", a: [tex`\sqrt2`, tex`\sqrt3`, "2", tex`\frac{\sqrt2}2`],
           why: tex`$1^2+1^2=2$, so the hypotenuse is $\sqrt2$.` }
       ] },
-    { id: "squares-and-powers", name: "Squares and powers", about: "The powers worth knowing cold", subject: "algebra", art: ["", "M10 36H62V88H10ZM70 10H90V30H70Z", ""], ask: "What is the value?",
+    { id: "squares-and-powers", name: "Squares and powers", about: "Squares, cubes and higher powers", subject: "algebra", art: ["", "M10 36H62V88H10ZM70 10H90V30H70Z", ""], ask: "What is the value?",
       items: [
         { q: "17^2", a: ["289", "256", "279", "324"],
           why: "256 is $16^2$ and 324 is $18^2$." },
@@ -80,7 +80,7 @@ window.MATH_STUDY_SETS = {
         { q: "11^3", a: ["1331", "1221", "1321", "1441"],
           why: "The digits 1, 3, 3, 1 are a row of Pascal’s triangle." }
       ] },
-    { id: "primes-and-factors", name: "Primes and factors", about: "Spot the primes and the impostors", subject: "number-theory", art: ["M46 20L26 50M46 20L68 50M68 50L50 82M68 50L86 82", "", "M46 18h.01M26 50h.01M68 50h.01M50 82h.01M86 82h.01"],
+    { id: "primes-and-factors", name: "Primes and factors", about: "Prime or not, and how numbers factor", subject: "number-theory", art: ["M46 20L26 50M46 20L68 50M68 50L50 82M68 50L86 82", "", "M46 18h.01M26 50h.01M68 50h.01M50 82h.01M86 82h.01"],
       items: [
         { q: "Which of these is prime?", a: ["97", "87", "91", "93"],
           why: tex`91 is $7\cdot13$, 87 is $3\cdot29$ and 93 is $3\cdot31$.` },
@@ -103,7 +103,7 @@ window.MATH_STUDY_SETS = {
         { q: "What does 323 factor into?", a: [tex`17\cdot19`, tex`13\cdot23`, tex`11\cdot29`, tex`13\cdot27`],
           why: tex`323 is $18^2-1$, so it is $17\cdot19$.` }
       ] },
-    { id: "counting-numbers", name: "Counting numbers", about: "Factorials, choices, Catalan numbers", subject: "counting", art: ["", "", "M50 18h.01M37 40h.01M63 40h.01M24 62h.01M50 62h.01M76 62h.01M11 84h.01M37 84h.01M63 84h.01M89 84h.01"],
+    { id: "counting-numbers", name: "Counting numbers", about: "Factorials, combinations and more", subject: "counting", art: ["", "", "M50 18h.01M37 40h.01M63 40h.01M24 62h.01M50 62h.01M76 62h.01M11 84h.01M37 84h.01M63 84h.01M89 84h.01"],
       items: [
         { q: "What is 6 factorial?", a: ["720", "120", "600", "5040"],
           why: "120 is 5 factorial and 5040 is 7 factorial." },
@@ -241,7 +241,7 @@ window.MATH_STUDY_SETS = {
         { q: "What is the remainder when $2^{10}$ is divided by 7?", a: ["2", "1", "4", "5"],
           why: "$2^3=8$ leaves 1, so $2^9$ leaves 1 too." }
       ] },
-    { id: "dice-coins-and-cards", name: "Dice, coins and cards", about: "Chances worth knowing at sight", subject: "counting", art: ["", "M26 14H74A12 12 0 0 1 86 26V74A12 12 0 0 1 74 86H26A12 12 0 0 1 14 74V26A12 12 0 0 1 26 14Z", "M34 34h.01M66 34h.01M50 50h.01M34 66h.01M66 66h.01"],
+    { id: "dice-coins-and-cards", name: "Dice, coins and cards", about: "Common probabilities and averages", subject: "counting", art: ["", "M26 14H74A12 12 0 0 1 86 26V74A12 12 0 0 1 74 86H26A12 12 0 0 1 14 74V26A12 12 0 0 1 26 14Z", "M34 34h.01M66 34h.01M50 50h.01M34 66h.01M66 66h.01"],
       items: [
         { q: "Two dice are rolled. What is the chance that they add up to 7?", a: [tex`\frac16`, tex`\frac7{36}`, tex`\frac1{12}`, tex`\frac5{36}`],
           why: "6 of the 36 rolls, more than for any other sum." },
@@ -264,7 +264,7 @@ window.MATH_STUDY_SETS = {
         { q: "Two dice are rolled. What is the chance that their product is odd?", a: [tex`\frac14`, tex`\frac12`, tex`\frac34`, tex`\frac13`],
           why: "Both dice have to be odd." }
       ] },
-    { id: "famous-shapes", name: "Famous shapes", about: "Areas and lengths that keep coming back", subject: "geometry", art: ["", "M50 8L70 42H30ZM12 56H44V88H12ZM74 56a16 16 0 1 0 .01 0Z", ""],
+    { id: "famous-shapes", name: "Famous shapes", about: "Common areas, lengths and radii", subject: "geometry", art: ["", "M50 8L70 42H30ZM12 56H44V88H12ZM74 56a16 16 0 1 0 .01 0Z", ""],
       items: [
         { q: "What is the area of a triangle with sides 13, 14 and 15?", a: ["84", "91", "90", "78"],
           why: "Its height to the side of 14 is 12." },
@@ -287,7 +287,7 @@ window.MATH_STUDY_SETS = {
         { q: "What is the area of an equilateral triangle inscribed in a circle of radius 1?", a: [tex`\frac{3\sqrt3}4`, tex`\frac{\sqrt3}4`, tex`\frac{3\sqrt3}2`, tex`\sqrt3`],
           why: tex`Its side is $\sqrt3$.` }
       ] },
-    { id: "sums", name: "Sums to know", about: "Runs of numbers, squares and halves", subject: "algebra", art: ["", "M78 26V14H22L54 50L22 86H78V74", ""], ask: "What is the sum?",
+    { id: "sums", name: "Sums to know", about: "Sums of integers, squares and powers", subject: "algebra", art: ["", "M78 26V14H22L54 50L22 86H78V74", ""], ask: "What is the sum?",
       items: [
         { q: tex`1+2+3+\cdots+20`, a: ["210", "200", "190", "420"],
           why: tex`$\frac{20\cdot21}2$.` },
@@ -304,7 +304,7 @@ window.MATH_STUDY_SETS = {
         { q: tex`1+2+4+\cdots+512`, a: ["1023", "1024", "511", "2047"],
           why: "It is one less than the next power, $1024$." },
         { q: tex`\tfrac12+\tfrac14+\tfrac18+\cdots`, a: ["1", "2", tex`\frac34`, tex`\frac32`],
-          why: "Each step covers half of what is left to 1." },
+          why: "Each term covers half of the distance that is left to 1." },
         { q: tex`1+\tfrac13+\tfrac19+\cdots`, a: [tex`\frac32`, tex`\frac43`, "2", tex`\frac53`],
           why: tex`$\frac1{1-\frac13}=\frac32$.` },
         { q: tex`\tfrac1{1\cdot2}+\tfrac1{2\cdot3}+\cdots+\tfrac1{9\cdot10}`, a: [tex`\frac9{10}`, "1", tex`\frac89`, tex`\frac{10}{11}`],
@@ -335,7 +335,7 @@ window.MATH_STUDY_SETS = {
       ] }
   ],
   packs: [
-    { id: "area-formulas", name: "Area formulas", about: "Triangles, and one for quadrilaterals", subject: "geometry", art: ["M36 16V82M36 70H48V82", "M10 82H90L36 16Z", ""],
+    { id: "area-formulas", name: "Area formulas", about: "Triangles and cyclic quadrilaterals", subject: "geometry", art: ["M36 16V82M36 70H48V82", "M10 82H90L36 16Z", ""],
       items: [
         { name: "Heron’s formula", q: "What is the area of a triangle from its three sides?",
           f: tex`\sqrt{s(s-a)(s-b)(s-c)}`, card: "herons-formula",
@@ -389,7 +389,7 @@ window.MATH_STUDY_SETS = {
           f: tex`\left(\frac{n(n+1)}2\right)^2`, card: "power-sums",
           note: tex`It is the square of $1+2+\cdots+n$.` }
       ] },
-    { id: "divisors-and-remainders", name: "Divisors and remainders", about: "From divisor counts to Wilson", subject: "number-theory", art: ["", "M14 50H86", "M50 24h.01M50 76h.01"],
+    { id: "divisors-and-remainders", name: "Divisors and remainders", about: "Divisor counts, Euler, Fermat, Wilson", subject: "number-theory", art: ["", "M14 50H86", "M50 24h.01M50 76h.01"],
       items: [
         { name: "Number of divisors", q: "How many positive divisors does this number have?", given: "n=p^aq^br^c",
           f: "(a+1)(b+1)(c+1)", card: "number-of-divisors",
@@ -497,7 +497,7 @@ window.MATH_STUDY_SETS = {
           f: tex`\tfrac12r^2\theta`, card: "circle-basics",
           note: tex`Its arc has length $r\theta$.` }
       ] },
-    { id: "logarithms", name: "Logarithms", about: "Rules, bases and swaps", subject: "algebra", art: ["M34 32V50M48 32V50M58 32V50M74 32V50", "M10 32H90V68H10Z", ""],
+    { id: "logarithms", name: "Logarithms", about: "Log rules and change of base", subject: "algebra", art: ["M34 32V50M48 32V50M58 32V50M74 32V50", "M10 32H90V68H10Z", ""],
       items: [
         { name: "Log of a product", q: "What is the log of a product?",
           f: tex`\log_b(xy)=\log_bx+\log_by`, card: "log-rules",
@@ -551,7 +551,7 @@ window.MATH_STUDY_SETS = {
           f: tex`\frac1p`, card: "geometric-distribution",
           note: "$p$ is the chance on each try. The first 6 on a die takes 6 rolls on average." }
       ] },
-    { id: "triangle-theorems", name: "Triangle theorems", about: "The big laws, cevians and centers", subject: "geometry", art: ["M50 37a23.5 23.5 0 1 0 .01 0Z", "M50 12L90 84H10Z", ""],
+    { id: "triangle-theorems", name: "Triangle theorems", about: "Sine and cosine laws, cevians, centers", subject: "geometry", art: ["M50 37a23.5 23.5 0 1 0 .01 0Z", "M50 12L90 84H10Z", ""],
       items: [
         { name: "Law of sines", q: "What does a side divided by the sine of its opposite angle equal?",
           f: tex`\frac a{\sin A}=2R`, card: "law-of-sines",
