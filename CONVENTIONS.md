@@ -1164,10 +1164,10 @@ Exceptions that stand with their own subject: the covers' gradients ("The look")
 ### Learn and the textbooks
 
 - **Quizzes and Flashcards** (owner, 2026-12-26): Learn has a white panel for each, below Textbooks and Lists, because Practice has enough in it.
-  - *A quiz* has questions with four large answers. It has as many as its topic gives good ones (owner, 2026-12-26): there is no fixed number, nothing in the app names one, and longer is often better, but never with a weak question. A question asks for something worth knowing for a contest, or for one good idea, and takes a few seconds, not paper.
+  - *A quiz* has questions with four large answers. It has as many as its topic gives good ones (owner, 2026-12-26): there is no fixed number, nothing in the app names one, and longer is often better, but never with a weak question. A question is for instant recall (owner, 2026-12-26): something worth knowing by heart, or one step that a prepared student does in the head in a few seconds. A question that needs paper or a chain of steps has no place in a quiz, and there is no other group for it.
   - *How a quiz question is written* (owner, 2026-12-26; `tools/check-study-sets.cjs` checks what a program can):
-    - It is not trivial for a student who prepares for the AMC 10. A product everyone can multiply, or the 5-12-13 triangle, is too easy.
-    - No shortcut gives the answer away: not the last digit, the size, the sign or being the only odd number. The wrong answers share these with the right one.
+    - A basic fact that a contest student has to know at once belongs in a quiz, however easy: sin 30°, 17², 1/8 as a decimal, the 5-12-13 triangle (owner, 2026-12-26; until then such facts counted as too easy). A plain calculation that nobody learns by heart, such as 7 · 13 or 38 + 45, does not.
+    - No shortcut gives the answer away: not the last digit, the size, the sign, being the only odd number, or being the only one with a root, without a root or with a log. The wrong answers share these with the right one.
     - Every wrong answer is one that a real mistake or a half-remembered fact leads to.
     - The line after an answer explains the right answer or adds something worth knowing about it. It never mentions a wrong one.
     - The words are plain, and a term that not everyone knows is explained in the question.
