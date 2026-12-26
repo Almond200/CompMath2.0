@@ -6,6 +6,7 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 - *Drawings:* 21 cards and 7 quiz questions have one, such as Ceva's theorem, the tangent and secant, and the circle in the gap between two others. It shows on the page before a set, on both sides of the card and at the end.
 - *One size:* every card is as large as every other, front and back, in all packs, before a pack starts and while it runs. A new browser check measures all of them at four window sizes.
 - *Cards:* each asks for one thing now. 11 were fixed, 6 taken out because they were a procedure or a fact for a quiz, and 11 added for formulas that only a note mentioned, such as the double angle from the cosine alone and the common outer tangent. That makes 192.
+- *Three more quiz questions:* 2⁸, 2⁹, and which number is not the sum of two perfect squares. That makes 368.
 - *A card you want again* returns after four others and once more at the end, not only at the end. Its button says Again this round.
 - *Before a pack:* the list shows each card's question, the cards have the heading Look through the cards, and the choice Name only is gone, because a name alone doesn't say what to recall.
 - *Rules:* CONVENTIONS §16 has what a card asks, the drawings and the card size.
