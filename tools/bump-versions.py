@@ -44,6 +44,8 @@ catalog_sources = {
     "js/contest-facts.js", "js/contest-sources.js", "tools/build-problem-catalog.cjs",
     "js/data/problems/problem-db.js", "js/data/problems/contest-papers.js",
     "js/data/problems/problem-aliases.json", "js/data/problems/difficulty-ratings.js",
+    # Grading notes and voided questions stand in the solution files.
+    "js/data/problems/answer-keys.js", "js/data/problems/answer-keys-more.js", "js/data/problems/answer-keys-short.js",
     "js/data/topic-tree.js", "js/data/curriculum/shelf.js", "js/data/textbook-summary.js",
 }
 for f in files:

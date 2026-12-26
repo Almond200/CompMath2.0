@@ -11,7 +11,12 @@ const root = path.join(__dirname, '..'), args = process.argv.slice(2);
 const TYPES = { html: 'text/html', js: 'text/javascript', css: 'text/css', json: 'application/json', svg: 'image/svg+xml', png: 'image/png', woff2: 'font/woff2' };
 const LIMIT = 12 * 60000;   // one script's time limit
 
-const share = (list, part) => { const [i, n] = part.split('/').map(Number); return list.filter((_, k) => k % n === i - 1); };
+const share = (list, part) => {
+  const [i, n] = /^\d+\/\d+$/.test(part) ? part.split('/').map(Number) : [];
+  // A share that doesn't exist, such as 7/6, would check nothing and still pass.
+  if (!(i >= 1 && i <= n)) { console.error(`There is no share ${part}: write 1/6 to 6/6 for six shares.`); process.exit(1); }
+  return list.filter((_, k) => k % n === i - 1);
+};
 const SHARED = ['js/textbooks.js', 'js/learn-answer.js', 'css'], SAMPLE = ['A1.4', 'G2.2', 'N1.6', 'C2.5'];
 function chapters() {
   global.window = {}; require('../js/data/curriculum/shelf.js');

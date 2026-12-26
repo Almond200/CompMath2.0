@@ -29,7 +29,7 @@ An implication fails only in a case where $P$ is true and $Q$ is false, and so d
 
 When $P\Rightarrow Q$, we say that $P$ is __sufficient__ for $Q$ and that $Q$ is __necessary__ for $P$. A statement that holds in both directions is written "$P$ exactly when $Q$" or $P\Leftrightarrow Q$.
 
-Most statements in this chapter are about every member of a set: every $x$, every function of a certain kind, every integer $n$. Such a statement is disproved by a single __counterexample__, one case in which the hypothesis holds and the conclusion fails. No number of examples proves it.
+Most statements in this chapter are about every member of a set: every $x$, every function of a certain kind, every integer $n$. Such a statement is disproved by a single __counterexample__, one case in which the hypothesis holds and the conclusion fails. Examples do not prove it, unless they cover every member of the set.
 
 {{item:c-converse}}
 

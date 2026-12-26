@@ -285,10 +285,10 @@ Chapter N2.6 turns from exponents to residues of squares. Lucas's theorem return
     },
     "c-lte": {
       kind: "checkpoint",
-      q: String.raw`To which of these does {{ref:thm-lte}} apply with $p=5$?`,
+      q: String.raw`For which expression can you apply {{ref:thm-lte}} directly with $p=5$, using the bases and the exponent exactly as written?`,
       choices: [String.raw`$7^{10}-2^{10}$`, String.raw`$8^{10}-2^{10}$`, String.raw`$10^{10}-5^{10}$`, String.raw`$6^{10}+1$`],
       answer: "A",
-      solution: String.raw`In (A), $5\mid7-2$ and $5\nmid7\cdot2$, so $v_5\left(7^{10}-2^{10}\right)=v_5(5)+v_5(10)=2$. In (B), $5\nmid8-2$. In (C), $5$ divides both numbers. In (D) the sign is wrong: $6^{10}+1$ is not of the form $6^{10}-b^{10}$ for an integer $b$.`
+      solution: String.raw`In (A), $5\mid7-2$ and $5\nmid7\cdot2$, so $v_5\left(7^{10}-2^{10}\right)=v_5(5)+v_5(10)=2$. In (B), $5\nmid8-2$, so the theorem does not apply as written. It does after regrouping: $8^{10}-2^{10}=64^5-4^5$, and $5\mid64-4$. In (C), $5$ divides both numbers. In (D) the sign is wrong: $6^{10}+1$ is not of the form $6^{10}-b^{10}$ for an integer $b$.`
     },
     "open-5": {
       kind: "checkpoint",

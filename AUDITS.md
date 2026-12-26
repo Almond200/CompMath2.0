@@ -4968,6 +4968,38 @@ Ratings and cards are unchanged. No Mark your mistake follow-up is added, so the
 
 The owner made a follow-up the default for every edited problem on 2026-12-24. Every problem with a grading note and every statement or key repair recorded above was checked against `review-guidance.js`. The 223 without a follow-up now have one, with an entry in the review register. This replaces the lines above that say no follow-up was added. No key, card or rating changed. Many answers were recomputed, and all of those agree with their keys. A few problems whose answer depends on an unstated assumption keep their self-check.
 
+## Follow-up audit by the owner's friend (2026-12-26)
+
+Three more reports, on what the first audit changed (snapshot 7609291). They confirm most fixes; the table has what they still found. Each finding was tried or computed first.
+
+| Finding | Correct? | Outcome |
+|---|---|---|
+| Saved answers keep the verdict of an older grader | yes | an answer is graded again when it is shown |
+| Correct and Not correct are too pale on their tints | yes, 3.97 and 3.88 to 1 | darker, over 5 to 1 |
+| Four visible pixels make an example "seen" | yes | most of the statement must be on the screen for a second, in the active tab |
+| Typing a proof does not count as a visit | yes | it does, without a grade |
+| "Accuracy on submitted answers" counts problems | yes | "Solved within two tries" |
+| A stalled Mark your mistake file holds Practice up | yes | Practice opens without it, and the follow-ups join when they arrive |
+| A list with an entry missing gets a general message | yes (G3.3.8) | the message says that an entry is missing; no separate hint, since that would give the case away |
+| **One question in two papers counts as two problems** | yes, and wider than reported: the reports count 764 groups with the same text | 926 more copies linked after comparing every number, choice, key and figure (1,655 in all). Pairs that differ in a number stay apart. `tools/check-twins.cjs` |
+| 22 groups with different ratings | yes, 39 once reworded copies are counted, and 25 with different topics or cards | one rating, topic and card list for each; see below for the four that were mistakes |
+| N2.5.4: the theorem also applies to choice (B) after regrouping | yes, $8^{10}-2^{10}=64^5-4^5$ | the question says "directly" and "as written", and the solution shows the regrouping |
+| 2024 Duke #1: not every number contains all five at first | yes | the solution speaks of the numbers that went into it |
+| 2026 Duke #10: the absolute value is missing | yes; the volumes were right | added, and the follow-up asks why the sign can change |
+| A2.9.1: "No number of examples proves it" | yes, for a finite set it can | corrected, and the same sentence in C1.1.1 |
+| Direct Proof ends with "No linked contest problems yet" | yes, but the card has two exercises of its own | such a card now points to them. The same note covers the 28 taught cards without a contest problem |
+| Offer an unseen question after a first pass | a new study feature | not done; the owner wants none |
+| `add-problems.py --finish` can drop fields, reads `redo: no` as yes, checks less than it writes, and can stop halfway | yes; nothing had been lost | every field left out stays, `yes` is required, `--check` makes the same files, and either all are written or none |
+| Volume reviews and front matter have no check on lists | yes | one rule for all three, `tools/curriculum/answer-rule.cjs` |
+| `browser-checks.cjs 7/6` checks nothing and passes | yes | refused |
+| A changed answer key does not rebuild the solution files | yes | `bump-versions.py` does it |
+| The plan's 840 reviewed problems, the note over MBMT 2015 | yes | dated, and corrected with eleven like it |
+| Shared grading, the size of `app.js`, stored IDs and backup formats | matters of taste, and the reports advise care too | left alone |
+
+**Mistakes found while linking the copies:** 2006 Fermat #21 to #23 had each other's topics, cards and ratings, and 2007 Pascal #18 had #19's. 2016 Utah Junior #17 is D, not E: the official solution finds 8, which is choice (d), and names the wrong letter. The figures of 2004 Lehigh #32 and #40 had lost their shading. The published 2024 MBMT Geometry papers have no diagrams, so the statements of Lower #4 (Upper #2) and Lower #5 say what they showed. All have a brief solution and a follow-up now.
+
+**Left as they are:** three questions stand twice in one textbook, under two contest names: 2008 Pascal #14 and Fermat #8, and 2011 Utah Senior #24 and Junior #28 (N1.5 and N1.9), and 2025 PUMaC B #5 and A #3 (C2.4 and its volume review). Each fits its place, and replacing one means a new problem and a new solution in the book.
+
 ## Audit by the owner's friend (2026-12-25)
 
 Three reports on a snapshot of the app: technical and interface (T), learning (L), repository (C). Each finding is checked for correctness first, and in the subjective ones only what is safe and helpful is done (owner).

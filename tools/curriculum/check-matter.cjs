@@ -28,7 +28,8 @@ for (const b of shelf.books) {
   if (!fs.existsSync(path.join(ROOT, dir, "matter.js"))) continue;
   for (const f of fs.readdirSync(path.join(ROOT, dir)).sort()) if (/\.js$/.test(f)) load(`${dir}/${f}`);
 }
-load("js/data/textbook-summary.js"); load("js/textbooks.js");
+load("js/data/textbook-summary.js"); load("js/textbooks.js"); load("js/learn-answer.js");
+const answerRule = require("./answer-rule.cjs"), LA = win.LearnAnswer;
 const P = win.Textbooks.matter;
 
 // Card ids, as the app builds BY_ID: every object with an id and a name in the card data files.
@@ -72,6 +73,7 @@ for (const b of shelf.books) {
   for (const [id, it] of Object.entries(M.items || {})) {
     if (placed[id] !== 1) err(`front item ${id} is placed ${placed[id] || 0} times`);
     if (!it.answer && !it.proof) err(`front item ${id} has no answer`);
+    answerRule(LA, it).forEach(m => err(`front item ${id}: ${m}`));
     if (!it.solution) err(`front item ${id} has no solution`);
     if (it.hints) err(`front item ${id}: self-check items carry no hints`);
     links(it.q, `front item ${id}`); links(it.solution, `front item ${id}`);
@@ -113,6 +115,7 @@ for (const b of shelf.books) {
     for (const [id, it] of Object.entries(R.items)) {
       if (seen[id] !== 1) err(`review item ${id} is placed ${seen[id] || 0} times`);
       if (!it.answer && !it.proof) err(`review item ${id} has no answer`);
+      answerRule(LA, it).forEach(m => err(`review item ${id}: ${m}`));
       if (!it.solution) err(`review item ${id} has no solution`);
       if (!it.problem && !it.slug) err(`review item ${id} has no statement`);
       if (it.hints && (it.hints.length > 2 || !it.hints.length)) err(`review item ${id} has ${it.hints.length} hints (one or two only)`);
