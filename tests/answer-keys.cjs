@@ -184,6 +184,18 @@ for (const [item, typed, verdict] of [
   try { got = learn.same(learn.read(typed, item), item.answer, item.ordered); } catch (e) { /* sent back */ }
   assert.equal(got, verdict, `${typed} for ${item.answer}`);
 }
+// Degrees inside sin, cos and tan are read as degrees whatever the key looks like, once each, and no mark means radians.
+for (const [typed, key, verdict] of [
+  ['sin(60°)', 'sqrt(3)/2', true], ['sin(pi/3)', 'sqrt(3)/2', true], ['sin(60)', 'sqrt(3)/2', false], ['sin 60°', 'sqrt(3)/2', true],
+  ['\\sin 60^\\circ', 'sqrt(3)/2', true], ['sin(60 degrees)', 'sqrt(3)/2', true], ['sin((30°+30°))', 'sqrt(3)/2', true], ['sin(30°)*pi', 'pi/2', true],
+  ['1/2*6*8*sin(30°)', '12', true], ['6*sin(45°)/sin(30°)', '6sqrt(2)', true], ['20*sin(60°)', '10sqrt(3)', true], ['2sin(60°)', 'sqrt(3)', true],
+  ['tan 45°', '1', true], ['sin(pi/6+30°)', 'sqrt(3)/2', true], ['tan(22 1/2° + 52.5°)', '2+sqrt(3)', true], ['sin(60°°)', 'sqrt(3)/2', null], ['sin(30°), tan 45°', '1/2, 1', true]
+]) {
+  let got = null;
+  try { got = learn.same(learn.read(typed, { answer: key }), key); } catch (e) { /* sent back */ }
+  assert.equal(got, verdict, `${typed} for ${key}`);
+}
+assert(learn.sameExpression('x*sin(30°)', 'x/2', 'x'));
 // Rational values are compared exactly, so a term too small or too large for Number still counts (audit, 2026-12-26).
 for (const [key, wrong, equivalent] of [
   ['1/2^2012', '0', '2^(-2012)'], ['2/3 + (1/4)^2013/3', '2/3', '(2+(1/4)^2013)/3'], ['3 + 1/2^99', '3', '(3*2^99+1)/2^99'],

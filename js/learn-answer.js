@@ -10,10 +10,55 @@
   // \frac{3}{4} or \sqrt{3}, a leading "x = ", 1,000 as one thousand, and "and" or "or"
   // between the items of a list.
   const SUP = { "⁰": "0", "¹": "1", "²": "2", "³": "3", "⁴": "4", "⁵": "5", "⁶": "6", "⁷": "7", "⁸": "8", "⁹": "9", "⁻": "-" };
+  // A degree mark after an angle: °, ^\circ, ^{\circ}, deg or degrees.
+  const degreeMark = String.raw`\s*(?:\^\s*\{\s*\\circ\s*\}|\^\s*\\circ(?![A-Za-z])|[°∘◦]|(?<![A-Za-z])deg(?:rees?)?\b\.?)`;
+  const hasDegree = new RegExp(degreeMark, "i"), degreeMarks = new RegExp(degreeMark, "gi");
+  // sin 60°, sin{60}° or, in its last group, sin( with the bracket still to be matched. No letter stands before the
+  // name (arctan is not tan), except those of pi.
+  const trigCall = new RegExp(String.raw`(?:(?<![A-Za-z])|(?<=pi))(sin|cos|tan)\s*(?:(?:(\d+(?:\s+\d+\s*/\s*\d+|\.\d*)?|\.\d+)|\{\s*(\d+\.?\d*|\.\d+)\s*\})${degreeMark}|([([{]))`, "gi");
+  // Angles marked in degrees inside sin, cos and tan, for the textbooks, Practice and Arena alike. Each becomes ∡(60),
+  // whose value is 60·π/180 and which is shown as 60°. No mark is left inside the call, so no later step converts or
+  // drops it, and sin(60) without a mark stays in radians. A single mark at the end covers the whole argument, so
+  // sin(30+15°) is sin(45°), unless there is a pi in it; otherwise each mark covers the number, name or group before it.
+  function trigDegrees(src) {
+    let text = String(src);
+    if (!hasDegree.test(text) || !/sin|cos|tan/i.test(text)) return text;
+    text = text.replace(/\\(?:left|right)(?![A-Za-z])/g, "");
+    const call = new RegExp(trigCall), depthOf = c => "([{".includes(c) ? 1 : ")]}".includes(c) ? -1 : 0;
+    let out = "", last = 0, match;
+    while ((match = call.exec(text))) {
+      const [all, name, plain, braced, bracket] = match;
+      let end = match.index + all.length, arg;
+      if (bracket) {
+        const open = end;
+        let depth = 1;
+        for (; end < text.length && depth; end++) depth += depthOf(text[end]);
+        if (depth) break;
+        arg = angle(trigDegrees(text.slice(open, end - 1)));
+      } else arg = `∡(${plain || braced})`;
+      out += text.slice(last, match.index) + name + (bracket ? `(${arg})` : ` ${arg}`);
+      last = call.lastIndex = end;
+    }
+    return out + text.slice(last);
+    function angle(argument) {
+      const marked = argument.replace(degreeMarks, "°"), whole = /^([^°]*[^°\s][^°]*)°\s*$/.exec(marked);
+      if (whole && !/pi|π/i.test(whole[1])) return `∡(${whole[1]})`;
+      const [first, ...rest] = marked.split("°");
+      return rest.reduce((done, next) => {
+        let i = done.trimEnd().length;
+        if (/[)\]}]/.test(done[i - 1])) {
+          // Back over the group, and over both groups of \frac{45}{2}, to the name before it.
+          do { let depth = 0; do { depth += depthOf(done[--i]); } while (i > 0 && depth); } while (done[i] === "{" && done[i - 1] === "}");
+          i -= (/\\?[A-Za-z]+\s*$/.exec(done.slice(0, i)) || [""])[0].length;
+        } else i -= /(?:(?<![\w.])\d+\s+\d+\s*\/\s*\d+|[\w.π\\]*)$/.exec(done.slice(0, i))[0].length;
+        return `${done.slice(0, i)}∡(${done.slice(i).trim()})${next}`;
+      }, first);
+    }
+  }
   function normalize(src, symbolic) {
     // A $ between two digits would join them (6$0 read as 60; audit item 167), so it is refused.
     if (/\d\s*\$+\s*\d/.test(String(src))) throw new Error("A $ stands between two digits: remove it.");
-    let s = String(src).trim().replace(/\$/g, "");
+    let s = trigDegrees(src).trim().replace(/\$/g, "");
     s = s.replace(/^[a-z]\s*=\s*/i, "").replace(/=\s*$/, "");
     s = s.replace(/\\left|\\right|\\[,;!:]|\\displaystyle/g, "");
     // LaTeX, innermost first, so nested fractions and roots come out right.
@@ -69,7 +114,7 @@
       if (s.startsWith("sqrt", i)) { out.push({ t: "sqrt" }); i += 4; continue; }
       if (s.startsWith("cbrt", i)) { out.push({ t: "cbrt" }); i += 4; continue; }
       if (s.startsWith("choose", i)) { out.push({ t: "choose" }); i += 6; continue; }
-      const fn = /^(ln|exp|arctan|sin|cos|tan|fib)/.exec(s.slice(i));
+      const fn = /^(ln|exp|arctan|sin|cos|tan|fib|∡)/.exec(s.slice(i));
       if (fn) { out.push({ t: fn[1] }); i += fn[1].length; continue; }
       if (c === variableToken) { out.push({ t: "variable", v: variable }); i++; continue; }
       if (c === "e" && !/[\d_₀-₉]/.test(s[i + 1] || "")) { out.push({ t: "e" }); i++; continue; }
@@ -96,10 +141,12 @@
     }
     return out;
   }
-  const SHOW = { "*": "×", "/": "÷", "-": "−", sqrt: "√", cbrt: "∛", pi: "π" };
+  const SHOW = { "*": "×", "/": "÷", "-": "−", sqrt: "√", cbrt: "∛", pi: "π", "∡": "°" };
   const sym = t => SHOW[t.t] || t.v || t.t;
-  const functions = { ln: Math.log, exp: Math.exp, arctan: Math.atan, sin: Math.sin, cos: Math.cos, tan: Math.tan };
+  const functions = { ln: Math.log, exp: Math.exp, arctan: Math.atan, sin: Math.sin, cos: Math.cos, tan: Math.tan, "∡": x => x * Math.PI / 180 };
   const unaryFunctions = ["sqrt", "cbrt", "fib", ...Object.keys(functions)];
+  // Whether a value is already an angle from degrees: (30°)° would convert it twice.
+  const inDegrees = n => !!n && (n.op === "∡" || (!["sin", "cos", "tan"].includes(n.op) && (inDegrees(n.a) || inDegrees(n.b))));
   const atomTokens = ["num", "variable", "pi", "e", "choose", "(", ...unaryFunctions];
 
   // expr := term (("+" | "-") term)*
@@ -146,7 +193,13 @@
         return display ? { op: t, v, display } : { op: t, v };
       }
       if (t === "pi" || t === "e" || t === "i") { k++; return { op: t }; }
-      if (unaryFunctions.includes(t)) { k++; if (!peek()) throw new Error(`${sym({ t })} needs a number after it.`); return { op: t, a: atom() }; }
+      if (unaryFunctions.includes(t)) {
+        k++;
+        if (!peek()) throw new Error(`${sym({ t })} needs a number after it.`);
+        const a = atom();
+        if (t === "∡" && inDegrees(a)) throw new Error("Write one degree sign for each angle.");
+        return { op: t, a };
+      }
       if (t === "choose") {
         k++;
         eat("(");
@@ -406,6 +459,10 @@
     function piMultiple(node) {
       node = ungroup(node);
       if (node.op === 'pi') return [1n, 1n];
+      if (node.op === '∡') {
+        const degrees = rational(node.a);
+        return degrees && rationalOperation('/', degrees, [180n, 1n]);
+      }
       if (!['neg', '+', '-', '*', '/'].includes(node.op)) return null;
       const a = piMultiple(node.a);
       if (node.op === 'neg') return a && [-a[0], a[1]];
@@ -447,7 +504,7 @@
         const input = rational(node.a);
         return input && input[0] === input[1] ? [0n, 1n] : null;
       }
-      if (node.op === 'exp' || node.op === 'arctan') {
+      if (node.op === 'exp' || node.op === 'arctan' || node.op === '∡') {
         return rational(node.a)?.[0] === 0n ? [node.op === 'exp' ? 1n : 0n, 1n] : null;
       }
       if (['sin', 'cos', 'tan'].includes(node.op)) return rationalTrig(node);
@@ -558,6 +615,10 @@
   // The typeset form. A quotient is drawn as a fraction, so its own brackets are dropped.
   const bare = n => n.op === "()" ? n.a : n;
   function tex(n) {
+    if (n.op === "∡") {
+      const angle = bare(n.a);
+      return "{" + (/^(num|variable|pi)$/.test(angle.op) ? tex(angle) : "\\left(" + tex(angle) + "\\right)") + "}^{\\circ}";
+    }
     if (Object.hasOwn(functions, n.op)) return "\\" + n.op + "\\left(" + tex(bare(n.a)) + "\\right)";
     switch (n.op) {
       case "num": return n.display || n.v;
@@ -673,9 +734,8 @@
   // point keeps its brackets, 30° is π/6 when the key has π, and 25% is 1/4 unless the key is more than 1.
   // `percent` says that the question asks for a percentage, so 12% stands for 12 and never for 12/100.
   const listBrackets = /^(?:\\?\{(.*?)\\?\}|\[(.*)\]|\((.*)\))$/s;
-  const degreeMark = String.raw`\s*(?:\^\s*\{\s*\\circ\s*\}|\^\s*\\circ|[°∘◦]|\bdeg(?:rees?)?\b\.?)`;
   function tidy(src, key, percent = false) {
-    let s = String(src).trim().replace(/\$/g, "");
+    let s = trigDegrees(src).trim().replace(/\$/g, "");
     if (entries(key)) return s;
     const list = readsAsList(key);
     if (list) s = s.replace(/\s*;\s*/g, ", ").replace(/((?:,|\band|\bor)\s*)[a-z]\s*=/gi, "$1");
@@ -689,7 +749,7 @@
     s = s.replace(/(?<![\w.^/])(\d+)\s+(\d+)\s*\/\s*(\d+)(?![\w./^]|\s+\d)/g,
       (mixed, whole, top, bottom) => +top < +bottom ? `(${whole}+${top}/${bottom})` : mixed);
     s = /pi|π/.test(key) ? s.replace(new RegExp("([\\d.]+|\\([^()]*\\))" + degreeMark, "gi"), "($1*pi/180)")
-      : s.replace(new RegExp(degreeMark, "gi"), "");
+      : s.replace(degreeMarks, "");
     if (/%/.test(s)) {
       let most = 0; try { most = Math.max(...readValues(key).map(Math.abs)); } catch (e) { /* no number to compare */ }
       const share = s.replace(/([\d.]+|\([^()]*\))\s*\\?%/g, "($1/100)");
@@ -723,7 +783,7 @@
   // An answer typed for a textbook item, in the form its key is compared in; throws, with what to change, when it
   // can't be read. A sign the question has no use for is refused, not dropped: 8% and 8° are not the difference 8, and
   // 1%00 is not 100. A percent for a key above 1 needs a prompt that asks for a percentage.
-  const signInNumber = new RegExp(String.raw`\d\s*(?:\$+|\\?%|${degreeMark})\s*\d`, "i"), hasDegree = new RegExp(degreeMark, "i");
+  const signInNumber = new RegExp(String.raw`\d\s*(?:\$+|\\?%|${degreeMark})\s*\d`, "i");
   function read(src, it) {
     // 1/0, (-4)^(1/2) and 9^(9^9) can be parsed, but have no value to compare.
     const check = text => parse(text).forEach(node => {
@@ -732,6 +792,8 @@
     if (it.variable) { parse(src, true, false, it.variable); return src; }
     let s = String(src).trim();
     if (signInNumber.test(s)) throw new Error("A sign stands between two digits: remove it.");
+    // Degrees inside sin, cos and tan have a meaning in any question; one that is left stands for the answer itself.
+    s = trigDegrees(s);
     if (hasDegree.test(s) && !/\\circ|°|degree|pi|π/.test([it.answer, it.q, it.problem, it.prompt, it.solution].join(" "))) throw new Error("Enter the number without a degree sign.");
     s = tidy(byName(s, it), it.answer, /percent/i.test(it.prompt || ""));
     if (entries(it.answer)) {
@@ -764,7 +826,7 @@
     return compared >= 3;
   }
 
-  const api = { parse, value, values, toTex, toSymbolicTex, closeOpen, same, tidy, read, incomplete, sameExpression, entries, binomial, fibonacci, exact };
+  const api = { parse, value, values, toTex, toSymbolicTex, closeOpen, trigDegrees, same, tidy, read, incomplete, sameExpression, entries, binomial, fibonacci, exact };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.LearnAnswer = api;
 })(typeof window !== "undefined" ? window : this);
