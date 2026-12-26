@@ -24,6 +24,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | Vercel publishes only main; Quizzes and Flashcards marked final | CHANGELOG | 2026-12-26 |
 | Claude | The friend's audits, updated again: Arena drafts in two tabs, quizzes on small screens, a list's search | CHANGELOG | 2026-12-26 |
 | Claude | The friend's updated audits: degrees in Learn, review advice per problem, a second look at the older findings | 876, 878 | 2026-12-26 |
 | Claude | Seven red browser checks: three repairs on phones, and checks that expected the old words | CHANGELOG | 2026-12-26 |
