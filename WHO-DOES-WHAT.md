@@ -25,7 +25,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
-| Claude | One red line for an answer in the wrong form, in Practice and Arena, in place of the gray tip; Arena doesn't let it be submitted | PRNUM | 2026-12-26 |
+| Claude | One red line for an answer in the wrong form, in Practice and Arena, in place of the gray tip; Arena doesn't let it be submitted | [#837](https://github.com/Almond200/CompMath2.0/pull/837) | 2026-12-26 |
 | Claude | The third set of audits by the owner's friend, checked and worked through | [#836](https://github.com/Almond200/CompMath2.0/pull/836) | 2026-12-26 |
 | Claude | Five inconsistencies in the interface, and the rule that marks where the textbooks look different | [#835](https://github.com/Almond200/CompMath2.0/pull/835) | 2026-12-26 |
 | Claude | The student walk-through and its four repairs: recommended practice at the student's level, a running rated set on Home, the first suggested topic, a tip for number answers with units or words | [#833](https://github.com/Almond200/CompMath2.0/pull/833), [#834](https://github.com/Almond200/CompMath2.0/pull/834) | 2026-12-26 |
