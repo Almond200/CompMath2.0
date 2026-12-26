@@ -6,6 +6,7 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 - *A letter in the textbooks:* where a problem asks for the letter of a choice (about 4,250 problems), the choice's value was marked wrong: "-2" for (E) −2. It now gets "This answer cannot be read yet. Enter the letter of your choice, not its value." and is no try. "E." and "Choice E" count as the letter. A value marked wrong earlier shows no verdict any more.
 - *Time running out in Arena:* when a rated set ends while the student is on another page, a note at the foot of the screen says so for 9 seconds. A running set is also watched after a reload outside Arena; before, it was graded only at the next visit to Arena.
 - *Stray code* in the text of 2010 Utah State Junior 6 and Senior 16, and of C2.9.1.
+- *The Arena check on GitHub* failed after this. The app now reads Arena's saved records as it starts, and the check wrote its old records into a page that was already open. It reloads the page now, as a student opening the app would. The app itself was not at fault.
 
 **An answer in the wrong form is never saved (Claude, 2026-12-26; asked for by the owner).** The red line had three endings, and one of them, "Your previous answer is still saved.", spoke of an answer that was no longer on the screen.
 - *Wording:* the line now always ends with "This value has not been saved.", and says "Leave out units, words and variables." before that where this is the reason. AIME answers get that advice too; they didn't before.
