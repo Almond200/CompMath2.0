@@ -17,7 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| | Nothing is running | | | |
+| Claude | The four repairs from the student walk-through: three are merged, the tip for answers with units or words waits for the owner's look at a screenshot | `claude/project-thread-79xy7t` | 2026-12-26 | In progress |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.
 

@@ -1302,7 +1302,9 @@ window.AppPracticePage = function (app) {
   // How far along a slider is, 0 to 1, for the filled part of its track (css, .rand-diff input).
   const fillSlider = el => el.style.setProperty("--at", (el.value - el.min) / (el.max - el.min || 1));
 
-  function wireTopicPractice(root, initialId, similarTo) {
+  // Opened from a recommendation, a set starts at the student's level until they move the slider.
+  const levelNote = (elo, moved) => Number.isFinite(elo) && !moved ? ` Set near your rating of ${elo}.` : "";
+  function wireTopicPractice(root, initialId, similarTo, elo) {
     const form = root.querySelector("#topic-practice-form");
     if (!form) return;
     const topic = form.elements.topic, count = form.elements.count;
@@ -1324,8 +1326,9 @@ window.AppPracticePage = function (app) {
         const pool = selectedPool(initialId);
         const nearest = pool.reduce((best, p) => Number.isFinite(p.elo) && Math.abs(p.elo - similar.elo) < Math.abs(best - similar.elo) ? p.elo : best, Infinity);
         difficulty.value = problemDifficulty.ranges(pool).findIndex(band => band && nearest >= band.low && nearest <= band.high) + 1;
-      }
+      } else if (Number.isFinite(elo)) difficulty.value = problemDifficulty.levelNear(selectedPool(initialId), elo);
     }
+    const leveled = difficulty.value;
     // The pool a topic draws from under the current contest choice, for the browser checks.
     window.MATH_PRACTICE_POOL = id => selectedPool(id).map(p => p.slug);
     const findTopic = () => {
@@ -1348,7 +1351,7 @@ window.AppPracticePage = function (app) {
       form.querySelector("#topic-band-value").textContent = difficultyLabel();
       difficulty.setAttribute("aria-valuetext", difficultyLabel());
       form.querySelector("#topic-band-note").textContent = match
-        ? problemDifficulty.describe(selectedPool(match.id), DIFFS[difficulty.valueAsNumber], "this topic")
+        ? problemDifficulty.describe(selectedPool(match.id), DIFFS[difficulty.valueAsNumber], "this topic") + levelNote(elo, leveled !== difficulty.value || match.id !== initialId)
         : "Choose a topic to see five similar Elo intervals for the selected contests.";
       let timerNote = "";
       if (similar) {
@@ -1449,7 +1452,7 @@ window.AppPracticePage = function (app) {
     });
   }
   let cardPracticePools = null;
-  function wireCardPractice(root, initialId) {
+  function wireCardPractice(root, initialId, elo) {
     const form = root.querySelector("#card-practice-form");
     if (!form) return;
     const input = form.querySelector("#card-practice-name"), options = form.querySelector("#card-practice-options");
@@ -1470,6 +1473,8 @@ window.AppPracticePage = function (app) {
     // Ordered by the number shown beside each card (shared AMC 10/12 problems counted once), then by name.
     const allCards = () => { const n = new Map(Object.keys(pools).map(id => [id, selectedPool(id).length]));
       return Object.keys(pools).sort((a, b) => n.get(b) - n.get(a) || plain(BY_ID[a].formula.name).localeCompare(plain(BY_ID[b].formula.name))); };
+    if (chosen && Number.isFinite(elo)) band.value = problemDifficulty.levelNear(selectedPool(chosen), elo);
+    const leveled = band.value;
     const level = () => problemDifficulty.levels[band.valueAsNumber].label;
     const pool = () => chosen ? problemDifficulty.filter(selectedPool(chosen), DIFFS[band.valueAsNumber]) : [];
     const menu = window.SuggestList(input, options, {
@@ -1504,7 +1509,7 @@ window.AppPracticePage = function (app) {
       form.querySelector("#card-band-value").textContent = level();
       band.setAttribute("aria-valuetext", level());
       form.querySelector("#card-band-note").textContent = chosen
-        ? problemDifficulty.describe(selectedPool(chosen), DIFFS[band.valueAsNumber], "this card")
+        ? problemDifficulty.describe(selectedPool(chosen), DIFFS[band.valueAsNumber], "this card") + levelNote(elo, leveled !== band.value || chosen !== initialId)
         : "Choose a card to see five similar Elo intervals for the selected contests.";
       status.textContent = chosen ? `${ps.length.toLocaleString("en-US")} matching problem${ps.length === 1 ? "" : "s"} available.` : input.value.trim() ? "Choose a card from the suggestions." : "";
       submit.disabled = generating || !ps.length;

@@ -352,6 +352,12 @@
       if (calibration || !answered(event)) continue;
       for (const id of event.subjects) lastWorked.set(id, event.at);
     }
+    // Placement gives every subject the same rating, so its answers decide until a subject has rated
+    // results of its own: how far each fell short of the score its problems' ratings predict.
+    const shortfall = id => {
+      const placed = stats.points.filter(p => p.calibration && answered(p.event) && p.event.subjects.includes(id));
+      return -placed.reduce((sum,p) => sum + residual(p.event,stats.baseline.rating),0) / (placed.length + 2);
+    };
     const strongest = Math.max(...SUBJECTS.map(id => stats.subjects.get(id)?.rating ?? stats.overall.rating));
     let best = SUBJECTS[0], bestPriority = -Infinity;
     for (const id of SUBJECTS) {
@@ -362,7 +368,8 @@
       const timeAway = Math.min(1, Math.max(0, idleDays / 14));
       const provisional = Math.max(0, 1 - wins / SUBJECT_PROVISIONAL);
       // Coverage and time away can outweigh an Elo gap so one weak subject does not monopolize training.
-      const priority = 0.40 * eloGap + 0.25 * coverageGap + 0.20 * timeAway + 0.15 * provisional;
+      const priority = 0.40 * eloGap + 0.25 * coverageGap + 0.20 * timeAway + 0.15 * provisional +
+        (count ? 0 : 0.10 * shortfall(id));
       if (priority > bestPriority) { best = id; bestPriority = priority; }
     }
     return best;

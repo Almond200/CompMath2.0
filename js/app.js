@@ -1662,9 +1662,10 @@
     m = location.hash.match(/^#\/practice\/set(?:\/([^/]+)(?:\/(review)(?:\/(\d+))?)?)?$/);
     if (m) return { type: "space", name: "practice", practiceSet: true,
       practiceSetId: m[1], practiceReview: !!m[2], practiceReviewIndex: m[3] == null ? null : Number(m[3]) - 1 };
-    m = location.hash.match(/^#\/practice\/(card|topic)\/([\w.-]+)(?:\?similar=([\w.-]+))?$/);
+    m = location.hash.match(/^#\/practice\/(card|topic)\/([\w.-]+)(?:\?(?:similar=([\w.-]+)|elo=(\d{1,4})))?$/);
     if (m && (m[1] === "card" ? BY_ID[m[2]] : TOPIC_NODES.has(m[2]))) {
-      return { type: "space", name: "practice", practiceMode: m[1], practiceId: m[2], similarTo: m[1] === "topic" ? m[3] : undefined };
+      return { type: "space", name: "practice", practiceMode: m[1], practiceId: m[2], similarTo: m[1] === "topic" ? m[3] : undefined,
+        practiceElo: m[4] ? Number(m[4]) : undefined };
     }
     // The parts of Practice and Learn that other pages link to have addresses, so Back, a reload or a
     // copied link opens the page at that part.
@@ -4633,6 +4634,23 @@
       </div>
     </section>`;
   }
+  // A timed Arena set keeps its clock while the student is elsewhere, so Home offers it first.
+  function showRunningSet(board, session) {
+    if (!session || session.closed || session.placement) return;
+    const subject = TOPIC_NODES.get(session.focus);
+    board.querySelector(".hm-resume .rc-list").insertAdjacentHTML("afterbegin", `<a class="rc-row" data-tint="arena" href="#/arena/session">
+      ${uiIcon("arrow-right")}
+      <span class="rc-name">Resume rated set<small>${subject ? topicLabel(subject) : "Mixed subjects"}<span data-home-clock></span></small></span></a>`);
+    if (!session.round) return;
+    const clock = board.querySelector("[data-home-clock]");
+    const tick = () => {
+      const seconds = Math.ceil(window.Arena.remainingMs(session) / 1000);
+      clock.textContent = seconds > 0 ? ` · ${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")} left` : " · Time is up, see your results";
+      return seconds > 0;
+    };
+    if (!tick()) return;
+    const timer = setInterval(() => { if (!clock.isConnected || !tick()) clearInterval(timer); }, 1000);
+  }
   async function wireLandingProgress(board) {
     const progress = board.querySelector("[data-home-progress]");
     const arenaLink = board.querySelector("[data-home-arena-link]");
@@ -4649,6 +4667,7 @@
       return;
     }
     if (!board.isConnected) return;
+    showRunningSet(board, arenaState.session);
     const activePlacement = arenaState.session?.placement && !arenaState.session.closed;
     const stats = arena.ratings(arenaState.events, activePlacement ? arenaState.session.id : null);
     if (!stats.baseline) {
@@ -4675,10 +4694,12 @@
       if (!board.isConnected) return;
       const rated = history.filter(studyEventIncluded);
       const rows = arena.studyRecommendations(rated, slug => PROBLEM_BY_SLUG[slug], Date.now(), row => studyItem(row)).slice(0, 2);
+      const ratingIn = id => stats.subjects.get(topicPath(id)[0]?.id)?.rating ?? stats.overall.rating;
       recommendations.innerHTML = rows.length ? `<div class="hm-recommendations">${rows.map(row => {
           const example = row.examples[0];
           const review = studyReviewHash(example);
-          const practice = row.kind === "topic" ? topicPracticeLink(row.id) : row.kind === "card" ? cardPracticeLink(row.id, "Practice this card") : "";
+          const practice = row.kind === "topic" ? topicPracticeLink(row.id, undefined, ratingIn(row.id)) :
+            row.kind === "card" ? cardPracticeLink(row.id, "Practice this card", undefined, ratingIn(window.MATH_TOPIC_HOMES[row.id])) : "";
           return `<article class="arena-study-row"><strong>${studyItem(row).link}</strong>
             <div class="hp-mine-foot"><a href="${review}">Review problem</a>${practice || ""}</div></article>`;
         }).join("")}</div>` : '<p class="hp-empty">Recommendations appear as your Arena results show what to review.</p>';
@@ -4903,7 +4924,7 @@
       reviewExplanation: practiceExplanationHtml,
       mistakeReviewHtml: (outcome, retry) => mistakeReviewHtml(activity.canMarkMistake(outcome, retry), {solvedOnRetry:outcome === "correct" && retry}),
       nextStepsHtml, wireMistakeReview, studyTypeFilterHtml, studyItem,
-      studyCardPractice: id => cardPracticeLink(id, "Practice this card"),
+      studyCardPractice: (id, elo) => cardPracticeLink(id, "Practice this card", undefined, elo),
       loadExplanation: p => Promise.all(solutionRequirements([p.year])),
       showPrompt: (p, hideCredit) => showStatement(p, ".arena-st", true, hideCredit),
       choices: practiceAnswerChoices, exactLabel: practiceExactLabel, keypad: practiceMathKeysHtml, wireKeys: wirePracticeMathKeys,
@@ -5002,10 +5023,10 @@
     }
     if (name === "practice") body += pastPracticeHtml();
     $content.innerHTML = `<div class="space-home">${body}</div>`;
-    wireTopicPractice($content, route.practiceMode === "topic" ? route.practiceId : null, route.similarTo);
+    wireTopicPractice($content, route.practiceMode === "topic" ? route.practiceId : null, route.similarTo, route.practiceElo);
     wireConceptPractice($content);
     wireMockPractice($content);
-    wireCardPractice($content, route.practiceMode === "card" ? route.practiceId : null);
+    wireCardPractice($content, route.practiceMode === "card" ? route.practiceId : null, route.practiceElo);
     wireContestFinder($content);
     wireShelfMore($content);
     wirePracticeHistory($content);

@@ -2,6 +2,11 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Three repairs from the student walk-through (Claude, 2026-12-26; asked for by the owner).** The app was used as a beginner, an AMC student and an AIME student would.
+- *Recommended practice* starts at the student's level. The links in Home's Recommended for you and Arena's What to study opened Practice at Any difficulty, so a student rated 777 got problems up to 3400. They open at the difficulty nearest the student's rating now, and the slider can still be moved.
+- *A timed Arena set that is still running* is the first row under Continue studying on the home page, with the time left. Its clock ran on unseen before, and unanswered problems cost rating.
+- *Suggested next topic:* right after placement it was always Algebra, because placement gives all four subjects the same rating. The placement answers decide now: the subject that fell furthest short of what its problems' ratings predict. The first rated set's Subject choice starts there too.
+
 **Every guide read in full, and compared with the others and the app (Claude, 2026-12-26; owner's request).** All the Markdown files that hold rules or say how things stand were read from beginning to end. A sentence that no longer matched the app was corrected from the app, not from memory.
 - *Two files said different things.* These now agree:
   - A problem that waits for a new card cites only the cards its solution really uses. CLAUDE.md had said "the nearest card", CONVENTIONS §11 "never a card the problem does not use".

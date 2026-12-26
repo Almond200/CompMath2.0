@@ -17,6 +17,13 @@ assert.equal(problems.filter(p => p.source === 'manual').length, data.meta.manua
 for (const p of problems) assert.ok(Number.isFinite(p.elo) && p.elo >= 0 && p.elo <= 10000, p.ref);
 for (const id of Object.keys(data.ratings)) assert.ok(problems.some(p => p.slug === id), 'no orphan rating: ' + id);
 assert.equal(D.ratingFor('unknown', data), null);
+// A recommended set opens at the nearest level that can fill it.
+const spread = [800,820,840,860,880,1300,1700,2100,2500,2800].map((elo,i) => ({slug:'s' + i, elo}));
+assert.equal(D.levelNear(spread,777),1);
+assert.equal(D.levelNear(spread,2790),1,'only the first interval holds five');
+assert.equal(D.levelNear(spread,2790,1),5);
+assert.equal(D.levelNear(spread,NaN),0);
+assert.equal(D.levelNear([],777),0);
 // Published ratings are not silently replaced with paper-position estimates.
 assert.equal(data.ratings['1988-ajhsme-1'].source, 'live');
 // Shared 2026 AMC 10/12 questions have identical authored estimates.
