@@ -127,13 +127,13 @@ window.AppStudySets = function (app) {
   }
   // A card in a list: its name, which leads to the reference card, and what it asks, so that the formula beside it is complete.
   const askedHtml = item => `${BY_ID[item.card] ? `<a href="#/f/${item.card}">${escapeAttr(item.name)}</a>` : escapeAttr(item.name)}<small>${mathHtml(item.q)}${item.given ? ` ${mathHtml(`$${item.given}$`)}` : ""}</small>`;
+  // "Which of these" says nothing without the choices, so a list shows them too, in size order.
+  const choicesHtml = item => /^Which of these/.test(item.q) ? `<small>${item.a.slice().sort((x, y) => x - y).join(", ")}</small>` : "";
   // Every question or formula of the set in one list, without the answers until the reader asks for them.
   function drawList() {
     const { kind, set, answers } = shown, quiz = kind === "quiz";
-    // "Which of these" says nothing without the choices, so they are listed too, in size order.
-    const choices = item => /^Which of these/.test(item.q) ? `<small>${item.a.slice().sort((x, y) => x - y).join(", ")}</small>` : "";
     const row = item => quiz
-      ? `<li><div class="qf-row"><span>${set.ask ? big(item.q) : mathHtml(item.q)}${figHtml(item)}${choices(item)}</span>${answers ? `<strong>${big(item.a[0])}</strong>` : ""}</div>${answers ? `<p>${mathHtml(item.why)}</p>` : ""}</li>`
+      ? `<li><div class="qf-row"><span>${set.ask ? big(item.q) : mathHtml(item.q)}${figHtml(item)}${choicesHtml(item)}</span>${answers ? `<strong>${big(item.a[0])}</strong>` : ""}</div>${answers ? `<p>${mathHtml(item.why)}</p>` : ""}</li>`
       : `<li><div class="qf-row"><span>${askedHtml(item)}</span>${answers ? `<strong class="qf-fit">${big(item.f)}</strong>` : ""}</div></li>`;
     $content.querySelector(".qf-list").innerHTML = `<header><h2>${quiz ? set.ask ? escapeAttr(set.ask) : "Questions" : "Formulas in this pack"}</h2>
         <button type="button" class="hp-btn hp-btn-soft" data-qf="answers" aria-pressed="${answers}">${answers ? "Hide" : "Show"} ${quiz ? "answers" : "formulas"}</button></header>${quiz ? "" : `
@@ -278,7 +278,9 @@ window.AppStudySets = function (app) {
     run.results.push(choice === 0);
     if (choice !== 0) run.missed.push(run.queue[run.at]);
     showAnswer();
-    $content.querySelector(".qf-verdict").focus({ preventScroll: true });   // off the answer, so that Enter goes on and nothing is outlined
+    const verdict = $content.querySelector(".qf-verdict");
+    verdict.focus({ preventScroll: true });   // off the answer, so that Enter goes on and nothing is outlined
+    verdict.scrollIntoView({ block: "nearest" });   // on a low screen it can be behind the top bar; the page stays still when it isn't
   }
   function next() {
     run.picked = null;
@@ -347,7 +349,7 @@ window.AppStudySets = function (app) {
     const { set, items, missed } = run, quiz = run.kind === "quiz", n = items.length;
     const rows = missed.map(i => {
       const item = set.items[i], name = !quiz ? askedHtml(item) : set.ask ? big(item.q) : mathHtml(item.q);
-      return `<li${quiz && set.ask ? "" : ' class="qf-words"'}><span>${name}${figHtml(item)}</span><span class="qf-fact qf-fit">${big(quiz ? item.a[0] : item.f)}</span></li>`;
+      return `<li${quiz && set.ask ? "" : ' class="qf-words"'}><span>${name}${figHtml(item)}${quiz ? choicesHtml(item) : ""}</span><span class="qf-fact qf-fit">${big(quiz ? item.a[0] : item.f)}</span></li>`;
     }).join("");
     return `<section class="sh-section qf-done">
         <h2 tabindex="-1" data-qf-focus>${quiz ? `${n - missed.length} of ${n} correct` : n === 1 ? "1 card done" : `All ${n} cards done`}</h2>

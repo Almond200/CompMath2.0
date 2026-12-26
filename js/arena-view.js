@@ -654,7 +654,9 @@
   }
   const questionPrompt = (ctx, p, external) => external ? ctx.paperPrompt(p) :
     `<div class="arena-st" data-slug="${p.slug}"><div class="prob-statement"></div></div>`;
-  function showQuestion(ctx, box, id, p, slot, commit, isPlacement = false) {
+  // `onSaved` runs after each saved change of the draft. Returns, while the problem is open, how to save the draft again
+  // and how to take over one that another tab saved.
+  function showQuestion(ctx, box, id, p, slot, commit, onSaved, isPlacement = false) {
     const exact = grade.exactKey(p.slug), numeric = !exact && /^\d+$/.test(grade.officialKey(p.slug) || '');
     const locked = !!slot.outcome, retry = !!slot.firstMiss;
     // A draft in the wrong form, saved before 2026-12-26, isn't shown: nothing is saved in that form now.
@@ -693,12 +695,17 @@
     const choices = [...form.querySelectorAll('[data-practice-answer]')], multi = grade.allowsMultipleChoices(p.slug);
     const clear = form.querySelector('[data-clear]');
     if (!opened) (input || choices[0])?.focus({preventScroll:true});
-    let draft = savedDraft, busy = false;
+    let draft = savedDraft, saved = slot.draft || '', edits = 0, takingOver = false, busy = false;
     // An answer in the wrong form can't be submitted, so it never uses up a try, and it isn't saved.
     const showAnswerForm = input && ctx.watchAnswerForm(input, p.slug);
     const canSubmit = () => !!gradeAnswer(p.slug, draft);
     const showForm = () => showAnswerForm?.(!draft.trim() || canSubmit());
-    const saveDraft = () => A.saveDraft(id, p.slug, !input || canSubmit() ? draft : '', retry);
+    const saveDraft = async () => {
+      const value = !input || canSubmit() ? draft : '';
+      await A.saveDraft(id, p.slug, value, retry);
+      saved = value;
+      if (form.isConnected) onSaved(value);
+    };
     showForm();
     function writeDraft(value) {
       draft = value;
@@ -707,6 +714,8 @@
       status.textContent = '';
       showForm();
       choices.forEach(b => b.setAttribute('aria-checked', String(draft.includes(b.dataset.practiceAnswer))));
+      if (takingOver) return;
+      edits++;
       saveDraft().catch(() => saveError(form));
     }
     for (const button of choices) button.onclick = () => {
@@ -742,7 +751,18 @@
       if (await ctx.confirm({title:'Give up on this problem?', text:'This counts as a miss and can lower your rating.', ok:'Give up'}))
         finish({outcome:'incorrect', answer:''});
     };
-    if (isPlacement) return saveDraft;
+    // Another tab may have saved a different draft. The box shows it, because it is the one that will be graded; it isn't
+    // saved again, which could undo what is being typed there. Text typed here since `read` began is newer and stays.
+    async function takeOver(read) {
+      const before = edits, stored = await read();
+      if (stored === undefined || edits !== before || stored === saved || !form.isConnected) return;
+      saved = stored;
+      takingOver = true;
+      if (input) { input.value = stored; input.dispatchEvent(new Event('input')); }
+      else writeDraft(stored);
+      takingOver = false;
+    }
+    return {saveDraft, takeOver};
   }
   function estimatedDifficulty(items) {
     const average = items.reduce((sum,item) => sum + item.elo,0) / items.length;
@@ -806,6 +826,11 @@
     tick();
   }
   let roundController;
+  // Set while a problem of a set is open: shows the drafts as they are stored. js/app.js calls it when another tab saved
+  // one, and coming back to this tab does too, since a tab asleep in the background can miss that.
+  let showStoredDrafts = null;
+  const draftsChanged = () => showStoredDrafts?.().catch(() => {});   // the next save or Submit set reports a storage failure
+  document.addEventListener('visibilitychange',() => { if (!document.hidden) draftsChanged(); });
   function placementEstimate(state) {
     const points = A.placementStats(state).points;
     const current = points.at(-1), previous = points.at(-2);
@@ -869,7 +894,26 @@
     const onLeave = () => controller.abort();
     window.addEventListener('hashchange',onLeave,{once:true,signal:controller.signal});
     let finishing = false, saveFailed = false, latest = state;
-    let savePlacementDraft;
+    let question;
+    // A number says whether a draft is saved, unless it already shows a result.
+    function markDraft(i, draft) {
+      const tile = nav.querySelector(`[data-problem-index="${i}"]`);
+      if (!tile || tile.dataset.result) return;
+      tile.classList.toggle('practice-answered',!!draft);
+      tile.setAttribute('aria-label',`Problem ${i+1+placementOffset}, ${draft ? 'Draft saved' : 'Unanswered'}`);
+    }
+    showStoredDrafts = async () => {
+      if (!box.isConnected || finishing) return;
+      let items;
+      const read = async () => {
+        const {session} = await A.read();
+        if (session?.id !== id || session.closed) return;
+        items = session.round.items;
+        return items[index]?.slug === item.slug ? items[index].draft || '' : undefined;
+      };
+      await (question ? question.takeOver(read) : read());
+      if (box.isConnected) items?.forEach((row,i) => markDraft(i,row.draft));
+    };
     async function submit() {
       if (finishing || !box.isConnected) return;
       finishing = true;
@@ -905,7 +949,7 @@
     if (savePlacement) savePlacement.onclick = async () => {
       savePlacement.disabled = true;
       try {
-        await savePlacementDraft?.();
+        await question?.saveDraft();
         if (box.isConnected) location.hash = homeUrl;
       } catch {
         saveError(nav);
@@ -919,6 +963,7 @@
         const current = await A.read();
         if (!box.isConnected || finishing) return;
         if (current.session?.id !== id || current.session.closed) { ctx.refresh(); return; }
+        await showStoredDrafts();
         if (A.roundComplete(current.session) || await ctx.confirm({title:'Submit this set?',
           text:'Saved answers will be graded. Any unanswered problems count as misses.',
           ok:'Submit set',signal:controller.signal})) submit();
@@ -934,7 +979,7 @@
     const lastPlacementProblem = () => round.adaptive ? round.items.length >= s.length :
       latest.session.round.items.every(row => row.outcome);
     function showSlot(slot) {
-      savePlacementDraft = showQuestion(ctx, box, id, p, slot, async result => {
+      question = showQuestion(ctx, box, id, p, slot, async result => {
         latest = await A.change(st => A.checkRoundAnswer(st,id,item.slug,result,Date.now(),!!slot.firstMiss));
         if (!box.isConnected || finishing) return;
         const updated = latest.session?.id === id && latest.session.round?.items[index];
@@ -955,7 +1000,7 @@
           nav.querySelector('[data-arena-finish-note]').hidden = false;
           watchDeadline(ctx,latest.session);
         }
-      }, s.placement);
+      }, draft => markDraft(index,draft), s.placement);
       if (nextButton) {
         nextButton.disabled = !slot.outcome;
         nextButton.textContent = lastPlacementProblem() && slot.outcome ? 'See results' : 'Next problem';
@@ -1053,5 +1098,5 @@
       <section class="sh-section">${studyHeading}${studyHtml(ctx,rows)}</section>
       <section class="sh-section"><h3>Problem 1</h3>${questionPrompt(ctx,p,external)}</section></div></div>`;
   }
-  window.ArenaView = { render, watchDeadline, ratingPreview, settingsPreview };
+  window.ArenaView = { render, watchDeadline, draftsChanged, ratingPreview, settingsPreview };
 })();

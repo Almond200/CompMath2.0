@@ -245,6 +245,22 @@ The owner’s shadow follow-up retains contrast colours and visible keyboard ind
 A problem counts as multiple choice when its official key is a letter, or, without a key, when its contest's papers are five-option multiple choice (`MC_FAMS`: AMC 8, 10, 12, the three UKMT challenges, Pascal, Cayley, Fermat, UMD HSMC Part I, Columbus State, Utah State; Utah's instructions say so, the others were read when they were filed). Exact-value extras and AIME keys are short answer. With the box ticked, the AMC formats draw only multiple-choice questions and the AIME only short-answer ones (15,490 eligible questions become 9,521 and 5,969 at the time of writing). Paper-only multiple-choice questions (UKMT, CEMC and the others linked to their papers) are still answered by typing the paper's answer and checked against the official solution, as before. Checked in light and dark: the box shows only for Generate a mock, its label follows the format, the source chips narrow, a generated set opens; `tests/mock-contests.cjs`, `check-accessibility.cjs`, `check-practice-actions.cjs` and `check-contest-page.cjs` pass.
 
 
+## Second update of the final audits by the owner's friend (2026-12-26)
+
+The three files again, with a new last part against 3a58152, and a few minutes later once more with a recheck of the same revision. Each finding was reproduced on `main` first, except where noted, and tried again afterwards.
+
+| Finding | Correct? | Outcome |
+|---|---|---|
+| T11, R8 a rated set in two tabs grades an answer that the first tab doesn't show | yes | the tab shows the saved draft on a change, on return and before Submit set asks. A half-typed answer in the wrong form gives way to it, because only the saved one is graded |
+| T11 mark a conflict, or let the student choose | taste | not done: both answers are the same student's, and the newest one is on the screen before anything is graded |
+| T11 the number above the set says Unanswered after an answer, and Draft saved after clearing it | yes, in one tab too | it changes with every save |
+| T12 the top bar hides a quiz's verdict at 667 × 375 | yes, on all 26 questions tried | the page scrolls just enough, also when the time runs out |
+| T13 the count of a timed quiz is cut off at 320 px with Larger text | yes in the same two quizzes; here it ran 5 to 6 px past the text's edge without losing a digit | clock and count wrap below the name together |
+| L8, R9 results repeat "Which of these is prime?" without the choices | yes, 20 questions | the choices stand under the question |
+| L8 the explanation on demand on the results page | taste | not done: it was shown right after the answer, and Show answers on the quiz's page has all of them |
+| T14 a click right after changing a list's search adds the card of the search before | yes; called safe to defer | fixed all the same, in three lines: such a click adds nothing |
+| Earlier findings T1 to T10 are fixed; 388 quiz keys are right | not tried again | nothing to do |
+
 ## Update of the final audits by the owner's friend (2026-12-26)
 
 The three files of the final set, each with a new last part against 9fee53e that replaces its earlier priorities. Both new findings are real; each was reproduced on `main` first and tried again afterwards.

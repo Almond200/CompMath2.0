@@ -1,6 +1,6 @@
 // The cards and questions of Learn's packs and quizzes in a real browser, at a laptop's, a short window's and a phone's size:
 // every card of every pack has the same size, front and back, holds all of its content, and nothing makes the page wider than
-// the screen. Pictures of a card and a question with a drawing go to UI_ARTIFACT_DIR when it is set.
+// the screen. A quiz's verdict and count are also looked at on a low and on the narrowest phone. Pictures of a card and a question with a drawing go to UI_ARTIFACT_DIR when it is set.
 //   COMPMATH_URL=http://localhost:8765 node tools/check-study-look.cjs
 const { chromium } = require('playwright'), path = require('path'), fs = require('fs');
 const base = process.env.COMPMATH_URL || 'http://localhost:8765', dir = process.env.UI_ARTIFACT_DIR, fails = [], notes = [];
@@ -8,7 +8,7 @@ const SIZES = [['wide', 1512, 860], ['short', 1366, 640], ['phone', 390, 844], [
 (async () => {
   const browser = await chromium.launch({ executablePath: process.env.CHROME || undefined });
   if (dir) fs.mkdirSync(dir, { recursive: true });
-  await Promise.all(SIZES.map(async ([name, width, height]) => {
+  const sizes = Promise.all(SIZES.map(async ([name, width, height]) => {
     const phone = width < 600, context = await browser.newContext({ viewport: { width, height }, isMobile: phone, hasTouch: phone, reducedMotion: 'reduce' });
     const page = await context.newPage();
     page.on('pageerror', e => fails.push(`${name}: ${e.message}`));
@@ -65,10 +65,46 @@ const SIZES = [['wide', 1512, 860], ['short', 1366, 640], ['phone', 390, 844], [
     }
     await context.close();
   }));
+  // Beside them, a low, wide phone: after an answer given from the bottom of the page, the verdict stands clear of the top bar.
+  // The narrowest phone with Larger text: the clock and the count stay inside the page at the tenth question of every quiz.
+  await Promise.all([['low', 667, 375], ['larger', 320, 690]].map(async ([name, width, height]) => {
+    const context = await browser.newContext({ viewport: { width, height }, isMobile: true, hasTouch: true, reducedMotion: 'reduce' }), page = await context.newPage();
+    page.on('pageerror', e => fails.push(`${name}: ${e.message}`));
+    await page.goto(`${base}/#/learn/quiz/radians-practice`); await page.waitForSelector('.qf-set');
+    if (name === 'larger') {
+      await page.evaluate(() => { const saved = JSON.parse(localStorage.getItem('mq-settings') || '{}'); localStorage.setItem('mq-settings', JSON.stringify({ ...saved, prefs: { ...saved.prefs, text: 'large' } })); });
+      await page.reload(); await page.waitForSelector('.qf-set');
+      if (await page.locator('html').getAttribute('data-text') !== 'large') fails.push('larger: the text size was not set');
+    }
+    const quizzes = name === 'low' ? ['radians-practice'] : await page.evaluate(() => MATH_STUDY_SETS.quizzes.map(quiz => quiz.id));
+    for (const id of quizzes) {
+      await page.goto(`${base}/#/learn/quiz/${id}`); await page.waitForSelector('.qf-set');
+      await page.click('[data-qf-value="15"]'); await page.click('[data-qf="start"]'); await page.waitForSelector('.qf-quiz');
+      const out = await page.evaluate(async low => {
+        const out = [], wait = ms => new Promise(done => setTimeout(done, ms));
+        for (let i = 1; i <= 10; i++) {
+          const count = document.createRange(), bar = document.querySelector('.qf-bar').getBoundingClientRect();
+          count.selectNodeContents(document.querySelector('.qf-count'));
+          const over = Math.round(count.getBoundingClientRect().right - bar.right);
+          if (over > 0) out.push(`question ${i}: the count is ${over}px outside the page`);
+          if (low) scrollTo(0, 1e5);
+          document.querySelector('[data-qf-pick="1"]').click();
+          await wait(50);
+          const hidden = Math.round(document.querySelector('.topbar').getBoundingClientRect().bottom - document.querySelector('.qf-verdict').getBoundingClientRect().top);
+          if (low && hidden > 0) out.push(`question ${i}: the top bar covers ${hidden}px of the verdict`);
+          await wait(310); document.querySelector('.qf-steps').click();
+        }
+        return out;
+      }, name === 'low');
+      out.forEach(text => fails.push(`${name}, ${id}, ${text}`));
+    }
+    await context.close();
+  }));
+  await sizes;
   await browser.close();
   const github = process.env.GITHUB_ACTIONS;
   notes.forEach(text => console.log(github ? `::notice::${text}` : text));
   fails.slice(0, 40).forEach(text => console.log(github ? `::error::${text}` : text));
-  console.log(fails.length ? `${fails.length} problems` : 'OK - every card has one size and holds its content');
+  console.log(fails.length ? `${fails.length} problems` : 'OK - every card has one size and holds its content, and a quiz shows its verdict and count');
   process.exit(fails.length ? 1 : 0);
 })();

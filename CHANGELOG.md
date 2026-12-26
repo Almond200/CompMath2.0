@@ -2,6 +2,14 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Arena in two tabs, and three repairs to quizzes (Claude, 2026-12-26; from the friend's updated audits, asked for by the owner).**
+- *Arena:* with one rated set open in two tabs, a tab could show 8 while the other had saved 7, and Submit set graded the 7. A tab now shows the answer saved last, when it changes, when the reader comes back to the tab, and before Submit set asks. Answers typed in one tab are never undone by the other.
+- *The numbers above an Arena set* say Draft saved or Unanswered as soon as an answer is typed or cleared, in color and to a screen reader. Before, they changed only on the next visit to the problem.
+- *Quizzes on a low screen,* such as a small phone held sideways: the top bar covered Correct or Incorrect and the start of the explanation. The page moves just enough to show them.
+- *Quizzes on the narrowest phones with Larger text:* the clock and the count, such as 10 of 26, go below the name of the quiz when they don't fit beside it.
+- *The end of a quiz* lists the four choices of a missed "Which of these" question (20 questions), as the page before the quiz does.
+- *Adding to a list by search:* a click in the split second after the search text changed added the card of the search before. Now it adds nothing and shows the new results.
+
 **Review advice stays with its own problem (Claude, 2026-12-26; from the friend's updated audits, asked for by the owner).** After misses on two problems that share a card, a result could show one problem and the review task of the other, even one from a later set.
 - *Results* of Arena and Practice show the task chosen for that problem in that set, or only the link when none was chosen or it was cleared. The order of what to study still looks at every set.
 - *What to study* in Arena had the same mix-up. Where a recommendation names several problems, each task now says which one it is for.

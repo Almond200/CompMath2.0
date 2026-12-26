@@ -83,9 +83,19 @@ if(process.env.PART!=='addresses')for(const theme of ['light','dark'])for(const 
   const place=await page.locator('#'+id).evaluate(el=>({top:el.getBoundingClientRect().top,end:innerHeight+scrollY>=document.documentElement.scrollHeight-2}));
   assert(place.top>=0&&(place.top<300||place.end)&&place.top<800,`${h} opens at its part: ${JSON.stringify(place)}`);
  }
+ // Adding to a list by search: a click on a row of the search before adds nothing, and the next one adds what it shows, once.
+ await page.goto(base+'/#/list/starred');await page.locator('.list-add-input').fill('angle bisector theorem');
+ const before=await page.locator('.list-add-row').first().getAttribute('data-list-add-id');
+ const added=()=>page.evaluate(()=>JSON.parse(localStorage.getItem('mq-lists')||'{"items":[]}').items.find(l=>l.id==='starred')?.ids||[]);
+ const had=await added();
+ await page.evaluate(()=>{const input=document.querySelector('.list-add-input');input.value='quadratic formula';input.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('.list-add-row').click();});
+ assert.deepEqual(await added(),had,'the card of the search before is not added');
+ const row=page.locator('.list-add-row').first(),wanted=await row.getAttribute('data-list-add-id');assert.notEqual(wanted,before);
+ await row.click();const now=await added();assert.equal(now.length,had.length+1);assert(now.includes(wanted));
+ assert.equal(await page.locator('.list-add-input').inputValue(),'quadratic formula');
  // A built-in list has no editor: its address opens the list.
  await page.goto(base+'/#/list/route-amc-geometry/edit');await at('#/list/route-amc-geometry','.list-section');assert.equal(await page.locator('.ge').count(),0);
  assert.deepEqual(errors,[]);await page.close();
 }
-console.log('the group editor address, list sidebars, the textbook chapter rail and the All cards letter row (Special:AllCards): passed');
+console.log('the group editor address, list sidebars, the textbook chapter rail, adding to a list by search and the All cards letter row (Special:AllCards): passed');
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});
