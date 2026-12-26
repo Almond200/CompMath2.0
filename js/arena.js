@@ -80,14 +80,20 @@
   }
   function merge(a, b) {
     const own = validate(a ?? blank()), other = validate(b ?? blank());
-    const unique = new Map();
-    for (const event of [...own.events, ...other.events].sort((x, y) => x.at - y.at || x.session.localeCompare(y.session))) {
+    const unique = new Map(), all = [...own.events, ...other.events].sort((x, y) => x.at - y.at || x.session.localeCompare(y.session));
+    for (const event of all) {
       const id = canonical(event.identity);
       const existing = unique.get(id);
       if (!existing || (!answered(existing) && answered(event)) ||
           (existing.outcome === 'seen' && event.outcome === 'unanswered')) unique.set(id,event);
     }
-    const events = [...unique.values()].sort((x, y) => x.at - y.at || x.identity.localeCompare(y.identity));
+    // Two problems of one session that were linked as the same question later were both answered then. Both
+    // stay, so a finished placement keeps its size (and its rating) when its record is merged.
+    const kept = new Map([...unique.values()].map(event => [event.identity, event]));
+    for (const event of all) {
+      if (answered(event) && !kept.has(event.identity) && unique.get(canonical(event.identity)).session === event.session) kept.set(event.identity, event);
+    }
+    const events = [...kept.values()].sort((x, y) => x.at - y.at || x.identity.localeCompare(y.identity));
     const latest = [own.session, other.session].filter(Boolean).sort((x, y) => y.updated - x.updated || x.id.localeCompare(y.id))[0];
     const session = latest ? { ...latest } : null;
     if (session?.slot && unique.has(canonical(session.slot.identity))) session.slot = null;

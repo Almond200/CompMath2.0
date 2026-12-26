@@ -184,6 +184,8 @@ Reading from the leading digit down is also possible, but then the incoming carr
 
 {{item:p-hmmt08}}
 
+{{item:p-digitsum}}
+
 {{item:p-peacock}}`
     },
     "C3.5.7": {
@@ -518,6 +520,18 @@ __The conditions.__ So the units, tens and hundreds digits of $N$ must be at mos
       solution: String.raw`__Digits.__ In base $3$, $3x$ appends a $0$ and $3x+1$ appends a $1$, so $S$ consists of the numbers whose base-$3$ digits are all $0$ or $1$.
 
 __Below $2008$.__ Since $2008=2202101_3$, every $7$-digit base-$3$ string of $0$'s and $1$'s is less than $2008$ (its leading digit is at most $1<2$). There are $2^7=\boxed{128}$ of them, counting $0$.`
+    },
+    "p-digitsum": {
+      kind: "practice",
+      answer: "80",
+      problem: String.raw`For how many three-digit numbers $N$ do $N$ and $2N$ have the same sum of digits?`,
+      solution: String.raw`__What a carry does.__ Let $s$ be the sum of the digits of $N$. Doubling every digit gives $2s$. Each carry replaces $10$ in one column by $1$ in the next, which lowers the sum by $9$. By the column rule there is one carry for each digit that is at least $5$; call such a digit big and the others small. So with $k$ big digits, $2N$ has the digit sum $2s-9k$, and it equals $s$ exactly when $s=9k$.
+
+__One big digit, sum $9$.__ Allow a leading $0$ at first. The two small digits have a sum of at most $4$, so that the third is at least $5$. There are $1+2+3+4+5=15$ such pairs in order, and the big digit has $3$ places: $45$ strings. If the string starts with $0$, the other two digits add to $9$, and one of them is then always big: $10$ strings. That leaves $45-10=35$ numbers.
+
+__Two big digits, sum $18$.__ Replacing each digit $d$ by $9-d$ exchanges small and big digits and turns the sum $9$ into $27-9=18$, so there are again $45$ strings. Only $099$ starts with $0$, which leaves $44$ numbers.
+
+__The other cases.__ Three big digits need the sum $27$, which only $999$ has. No big digit would need the sum $0$. In all there are $35+44+1=\boxed{80}$ numbers.`
     },
     "p-peacock": {
       kind: "practice",

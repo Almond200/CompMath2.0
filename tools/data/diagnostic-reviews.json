@@ -14182,5 +14182,77 @@
     "followUpsReviewed": true,
     "verification": "Recomputed on 2026-12-26: with radius 3/28 the center is at height 6/7, and its distance to each unit circle's center is 25/28 = 1 - 3/28, so the answer is choice (D). The solution now names the choice.",
     "sources": []
+  },
+  "2010-utah-state-math-contest-junior-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Vertices (7,0), (3,8), (-5,4) computed and their midpoints checked; only (3,8) is a choice in each paper.",
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: one identity on the midpoints of a triangle, used up to three times."
+    }
+  },
+  "2010-utah-state-math-contest-senior-31": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "9*9!/(9*10^9) = 9!/10^9 = 0.00036288; the same letter choice in both papers.",
+    "ratingReview": {
+      "previous": 1770,
+      "elo": 1450,
+      "reason": "1770 to 1450: two short counts, with the leading digit as the only trap."
+    }
+  },
+  "2013-utah-state-math-contest-junior-30": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "k=6: roots {2,3} and {3,6}. The other solution r=0, k=0 is excluded. {6,11,16,21} is the key in all three papers.",
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: subtract two equations and substitute once."
+    }
+  },
+  "2013-utah-state-math-contest-senior-17": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "e^(x/e) >= x with equality only at x=e, so x^(1/x) <= e^(1/e). Numerically 2^(1/2)=1.4142, e^(1/e)=1.4447, 3^(1/3)=1.4422.",
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: the inequality is given, and has to be turned into one on the root."
+    }
+  },
+  "2003-columbus-state-tournament-13": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct sum over the 24 permutations: 66660.",
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: one symmetric count, then a sum by place value."
+    }
+  },
+  "2005-columbus-state-tournament-41": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "x/(1-x) < 1/4 iff x < 1/5, so the favorable length is 2/5.",
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1500,
+      "reason": "1260 to 1500: one inequality on a segment, counted from both ends."
+    }
   }
 }

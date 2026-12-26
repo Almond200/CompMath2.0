@@ -966,7 +966,7 @@ So there are $2{,}187-3-378=1{,}806$ assignments.`
 No integer is counted twice, because two blocks $178$ do not fit into five digits, and they cannot share a digit. So there are $280$, choice (A).`
     },
     "d-18": {
-      kind: "practice", slug: "2018-mbmt-lower-counting-4", answer: "15", prompt: "Enter a number.",
+      kind: "practice", slug: "2018-mbmt-lower-counting-4", answer: "15", prompt: "Enter the percentage.",
       solution: String.raw`$75\%$ of the pie has at least one topping. Since $50+40=90$, the part with both toppings is $90-75=15$ percent.`
     },
     "d-24u": {

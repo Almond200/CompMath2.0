@@ -954,9 +954,10 @@ window.AppContestPages = function (app) {
         ${chainSec("Brief solution(s)", `${official}${bookSolutionHtml(p)}${ownFigureHtml(p)}${routes}${afterChain}`)}${includeStudy ? studyMoreHtml(p) : ""}`;
   }
   // A problem worked in the textbooks is solved there step by step; the link opens the page at the problem.
+  // An exercise there keeps its solution closed until the reader tries it, and the line says so.
   function bookSolutionHtml(p) {
     const at = p.textbookPlace && Textbooks.solvedAt(p.textbookPlace);
-    return at ? `<p class="chain-strategy chain-book">Full solution in the textbook: <a class="chain-study-link" href="${at.href}" data-cp-anchor="${at.anchor}"${at.code ? ` data-lesson-preview="${at.code}"` : ""}>${escapeAttr(at.b.title)} · ${mathHtml(at.title)}${at.code ? ` <span class="chain-study-l">${at.code}</span>` : ""}</a></p>` : "";
+    return at ? `<p class="chain-strategy chain-book">Full solution in the textbook (an exercise shows it after you try): <a class="chain-study-link" href="${at.href}"${at.code ? ` data-lesson-preview="${at.code}"` : ""}>${escapeAttr(at.b.title)} · ${mathHtml(at.title)}${at.code ? ` <span class="chain-study-l">${at.code}</span>` : ""}</a></p>` : "";
   }
   // Study a concept more (owner, 2026-11-01): under the three columns, one link per card the problem
   // uses, to the textbook section that teaches that card, in the volume nearest the problem's level.

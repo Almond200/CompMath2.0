@@ -25,15 +25,16 @@ if any(f.startswith("js/data/curriculum/") and f.endswith(".js") or f == "curric
     with open(summary, "rb") as generated:
         if generated.read() != before and summary not in files:
             files.append(summary)
+# Both indexes of the main search read words by the rules in js/app.js (normWord, wordsOf).
 # What the main search knows about the lessons is made from the chapters and the card search's word table.
-if any(f.startswith(("js/data/curriculum/", "js/data/search-vectors")) or f in {"js/textbooks.js", "js/lesson-search.js", "js/data/textbook-summary.js"} for f in files):
+if any(f.startswith(("js/data/curriculum/", "js/data/search-vectors")) or f in {"js/app.js", "js/textbooks.js", "js/lesson-search.js", "js/data/textbook-summary.js"} for f in files):
     index = "js/data/lesson-index.js"
     before = open(index, "rb").read() if os.path.exists(index) else b""
     subprocess.run(["node", "tools/curriculum/build-lesson-index.cjs"], check=True)
     if open(index, "rb").read() != before and index not in files:
         files.append(index)
 # What the main search knows about the statements (js/problem-text.js).
-if any(f.startswith(("js/data/problems/statements", "js/data/search-vectors")) or f in {"js/problem-text.js", "js/data/problems/problem-aliases.json"} for f in files):
+if any(f.startswith(("js/data/problems/statements", "js/data/search-vectors")) or f in {"js/app.js", "js/problem-text.js", "js/data/problems/problem-aliases.json"} for f in files):
     index = "js/data/problems/problem-text-index.js"
     before = open(index, "rb").read() if os.path.exists(index) else b""
     subprocess.run(["node", "tools/build-problem-text-index.cjs"], check=True)

@@ -43,7 +43,7 @@ diagnostic-reviews.json. Then run tools/build-problem-catalog.cjs, tools/check-t
 in another paper?) and the tests in CHECKS.md. --check only validates; with --finish it also puts every file together and
 writes none of them.
 """
-import json, re, sys, argparse
+import copy, json, re, sys, argparse
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'js/data/problems'
@@ -129,15 +129,26 @@ def fields(row):
 
 
 def write_all(files):
-    """Write every file, or none: each goes beside its place first, and the places change only when all are there."""
-    ready = []
+    """Write every file, or none: each goes beside its place first, and the places change only when all are there.
+    If a place can't be changed, the ones already changed get their old text back. (A crash or a power cut
+    in between is not covered: `git status` shows it, and `git checkout` undoes it.)"""
+    ready, old, done = [], {f: f.read_bytes() if f.exists() else None for f in files}, []
     try:
         for f, text in files.items():
             spare = f.with_name(f.name + '.new'); ready.append((spare, f)); spare.write_text(text)
     except OSError:
         for spare, _ in ready: spare.unlink(missing_ok=True)
         raise
-    for spare, f in ready: spare.replace(f)
+    try:
+        for spare, f in ready: spare.replace(f); done.append(f)
+    except OSError as failure:
+        stuck = []
+        for f in done:
+            try: f.unlink() if old[f] is None else f.write_bytes(old[f])
+            except OSError: stuck.append(str(f))
+        for spare, _ in ready: spare.unlink(missing_ok=True)
+        if stuck: raise SystemExit(f'{failure}\nThese files have the new text and could not be put back: ' + ', '.join(stuck))
+        raise
 
 
 def finish(blocks, check):
@@ -184,6 +195,7 @@ def finish(blocks, check):
         for k in ('s', 'as'):
             if k in b: b[k] = re.sub(r'\$[^$]*\$', lambda m: re.sub(r'<\s*', r'\\lt ', m.group(0)), b[k])
         if 'v' not in b: err(b, 'missing v')
+        if 'letter' in b and not re.fullmatch('[A-E]', b['letter']): err(b, 'letter: is one of A to E')
         guided = f'\n  "{aliases.get(s, s)}": {{' in guide
         if b['steps'] or not guided:
             for k in 'icqD':
@@ -213,7 +225,7 @@ def finish(blocks, check):
             f['alternateCards'], f['alternateStrategy'] = J(b['second']), J(b['as'])
             if set(ids(f, 'alternateMainCards')) - set(b['second']): f.pop('alternateMainCards')
         db = db.replace(row, '  { ' + ', '.join(f'{k}: {v}' for k, v in f.items()) + ' ' + b['tail'])
-        old = manual['ratings'].get(b['ref']); lead = aliases.get(s, s); r = reg.get(lead, {})
+        old = manual['ratings'].get(b['ref']); lead = aliases.get(s, s); r = copy.deepcopy(reg.get(lead, {}))
         r.update(subject=b.get('sub') or (SUBJECT[b['nodes'][0].split('.')[0]] if b['nodes'] else r['subject']), mathVerified=True,
                  cardsReviewed=True, followUpsReviewed=True, verification=b['v'],
                  sources=list(dict.fromkeys(b['src'].split() if 'src' in b else r.get('sources', []) + [u for u in [urls.get(b['ref'])] if u])))
@@ -225,7 +237,7 @@ def finish(blocks, check):
         elif old and 'ratingReview' not in r:
             r['ratingReview'] = {'previous': old[0], 'elo': old[0], 'reason': f'Keep {old[0]}. Solved again, and the level fits the route.'}
         # Copies of one question share one review and one follow-up, kept under the problem the others link to.
-        if lead == s or lead not in reg: reg[lead] = r
+        if lead == s or lead not in {x['slug'] for x in blocks}: reg[lead] = r
         if 'letter' in b: letters[s] = J(b['letter'])
         if 'ans' in b: short[s] = '{' + (f'"format": {J(b["fmt"])}, ' if 'fmt' in b else '') + f'"answers": {J(b["ans"].split(" || "))}' + '}'
         if 'note' in b: notes[s] = J(b['note'])
@@ -245,8 +257,11 @@ def finish(blocks, check):
         files[f] = t
     for s, letter in letters.items():   # a letter stays in the file that has it
         for f in (DATA / 'answer-keys-more.js', DATA / 'answer-keys.js'):
-            t = files.get(f) or f.read_text(); n = re.sub(r'("' + re.escape(s) + r'": )"[A-E]"', lambda m: m.group(1) + letter, t, count=1)
-            if n != t: files[f] = n; break
+            t = files.get(f) or f.read_text(); n, found = re.subn(r'("' + re.escape(s) + r'": )"[A-E]"', lambda m: m.group(1) + letter, t, count=1)
+            if found:
+                if n != t: files[f] = n
+                break
+        else: raise SystemExit(f'{s}: letter: found no letter key to change')
     print(f'{len(files)} files are ready')
     if check: return
     write_all(files)

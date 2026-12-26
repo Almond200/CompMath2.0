@@ -6,7 +6,7 @@
 // in a number are not copies, however alike they look (BmMT online and in person).
 const fs = require('fs'), path = require('path'), data = path.join(__dirname, '../js/data/problems/');
 global.window = global;
-const load = folder => { for (const f of fs.readdirSync(folder)) if (f.endsWith('.js')) require(path.join(folder, f)); };
+const load = folder => { for (const f of fs.readdirSync(folder, { recursive: true }).sort()) if (f.endsWith('.js')) require(path.join(folder, f)); };
 load(data + 'statements');
 for (const f of ['problem-db', 'answer-keys', 'answer-keys-more', 'answer-keys-short', 'difficulty-ratings']) require(data + f);
 const aliases = require(data + 'problem-aliases.json');
@@ -71,4 +71,5 @@ if (!process.argv.includes('--check')) {
   console.log(near.join('\n'));
 }
 if (bad.length) { console.error(bad.join('\n')); process.exit(1); }
-console.log(`Twins: ${Object.keys(aliases).length} copies linked; no question is stored twice without a link.`);
+const compared = problems.filter(p => p.q?.stem).length;
+console.log(`Twins: ${Object.keys(aliases).length} copies linked; no question is stored twice without a link among the ${compared} problems with a statement here (${problems.length - compared} have none and were not compared).`);

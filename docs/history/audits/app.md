@@ -245,6 +245,28 @@ The owner’s shadow follow-up retains contrast colours and visible keyboard ind
 A problem counts as multiple choice when its official key is a letter, or, without a key, when its contest's papers are five-option multiple choice (`MC_FAMS`: AMC 8, 10, 12, the three UKMT challenges, Pascal, Cayley, Fermat, UMD HSMC Part I, Columbus State, Utah State; Utah's instructions say so, the others were read when they were filed). Exact-value extras and AIME keys are short answer. With the box ticked, the AMC formats draw only multiple-choice questions and the AIME only short-answer ones (15,490 eligible questions become 9,521 and 5,969 at the time of writing). Paper-only multiple-choice questions (UKMT, CEMC and the others linked to their papers) are still answered by typing the paper's answer and checked against the official solution, as before. Checked in light and dark: the box shows only for Generate a mock, its label follows the format, the source chips narrow, a generated set opens; `tests/mock-contests.cjs`, `check-accessibility.cjs`, `check-practice-actions.cjs` and `check-contest-page.cjs` pass.
 
 
+## Third set of audits by the owner's friend (2026-12-26)
+
+Three files (technical and interface, learning, repository cleanup), written against 3fbe520. Each finding was reproduced on `main` at 40763fe first.
+
+| Finding | Correct? | Outcome |
+|---|---|---|
+| T1, L1 "s=4, r=5" counts for r=4, s=5 | yes, also in points such as (x,y) | names are matched to the prompt's (`LearnAnswer.read`) |
+| T2 "8%", "8°", "1%00", "1$00" are accepted | yes | sent back without a try; only a prompt that asks for a percentage takes 12% for 12 |
+| T3 merging an old Arena record reopens placement | yes, for two problems of one session that were linked later | `Arena.merge` keeps both answers |
+| T4 a copied link to a textbook exercise opens at the section's top | yes | the address names the exercise (`?at=`) |
+| T5 "Full solution" leads to an exercise with its solution closed | yes | the line says that an exercise shows it after a try |
+| L2 C3.5.6 jumps from no carry to a very hard problem | yes | one exercise between them, our own (`p-digitsum`) instead of the suggested one, which repeats the section's theorem |
+| L3 a list of self-check questions for the proof in A1.1.2 | taste | not done: one proof of 246 would differ from the rest, and its solution already shows both factors |
+| L4 follow-ups for ten problems with only an outside solution | the counts are right | long-term work, on hold by the owner |
+| L5 comparison problems for cards without contest problems | no error named | not done |
+| R1 the check for copies reads a quarter of the statements | yes | it reads all; 11 questions (12 copies) were found and linked. The audit's own search, for identical text, had found none |
+| R2 a failed write leaves half a batch | yes | the files are put back |
+| R3 a letter correction can be lost; an alias can change a shared review | yes | both repaired |
+| R4 the search indexes are cut out of `app.js` | yes, but a broken cut stops the build, and `gates.sh` compares both indexes | an edit to `app.js` now rebuilds them; the code stays where it is |
+| R5 a browser that doesn't start passes, and so does a wrong address | yes | both fail |
+| R6 tests for what a student types and restores | yes | added to `tests/answer-keys.cjs` and `tests/arena.cjs` |
+
 ## Follow-up audit by the owner's friend (2026-12-26)
 
 Three more reports, on what the first audit changed (snapshot 7609291). They confirm most fixes; the table has what they still found. Each finding was tried or computed first.
