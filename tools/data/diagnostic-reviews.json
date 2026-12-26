@@ -8033,20 +8033,30 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "The average of k(12-k) for k = 1 to 11 is 286/11 = 26.",
+    "verification": "The average of k(12-k) for k = 1 to 11 is 286/11 = 26. The 12 solvable positions were listed by computer and form one ring.",
     "sources": [
       "https://sites.math.duke.edu/dumu/mathmeet/prob/2010_Problems.pdf"
-    ]
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400. Solved again, and the level fits the route."
+    }
   },
   "2011-duke-math-meet-individual-7": {
     "subject": "combinatorics",
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "(1 - (-1/2)^10*(-4/5))/2 = 1281/2560 for independent games.",
+    "verification": "Direct expansion of the generating function gives 1281/2560 for independent games.",
     "sources": [
       "https://sites.math.duke.edu/dumu/mathmeet/prob/2011_Individual.pdf"
-    ]
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000. Solved again, and the level fits the route."
+    }
   },
   "2011-pumac-division-a-algebra-1": {
     "subject": "algebra",
@@ -9229,8 +9239,12 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "Listing gives 31 as the largest unique total with zero allowed, and 40 with both kinds present.",
-    "sources": []
+    "verification": "Representation counts for 5e+4h give the largest unique total 31 at (3,4), and 40 at (4,5) when both species must appear.",
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800. Solved again, and the level fits the route."
+    }
   },
   "1998-umd-hsmc-part-i-16": {
     "subject": "combinatorics",
@@ -11528,6 +11542,549 @@
     "ratingReview": {
       "elo": 2600,
       "reason": "First rating, 2600: two tangents along the midline turn the circles into two lengths.."
+    }
+  },
+  "2010-duke-math-meet-individual-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Average over all 120 orders is 37/2.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2010_Problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Keep 1500. Solved again, and the level fits the route."
+    }
+  },
+  "2010-duke-math-meet-individual-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Side 6 sqrt 3; the three areas with vertex H add to 27 sqrt 3.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2010_Problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300. Solved again, and the level fits the route."
+    }
+  },
+  "2010-duke-math-meet-individual-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(5/18)/(1 - 5/18) = 5/13.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2010_Problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Keep 1500. Solved again, and the level fits the route."
+    }
+  },
+  "2010-duke-math-meet-individual-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The semicircle of radius 1/2 in the unit square has area pi/8.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2010_Problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Keep 1400. Solved again, and the level fits the route."
+    }
+  },
+  "2010-duke-math-meet-individual-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Midpoints (2,5),(3,2),(6,3),(5,6) form a square of side sqrt 10.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2010_Problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Keep 1700. Solved again, and the level fits the route."
+    }
+  },
+  "2010-duke-math-meet-individual-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "41*21*21 = 18081 = 3^2*7^2*41.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2010_Problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Keep 1700. Solved again, and the level fits the route."
+    }
+  },
+  "2010-duke-math-meet-individual-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Roots 1, i, -i; product 3*5 = 15.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2010_Problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900. Solved again, and the level fits the route."
+    }
+  },
+  "2010-duke-math-meet-individual-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Interpolation with 2009 replaced by 1, 3, 5, 7 gives f(n+1) = 2/(n+1); for even counts it gives 0.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2010_Problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800. Solved again, and the level fits the route."
+    }
+  },
+  "2010-duke-math-meet-individual-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exhaustive search for degrees 1 to 6 gives 1, 2, 2, 0, 0, 0; the bound excludes the rest.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2010_Problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Keep 2600. Solved again, and the level fits the route."
+    }
+  },
+  "2011-duke-math-meet-individual-1": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "lcm(5,8,12) = 120.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2011_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 900,
+      "reason": "Keep 900. Solved again, and the level fits the route."
+    }
+  },
+  "2011-duke-math-meet-individual-2": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The ten smallest values of d(n) for n = 2 to 30 are all 2.",
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300. Solved again, and the level fits the route."
+    }
+  },
+  "2011-duke-math-meet-individual-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "3a + 5b = 77 has the least solution a = 4, b = 13; the tiling (one row of four 1x3, thirteen vertical 1x5) covers the board. Coloring is not needed, so the tag was replaced.",
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 1400,
+      "reason": "2300 to 1400: the area modulo 5 gives the bound, and a tiling with four short pieces is easy to find."
+    }
+  },
+  "2011-duke-math-meet-individual-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Roots 3/20, 1/4, 3/5; sum of squares 89/200.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2011_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Keep 1600. Solved again, and the level fits the route."
+    }
+  },
+  "2011-duke-math-meet-individual-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration of the 512 subsets gives 34.",
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1500,
+      "reason": "1700 to 1500: a short casework on the middle squares of the sides."
+    }
+  },
+  "2011-duke-math-meet-individual-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Dynamic programming over reachable sums confirms f(n) for n up to 60, with period 1,1,0,0; the sum to 2011 is 1006.",
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1700,
+      "reason": "1900 to 1700: parity gives the bound, and groups of four signs show that it is reached."
+    }
+  },
+  "2011-duke-math-meet-individual-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search for |n| up to 10000 gives -9, -4, -2, -1, 0, 1, 4 with sum -11.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2011_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000. Solved again, and the level fits the route."
+    }
+  },
+  "2011-duke-math-meet-individual-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Iterating the rule from a_1 = sin 3 degrees gives a_10 = 0.5 and a_20 = 0.8660.",
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2100,
+      "reason": "2300 to 2100: the square roots suggest a sine, and the increasing condition settles the angle."
+    }
+  },
+  "2011-duke-math-meet-individual-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "d = sec 15 degrees = sqrt 6 - sqrt 2 = 1.03528 satisfies d = sqrt 2 (1 - sqrt(d^2 - 1)); r = 0.254333, the known optimum for three circles.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2011_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2800,
+      "elo": 2400,
+      "reason": "2800 to 2400: the centers form the largest equilateral triangle in a smaller square."
+    }
+  },
+  "1997-umd-hsmc-part-i-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "3^22 = 31381059609, 2^33 = 8589934592, 10^9.",
+    "ratingReview": {
+      "previous": 900,
+      "elo": 900,
+      "reason": "Keep 900. Solved again, and the level fits the route."
+    }
+  },
+  "1997-umd-hsmc-part-i-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "100/13 = 7.69, 128/14 = 9.14, 100/15 = 6.67 (times pi).",
+    "ratingReview": {
+      "previous": 1000,
+      "elo": 1000,
+      "reason": "Keep 1000. Solved again, and the level fits the route."
+    }
+  },
+  "1997-umd-hsmc-part-i-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "x = 2/x gives sqrt 2.",
+    "ratingReview": {
+      "previous": 1000,
+      "elo": 1000,
+      "reason": "Keep 1000. Solved again, and the level fits the route."
+    }
+  },
+  "1997-umd-hsmc-part-i-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical value 0 to 15 digits.",
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300. Solved again, and the level fits the route."
+    }
+  },
+  "1997-umd-hsmc-part-i-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Shoelace on (0,1),(0,10),(3,4) gives 27/2.",
+    "ratingReview": {
+      "previous": 1000,
+      "elo": 1000,
+      "reason": "Keep 1000. Solved again, and the level fits the route."
+    }
+  },
+  "1997-umd-hsmc-part-i-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "n = 8.80/0.05 = 176; price 66 dollars.",
+    "ratingReview": {
+      "previous": 900,
+      "elo": 900,
+      "reason": "Keep 900. Solved again, and the level fits the route."
+    }
+  },
+  "1997-umd-hsmc-part-i-7": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search over b up to 100 gives 1, 8, 27, 64. The old tags (difference of squares, factor pairs) belong to another problem and were replaced.",
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1200,
+      "reason": "1500 to 1200: comparing the exponents of each prime shows that b is a cube."
+    }
+  },
+  "1997-umd-hsmc-part-i-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2/(1/7+1/5) = 35/6 hours = 350 minutes.",
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300. Solved again, and the level fits the route."
+    }
+  },
+  "1997-umd-hsmc-part-i-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration of 36 placements under rotation gives 10 classes.",
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1400,
+      "reason": "1600 to 1400: a short count by the four turns."
+    }
+  },
+  "1997-umd-hsmc-part-i-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1000/pi = 318.3.",
+    "ratingReview": {
+      "previous": 1000,
+      "elo": 1000,
+      "reason": "Keep 1000. Solved again, and the level fits the route."
+    }
+  },
+  "1997-umd-hsmc-part-i-11": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(1296/3, 915/3) = (432, 305).",
+    "ratingReview": {
+      "previous": 900,
+      "elo": 900,
+      "reason": "Keep 900. Solved again, and the level fits the route."
+    }
+  },
+  "1997-umd-hsmc-part-i-12": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration of 3^7 rows gives 192.",
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Keep 1100. Solved again, and the level fits the route."
+    }
+  },
+  "1997-umd-hsmc-part-i-13": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1/20 + 1/24 + 1/30 = 1/8.",
+    "ratingReview": {
+      "previous": 900,
+      "elo": 900,
+      "reason": "Keep 900. Solved again, and the level fits the route."
+    }
+  },
+  "1997-umd-hsmc-part-i-14": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checking all 15 pairs leaves only B and D.",
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1400,
+      "reason": "1500 to 1400: counting how often the thieves are named leaves two pairs to check."
+    }
+  },
+  "1997-umd-hsmc-part-i-15": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1 + 4 + C(4,2) = 11.",
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Keep 1100. Solved again, and the level fits the route."
+    }
+  },
+  "1997-umd-hsmc-part-i-16": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct count for k = 1 to 15 gives 5 and 12.",
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1300,
+      "reason": "1500 to 1300: one congruence modulo 7, then the length of October."
+    }
+  },
+  "1997-umd-hsmc-part-i-17": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Digits for 1 to 810 total 2322.",
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200. Solved again, and the level fits the route."
+    }
+  },
+  "1997-umd-hsmc-part-i-18": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The cubic (c+1)(4c^2-2c-1) in c = cos x has roots -1, cos 36 and cos 108 degrees, one x each.",
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1500,
+      "reason": "1600 to 1500: the double angle, then an equation between two cosines."
+    }
+  },
+  "1997-umd-hsmc-part-i-19": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Areas 4^-n; 1/64 > 1/100 > 1/256.",
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1400,
+      "reason": "1700 to 1400: every triangle is the last one at half size."
+    }
+  },
+  "1997-umd-hsmc-part-i-20": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Solving the system over the nonzero numbers gives only (-1,-1,1).",
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Keep 1500. Solved again, and the level fits the route."
+    }
+  },
+  "1997-umd-hsmc-part-i-21": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "150/3*3.6 - 80 = 100.",
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200. Solved again, and the level fits the route."
+    }
+  },
+  "1997-umd-hsmc-part-i-22": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "270 -> 200 -> 120 -> 0.",
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300. Solved again, and the level fits the route."
+    }
+  },
+  "1997-umd-hsmc-part-i-23": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact integer square roots give r = 3.1622776...",
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Keep 1700. Solved again, and the level fits the route."
+    }
+  },
+  "1997-umd-hsmc-part-i-24": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Factors X^2-X+1 and X^2-3X+1; largest real root 2.6180.",
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Keep 1700. Solved again, and the level fits the route."
     }
   }
 }

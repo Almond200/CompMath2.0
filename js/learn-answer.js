@@ -356,7 +356,7 @@
     if (!ordered) [x, y].forEach(list => list.sort((p, q) => p - q));
     const slack = worked.test(left) ? 1e-12 : 0;
     return x.every((v, i) => isFinite(v) && isFinite(y[i]) &&
-      Math.abs(v - y[i]) <= (Number.isInteger(y[i]) ? slack : 1e-9) * Math.max(1, Math.abs(v), Math.abs(y[i])));
+      Math.abs(v - y[i]) <= (Number.isInteger(y[i]) ? Math.min(1e-6, slack * Math.max(1, Math.abs(y[i]))) : 1e-9 * Math.max(1, Math.abs(v), Math.abs(y[i]))));
   }
 
   // Two expressions in one variable agree when they agree at several sample points (used by the new

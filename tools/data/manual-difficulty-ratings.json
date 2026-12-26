@@ -7498,20 +7498,20 @@
       "Author estimate (the Duke Math Meet publishes no solve counts; placed on the collection’s scale by its route, the round running from an easy AMC 10 problem to a mid AIME one): the ten numbers with fewest divisors: primes first."
     ],
     "2011 Duke Math Meet Individual, Problem 3": [
-      2300,
-      "Author estimate (the Duke Math Meet publishes no solve counts; placed on the collection’s scale by its route, the round running from an easy AMC 10 problem to a mid AIME one): a colouring bound and a construction."
+      1400,
+      "Author estimate: the area modulo 5 gives the bound, and a tiling with four short pieces is easy to find."
     ],
     "2011 Duke Math Meet Individual, Problem 4": [
       1600,
       "Author estimate (the Duke Math Meet publishes no solve counts; placed on the collection’s scale by its route, the round running from an easy AMC 10 problem to a mid AIME one): sum of squares of the roots from Vieta."
     ],
     "2011 Duke Math Meet Individual, Problem 5": [
-      1700,
-      "Author estimate (the Duke Math Meet publishes no solve counts; placed on the collection’s scale by its route, the round running from an easy AMC 10 problem to a mid AIME one): non-adjacent squares including diagonals; count by size."
+      1500,
+      "Author estimate: a short casework on the middle squares of the sides."
     ],
     "2011 Duke Math Meet Individual, Problem 6": [
-      1900,
-      "Author estimate (the Duke Math Meet publishes no solve counts; placed on the collection’s scale by its route, the round running from an easy AMC 10 problem to a mid AIME one): f(n) is the parity of the triangular number."
+      1700,
+      "Author estimate: parity gives the bound, and groups of four signs show that it is reached."
     ],
     "2011 Duke Math Meet Individual, Problem 7": [
       2000,
@@ -7522,12 +7522,12 @@
       "Author estimate (the Duke Math Meet publishes no solve counts; placed on the collection’s scale by its route, the round running from an easy AMC 10 problem to a mid AIME one): divide to reduce to a divisor of a constant."
     ],
     "2011 Duke Math Meet Individual, Problem 9": [
-      2300,
-      "Author estimate (the Duke Math Meet publishes no solve counts; placed on the collection’s scale by its route, the round running from an easy AMC 10 problem to a mid AIME one): a_n = sin of an angle; the recurrence adds a fixed angle."
+      2100,
+      "Author estimate: the square roots suggest a sine, and the increasing condition settles the angle."
     ],
     "2011 Duke Math Meet Individual, Problem 10": [
-      2800,
-      "Author estimate (the Duke Math Meet publishes no solve counts; placed on the collection’s scale by its route, the round running from an easy AMC 10 problem to a mid AIME one): the best packing places the circles along a diagonal."
+      2400,
+      "Author estimate: the centers form the largest equilateral triangle in a smaller square."
     ],
     "2012 Duke Math Meet Individual, Problem 1": [
       900,
@@ -11982,16 +11982,16 @@
       "Author estimate (the UMD competition publishes no solve counts; placed on the collection’s scale by its route, Part I running from an easy AMC 10 problem to a late AMC 12 one): $0.05 per rooster closes an $8.80 gap."
     ],
     "1997 UMD HSMC Part I, Problem 7": [
-      1500,
-      "Author estimate (the UMD competition publishes no solve counts; placed on the collection’s scale by its route, Part I running from an easy AMC 10 problem to a late AMC 12 one): a^3 - b^2 small: test cubes near squares."
+      1200,
+      "Author estimate: comparing the exponents of each prime shows that b is a cube."
     ],
     "1997 UMD HSMC Part I, Problem 8": [
       1300,
       "Author estimate (the UMD competition publishes no solve counts; placed on the collection’s scale by its route, Part I running from an easy AMC 10 problem to a late AMC 12 one): average the speeds with and against the wind."
     ],
     "1997 UMD HSMC Part I, Problem 9": [
-      1600,
-      "Author estimate (the UMD competition publishes no solve counts; placed on the collection’s scale by its route, Part I running from an easy AMC 10 problem to a late AMC 12 one): designs up to rotation of the 3 x 3 square."
+      1400,
+      "Author estimate: a short count by the four turns."
     ],
     "1997 UMD HSMC Part I, Problem 10": [
       1000,
@@ -12010,28 +12010,28 @@
       "Author estimate (the UMD competition publishes no solve counts; placed on the collection’s scale by its route, Part I running from an easy AMC 10 problem to a late AMC 12 one): add the three rates."
     ],
     "1997 UMD HSMC Part I, Problem 14": [
-      1500,
-      "Author estimate (the UMD competition publishes no solve counts; placed on the collection’s scale by its route, Part I running from an easy AMC 10 problem to a late AMC 12 one): test each candidate pair of thieves."
+      1400,
+      "Author estimate: counting how often the thieves are named leaves two pairs to check."
     ],
     "1997 UMD HSMC Part I, Problem 15": [
       1100,
       "Author estimate (the UMD competition publishes no solve counts; placed on the collection’s scale by its route, Part I running from an easy AMC 10 problem to a late AMC 12 one): pieces from four cuts: 1 + 1 + 2 + 3 + 4."
     ],
     "1997 UMD HSMC Part I, Problem 16": [
-      1500,
-      "Author estimate (the UMD competition publishes no solve counts; placed on the collection’s scale by its route, Part I running from an easy AMC 10 problem to a late AMC 12 one): compare day-of-week offsets mod 7."
+      1300,
+      "Author estimate: one congruence modulo 7, then the length of October."
     ],
     "1997 UMD HSMC Part I, Problem 17": [
       1200,
       "Author estimate (the UMD competition publishes no solve counts; placed on the collection’s scale by its route, Part I running from an easy AMC 10 problem to a late AMC 12 one): digits used by 1-, 2- and 3-digit page numbers."
     ],
     "1997 UMD HSMC Part I, Problem 18": [
-      1600,
-      "Author estimate (the UMD competition publishes no solve counts; placed on the collection’s scale by its route, Part I running from an easy AMC 10 problem to a late AMC 12 one): rewrite in cos x and solve the cubic."
+      1500,
+      "Author estimate: the double angle, then an equation between two cosines."
     ],
     "1997 UMD HSMC Part I, Problem 19": [
-      1700,
-      "Author estimate (the UMD competition publishes no solve counts; placed on the collection’s scale by its route, Part I running from an easy AMC 10 problem to a late AMC 12 one): each triangle scales by a fixed factor."
+      1400,
+      "Author estimate: every triangle is the last one at half size."
     ],
     "1997 UMD HSMC Part I, Problem 20": [
       1500,

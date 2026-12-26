@@ -32209,5 +32209,1217 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2010-duke-math-meet-individual-1": {
+    "practiceCard": "indicator-variables",
+    "insight": "Ask of each person separately whether they are ahead of Bob. The order of the others among themselves does not matter.",
+    "check": "If Bob is first he waits 7 minutes, and if he is last he waits 30. The expected wait is the average of these two, 18.5.",
+    "diagnostic": {
+      "question": "Which step in finding the expected wait needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Looking at one person at a time",
+          "task": "Give the probability that Ana is ahead of Bob, and what she then adds to his wait.",
+          "card": "indicator-variables"
+        },
+        "concept": {
+          "label": "Adding expected values",
+          "task": "Say why the four expected waits may be added although the events are not independent.",
+          "card": "expected-value"
+        },
+        "carelessness": {
+          "label": "Counting Bob's own time",
+          "task": "Say what Bob waits for once it is his turn."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method with only Ana and Bob, where the answer is 9.5 minutes."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-duke-math-meet-individual-2": {
+    "practiceCard": "vivianis-theorem",
+    "insight": "Join H to the vertices. The three small triangles have equal bases, so their heights add up to the height of the whole triangle.",
+    "check": "With side s = 6√3 the three small triangles have areas s, 3s/2 and 2s, which add up to 4.5s = 27√3.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Adding the distances",
+          "task": "Write the area of the triangle as the sum of three triangles with vertex H.",
+          "card": "vivianis-theorem"
+        },
+        "concept": {
+          "label": "From altitude to area",
+          "task": "Find the side and the area of an equilateral triangle with altitude 9.",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try your method when H is the center and all three distances are 3. The area must be the same."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-duke-math-meet-individual-3": {
+    "practiceCard": "geometric-series",
+    "insight": "A round without a winner changes nothing, so only the chances within one round matter.",
+    "check": "The three chances are 3/13, 5/13 and 5/13, with sum 1.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One round",
+          "task": "Find the probability that Chime gets to roll, and that Chime then wins."
+        },
+        "concept": {
+          "label": "Repeating the round",
+          "task": "Find the probability that a round has no winner, and set up the sum over the rounds.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Using all three players",
+          "task": "Check that your three winning chances add up to 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method by finding Amy's chance, which is 3/13."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-duke-math-meet-individual-4": {
+    "practiceCard": "thales-theorem",
+    "insight": "The boundary between acute and obtuse is the set of points where the angle is right, and that set is a circle.",
+    "check": "π/8 is about 0.39. At the center of the square the angle is exactly 90°, and the semicircle touches the center.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Finding the boundary",
+          "task": "Describe all points P with angle APB = 90°.",
+          "card": "thales-theorem"
+        },
+        "concept": {
+          "label": "Comparing areas",
+          "task": "Divide the area of the favorable region by the area of the square.",
+          "card": "geometric-probability"
+        },
+        "carelessness": {
+          "label": "Taking half of the circle",
+          "task": "Say how much of the circle lies inside the square."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test one point close to AB and one close to CD with your condition."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-duke-math-meet-individual-5": {
+    "practiceCard": "varignons-theorem",
+    "insight": "The midpoint figure copies the two diagonals at half size, so the condition is about AC and BD.",
+    "check": "The midpoints are (2, 5), (3, 2), (6, 3) and (5, 6). All sides are √10, and consecutive sides are perpendicular.",
+    "diagnostic": {
+      "question": "Which step in finding the point D needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Turning to the diagonals",
+          "task": "Say what the sides of the midpoint quadrilateral have to do with AC and BD.",
+          "card": "varignons-theorem"
+        },
+        "concept": {
+          "label": "Making a perpendicular segment of equal length",
+          "task": "Turn the vector (2, −6) by 90° in both directions."
+        },
+        "carelessness": {
+          "label": "Choosing the quadrant",
+          "task": "Find both possible points D and check which one is allowed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the four midpoints for your D and check the sides and one angle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-duke-math-meet-individual-6": {
+    "practiceCard": "perfect-square-divisors",
+    "insight": "Count the possible exponents of each prime separately, and don't forget 0.",
+    "check": "For 60³ = 2⁶ · 3³ · 5³ the same count gives 3 · 2 · 2 = 12 cubes.",
+    "diagnostic": {
+      "question": "Which step in counting the cubes needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading a cube from its exponents",
+          "task": "Say which exponents of 2, 3 and 5 are allowed.",
+          "card": "perfect-square-divisors"
+        },
+        "carelessness": {
+          "label": "Including the exponent 0",
+          "task": "Count the multiples of 3 from 0 to 60."
+        },
+        "starting": {
+          "label": "Factoring the power",
+          "task": "Write 60 to the 60th power as a product of prime powers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Answer the question that was asked: the prime factorization of M, not M itself."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-duke-math-meet-individual-7": {
+    "practiceCard": "conjugate-both-sides",
+    "insight": "On the unit circle the conjugate is the reciprocal, which gives the missing symmetric sum.",
+    "check": "p(t) = (t − 1)(t² + 1), so the numbers are 1, i and −i. The product is 3(2 + i)(2 − i) = 3 · 5 = 15.",
+    "diagnostic": {
+      "question": "Which step in finding the absolute value needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using |x| = 1",
+          "task": "Write 1/x with the conjugate of x.",
+          "card": "conjugate-both-sides"
+        },
+        "concept": {
+          "label": "Building the polynomial",
+          "task": "Find the sum of the products in pairs, and write the cubic with roots x, y, z.",
+          "card": "vietas-general"
+        },
+        "starting": {
+          "label": "Reading the product as a value",
+          "task": "Express (x+2)(y+2)(z+2) with the value of the cubic at −2.",
+          "card": "factor-remainder-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find x, y and z themselves, and multiply."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-duke-math-meet-individual-8": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "Turn the known values into roots: x f(x) − 1 is 0 at every one of them.",
+    "check": "For degree 0 and f(1) = 1 the same steps give f(2) = 1. For f(1) = 1 and f(2) = 1/2 the line gives f(3) = 0, so the parity of the degree matters.",
+    "diagnostic": {
+      "question": "Which step in finding f(2010) needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Making a polynomial with known roots",
+          "task": "Clear the fraction in f(m) = 1/m and name the difference.",
+          "card": "factor-remainder-theorem"
+        },
+        "starting": {
+          "label": "Finding the leading constant",
+          "task": "Put in the one value of x at which f(x) disappears."
+        },
+        "carelessness": {
+          "label": "Watching the sign",
+          "task": "Say whether the product (−1)(−2)…(−2009) is positive or negative."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try your method with degree 2 and f(1) = 1, f(2) = 1/2, f(3) = 1/3. Then f(4) = 1/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-duke-math-meet-individual-10": {
+    "practiceCard": "descartes-rule-signs",
+    "insight": "At x = 1 the polynomial becomes the sum of its coefficients, which is known, and each factor is at least 2. That leaves only small degrees.",
+    "check": "The five are x, x² + 2x, 2x² + x, x³ + 3x² + 2x and 2x³ + 3x² + x.",
+    "diagnostic": {
+      "question": "Which step in counting the polynomials needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing the zero coefficient",
+          "task": "Say why no root is positive and why the coefficient 0 must be the constant term.",
+          "card": "descartes-rule-signs"
+        },
+        "concept": {
+          "label": "Factoring over the integers",
+          "task": "Write a polynomial with only rational roots as a product of factors ax + b with integers a and b.",
+          "card": "rational-root-theorem"
+        },
+        "recognition": {
+          "label": "Bounding the degree",
+          "task": "Put x = 1 and compare the sum of the coefficients with the smallest possible product."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method on degree 3: check all six orders of the coefficients 1, 2, 3 of the quadratic factor."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-duke-math-meet-individual-1": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "All three gears are back together at the first common multiple of their periods.",
+    "check": "In 120 minutes the gears make 24, 15 and 10 full turns, and these numbers have no common factor.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing a common multiple",
+          "task": "List the times at which gears B and C are back together.",
+          "card": "lcm-common-multiples"
+        },
+        "carelessness": {
+          "label": "Taking the least multiple",
+          "task": "Compare 5 · 8 · 12 with your answer, and say which factor is counted twice."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that each of 5, 8 and 12 divides your answer, and that no smaller multiple of 24 works."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-duke-math-meet-individual-2": {
+    "practiceCard": "number-of-divisors",
+    "insight": "The number 1 is not in the set, so each term is at least 2, and only a prime reaches 2.",
+    "check": "With 1 allowed, the least sum would be 1 + 9 · 2 = 19.",
+    "diagnostic": {
+      "question": "Which step in finding the least sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading d(n) = 2",
+          "task": "Say which numbers have exactly two divisors.",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Counting the primes",
+          "task": "List the primes up to 30 and count them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say what the least sum would be for eleven numbers. The next best numbers are the squares of primes."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-duke-math-meet-individual-3": {
+    "practiceCard": "modular-basics",
+    "insight": "The number of squares alone gives a lower bound. Then look for a tiling that reaches it.",
+    "check": "4 · 3 + 13 · 5 = 12 + 65 = 77.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting squares",
+          "task": "Write an equation for the numbers of short and long pieces.",
+          "card": "modular-basics"
+        },
+        "concept": {
+          "label": "Bounding the short pieces",
+          "task": "Find the possible values of a from the equation 3a + 5b = 77."
+        },
+        "recognition": {
+          "label": "Reaching the bound",
+          "task": "Fill the row with the missing corner, and look at what is left.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you found the bound with a coloring, compare it with the bound from the area."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-duke-math-meet-individual-4": {
+    "practiceCard": "square-of-sum",
+    "insight": "The wanted probability is a symmetric sum of the roots, so the roots themselves are not needed.",
+    "check": "The roots are 3/20, 1/4 and 3/5. Their squares add up to (9 + 25 + 144)/400 = 178/400.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the probability",
+          "task": "Express the event with a, b and c.",
+          "card": "square-of-sum"
+        },
+        "concept": {
+          "label": "Reading the coefficients",
+          "task": "Give a + b + c and ab + bc + ca, with their signs.",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "Doubling the middle term",
+          "task": "Check the identity for the sum of squares with a = b = c = 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you found the roots, check that they add up to 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-duke-math-meet-individual-5": {
+    "practiceCard": "casework-method",
+    "insight": "Corner squares never touch each other. So decide the center and the side squares first, and the corners are free or blocked.",
+    "check": "By number of colored squares: 9 with one, 16 with two, 8 with three and 1 with four, which is 34.",
+    "diagnostic": {
+      "question": "Which step in counting the colorings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing the cases",
+          "task": "Say which squares are blocked by the center, and which by the middle of a side.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Leaving out the empty grid",
+          "task": "Say whether your count includes the grid with no blue square."
+        },
+        "concept": {
+          "label": "Counting free corners",
+          "task": "For each case, count the corners that can still be colored either way."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method by counting the ways with exactly two colored squares. There are 16."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-duke-math-meet-individual-6": {
+    "practiceCard": "triangular-numbers",
+    "insight": "The parity of the sum doesn't depend on the signs, so it decides whether 0 is possible.",
+    "check": "f(1), ..., f(8) are 1, 1, 0, 0, 1, 1, 0, 0.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the parity",
+          "task": "Say what changing one sign does to the total.",
+          "card": "triangular-numbers"
+        },
+        "concept": {
+          "label": "Reaching the bound",
+          "task": "Choose signs for four consecutive numbers so that they cancel."
+        },
+        "carelessness": {
+          "label": "Counting the remainders",
+          "task": "Count the numbers up to 2011 that leave remainder 1 on division by 4, and those that leave 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find f(5) and f(6) by hand and compare with your rule."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-duke-math-meet-individual-8": {
+    "practiceCard": "polynomial-division",
+    "insight": "After the division the remainder has a lower degree, so only finitely many n can work.",
+    "check": "The values of n are −1, 0, −2, 1, −4, 4 and −9. For n = −9 the remainder 2n + 18 is 0, so the division is exact.",
+    "diagnostic": {
+      "question": "Which step in finding all n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Dividing the polynomials",
+          "task": "Write the cubic as a multiple of the quadratic plus a remainder.",
+          "card": "polynomial-division"
+        },
+        "concept": {
+          "label": "Removing n from the condition",
+          "task": "Multiply 2m + 16 by 2m − 16 and compare with 4(m² + 1).",
+          "card": "reduce-divisibility-constant"
+        },
+        "carelessness": {
+          "label": "Testing both signs",
+          "task": "Check m = 3 and m = −3 separately, and don't lose the case where the remainder is 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you bounded n from the size of the two sides, check that n = −9 is on your list."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-duke-math-meet-individual-9": {
+    "practiceCard": "trig-substitution",
+    "insight": "The expression with the two square roots is the sine of a sum.",
+    "check": "With θ = 3° the terms are sin 3°, sin 6°, ..., which increase up to sin 90° at n = 30.",
+    "diagnostic": {
+      "question": "Which step in finding the term needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the sine of a sum",
+          "task": "Replace a₁ by sin θ and say what √(1 − a₁²) becomes.",
+          "card": "trig-substitution"
+        },
+        "concept": {
+          "label": "Adding the angles",
+          "task": "Write a₂ and a₃ as sines of single angles.",
+          "card": "angle-addition"
+        },
+        "carelessness": {
+          "label": "Choosing the angle",
+          "task": "Say why 10θ is 30° and not 150°."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check numerically: take a₁ = sin 3°, about 0.0523, and compute a₂ from the rule."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-duke-math-meet-individual-10": {
+    "practiceCard": "tangent-circle-packing",
+    "insight": "Shrink the square by r on every side. The circles become points, and only the distances between them count.",
+    "check": "Two circles in the corners have radius about 0.293 and four have 0.25, so 0.254 for three is plausible.",
+    "diagnostic": {
+      "question": "Which step in finding the largest radius needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Replacing circles by centers",
+          "task": "Say in which square the centers lie, and how far apart they must be.",
+          "card": "tangent-circle-packing"
+        },
+        "concept": {
+          "label": "Fitting the largest equilateral triangle",
+          "task": "Place one vertex at a corner of a unit square, with 15° on each side, and find the side length.",
+          "card": "special-right-triangles"
+        },
+        "starting": {
+          "label": "Setting up the equation for r",
+          "task": "Scale the triangle in the unit square to the square of side 1 − 2r."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your arrangement with three circles in a row along a diagonal, which is worse."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-1": {
+    "practiceCard": "exponent-laws",
+    "insight": "The exponents 33, 22 and 11 are all multiples of 11, so the powers can be compared by their bases.",
+    "check": "3²² is about 31 billion, 2³³ about 8.6 billion, and choice (E) is 1 billion.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Making the exponents equal",
+          "task": "Write 2³³ and 3²² as powers with exponent 11.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Checking every choice",
+          "task": "Compare your winner with one billion, which is not one of these powers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare 2³⁰, 3²⁰ and 5¹⁰ with your method."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-2": {
+    "practiceCard": "circle-basics",
+    "insight": "The area grows with the square of the diameter, so two medium pizzas are more than one large one.",
+    "check": "In square inches per dollar: B about 28.7, A about 24.2 and C about 20.9.",
+    "diagnostic": {
+      "question": "Which step in ranking the offers needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the areas",
+          "task": "Find the areas from the diameters 12, 16 and 20.",
+          "card": "circle-basics"
+        },
+        "starting": {
+          "label": "Dividing by the price",
+          "task": "Write area per dollar for each offer, and say which factor can be dropped."
+        },
+        "carelessness": {
+          "label": "Reading the order",
+          "task": "Check whether the question asks for greatest first or least first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare A and C without a calculation."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-3": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "After folding, the old width becomes the new length.",
+    "check": "Halving the area divides all lengths by √2, and the length √2 becomes 1. This is how A4 paper works.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Naming the sides after folding",
+          "task": "Give both sides of the folded rectangle, the longer one first.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Matching the sides",
+          "task": "Say which side of the new rectangle corresponds to the old length."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your ratio on a 20 by 14 rectangle, which is very close to it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-4": {
+    "practiceCard": "log-swap-identity",
+    "insight": "All three terms can be written with the single number 5 to the power log 2.",
+    "check": "Numerically 5 to the log 2 is about 1.62 and 50 to the log 2 is about 3.25, twice as much.",
+    "diagnostic": {
+      "question": "Which step in evaluating the expression needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Swapping base and logarithm",
+          "task": "Take the logarithm of both powers and compare.",
+          "card": "log-swap-identity"
+        },
+        "concept": {
+          "label": "Splitting the base 50",
+          "task": "Write 50 as 5 · 10 and use that 10 to the log 2 is 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer with a calculator, or estimate with log 2 about 0.3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-5": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "One side of the triangle is on the y-axis, so it makes a convenient base.",
+    "check": "The point (1, 5) satisfies all three inequalities, and it is inside the triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the corners",
+          "task": "Find where the lines meet each other and where they meet the y-axis."
+        },
+        "concept": {
+          "label": "Choosing the base",
+          "task": "Give the length of the side on the y-axis and the height to it.",
+          "card": "triangle-area-standard"
+        },
+        "carelessness": {
+          "label": "Keeping the right side",
+          "task": "Test one point to see which side of each line belongs to the region."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you used another base, check your area with the base on the y-axis."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-6": {
+    "practiceCard": "linear-elimination",
+    "insight": "Compare the two plans: the price drops out, and only the difference counts.",
+    "check": "176 · 0.35 = 61.60 and 176 · 0.40 = 70.40. The clock costs 66 dollars in both cases.",
+    "diagnostic": {
+      "question": "Which step in finding the number of roosters needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Setting up the price twice",
+          "task": "Write the price of the clock for each of the two plans.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Adding the two gaps",
+          "task": "Say how far it is from 4.40 too little to 4.40 too much."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the price of the clock and check both plans."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-7": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "A number that is a square and a cube at the same time is a sixth power.",
+    "check": "b = 8 gives 64 = 4³, and b = 27 gives 729 = 9³.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers b needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Comparing exponents of a prime",
+          "task": "Say what the equation means for the exponent of 2 in a and in b.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "carelessness": {
+          "label": "Including b = 1",
+          "task": "List the cubes from 1 to 100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the numbers a up to 100 that work in the same equation. There are 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-8": {
+    "practiceCard": "relative-motion",
+    "insight": "The wind cancels when the two speeds are added. The speeds can be averaged, but the times can't.",
+    "check": "350 minutes is a little less than the average of the times, 360, because the plane is slowed for longer than it is helped.",
+    "diagnostic": {
+      "question": "Which step in finding the time without wind needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Adding and subtracting the wind",
+          "task": "Write the speed over the ground in each direction.",
+          "card": "relative-motion"
+        },
+        "recognition": {
+          "label": "Averaging speeds, not times",
+          "task": "Say why 6 hours is wrong."
+        },
+        "carelessness": {
+          "label": "Changing hours to minutes",
+          "task": "Change 35/6 hours to minutes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check with a distance of 35 units: the speeds are 5 and 7 units an hour."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-9": {
+    "practiceCard": "burnsides-lemma",
+    "insight": "Most designs are counted four times and the symmetric ones twice, so dividing 36 by 4 is not enough.",
+    "check": "32 of the placements form 8 designs of four, and the 4 symmetric ones form 2 designs of two: 8 + 2 = 10.",
+    "diagnostic": {
+      "question": "Which step in counting the designs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting without turning",
+          "task": "Count the ways to choose two of the nine squares."
+        },
+        "concept": {
+          "label": "Counting what a turn leaves unchanged",
+          "task": "Find the placements that look the same after a half turn.",
+          "card": "burnsides-lemma"
+        },
+        "carelessness": {
+          "label": "Reading the rule",
+          "task": "Say whether two mirror images count as one design here."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you listed designs, sort them by whether the center is red. There are 2 with a red center."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-10": {
+    "practiceCard": "rolling-without-slipping",
+    "insight": "Without skidding, one turn of the wheel covers exactly one circumference.",
+    "check": "320 turns would cover about 1005 meters.",
+    "diagnostic": {
+      "question": "Which step in counting the hits needs practice?",
+      "choices": {
+        "concept": {
+          "label": "One turn of the wheel",
+          "task": "Say how far the bike moves while the wheel turns once.",
+          "card": "rolling-without-slipping"
+        },
+        "carelessness": {
+          "label": "Using the diameter",
+          "task": "Find the circumference from the diameter of 1 meter, not from a radius of 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a wheel of diameter 0.7 meters."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-11": {
+    "practiceCard": "centroid-division",
+    "insight": "The centroid is the average of the three vertices.",
+    "check": "The height of the centroid is a third of the height of the triangle: 915/3 = 305.",
+    "diagnostic": {
+      "question": "Which step in finding the point needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Averaging the vertices",
+          "task": "Write the centroid with the coordinates of the three vertices.",
+          "card": "centroid-division"
+        },
+        "carelessness": {
+          "label": "Adding carefully",
+          "task": "The choices differ by 1, so check 545 + 751 again."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your point divides the median from (0, 0) in the ratio 2 : 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-12": {
+    "practiceCard": "constructive-counting",
+    "insight": "Going from left to right, every new lamp has exactly one forbidden color.",
+    "check": "For two lamps the rule gives 3 · 2 = 6, which is 9 pairs minus the 3 equal ones.",
+    "diagnostic": {
+      "question": "Which step in counting the rows needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Building from left to right",
+          "task": "Give the number of choices for the first, the second and the third lamp.",
+          "card": "constructive-counting"
+        },
+        "carelessness": {
+          "label": "Counting the factors",
+          "task": "Say how many lamps have two choices."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method with three lamps. There are 12 rows."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-13": {
+    "practiceCard": "work-rates",
+    "insight": "Rates of work add up, and times don't.",
+    "check": "In 8 minutes they weed 8/20 + 8/24 + 8/30 = 0.4 + 0.333 + 0.267, which is the whole garden.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Adding rates",
+          "task": "Write the part of the garden that each of them weeds in one minute.",
+          "card": "work-rates"
+        },
+        "carelessness": {
+          "label": "Turning the rate over",
+          "task": "Say how the time follows from the rate of 1/8 of the garden per minute."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Think of a garden with 120 weeds. How many does each of them pull in a minute?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-14": {
+    "practiceCard": "truth-tellers-logic",
+    "insight": "Add up the correct names over all statements. That number is known, and it leaves only a few pairs.",
+    "check": "With B and D the five persons have 1, 1, 1, 1 and 0 correct names.",
+    "diagnostic": {
+      "question": "Which step in finding the thieves needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading the statement",
+          "task": "Say what it means that one name was correct and one incorrect.",
+          "card": "truth-tellers-logic"
+        },
+        "recognition": {
+          "label": "Counting the correct names",
+          "task": "Find how many times in all the two thieves are named.",
+          "card": "double-counting"
+        },
+        "carelessness": {
+          "label": "Excluding pairs",
+          "task": "Say why two persons named in the same statement can't both be the thieves."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test each of the four answer choices against all five statements."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-15": {
+    "practiceCard": "plane-regions",
+    "insight": "To get many pieces, every new cut should cross all the earlier cuts, at new points.",
+    "check": "The numbers for 0 to 4 cuts are 1, 2, 4, 7 and 11.",
+    "diagnostic": {
+      "question": "Which step in counting the pieces needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Adding one cut",
+          "task": "Say how many pieces the third cut can add at most.",
+          "card": "plane-regions"
+        },
+        "recognition": {
+          "label": "Avoiding a common point",
+          "task": "Compare four cuts through the center, which give 8 pieces, with your arrangement."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw three cuts that give 7 pieces, and then add the fourth."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-16": {
+    "practiceCard": "calendar-problems",
+    "insight": "Two dates share a weekday when the number of days between them is a multiple of 7.",
+    "check": "September 5 to October 10 is 35 days, and September 12 to October 24 is 42 days.",
+    "diagnostic": {
+      "question": "Which step in counting the values of k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting the days between",
+          "task": "Find the number of days from September k to October 2k.",
+          "card": "calendar-problems"
+        },
+        "carelessness": {
+          "label": "Staying inside October",
+          "task": "Say which values of k are possible at all."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check k = 5 on a real calendar."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-17": {
+    "practiceCard": "digit-count",
+    "insight": "Group the pages by their number of digits.",
+    "check": "9 + 180 + 3 · 711 = 2322. The last page is 99 + 711, not 100 + 711.",
+    "diagnostic": {
+      "question": "Which step in counting the pages needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Grouping by number of digits",
+          "task": "Count the digits used for the pages 1 to 9 and 10 to 99.",
+          "card": "digit-count"
+        },
+        "carelessness": {
+          "label": "Counting from page 100",
+          "task": "Say which page is the 711th page with three digits."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the number of digits for a book with 100 pages. It is 192."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-18": {
+    "practiceCard": "double-angle",
+    "insight": "Bring every term to the form of a single cosine. Then compare the angles.",
+    "check": "At x = π both sides are 2. At x = π/5, cos 2x = cos 72° and cos 3x = cos 108° = −cos 72°.",
+    "diagnostic": {
+      "question": "Which step in solving the equation needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using the double angle",
+          "task": "Rewrite 2cos²x − 1.",
+          "card": "double-angle"
+        },
+        "concept": {
+          "label": "Solving cos A = cos B",
+          "task": "Write both families of solutions.",
+          "card": "reduction-identities"
+        },
+        "carelessness": {
+          "label": "Counting each value once",
+          "task": "Check which value appears in both families, and whether the ends 0 and π count."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you wrote everything in cos x, check that your cubic has the factor cos x + 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-19": {
+    "practiceCard": "special-right-triangles",
+    "insight": "The short leg of one triangle is the hypotenuse of the next, so the size is halved each time and the area divided by 4.",
+    "check": "The areas compared with the first are 1, 1/4, 1/16, 1/64 and 1/256.",
+    "diagnostic": {
+      "question": "Which step in finding the first small triangle needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing similar triangles",
+          "task": "Say which angles all the triangles have, and find the ratio of one to the next.",
+          "card": "special-right-triangles"
+        },
+        "concept": {
+          "label": "Changing lengths to areas",
+          "task": "Say what happens to the area when all lengths are halved.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Counting the steps",
+          "task": "Say how many times the area is divided by 4 on the way from the first triangle to the fifth."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "With AY = 1, find the legs of the first two triangles and their areas."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-20": {
+    "practiceCard": "vietas-general",
+    "insight": "The same three numbers are the roots and the coefficients, so Vieta's formulas turn into equations for them.",
+    "check": "(X + 1)²(X − 1) = X³ + X² − X − 1, and the coefficients say a = −1, b = −1, c = 1.",
+    "diagnostic": {
+      "question": "Which step in finding p(2) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Comparing the two forms",
+          "task": "Write the three equations between the roots and the coefficients.",
+          "card": "vietas-general"
+        },
+        "concept": {
+          "label": "Solving the system",
+          "task": "Use that b + c = 0 in the second equation."
+        },
+        "carelessness": {
+          "label": "Dividing by a variable",
+          "task": "Say which condition allows you to divide by b and by c."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Expand the polynomial for your a, b, c and compare its coefficients."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-21": {
+    "practiceCard": "relative-motion",
+    "insight": "The passing time gives the speed of one train relative to the other, and oncoming speeds add.",
+    "check": "At 100 and 80 km/h the trains close in by 50 m each second, which is 150 m in 3 seconds.",
+    "diagnostic": {
+      "question": "Which step in finding the speed needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Adding the speeds",
+          "task": "Say how fast the other train seems to move when both approach.",
+          "card": "relative-motion"
+        },
+        "carelessness": {
+          "label": "Changing the units",
+          "task": "Change 50 meters per second to kilometers per hour."
+        },
+        "starting": {
+          "label": "Choosing the length",
+          "task": "Say which length passes a window: that of one train or of both."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say what the answer would be if the other train were being overtaken."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-22": {
+    "practiceCard": "working-backwards",
+    "insight": "The end is known, so undo the steps in reverse order: first add the extra pages, then divide by the part that was left.",
+    "check": "Forwards: 54 + 16 = 70 leaves 200; 60 + 20 = 80 leaves 120; 90 + 30 = 120 finishes the book.",
+    "diagnostic": {
+      "question": "Which step in finding the number of pages needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Starting from the last day",
+          "task": "Find how many pages were left at the beginning of the third day.",
+          "card": "working-backwards"
+        },
+        "carelessness": {
+          "label": "Undoing in the right order",
+          "task": "Say what comes first when you undo \"3/10 of it plus 20 pages\"."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Read the book forwards with your number of pages, and check that nothing is left."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-23": {
+    "practiceCard": "digit-count",
+    "insight": "Turn the condition on the number of digits into a range for k, and compare the lengths of the two ranges.",
+    "check": "Small cases: 6 squares have two digits and 22 have three, a ratio of 3.7; 68 have four and 217 have five, a ratio of 3.19.",
+    "diagnostic": {
+      "question": "Which step in comparing the two counts needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing digits with powers of 10",
+          "task": "Give the smallest and the largest number with 101 digits.",
+          "card": "digit-count"
+        },
+        "starting": {
+          "label": "Taking square roots",
+          "task": "Find the range of k for 100 digits and for 101 digits."
+        },
+        "carelessness": {
+          "label": "Ignoring the rounding",
+          "task": "Say how far the two counts can be from your estimates, and why this doesn't matter.",
+          "card": "estimating-answers"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the squares with 4 and with 5 digits, and find the ratio."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1997-umd-hsmc-part-i-24": {
+    "practiceCard": "palindromic-polynomials",
+    "insight": "The symmetric coefficients call for t = X + 1/X, which halves the degree.",
+    "check": "The quartic is (X² − X + 1)(X² − 3X + 1), and the root is about 2.618.",
+    "diagnostic": {
+      "question": "Which step in finding the largest root needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the symmetry",
+          "task": "Divide by X² and pair the terms with equal coefficients.",
+          "card": "palindromic-polynomials"
+        },
+        "concept": {
+          "label": "Going back to X",
+          "task": "Solve X + 1/X = t for each value of t.",
+          "card": "quadratic-formula"
+        },
+        "carelessness": {
+          "label": "Keeping only real roots",
+          "task": "Check the discriminant for t = 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Multiply your two quadratic factors and compare with the quartic."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

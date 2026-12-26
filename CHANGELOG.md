@@ -1,5 +1,7 @@
 # Changelog
 
+**Solutions for problems that had none (Claude, 2026-12-26; owner's request), first batch.** Duke Math Meet 2010 and 2011 and UMD 1997: 45 problems re-solved, each with a brief solution, checked tags, topic and rating, and a Mark your mistake follow-up. No key was wrong; tags or topics changed on 11 and ratings on 14. `tools/add-problems.py --finish` does this for problems already in the archive. The textbooks' answer checker no longer accepts "answer + 1" for a very long whole number.
+
 **Textbooks (Claude, 2026-12-26).** Formulas are measured again when a phone is turned or the window changes width, so none is cut off. GitHub's browser check for the textbooks found it.
 
 **Settings (Claude, 2026-12-26; owner's request).** The note under Import progress ("Exported.") has more room above and below it.

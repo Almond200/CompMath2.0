@@ -18,7 +18,7 @@
 - **The problems** are filed in the topic tree, rated and, except for a few, keyed. Special:Statistics in the app has the current counts.
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
-**Running:** nothing. The audit from the owner's friend is finished ([AUDITS.md](AUDITS.md#audit-by-the-owners-friend-2026-12-25)), and the Duke Math Meet rounds of 2023 to 2026 are in (CHANGELOG, 2026-12-25).
+**Running:** brief solutions, with the full treatment, for the problems that had neither a solution of ours nor a linked one (owner, 2026-12-26; item 1 below). The audit from the owner's friend is finished ([AUDITS.md](AUDITS.md#audit-by-the-owners-friend-2026-12-25)).
 
 *How to work:* start no work the owner has not asked for, and never resume after a usage limit unless the owner says so (CLAUDE.md, Standing preferences). Write and edit textbook pages to AUTHORING-STANDARD (§16 for house style). Push, open a pull request with a description, merge it yourself without running the test suites, and look at GitHub's checks now and then.
 
@@ -26,12 +26,14 @@
 
 ### Asked for
 
-Nothing is open. The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior and MATHCOUNTS National; the 2026 BMT, BmMT and MMATHS have no official solutions yet.
+1. **Solutions for the problems that have none anywhere** (owner, 2026-12-26). There were 243, and 11 of them are voided, so 232 to write: re-solved, with tags, topic and rating checked, a brief solution, a Mark your mistake follow-up and a register entry, by `tools/add-problems.py --finish` (CONTRIBUTING, "Adding a contest, or a follow-up for an edited problem"). Done: Duke Math Meet 2010 and 2011, UMD 1997. Left: MBMT 2015 (64), Columbus State 2022 (29), BmMT Individual 2026 (20), and BMT Analysis, Discrete Math and Geometry 2014 to 2017 (74), which link only to an answer key.
+
+The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior and MATHCOUNTS National; the 2026 BMT, BmMT and MMATHS have no official solutions yet.
 
 ### Long term, when the owner asks
 
-1. **Brief solutions for the rest of the archive.** AMC 8, AMC 10, AMC 12 and AIME are complete; about 14,300 problems, mostly of the other contests and the AHSME, have an answer key and no brief solution (2026-12-25). Full written solutions are deferred (owner, 2026-10-16).
-2. **The problem diagnostics** (re-solving problems and writing Mark your mistake follow-ups), paused at 840 reviewed problems ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
+2. **Brief solutions for the rest of the archive.** AMC 8, AMC 10, AMC 12 and AIME are complete; about 14,300 problems, mostly of the other contests and the AHSME, have an answer key and no brief solution (2026-12-25). Full written solutions are deferred (owner, 2026-10-16).
+3. **The problem diagnostics** (re-solving problems and writing Mark your mistake follow-ups), paused at 840 reviewed problems ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
 
 ### Not wanted (owner)
 
