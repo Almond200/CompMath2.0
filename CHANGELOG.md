@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Scroll bars keep one color while dragged (Claude, 2026-12-26; asked for by the owner).** A scroll bar turned darker under the pointer, and darker again while it was dragged. Now it keeps the hover color, like an ordinary scroll bar.
+
 **A note when a card is starred (Claude, 2026-12-26; asked for by the owner).** Starring a card, with its star or in the + menu, shows "Added to Starred" at the foot of the screen. Taking a star off shows nothing, and neither does adding a card to another list. The note never replaces a more important one, and does not appear when the browser can't save the star.
 
 **Radians practice, Rarer trig values, and a heading in See all (Claude, 2026-12-26; asked for by the owner).** A new quiz, Radians practice, asks 30 sine, cosine and tangent values with every angle in radians: the common angles all the way around the circle, and rarer ones such as π/12 and π/5. Trig values is now called Rarer trig values, at the same address. Radians and the unit circle gave its ten plain values to the new quiz and keeps 16 questions; its name is Radians, arcs and waves. That makes 16 quizzes with 388 questions. In See all quizzes and See all flashcards, a heading under the search box says what is listed, in the look of Browse by tag, and the tiles scroll away below it instead of running into the search box.

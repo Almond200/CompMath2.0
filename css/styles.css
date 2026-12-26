@@ -956,9 +956,10 @@ body.nav-open .nav-backdrop { opacity: 1; }
 ::-webkit-scrollbar-thumb { background: var(--border); border-radius: var(--r-1); }
 ::-webkit-scrollbar-track { background: transparent; }
 /* Browsers keep the arrow cursor over a scrollbar (no page can change it), so the thumb answers
-   the pointer instead: it lightens under it and while it is dragged (owner, 2026-11-21). */
-::-webkit-scrollbar-thumb:hover { background: var(--border-light); }
-::-webkit-scrollbar-thumb:active { background: var(--text-faint); }
+   the pointer instead: it changes color under it (owner, 2026-11-21), and keeps that one color while it is
+   dragged, also when the pointer slides off it, like an ordinary scrollbar (owner, 2026-12-26). */
+::-webkit-scrollbar-thumb:hover,
+::-webkit-scrollbar-thumb:active { background: var(--border-light); }
 
 /* An overlay dims the whole page, but the scrollbar is painted by the browser OUTSIDE the
    overlay, so it keeps its full strength and becomes the brightest thing on screen the moment
