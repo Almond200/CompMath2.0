@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**The quizzes rewritten, and rules for quiz questions (Claude, 2026-12-26; asked for by the owner).** Many questions were trivial or gave themselves away: "What does 323 factor into?" could be answered from the last digit. 127 of the 140 questions are new, with wrong answers that a real mistake leads to. The line after an answer only explains the right answer. The editorial rules are in CONVENTIONS §16, "Quizzes and Flashcards", and `tools/check-study-sets.cjs` computes every answer and checks the rules a program can see: the last digit, the place of the right answer by size, and wrong answers named in an explanation. Thirteen flashcards have a clearer question or note. The clock reads 0:30 like the app's other clocks and goes away after an answer; the time limits are 30 and 15 seconds. Five icons are typeset math, such as $x^2$ and $\log$.
+
 **The number beside the slider (Claude, 2026-12-26; asked for by the owner).** On the page before a quiz or pack, the number of questions or cards stands to the right of the slider, in the same place and color as in Practice.
 
 **Better icons for quizzes and flashcards, and a line under "Formulas in this pack" (Claude, 2026-12-26; asked for by the owner).** Twelve weak icons were redrawn to show something from their topic, such as the squares on the sides of a right triangle, a factor tree, "log", and stars and a bar, and eleven others got a light filled area. The new line says that the numbers match the flashcards above and what the pack teaches.
