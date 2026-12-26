@@ -42,7 +42,7 @@
   // under the solutions stay, as the earlier textbooks' notes did.
   // The contents page's "Show sections and examples" choice is a display setting and stays.
   function resetBook(b) {
-    kit.confirm({ title: `Reset ${b.title}?`, text: "This removes all your answers, opened hints and reading progress in this textbook, and Continue goes back to the beginning. Your notes on problems stay. It can't be undone.", ok: "Reset", danger: true }).then(yes => {
+    kit.confirm({ title: `Reset ${b.title}?`, text: "This removes all your answers, opened hints and Visited marks in this textbook, and Continue goes back to the beginning. Your notes on problems stay. It can't be undone.", ok: "Reset", danger: true }).then(yes => {
       if (!yes) return;
       if (!records().save(p => {
         for (const group of [p.read, p.checks]) {
@@ -647,7 +647,7 @@
   }
   // The line above every page of a book: the way back to the other books (owner, 2026-12-23). Its text has
   // one length on every page, so the link is always in the same place.
-  const note = `<p class="cp-note">One of twelve textbooks in four subjects. Your answers and reading progress are saved in this browser. <a href="#/learn">All textbooks</a></p>`;
+  const note = `<p class="cp-note">One of twelve textbooks in four subjects. Your answers and the pages you visited are saved in this browser. <a href="#/learn">All textbooks</a></p>`;
 
   // The shelf on the Learn page: one row per subject, its three volumes side by side (owner, 2026-12-05).
   const shelfHtml = () => `<div class="bk-shelf bk-shelf-m cp-shelf-grid">${root.MATH_CURRICULUM_SHELF.books.map(b => `<a class="bk-tile" href="${contentsHash(b)}" aria-label="${esc(b.title)}">${coverHtml(b, "m")}<span class="bk-tile-role">${esc(b.subtitle)}.</span></a>`).join("")}</div>`;

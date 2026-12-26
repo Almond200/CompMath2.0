@@ -337,7 +337,7 @@ window.AppSpecialPages = function (app) {
         const readN = Object.keys(Textbooks.progress().read).length, solvedN = textbookProblems().length;
         const you = row("Starred cards", starred) + row("Your lists", mine) + row("Recently opened (kept)", readRecent().length) +
           row("Practice sets", sets.length) + sub("Finished", done.length) + sub("Mock contests", mocks.length) + sub("Answers given", answered) +
-          row("Textbook sections read", readN) + row("Contest problems met in textbooks", solvedN);
+          row("Textbook sections opened", readN) + row("Contest problems seen in textbooks", solvedN);
         return { title: "Statistics", body: table("Library", library) + table("Problems", problems) +
           table("Contests", contests, "Problems, the years held, and whether the app shows the statements or links each problem to the official paper (a scanned paper with no text may still be linked).") +
           table("Topic tree", topics) + table("Learn", learn) + table("Connections", connections) +

@@ -538,7 +538,7 @@ window.AppSettingsPage = function (app) {
     // What this browser does with progress, and when a copy was last exported.
     const showKept = async () => {
       const line = $content.querySelector(".progress-kept"), safe = await window.KeepProgress.safe(), last = window.KeepProgress.lastExport();
-      line.textContent = (safe ? "This browser has agreed to keep your progress."
+      line.textContent = (safe ? "This browser has agreed to keep your progress. Clearing its site data still removes it."
         : "This browser may clear your progress if you stay away for a while or it runs out of space, so export a copy now and then.")
         + (last ? " Last exported " + new Date(last).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) + "." : "");
       line.hidden = false;

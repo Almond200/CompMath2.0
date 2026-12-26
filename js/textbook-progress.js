@@ -76,7 +76,7 @@
         if (!warned || reset) {
           warned = true;
           const reason = unreadable ? "The saved record couldn't be read. It was left in place."
-            : "This browser couldn't save textbook answers, notes or reading progress.";
+            : "This browser couldn't save textbook answers, notes or visited pages.";
           notify((reset ? "Nothing was reset. " : "") + reason + " Copy any new answers, notes or proofs somewhere safe before leaving.", 10000);
         }
         return false;
