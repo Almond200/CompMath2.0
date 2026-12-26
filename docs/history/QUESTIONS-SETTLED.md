@@ -4,6 +4,10 @@ Moved here from [QUESTIONS.md](../../QUESTIONS.md) on 2026-12-26, unchanged. A q
 
 ## Settled, November and December 2026
 
+### The old Flashcards and Quiz in Settings (LQ11, 2026-12-26)
+
+**Remove them now that Learn has its own?** Not yet (owner, 2026-12-26): both stay in Settings → Experimental until the owner calls the new Quizzes and Flashcards final. Ask again then. They do two things the new ones don't: they make a deck or quiz from any section or list, and Flashcards schedules reviews over days.
+
 ### Textbook sections that mainly give a card a place (2026-12-26)
 
 The owner asked for a scan of the twelve books for sections that are there for a card and not for the course. Two of the 816 fit: N3.9.6 (Beatty's theorem) and C3.8.6 (Landau's theorem), both optional. **Decided (owner, 2026-12-26): keep both.** A section that is there mostly for a card is fine as long as it is marked optional. Landau's theorem had no card, so one was added (P88).
