@@ -114,7 +114,7 @@ async function check(browser) {
   const resultsButton = page.getByRole('link',{name:'Back to Results overview', exact:true});
   await resultsButton.click();
   await page.waitForURL(url => url.hash === '#/arena/review/placement');
-  assert.match(await page.locator('.practice-results-meta').innerText(),/Textbooks at this level: Algebra (I+), Geometry \1, Number Theory \1, and Combinatorics & Probability \1\./);
+  assert.match(await page.locator('.practice-results-meta').innerText(),/Textbooks to start with: Algebra (I+), Geometry \1, Number Theory \1, and Combinatorics & Probability \1\./);
   await page.locator('.practice-result-row').nth(1).click();
   await page.locator('.practice-explanation').waitFor();
   await page.locator('.arena-st .statement-credit').waitFor();
@@ -535,7 +535,7 @@ async function checkPlacementResume(browser) {
   await page.locator('.arena-status[data-result="correct"]').waitFor();
   assert.match(await page.locator('[data-placement-elo]').innerText(), /^Current estimated Elo: [\d,]+$/);
   await page.getByRole('button',{name:'Save and exit'}).click();
-  await page.getByText('1 of 15 placement problems completed').waitFor();
+  await page.getByText('1 of 15 placement problems done').waitFor();
   const saved = await page.evaluate(() => Arena.read());
   assert.equal(saved.session.id,initial.session.id);
   assert.equal(saved.session.closed,false);

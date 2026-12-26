@@ -523,7 +523,7 @@ window.AppContestPages = function (app) {
   const ratedIn = fam => app.PROBLEM_DB.filter(p => Number.isFinite(p.elo) && (!fam || p.fam === fam));
   function eloNote(elo, fam, manual) {
     const pool = ratedIn(fam), below = pool.filter(q => q.elo < elo).length;
-    return `Harder than ${Math.round(below / Math.max(1, pool.length) * 100)}% of ${fam || "all"} problems${manual ? " (estimated)" : ""}`;
+    return `Harder than ${Math.round(below / Math.max(1, pool.length) * 100)}% of ${fam ? fam + " problems" : "the problems in this app"}${manual ? " (estimated)" : ""}`;
   }
   function difficultyHtml(p) {
     if (!Number.isFinite(p.elo)) return `<p class="chain-empty">Not rated yet.</p>`;

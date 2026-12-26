@@ -11,7 +11,7 @@ const base = process.env.COMPMATH_URL || 'http://localhost:8765';
   const form = page.locator('#mock-contest-form'), submit = form.locator('[type="submit"]');
   await form.waitFor(); assert.equal(await form.locator('.mock-source-field').isVisible(), false);
   await form.locator('[data-mock-mode="generated"]').click();
-  assert.match(await form.locator('#mock-contest-info').innerText(), /25 problems · 40 minutes · As hard as the 2022–2026 papers/);
+  assert.match(await form.locator('#mock-contest-info').innerText(), /25 problems · 40 minutes · About as hard as the 2022–2026 papers/);
   // A mock starts with its own contest's problems; the chooser opens with Contests you choose.
   assert.equal(await form.locator('[data-mock-sources="own"]').getAttribute('aria-checked'), 'true');
   assert.match(await form.locator('#mock-contest-status').innerText(), /^\d[\d,]* AMC 8 problems to choose from\.$/);

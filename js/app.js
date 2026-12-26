@@ -630,14 +630,14 @@
     patterns: { label: "Patterns", ask: "Problem shapes to recognize" },
     learn: { label: "Learn", ask: "Textbooks, study lists, quizzes and flashcards" },
     practice: { label: "Practice", ask: "Problem sets, mocks and past papers" },
-    arena: { label: "Arena", ask: "Track your solving strength" }
+    arena: { label: "Arena", ask: "Track your rating over time" }
   };
   const SPACE_SECTIONS = {
     arena: [["arena-overview", "Your rating"], ["arena-session", "Rated set"], ["arena-subjects", "Subject ratings"], ["arena-study", "What to study"], ["arena-history", "Set history"]],
     learn: [["learn-books", "Textbooks"], ["pr-study", "Lists"], ["learn-quizzes", "Quizzes"], ["learn-cards", "Flashcards"]],
     practice: [["pr-concept", "Practice a concept"],
       ["pr-mock", "Mock a contest"], ["pr-contests", "Contests"],
-      ["resume-practice-sets", "Resume a set"], ["past-practice-sets", "Completed sets"]]
+      ["resume-practice-sets", "Resume a set"], ["past-practice-sets", "Finished sets"]]
   };
   // The space a page belongs to; search, settings and topic pages keep the current one.
   function spaceFor(route) {
@@ -2960,7 +2960,7 @@
       // of the rows above. A handful of ratings is listed, not charted.
       if (elos.length) {
         const below = all.elos.filter(e => e < med).length, harder = Math.round(below / all.elos.length * 100);
-        const versus = `${elos.length === 1 ? "That is" : "The median is"} harder than ${harder}% of all problems.`;
+        const versus = `${elos.length === 1 ? "That is" : "The median is"} harder than ${harder}% of the problems in this app.`;
         const list = xs => xs.length < 3 ? xs.join(" and ") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`;
         const words = elos.length >= 8
           ? `Median rating <b>${med}</b>. Half of its problems are rated ${quantile(elos, 0.25)} to ${quantile(elos, 0.75)}; the full range is ${elos[0]} to ${elos[elos.length - 1]}. ${versus}`
