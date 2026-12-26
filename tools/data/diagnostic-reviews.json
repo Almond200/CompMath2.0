@@ -9446,7 +9446,11 @@
     "cardsReviewed": true,
     "followUpsReviewed": true,
     "verification": "Among meeting rays the angles at A and X have the same distribution, so OX < OA has the chance 1/2.",
-    "sources": []
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1990,
+      "reason": "Keep 1990. Solved again, and the level fits the route."
+    }
   },
   "2002-fermat-contest-21": {
     "subject": "algebra",
@@ -12939,6 +12943,627 @@
       "previous": 1650,
       "elo": 1650,
       "reason": "Keep 1650. Solved again, and the level fits the route."
+    }
+  },
+  "2022-columbus-state-tournament-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Integral recomputed exactly: pi sqrt 2 / 15.",
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1990,
+      "reason": "Keep 1990. Solved again, and the level fits the route."
+    }
+  },
+  "2022-columbus-state-tournament-2": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "N = 336 by direct summation.",
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1500,
+      "reason": "1690 to 1500: one pairing or the known sum, then a short totient."
+    }
+  },
+  "2022-columbus-state-tournament-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "BD = 108/43 gives FA = 35/43 along both ways around the triangle.",
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890. Solved again, and the level fits the route."
+    }
+  },
+  "2022-columbus-state-tournament-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "674 = 49 + 625 is the only representation; (625-121)/(121-49) = 7.",
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1700,
+      "reason": "1890 to 1700: a sum of two squares and one area equation."
+    }
+  },
+  "2022-columbus-state-tournament-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "ln f(0.1)/0.01 = 0.50084; the limit is 1/2.",
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2240,
+      "reason": "Keep 2240. Solved again, and the level fits the route."
+    }
+  },
+  "2022-columbus-state-tournament-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Identity checked symbolically.",
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1400,
+      "reason": "1560 to 1400: expand once and factor by grouping."
+    }
+  },
+  "2022-columbus-state-tournament-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Derived in full by integration over the angle (m = 3, n = 2), and simulated for r = 0.85: 0.2854. The special value needs no calculus, so the problem was filed under geometric probability.",
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2100,
+      "reason": "2240 to 2100: one special size of the square is enough, once the covered corners are counted by area."
+    }
+  },
+  "2022-columbus-state-tournament-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "p = 291, q = 286 and one hop (5,0) reach (2022,2022); 577 hops give at most 4039.",
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1700,
+      "reason": "1890 to 1700: bound the sum of the coordinates, use parity, and give the hops."
+    }
+  },
+  "2022-columbus-state-tournament-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Law of cosines in ABD gives 36.",
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1800,
+      "reason": "1890 to 1800: a known lemma, then two standard formulas."
+    }
+  },
+  "2022-columbus-state-tournament-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical integral for n = 60: 0.653426; 1 - (ln 2)/2 = 0.653426.",
+    "ratingReview": {
+      "previous": 2450,
+      "elo": 2450,
+      "reason": "Keep 2450. Solved again, and the level fits the route."
+    }
+  },
+  "2022-columbus-state-tournament-11": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Program: x_206..x_212 = 209, 206, 207, 208, 211, 210, 221.",
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1800,
+      "reason": "1790 to 1800: the pattern of the leaps has to be found and followed to 211."
+    }
+  },
+  "2022-columbus-state-tournament-12": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration of 5^5 colorings gives 1020.",
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790. Solved again, and the level fits the route."
+    }
+  },
+  "2022-columbus-state-tournament-13": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "x = 1/2, y = 1/3: MN = 5/6 and the angle is 45 degrees.",
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1700,
+      "reason": "1890 to 1700: one rotation, then a sum and a sum of squares."
+    }
+  },
+  "2022-columbus-state-tournament-14": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "f = x^2 - x - 4/9; f(f(x)) - x = (x^2 - 2x - 4/9)(x^2 - 4/9).",
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1700,
+      "reason": "1890 to 1700: seeing that f swaps the two numbers leaves two short equations."
+    }
+  },
+  "2022-columbus-state-tournament-15": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically -0.5 + 1.32288i.",
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1900,
+      "reason": "1990 to 1900: pair the sum with its conjugate and find their product."
+    }
+  },
+  "2022-columbus-state-tournament-16": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2^40 mod 7 = 2.",
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1500,
+      "reason": "1790 to 1500: pairing the divisors gives their number, and 41 is prime."
+    }
+  },
+  "2022-columbus-state-tournament-17": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Q = 109, distance squared 108, r = 1.",
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890. Solved again, and the level fits the route."
+    }
+  },
+  "2022-columbus-state-tournament-19": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search from N = 1 gives 382 (product 772022).",
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790. Solved again, and the level fits the route."
+    }
+  },
+  "2022-columbus-state-tournament-20": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(x+y-z)^2 - 4xy expands to the given form; only (0,0,0) remains.",
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1700,
+      "reason": "1890 to 1700: one rewriting shows that the products can't be negative."
+    }
+  },
+  "2022-columbus-state-tournament-21": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "b_n/n = 1.00004 for n = 200000.",
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100. Solved again, and the level fits the route."
+    }
+  },
+  "2022-columbus-state-tournament-22": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "f = 3/(2022 - x) satisfies the equation; 1/f(3) = 673.",
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2240,
+      "reason": "Keep 2240. Solved again, and the level fits the route."
+    }
+  },
+  "2022-columbus-state-tournament-23": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search over a gives a = 405, 408, 674.",
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890. Solved again, and the level fits the route."
+    }
+  },
+  "2022-columbus-state-tournament-24": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked for all m with exact fractions: 4045 works; 4043 and 4044 fail.",
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100. Solved again, and the level fits the route."
+    }
+  },
+  "2022-columbus-state-tournament-25": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Simulation 0.537 against 0.5354.",
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2240,
+      "reason": "Keep 2240. Solved again, and the level fits the route."
+    }
+  },
+  "2022-columbus-state-tournament-26": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Sign analysis; V(0) = 4.",
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2240,
+      "reason": "Keep 2240. Solved again, and the level fits the route."
+    }
+  },
+  "2022-columbus-state-tournament-27": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Polygon centroid formula gives 31/24 with area 4.",
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1600,
+      "reason": "1890 to 1600: cut into three simple pieces and average their centers."
+    }
+  },
+  "2022-columbus-state-tournament-29": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "R^2 = 3/2, r = 1/4, ratio 24.",
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1800,
+      "reason": "1990 to 1800: two standard radii of a corner of a box."
+    }
+  },
+  "2022-columbus-state-tournament-30": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Overhangs 1/k; seven bricks in the figure, so LM = 1/6.",
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100. Solved again, and the level fits the route."
+    }
+  },
+  "2026-bmmt-individual-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "5 + 9 = 14.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2026/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 700,
+      "elo": 700,
+      "reason": "Keep 700. Solved again, and the level fits the route."
+    }
+  },
+  "2026-bmmt-individual-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "16 pi/(8 pi) = 2.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2026/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860. Solved again, and the level fits the route."
+    }
+  },
+  "2026-bmmt-individual-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2*1 - 7 = -5.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2026/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 700,
+      "elo": 700,
+      "reason": "Keep 700. Solved again, and the level fits the route."
+    }
+  },
+  "2026-bmmt-individual-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Sequence -1, 2, 2, 2, ...",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2026/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1010,
+      "elo": 800,
+      "reason": "1010 to 800: two steps show that the number stops changing."
+    }
+  },
+  "2026-bmmt-individual-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Listing gives 6.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2026/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 940,
+      "elo": 940,
+      "reason": "Keep 940. Solved again, and the level fits the route."
+    }
+  },
+  "2026-bmmt-individual-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "a = 8, b = 6.",
+    "ratingReview": {
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Keep 1010. Solved again, and the level fits the route."
+    }
+  },
+  "2026-bmmt-individual-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "s = 20, r = 26.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2026/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Keep 1220. Solved again, and the level fits the route."
+    }
+  },
+  "2026-bmmt-individual-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Roots 19 and -5.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2026/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1150,
+      "elo": 1050,
+      "reason": "1150 to 1050: take roots with both signs."
+    }
+  },
+  "2026-bmmt-individual-9": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search gives 358.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2026/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Keep 1010. Solved again, and the level fits the route."
+    }
+  },
+  "2026-bmmt-individual-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1/v = 25/21.",
+    "ratingReview": {
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Keep 1520. Solved again, and the level fits the route."
+    }
+  },
+  "2026-bmmt-individual-11": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Square (8,0),(18,-7),(25,3),(15,10) has drifts 8, 11, 28, 25.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2026/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1450,
+      "reason": "1600 to 1450: opposite corners have equal sums."
+    }
+  },
+  "2026-bmmt-individual-12": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Simulation gives 198.",
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1350,
+      "reason": "1600 to 1350: write out one block of six and count the places."
+    }
+  },
+  "2026-bmmt-individual-13": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search up to 100000 gives 1 and 13.",
+    "ratingReview": {
+      "previous": 1760,
+      "elo": 1650,
+      "reason": "1760 to 1650: one division, then two small divisor conditions."
+    }
+  },
+  "2026-bmmt-individual-14": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration gives 9 classes.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2026/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1760,
+      "elo": 1400,
+      "reason": "1760 to 1400: only the half turn matters."
+    }
+  },
+  "2026-bmmt-individual-15": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration of all 288 Sudoku solutions gives 48; for the first row 1234 exactly the two grids shown.",
+    "ratingReview": {
+      "previous": 1920,
+      "elo": 1920,
+      "reason": "Keep 1920. Solved again, and the level fits the route."
+    }
+  },
+  "2026-bmmt-individual-16": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Brute force for sum at most 40 gives 61 = 1 + 3*20; the formula gives 3040 for 2026.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2026/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2060,
+      "elo": 1800,
+      "reason": "2060 to 1800: ordering the numbers shows at once that the smallest is 0."
+    }
+  },
+  "2026-bmmt-individual-17": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates give radii 16/3 and 16/sqrt 3.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2026/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2160,
+      "elo": 2000,
+      "reason": "2160 to 2000: the angles come first, then two similar triangles."
+    }
+  },
+  "2026-bmmt-individual-18": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Counting gives 340 of 510; brute force for 7 elements gives 42 of 62.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2026/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1920,
+      "elo": 1750,
+      "reason": "1920 to 1750: describe the permutation by one subset, then sort by the smaller end."
+    }
+  },
+  "2026-bmmt-individual-19": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "c = 0, d = 4: y = 4 and y = 4x touch both parabolas.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2026/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2060,
+      "elo": 1800,
+      "reason": "2060 to 1800: one tangent is visible at once, and one discriminant finishes."
+    }
+  },
+  "2026-bmmt-individual-20": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates with radius 12: AG = 12.942706 = 9 sqrt 3 - sqrt 7.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2026/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2160,
+      "elo": 2160,
+      "reason": "Keep 2160. Solved again, and the level fits the route."
     }
   }
 }

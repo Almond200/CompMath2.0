@@ -30,7 +30,8 @@ it copies cards, tree, rating, answer and solution, and adds the alias.
 `alt:`/`as:`, `tree:`, `elo:`, `ans:` and `note:` replace what is there when given (left out, they stay). The follow-up is
 added, or replaced when the block has steps; a problem that has one may leave it out. The register records the review,
 with the old rating beside a changed one. `also:` completes the same problem in other papers; its copies must end up
-with the same cards, topics and rating, so give them where they differ now. It refuses a problem that has a solution already, unless `redo: yes`.
+with the same cards, topics and rating, so give them where they differ now. A `tree:` takes a calculus problem back into the
+topic tree. It refuses a problem that has a solution already, unless `redo: yes`.
 
 papers.json: {"2026 BMT Algebra": {"url": ..., "solUrl": ..., "place": "before 2025 BMT Algebra", "links": true,
 "ratingUrl": ...}}. `place` says where the paper's block goes in problem-db.js ("before X" or "after X");
@@ -181,8 +182,8 @@ def finish(blocks, check):
         if 'main' in b: f.append(f'mainCards: {J(b["main"].split())}')
         elif ids(row, 'mainCards'): f.append(f'mainCards: {J(ids(row, "mainCards"))}')
         if 'alt' in b: f += [f'alternateCards: {J(b["second"])}', f'alternateStrategy: {J(b["as"])}']
-        f += [f'strategy: {J(b["s"])}', f'tree: {J(b["nodes"])}']
-        rest = [m.group(0) for m in re.finditer(r'(offtree|sources?): ("[^"]*"|\[[^\]]*\])', row)]
+        f += [f'strategy: {J(b["s"])}'] + ([f'tree: {J(b["nodes"])}'] if b['nodes'] else [])
+        rest = [m.group(0) for m in re.finditer(r'(' + ('' if b['nodes'] else 'offtree|') + r'sources?): ("[^"]*"|\[[^\]]*\])', row)]
         tail = re.search(r'\},?\s*(//.*)?$', row).group(0)
         db = db.replace(row, '  { ' + ', '.join(f + rest) + ' ' + tail)
         old = manual['ratings'].get(b['ref']); r = reg.get(s, {})
