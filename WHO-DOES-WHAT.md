@@ -25,6 +25,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | Study a concept more also lists the lesson that solves the problem | CHANGELOG | 2026-12-26 |
 | Claude | Tests of the untested parts (AIME placement, timers, textbook sections, Safari's engine) and three repairs: letters in the textbooks, a note when a rated set runs out elsewhere, stray code in three texts | [#843](https://github.com/Almond200/CompMath2.0/pull/843) | 2026-12-26 |
 | Claude | An answer in the wrong form is never saved, with one wording in Practice, AIME sets and Arena | [#842](https://github.com/Almond200/CompMath2.0/pull/842) | 2026-12-26 |
 | Claude | A third Practice Problem for 69 of the 70 textbook sections that had two (Volumes II and III) | [#838](https://github.com/Almond200/CompMath2.0/pull/838), [#839](https://github.com/Almond200/CompMath2.0/pull/839), [#840](https://github.com/Almond200/CompMath2.0/pull/840) | 2026-12-26 |
