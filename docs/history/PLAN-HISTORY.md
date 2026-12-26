@@ -2,6 +2,22 @@
 
 What `PLAN.md` said about work that is finished, moved here unchanged (2026-12-24 and 2026-12-25) so that a new chat reads only what is open. Nothing here is a task. Look here for how a finished step was done, such as the procedure for adding a contest ("The order of work", step 0). What changed and when is in [the changelog](../../CHANGELOG.md).
 
+## The audits of December 26, as recorded in the plan (2026-12-26)
+
+Moved here on 2026-12-26, when the last of them was done. The words are those of the plan.
+
+The four repairs from the student walk-through of 2026-12-26 are done, and so are the tests of what it left out, with three repairs (CHANGELOG); only Safari itself is still untried.
+
+The technical, learning and cleanup audit of 2026-12-26 is worked through ([PLAN-HISTORY.md](PLAN-HISTORY.md)). Its small remaining points are done too (pull requests #825 to #831, in CHANGELOG): practice for the thin sections, a worked example for A2.1.7, the corrected key of 2018 CMIMC Computer Science #8, a card for Landau's Theorem, and the full width of search, tag pages and Settings. Then every guide was read against the others and against the app, and corrected (CHANGELOG, "Every guide read in full"). The owner decided the choices from the scan of the textbooks on 2026-12-26: every section stays as it is.
+
+A third set of audits by the friend is worked through too (2026-12-26; [AUDITS.md](audits/app.md#third-set-of-audits-by-the-owners-friend-2026-12-26)): answer checking in the textbooks, Arena restore, links to an exercise, 11 repeated questions linked, and repairs to the tools.
+
+The friend's final set is worked through as well (2026-12-26; [AUDITS.md](audits/app.md#final-set-of-audits-by-the-owners-friend-2026-12-26)): exact answers in the textbooks, importing practice sets, failed saves, the starting level of recommended sets and scores that wait for a self-check.
+
+Its update of the same day is done too ([AUDITS.md](audits/app.md#update-of-the-final-audits-by-the-owners-friend-2026-12-26)): degrees inside sin, cos and tan in the textbooks, and review tasks that stay with their own problem.
+
+Finished before it, 2026-12-26: the friend's follow-up audit ([AUDITS.md](audits/app.md#follow-up-audit-by-the-owners-friend-2026-12-26)), and before it brief solutions with the full treatment for all 232 problems that had neither a solution of ours nor a linked one ([PLAN-HISTORY.md](PLAN-HISTORY.md)).
+
 ## More practice in the thin textbook sections (2026-12-26)
 
 Asked for by the owner and done (pull requests [#838](https://github.com/Almond200/CompMath2.0/pull/838), [#839](https://github.com/Almond200/CompMath2.0/pull/839), [#840](https://github.com/Almond200/CompMath2.0/pull/840)). 70 sections of Volumes II and III had only two Practice Problems (71 before C3.5.6 got one in #836). 69 of them have a third now, 31 from the archive and 38 of our own. A2.1.7 (Russell's paradox, optional) stays at two, because its two proofs cover what it teaches. `curriculum/packets/<chapter>.md`, "Added 2026-12-26", says what each new problem adds to its section.

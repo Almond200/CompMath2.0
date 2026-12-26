@@ -22,17 +22,9 @@ How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand 
 
 **Clear instructions (2026-12-26):** every point of the instructions audit is fixed (CHANGELOG, "Clearer words across the app"); CONVENTIONS §16, "One name for each thing", has the names to use.
 
-**Running:** nothing here. Other chats' work is in WHO-DOES-WHAT.md. The four repairs from the student walk-through of 2026-12-26 are done, and so are the tests of what it left out, with three repairs (CHANGELOG); only Safari itself is still untried.
+**Running:** nothing here. Other chats' work is in WHO-DOES-WHAT.md. Only Safari itself is still untried.
 
-The technical, learning and cleanup audit of 2026-12-26 is worked through ([PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md)). Its small remaining points are done too (pull requests #825 to #831, in CHANGELOG): practice for the thin sections, a worked example for A2.1.7, the corrected key of 2018 CMIMC Computer Science #8, a card for Landau's Theorem, and the full width of search, tag pages and Settings. Then every guide was read against the others and against the app, and corrected (CHANGELOG, "Every guide read in full"). The owner decided the choices from the scan of the textbooks on 2026-12-26: every section stays as it is.
-
-A third set of audits by the friend is worked through too (2026-12-26; [AUDITS.md](docs/history/audits/app.md#third-set-of-audits-by-the-owners-friend-2026-12-26)): answer checking in the textbooks, Arena restore, links to an exercise, 11 repeated questions linked, and repairs to the tools.
-
-The friend's final set is worked through as well (2026-12-26; [AUDITS.md](docs/history/audits/app.md#final-set-of-audits-by-the-owners-friend-2026-12-26)): exact answers in the textbooks, importing practice sets, failed saves, the starting level of recommended sets and scores that wait for a self-check.
-
-Its update of the same day is done too ([AUDITS.md](docs/history/audits/app.md#update-of-the-final-audits-by-the-owners-friend-2026-12-26)): degrees inside sin, cos and tan in the textbooks, and review tasks that stay with their own problem.
-
-Finished before it, 2026-12-26: the friend's follow-up audit ([AUDITS.md](docs/history/audits/app.md#follow-up-audit-by-the-owners-friend-2026-12-26)), and before it brief solutions with the full treatment for all 232 problems that had neither a solution of ours nor a linked one ([PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md)).
+**Finished audits:** every audit and review of December 2026 is worked through, the friend's latest included, and nothing from them is open. What each found and what was done is in [PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md#the-audits-of-december-26-as-recorded-in-the-plan-2026-12-26). The owner's decision on the scan of the textbooks stands: every section stays as it is (2026-12-26).
 
 ## What is left
 
