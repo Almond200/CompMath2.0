@@ -222,6 +222,7 @@ tools/add-cards.py             inserts a batch of new cards with write-ups, exam
 tools/add-to-list.py           adds cards to a section of a built-in list and keeps its blurb's count true
 tools/add-problems.py          adds a contest round: tags, topics, ratings, answers, brief solutions and follow-ups
 tools/untagged.js              the next problems without a brief solution, newest paper first
+tools/curriculum/answer-rule.cjs  what a typed answer in a book must obey (check-chapters, check-matter)
 tools/check-twins.cjs          one question in two papers: unlinked copies, and copies filed differently
 tools/near-twins.js            AMC 12 problems whose statement nearly matches a written AMC 10 one
 tools/show.js                  prints problem statements by slug

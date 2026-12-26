@@ -216,7 +216,7 @@ def finish(blocks, check):
         old = manual['ratings'].get(b['ref']); lead = aliases.get(s, s); r = reg.get(lead, {})
         r.update(subject=b.get('sub') or (SUBJECT[b['nodes'][0].split('.')[0]] if b['nodes'] else r['subject']), mathVerified=True,
                  cardsReviewed=True, followUpsReviewed=True, verification=b['v'],
-                 sources=b['src'].split() if 'src' in b else [urls[b['ref']]] if b['ref'] in urls else r.get('sources', []))
+                 sources=list(dict.fromkeys(b['src'].split() if 'src' in b else r.get('sources', []) + [u for u in [urls.get(b['ref'])] if u])))
         if not r['sources']: del r['sources']
         if 'elo' in b:
             n, why = b['elo'].split(' ; ', 1); n = int(n)

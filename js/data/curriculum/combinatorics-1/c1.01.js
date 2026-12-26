@@ -72,7 +72,7 @@ Everyday words describe sets, too. Suppose the universe is the students of a sch
 
 {{fig:nest}}
 
-The __converse__ of "if $P$, then $Q$" is "if $Q$, then $P$". It says that the larger set of {{ref:fig:nest}} sits inside the smaller one, which is usually false. "If a number is a multiple of $4$, then it is even" is true. Its converse "if a number is even, then it is a multiple of $4$" is false, and one object proves it: $6$ is even and is not a multiple of $4$. Such an object is a __counterexample__. One counterexample is enough to show that a statement about every object is false. No number of examples is enough to show that it is true.
+The __converse__ of "if $P$, then $Q$" is "if $Q$, then $P$". It says that the larger set of {{ref:fig:nest}} sits inside the smaller one, which is usually false. "If a number is a multiple of $4$, then it is even" is true. Its converse "if a number is even, then it is a multiple of $4$" is false, and one object proves it: $6$ is even and is not a multiple of $4$. Such an object is a __counterexample__. One counterexample is enough to show that a statement about every object is false. Examples are not enough to show that it is true, unless they cover every object.
 
 In the true statement, evenness is a __necessary__ condition for being a multiple of $4$: a number without it cannot be a multiple of $4$. But a necessary condition does not describe all the outcomes. Saying "the multiples of $4$ are even numbers" leaves $2,6,10,\dots$ in the description.
 

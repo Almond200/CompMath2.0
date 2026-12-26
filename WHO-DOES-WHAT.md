@@ -17,7 +17,6 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | The follow-up audit by the owner's friend: each finding checked, and what holds fixed (PLAN.md, "What is left", 1) | `claude/ecstatic-ramanujan-iyg5te` | 2026-12-26 | In progress |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.
 
@@ -25,6 +24,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | The follow-up audit by the owner's friend: each finding checked, and what holds fixed | [#807](https://github.com/Almond200/CompMath2.0/pull/807) and the one after it | 2026-12-26 |
 | Claude | Brief solutions, with the full treatment, for the 232 problems that had none anywhere | [#803](https://github.com/Almond200/CompMath2.0/pull/803), [#804](https://github.com/Almond200/CompMath2.0/pull/804), [#805](https://github.com/Almond200/CompMath2.0/pull/805) and the one after it | 2026-12-26 |
 | Claude | The audit by the owner's friend: each finding checked, and what holds fixed | [#798](https://github.com/Almond200/CompMath2.0/pull/798) and the one after it | 2026-12-26 |
 | Claude | Duke Math Meet 2023 to 2025 added; AMC and AIME problems link to the AoPS solutions | the one after [#796](https://github.com/Almond200/CompMath2.0/pull/796) | 2026-12-25 |

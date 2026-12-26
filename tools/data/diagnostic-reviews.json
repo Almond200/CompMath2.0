@@ -8752,6 +8752,7 @@
     "followUpsReviewed": true,
     "verification": "(25+d) sqrt(625-d^2) = 768 at d = 7 and is smaller for d < 7; the disk of radius 7 follows.",
     "sources": [
+      "https://berkeley.mt/archives/bmt-2017/GeoS2017A.pdf",
       "https://oss.linstitute.net/wechatimg/2019/10/bmt2017geometry.pdf"
     ],
     "ratingReview": {
@@ -10719,7 +10720,7 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "An exact convex-hull computation gives 1440 and the faces CDFG, BCD, AEF, AFG, DEF, ABDE, ABG, BCG. Official answer 1440.",
+    "verification": "An exact convex-hull computation gives 1440 and the faces CDFG, BCD, AEF, AFG, DEF, ABDE, ABG, BCG. Official answer 1440. Both determinants recomputed: 2592 and -1728.",
     "sources": [
       "https://dukemathmeet.org/2026/indiv.pdf",
       "https://dukemathmeet.org/2026/indiv_sol.pdf"
@@ -10914,7 +10915,7 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "Exhaustive search over merge orders finds 10, 11, 12, 13, 14 ending at 11, and 11 is impossible as a minimum. The official 9 assumes a constant sum, which fails when two numbers become one.",
+    "verification": "Exhaustive search over merge orders finds 10, 11, 12, 13, 14 ending at 11. The official 9 assumes a constant sum, which fails when two numbers become one. A weighted average of different integers with positive weights is greater than the smallest, so the minimum is at most 10.",
     "sources": [
       "https://dukemathmeet.org/2024/indiv.pdf",
       "https://dukemathmeet.org/2024/indiv_sol.pdf"

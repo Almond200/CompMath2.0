@@ -30027,7 +30027,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "concept": {
           "label": "The volume of a tetrahedron from coordinates",
-          "task": "Find the volume of the tetrahedron with vertices (0,0,0), (1,2,0), (0,3,1) and (2,0,4).",
+          "task": "Find the volume of the tetrahedron with vertices (0,0,0), (1,2,0), (0,3,1) and (2,0,4). Then swap two of the edge vectors: say what happens to the determinant, and why the volume stays the same.",
           "card": "cross-product-area"
         },
         "carelessness": {

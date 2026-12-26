@@ -983,8 +983,11 @@ window.AppContestPages = function (app) {
   function cardPracticeResource(id) {
     const link = cardPracticeLink(id, "Build a practice set for this card");
     const broader = link.includes("data-topic-preview");
-    return link ? (broader ? '<p class="sec-note">No contest problems are linked to this card. For broader practice, use its topic:</p>' : "") + resourceList([link])
-      : '<p class="sec-note">No linked contest problems yet.</p>';
+    if (link && !broader) return resourceList([link]);
+    // The card's own exercises stand among its examples, after the worked one.
+    const own = ((window.MATH_PROBLEMS || {})[id] || []).length, first = (window.MATH_EXAMPLES || {})[id]?.q || BY_ID[id]?.formula.example ? 2 : 1;
+    const which = own > 1 ? `Examples ${first} ${own > 2 ? "to" : "and"} ${first + own - 1}` : `Example ${first}`;
+    return `<p class="sec-note">No contest problems are linked to this card.${own ? ` Try ${which} on this page before you open the solution${own > 1 ? "s" : ""}.` : ""}${link ? " For broader practice, use its topic:" : ""}</p>${link ? resourceList([link]) : ""}`;
   }
   function cardLessonsHtml(fid) {
     const lessons = lessonsForCard(fid);
