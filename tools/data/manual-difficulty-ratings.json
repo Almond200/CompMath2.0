@@ -19975,7 +19975,7 @@
     ],
     "2010 Utah State Math Contest Junior, Problem 9": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): each vertex is the sum of two midpoints minus the third."
+      "Author estimate: one identity on the midpoints of a triangle, used up to three times."
     ],
     "2010 Utah State Math Contest Junior, Problem 10": [
       1330,
@@ -20107,7 +20107,7 @@
     ],
     "2010 Utah State Math Contest Senior, Problem 2": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): each vertex is the sum of two midpoints minus the third."
+      "Author estimate: one identity on the midpoints of a triangle, used up to three times."
     ],
     "2010 Utah State Math Contest Senior, Problem 3": [
       1370,
@@ -20218,8 +20218,8 @@
       "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the age difference must be divisible by James's age each year."
     ],
     "2010 Utah State Math Contest Senior, Problem 31": [
-      1770,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): 9 * 9! of the 9 * 10^9 ten-digit numbers."
+      1450,
+      "Author estimate: two short counts, with the leading digit as the only trap."
     ],
     "2010 Utah State Math Contest Senior, Problem 32": [
       1680,
@@ -20918,8 +20918,8 @@
       "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): b^2 - a^2 = b - a gives a + b = 1."
     ],
     "2014 Utah State Math Contest Junior, Problem 27": [
-      1450,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): subtract the equations to find the common root in terms of k."
+      1370,
+      "Author estimate: subtract two equations and substitute once."
     ],
     "2014 Utah State Math Contest Junior, Problem 28": [
       1260,
@@ -20950,8 +20950,8 @@
       "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): apply the inequality to compare (1 + 1/b)^b with (1 + 1/a)^a."
     ],
     "2014 Utah State Math Contest Senior, Problem 5": [
-      1770,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the given inequality bounds x^(1/x) by its value at e."
+      1680,
+      "Author estimate: the inequality is given, and has to be turned into one on the root."
     ],
     "2014 Utah State Math Contest Senior, Problem 6": [
       1370,
@@ -24843,7 +24843,7 @@
     ],
     "2013 Utah State Math Contest Junior, Problem 30": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): subtracting the equations gives 4r = 2k, so r = 3 and k = 6."
+      "Author estimate: subtract two equations and substitute once."
     ],
     "2013 Utah State Math Contest Senior, Problem 1": [
       1370,
@@ -24862,8 +24862,8 @@
       "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the full column fixes the sum 144; rows and columns alone leave A free, and the diagonals, as in the examples, give A = 48."
     ],
     "2013 Utah State Math Contest Senior, Problem 5": [
-      1260,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): a vertex is the sum of two midpoints minus the third: (7, 0), (3, 8), (-5, 4)."
+      1370,
+      "Author estimate: one identity on the midpoints of a triangle, used up to three times."
     ],
     "2013 Utah State Math Contest Senior, Problem 6": [
       800,
@@ -24879,7 +24879,7 @@
     ],
     "2013 Utah State Math Contest Senior, Problem 9": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): subtracting the equations gives 4r = 2k, so r = 3 and k = 6."
+      "Author estimate: subtract two equations and substitute once."
     ],
     "2013 Utah State Math Contest Senior, Problem 10": [
       1450,
@@ -24911,7 +24911,7 @@
     ],
     "2013 Utah State Math Contest Senior, Problem 17": [
       1680,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): with t = x/e - 1 the given inequality reads e^(x/e) >= x, so x^(1/x) <= e^(1/e), with equality at x = e."
+      "Author estimate: the inequality is given, and has to be turned into one on the root."
     ],
     "2013 Utah State Math Contest Senior, Problem 18": [
       1370,
@@ -24934,8 +24934,8 @@
       "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): only the mean must rise: the 11th value can equal 42, and 80 need not exceed the old maximum."
     ],
     "2013 Utah State Math Contest Senior, Problem 24": [
-      1260,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): 9 times 9! of the 9 times 10^9 ten-digit numbers."
+      1450,
+      "Author estimate: two short counts, with the leading digit as the only trap."
     ],
     "2013 Utah State Math Contest Senior, Problem 25": [
       1370,
@@ -29942,8 +29942,8 @@
       "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): log_9 x + 1/(2 log_3 x) = 1 is a quadratic in log_3 x: x = 3. The same question is 2002 Columbus State Tournament, Problem 46; both now use one rating (this copy was 1560)."
     ],
     "2019 Columbus State Tournament, Problem 17": [
-      1560,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): each digit sits in each place 6 times: 6 times 10 times 1111 = 66660."
+      1370,
+      "Author estimate: one symmetric count, then a sum by place value."
     ],
     "2019 Columbus State Tournament, Problem 18": [
       1580,
@@ -30366,8 +30366,8 @@
       "Solved again on 2026-12-24 and rated against AMC problems. Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): x = sqrt(2 + x) gives x = 2."
     ],
     "2017 Columbus State Tournament, Problem 35": [
-      1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the shorter part is less than 1/4 of the longer when the cut is within 1/5 of an end: 2/5."
+      1500,
+      "Author estimate: one inequality on a segment, counted from both ends."
     ],
     "2017 Columbus State Tournament, Problem 36": [
       2100,
@@ -32726,8 +32726,8 @@
       "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): 8t + 7 = 4(2t + 1) + 3, so S is inside T, and 3 is in T but not in S."
     ],
     "2005 Columbus State Tournament, Problem 41": [
-      1260,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the ratio is below 1/4 when the point is within 1/5 of an end: 2/5."
+      1500,
+      "Author estimate: one inequality on a segment, counted from both ends."
     ],
     "2005 Columbus State Tournament, Problem 42": [
       1260,
@@ -33199,7 +33199,7 @@
     ],
     "2003 Columbus State Tournament, Problem 13": [
       1370,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): each digit sits in each place 6 times: 6 times 10 times 1111 = 66660."
+      "Author estimate: one symmetric count, then a sum by place value."
     ],
     "2003 Columbus State Tournament, Problem 14": [
       950,

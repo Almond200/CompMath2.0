@@ -167,3 +167,19 @@ for (const [typed, key, correct] of [
   ['5 1/2', '11/2', true], ['-5 1/2', '-11/2', true], ['1 1/2', '11/2', false],
   ['12%', '12', true], ['25%', '1/4', true], ['0.25%', '1/4', false], ['150%', '3/2', true]
 ]) assert.equal(learn.same(learn.tidy(typed, key), key), correct, `${typed} for ${key}`);
+// What a textbook item takes (read): true or false is the verdict, null an answer sent back without a try.
+const places = { answer: '4, 5', ordered: true, prompt: 'Enter $r$ and $s$ in that order, separated by a comma.' };
+const point = { answer: '(2,3)', prompt: 'Enter the point in the form $(x,y)$.' };
+const share = { answer: '15', prompt: 'Enter the percentage.' };
+for (const [item, typed, verdict] of [
+  [places, '4,5', true], [places, '[4;5]', true], [places, '5,4', false], [places, 'r=4, s=5', true], [places, '$r=4$ and $s=5$', true],
+  [places, 's=5, r=4', true], [places, 's=4, r=5', false], [places, 'r=4, 5', null], [places, 'r=4, r=5', null], [places, 'a=4, b=5', null], [places, 's=5', null],
+  [point, '(2,3)', true], [point, '(y=3, x=2)', true], [point, '(y=2, x=3)', false], [point, '2, 3', null],
+  [{ answer: '8' }, '8', true], [{ answer: '8' }, '$8$', true], [{ answer: '8' }, '8%', null], [{ answer: '8' }, '8°', null],
+  [{ answer: '8', solution: 'The angle is $8^\\circ$.' }, '8°', true], [{ answer: '1/4' }, '25%', true], [share, '15%', true], [share, '15', true],
+  [{ answer: '100' }, '1$00', null], [{ answer: '100' }, '1%00', null], [{ answer: '100' }, '1°00', null], [{ answer: '9, 169' }, 'x = 9 or x = 169', true]
+]) {
+  let got = null;
+  try { got = learn.same(learn.read(typed, item), item.answer, item.ordered); } catch (e) { /* sent back */ }
+  assert.equal(got, verdict, `${typed} for ${item.answer}`);
+}

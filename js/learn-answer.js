@@ -378,8 +378,10 @@
   // books take what Practice takes: a mixed number (5 1/2), a degree mark, a percent sign, and a list in
   // brackets, with semicolons or with its unknown named again (x = 2, x = 5). `key` says what is meant: a
   // point keeps its brackets, 30° is π/6 when the key has π, and 25% is 1/4 unless the key is more than 1.
+  // `percent` says whether 12% may stand for 12.
   const listBrackets = /^(?:\\?\{(.*?)\\?\}|\[(.*)\]|\((.*)\))$/s;
-  function tidy(src, key) {
+  const degreeMark = String.raw`\s*(?:\^\s*\{\s*\\circ\s*\}|\^\s*\\circ|[°∘◦]|\bdeg(?:rees?)?\b\.?)`;
+  function tidy(src, key, percent = true) {
     let s = String(src).trim().replace(/\$/g, "");
     if (entries(key)) return s;
     const list = readsAsList(key);
@@ -393,15 +395,53 @@
     }
     s = s.replace(/(?<![\w.^/])(\d+)\s+(\d+)\s*\/\s*(\d+)(?![\w./^]|\s+\d)/g,
       (mixed, whole, top, bottom) => +top < +bottom ? `(${whole}+${top}/${bottom})` : mixed);
-    const mark = /\s*(?:\^\s*\{\s*\\circ\s*\}|\^\s*\\circ|[°∘◦]|\bdeg(?:rees?)?\b\.?)/gi;
-    if (mark.test(s)) {
-      s = /pi|π/.test(key) ? s.replace(new RegExp("([\\d.]+|\\([^()]*\\))" + mark.source, "gi"), "($1*pi/180)") : s.replace(mark, "");
-    }
+    s = /pi|π/.test(key) ? s.replace(new RegExp("([\\d.]+|\\([^()]*\\))" + degreeMark, "gi"), "($1*pi/180)")
+      : s.replace(new RegExp(degreeMark, "gi"), "");
     if (/%/.test(s)) {
       let most = 0; try { most = Math.max(...readValues(key).map(Math.abs)); } catch (e) { /* no number to compare */ }
       const share = s.replace(/([\d.]+|\([^()]*\))\s*\\?%/g, "($1/100)"), plain = s.replace(/\s*\\?%/g, "");
-      s = most <= 1 || sameValues(share, key) ? share : plain;
+      if (most <= 1 || sameValues(share, key)) s = share;
+      else if (percent) s = plain;
+      else throw new Error("Enter the number without a percent sign.");
     }
+    return s;
+  }
+  // The names a prompt gives the places of an ordered list or a point: "Enter $r$ and $s$ in that order", "the form $(x,y)$".
+  function placeNames(prompt, count) {
+    const point = /\(([A-Za-z](?:,\s*[A-Za-z])+)\)/.exec(prompt);
+    const names = point ? point[1].split(/,\s*/) : [...prompt.slice(prompt.lastIndexOf("Enter")).matchAll(/\$([A-Za-z])\$/g)].map(m => m[1]);
+    return names.length === count ? names : null;
+  }
+  // Values typed with their names ("s = 5, r = 4") are put in the order the item asks for. A name that is
+  // missing, repeated or not the item's is refused, so 4 and 5 never count for the wrong letters.
+  function byName(s, it) {
+    const point = entries(it.answer);
+    if (!(it.ordered || point) || !s.includes("=")) return s;
+    const body = s.replace(/\$/g, "").trim(), inside = body.match(listBrackets);
+    const bits = (inside ? inside.slice(1).find(x => x !== undefined) : body).split(/(?:^|[,;]|\band\b)\s*([A-Za-z])\s*=/);
+    const names = placeNames(it.prompt || "", point ? point.length : parse(it.answer).length), given = new Map();
+    for (let i = 1; i < bits.length; i += 2) given.set(bits[i].toLowerCase(), bits[i + 1].trim());
+    if (!names || bits[0].trim() || bits.length !== 2 * names.length + 1 || !names.every(n => given.get(n.toLowerCase()))) {
+      throw new Error(names ? `Name each of ${names.join(", ")} once, or enter the values alone in that order.` : "Enter the values alone, in the order asked for.");
+    }
+    const list = names.map(n => given.get(n.toLowerCase())).join(", ");
+    return point ? `(${list})` : list;
+  }
+  // An answer typed for a textbook item, in the form its key is compared in; throws, with what to change, when it
+  // can't be read. A sign the question has no use for is refused, not dropped: 8% and 8° are not the difference 8, and
+  // 1%00 is not 100. A percent for a key above 1 needs a prompt that asks for a percentage.
+  const signInNumber = new RegExp(String.raw`\d\s*(?:\$+|\\?%|${degreeMark})\s*\d`, "i"), hasDegree = new RegExp(degreeMark, "i");
+  function read(src, it) {
+    if (it.variable) { parse(src, true, false, it.variable); return src; }
+    let s = String(src).trim();
+    if (signInNumber.test(s)) throw new Error("A sign stands between two digits: remove it.");
+    if (hasDegree.test(s) && !/\\circ|°|degree|pi|π/.test([it.answer, it.q, it.problem, it.prompt, it.solution].join(" "))) throw new Error("Enter the number without a degree sign.");
+    s = tidy(byName(s, it), it.answer, /percent/i.test(it.prompt || ""));
+    if (entries(it.answer)) {
+      const typed = entries(s);
+      if (!typed) throw new Error("Enter it in brackets, for example (2, 3).");
+      typed.forEach(v => parse(v));
+    } else parse(s);
     return s;
   }
   const readsAsList = key => { try { return parse(key).length > 1; } catch (e) { return false; } };
@@ -428,7 +468,7 @@
     return compared >= 3;
   }
 
-  const api = { parse, value, values, toTex, toSymbolicTex, closeOpen, same, tidy, incomplete, sameExpression, entries, binomial, fibonacci };
+  const api = { parse, value, values, toTex, toSymbolicTex, closeOpen, same, tidy, read, incomplete, sameExpression, entries, binomial, fibonacci };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.LearnAnswer = api;
 })(typeof window !== "undefined" ? window : this);

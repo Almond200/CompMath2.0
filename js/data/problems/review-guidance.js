@@ -37489,5 +37489,185 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2010-utah-state-math-contest-junior-9": {
+    "practiceCard": "distance-midpoint",
+    "insight": "The vertex on two sides is the sum of those two midpoints minus the third midpoint.",
+    "check": "The vertices (7,0), (3,8) and (-5,4) have midpoints (5,4), (1,2) and (-1,6).",
+    "diagnostic": {
+      "question": "Which step in finding a vertex from the midpoints needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing a midpoint with the vertices",
+          "task": "Write the three midpoints as half sums of the vertices A, B and C.",
+          "card": "distance-midpoint"
+        },
+        "starting": {
+          "label": "Combining the three midpoints",
+          "task": "Find which combination of the three half sums leaves only A."
+        },
+        "carelessness": {
+          "label": "Checking all three vertices",
+          "task": "Compute the other two vertices too, since only one of the three is a choice."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take the choice you found as a vertex, reflect it in the midpoints, and see whether the three points close up."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-utah-state-math-contest-senior-31": {
+    "practiceCard": "permutations-combinations",
+    "insight": "The first digit is not 0 in either count, so the factor 9 cancels.",
+    "check": "For 2-digit numbers over the digits 0 and 1 the same count gives 1 of 2: only 10, out of 10 and 11.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting all 10-digit numbers",
+          "task": "Say how many choices the first digit has, and how many each later digit has."
+        },
+        "recognition": {
+          "label": "Counting the numbers with ten different digits",
+          "task": "Place the first digit, then arrange the nine digits that remain.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Matching the fraction to a choice",
+          "task": "Cancel the common factor 9 before you compare with the choices."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Choose the ten digits at random with 0 allowed in front, and see why the condition on the first digit does not change the probability."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-junior-30": {
+    "practiceCard": "linear-elimination",
+    "insight": "The common root satisfies both equations, so it also satisfies their difference, which has no square.",
+    "check": "For k = 6 the equations have roots 2, 3 and 3, 6, and 3 is common.",
+    "diagnostic": {
+      "question": "Which step in finding k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the common root",
+          "task": "Name the common root r and write both equations with it."
+        },
+        "concept": {
+          "label": "Removing the square",
+          "task": "Subtract the two equations and solve for k in terms of r.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Leaving out the root zero",
+          "task": "Substitute back, and use that the common root is not zero."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try your k: factor both quadratics and look for the shared root."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-senior-17": {
+    "practiceCard": "exponent-laws",
+    "insight": "Simplified, the given inequality bounds x by a power of e, and an x-th root turns that into a bound that does not depend on x.",
+    "check": "The x-th roots of x at 2, e and 3 are about 1.414, 1.445 and 1.442.",
+    "diagnostic": {
+      "question": "Which step in using the given inequality needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Simplifying the two sides",
+          "task": "Write both sides without the fraction (x-e)/e.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Reaching the x-th root of x",
+          "task": "Ask which operation turns x into its x-th root, and apply it to both sides."
+        },
+        "concept": {
+          "label": "Knowing where the maximum is reached",
+          "task": "Find the x that makes the two sides equal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare the x-th root of x at your answer with its values at 2 and 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-columbus-state-tournament-13": {
+    "practiceCard": "digit-manipulation",
+    "insight": "Every digit stands in every place equally often, so each place adds up to the same total.",
+    "check": "The 24 numbers have the average 2777.5, half of 1234 + 4321, and 24 · 2777.5 = 66660.",
+    "diagnostic": {
+      "question": "Which step in adding the 24 numbers needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the symmetry",
+          "task": "Say how many of the 24 numbers have the digit 1 in the units place."
+        },
+        "concept": {
+          "label": "Adding by place value",
+          "task": "Write a four-digit number with its thousands, hundreds, tens and units digits.",
+          "card": "digit-manipulation"
+        },
+        "carelessness": {
+          "label": "Carrying out the sum",
+          "task": "Add the digits in one place, then multiply by 1111."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Pair each number with the one where 1 and 4 are swapped and 2 and 3 are swapped, and add the pairs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-41": {
+    "practiceCard": "geometric-probability",
+    "insight": "The condition says how close the point is to an end, and there are two ends.",
+    "check": "A point at 1/5 gives the pieces 1/5 and 4/5, with the ratio exactly 1/4.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the ratio with one variable",
+          "task": "Call the shorter piece x and write the longer piece with it."
+        },
+        "concept": {
+          "label": "Turning the condition into lengths",
+          "task": "Solve for x, and mark on the segment where the point may lie.",
+          "card": "geometric-probability"
+        },
+        "carelessness": {
+          "label": "Counting both ends",
+          "task": "Say which piece is the shorter one when the point is near the other end."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test points at 0.1, 0.3 and 0.9 against your answer."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

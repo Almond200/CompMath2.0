@@ -27,11 +27,17 @@ const look = () => {
   return { over: document.documentElement.scrollWidth - wide, broken: document.querySelectorAll('#content .katex-error').length, cut: [...new Set(cut)].slice(0, 5) };
 };
 (async () => {
-  const bad = []; let count = 0;
+  const bad = [], engines = []; let count = 0;
   for (const engine of ['chromium', 'webkit', 'firefox']) {
     let browser;
     try { browser = await playwright[engine].launch(engine === 'chromium' ? { executablePath: process.env.CHROME || undefined } : {}); }
-    catch (e) { console.log(`${engine} is not installed here, so it was not checked.`); continue; }
+    catch (e) {
+      // GitHub installs all three, so there an engine that does not start is a failure.
+      if (process.env.CI) bad.push(`${engine} did not start: ${e.message.split('\n')[0]}`);
+      else console.log(`${engine} did not start here, so it was not checked: ${e.message.split('\n')[0]}`);
+      continue;
+    }
+    engines.push(engine);
     const queue = Object.keys(DEVICES).filter(name => fits(engine, name));
     await Promise.all([1, 2, 3].map(async () => {
       for (let name; (name = queue.shift());) {
@@ -44,6 +50,7 @@ const look = () => {
             await page.goto('about:blank'); await page.goto(`${base}/${hash}`);
             await page.waitForFunction(() => { const c = document.querySelector('#content'); return c && c.textContent.trim().length > 40 && !/^\s*Loading/.test(c.textContent); });
             await page.waitForTimeout(400);
+            if (await page.locator('#content .route-status').count()) say('the app has no such page');
             const seen = await page.evaluate(look); count++;
             if (seen.over > 1) say(`scrolls sideways by ${seen.over}px`);
             if (seen.broken) say(`${seen.broken} broken formulas`);
@@ -64,5 +71,6 @@ const look = () => {
     await browser.close();
   }
   assert(!bad.length, bad.join('\n'));
-  console.log(`${count} pages opened cleanly on phones, tablets and computers, and a search opened a card on each.`);
+  assert(count, 'no browser engine started, so no page was opened');
+  console.log(`${count} pages opened cleanly in ${engines.join(', ')} on phones, tablets and computers, and a search opened a card on each.`);
 })().catch(e => { console.error(e.message || e); process.exit(1); });

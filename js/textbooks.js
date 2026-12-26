@@ -357,7 +357,10 @@
   const grade = (it, a) => it.choices ? a === it.answer
     : /^[A-E]$/.test(it.answer) ? a.trim().replace(/^\(|\)$/g, "").toUpperCase() === it.answer
     : it.variable ? !!(root.LearnAnswer && root.LearnAnswer.sameExpression(a, it.answer, it.variable))
-    : !!(root.LearnAnswer && root.LearnAnswer.same(root.LearnAnswer.tidy(a, it.answer), it.answer, it.ordered));
+    : typedRight(it, a);
+  function typedRight(it, a) {
+    try { return root.LearnAnswer.same(root.LearnAnswer.read(a, it), it.answer, it.ordered); } catch (e) { return false; }
+  }
   // A checked answer is graded again whenever it is shown, so a verdict saved before a key or the grading
   // was corrected does not stand. What is saved stays as it was, and showing a page is no new attempt.
   function savedFor(id, it) {
@@ -916,17 +919,19 @@
   // #/learn/<book> (its contents), #/learn/<book>/<chapter>[/<n>|/close|/review|/challenge],
   // #/learn/<book>/front/<page> and #/learn/<book>/back/<page>. An address that names nothing
   // gives null; redirect() then finds the nearest page.
-  const HASH = /^#\/learn\/([a-z0-9-]+)(?:\/(front|back|[a-z]\d\.\d+)(?:\/([\w-]+))?)?\/?$/;
+  const HASH = /^#\/learn\/([a-z0-9-]+)(?:\/(front|back|[a-z]\d\.\d+)(?:\/([\w-]+))?)?\/?(?:\?at=([\w-]+))?$/;
   function parse(hash) {
     const m = hash.match(HASH), b = m && root.MATH_CURRICULUM_SHELF.books.find(x => x.id === m[1]);
     if (!b) return null;
     if (!m[2]) return route(b, null, "");
+    const at = m[4];
     const ch = unitsOf(b).find(c => c.id.toLowerCase() === m[2]);
-    return ch && pageInfo(null, ch, m[3] || "") ? route(b, ch, m[3] || "") : null;
+    return ch && pageInfo(null, ch, m[3] || "") ? route(b, ch, m[3] || "", at) : null;
   }
-  function route(b, ch, page) {
+  // `at` is the item an address opens at ("…/a1.1/2?at=p-brick"), so a copied link or a new tab finds it too.
+  function route(b, ch, page, at) {
     const info = ch && pageInfo(null, ch, page), hash = ch ? hashFor(b, ch, page) : contentsHash(b);
-    return { type: "learn", key: hash.slice(8), hash, book: b, unit: ch, page, code: info ? info.code : "",
+    return { type: "learn", key: hash.slice(8), hash: at ? `${hash}?at=${at}` : hash, anchor: at ? "cp-" + at : "", book: b, unit: ch, page, code: info ? info.code : "",
       label: ch ? info.code || info.title : b.title, title: ch ? `${pageLabel({ ch, page, info })} · ${b.title}` : b.title };
   }
   // The earlier textbooks' addresses open the book of the same subject.
@@ -955,7 +960,7 @@
     const [page, id] = String(place).split("#");
     const volume = root.MATH_CURRICULUM_SHELF.books.find(b => b.id === page);
     const at = volume ? { b: volume, code: "", title: root.MATH_TEXTBOOK_SUMMARY.books[page].review, href: `${contentsHash(volume)}/back/review` } : byCode(page);
-    return at ? { ...at, anchor: "cp-" + id } : null;
+    return at ? { ...at, href: `${at.href}?at=${id}` } : null;
   }
 
   // ---------- the files a page needs ----------
@@ -976,13 +981,7 @@
   const loadBook = b => Promise.all(wholeBook(b).map(root.AppAssets.loadAsset));
 
   let pendingAnchor = null, pendingFlash = false;
-  // A link into a book from another page (a problem's full solution) opens at its target. It is read
-  // here because the books' own clicks are only listened for once a book has been opened.
-  root.document?.addEventListener("click", e => {
-    const into = e.target.closest?.("a[data-cp-anchor]");
-    if (!into || into.closest(".cp-root") || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
-    pendingAnchor = into.dataset.cpAnchor; pendingFlash = true;
-  });
+  const onThisPage = href => href === location.hash.replace(/\?at=.*/, "");
   let reviewTrip = null;
   // A page counts as visited, and Continue leads back to it, once it has been open for this long, one of
   // its problems is answered or a proof is begun on it. A quick look at another section leaves Continue where the work was.
@@ -1000,6 +999,7 @@
   function render($content, at) {
     const hash = at.hash;
     if (reviewTrip && hash !== reviewTrip.target) reviewTrip = null;
+    const first = !shown;
     shown = { $content, at };
     if (!bound) bind();
     flushProofs();
@@ -1044,6 +1044,8 @@
       visitTimer = setTimeout(() => { if (art.isConnected) noteVisit(); }, VISIT);
       if (info.code && !info.items) kit.opened(info.code, !again);
     }
+    // An address that names an item opens at it, except on Back or Forward, which return to the place left.
+    if (!pendingAnchor && at.anchor && (first || history.state?.y === undefined)) { pendingAnchor = at.anchor; pendingFlash = true; }
     const target = pendingAnchor && document.getElementById(pendingAnchor);
     pendingAnchor = null;
     if (target) landOn(target, pendingFlash);
@@ -1104,7 +1106,7 @@
     const ac = new AbortController(); let moved = false;
     for (const t of ["wheel", "touchstart", "keydown", "mousedown"]) addEventListener(t, () => { moved = true; }, { once: true, passive: true, signal: ac.signal });
     if (mark) flash(el);
-    const go = () => { if (!moved && el.isConnected) el.scrollIntoView({ block: mark ? "center" : "start" }); };
+    const go = () => { if (!moved && el.isConnected) el.scrollIntoView({ block: mark && el.offsetHeight < 0.6 * root.innerHeight ? "center" : "start" }); };
     requestAnimationFrame(go);
     [250, 700, 1500].forEach(ms => setTimeout(go, ms));
     setTimeout(() => ac.abort(), 1600);
@@ -1176,12 +1178,7 @@
     // A typed answer the reader cannot parse is reported as unreadable, as on the live Learn pages,
     // and is not recorded as a wrong attempt.
     if (!it.choices && !/^[A-E]$/.test(it.answer) && root.LearnAnswer) {
-      try {
-        // A point or ordered tuple is read entry by entry.
-        const tuple = !it.variable && root.LearnAnswer.entries(it.answer), typed = tuple && root.LearnAnswer.entries(a);
-        if (tuple && !typed) throw Error("Enter it in brackets, for example (2, 3).");
-        if (typed) typed.forEach(v => root.LearnAnswer.parse(v)); else root.LearnAnswer.parse(it.variable ? a : root.LearnAnswer.tidy(a, it.answer), !!it.variable, false, it.variable);
-      }
+      try { root.LearnAnswer.read(a, it); }
       catch (err) {
         const res = art.querySelector(`[data-cp-result="${id}"]`);
         if (res) { res.hidden = false; res.className = "lc-result lc-unread"; res.textContent = "This answer cannot be read yet. " + err.message; }
@@ -1617,7 +1614,7 @@
     searchMenu(box).close();
     if (!r) return;
     if (r.anchor) { pendingAnchor = r.anchor; pendingFlash = true; }
-    if (location.hash === r.href) {
+    if (onThisPage(r.href)) {
       const el = r.anchor && document.getElementById(r.anchor); pendingAnchor = null; pendingFlash = false;
       if (el) { flash(el); el.scrollIntoView({ block: "center", behavior: (window.AppAccessibility?.reducedMotion?.() ? "auto" : "smooth") }); }
     } else location.hash = r.href;
@@ -1685,7 +1682,7 @@
       else if (ref) {
         // A cross-reference on the same page scrolls to its target; on another page it opens there.
         const el = document.getElementById(ref.dataset.cpAnchor), see = /^cp-(ix|gl)-/.test(ref.dataset.cpAnchor);
-        if (el && ref.getAttribute("href") === location.hash) {
+        if (el && onThisPage(ref.getAttribute("href"))) {
           e.preventDefault();
           if (see) flash(el);
           el.scrollIntoView({ block: see ? "center" : "start", behavior: (window.AppAccessibility?.reducedMotion?.() ? "auto" : "smooth") });
