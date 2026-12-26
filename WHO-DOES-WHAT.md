@@ -26,6 +26,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
 | Claude | One gray background on hover for small icon buttons without a border | CHANGELOG | 2026-12-26 |
+| Claude | Quizzes and Flashcards on Learn | CHANGELOG | 2026-12-26 |
 | Claude | A round icon for search results and browser tabs | CHANGELOG | 2026-12-26 |
 | Claude | A quick check of the new features of #833 to #848, and two repairs: the finished rated set on Home, one name for answers waiting for a self-check | CHANGELOG | 2026-12-26 |
 | Claude | The final set of audits by the owner's friend: exact answers, imported sets, failed saves, starting levels, results and the quadratic tool | [#846](https://github.com/Almond200/CompMath2.0/pull/846) | 2026-12-26 |

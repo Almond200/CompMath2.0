@@ -3,6 +3,13 @@
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
 **Small icon buttons get a gray background on hover (Claude, 2026-12-26; asked for by the owner).** The X on every popup only turned darker. It now gets a soft gray square behind it, and so do the "i" beside a space's name and the star on a card. The buttons that already had a background (a problem's flag and stars, the X on a textbook's card preview, the list editor's icons, the topic tree's arrows) use the same gray instead of three different shades, some of which could hardly be seen. Icons with a border, such as the top bar's, are unchanged. No icon moved and no popup changed size. The rule is in CONVENTIONS §16, "Color on hover, focus and choice".
+**Quizzes and Flashcards on Learn (Claude, 2026-12-26; asked for by the owner).** Learn has two new white panels between Textbooks and Lists.
+- *Quizzes:* six sets of ten quick facts (trig values, right triangles, squares and powers, fractions as decimals, primes and factors, counting numbers), each with four large answers. A right answer goes on by itself; a wrong one says why in a line and waits. The end shows the score and what was missed, with a button to practice only those.
+- *Flashcards:* four packs of eight formulas (area, algebra identities, divisors and remainders, counting). The student recalls the formula, turns the card, and marks it Got it or Again; Again brings it back at the end. Missed formulas link to their reference cards.
+- *Moving around:* every set has its own address, so Back, Forward, reload and bookmarks work, and a Learn link at the top returns to the panel. On a keyboard, A to D or 1 to 4 answer, and Enter or Space goes on.
+- *Not counted anywhere:* nothing is saved, and Practice and Arena ignore them.
+- *Checked:* every answer is computed again by the new `tools/check-study-sets.cjs`. All 92 questions and cards were opened at phone, tablet and laptop sizes and with larger text. Of 34 pages compared before and after, only Learn changed.
+- The experimental Flashcards and Quiz in Settings are untouched; whether to remove them is in QUESTIONS.md.
 
 **The app's icon is round (Claude, 2026-12-26; asked for by the owner).** `favicon.svg` is a dark circle with the gold sigma in its center, in place of a rounded square, which looked boxed in inside the round frame that Google puts around it. Google adds the pale ring itself, so the ring stays. Browser tabs use the same icon. Google shows the new one after it next visits the home page, which can take days or weeks.
 
