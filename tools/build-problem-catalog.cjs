@@ -144,6 +144,14 @@ for (const [id,,parent] of window.MATH_TOPIC_TREE) if (parent) append(children, 
 const direct = new Map(topicLessons);
 const under = id => direct.get(id) || [...new Set((children.get(id) || []).map(child => under(child)[0]).filter(Boolean))].slice(0, 6);
 for (const id of parents.keys()) if (!direct.has(id) && under(id).length) topicLessons.set(id, under(id));
+// A broad topic named by sections of one volume only also takes, for each other volume, up to three
+// sections of its subtopics: Distance, speed and time has Algebra I sections besides its Geometry II one.
+const below = id => (children.get(id) || []).flatMap(child => [...(direct.get(child) || []), ...below(child)]);
+for (const [id, own] of direct) {
+  const extra = [...new Set(below(id))];
+  topicLessons.set(id, [...own, ...[1, 2, 3].filter(v => !own.some(code => +code[1] === v))
+    .flatMap(v => extra.filter(code => +code[1] === v).slice(0, 3))]);
+}
 const config = { families, papers, links, tags, rows, sourcesOfRating, aliases, splitCards, card: Object.fromEntries(byCard),
   topic: Object.fromEntries(byTopic), paper: Object.fromEntries(byPaper) };
 

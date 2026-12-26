@@ -211,10 +211,9 @@
     return `<a class="review-problem-link" href="${href}"${p ? ` data-problem-preview="${ctx.escape(p.slug)}"` : ''}>${name}</a>`;
   }
   function reviewedProblemsHtml(ctx, examples) {
-    const links = examples.map(event => reviewedProblemLink(ctx,event));
-    if (links.length < 3) return links.join(' and ');
-    return links.slice(0,-1).join(', ') + ', and ' + links.at(-1);
+    return inSentence(examples.map(event => reviewedProblemLink(ctx,event)));
   }
+  const inSentence = items => items.length < 3 ? items.join(' and ') : items.slice(0,-1).join(', ') + ', and ' + items.at(-1);
   function studyReasonHtml(ctx, examples) {
     const missed = examples.filter(event => event.outcome === 'incorrect');
     const retried = examples.filter(event => event.outcome === 'correct');
@@ -231,7 +230,7 @@
   function studyRowsHtml(ctx, rows) {
     return `<div class="arena-study-list">${rows.map(r => {
       const item = ctx.studyItem(r);
-      const lesson = r.kind === 'topic' ? ctx.studyLink(r.id, r.missedSlug) : '';
+      const lesson = r.kind === 'topic' ? ctx.studyLink(r.id, r.missedSlug, ctx.studyRating?.(r.id)) : '';
       const practice = r.kind === 'topic' ? ctx.practiceLink(r.id) : r.kind === 'card' ? ctx.studyCardPractice(r.id) : '';
       return `<article class="arena-study-row"><div><h4>${item.kind} to revisit · ${item.link}</h4>
         <p class="arena-note">${studyReasonHtml(ctx,r.examples)}${r.task ? " " + ctx.escape(r.task) : r.reported ? " You also selected this skill in a follow-up." : ""}</p></div>
@@ -268,6 +267,7 @@
   const overviewHeader = '<header class="space-home-head"><h1>Arena</h1><p class="sh-ask">Measure your growth on real contest problems.</p></header>';
   function dashboard(ctx, state, stats, history) {
     const t = stats.overall, placed = !!stats.baseline, s = state.session, active = s && !s.closed;
+    ctx.studyRating = id => placed ? stats.subjects.get(ctx.topicPath(id)[0]?.id)?.rating ?? t.rating : null;
     const activePlacement = active && s.placement && s.round;
     const placementTotal = activePlacement ? t.count + s.length : A.PLACEMENT_SIZE;
     const placementCompleted = activePlacement ? placementTotal - A.remaining(state) : t.count;
@@ -541,7 +541,7 @@
     const placementCount = stats.points.filter(p => p.calibration && p.event.at <= events.at(-1).at).length;
     const note = [
       events.some(e => e.timedOut) ? 'Submitted when time ran out.' : '',
-      placement ? startedHere ? 'Your starting rating applies to all four subjects.' :
+      placement ? startedHere ? `Your starting rating applies to all four subjects. Textbooks at this level: ${inSentence(ctx.startingBooks(rating))}.` :
         `${placementCount} of ${A.PLACEMENT_SIZE} placement problems completed. Return to Arena to continue.` : ''
     ].filter(Boolean).join(' ');
     ctx.container.innerHTML = ctx.reviewResults({back:back(ctx), title, subtitle, arena:true, stats:figures, rows,

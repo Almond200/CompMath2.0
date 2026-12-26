@@ -959,12 +959,23 @@ window.AppContestPages = function (app) {
     return at ? `<p class="chain-strategy chain-book">Full solution in the textbook: <a class="chain-study-link" href="${at.href}" data-cp-anchor="${at.anchor}"${at.code ? ` data-lesson-preview="${at.code}"` : ""}>${escapeAttr(at.b.title)} · ${mathHtml(at.title)}${at.code ? ` <span class="chain-study-l">${at.code}</span>` : ""}</a></p>` : "";
   }
   // Study a concept more (owner, 2026-11-01): under the three columns, one link per card the problem
-  // uses, to the textbook section that teaches that card. An AIME problem prefers Volume II, then III;
-  // any other problem the earliest volume. A card no section teaches gets no link.
-  function lessonForCard(fid, aime) {
-    const taught = lessonsForCard(fid).filter(x => x.taught);
-    return (aime ? [2, 3, 1] : [1, 2, 3]).map(v => taught.find(x => Textbooks.volumeOf(x.b) === v)).find(Boolean) || null;
+  // uses, to the textbook section that teaches that card, in the volume nearest the problem's level.
+  // A card no section teaches gets no link.
+  function lessonForCard(fid, volume) {
+    return atLevel(lessonsForCard(fid).filter(x => x.taught), volume);
   }
+  // The section on a topic in the volume nearest a level; one mainly about the topic counts as one volume nearer.
+  function lessonForTopic(id, volume) {
+    const main = code => sectionSummary(code)?.topics[0] === id;
+    return atLevel((window.MATH_LESSON_LINKS.topic[id] || []).map(textbookPage), volume, x => main(x.code) ? 0 : 1);
+  }
+  // Without a known level, the earliest volume. An equal distance keeps the earlier volume.
+  function atLevel(sections, volume, extra = () => 0) {
+    const cost = x => Math.abs(Textbooks.volumeOf(x.b) - (volume || 1)) + extra(x);
+    return sections.reduce((best, x) => !best || cost(x) < cost(best)
+      || cost(x) === cost(best) && Textbooks.volumeOf(x.b) < Textbooks.volumeOf(best.b) ? x : best, null);
+  }
+  const problemVolume = p => Textbooks.volumeFor(p.elo) || (/AIME/.test(p.ref || p.cname || "") ? 2 : 1);
   function lessonsForCard(fid) {
     return (window.MATH_LESSON_LINKS.card[fid] || []).map(([code, taught]) => ({ ...textbookPage(code), taught }));
   }
@@ -1019,11 +1030,11 @@ window.AppContestPages = function (app) {
       : resourceList(['<a href="#/practice">Choose a topic in Practice</a>'])}</section>`;
   }
   function studyMoreHtml(p) {
-    const aime = /AIME/.test(p.ref || p.cname || "");
+    const volume = problemVolume(p);
     const ids = [...new Set([...p.cards, ...p.alternateCards])];
     // The section that solves the problem is already linked beside the solution.
     const solved = String(p.textbookPlace).split("#")[0];
-    const lessons = ids.map(fid => lessonForCard(fid, aime)).filter(x => x && x.code !== solved);
+    const lessons = ids.map(fid => lessonForCard(fid, volume)).filter(x => x && x.code !== solved);
     const links = [...new Set(lessons.map(studyLessonLink))];
     return links.length ? `<div class="chain-study"><h4 class="chain-study-h">Study a concept more</h4><div class="chain-study-links">${links.join("")}</div></div>` : "";
   }
@@ -1116,7 +1127,7 @@ window.AppContestPages = function (app) {
     hasProblemStatement, statementFile, loadStatements, showStatement, TOPIC_NODES, TOPIC_ROOTS, topicPath,
     topicLabel, topicHtml, topicProblems, topicHash, famColor, famDot, eloChartHtml, ctGroupsOf, contestFinderHtml,
     contestGroupsHtml, contestMatches, wireContestFinder, CONTEST_PREVIEW, contestExpansions, famMoreBtn, famExtra,
-    renderBrowse, SOLUTION_YEARS, showSolution, chainInnerHtml, lessonForCard, studyLessonLink, topicPracticeLink,
+    renderBrowse, SOLUTION_YEARS, showSolution, chainInnerHtml, lessonForCard, lessonForTopic, problemVolume, studyLessonLink, topicPracticeLink,
     cardPracticeLink, cardPracticeResource, cardLessonsHtml, sectionPracticeHtml, backToLearnHtml, problemDetailHtml,
     renderProblemDetail
   };
