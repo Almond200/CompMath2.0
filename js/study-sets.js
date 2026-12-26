@@ -15,8 +15,8 @@ window.AppStudySets = function (app) {
   const SETTLE = 350;   // ms after an answer in which a click does not go on, so that a double click doesn't skip the explanation
 
   const artHtml = set => {
-    const [thin, line, dots] = set.art;
-    return `<span class="qf-icon qf-${set.subject}" aria-hidden="true"><svg viewBox="0 0 100 100" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="${thin}" stroke-width="4" opacity=".75"></path><path d="${line}" stroke-width="6"></path><path d="${dots}" stroke-width="11"></path></svg></span>`;
+    const [thin, line, dots, area] = set.art;
+    return `<span class="qf-icon qf-${set.subject}" aria-hidden="true"><svg viewBox="0 0 100 100" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">${area ? `<path d="${area}" fill="currentColor" stroke="none" opacity=".3"></path>` : ""}<path d="${thin}" stroke-width="4" opacity=".75"></path><path d="${line}" stroke-width="6"></path><path d="${dots}" stroke-width="11"></path></svg></span>`;
   };
   const POINTER = matchMedia("(hover: none)").matches ? "Tap" : "Click";
   const big = tex => mathHtml("$\\displaystyle " + tex + "$");
@@ -130,7 +130,8 @@ window.AppStudySets = function (app) {
       ? `<li><div class="qf-row"><span>${set.ask ? big(item.q) : mathHtml(item.q)}${choices(item)}</span>${answers ? `<strong>${big(item.a[0])}</strong>` : ""}</div>${answers ? `<p>${mathHtml(item.why)}</p>` : ""}</li>`
       : `<li><div class="qf-row"><span>${BY_ID[item.card] ? `<a href="#/f/${item.card}">${escapeAttr(item.name)}</a>` : escapeAttr(item.name)}</span>${answers ? `<strong class="qf-fit">${big(item.f)}</strong>` : ""}</div></li>`;
     $content.querySelector(".qf-list").innerHTML = `<header><h2>${quiz ? set.ask ? escapeAttr(set.ask) : "Questions" : "Formulas in this pack"}</h2>
-        <button type="button" class="hp-btn hp-btn-soft" data-qf="answers" aria-pressed="${answers}">${answers ? "Hide" : "Show"} ${quiz ? "answers" : "formulas"}</button></header>
+        <button type="button" class="hp-btn hp-btn-soft" data-qf="answers" aria-pressed="${answers}">${answers ? "Hide" : "Show"} ${quiz ? "answers" : "formulas"}</button></header>${quiz ? "" : `
+      <p class="learn-note">The numbers match the flashcards above. This pack teaches ${escapeAttr(set.teaches)}.</p>`}
       <ol>${set.items.map(row).join("")}</ol>`;
     fitMath();
   }

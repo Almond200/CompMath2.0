@@ -25,6 +25,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | Better icons for quizzes and flashcards, and what each pack teaches | CHANGELOG | 2026-12-26 |
 | Claude | Quizzes and Flashcards: solid icons, stacks in the popup, consistency audit, clearer captions | CHANGELOG | 2026-12-26 |
 | Claude | Quizzes and Flashcards compared with every interface rule: back links, titles, list names, boxes, popup | CHANGELOG | 2026-12-26 |
 | Claude | No outline left behind on dropdowns and graphs after a click; search below the line in See all | CHANGELOG | 2026-12-26 |
