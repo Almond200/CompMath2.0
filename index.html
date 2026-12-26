@@ -11,7 +11,7 @@
        as cards near the screen, and text in a font still loading is drawn invisible. -->
   <link rel="preload" href="vendor/katex/fonts/KaTeX_Main-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="vendor/katex/fonts/KaTeX_Math-Italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css?v=653">
+  <link rel="stylesheet" href="css/styles.css?v=654">
   <link rel="stylesheet" href="css/textbooks.css?v=60">
   <script>
     (() => {
@@ -50,18 +50,18 @@
         <span class="brand-sigma" aria-hidden="true">&Sigma;</span>
       </a>
       <nav class="space-switch" id="space-switch" aria-label="Spaces">
-        <button type="button" data-space-go="arena">Arena</button>
+        <a href="#/arena" data-space-go="arena">Arena</a>
         <div class="space-ref">
           <button type="button" class="space-ref-btn" id="space-ref-btn" aria-controls="space-ref-menu" aria-expanded="false">Reference <span class="space-ref-caret" aria-hidden="true"><svg class="ui-icon ui-icon-triangle-down" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4 5h16l-8 14Z" fill="currentColor"/></svg></span></button>
           <span id="space-ref-current" hidden></span>
           <div class="space-ref-menu" id="space-ref-menu" hidden>
-            <button type="button" data-space-go="formulas">Formulas</button>
-            <button type="button" data-space-go="methods">Methods</button>
-            <button type="button" data-space-go="patterns">Patterns</button>
+            <a href="#/formulas" data-space-go="formulas">Formulas</a>
+            <a href="#/methods" data-space-go="methods">Methods</a>
+            <a href="#/patterns" data-space-go="patterns">Patterns</a>
           </div>
         </div>
-        <button type="button" data-space-go="learn">Learn</button>
-        <button type="button" data-space-go="practice">Practice</button>
+        <a href="#/learn" data-space-go="learn">Learn</a>
+        <a href="#/practice" data-space-go="practice">Practice</a>
       </nav>
       <div class="search-wrap">
         <input id="search-input" type="search" aria-label="Search the reference" placeholder="Search the reference&hellip; (try &quot;cyclic&quot;, &quot;LTE&quot;, &quot;reflection&quot;)" autocomplete="off">
@@ -112,7 +112,7 @@
     <script data-group="practice" data-optional src="js/data/problems/review-guidance.js?v=97"></script>
     <script data-group="practice" src="js/data/problems/answer-keys.js?v=14"></script>
     <script data-group="practice" src="js/data/problems/answer-keys-more.js?v=25"></script>
-    <script data-group="practice" src="js/data/problems/answer-keys-short.js?v=134"></script>
+    <script data-group="practice" src="js/data/problems/answer-keys-short.js?v=135"></script>
     <script data-group="problems" src="js/data/problems/mock-extras.js?v=4"></script>
     <script data-group="arena" src="js/arena-view.js?v=43"></script>
     <script data-group="practice" src="js/mock-contests.js?v=13"></script>
@@ -460,11 +460,11 @@
   <script defer src="js/practice-topics.js?v=9"></script>
   <script defer src="js/textbook-progress.js?v=5"></script>
   <script defer src="js/suggest-list.js?v=2"></script>
-  <script defer src="js/textbooks.js?v=34"></script>
+  <script defer src="js/textbooks.js?v=35"></script>
   <script defer src="js/lesson-search.js?v=1"></script>
   <script defer src="js/learn-answer.js?v=23"></script>
   <script defer src="js/tab-sync.js?v=1"></script>
-  <script defer src="js/practice-sessions.js?v=54"></script>
+  <script defer src="js/practice-sessions.js?v=55"></script>
   <script defer src="js/ui-icons.js?v=4"></script>
   <script defer src="js/accessibility.js?v=5"></script>
   <script defer src="js/problem-text.js?v=2"></script>
@@ -479,10 +479,10 @@
   <script defer src="js/card-face.js?v=3"></script>
   <script defer src="js/list-editor.js?v=4"></script>
   <script defer src="js/contest-pages.js?v=20"></script>
-  <script defer src="js/special-pages.js?v=5"></script>
+  <script defer src="js/special-pages.js?v=6"></script>
   <script defer src="js/settings-page.js?v=15"></script>
   <script defer src="js/learn-search.js?v=8"></script>
   <script defer src="js/practice-page.js?v=12"></script>
-  <script defer src="js/app.js?v=1108"></script>
+  <script defer src="js/app.js?v=1109"></script>
 </body>
 </html>

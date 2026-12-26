@@ -4576,11 +4576,11 @@
   }
 
   function landingCardHtml(card) {
-    return card ? `<section class="hm-sec hm-cotd hp-click" data-open="#/f/${card.formula.id}" role="link" tabindex="0" aria-label="Open ${escapeAttr(card.formula.name.replace(/\$/g, ""))}">
+    return card ? `<div class="hm-sec hm-cotd hp-click" data-open="#/f/${card.formula.id}" role="link" tabindex="0" aria-label="Open ${escapeAttr(card.formula.name.replace(/\$/g, ""))}">
       <h2 class="hm-h">Card of the day</h2>
       <div class="rc-row">${kindBadgeHtml(card.formula)}<span class="rc-name">${card.formula.name}</span></div>
       <p class="home-cotd">${firstSentences(card.formula.description, 1)}</p>
-    </section>` : "";
+    </div>` : "";
   }
   function landingLibraryHtml() {
     const starIds = liveIds(getList("starred"));
@@ -6040,7 +6040,7 @@
       $refBtn.setAttribute("aria-expanded", "true");
       // Keyboard activation enters the disclosure. Pointer activation keeps its native focus.
       if (event.detail === 0) {
-        const target = $refMenu.querySelector('[aria-current="page"]') || $refMenu.querySelector("button");
+        const target = $refMenu.querySelector('[aria-current="page"]') || $refMenu.querySelector("a");
         target?.focus({ preventScroll: true });
       }
     });
@@ -6057,7 +6057,7 @@
   }
   // A phone's and a tablet's search box get a shorter placeholder; the long one would be cut off.
   (() => {
-    const box = document.getElementById("search-input"), mq = window.matchMedia && window.matchMedia("(max-width: 760px)");
+    const box = document.getElementById("search-input"), mq = window.matchMedia && window.matchMedia("(max-width: 900px)");
     if (!box || !mq) return;
     const tablet = window.matchMedia("(max-width: 1080px)");
     const long = box.getAttribute("placeholder");
@@ -6067,7 +6067,8 @@
   })();
   if ($spaceSwitch) $spaceSwitch.addEventListener("click", e => {
     const b = e.target.closest("[data-space-go]");
-    if (!b) return;
+    if (!b || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;   // a new tab opens by the link itself
+    e.preventDefault();
     closeRefMenu();
     clearSearch();
     closeDrawer();

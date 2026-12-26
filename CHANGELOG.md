@@ -1,5 +1,13 @@
 # Changelog
 
+**Fixes from the audit of 2026-12-26, part 3: word answers, readable colors, narrow screens (Claude, 2026-12-26; owner's request).**
+- *Word answers in Practice:* "Jan. 18", "Thu", "2 Feb 2008", "18th floor" and "H A M T" count when they name the right answer; months, days, spaces, commas and full stops are read alike (`normalizeTextAnswer`).
+- *Colors:* words on a soft tint (the chosen space in the top bar, sidebar rows, topic chips, chosen settings) and the small labels of Flashcards, Quiz and the two maps reach 4.5:1 in both themes (`--space-ink`, `--accent-ink`).
+- *Links and headings:* Arena, Learn, Practice and the Reference menu are real links, so they open in a new tab. A chapter's opening page has a main heading.
+- *The formula sheet* (`reference/index.html`) follows the chosen theme; it was always dark.
+- *Narrow screens:* nothing runs past a 320 px screen in Settings, the commands and the contest pages, and the search box's text fits on a tablet.
+- *GitHub:* the browser checks also run once a night, so a day of many pushes still gets one full run.
+
 **Fixes from the audit of 2026-12-26, part 2: search, addresses, tab titles (Claude, 2026-12-26; owner's request).**
 - *Search:* "n choose k", "nCr", "cosine rule", "sine rule", "highest common factor", "binomial coefficient" and "x^2-y^2" put the right card first (`OTHER_NAMES` in `js/app.js`). The 247 benchmark searches rank as before.
 - *Contests in the search:* a version is read after the year too ("aime 2015 ii 7", "aime 2015 2 7"), and "2015 10b 12" is the AMC 10B.
