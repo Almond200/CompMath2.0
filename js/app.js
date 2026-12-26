@@ -633,7 +633,7 @@
   };
   const SPACE_SECTIONS = {
     arena: [["arena-overview", "Your rating"], ["arena-session", "Rated session"], ["arena-subjects", "Subject ratings"], ["arena-study", "What to study"], ["arena-history", "Contest history"]],
-    learn: [["learn-books", "Textbooks"], ["pr-study", "Lists"]],
+    learn: [["learn-books", "Textbooks"], ["learn-quizzes", "Quizzes"], ["learn-cards", "Flashcards"], ["pr-study", "Lists"]],
     practice: [["pr-concept", "Practice a concept"],
       ["pr-mock", "Mock a contest"], ["pr-contests", "Contests"],
       ["resume-practice-sets", "Resume a set"], ["past-practice-sets", "Completed sets"]]
@@ -1580,6 +1580,8 @@
     const sec = SECTIONS.find(x => bookOf(x) === name);
     return sec ? sectionHash(sec.id, { sub: 0 }) : "#/practice";
   }
+  // One quiz or flashcard pack: #/learn/quiz/trig-values, #/learn/cards/area-formulas.
+  const STUDY_SET_HASH = /^#\/learn\/(quiz|cards)\/([\w-]+)$/;
   function legacyRedirect() {
     const h = location.hash;
     let to, m;
@@ -1592,7 +1594,7 @@
     // under Learn (owner, 2026-10-31).
     else if (h === "#/problems") to = "#/practice";
     else if (h === "#/lists") to = "#/learn/lists";
-    else if (h === "#/learn/lists") to = null;   // a part of Learn with its own address (getRoute)
+    else if (h === "#/learn/lists" || STUDY_SET_HASH.test(h)) to = null;   // parts of Learn with their own addresses (getRoute)
     // The By Contest lists were removed (owner, 2026-10-31): the study routes cover them.
     else if (/^#\/list\/contest-(amc8|amc10|amc12|aime)$/.test(h)) to = "#/learn";
     // Special:Search opened as an address is that search.
@@ -1684,6 +1686,8 @@
     if (arenaReview) return { type: "space", name: "arena", review: arenaReview[1], reviewProblem: arenaReview[2] ? Number(arenaReview[2]) - 1 : null };
     if (location.hash === "#/practice") return { type: "space", name: "practice" };
     if (location.hash === "#/learn") return { type: "space", name: "learn" };
+    m = location.hash.match(STUDY_SET_HASH);
+    if (m) return studySet(m[1], m[2]) ? { type: "space", name: "learn", studySet: { kind: m[1], id: m[2] } } : { type: "missing" };
     const page = Textbooks.parse(location.hash);
     if (page) return page;
     m = location.hash.match(/^#\/special\/([^/]+)(?:\/(.*))?$/);
@@ -4788,7 +4792,7 @@
     formulas: `Formulas are the facts: theorems, identities, and standard results, each with why it holds and worked examples. <a href="#/methods">Methods</a> rely on them, and every card lists the <a href="#/practice">contest problems</a> where it appears.`,
     methods: `Methods are the moves you make once you are inside a problem. Each one names the <a href="#/formulas">formulas</a> it relies on, and <a href="#/patterns">patterns</a> tell you when it is worth trying.`,
     patterns: `Patterns are the problem shapes worth recognizing before you start. Each one points to the <a href="#/methods">methods</a> worth trying, and those lead to the <a href="#/formulas">formulas</a> they use.`,
-    learn: `Textbooks teach each subject in order: a section explains an idea, works through examples, and gives problems to try, most of them from contests. Each links the formulas, methods, and patterns it uses. Lists gather cards by contest level or by theme, and your own lists keep the cards you choose.`,
+    learn: `Textbooks teach each subject in order: a section explains an idea, works through examples, and gives problems to try, most of them from contests. Each links the formulas, methods, and patterns it uses. Quizzes and flashcards are for learning facts and formulas by heart. Lists gather cards by contest level or by theme, and your own lists keep the cards you choose.`,
     practice: `Real contest problems, organized by topic and difficulty, with the reference cards they use and links to their sources and solutions.`
   };
   const KINDS_OF_SPACE = { formulas: ["formula"], methods: ["method"], patterns: ["pattern"], learn: ["lesson"], practice: ["problem"] };
@@ -4946,6 +4950,7 @@
   }
   function renderSpaceHome(name, route) {
     if (route.practiceMode) practiceConceptMode = route.practiceMode;
+    if (name === "learn") endStudyRun();
     shownIds = [];
     let body = spaceHeadHtml(name);
     {
@@ -4960,6 +4965,7 @@
       const listLink = l => `<a class="pl-item" href="#/list/${l.id}"><span>${escapeAttr(l.name)}</span><span class="pl-n">${liveCount(l)}</span></a>`;
       if (name === "learn") body += `
         ${textbookShelfHtml()}
+        ${studyPanelsHtml()}
         <section class="sh-section" id="pr-study">
           <h3>Lists</h3>
           <p class="learn-note">Browse study lists by level and topic, or make your own collection of cards.</p>
@@ -5060,6 +5066,8 @@
     renderTextbook, wireLearnRail, learnDrawerInnerHtml, contestSearchWords, contestAliasWords, contestWordScorer,
     loadLessonIndex, bookMatches, problemResultHtml, renderSearchResults
   } = window.AppLearnSearch(app);
+  // Learn's Quizzes and Flashcards: their panels, and the page of one quiz or pack. In js/study-sets.js.
+  const { studyPanelsHtml, studySet, renderStudySet, endStudyRun } = window.AppStudySets(app);
 
   // ---------- Advanced search: browse by tag ----------
   // A precise tag picker. Choose one or more tags and see every formula that carries
@@ -5586,6 +5594,7 @@
         return;
       }
       if (route.practiceSet) renderTopicPracticeSet();
+      else if (route.studySet) { shownIds = []; renderStudySet(route.studySet); }
       else if (route.name === "arena") renderArena(route);
       else renderSpaceHome(route.name, route);
     } else if (route.type === "learn") {
@@ -5624,7 +5633,7 @@
     // sidebar is not that: it is the list's own "On this list" and its page tools, like a card's
     // "On this page", so it stays (the setting once hid it too, from 2026-11-28 to 2026-12-12).
     const noSidebar = (state.studySidebars === "hide" && !!SPACE_SECTIONS[space] && route.type !== "list") || onLanding || searching || ["problems", "problem", "browse", "lists", "settings", "learn", "missing"].includes(route.type)
-      || (route.type === "space" && (route.practiceSet || route.playing || route.review || !SPACE_SECTIONS[route.name]))
+      || (route.type === "space" && (route.practiceSet || route.playing || route.review || route.studySet || !SPACE_SECTIONS[route.name]))
       || (route.type === "list" && !$content.querySelector(".list-section[id]"));
     const $tree = document.getElementById("formula-nav");
     if ($tree) $tree.hidden = route.type === "list";

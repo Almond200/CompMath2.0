@@ -406,7 +406,8 @@ text wherever a picture explains, and an example that uses the card's own method
 - **Flashcards** (`lab/flashcards.html`) turn any section or list into a spaced-repetition deck.
   Name to statement and statement to name are scheduled separately, because recognising a
   formula and recalling it are different skills. It stays in `lab/`, like the quiz and the
-  formula web, so an experiment cannot break the app.
+  formula web, so an experiment cannot break the app. The Quizzes and Flashcards on Learn
+  (2026-12-26) are separate and simpler: short built-in sets (CONVENTIONS §16).
 - **Special pages** give Wikipedia-style ways to wander: a random card or problem, what links to
   a card, every card from A to Z, the cards nothing links to.
 - **Connected formulas** (`connected.js`, headed Related formulas, methods or patterns on the page)
