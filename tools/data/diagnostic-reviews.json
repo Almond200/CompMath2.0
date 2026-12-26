@@ -14006,6 +14006,14 @@
       "reason": "Keep 2250. Solved again, and the level fits the route."
     }
   },
+  "2018-utah-state-math-contest-junior-33": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Every purchase of at most 8 dollars counted by computer: the most is 13 popsicles, 5 + 5 + 3, choice (D). The same question as 2017 AMC 10A #2, but an unrelated contest, so a separate problem (owner, 2026-12-26).",
+    "sources": []
+  },
   "2017-amc-10a-2": {
     "subject": "algebra",
     "mathVerified": true,

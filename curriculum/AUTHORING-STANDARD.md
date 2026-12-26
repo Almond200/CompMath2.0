@@ -241,7 +241,7 @@ The books teach unfamiliar mathematics to students who will then use it alone. A
 - *Essential* (a flag): in a practice set of twelve problems or more, five to eight that a student should do on the first pass. They rise in difficulty and together show the main kinds of problem in the section. No proof, and none so hard that it stops a first reading. Shorter sets have none.
 - *Hard* (one star): hard for a reader of this volume. The idea is not shown in the section, or it is hidden, or several steps have to be found and joined. *Very hard* (a pair of stars): both, or an argument that most readers of the volume will not find in one sitting. Stars go on Practice, Review and Challenge Problems, wherever they stand.
 - Use the rating to find candidates (from about 1900 in Volume I, 2300 in Volume II, 2800 in Volume III, and our own unrated problems), then decide from the solution. A high rating alone earns no star: many highly rated problems are one familiar step.
-- Keep stars rare in Practice and Review, about one problem in twenty. In a Challenge set about half may have one.
+- Stars mark the hardest problems. In Practice and Review that is roughly one in twenty, an estimate and not a quota: a set may have more, fewer or none (owner, 2026-12-26). In a Challenge set about half may have one.
 
 **Let the mathematics set the structure.** Avoid repeating the same run-in headings in every solution ("The signal", "The answer", "A check") and every other mechanical pattern. A short solution is a paragraph; a long one may have stages, named for what they do in that problem. Two Examples in a chapter should rarely be written to the same template.
 

@@ -1,5 +1,11 @@
 # Changelog
 
+**Wrong answers are red, and unrelated contests stay separate (Claude, 2026-12-26; owner's request).**
+- *Red:* a wrong answer in the textbooks is red instead of orange, as in Practice and Arena, in both themes (`--c-wrong`).
+- *Separate problems:* 2018 Utah Junior #33 and 2025 Lehigh #7 were joined to the same question in an unrelated contest (2017 AMC 10A #2 and 2015 CHMMC Individual #7). Each is its own problem now, and the Utah one has its own Mark your mistake follow-up. Papers of one organizer (AMC 10/12, Pascal/Cayley/Fermat, divisions of a day) still share one. `check-twins.cjs` fails on a link between unrelated contests.
+- *Stars:* the textbook standard says a star marks the hardest problems, roughly one in twenty as an estimate, not a quota.
+- *Rules:* `CLAUDE.md` says to ask when a request can be read in more than one way. The owner confirmed that any agent may edit the shared record files.
+
 **Mark your mistake rule clarified (owner, 2026-12-26).** `CLAUDE.md` now says it in one place: every added or edited problem gets a follow-up, and only the pass over older, untouched problems is paused.
 
 **Fixes from the audit of 2026-12-26, part 3: word answers, readable colors, narrow screens (Claude, 2026-12-26; owner's request).**

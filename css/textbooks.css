@@ -99,10 +99,10 @@ span.cp-mark { justify-content: center; width: 20px; margin-right: 4px; vertical
   user-select: none; -webkit-user-select: none; touch-action: manipulation; }
 .cp-choice:hover { border-color: var(--bk-ink); background: var(--bg-card-hover); }
 .cp-choice-l { flex: none; font-weight: 750; color: var(--bk-ink); }
-/* A graded answer looks the same in every book: green for right and the app's orange for wrong, never the book's color. */
+/* A graded answer looks the same in every book: green for right and red for wrong, never the book's color. */
 .cp-choice.is-right { border-color: var(--c-learn); background: var(--cs-learn); }
 .cp-choice.is-right .cp-choice-l { color: var(--right-ink); }
-.cp-choice.is-wrong { border-color: var(--c-patterns); background: var(--cs-patterns); }
+.cp-choice.is-wrong { border-color: var(--c-wrong); background: var(--cs-wrong); }
 .cp-choice.is-wrong .cp-choice-l { color: var(--wrong-ink); }
 .cp-work-choice { margin-top: 6px; }
 .cp-root .lc-result { margin: var(--sp-2) 0 0; }

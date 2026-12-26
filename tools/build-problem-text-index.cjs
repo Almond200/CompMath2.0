@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Build js/data/problems/problem-text-index.js: for each word, the problems whose statement has it
-// (js/problem-text.js). A problem on several papers, or with the same words, is listed once.
+// (js/problem-text.js). A problem on several papers of one contest (problem-aliases.json) is listed once.
 // Run it after statements are added or changed, or the word table is rebuilt (tools/bump-versions.py does).
 //   node tools/build-problem-text-index.cjs [--check]
 const fs = require('node:fs'), path = require('node:path'), vm = require('node:vm');
@@ -11,11 +11,8 @@ const context = vm.createContext({}); context.window = context;
 const dir = at('js/data/problems/statements');
 for (const f of fs.readdirSync(dir, { recursive: true }).sort()) if (f.endsWith('.js')) vm.runInContext(fs.readFileSync(path.join(dir, f), 'utf8'), context, { filename: f });
 const alias = JSON.parse(fs.readFileSync(at('js/data/problems/problem-aliases.json'), 'utf8')), statements = context.MATH_STATEMENTS;
-const said = s => typeof statements[s] === 'string' ? statements[s] : statements[s].s, seen = new Set(), lists = new Map();
-const slugs = Object.keys(statements).sort().filter(s => {
-  const key = said(s).replace(/\s+/g, ' ').trim();
-  return !(statements[alias[s]] && alias[s] !== s) && !seen.has(key) && seen.add(key);
-});
+const said = s => typeof statements[s] === 'string' ? statements[s] : statements[s].s, lists = new Map();
+const slugs = Object.keys(statements).sort().filter(s => !(statements[alias[s]] && alias[s] !== s));
 slugs.forEach((slug, i) => {
   for (const w of new Set(text.tokens(said(slug), wordsOf))) { if (!lists.has(w)) lists.set(w, []); lists.get(w).push(i); }
 });

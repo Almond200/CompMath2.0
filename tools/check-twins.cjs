@@ -28,6 +28,12 @@ function read(slug) {
   const letter = letters[slug], answer = typed[slug] ? typed[slug].answers.map(plain).join('|') : choices[letter] ?? letter;
   return { stem: plain(stem), words: new Set(stem.toLowerCase().replace(/@@\w+:[^@]*@@/g, '').match(/[a-z]+|\d+/g) || []), answer, figure: text.includes('@@') };
 }
+// Only one organizer's papers share a question. The same words in an unrelated contest are a separate problem (owner, 2026-12-26).
+const organizer = ref => {
+  const name = ref.replace(/^\d{4} /, '').replace(/^(Fall|Spring) /, '');
+  if (/^(AMC|AIME|AJHSME|AHSME)\b/.test(name)) return 'MAA';
+  return /^(Pascal|Cayley|Fermat) Contest/.test(name) ? 'CEMC' : name.split(/[ ,]/)[0];
+};
 const problems = window.MATH_PROBLEM_DB.map(p => ({ ...p, slug: slugOf(p.ref) }))
   .map(p => ({ ...p, identity: aliases[p.slug] || p.slug, paper: p.ref.split(', ')[0], year: p.ref.slice(0, 4), q: read(p.slug) }));
 const bySlug = new Map(problems.map(p => [p.slug, p]));
@@ -38,7 +44,7 @@ const near = [];
 for (const p of problems) if (p.q?.stem) (byStem.get(p.q.stem) || byStem.set(p.q.stem, []).get(p.q.stem)).push(p);
 for (const group of byStem.values()) for (let i = 1; i < group.length; i++) for (let j = 0; j < i; j++) {
   const [a, b] = [group[j], group[i]];
-  if (a.identity === b.identity || a.paper === b.paper) continue;
+  if (a.identity === b.identity || a.paper === b.paper || organizer(a.ref) !== organizer(b.ref)) continue;
   if (a.q.answer !== b.q.answer) { if (!short(a)) near.push(`${a.ref} ~ ${b.ref}: same statement, answers ${a.q.answer} and ${b.q.answer}`); }
   else if (a.q.answer === undefined || short(a)) near.push(`${a.ref} ~ ${b.ref}: same short statement; compare the figures`);
   else bad.push(`${a.ref} and ${b.ref} are the same question: link them in problem-aliases.json`);
@@ -47,6 +53,7 @@ const list = v => JSON.stringify([].concat(v || []));
 for (const [from, to] of Object.entries(aliases)) {
   const a = bySlug.get(from), b = bySlug.get(to);
   if (!a || !b) continue;   // tools/build-problem-catalog.cjs reports an unknown one
+  if (organizer(a.ref) !== organizer(b.ref)) bad.push(`${a.ref} and ${b.ref} are from unrelated contests: do not link them`);
   for (const field of ['tree', 'cards', 'alternateCards', 'mainCards'])
     if (list(a[field]) !== list(b[field])) bad.push(`${a.ref} and ${b.ref} are one question with different ${field}: ${list(a[field])} and ${list(b[field])}`);
   const rate = p => window.MATH_PROBLEM_RATINGS.ratings[p.slug];

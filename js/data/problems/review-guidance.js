@@ -28786,6 +28786,34 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     }
   },
+  "2018-utah-state-math-contest-junior-33": {
+    "insight": "The large box is the best value, so use as many as fit. Then spend what is left as well as you can.",
+    "check": "Two boxes of five cost 6, and the last 2 buy a box of three.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Comparing the prices",
+          "task": "Find the popsicles per dollar for each box."
+        },
+        "recognition": {
+          "label": "Checking the leftover money",
+          "task": "Say what remains after two large boxes."
+        },
+        "carelessness": {
+          "label": "Trying one large box less",
+          "task": "Compare with one large box and the rest in boxes of three."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Make a table of the best number for 1, 2, 3 and up to 8 dollars."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2011-utah-state-math-contest-junior-20": {
     "practiceCard": "equilateral-triangle-facts",
     "insight": "Angle DCM is 120°, since B, C and D lie on one line. With two sides known, the area follows.",
