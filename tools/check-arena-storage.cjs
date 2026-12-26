@@ -51,7 +51,7 @@ async function check(browser) {
   assert.deepEqual(await page.evaluate(async () => (await Arena.read()).events), [attempt]);
 
   const lab = await context.newPage();
-  await lab.goto(base + '/lab/quiz.html');
+  await lab.goto(base + '/#/settings'); await lab.waitForFunction(() => window.LearningActivity);
   await lab.evaluate(() => LearningActivity.record('quiz','attempt','vietas-quadratic','correct','card'));
   const snap = await page.evaluate(() => StudyStorage.snapshot());
   assert.equal(snap.activity.events.length, 3);

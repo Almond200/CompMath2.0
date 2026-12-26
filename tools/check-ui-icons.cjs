@@ -104,15 +104,5 @@ if(artifacts)fs.mkdirSync(artifacts,{recursive:true});
   if(artifacts){await p.goto(base+'/#/learn');await p.locator('#pr-lists').waitFor();await p.locator('#pr-lists').screenshot({path:path.join(artifacts,`lists-${theme}-${width}.png`)});await p.goto(base+'/#/formulas/geometry');await p.locator('.star-btn').first().waitFor();await p.screenshot({path:path.join(artifacts,`icons-${theme}-${width}.png`)});}
   console.log(theme,width,'Reference focus and current spaces, centered/font-independent icons, star/menu synchronization and persistence, dialogs/tags, book links, source links: passed');await p.close();
  }
- // Experimental flashcard source-link and topic-tree disclosure icons use the same SVG shapes.
- const p=await browser.newPage();await p.goto(base+'/lab/flashcards.html');await p.locator('button').first().waitFor();
- assert.equal(await p.evaluate(()=>typeof window.AppIcons.svg),'function');
- await p.locator('#go').click();await p.locator('#flip').click();
- assert.equal(await p.locator('.open .ui-icon-arrow-up-right').count(),1);
- await p.goto(base+'/lab/quiz.html');assert.equal(await p.evaluate(()=>typeof window.AppIcons.svg),'function');
- await p.locator('#go').click();await p.locator('.opt').first().click();assert.equal(await p.locator('#after .ui-icon-chevron-right').count(),1);
- await p.goto(base+'/lab/topic-tree.html');await p.locator('details.node').first().waitFor();
- assert.ok((await p.locator('details.node > summary').first().evaluate(el=>getComputedStyle(el,'::before').maskImage)).includes('data:image/svg+xml'));
- assert.equal(await p.locator('a[href="../index.html#/settings"] .ui-icon-arrow-left').count(),1);
  await browser.close();
 })().catch(e=>{console.error(e);process.exit(1)});

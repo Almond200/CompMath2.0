@@ -115,7 +115,7 @@ window.AppSettingsPage = function (app) {
         <section class="set-panel" id="set-progress">
           <h3 class="set-panel-title">Your progress</h3>
           <div class="set-row">
-            <div class="set-text"><div class="set-name">Export progress</div><div class="set-desc">Back up textbook work, quiz mistakes, settings, lists, flashcards, study activity, Practice sets and Arena ratings as one file, or move them to another browser.</div><p class="settings-hint progress-kept" hidden></p></div>
+            <div class="set-text"><div class="set-name">Export progress</div><div class="set-desc">Back up textbook work, settings, lists, study activity, Practice sets and Arena ratings as one file, or move them to another browser.</div><p class="settings-hint progress-kept" hidden></p></div>
             <div class="set-btns"><button type="button" class="hp-btn hp-btn-soft progress-export">Export</button></div>
           </div>
           <div class="set-row">
@@ -155,23 +155,11 @@ window.AppSettingsPage = function (app) {
         <details class="set-panel set-lab">
           <summary class="set-panel-title">Experimental <span class="lab-tag">for fun</span></summary>
           <div class="set-body">
-            <p class="settings-hint">Toys built on the same data, living outside the app in their own tab so they cannot disturb it. Nothing here is a real feature.</p>
+            <p class="settings-hint">A toy built on the same data. It opens in its own tab and can't disturb the app.</p>
             <div class="lab-row">
               <a class="lab-card" href="lab/formula-web.html" target="_blank" rel="noopener">
                 <span class="lab-name">Formula Web ${uiIcon("arrow-right")}</span>
                 <span class="lab-desc">Every card as a dot, clustered by subsection, with the hand-written cross-links drawn between them. Hover to isolate one card and its neighbours; click to open it.</span>
-              </a>
-              <a class="lab-card" href="lab/quiz.html" target="_blank" rel="noopener">
-                <span class="lab-name">Quiz ${uiIcon("arrow-right")}</span>
-                <span class="lab-desc">Pick a list and name the formula from its statement and figure, four choices at a time. Wrong answers come from the same subsection, so they are not giveaways.</span>
-              </a>
-              <a class="lab-card" href="lab/flashcards.html" target="_blank" rel="noopener">
-                <span class="lab-name">Flashcards ${uiIcon("arrow-right")}</span>
-                <span class="lab-desc">Spaced-repetition review of any section or study list: see a name and recall its formula, or the reverse. Cards you know come back less and less often; misses come back the same session.</span>
-              </a>
-              <a class="lab-card" href="lab/topic-tree.html" target="_blank" rel="noopener">
-                <span class="lab-name">Topic tree ${uiIcon("arrow-right")}</span>
-                <span class="lab-desc">Explore contest mathematics in four subject trees: Algebra, Counting &amp; Probability, Geometry and Number Theory, as an outline or a diagram.</span>
               </a>
             </div>
           </div>
@@ -374,7 +362,7 @@ window.AppSettingsPage = function (app) {
   // ---------- Export and import progress (Settings -> Your progress) ----------
   // Version 1 uses the same portable keys for both browser storage systems.
   const PROGRESS_FORMAT = "competition-math-reference/progress", PROGRESS_VERSION = 1;
-  const PROGRESS_KEYS = ["mq-settings", "mq-lists", "mq-recent", "theme", "mq-flashcards", "mq-flashcards-prefs", "mq-quiz-misses", "mq-learn", "mq-learn2", "mq-practice-sets",
+  const PROGRESS_KEYS = ["mq-settings", "mq-lists", "mq-recent", "theme", "mq-learn", "mq-learn2", "mq-practice-sets",
     // Practice's contest choices and mock options travel with a backup too (audit item 141).
     "mq-practice-off", "mq-mock-sources-off", "mq-mock-same-format", "mq-mock-options", activity.KEY, window.Arena.KEY];
   const studyStore = window.StudyStorage;
@@ -428,10 +416,8 @@ window.AppSettingsPage = function (app) {
     const groups = [
       ["Textbook answers, proofs, notes, hints and reading history", ["mq-learn2"]],
       ["Answers and notes from the earlier textbooks", ["mq-learn"]],
-      ["Quiz mistakes", ["mq-quiz-misses"]],
       ["Settings and theme", ["mq-settings", "theme"]],
       ["Recently viewed items", ["mq-recent"]],
-      ["Flashcard schedules and preferences", ["mq-flashcards", "mq-flashcards-prefs"]],
       ["Practice and mock contest preferences", ["mq-practice-off", "mq-mock-sources-off", "mq-mock-same-format", "mq-mock-options"]],
       ["Lists", ["mq-lists"], true],
       ["Practice sets", ["mq-practice-sets"], true],

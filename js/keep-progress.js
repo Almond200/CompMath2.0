@@ -14,7 +14,7 @@
   function hasProgress() {
     const some = x => !!x && typeof x === "object" && Object.keys(x).length > 0;
     const { checks, notes, problems } = load("mq-learn2"), lists = load("mq-lists").items;
-    return some(checks) || some(notes) || some(problems) || some(load("mq-practice-sets")) || some(load("mq-flashcards")) || some(load("mq-quiz-misses")) ||
+    return some(checks) || some(notes) || some(problems) || some(load("mq-practice-sets")) ||
       Array.isArray(lists) && lists.some(l => l?.ids?.length) || /^#\/arena\/(session|review)/.test(root.location.hash);
   }
   const kept = async () => { try { return !!(await root.navigator.storage?.persisted?.()); } catch { return false; } };

@@ -42,7 +42,7 @@ async function check(engine) {
 
   // 1. A backup brings everything back in an empty browser.
   const learn = { v: 1, read: { 'geometry-1/G1.1/1': 5 }, checks: { 'geometry-1/G1.1#c-1': { a: '7', ok: true, open: true } }, problems: {}, notes: { 'geometry-1/G1.1#c-1': 'a note' } };
-  const seed = { 'mq-lists': LISTS, 'mq-learn2': learn, 'mq-quiz-misses': { crt: 2 }, 'mq-flashcards-prefs': { fresh: 5 }, theme: 'dark',
+  const seed = { 'mq-lists': LISTS, 'mq-learn2': learn, theme: 'dark',
     'mq-arena': { version: 1, events: [ATTEMPT], session: null }, 'mq-learning-activity': { version: 1, events: [LESSON] } };
   const a = await fresh(seed); await go(a.page, '#/settings');
   await a.page.evaluate(() => { const P = PracticeSessions, s = P.create('Circles', 'Any difficulty', ['2025-amc-8-12']); s.answers['2025-amc-8-12'] = 'C'; P.finish(s); P.save(localStorage, s); });
@@ -53,7 +53,7 @@ async function check(engine) {
   await Promise.all([b.page.waitForEvent('load'), pickImport(b.page, file, true)]);
   await b.page.locator('body:not(.app-pending)').waitFor();
   const after = await local(b.page);
-  for (const k of ['mq-learn2', 'mq-quiz-misses', 'mq-flashcards-prefs', 'mq-practice-sets', 'mq-lists']) assert.deepEqual(JSON.parse(after[k]), JSON.parse(before[k]), k + ' comes back');
+  for (const k of ['mq-learn2', 'mq-practice-sets', 'mq-lists']) assert.deepEqual(JSON.parse(after[k]), JSON.parse(before[k]), k + ' comes back');
   assert.equal(after.theme, 'dark');
   const study = await b.page.evaluate(() => StudyStorage.snapshot());
   assert.deepEqual([study.arena.events, study.activity.events], [[ATTEMPT], [LESSON]], 'Arena results and study history come back');

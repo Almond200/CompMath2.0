@@ -6,6 +6,8 @@ Moved here from [QUESTIONS.md](../../QUESTIONS.md) on 2026-12-26, unchanged. A q
 
 ### The old Flashcards and Quiz in Settings (LQ11, 2026-12-26)
 
+**Removed later the same day (owner, 2026-12-26),** together with the experimental Topic tree. The first answer was:
+
 **Remove them now that Learn has its own?** Not yet (owner, 2026-12-26): both stay in Settings → Experimental until the owner calls the new Quizzes and Flashcards final. Ask again then. They do two things the new ones don't: they make a deck or quiz from any section or list, and Flashcards schedules reviews over days.
 
 ### Textbook sections that mainly give a card a place (2026-12-26)

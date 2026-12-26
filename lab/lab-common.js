@@ -87,30 +87,5 @@ window.LabData = (function () {
     return { cards: cards, byId: byId, links: links };
   }
 
-  // Every list the reader could pick: the curated built-ins plus whatever they saved.
-  function lists(byId) {
-    var out = [];
-    (window.MATH_BUILTIN_LISTS || []).forEach(function (l) {
-      var ids = l.ids || (l.sections || []).reduce(function (acc, s) { return acc.concat(s.ids || []); }, []);
-      ids = ids.filter(function (id) { return byId[id]; });
-      if (ids.length) out.push({ id: l.id, name: l.name, ids: uniq(ids), kind: l.kind || "built-in" });
-    });
-    var saved = null;
-    try { saved = JSON.parse(localStorage.getItem("mq-lists") || "null"); } catch (e) {}
-    if (saved && Array.isArray(saved.items)) {
-      saved.items.forEach(function (l) {
-        var ids = (l.ids || []).filter(function (id) { return byId[id]; });
-        if (ids.length) out.push({ id: "user-" + l.id, name: l.name, ids: uniq(ids), kind: "yours" });
-      });
-    }
-    return out;
-  }
-
-  function uniq(a) {
-    var s = {}, o = [];
-    a.forEach(function (x) { if (!s[x]) { s[x] = 1; o.push(x); } });
-    return o;
-  }
-
-  return { applyTheme: applyTheme, build: build, lists: lists, SECTION_COLOR: SECTION_COLOR, uniq: uniq };
+  return { applyTheme: applyTheme, build: build, SECTION_COLOR: SECTION_COLOR };
 })();

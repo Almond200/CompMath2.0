@@ -25,6 +25,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | Topic tree, Quiz and Flashcards removed from Experimental | CHANGELOG | 2026-12-26 |
 | Claude | All 14 quizzes rewritten, with editorial rules; flashcards checked | CHANGELOG | 2026-12-26 |
 | Claude | Better icons for quizzes and flashcards, and what each pack teaches | CHANGELOG | 2026-12-26 |
 | Claude | Quizzes and Flashcards: solid icons, stacks in the popup, consistency audit, clearer captions | CHANGELOG | 2026-12-26 |
