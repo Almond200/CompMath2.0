@@ -2,6 +2,12 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**One red line for an answer in the wrong form (Claude, 2026-12-26; asked for by the owner).** Practice already had a red line for a format it can't read, so the gray tip of the same day is gone and both cases use that line, in Practice and in Arena.
+- *When:* as soon as the typed answer can't be right, such as "12 w" where the answer is a number. Typing that may still become a good answer ("3/", "sqrt(", or a unit the key accepts) gets it after a pause of 0.7 seconds.
+- *Wording:* "This answer isn’t in the right form and can’t be marked correct.", with "Leave out units, words and variables." where that is the reason, and in Practice "Your previous answer is still saved." where it is.
+- *Arena* keeps Submit answer off until the form is right, so such an answer never uses up a try. Moving on, giving up in placement and the end of the time work as before.
+- *Checked:* none of 9,123 typed answers, every key and every accepted spelling in the grading tests, gets the line when complete.
+
 **Five inconsistencies in the interface, and a rule for the textbooks (Claude, 2026-12-26; asked for by the owner).** The written interface rules were compared with the pages in both themes, on a laptop and a phone.
 - *Search box:* its text is in the app's own font. It was the only field in Arial.
 - *Arena:* the clock turns red in the last minute, as a mock's does, instead of orange. "Incorrect" is red, as "Correct" is green; the reminder after a first wrong try stays neutral.
