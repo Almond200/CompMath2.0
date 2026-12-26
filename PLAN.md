@@ -10,7 +10,7 @@
 
 **The handoff rule.** After every major change, every finished step, and the start of every new step: update "Current state", add an entry to `CHANGELOG.md`, commit and push. A finished entry moves to `PLAN-HISTORY.md`, so that this file stays about two pages.
 
-## Current state (updated 2026-12-25)
+## Current state (updated 2026-12-26)
 
 **Start here.** The app is complete in its main parts, and everything on `main` is live:
 - **The cards** are all written, on the template of their kind, with proofs read and completed. No card rewriting is planned (CONVENTIONS, opening).
@@ -18,7 +18,7 @@
 - **The problems** are filed in the topic tree, rated and, except for a few, keyed. Special:Statistics in the app has the current counts.
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
-**Running:** brief solutions, with the full treatment, for the problems that had neither a solution of ours nor a linked one (owner, 2026-12-26; item 1 below). The audit from the owner's friend is finished ([AUDITS.md](AUDITS.md#audit-by-the-owners-friend-2026-12-25)).
+**Running:** the friend's follow-up audit (item 1 below). Finished before it, 2026-12-26: brief solutions with the full treatment for all 232 problems that had neither a solution of ours nor a linked one ([PLAN-HISTORY.md](PLAN-HISTORY.md)), and the first audit ([AUDITS.md](AUDITS.md#audit-by-the-owners-friend-2026-12-25)).
 
 *How to work:* start no work the owner has not asked for, and never resume after a usage limit unless the owner says so (CLAUDE.md, Standing preferences). Write and edit textbook pages to AUTHORING-STANDARD (§16 for house style). Push, open a pull request with a description, merge it yourself without running the test suites, and look at GitHub's checks now and then.
 
@@ -26,7 +26,7 @@
 
 ### Asked for
 
-1. **Solutions for the problems that have none anywhere** (owner, 2026-12-26). There were 243, and 11 of them are voided, so 232 to write: re-solved, with tags, topic and rating checked, a brief solution, a Mark your mistake follow-up and a register entry, by `tools/add-problems.py --finish` (CONTRIBUTING, "Adding a contest, or a follow-up for an edited problem"). Done: Duke Math Meet 2010 and 2011, UMD 1997, MBMT 2015, Columbus State 2022, BmMT Individual 2026. Left: BMT Analysis, Discrete Math and Geometry 2014 to 2017 (74), which link only to an answer key.
+1. **The follow-up audit by the owner's friend** (owner, 2026-12-26): three reports on what the first audit changed. Each finding is checked first, and what holds and is worth it is fixed; the table goes to AUDITS.md.
 
 The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior and MATHCOUNTS National; the 2026 BMT, BmMT and MMATHS have no official solutions yet.
 

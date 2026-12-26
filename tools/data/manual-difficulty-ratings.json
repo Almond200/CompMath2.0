@@ -40198,8 +40198,8 @@
       "Use the prescribed exterior thirty-sixty-ninety construction to locate the vertex and calculate a signed triangle area. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
     ],
     "2016 BMT Geometry, Problem 8": [
-      2530,
-      "Reviewed against the printed paper. Represent the eight vertices by centered coordinate vectors in the seven-dimensional zero-sum hyperplane."
+      2300,
+      "Author estimate: one good choice of coordinates turns it into a short computation."
     ],
     "2016 BMT Geometry, Problem 9": [
       2430,

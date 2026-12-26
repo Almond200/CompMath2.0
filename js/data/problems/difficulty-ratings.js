@@ -11186,7 +11186,7 @@ window.MATH_PROBLEM_RATINGS = {
     "2016-bmt-geometry-5": {"elo":2110,"source":"manual"},
     "2016-bmt-geometry-6": {"elo":2090,"source":"manual"},
     "2016-bmt-geometry-7": {"elo":2240,"source":"manual"},
-    "2016-bmt-geometry-8": {"elo":2530,"source":"manual"},
+    "2016-bmt-geometry-8": {"elo":2300,"source":"manual"},
     "2016-bmt-geometry-9": {"elo":2430,"source":"manual"},
     "2016-calgary-junior-math-contest-1": {"elo":790,"source":"manual"},
     "2016-calgary-junior-math-contest-2": {"elo":1270,"source":"manual"},

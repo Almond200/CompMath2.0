@@ -2,6 +2,10 @@
 
 What `PLAN.md` said about work that is finished, moved here unchanged (2026-12-24 and 2026-12-25) so that a new chat reads only what is open. Nothing here is a task. Look here for how a finished step was done, such as the procedure for adding a contest ("The order of work", step 0). What changed and when is in [the changelog](CHANGELOG.md).
 
+## Solutions for the problems that had none anywhere (2026-12-26)
+
+The owner asked for a solution "and the whole package" for every problem with neither a brief solution of ours nor a linked official one. There were 243; 11 are voided and stay without one, so 232 were written: Duke Math Meet 2010 and 2011, UMD 1997, MBMT 2015, Columbus State 2022, BmMT Individual 2026, and BMT Analysis, Discrete Math and Geometry 2014 to 2017. Each was solved again and its answer recomputed (no key was wrong), its cards, topic and rating checked, and given a brief solution, a Mark your mistake follow-up and a register entry, with `tools/add-problems.py --finish` (CONTRIBUTING, "Adding a contest, or a follow-up for an edited problem").
+
 ## "Start here", as recorded up to 2026-12-25
 
 Moved here on 2026-12-25, when the plan was cut down to what is open. The words "running" and "next" are of their day.
