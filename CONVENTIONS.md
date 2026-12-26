@@ -338,7 +338,7 @@ card's full Title Case name, which rarely fits a sentence.
   Three occurrences existed when this was found; a corpus check is one grep for `\[\[[^\]]*\$`.
 - **A description's links render on the card page only.** `js/app.js` keeps the linked text as
   `descriptionLinked` for `renderDetail` and replaces `description` with the plain text for every
-  other use (grid, search, previews), `lab/lab-common.js` strips links for the lab pages, and
+  other use (grid, search, previews), `lab/lab-common.js` strips links for the Formula Web, and
   `tools/build-search-index.py` indexes the plain text. Anything new that reads a description
   must read the plain one. (Until 2026-09-27 descriptions were never linkified and a link in one
   printed raw; the scan's old check for that is gone.)
@@ -813,15 +813,14 @@ A route is a complete syllabus for one contest tier and one subject, but each is
 ## 10. Touching persisted state
 
 Arena and the shared study activity log use the `competition-math-study` IndexedDB database.
-Each graded or recognized Arena problem has one record keyed by canonical problem ID. Recording the outcome and advancing the session share one transaction. Draft edits update only the current session. Learn, Flashcards and Quiz append individual activity records. Previously stored `mq-arena` and `mq-learning-activity` values migrate on first use and are removed after the migration commits. Browsers without IndexedDB use the previous storage format.
+Each graded or recognized Arena problem has one record keyed by canonical problem ID. Recording the outcome and advancing the session share one transaction. Draft edits update only the current session. Learn appends individual activity records. Previously stored `mq-arena` and `mq-learning-activity` values migrate on first use and are removed after the migration commits. Browsers without IndexedDB use the previous storage format.
 
-Settings, lists, recent items, Learn chapter progress, saved Practice sets, and lab preferences and progress use `localStorage`. Settings → Your progress exports both storage systems in the version 1 JSON format. Imports merge lists, saved Practice sets, Arena records and shared activity. The portable keys live in `PROGRESS_KEYS` in `js/settings-page.js`. Local conveniences such as `mq-recent-labels` stay on the device.
+Settings, lists, recent items, Learn chapter progress, and saved Practice sets use `localStorage`. Settings → Your progress exports both storage systems in the version 1 JSON format. Imports merge lists, saved Practice sets, Arena records and shared activity. The portable keys live in `PROGRESS_KEYS` in `js/settings-page.js`. Local conveniences such as `mq-recent-labels` stay on the device.
 
 - **The study database may fail** (2026-12-25). Every use of it goes through `run()` in `js/study-storage.js`, which opens a new connection when the browser has dropped the old one and does the work again, once, so the work of a transaction must be safe to run twice. Export and Import go on without it when it won't open, and say so.
 - **`js/keep-progress.js`** asks the browser to keep what is stored and reminds the reader to export. Its record, `mq-keep`, belongs to one browser and is never exported.
 - **Settings live under `prefs`.** `saveSettings()` writes `mq-settings` as `{ sections, prefs }`,
-  so a lab page reading a setting must read `prefs.notation`, not `notation`. Flashcards read the
-  top level at first and silently ignored the Expanded setting on every card.
+  so a lab page reading a setting must read `prefs.notation`, not `notation`.
 
 - **Merge into stored state; never rebuild it from anything derived from the data files.** `BY_ID`
   and `SECTIONS` are both empty when a data script fails to load, so code that rebuilds storage
@@ -988,7 +987,6 @@ One classification of contest mathematics, used by Practice sets, problem labels
 - A problem's nodes are the `tree` field of its entry in `problem-db.js`: one to three node ids.
 - **Calculus problems inside a mixed round (owner, 2026-11-21).** The app keeps no calculus tests and no Calculus area (2026-11-17), but a round that is only partly calculus (BMT Analysis 2013 to 2017) keeps its calculus problems so the paper has no gaps. Such an entry is `{ ref, cards: [], strategy: "", offtree: "calculus" }` (`offtree` is `calculus`, `physics` or `trivia`, for the Columbus State physics and history questions): no `tree` (the Topic section reads "n/a", the paper page's Subjects note counts them), no cards, a rating, and a statement like any other problem. Tag a card only if a non-calculus technique is really the route.
 - `js/practice-topics.js` indexes those filings by explicit ancestors for tree-only topic practice (owner, 2026-11-10). `index.html` loads it and the generated tree before `app.js`; `tests/practice-topics.cjs`, in the gates, checks every real pool. Topic options are tree nodes, not card names or keywords (a set from a card is made under the panel's Cards tab); available counts and set-size caps reflect answer eligibility and contextual difficulty. Stable `topicId` is saved on new sets; old sets still use their saved slugs.
-- Settings → Experimental → Topic tree (`lab/topic-tree.html`) reads `TOPIC-TREE.md` live, as an outline or as a drawn tree per subject.
 
 **The rules** for nodes, their ids and the filing of problems are in [TOPIC-TREE.md](TOPIC-TREE.md), "Rules for the tree" and "How problems get their nodes".
 

@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Three experimental pages removed (Claude, 2026-12-26; asked for by the owner).** Topic tree, Quiz and Flashcards are gone from Settings → Experimental, with their pages in `lab/` and their check. The Formula Web stays. Topics in Practice and the tree's data are untouched. The old Quiz's mistakes and the old Flashcards' schedules are no longer exported or imported; what a browser had stored stays there unused. An old backup still imports everything else.
+
 **The quizzes rewritten, and rules for quiz questions (Claude, 2026-12-26; asked for by the owner).** Many questions were trivial or gave themselves away: "What does 323 factor into?" could be answered from the last digit. 127 of the 140 questions are new, with wrong answers that a real mistake leads to. The line after an answer only explains the right answer. The editorial rules are in CONVENTIONS §16, "Quizzes and Flashcards", and `tools/check-study-sets.cjs` computes every answer and checks the rules a program can see: the last digit, the place of the right answer by size, and wrong answers named in an explanation. Thirteen flashcards have a clearer question or note. The clock reads 0:30 like the app's other clocks and goes away after an answer; the time limits are 30 and 15 seconds. Five icons are typeset math, such as $x^2$ and $\log$.
 
 **The number beside the slider (Claude, 2026-12-26; asked for by the owner).** On the page before a quiz or pack, the number of questions or cards stands to the right of the slider, in the same place and color as in Practice.

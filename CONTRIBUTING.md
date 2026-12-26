@@ -403,11 +403,8 @@ meant to teach, and that changed what gets built. The card rewrite (finished 202
 largest part: an intro that defines, a Why it works that argues step by step, figures inside the
 text wherever a picture explains, and an example that uses the card's own method. Around it:
 
-- **Flashcards** (`lab/flashcards.html`) turn any section or list into a spaced-repetition deck.
-  Name to statement and statement to name are scheduled separately, because recognising a
-  formula and recalling it are different skills. It stays in `lab/`, like the quiz and the
-  formula web, so an experiment cannot break the app. The Quizzes and Flashcards on Learn
-  (2026-12-26) are separate and simpler: short built-in sets (CONVENTIONS §16).
+- **Quizzes and Flashcards** on Learn (2026-12-26) are short built-in sets (CONVENTIONS §16). They
+  replaced two experimental pages that made a deck or a quiz from any section or list.
 - **Special pages** give Wikipedia-style ways to wander: a random card or problem, what links to
   a card, every card from A to Z, the cards nothing links to.
 - **Connected formulas** (`connected.js`, headed Related formulas, methods or patterns on the page)

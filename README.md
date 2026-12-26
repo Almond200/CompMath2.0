@@ -185,7 +185,7 @@ js/textbook-progress.js        the textbooks' saved progress
 js/study-sets.js               Quizzes and Flashcards (Learn): their panels, See all, the page before a set, and the set
 js/data/study-sets.js          their questions, answers and formulas
 js/arena.js, js/arena-view.js  Arena: its ratings and choice of problems, and its pages
-js/learning-activity.js        one record of what was practised, across Practice and the experimental Flashcards and Quiz
+js/learning-activity.js        one record of what was practised, across Arena, Learn and Practice
 js/study-storage.js            saved study activity (IndexedDB), shared by Arena and Practice
 js/keep-progress.js            asks the browser to keep saved progress, and reminds the reader to export it
 js/tab-sync.js                 keeps two open tabs in step
@@ -212,7 +212,7 @@ js/data/built-in-lists.js      curated study lists: routes, configurations, curi
 js/data/connected.js           the Connected formulas rows on broad cards
 docs/history/                  records of finished work: old plans, changelog, audits and settled questions
 archive/old-textbooks/         the thirteen earlier textbooks, kept but not loaded by the app
-lab/                           experimental pages (formula web, quiz, flashcards, topic tree) + their shared loader
+lab/                           the experimental Formula Web + its data loader
 tools/build-search-index.py    offline: rebuilds the embeddings and glossary
 tools/search-eval.html         search relevance harness (?set=probe and ?set=probe2: two harder sets to explore with)
 tools/curriculum/check-stars.cjs  textbook problems whose rating and stars disagree, to look at by hand

@@ -1543,7 +1543,7 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
 .fc-count { opacity: 0.7; font-weight: 500; }
 .filter-chip.active .fc-count { opacity: 0.9; }
 /* Experimental corner of Settings. Deliberately looks like a side door rather than a setting:
-   these are links out to standalone pages in lab/, not preferences, so they get cards instead
+   this is a link out to a standalone page in lab/, not a preference, so it gets a card instead
    of the .set-choice buttons every real option uses. */
 
 .lab-tag {
@@ -1551,7 +1551,7 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
   color: var(--text-faint); border: 1px dashed var(--border-light);
   border-radius: 999px; padding: 1px 8px;
 }
-.lab-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-3); margin-top: var(--sp-3); }
+.lab-row { display: grid; gap: var(--sp-3); margin-top: var(--sp-3); }
 .lab-card {
   display: block; text-decoration: none; padding: 14px 16px;
   background: var(--bg-panel); border: 1px dashed var(--border-light);
@@ -1560,7 +1560,6 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
 .lab-card:hover { border-color: var(--accent); background: var(--bg-card-hover); }
 .lab-name { display: block; font-size: var(--fs-md); font-weight: 700; color: var(--text); margin-bottom: 5px; }
 .lab-desc { display: block; font-size: var(--fs-sm); line-height: 1.5; color: var(--text-dim); }
-@media (max-width: 700px) { .lab-row { grid-template-columns: 1fr; } }
 
 /* The Group toggle on a saved list. `.on` is the engaged state -- it is a mode the reader is
    currently in, not an action, so it reads as pressed rather than as another button. */

@@ -49,9 +49,9 @@ const base = process.env.COMPMATH_URL || 'http://localhost:8765';
       assert.deepEqual(errors, [], `${width}: no page throws`);
       console.log('firefox', width, 'pages, search, a practice set and settings passed'); await page.close();
     }
-    // The two study pages and the tools' numbers have their own checks; here they only have to open.
+    // A quiz has its own check; here one only has to open and take an answer.
     const page = await browser.newPage(), errors = []; page.on('pageerror', e => errors.push(e.message));
-    for (const lab of ['flashcards', 'quiz']) { await page.goto(`${base}/lab/${lab}.html`); await page.locator('#go').click(); await page.locator('.meta').waitFor(); }
+    await page.goto(base + '/#/learn/quiz/trig-values/play'); await page.locator('[data-qf-pick="0"]').click(); await page.locator('.qf-verdict').waitFor();
     assert.deepEqual(errors, []);
   } finally { await browser.close(); }
 })().catch(e => { console.error(e); process.exitCode = 1; });
