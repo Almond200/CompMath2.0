@@ -10,10 +10,10 @@ Past paper searches all indexed papers. A selected paper keeps its original prob
 
 Generate a mock offers the four timed target formats. **Problems from** decides where the problems come from (owner, 2026-12-26):
 
-- **AMC 8 only**, or whichever contest is picked, is the default. Its older papers supply the whole mock. When the other settings leave fewer of its problems than a mock needs, all of those are used first, the other contests fill the rest, and the panel says so.
-- **Contests you choose** draws from every contest switched on in the list, and each problem keeps its kind of answer. A problem with documented self-check can enter here. **Only multiple-choice problems** (AMC) or **Only typed-answer problems** (AIME), and Contest variety, show with this choice only.
+- **AMC 8 only**, or whichever contest is picked, is the default. Its older papers supply the whole mock. Every one of the four has 900 or more such problems, so they always fill a mock.
+- **Contests you choose** draws from every contest switched on in the list, and each problem keeps its kind of answer. A problem with documented self-check can enter here. **Only multiple-choice problems** (AMC) or **Only typed-answer problems** (AIME), and Contest variety, show with this choice only. So do **No trigonometry** (AMC 8 and 10), **No calculus** and **Only problems shown in the app** (owner, 2026-12-26): in the four contests' own papers there is no calculus, every statement is in the app, and what trigonometry there is belongs to the contest. A box that was ticked earlier stays ticked, and does nothing while it is hidden.
 
-The choice is saved in `mq-mock-options` as `sources`. A reader who had switched contests off before it existed starts with Contests you choose and keeps that list. Either way, among problems equally close to the target, ones the reader hasn't worked come first, and in the contest's own problems the current name comes before the old one (AHSME, AJHSME). Other filters can limit trigonometry, calculus and prompts available in the app. Original sources appear in review.
+The choice is saved in `mq-mock-options` as `sources`. A reader who had switched contests off before it existed starts with Contests you choose and keeps that list. Either way, among problems equally close to the target, ones the reader hasn't worked come first, and in the contest's own problems the current name comes before the old one (AHSME, AJHSME). Original sources appear in review.
 
 `js/mock-contests.js` builds a difficulty curve for each target format:
 
