@@ -2,6 +2,16 @@
 
 What `PLAN.md` said about work that is finished, moved here unchanged (2026-12-24 and 2026-12-25) so that a new chat reads only what is open. Nothing here is a task. Look here for how a finished step was done, such as the procedure for adding a contest ("The order of work", step 0). What changed and when is in [the changelog](../../CHANGELOG.md).
 
+## The technical, learning and cleanup audit (2026-12-26)
+
+All three parts are done (pull requests [#810](https://github.com/Almond200/CompMath2.0/pull/810) to the one after [#823](https://github.com/Almond200/CompMath2.0/pull/823)); the last piece was the shared text sizes, weights, corners and screen widths (CONVENTIONS §16). What `PLAN.md` said while it ran:
+
+The fixes from the technical, learning and cleanup audit of 2026-12-26 (owner's request), in this order: technical and interface, then learning, then cleanup. Done: technical and interface; learning (solution links, study suggestions, practice for the thinnest sections). Open:
+1. Cleanup, the last item: a fixed scale of styles, one area at a time with screenshots before and after. `css/styles.css` has 77 different font-size values beside its nine tokens, 14 weights, 30 corner sizes and about 20 screen widths (2026-12-26). The aim is about 8 sizes, 4 weights, 4 corners and 4 widths, without a page looking different on purpose. The rules are in CONVENTIONS §16, "Text sizes, weights, corners, numbers and status colors".
+2. With it, look whether the books and Practice still need to share more of how they read a typed answer (`js/learn-answer.js`, `js/practice-sessions.js`). `LearnAnswer.tidy` has closed the known differences, so this may need nothing.
+
+Done: the leftovers, the history folders, the shorter CLAUDE.md, and one home for every rule.
+
 ## Solutions for the problems that had none anywhere (2026-12-26)
 
 The owner asked for a solution "and the whole package" for every problem with neither a brief solution of ours nor a linked official one. There were 243; 11 are voided and stay without one, so 232 were written: Duke Math Meet 2010 and 2011, UMD 1997, MBMT 2015, Columbus State 2022, BmMT Individual 2026, and BMT Analysis, Discrete Math and Geometry 2014 to 2017. Each was solved again and its answer recomputed (no key was wrong), its cards, topic and rating checked, and given a brief solution, a Mark your mistake follow-up and a register entry, with `tools/add-problems.py --finish` (CONTRIBUTING, "Adding a contest, or a follow-up for an edited problem").

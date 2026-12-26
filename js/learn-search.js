@@ -185,7 +185,7 @@ window.AppLearnSearch = function (app) {
     if (drawer.dataset.swipe) return;
     drawer.dataset.swipe = "1";
     let y0 = null, dy = 0, t0 = 0;
-    const sheet = () => window.matchMedia("(max-width: 899px)").matches;
+    const sheet = () => window.matchMedia("(max-width: 900px)").matches;
     drawer.addEventListener("touchstart", e => {
       if (!sheet() || drawer.scrollTop > 0 || e.touches.length !== 1) { y0 = null; return; }
       y0 = e.touches[0].clientY; dy = 0; t0 = Date.now();

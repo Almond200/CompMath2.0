@@ -24,33 +24,33 @@
 .cp-root .katex-display { overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
 /* Lists are plain bullets and numbers, as in a printed book. */
 .cp-list { margin: 0 0 14px; padding-left: 22px; }
-.cp-list li { margin: 0 0 6px; font-size: calc(15.5px * var(--tx)); line-height: 1.75; color: var(--text); }
+.cp-list li { margin: 0 0 6px; font-size: calc(var(--fs-read) * var(--tx)); line-height: 1.75; color: var(--text); }
 .cp-list li::marker { color: var(--bk-ink); }
-.cp-prob .cp-list li { font-size: calc(15px * var(--tx)); }
+.cp-prob .cp-list li { font-size: calc(var(--fs-body) * var(--tx)); }
 
 /* Statements: a theorem, corollary, lemma or definition is recognisable at a glance by a rule in
    the book's colour and a light tint, not a bordered box; a recalled result uses a neutral rule. */
-.cp-stmt { margin: 18px 0 20px; padding: 10px 16px 2px; border-left: 3px solid var(--bk-ink); border-radius: 0 10px 10px 0;
+.cp-stmt { margin: 18px 0 20px; padding: 10px 16px 2px; border-left: 3px solid var(--bk-ink); border-radius: 0 var(--r-4) var(--r-4) 0;
   background: color-mix(in srgb, var(--bk-a) 7%, transparent); }
 .cp-stmt-recall { border-left-color: var(--border); background: var(--bg-panel); }
 .cp-root .lp-body .cp-stmt-h { margin: 0 0 var(--sp-1); }
-.cp-stmt-k { color: var(--bk-ink); font-weight: 750; }
+.cp-stmt-k { color: var(--bk-ink); font-weight: 700; }
 .cp-stmt-recall .cp-stmt-k { color: var(--text-dim); }
-.cp-stmt-t { font-weight: 650; }
+.cp-stmt-t { font-weight: 700; }
 .cp-stmt .cp-display { margin: 4px 0 10px; }
 
 /* A checkpoint: its label, the question, a faint rule at its left in the book's colour, and the
    answer row or the choices. */
 .cp-try { margin: 20px 0 24px; padding: 2px 0 2px 16px; border-left: 2px solid color-mix(in srgb, var(--bk-ink) 45%, transparent); }
 .cp-root .lp-body .cp-try-h { margin: 0 0 2px; }
-.cp-k { color: var(--bk-ink); font-weight: 750; }
+.cp-k { color: var(--bk-ink); font-weight: 700; }
 
 /* An example: a subheading with its number, the problem on a soft tint, then the solution. */
 .cp-ex { margin: 10px 0 22px; }
 .cp-root .lp-body .cp-ex-h { margin-top: 28px; }
 .cp-ex-h .cp-k { margin-right: var(--sp-1); }
 .cp-root .lp-body .cp-from { margin: -2px 0 8px; font-size: var(--fs-ui); }
-.cp-given { margin: 6px 0 12px; padding: 10px 14px 1px; border-radius: 10px; background: var(--bg-panel); }
+.cp-given { margin: 6px 0 12px; padding: 10px 14px 1px; border-radius: var(--r-4); background: var(--bg-panel); }
 .cp-given:empty { display: none; }
 .cp-given .prob-st { margin: 0 0 10px; }
 .cp-given .prob-statement { background: none; border: none; padding: 0; border-radius: 0; }
@@ -65,7 +65,7 @@
 .cp-mark { display: inline-flex; align-items: center; align-self: center; color: var(--text); }
 .cp-mark svg { width: 14px; height: 14px; fill: currentColor; }
 .cp-mark-veryHard svg { width: 18px; height: 18px; }
-button.cp-mark { position: relative; min-width: 24px; min-height: 24px; justify-content: center; margin: -2px 0; padding: 0 5px; border: 0; border-radius: 6px; background: none; font: inherit; cursor: pointer; }
+button.cp-mark { position: relative; min-width: 24px; min-height: 24px; justify-content: center; margin: -2px 0; padding: 0 5px; border: 0; border-radius: var(--r-2); background: none; font: inherit; cursor: pointer; }
 button.cp-mark:is(:hover, [aria-expanded="true"]) { background: var(--bg-card-hover); }
 button.cp-mark:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 @media (pointer: coarse) { button.cp-mark::after { content: ""; position: absolute; inset: -8px -5px; } }
@@ -75,30 +75,30 @@ span.cp-mark { justify-content: center; width: 20px; margin-right: 4px; vertical
 .cp-root .lp-prob-head .cp-src a { color: var(--text-dim); }
 .cp-root .lp-prob-head .cp-src a:hover { color: var(--bk-ink); }
 .cp-root .lp-body .cp-prob { margin: 20px 0 22px; }
-.cp-root .lp-body .cp-prob p { font-size: calc(15px * var(--tx)); }
-.cp-root .lp-body .lp-sol-title { font-size: calc(15px * var(--tx)); }
+.cp-root .lp-body .cp-prob p { font-size: calc(var(--fs-body) * var(--tx)); }
+.cp-root .lp-body .lp-sol-title { font-size: calc(var(--fs-body) * var(--tx)); }
 .cp-root .lp-body .cp-prompt { margin: 8px 0 2px; font-weight: 600; }
 
 /* Answering: one row for a typed answer, a list for choices; the same feedback and the same
    Show Solution / Hide Solution everywhere. */
 .cp-work { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 10px 0 4px; }
 .cp-input { flex: 0 1 240px; min-width: 0; box-sizing: border-box; font: inherit; font-size: var(--fs-md); line-height: 1.5; padding: 7px 10px;
-  border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); }
+  border-radius: var(--r-3); border: 1px solid var(--border); background: var(--bg); color: var(--text); }
 .cp-input:focus { outline: none; border-color: var(--bk-ink); }
 .cp-btns { display: inline-flex; gap: var(--sp-2); }
 :root[data-theme] .cp-root .cp-go { background: color-mix(in srgb, var(--bk-a) var(--bk-button-mix, 72%), var(--bk-b)); color: #fff; }
 .cp-show:disabled { cursor: not-allowed; opacity: 0.45; }
 .cp-work-proof { align-items: flex-start; }
 .cp-proof { flex: 1 1 100%; min-width: 0; box-sizing: border-box; font: inherit; font-size: var(--fs-md); line-height: 1.5; padding: 8px 10px; resize: vertical;
-  border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); }
+  border-radius: var(--r-3); border: 1px solid var(--border); background: var(--bg); color: var(--text); }
 .cp-proof:focus { outline: none; border-color: var(--bk-ink); }
 .cp-work-proof .cp-btns { margin-left: auto; }
 .cp-choices { display: grid; gap: 6px; margin: 10px 0 4px; }
-.cp-choice { display: flex; align-items: baseline; gap: 10px; width: 100%; text-align: left; font: inherit; font-size: calc(15px * var(--tx));
-  line-height: 1.5; padding: var(--sp-2) var(--sp-3); border: 1px solid var(--border); border-radius: 10px; background: var(--bg-card); color: var(--text); cursor: pointer;
+.cp-choice { display: flex; align-items: baseline; gap: 10px; width: 100%; text-align: left; font: inherit; font-size: calc(var(--fs-body) * var(--tx));
+  line-height: 1.5; padding: var(--sp-2) var(--sp-3); border: 1px solid var(--border); border-radius: var(--r-4); background: var(--bg-card); color: var(--text); cursor: pointer;
   user-select: none; -webkit-user-select: none; touch-action: manipulation; }
 .cp-choice:hover { border-color: var(--bk-ink); background: var(--bg-card-hover); }
-.cp-choice-l { flex: none; font-weight: 750; color: var(--bk-ink); }
+.cp-choice-l { flex: none; font-weight: 700; color: var(--bk-ink); }
 /* A graded answer looks the same in every book: green for right and red for wrong, never the book's color. */
 .cp-choice.is-right { border-color: var(--c-learn); background: var(--cs-learn); }
 .cp-choice.is-right .cp-choice-l { color: var(--right-ink); }
@@ -117,10 +117,10 @@ span.cp-mark { justify-content: center; width: 20px; margin-right: 4px; vertical
 /* Tables */
 /* position: relative keeps KaTeX's absolutely positioned MathML copy inside the scroller (else wide tables widen the page). */
 .cp-table-wrap { position: relative; display: block; max-width: 100%; margin: 8px 0 18px; overflow-x: auto; }
-.cp-table { border-collapse: collapse; font-size: calc(14.5px * var(--tx)); line-height: 1.5; min-width: 100%; }
+.cp-table { border-collapse: collapse; font-size: calc(var(--fs-md) * var(--tx)); line-height: 1.5; min-width: 100%; }
 .cp-table th, .cp-table td { padding: 7px 12px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
-.cp-table thead th { font-weight: 700; color: var(--text-dim); font-size: calc(13px * var(--tx)); background: var(--bg-panel); }
-.cp-table tbody th { font-weight: 650; }
+.cp-table thead th { font-weight: 700; color: var(--text-dim); font-size: calc(var(--fs-ui) * var(--tx)); background: var(--bg-panel); }
+.cp-table tbody th { font-weight: 700; }
 .cp-root .lp-main, .cp-root .lp-body { min-width: 0; }
 
 /* Figures (AUTHORING-STANDARD §9): given in the text's colour, auxiliary dashed and muted, the key
@@ -152,7 +152,7 @@ span.cp-mark { justify-content: center; width: 20px; margin-right: 4px; vertical
    italic and the hint follows it on the same line (owner, 2026-11-29). */
 .cp-hints { margin: 6px 0 2px; }
 .cp-hint { margin: var(--sp-1) 0; }
-.cp-hint-btn { background: none; border: 0; padding: 0; font: inherit; font-size: calc(15px * var(--tx)); color: var(--accent); cursor: pointer; }
+.cp-hint-btn { background: none; border: 0; padding: 0; font: inherit; font-size: calc(var(--fs-body) * var(--tx)); color: var(--accent); cursor: pointer; }
 .cp-hint-btn:focus-visible { outline: 1px solid var(--accent); outline-offset: 1px; border-radius: 3px; }
 .cp-hint.is-open .cp-hint-btn { font-style: italic; }
 
@@ -180,10 +180,10 @@ span.cp-mark { justify-content: center; width: 20px; margin-right: 4px; vertical
 .cp-root .lp-body .cp-az-h { margin: 22px 0 6px; }
 .cp-gloss { margin: 0 0 var(--sp-3); }
 .cp-gloss dt { margin: 12px 0 2px; font-weight: 700; color: var(--text); }
-.cp-gloss dd { margin: 0 0 0 0; font-size: calc(15px * var(--tx)); line-height: 1.7; color: var(--text); }
+.cp-gloss dd { margin: 0 0 0 0; font-size: calc(var(--fs-body) * var(--tx)); line-height: 1.7; color: var(--text); }
 .cp-at { font-size: var(--fs-ui); color: var(--text-dim); }
 .cp-ix { list-style: none; margin: 0 0 var(--sp-3); padding: 0; }
-.cp-ix li { padding: 3px 0; font-size: calc(15px * var(--tx)); line-height: 1.6; }
+.cp-ix li { padding: 3px 0; font-size: calc(var(--fs-body) * var(--tx)); line-height: 1.6; }
 .cp-ix .cp-ix-t { color: var(--text); }
 .cp-views { display: flex; gap: var(--sp-2); margin: var(--sp-1) 0 var(--sp-2); }
 .cp-views .hp-btn[aria-pressed="true"] { background: var(--space-soft, var(--bg-panel)); color: var(--text); font-weight: 700; }
@@ -191,7 +191,7 @@ span.cp-mark { justify-content: center; width: 20px; margin-right: 4px; vertical
 .cp-src-list dt { font-weight: 700; color: var(--text-dim); font-variant-numeric: tabular-nums; }
 .cp-src-list dd { margin: 0; display: flex; flex-wrap: wrap; gap: 2px 16px; font-size: var(--fs-md); }
 .cp-src-row { white-space: nowrap; }
-.cp-missing { color: #c0392b; }
+.cp-missing { color: var(--danger); }
 
 /* Covers (owner, 2026-12-05): css/styles.css's .bk-cover in each subject's colours,
    lighter for Volume I and darker for Volume III. */
@@ -240,14 +240,14 @@ span.cp-mark { justify-content: center; width: 20px; margin-right: 4px; vertical
 .cp-root .cp-search .bks-main > span:first-child { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 
 /* The note at the top of an optional section: a soft tint in the app's neutral colours. */
-.cp-optional { margin: 0 0 18px; padding: 10px 14px; border-radius: 10px; background: var(--bg-panel); color: var(--text-dim); }
-.cp-root .lp-body .cp-optional p { margin: 0; font-size: calc(14.5px * var(--tx)); line-height: 1.55; }
+.cp-optional { margin: 0 0 18px; padding: 10px 14px; border-radius: var(--r-4); background: var(--bg-panel); color: var(--text-dim); }
+.cp-root .lp-body .cp-optional p { margin: 0; font-size: calc(var(--fs-md) * var(--tx)); line-height: 1.55; }
 
 /* About this lesson: headings over plain lists in two columns, one on a phone, no boxes (owner, 2026-12-23). */
-.cp-about-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-3) 32px; padding-top: var(--sp-2); border-top: 1px solid var(--border); font-size: calc(14.5px * var(--tx)); line-height: 1.55; }
-.cp-about h6 { margin: 0 0 var(--sp-1); font-size: calc(15.5px * var(--tx)); font-weight: 700; color: var(--text); }
+.cp-about-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-3) 32px; padding-top: var(--sp-2); border-top: 1px solid var(--border); font-size: calc(var(--fs-md) * var(--tx)); line-height: 1.55; }
+.cp-about h6 { margin: 0 0 var(--sp-1); font-size: calc(var(--fs-read) * var(--tx)); font-weight: 700; color: var(--text); }
 .cp-about :is(dl, dd, ul, p) { margin: 0; padding: 0; font-size: inherit; line-height: inherit; }
-.cp-about dt { margin-top: 6px; font-size: calc(13px * var(--tx)); font-weight: 650; color: var(--text-dim); }
+.cp-about dt { margin-top: 6px; font-size: calc(var(--fs-ui) * var(--tx)); font-weight: 700; color: var(--text-dim); }
 .cp-about dl > dt:first-child { margin-top: 0; }
 .cp-about ul { list-style: none; }
 .cp-about li { margin: 0; padding: 2px 0; font-size: inherit; line-height: inherit; overflow-wrap: anywhere; }
