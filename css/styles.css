@@ -4861,10 +4861,9 @@ dialog.qf-dialog[open] { grid-template-rows: auto auto minmax(0, 1fr); }
 .qf-about > .qf-size { color: var(--text-dim); font-size: calc(var(--fs-ui) * var(--tx)); }
 .qf-options { display: grid; gap: var(--sp-3); margin: 20px 0; }
 .qf-options > div > span { display: block; margin-bottom: var(--sp-2); font-size: var(--fs-ui); font-weight: 700; }
-.qf-amount { display: grid; grid-template-columns: 1fr auto; gap: var(--sp-1) var(--sp-3); font-size: var(--fs-ui); font-weight: 700; }
-.qf-amount output { color: var(--space-ink); font-variant-numeric: tabular-nums; }
-.qf-amount .rand-diff { grid-column: 1 / -1; margin: 0; }
-.qf-amount input { max-width: none; }
+.qf-amount label { font-size: var(--fs-ui); font-weight: 700; }
+.qf-amount .rand-diff { margin-top: var(--sp-1); }
+.qf-amount output { min-width: 2ch; color: var(--space); font-variant-numeric: tabular-nums; }
 .qf-start { display: grid; gap: var(--sp-2); }
 .qf-start .hp-btn { display: flex; align-items: center; justify-content: center; }
 .qf-inside { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-4); min-width: 0; }
