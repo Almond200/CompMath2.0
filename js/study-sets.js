@@ -91,7 +91,7 @@ window.AppStudySets = function (app) {
   function drawSet() {
     const { kind, set } = shown, quiz = kind === "quiz", going = unfinished(set);
     const n = run?.items.length;
-    const place = !going ? "" : quiz ? `question ${run.at + 1} of ${n}` : `${n - new Set(run.queue.slice(run.at)).size} of ${n} known`;
+    const place = !going ? "" : quiz ? `question ${run.at + 1} of ${n}` : `${new Set(run.queue.slice(0, run.at + 1)).size} of ${n} viewed`;
     $content.innerHTML = `<div class="qf-page qf-set">
         <div class="back-row"><a class="back-link" href="#/learn" data-goto="${KINDS[kind].panel}">${uiIcon("arrow-left")} Back to Learn</a></div>
         <div class="qf-columns">
@@ -135,7 +135,7 @@ window.AppStudySets = function (app) {
       : `<li><div class="qf-row"><span>${askedHtml(item)}</span>${answers ? `<strong class="qf-fit">${big(item.f)}</strong>` : ""}</div></li>`;
     $content.querySelector(".qf-list").innerHTML = `<header><h2>${quiz ? set.ask ? escapeAttr(set.ask) : "Questions" : "Formulas in this pack"}</h2>
         <button type="button" class="hp-btn hp-btn-soft" data-qf="answers" aria-pressed="${answers}">${answers ? "Hide" : "Show"} ${quiz ? "answers" : "formulas"}</button></header>${quiz ? "" : `
-      <p class="learn-note">The numbers match the flashcards above. This pack teaches ${escapeAttr(set.teaches)}.</p>`}
+      <p class="learn-note">The numbers match the flashcards above. This pack covers ${escapeAttr(set.teaches)}.</p>`}
       <ol>${set.items.map(row).join("")}</ol>`;
     fitMath();
   }
@@ -159,7 +159,7 @@ window.AppStudySets = function (app) {
     if (at < 0 || at >= shown.set.items.length) return;
     shown.at = at;
     shown.turned = false;
-    drawBrowse();
+    changeCard(change, drawBrowse);
     if (!focused) return;
     const same = $content.querySelector(`.qf-browse [data-qf="${focused}"]`);
     (same?.disabled ? $content.querySelector('.qf-browse [data-qf="flip"]') : same)?.focus({ preventScroll: true });
@@ -202,13 +202,13 @@ window.AppStudySets = function (app) {
   function draw(focus) {
     clearInterval(clock);
     const { kind, set } = run, quiz = kind === "quiz";
-    const total = run.items.length, known = total - new Set(run.queue.slice(run.at)).size;
-    const count = run.done ? "" : quiz ? `${run.time ? '<span class="qf-clock" role="timer"></span>' : ""}${run.at + 1} of ${total}` : `${known} of ${total} known`;
+    const total = run.items.length, gone = total - new Set(run.queue.slice(run.at)).size;   // cards that don't come back this round
+    const count = run.done ? "" : quiz ? `${run.time ? '<span class="qf-clock" role="timer"></span>' : ""}${run.at + 1} of ${total}` : `${gone} of ${total} done`;
     $content.innerHTML = `<div class="qf-page qf-play${run.done ? " qf-page-done" : ""}">
         <div class="back-row"><a class="back-link" href="${address(kind, set)}">${uiIcon("arrow-left")} ${quiz ? "Back to quiz overview" : "Back to pack overview"}</a>
           <a class="back-link" href="#/learn" data-goto="${KINDS[kind].panel}">${uiIcon("arrow-left")} Back to Learn</a></div>
         <div class="qf-bar"><h1>${escapeAttr(set.name)}</h1><span class="qf-count">${count}</span></div>
-        ${run.done ? doneHtml() : `<div class="qf-steps" aria-hidden="true">${run.items.map((item, i) => `<i${quiz ? i === run.at ? ' class="qf-now"' : "" : i < known ? ' class="qf-yes"' : ""}></i>`).join("")}</div>
+        ${run.done ? doneHtml() : `<div class="qf-steps" aria-hidden="true">${run.items.map((item, i) => `<i${quiz ? i === run.at ? ' class="qf-now"' : "" : i < gone ? ' class="qf-yes"' : ""}></i>`).join("")}</div>
         ${quiz ? questionHtml() : cardHtml()}`}
       </div>`;
     if (quiz && !run.done) { markSteps(); if (run.picked !== null) showAnswer(); else if (run.time) startClock(); }
@@ -284,21 +284,35 @@ window.AppStudySets = function (app) {
     run.left = run.time;
     run.at++;
     if (run.at >= run.queue.length) run.done = true;
-    draw(true);
+    changeCard(1, () => draw(true));
   }
 
   // ---------- Flashcards ----------
   // Both sides of a card lie on top of each other, and css/styles.css turns them over (qf-turned) in either direction.
   function flipHtml(set, item, turned, action, tip) {
-    return `<button type="button" class="qf-card qf-${set.subject}${turned ? " qf-turned" : ""}" data-qf="${action}"><span class="qf-sides">
+    return `<button type="button" class="qf-card qf-${set.subject}${turned ? " qf-turned" : ""}" data-qf="${action}"><span class="qf-slide"><span class="qf-sides">
         <span class="qf-side qf-front" aria-hidden="${turned}"><span class="qf-plain">${mathHtml(item.q)}</span>${figHtml(item)}${item.given ? `<span class="qf-given qf-fit">${big(item.given)}</span>` : ""}<span class="qf-tip">${tip}</span></span>
-        <span class="qf-side qf-back" aria-hidden="${!turned}"><strong>${escapeAttr(item.name)}</strong>${figHtml(item)}<span class="qf-formula qf-fit">${big(item.f)}</span><span class="qf-note">${mathHtml(item.note)}</span></span></span></button>`;
+        <span class="qf-side qf-back" aria-hidden="${!turned}"><strong>${escapeAttr(item.name)}</strong>${figHtml(item)}<span class="qf-formula qf-fit">${big(item.f)}</span><span class="qf-note">${mathHtml(item.note)}</span></span></span></span></button>`;
   }
   function turnCard(turned) {
-    const card = $content.querySelector(".qf-card");
+    const card = $content.querySelector(".qf-card"), slide = card.lastElementChild;   // not the one that may still be on its way
     card.classList.toggle("qf-turned", turned);
-    card.querySelector(".qf-front").setAttribute("aria-hidden", String(turned));
-    card.querySelector(".qf-back").setAttribute("aria-hidden", String(!turned));
+    slide.querySelector(".qf-front").setAttribute("aria-hidden", String(turned));
+    slide.querySelector(".qf-back").setAttribute("aria-hidden", String(!turned));
+  }
+  // From one card to another: `redraw` puts the new one there. Forward (1), the old one lies on it and goes to the back of
+  // the stack; backward, the new one comes from the back and lands on the old one (css/styles.css, qf-to-back). Every press
+  // draws the card anew, so quick presses never pile up.
+  function changeCard(change, redraw) {
+    const before = $content.querySelector(".qf-card"), turned = before?.classList.contains("qf-turned"), old = before?.lastElementChild;
+    redraw();
+    const card = $content.querySelector(".qf-card");
+    if (!old || !card || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    old.classList.toggle("qf-turned", turned);
+    old.setAttribute("aria-hidden", "true");
+    card.prepend(old);
+    card.classList.add(change > 0 ? "qf-forward" : "qf-backward");
+    card.addEventListener("animationend", () => { old.remove(); card.classList.remove("qf-forward", "qf-backward"); }, { once: true });
   }
   const rateHtml = () => run.turned
     ? '<button type="button" class="hp-btn hp-btn-soft" data-qf="again">Again this round</button><button type="button" class="hp-btn" data-qf="got">Got it</button>'
@@ -312,12 +326,12 @@ window.AppStudySets = function (app) {
     rate.innerHTML = rateHtml();
     if (focused) $content.querySelector(".qf-stage").focus({ preventScroll: true });
   }
-  // A card not known yet comes back after four others, and once more at the end of the pack. Near the end, where the two
+  // A card marked Again this round comes back after four others, and once more at the end of the pack. Near the end, where the two
   // would be next to each other, it comes back once.
   const SOON = 4;
-  function rate(known) {
+  function rate(got) {
     const card = run.queue[run.at];
-    if (!known) {
+    if (!got) {
       const rest = run.queue.slice(run.at + 1).filter(other => other !== card);
       if (rest.length > SOON + 1) rest.splice(SOON, 0, card);
       run.queue = [...run.queue.slice(0, run.at + 1), ...rest, card];
@@ -335,10 +349,10 @@ window.AppStudySets = function (app) {
     }).join("");
     return `<section class="sh-section qf-done">
         <h2 tabindex="-1" data-qf-focus>${quiz ? `${n - missed.length} of ${n} correct` : n === 1 ? "1 card done" : `All ${n} cards done`}</h2>
-        <p>${!missed.length ? quiz ? "You got every one right." : "You knew every one the first time."
-          : quiz ? "These are the ones you missed, with their answers." : `These took more than one try. ${POINTER} a formula's name to read its full explanation.`}</p>
+        <p>${!missed.length ? quiz ? "You got every one right." : "You marked every card Got it the first time."
+          : quiz ? "These are the ones you missed, with their answers." : `You wanted to see ${missed.length === 1 ? "this one" : "these"} again. ${POINTER} a formula's name to read its full explanation.`}</p>
         ${rows ? `<ul>${rows}</ul>` : ""}
-        <div class="qf-actions">${missed.length ? `<button type="button" class="hp-btn" data-qf="missed">${missed.length === 1 ? "Practice the one you missed" : `Practice the ${missed.length} you missed`}</button>` : ""}
+        <div class="qf-actions">${missed.length ? `<button type="button" class="hp-btn" data-qf="missed">${missed.length === 1 ? quiz ? "Practice the one you missed" : "Go through this one again" : quiz ? `Practice the ${missed.length} you missed` : `Go through these ${missed.length} again`}</button>` : ""}
           <button type="button" class="hp-btn hp-btn-soft" data-qf="restart">Start over</button>
           <a class="hp-btn hp-btn-soft" href="#/learn" data-goto="${KINDS[run.kind].panel}">Back to Learn</a></div>
       </section>`;

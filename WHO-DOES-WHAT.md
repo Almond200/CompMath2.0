@@ -17,6 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
+| Claude | Wording that claimed more than the app knows | CHANGELOG | 2026-12-26 |
 | Claude | Quick quizzes and flashcards: instant recall, clearer cards, drawings | `claude/quick-study-sets`, `claude/study-diagrams` | 2026-12-26 | In progress |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.
@@ -26,6 +27,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
 | Claude | Clear instructions across the app; generated mocks from their own contest | CHANGELOG | 2026-12-26 |
+| Claude | Flashcards: a sideways flip, the top card goes to the back, honest words | CHANGELOG | 2026-12-26 |
 | Claude | Longer quizzes and flashcard packs, no fixed length | CHANGELOG | 2026-12-26 |
 | Claude | Topic tree, Quiz and Flashcards removed from Experimental | CHANGELOG | 2026-12-26 |
 | Claude | All 14 quizzes rewritten, with editorial rules; flashcards checked | CHANGELOG | 2026-12-26 |

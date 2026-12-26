@@ -630,14 +630,14 @@
     patterns: { label: "Patterns", ask: "Problem shapes to recognize" },
     learn: { label: "Learn", ask: "Textbooks, study lists, quizzes and flashcards" },
     practice: { label: "Practice", ask: "Problem sets, mocks and past papers" },
-    arena: { label: "Arena", ask: "Track your solving strength" }
+    arena: { label: "Arena", ask: "Track your rating over time" }
   };
   const SPACE_SECTIONS = {
     arena: [["arena-overview", "Your rating"], ["arena-session", "Rated set"], ["arena-subjects", "Subject ratings"], ["arena-study", "What to study"], ["arena-history", "Set history"]],
     learn: [["learn-books", "Textbooks"], ["pr-study", "Lists"], ["learn-quizzes", "Quizzes"], ["learn-cards", "Flashcards"]],
     practice: [["pr-concept", "Practice a concept"],
       ["pr-mock", "Mock a contest"], ["pr-contests", "Contests"],
-      ["resume-practice-sets", "Resume a set"], ["past-practice-sets", "Completed sets"]]
+      ["resume-practice-sets", "Resume a set"], ["past-practice-sets", "Finished sets"]]
   };
   // The space a page belongs to; search, settings and topic pages keep the current one.
   function spaceFor(route) {
@@ -2960,7 +2960,7 @@
       // of the rows above. A handful of ratings is listed, not charted.
       if (elos.length) {
         const below = all.elos.filter(e => e < med).length, harder = Math.round(below / all.elos.length * 100);
-        const versus = `${elos.length === 1 ? "That is" : "The median is"} harder than ${harder}% of all problems.`;
+        const versus = `${elos.length === 1 ? "That is" : "The median is"} harder than ${harder}% of the problems in this app.`;
         const list = xs => xs.length < 3 ? xs.join(" and ") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`;
         const words = elos.length >= 8
           ? `Median rating <b>${med}</b>. Half of its problems are rated ${quantile(elos, 0.25)} to ${quantile(elos, 0.75)}; the full range is ${elos[0]} to ${elos[elos.length - 1]}. ${versus}`
@@ -6759,7 +6759,7 @@
 
   // ---------- Lists as files (owner, 2026-11-08) ----------
   // Export saves one list as a small JSON file holding everything about it: name, description,
-  // cards in order, its sections and their descriptions, sections set aside by Ungroup, and its
+  // cards in order, its sections and their descriptions, hidden sections, and its
   // automatic grouping. Import, from the + beside Your lists, makes a new list from such a file,
   // exactly as it was; an exported Starred comes in as an ordinary list named Starred, beside the
   // one you have. (Sharing lists by link would need a server; see PLAN.)
@@ -6824,7 +6824,7 @@
   }
   function openListExport(l) {
     appDialog(`<h3>Export &ldquo;${escapeAttr(l.name)}&rdquo;</h3>
-      <p>Save this list as a file. Importing it, from the + beside Your lists on any device, brings back the list exactly: its cards, description, sections and their descriptions, including sections set aside by Ungroup.</p>
+      <p>Save this list as a file. Importing it, from the + beside Your lists on any device, brings back the list exactly: its cards, description, sections and their descriptions, even sections that are hidden.</p>
       <div class="app-confirm-actions"><button type="button" class="hp-btn" data-dlg="file">Download file</button></div>`, d => {
       d.addEventListener("click", e => {
         const b = e.target.closest("[data-dlg]"); if (!b) return;

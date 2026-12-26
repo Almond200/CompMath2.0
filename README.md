@@ -32,7 +32,7 @@ untimed practice set. Difficulty offers **Any**, **Very easy**, **Easy**, **Medi
 **Very hard**. Each level covers an Elo interval within your selected pool. **Any** includes all difficulties. Topic and Card sets draw matching problems you haven’t attempted first. If you ask for five and only two matches are new, those two come first, followed by three matching repeats. Each group is ordered from lower to higher Elo. An unanswered slot stays eligible as new. Working a recognized copy in another contest counts for both appearances. [Rating sources and selection](DIFFICULTY-RATINGS.md#selection)
 
 Choose **Mixed subjects** for the whole pool, or choose a topic from the tree to include its descendants. Open the **Contests** selector to limit the sources. Multiple-choice questions show the options on the paper. AIME accepts integers from 000 to 999. Other typed answers use the format requested by the question, with a math keypad and preview. Answers save automatically on this device.
-Save and exit and Back to Practice both preserve progress. **Resume a set** and **Completed sets**, below Contests,
+Save and exit and Back to Practice both preserve progress. **Resume a set** and **Finished sets**, below Contests,
 contain unfinished and finished practice and mock sets respectively. Each group shows at most two rows,
 with its own full-width **Show all / Show less** control.
 
@@ -76,7 +76,7 @@ the material into textbooks and lists. The top bar has Arena, Reference (the thr
 | **Patterns** | one recurring problem shape, recognizable from the statement | Problem shapes to recognize | amber |
 | **Learn** | textbooks (books, chapters, sections), the study lists, quizzes and flashcards | Textbooks, section by section | green |
 | **Practice** | real contest problems | Real contest problems | purple |
-| **Arena** | adaptive rated problems and personal progress | Track your solving strength | burnt orange |
+| **Arena** | adaptive rated problems and personal progress | Track your rating over time | burnt orange |
 
 A pattern *suggests* methods, a method *uses* formulas, and problems practise all three
 (derived from their tags). The test that separates the middle two: a pattern describes a whole
@@ -120,7 +120,7 @@ CONVENTIONS §0 has the full model.
   Review Problems and Challenge Problems. **Search this book...** finds chapters, sections, theorems,
   examples, problems by contest name, glossary terms and index entries, with small typos forgiven. The line above every page
   has an **All textbooks** link (CONVENTIONS §14).
-- **Practice** (`#/practice`): build an untimed topic or card set, search past papers, generate a timed mock or browse contest years. The search command `Special:Random/Problem` opens a random problem. Resume a set and Completed sets show saved progress. Finish and review asks for confirmation only when an answerable question remains unanswered. Active answers have a small Clear answer button. A contest year (`#/problems/aime/2024`) opens as a plain page with a link
+- **Practice** (`#/practice`): build an untimed topic or card set, search past papers, generate a timed mock or browse contest years. The search command `Special:Random/Problem` opens a random problem. Resume a set and Finished sets show saved progress. Finish and review asks for confirmation only when an answerable question remains unanswered. Active answers have a small Clear answer button. A contest year (`#/problems/aime/2024`) opens as a plain page with a link
   back; on a phone its years are a menu between arrows, with a toggle between the year's papers.
 - **Search** results are one list in order of relevance (formulas, methods, patterns, problems
   and study lists, each labelled), shown full width with no space highlighted. So are tag pages

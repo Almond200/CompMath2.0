@@ -4679,6 +4679,7 @@ a.pq-bar:hover .pq-n { color: var(--text); font-weight: 700; }
 .arena-options { border: 0; margin: var(--sp-3) 0; padding: 0; }
 .arena-options legend { padding: 0; color: var(--text-dim); font-size: calc(var(--fs-ui) * var(--tx)); font-weight: 700; margin-bottom: var(--sp-1); }
 .arena-options div, .arena-actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.arena-note[data-arena-target] { margin-bottom: var(--sp-3); }
 .arena-options + .arena-note:not([data-arena-target]) { margin-bottom: var(--sp-3); }
 .arena-options label { position: relative; }
 .arena-options input { position: absolute; opacity: 0; width: 1px; height: 1px; }
@@ -4691,6 +4692,7 @@ a.pq-bar:hover .pq-n { color: var(--text); font-weight: 700; }
 .arena-table-wrap { overflow-x: auto; }
 .arena-subject-table { width: 100%; border-collapse: collapse; text-align: right; font-variant-numeric: tabular-nums; font-size: calc(var(--fs-md) * var(--tx)); margin-top: 10px; }
 .arena-subject-table th:first-child { text-align: left; }
+.arena-subject-table small { white-space: nowrap; }
 .arena-subject-table td, .arena-subject-table th { padding: var(--sp-2) var(--sp-1); }
 .arena-subject-table tr + tr, .arena-subject-table tbody, .arena-study-row + .arena-study-row, .arena-log + .arena-log { border-top: 1px solid var(--border); }
 .arena-subject-table thead { color: var(--text-dim); font-size: calc(var(--fs-sm) * var(--tx)); }
@@ -4874,6 +4876,7 @@ dialog.qf-dialog[open] { grid-template-rows: auto auto minmax(0, 1fr); }
 .qf-all { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding-top: var(--sp-4); }
 .qf-all:has(> .qf-tile-cards) { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding: var(--sp-4) 8px 8px 0; }
 .qf-dialog .study-filter { font-size: var(--fs-md); }
+.qf-page { --qf-high: 400px; }
 /* The page before a set starts: what it is and how to take it on the left, what is in it on the right. */
 .qf-columns { display: grid; grid-template-columns: 320px minmax(0, 1fr); align-items: start; gap: var(--sp-4); }
 .qf-columns .sh-section { margin-top: 0; }
@@ -4906,8 +4909,7 @@ dialog.qf-dialog[open] { grid-template-rows: auto auto minmax(0, 1fr); }
 .qf-list p { margin: 2px 0 0; color: var(--text-dim); font-size: calc(var(--fs-md) * var(--tx)); }
 .qf-list p .katex { white-space: nowrap; }
 .qf-browse { padding: 1px 10px var(--sp-2) 1px; }
-.qf-browse .qf-card { width: 100%; height: 320px; min-height: 0; --x: 5px; --y: 5px; }
-.qf-browse .qf-side { padding: 20px clamp(16px, 4vw, 40px); }
+.qf-browse .qf-card { width: 100%; --x: 5px; --y: 5px; }
 .qf-turner { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: var(--sp-3); margin-top: 28px; font-size: calc(var(--fs-md) * var(--tx)); font-weight: 600; }
 .qf-turner > :first-child { justify-self: start; }
 .qf-turner > :last-child { justify-self: end; }
@@ -4963,18 +4965,35 @@ html .content:has(> .qf-page) { padding-bottom: 24px; }
 .qf-answer.qf-wrong { --qf-fill: var(--qf-wrong); }
 .qf-answer.qf-rest { background: var(--bg-panel); color: var(--text-dim); box-shadow: inset 0 0 0 1px var(--border); }
 .qf-rest .qf-key { background: var(--border); }
-/* A card: its front is white like the app's panels, its back has a light tint of the subject's color. The two sides
-   turn over together, and the rest of the stack, drawn as shadows (--x and --y apart), stays where it is. */
+/* Every card has the same size, in every pack, front and back, with a drawing or without, on the page before a pack and
+   while it runs (owner, 2026-12-26); --qf-high fits the fullest one, which tools/check-study-look.cjs measures.
+   A card's front is white like the app's panels, its back has a light tint of the subject's color. The two sides
+   turn over together, left to right, and the rest of the stack, drawn as shadows (--x and --y apart), stays where it is.
+   The top card goes to the back of the stack: out to the right, then in under it. The next one already lies there. */
 .qf-stage { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 36px; padding: var(--sp-2) 14px var(--sp-4) 0; }
-.qf-card { --edge: var(--border); --x: 7px; --y: 8px; display: grid; width: min(760px, 100%); min-height: min(400px, 52vh); padding: 0; border: 0; border-radius: var(--r-5); background: var(--bg-card); color: var(--text); font: inherit; text-align: center; cursor: pointer; perspective: 1600px;
+.qf-card { --edge: var(--border); --x: 7px; --y: 8px; display: grid; width: min(760px, 100%); height: calc(var(--qf-high) * var(--tx)); padding: 0; border: 0; border-radius: var(--r-5); background: var(--bg-card); color: var(--text); font: inherit; text-align: center; cursor: pointer;
   box-shadow: 0 0 0 1px var(--edge), var(--x) var(--y) 0 -1px var(--bg-card), var(--x) var(--y) 0 0 var(--edge), calc(2 * var(--x)) calc(2 * var(--y)) 0 -1px var(--bg-card), calc(2 * var(--x)) calc(2 * var(--y)) 0 0 var(--edge); }
 @media (hover: hover) { .qf-card:hover { --edge: var(--space); } }
+.qf-slide { grid-area: 1 / 1; display: grid; min-width: 0; perspective: 2400px; }
+html:has(.qf-stage, .qf-browse) { overflow-x: clip; }   /* a card that passes the window's edge adds no scrolling */
+.qf-stage, .qf-browse { isolation: isolate; }   /* a card on its way to the back passes under the stack, not under the page */
+:is(.qf-forward, .qf-backward) { position: relative; }
+:is(.qf-forward, .qf-backward) .qf-slide { position: relative; }
+:is(.qf-forward, .qf-backward) .qf-slide:not(:last-child) { position: absolute; inset: 0; }
+.qf-forward .qf-slide:not(:last-child), .qf-backward .qf-slide:last-child { animation: qf-to-back .42s linear both; }
+.qf-backward .qf-slide:last-child { animation-direction: reverse; }
+@keyframes qf-to-back {
+  0% { z-index: 1; animation-timing-function: cubic-bezier(.35, 0, .3, 1); }
+  45% { z-index: 1; transform: translateX(60%) rotate(2deg); }
+  45.1% { z-index: -1; transform: translateX(60%) rotate(2deg); animation-timing-function: cubic-bezier(.6, 0, .3, 1); }
+  100% { z-index: -1; transform: translate(calc(2 * var(--x)), calc(2 * var(--y))); }
+}
 .qf-sides { display: grid; min-width: 0; transform-style: preserve-3d; transition: transform .4s ease-in-out; }
-.qf-side { grid-area: 1 / 1; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(16px, 3vh, 28px); padding: clamp(20px, 4vw, 40px);
+.qf-side { grid-area: 1 / 1; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 16px clamp(16px, 4vw, 40px);
   border-radius: var(--r-5); box-shadow: 0 0 0 1px var(--edge); -webkit-backface-visibility: hidden; backface-visibility: hidden; }
-.qf-back, .qf-turned .qf-sides { transform: rotateX(180deg); }
+.qf-back, .qf-turned > .qf-slide:last-child > .qf-sides, .qf-slide.qf-turned > .qf-sides { transform: rotateY(180deg); }
 .qf-front { background: var(--bg-card); }
-.qf-card .qf-plain { max-width: 28ch; font-size: calc(var(--fs-6xl) * var(--tx)); }
+.qf-card .qf-plain { max-width: 34ch; font-size: calc(var(--fs-6xl) * var(--tx)); }
 .qf-given { width: 100%; font-size: var(--fs-7xl); }
 .qf-tip { color: var(--text-dim); font-size: calc(var(--fs-ui) * var(--tx)); }
 /* A drawing on a card or question (js/data/study-figures.js), at its own size or smaller. */
@@ -4983,12 +5002,16 @@ html .content:has(> .qf-page) { padding-bottom: 24px; }
 .sf { max-width: 100%; height: auto; overflow: visible; fill: none; stroke: var(--text); stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
 .sf .sf-blue { stroke: var(--accent); stroke-width: 2.2; }
 .sf .sf-thin { stroke: var(--text-dim); stroke-width: 1.4; }
+.sf .sf-dash { stroke-dasharray: 5 5; stroke-width: 1.4; }
 .sf .sf-dot { fill: var(--text); stroke: none; }
+.sf .sf-spot { fill: var(--accent); stroke: none; }
+.sf .sf-area { fill: color-mix(in srgb, var(--accent) 22%, transparent); stroke: none; }
 .sf text { fill: var(--text); stroke: none; font: italic 17px KaTeX_Math, serif; text-anchor: middle; dominant-baseline: central; }
+.sf .sf-small { font-size: 12px; }
 .sf .sf-number { font-family: KaTeX_Main, serif; font-style: normal; }
-:is(.qf-list, .qf-done) .sf { width: 170px; }
+.qf-look { margin: 0 0 var(--sp-3); font-size: calc(var(--fs-xl) * var(--tx)); font-weight: 700; }
+:is(.qf-list, .qf-done) .sf { width: 182px; }
 :is(.qf-list, .qf-done) .qf-fig { margin: var(--sp-2) 0 4px; }
-.qf-browse.qf-tall .qf-card { height: 400px; }
 .qf-back { background: color-mix(in srgb, var(--qf-fill) 9%, var(--bg-card)); }
 :root[data-theme="dark"] .qf-back { background: color-mix(in srgb, var(--qf-fill) 20%, var(--bg-card)); }
 .qf-back strong { color: var(--qf-ink); font-size: calc(var(--fs-xl) * var(--tx)); font-weight: 700; }
@@ -5018,7 +5041,7 @@ html .content:has(> .qf-page) { padding-bottom: 24px; }
   .qf-all:has(> .qf-tile-cards) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
   .qf-dialog .study-filter { flex: 1 1 100%; min-height: 40px; }
   .qf-tile-cards { padding: 12px; }
-  .qf-browse .qf-card { height: 300px; }
+  .qf-page { --qf-high: 420px; }
   .qf-list li { padding-left: 28px; }
   .qf-list p .katex { white-space: normal; }   /* a long formula breaks at its equals sign */
   .qf-row:has(> .qf-fit) { flex-direction: column; align-items: flex-start; }
@@ -5039,7 +5062,6 @@ html .content:has(> .qf-page) { padding-bottom: 24px; }
   .qf-given { font-size: var(--fs-4xl); }
   .qf-formula { font-size: 28px; }
   .qf-stage { gap: 32px; }
-  .qf-card { min-height: 40vh; }
   .qf-done .qf-words { flex-direction: column; align-items: flex-start; }
 }
 /* A short, wide window: the question and its four answers still fit without scrolling. */
@@ -5051,10 +5073,9 @@ html .content:has(> .qf-page) { padding-bottom: 24px; }
   .qf-verdict { min-height: 96px; }
   .qf-answers { grid-auto-rows: minmax(74px, 1fr); }
   .qf-answer { padding-block: 6px 10px; font-size: var(--fs-6xl); }
+  .qf-page { --qf-high: 360px; }
   .qf-stage { gap: 30px; }
-  .qf-stage .qf-card { min-height: 44vh; }
-  .qf-stage .qf-side { gap: 14px; padding: 18px 32px; }
-  .qf-browse .qf-card { height: 270px; }
-  .qf-browse .qf-side { gap: 10px; padding: 10px 32px; }
+  .qf-side { gap: 12px; padding-block: 12px; }
+  .qf-card .sf { width: 212px; }
 }
 @media (prefers-reduced-motion: reduce) { :is(.qf-sides, .qf-ask h2) { transition: none; } }
