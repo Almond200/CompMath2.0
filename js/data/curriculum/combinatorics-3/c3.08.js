@@ -41,7 +41,9 @@ When $A$ is the adjacency matrix, $r_n=(A^n)_{vv}$, so the matrix power gives $R
 
 {{item:p-k4}}
 
-{{item:p-tworet}}`
+{{item:p-tworet}}
+
+{{item:p-own-cube}}`
     },
     "C3.8.2": {
       body: String.raw`### Hall's theorem
@@ -70,7 +72,11 @@ The witness $S$ is part of the answer: it shows that nothing better is possible.
 
 {{item:p-shift}}
 
-{{item:p-witness}}`
+{{item:p-witness}}
+
+{{item:p-own-cards}}
+
+{{item:p-cmimc19}}`
     },
     "C3.8.3": {
       body: String.raw`### Prüfer codes
@@ -152,7 +158,9 @@ For even $n$ nothing else attains the bound. Equality forces every inequality ab
 
 {{item:p-goodman}}
 
-{{item:p-c6}}`
+{{item:p-c6}}
+
+{{item:p-own-complement}}`
     },
     "C3.8.5": {
       body: String.raw`### Sums of differences as cuts
@@ -288,6 +296,17 @@ Directly: the walk stays on one side, and after its first step and before its la
 
 __Directly.__ At times $1,2,3,4$ the walk is at one of the other three vertices, never at the same one twice in a row, and at time $5$ it returns to $v$: $3\cdot2\cdot2\cdot2=24$.`
     },
+    "p-own-cube": {
+      kind: "practice",
+      title: "First arrival at the opposite corner",
+      answer: "294",
+      problem: String.raw`An ant walks along the edges of a cube, starting at a vertex. How many walks of $7$ edges arrive at the opposite vertex for the first time at the end?`,
+      solution: String.raw`The idea of a first return works for a first arrival, too: cut off all the walks that have arrived. By symmetry it is enough to keep the distance from the start, $0$, $1$, $2$ or $3$ edges. From distance $0$ there are $3$ edges to distance $1$. From $1$ there are $1$ to distance $0$ and $2$ to distance $2$. From $2$ there are $2$ to distance $1$ and $1$ to the opposite vertex.
+
+After an odd number of steps a walk that has not arrived is at distance $1$. Suppose there are $u$ such walks. One step later $u$ of the walks are at distance $0$ and $2u$ at distance $2$. After one more step there are $3u+2\cdot2u=7u$ walks at distance $1$, and $2u$ walks that have just arrived.
+
+After $1$ step $u=3$, after $3$ steps $u=21$, and after $5$ steps $u=147$. So $2\cdot147=\boxed{294}$ walks arrive for the first time at step $7$.`
+    },
     "p-tworet": {
       kind: "practice",
       title: "Exactly two returns",
@@ -319,6 +338,32 @@ $$\begin{aligned}N&=120-10\cdot24+35\cdot6-50\cdot2+25\cdot1-2\cdot1\\&=\boxed{1
       answer: "4",
       problem: String.raw`Six applicants and six slots: applicants $1,2,3$ can use slots $\{1,2\}$, applicant $4$ slot $\{3\}$, applicant $5$ slot $\{3\}$, and applicant $6$ slots $\{4,5,6\}$. What is the largest number of applicants that can be placed?`,
       solution: String.raw`The group $\{1,2,3,4,5\}$ has only the slots $\{1,2,3\}$, a shortfall of $2$, and no group is worse (each group short of slots lies inside it). By {{ref:deficiency}} the largest matching places $6-2=\boxed4$, for example applicants $1,2,4,6$ in slots $1,2,3,4$.`
+    },
+    "p-cmimc19": {
+      kind: "practice",
+      slug: "2019-cmimc-combinatorics-and-computer-science-8",
+      answer: "2790",
+      hints: [String.raw`How many perfect matchings can a graph with only six edges have?`],
+      solution: String.raw`The algorithm removes the two ends of an edge and repeats. It returns true exactly when the vertices can be used up by edges with no common end, that is, when $G$ has a perfect matching. So count the graphs on six labeled vertices with $6$ of the $15$ possible edges that have one.
+
+__Pairs of a graph and a matching.__ There are $5\cdot3\cdot1=15$ perfect matchings on six vertices. Each uses $3$ edges, and the other three can be chosen among the remaining $12$ in $\binom{12}3=220$ ways. That makes $15\cdot220=3300$ pairs. A graph with several perfect matchings is counted several times.
+
+__Graphs with more than one.__ Lay two different perfect matchings over each other. Every vertex has one edge of each, so the union consists of common edges and of cycles that alternate between the two.
+- One common edge and a $4$-cycle. There are $15$ choices of the common edge and $3$ ways to put a $4$-cycle on the other four vertices, so $45$ unions of $5$ edges. The sixth edge can be any of the other $10$, which gives $450$ graphs.
+- No common edge and a $6$-cycle. There are $\frac{5!}2=60$ of them, and each is already a graph with $6$ edges.
+
+__Never three.__ A $6$-cycle has only two perfect matchings. In the first case, call the common edge $uv$. The sixth edge is a diagonal of the $4$-cycle or joins the cycle to $u$ or $v$. A matching that uses the diagonal would need the other diagonal. A matching that uses an edge from the cycle to $u$ leaves $v$ with no partner. So the sixth edge lies in no perfect matching, and there are still two.
+
+So $450+60=510$ graphs were counted twice, and the number is $3300-510=\boxed{2790}$.`
+    },
+    "p-own-cards": {
+      kind: "practice",
+      title: "One card from each pile",
+      proof: true,
+      problem: String.raw`A shuffled deck of $52$ cards, with four cards of each of $13$ ranks, is dealt into $13$ piles of four. Prove that one card can always be taken from each pile so that the $13$ cards have $13$ different ranks.`,
+      solution: String.raw`Let the piles be the applicants and the ranks the slots. A pile can use each rank that appears in it. We need a different rank for every pile, so check the condition of {{ref:hall}}.
+
+Take any $k$ piles. Together they hold $4k$ cards. Each rank has only four cards, so $4k$ cards show at least $\frac{4k}4=k$ different ranks. So every $k$ piles have at least $k$ ranks among them, and by {{ref:hall}} each pile can be given its own rank. Take a card of that rank from each pile. There are $13$ piles and $13$ ranks, so all the ranks appear. $\square$`
     },
     "p-witness": {
       kind: "practice",
@@ -423,6 +468,17 @@ __The minimum.__ With classes of sizes $a$ and $2020-a$, the count is $\binom a2
 __Construction.__ Color red two disjoint triangles and blue the edges between them (the complete bipartite graph $K_{3,3}$): exactly the $\boxed2$ red triangles are monochromatic.
 
 {{fig:p-goodman}}`
+    },
+    "p-own-complement": {
+      kind: "practice",
+      title: "Coloring a graph and its complement",
+      proof: true,
+      problem: String.raw`The __complement__ of a graph has the same vertices and joins exactly the pairs that the graph does not join. A graph on $n$ vertices can be colored with $r$ colors, and its complement with $s$ colors, so that in each of the two joined vertices have different colors. Prove that $rs\ge n$.`,
+      solution: String.raw`Give every vertex the pair of its two colors, one from the coloring of the graph and one from the coloring of the complement. There are $rs$ possible pairs.
+
+Two different vertices never have the same pair. They are joined in the graph or in the complement, and in that one their colors differ. So the $n$ vertices have $n$ different pairs, and $n\le rs$. $\square$
+
+So a graph on $10$ vertices and its complement cannot both be colored with $3$ colors.`
     },
     "p-c6": {
       kind: "practice",
@@ -646,5 +702,5 @@ In all $14+2+6=\boxed{22}$ lists.`
   },
   review: { title: "Review Problems", items: ["r-c5", "r-mantel", "r-paths", "r-path5", "r-hmmt24"] },
   challenge: { title: "Challenge Problems", items: ["h-cmimc6", "h-hmmt09"] },
-  marks: { hard: ["p-goodman", "h-scores6", "r-hmmt24"] }
+  marks: { hard: ["p-goodman", "p-cmimc19", "h-scores6", "r-hmmt24"] }
 };

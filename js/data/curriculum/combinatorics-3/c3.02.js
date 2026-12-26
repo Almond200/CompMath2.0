@@ -130,7 +130,9 @@ The factor $j!\,2^j$ is the internal exchange inside each pair and the order of 
 
 {{item:p-2cyc}}
 
-{{item:p-cmimc17}}`
+{{item:p-cmimc17}}
+
+{{item:p-pumac13}}`
     },
     "C3.2.4": {
       body: String.raw`### Forbidden cells on a board
@@ -408,6 +410,25 @@ The distribution of $f$ was never needed: the marked counts are the moments in f
 $$\sum_{i\ge0}\sum_{j\ge1}(-1)^{i+j-1}\,j\,\frac{720}{i!\,j!\,2^j}.$$
 Only $i+2j\le6$ contributes. For $j=1$ the terms over $i$ give $360\left(1-1+\frac12-\frac16+\frac1{24}\right)=135$; for $j=2$, $-180\left(1-1+\frac12\right)=-90$; for $j=3$, $45$. The sum is $135-90+45=90$. Directly: choose the two-cycle, $\binom62=15$ ways; the other four elements have no fixed point and no two-cycle, so they form a four-cycle, $6$ ways. Both give $\boxed{90}$; the formula is the check, and the direct count is shorter.`
     },
+    "p-pumac13": {
+      kind: "practice",
+      slug: "2013-pumac-division-a-combinatorics-8",
+      answer: "4274",
+      hints: [String.raw`How many matches are there in all eight positions of the table together?`],
+      solution: String.raw`Number the people and give each sushi the number of the person who likes it. An arrangement on the table, in one position, is a permutation of $\{0,1,\dots,7\}$, and its fixed points are the matches. The eight positions of the table form one class, so there are $\frac{8!}8=5040$ classes. In the eight positions together each person meets the favorite sushi exactly once, so the numbers of matches add up to $8$.
+
+A class is bad if some position has at least four matches. Count the permutations with at least four fixed points:
+- exactly $4$: $\binom84\cdot9=630$, since four elements have $9$ derangements;
+- exactly $5$: $\binom85\cdot2=112$;
+- exactly $6$: $\binom86\cdot1=28$;
+- exactly $7$: none; all $8$: $1$.
+
+The sum is $771$. A bad class contains one of these permutations, or two when two of its positions have four matches each. There cannot be more, because the matches add up to $8$.
+
+__The classes with two.__ Let $F$ be the four fixed points of one of the two permutations. In the other position the remaining four people all have their sushi, so in the first position those four sushis are all shifted by the same amount $s\ne0$ around the table. The permutation maps the complement of $F$ to itself, so this set of four seats is closed under the shift by $s$. For $s=4$ it is two of the four pairs of opposite seats, $6$ choices. For $s=2$ and for $s=6$ it is the even seats or the odd seats, $2$ choices each. For odd $s$ the shift passes through all eight seats, so there is no such set. That makes $10$ permutations, two in each class, so $5$ classes.
+
+So $771-5=766$ classes are bad, and $5040-766=\boxed{4274}$ are allowed.`
+    },
     "p-cmimc17": {
       kind: "practice",
       slug: "2017-cmimc-combinatorics-9",
@@ -647,5 +668,5 @@ The assignments in which every delegate qualifies number $1{,}680-540+108-18=1{,
   },
   review: { title: "Review Problems", items: ["r-onto", "r-237", "r-env", "r-hmmt05", "r-aime21", "r-smt21", "r-bmt16"] },
   challenge: { title: "Challenge Problems", items: ["h-n7", "h-smt19", "h-aime18", "h-aime11"] },
-  marks: { hard: ["p-cmimc17", "h-aime18", "h-aime11"] }
+  marks: { hard: ["p-cmimc17", "p-pumac13", "h-aime18", "h-aime11"] }
 };

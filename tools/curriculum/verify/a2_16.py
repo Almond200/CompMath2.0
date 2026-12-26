@@ -343,4 +343,12 @@ _region = mp.quad(lambda u: (1 / mp.cos(u) ** 2 - 1) / 2, [0, _t])   # polar are
 assert abs(_region - _t / 2) < 1e-10
 LETTER["1986-ahsme-21"] = ("B", 0); V["pp-ahsme86"] = "B"
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add():   # solve for the two angles, then the cosine of their sum
+    from math import atan2, hypot, acos, cos, sin
+    th, dl = atan2(1, .5), acos(hypot(.5, 1) / 2); a, b = th + dl, th - dl
+    assert abs(cos(a) + cos(b) - .5) < 1e-12 and abs(sin(a) + sin(b) - 1) < 1e-12 and abs(cos(a + b) + .6) < 1e-12
+    return sp.Rational(-3, 5)
+V["p-own-sum"] = _add()
+
 finish("algebra-2/A2.16", V, LETTER)

@@ -180,6 +180,8 @@ So the infinite sum is the limit of the finite formula: the tail goes to $0$ and
 
 {{item:p-bmt17}}
 
+{{item:p-amc26b}}
+
 {{item:p-aime16}}` },
     "A3.7.5": { body: String.raw`### Every second term
 
@@ -524,6 +526,15 @@ __The known sums.__ $\sum_{n\ge1}nr^{n-1}=\dfrac1{(1-r)^2}=\dfrac94$ and $\sum_{
       solution: String.raw`Let $x=\frac1{1998}$ and $S=\sum_{n\ge0}(n+1)x^n$. The terms tend to $0$ by {{ref:decay}}, so shifting leaves no tail:
 $$S-xS=\sum_{n\ge0}x^n=\frac1{1-x}.$$
 So $S=\dfrac1{(1-x)^2}=\boxed{\left(\dfrac{1998}{1997}\right)^2}$.`
+    },
+    "p-amc26b": {
+      kind: "practice",
+      slug: "2026-amc-12b-21",
+      prompt: "Enter the letter of your choice.",
+      answer: "D",
+      solution: String.raw`The weight $T_k$ is quadratic in $k$, so shift and subtract twice. Let $S=\sum_{k\ge1}T_kr^k$ with $r=\frac13$; it converges by {{ref:decay}}. Since $T_k-T_{k-1}=k$,
+$$(1-r)S=\sum_{k\ge1}kr^k=\frac r{(1-r)^2},$$
+and so $S=\frac r{(1-r)^3}=\frac13\cdot\frac{27}8=\frac98$. Then $p+q=17$, choice $\boxed{\text{(D)}}$.`
     },
     "p-bmt17": {
       kind: "practice",

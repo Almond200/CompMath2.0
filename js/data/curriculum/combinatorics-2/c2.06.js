@@ -170,7 +170,9 @@ The same idea handles boards with other pieces. The pieces decide which profiles
 
 {{item:p-ltri}}
 
-{{item:p-hole}}`
+{{item:p-hole}}
+
+{{item:p-own-big}}`
     },
     "C2.6.5": {
       body: String.raw`A path that must stay in a region is a construction in which some states are forbidden. The table handles that by giving the forbidden states the count $0$; nothing else changes.
@@ -595,6 +597,28 @@ __The full board.__ The first column is covered by a vertical domino ($a_{n-1}$)
 __The board with a corner missing.__ The single cell of the first column is covered by a horizontal domino, leaving a $2\times(n-1)$ board with a corner missing ($c_{n-1}$), or by the L-tromino filling the rest of the first $2\times2$ square ($a_{n-2}$). So $c_n=c_{n-1}+a_{n-2}$.
 
 With $a_0=a_1=1$, $c_1=0$: $c_2=1$, $a_2=2$; $a_3=5$, $c_3=2$; $a_4=11$, $c_4=4$; $a_5=24$, $c_5=9$; $a_6=24+11+18=53$.`
+    },
+    "p-own-big": {
+      kind: "practice",
+      title: "Large squares on four rows",
+      answer: "93",
+      problem: String.raw`In how many ways can a $4\times5$ board, with $4$ rows and $5$ columns, be tiled by $1\times1$ squares and $2\times2$ squares?`,
+      solution: String.raw`Fill the board column by column. A $2\times2$ square that starts in one column covers two cells of the next one. The possible profiles are empty ($e$); one end pair covered, top or bottom ($o$, merged by turning the board over); the middle pair covered ($m$); and all four covered ($f$).
+
+- From $e$: only small squares (next $e$), one large square at the top or at the bottom ($o$, $2$ ways), one in the middle ($m$), or two ($f$).
+- From $o$, two neighboring cells are free: two small squares ($e$) or one large square ($o$).
+- From $m$, the two free cells are apart, so they take small squares ($e$).
+- From $f$, the column is already full ($e$).
+
+So $e'=e+o+m+f$, $o'=2e+o$, $m'=e$ and $f'=e$. Start from $(1,0,0,0)$:
+
+| columns | $1$ | $2$ | $3$ | $4$ | $5$ |
+| $e$ | $1$ | $5$ | $11$ | $35$ | $93$ |
+| $o$ | $2$ | $4$ | $14$ | $36$ |  |
+| $m$ | $1$ | $1$ | $5$ | $11$ |  |
+| $f$ | $1$ | $1$ | $5$ | $11$ |  |
+
+The board is finished when nothing sticks out after column $5$, so there are $93$ tilings.`
     },
     "p-hole": {
       kind: "practice",

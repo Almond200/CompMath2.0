@@ -373,4 +373,23 @@ for iid, slug in [("e-aime22", "2022-aime-ii-13"), ("e-aime26", "2026-aime-i-13"
 assert sorted(int(v) for v in str(one(LIVE["2016-hmmt-february-combinatorics-7"])).split(",")) == sorted(dice)
 assert (V["e-open"], V["e-fixed"], V["e-blocks"], V["e-three"], V["e-glaisher"], V["e-sub5"], V["e-returns"]) == (72, 135, 33280, 91, 13, 208, 42)
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add():   # search every reduction of all 429 balanced strings
+    @lru_cache(None)
+    def ok(s):
+        if s == "A": return True
+        for a in ("(())", "(A)", "AA"):
+            i = s.find(a)
+            while i >= 0:
+                if ok(s[:i] + "A" + s[i + len(a):]): return True
+                i = s.find(a, i + 1)
+        return False
+    def bal(s, o, c):
+        if len(s) == 14: yield s; return
+        if o < 7: yield from bal(s + "(", o + 1, c)
+        if c < o: yield from bal(s + ")", o, c + 1)
+    w = list(bal("", 0, 0)); assert len(w) == 429
+    return sum(not ok(s) for s in w)
+V["p-cmimc18"] = _add()
+
 finish("combinatorics-3/C3.6", V, LETTER)

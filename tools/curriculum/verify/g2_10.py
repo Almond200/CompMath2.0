@@ -253,4 +253,12 @@ pos, _, _ = bounce((R(1), R(0)), (2, 1), 6, 4, 15)
 assert pos == (5, 1); V["p-bounce"] = sp.Integer(5)
 
 assert min(range(1000), key=lambda k: (10 - 2*k/100)**2 + (k/100)**2) == 400; V["c-closest"] = 4
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add():
+    s, t = sp.symbols("s t"); a = sp.groebner([s + t - 2, s**2 + s*t + t**2 - 7], s, t)
+    r = sorted(sp.solve(a.exprs[-1], t)); P = {(u**2 - 2*u, u**3 - 7*u) for u in r}; assert r == [-1, 3] and len(P) == 1
+    x, y = P.pop(); return sp.sqrt(x**2 + y**2)
+V["p-own-cross"] = _add()
+
 finish("geometry-2/G2.10", V, LETTER)

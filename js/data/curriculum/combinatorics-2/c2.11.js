@@ -288,7 +288,9 @@ This is the chessboard argument (C2.4.4): a board with two opposite corners remo
 
 {{item:p-hmmt20}}
 
-{{item:p-amc11}}`
+{{item:p-amc11}}
+
+{{item:p-hmmt24}}`
     },
     "C2.11.5": {
       body: String.raw`:::definition def-plane | Plane drawing, planar graph and face | ; plane drawing; planar graph; face; outer face; length of a face
@@ -414,6 +416,8 @@ A closed walk of length $k$ in $K_n$ is the same as a coloring of a ring of $k$ 
 ### Practice
 
 {{item:p-k4closed}}
+
+{{item:p-hmmt11}}
 
 {{item:p-octa}}`
     },
@@ -808,6 +812,21 @@ __The obstruction.__ A move to an adjacent chair changes the color ({{ref:def-bi
 
 {{fig:ex-hmmt03}}`
     },
+    "p-hmmt24": {
+      kind: "practice",
+      slug: "2024-hmmt-february-combinatorics-6",
+      answer: "1/512",
+      hints: [String.raw`How is the color at the top edge of a cell related to the color at its bottom edge?`],
+      solution: String.raw`The regions are the vertices of a graph, joined when they share an edge, and we ask how often it can be colored with two colors.
+
+__Inside a cell.__ Whichever diagonal is drawn, the top edge and the bottom edge of a cell lie on different triangles. The two triangles share the diagonal, so they have different colors. The same holds for the left and the right edge.
+
+__Along a column.__ If the triangle at the top edge of a cell has color $t$, the one at the bottom edge has the other color. The triangle just below that edge must differ from it, so it has color $t$ again. So all the top triangles of column $j$ have one color $t_j$. In the same way all the left triangles of row $i$ have one color $l_i$.
+
+__The diagonals are forced.__ In the cell of row $i$ and column $j$, the top and left edges lie on the same triangle for one of the two diagonals and on different triangles for the other. So the diagonal is decided by whether $t_j=l_i$. Conversely, any choice of the eight colors $t_1,\dots,t_4,l_1,\dots,l_4$ with the diagonals it forces is a proper coloring.
+
+__Counting.__ There are $2^8$ choices of the eight colors. Two of them give the same diagonals exactly when they agree on every comparison of a $t_j$ with an $l_i$, that is, when they are equal or every color is switched. So $2^7$ of the $2^{16}$ drawings can be colored, and the probability is $\frac{2^7}{2^{16}}=\frac1{512}$.`
+    },
     "p-amc11": {
       kind: "practice", slug: "2011-amc-10a-22",
       answer: "C", prompt: "Enter the letter of your choice.",
@@ -939,6 +958,17 @@ The total is $6+42=48$.`
       problem: String.raw`How many closed walks of length $6$ start and end at a given vertex of the complete graph $K_4$?`,
       answer: "183", prompt: "Enter the number of walks.",
       solution: String.raw`By the formula for $K_n$ in this section, with $n=4$ and $k=6$, the count is $\frac{3^6+3\cdot(-1)^6}4=\frac{732}4=183$. As a check by states: let $a_k$ count the closed walks of length $k$, so $3^k-a_k$ walks end elsewhere, each with one step back: $a_{k+1}=3^k-a_k$. From $a_0=1$: $0,3,6,21,60,183$.`
+    },
+    "p-hmmt11": {
+      kind: "practice",
+      slug: "2011-hmmt-february-combinatorics-and-geometry-4",
+      variable: "n",
+      answer: "2^(n-1)",
+      solution: String.raw`Only the columns matter. Call them $1$, $2$, $3$. A step to the right goes from column $k$ to column $k+1$, and the other step goes from column $k$ to column $k-1$ and one row up. So Josh walks on the graph $1-2-3$, and the row he is in is decided by the number of steps to the left.
+
+He must climb $n-1$ rows, so he takes $n-1$ steps to the left. He goes from column $1$ to column $2$, so he takes one more step to the right than to the left, which is $n$. The walk has $2n-1$ steps, and every walk of that length from column $1$ to column $2$ has these numbers of steps.
+
+The walk alternates between column $2$ and the outer columns. The first step goes to column $2$. After that, each visit to column $2$ is followed by a choice of column $1$ or $3$ and then a forced return. There are $\frac{2n-2}2=n-1$ such choices, so the number of ways is $2^{n-1}$.`
     },
     "p-octa": {
       kind: "practice",

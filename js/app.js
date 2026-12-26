@@ -395,6 +395,7 @@
     [/\b(?:cosine rule|rule of cosines)\b/i, "law of cosines"],
     [/\b(?:sine rule|rule of sines)\b/i, "law of sines"],
     [/\bhighest common (?:factor|divisor)/i, "greatest common divisor"],
+    [/^(?:the )?(?:area of (?:a |the )?triangle|triangle area)\b.*\b(?:3|three|all)\b.*\bsides?\b.*$/i, "heron's formula"],
     [/^([a-z])\s*(?:\^\s*2|²)\s*[-−–]\s*([a-z])\s*(?:\^\s*2|²)$/i, "difference of squares"]
   ];
   const otherName = query => OTHER_NAMES.reduce((q, [name, usual]) => q.replace(name, usual), query);
@@ -4439,7 +4440,7 @@
         }
         // A visit to one of the earlier textbooks' lessons names no page here and is left out.
         const at = textbookPage(id);
-        return at ? `<a class="rc-row" href="${at.href}"><span class="badge badge-lesson">LESSON</span><span class="rc-name">${at.code} ${mathHtml(at.title)}</span><span class="rc-meta">${escapeAttr(at.b.title)}</span></a>` : "";
+        return at ? `<a class="rc-row" href="${at.href}"><span class="badge badge-lesson">SECTION</span><span class="rc-name">${at.code} ${mathHtml(at.title)}</span><span class="rc-meta">${escapeAttr(at.b.title)}</span></a>` : "";
       }
       if (k[0] === "p" && (PROBLEM_BY_SLUG[id] || (!problemsReady && labels[id]))) {
         if (kinds && kinds.indexOf("problem") === -1) return "";

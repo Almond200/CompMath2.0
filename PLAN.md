@@ -18,7 +18,7 @@ How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand 
 - **The problems** are filed in the topic tree, rated and, except for a few, keyed. Special:Statistics in the app has the current counts.
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
-**Running:** nothing. The technical, learning and cleanup audit of 2026-12-26 is worked through ([PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md)).
+**Running:** nothing. The technical, learning and cleanup audit of 2026-12-26 is worked through ([PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md)). Its small remaining points are done too (CHANGELOG, first entry of 2026-12-26): practice for the thin sections, a worked example for A2.1.7 and the corrected key of 2018 CMIMC Computer Science #8.
 
 Finished before it, 2026-12-26: the friend's follow-up audit ([AUDITS.md](docs/history/audits/app.md#follow-up-audit-by-the-owners-friend-2026-12-26)), and before it brief solutions with the full treatment for all 232 problems that had neither a solution of ours nor a linked one ([PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md)).
 

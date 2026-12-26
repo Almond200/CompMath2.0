@@ -50,7 +50,7 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
   const want = ch.sections.map(s => s.id), have = Object.keys(data.sections || {});
   if (want.join() !== have.join()) err(`sections ${have.join(",")} do not match the specification ${want.join(",")}`);
   // Every section teaches first and ends with one Practice heading over its Practice Problems (owner, 2026-12-23):
-  // js/textbooks.js puts "About this lesson" at that heading.
+  // js/textbooks.js puts "About this section" at that heading.
   for (const id of have) {
     const parts = String(data.sections[id].body || "").split(/^### Practice[ \t]*$/m), kinds = t => [...t.matchAll(/\{\{item:([\w-]+)\}\}/g)].map(m => ((data.items || {})[m[1]] || {}).kind);
     if (parts.length !== 2) { err(`${id}: ${parts.length - 1} "### Practice" headings, not one`); continue; }

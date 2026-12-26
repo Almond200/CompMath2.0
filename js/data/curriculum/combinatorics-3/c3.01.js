@@ -64,7 +64,11 @@ In {{ref:e-medians}} the record is the row of the $5$ with its two partners, and
 
 {{item:p-groups}}
 
-{{item:p-ms15}}`
+{{item:p-hmmt25}}
+
+{{item:p-ms15}}
+
+{{item:p-hmmt24}}`
     },
     "C3.1.2": {
       body: String.raw`### What a partial filling remembers
@@ -134,6 +138,8 @@ Part 2 explains the gap: the permutation $1\,2\,3\,4\,5\,6$ breaks all five cond
 
 {{item:p-indec}}
 
+{{item:p-hmmt10}}
+
 {{item:p-amc13}}`
     },
     "C3.1.4": {
@@ -202,6 +208,8 @@ The middle point of a triple can also serve as its record: a point $M$ is the mi
 ### Practice
 
 {{item:p-aime17}}
+
+{{item:p-aime96}}
 
 {{fig:sides}}
 
@@ -404,6 +412,29 @@ The remainder is $\boxed{360}$. The proof that every record works is what allowe
       problem: String.raw`In how many ways can ten people be divided into two groups of three and two groups of two? The groups are not labeled.`,
       solution: String.raw`Label the groups first: the people can be assigned to a first and second group of three and a first and second group of two in $\frac{10!}{3!\,3!\,2!\,2!}=25{,}200$ ways. Record each labeled division by the unlabeled one. Exchanging the two groups of three, or the two groups of two, is a bijection of labeled divisions, and every fiber has exactly $2!\cdot2!=4$ elements, since the groups are disjoint and so never equal. By part 3 of {{ref:record}} the count is $25{,}200/4=\boxed{6{,}300}$.`
     },
+    "p-hmmt25": {
+      kind: "practice",
+      slug: "2025-hmmt-february-combinatorics-3",
+      answer: "105",
+      solution: String.raw`Split each box into its runs of consecutive labels. A run of length $1$ is a ball with no neighbor in its box, which is not allowed. A box holds four balls, so it is one run of $4$ or two runs of $2$.
+
+Every run has even length, and the runs cut $1,2,\dots,16$ into consecutive pieces. So each piece starts at an odd label, and the balls $1,2$ stay together, then $3,4$, and so on. A valid arrangement is therefore the same as a way to put the $8$ pairs $\{1,2\},\{3,4\},\dots,\{15,16\}$ into $4$ identical boxes, two pairs in each. Conversely, each such way is valid, because every ball has its partner beside it. Two neighboring pairs in one box simply make a run of $4$.
+
+The first pair has $7$ possible partners, the first remaining pair has $5$, and so on: $7\cdot5\cdot3\cdot1=\boxed{105}$.`
+    },
+    "p-hmmt24": {
+      kind: "practice",
+      slug: "2024-hmmt-february-combinatorics-3",
+      answer: "114",
+      solution: String.raw`What matters about a small cube is the set of faces of the large cube on which it shows: three faces that meet at a corner, two adjacent faces for an edge cube, one face for the center of a face, none for the central cube. Different small cubes have different sets. So count the pairs of such sets whose union has exactly four faces. The record of a pair is its two sizes.
+
+- $3$ and $3$: the corners must share exactly two faces, so they are the ends of an edge of the cube: $12$ pairs.
+- $3$ and $2$: the edge must have exactly one face in common with the corner. If the corner has the faces $a,b,c$, with opposite faces $a',b',c'$, the edge has one of $a,b,c$ and one of the primed faces. The two must be adjacent, so $a$ goes with $b'$ or $c'$: $6$ edges for each corner, and $8\cdot6=48$ pairs.
+- $3$ and $1$: the face must be one of the three not at the corner: $8\cdot3=24$ pairs.
+- $2$ and $2$: the two edges have no face in common. An edge $\{a,b\}$ uses two adjacent faces. The other four are $a',b',c,c'$. They contain $6$ pairs of faces, and only $\{c,c'\}$ is not adjacent, so $5$ edges remain. That gives $\frac{12\cdot5}2=30$ pairs.
+
+Smaller sizes cannot reach four faces. The total is $12+48+24+30=\boxed{114}$.`
+    },
     "p-ms15": {
       kind: "practice",
       title: "Three numbers with sum 15",
@@ -489,6 +520,18 @@ The permutations counted are those with no initial block at all, so $461=f(6)$, 
       answer: "372",
       q: String.raw`In {{ref:e-aime18}}, the set $B_k$ of permutations that break $C_k$ has $k!\,(6-k)!$ elements. Compute $\sum_{k=1}^5|B_k|$.`,
       solution: String.raw`$120+48+36+48+120=\boxed{372}$, more than the $259$ permutations that break some condition. By part 2 of {{ref:firstfail}} a permutation that breaks several conditions is counted several times.`
+    },
+    "p-hmmt10": {
+      kind: "practice",
+      slug: "2010-hmmt-february-combinatorics-4",
+      answer: "3384",
+      solution: String.raw`Imagine first that the stack never ends, so that every block rests on $4$ smaller ones. At the start $1$ block is free. Removing a block takes away one free block and frees $4$ others, so after each removal there are $3$ more free blocks. The five removals can be made in
+$$1\cdot4\cdot7\cdot10\cdot13=3640$$
+ways.
+
+The real stack has only $4$ layers, so subtract the sequences that use a block of a fifth layer. Such a block is free only after the blocks above it in layers $1$, $2$, $3$ and $4$ have been removed. That already takes four removals, so the sequence goes straight down, one layer at a time. There are $4$ choices at each step after the first: $4^4=256$.
+
+Every other sequence stays in the real stack and is allowed there. The number is $3640-256=\boxed{3384}$.`
     },
     "p-indec": {
       kind: "practice",
@@ -607,6 +650,17 @@ The answer is $560-44=516$, $\boxed{\text{(D)}}$. The outer-pair count is the on
       answer: "390",
       solution: String.raw`The only collinear triples are those inside one side ({{ref:fig:sides}}): side $AB$ carries $5$ points, $BC$ carries $6$ and $CA$ carries $7$. So the count is
 $$\begin{aligned}&\binom{15}3-\binom53-\binom63-\binom73\\&\quad=455-10-20-35=\boxed{390}.\end{aligned}$$`
+    },
+    "p-aime96": {
+      kind: "practice",
+      slug: "1996-aime-14",
+      answer: "768",
+      solution: String.raw`Follow the diagonal from one end. It enters a new cube each time it crosses one or more of the planes between the cubes. So the number of cubes is $1$ plus the number of points of the diagonal, strictly between its ends, at which at least one coordinate is an integer.
+
+Write a point as $(150t,324t,375t)$ with $0<t<1$. The first coordinate is an integer at $149$ points, the second at $323$ and the third at $374$. The first two are both integers exactly when $t$ is a multiple of $\frac1{\gcd(150,324)}=\frac16$, which is $5$ points. For the first and third, $\gcd(150,375)=75$ gives $74$ points. For the second and third, $\gcd(324,375)=3$ gives $2$ points. All three are integers at the multiples of $\frac13$, again $2$ points.
+
+By inclusion and exclusion the number of cubes is
+$$1+(149+323+374)-(5+74+2)+2=\boxed{768}.$$`
     },
     "p-amc17": {
       kind: "practice",

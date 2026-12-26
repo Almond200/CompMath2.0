@@ -297,4 +297,17 @@ assert all(any(close(float(v_), w_, 1e-8) for w_ in slopes) for v_ in sl); V["ch
 
 V = {kk: (v if isinstance(v, str) else (v if isinstance(v, sp.Basic) else sp.Integer(v))) for kk, v in V.items()}
 LETTER = {kk: (l, sp.nsimplify(v)) for kk, (l, v) in LETTER.items()}
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add_axes():
+    f = lambda x, y: math.hypot(x - 2, y - 1) + math.hypot(x - 3, y - 6)
+    for g in (lambda t: f(t, 0), lambda t: f(0, t)): assert abs(min(g(i / 1000) for i in range(-9000, 9000)) - 5 * 2 ** .5) < 1e-5
+    return sp.sqrt(26)
+V["p-own-axes"] = _add_axes()
+def _add_par():   # points at equal distance from (2,5) and 5x+2y=0: each axis meets the curve in one double point
+    x = sp.Symbol("x")
+    for e in (((x - 2)**2 + 25) * 29 - (5 * x)**2, (4 + (x - 5)**2) * 29 - (2 * x)**2): assert sp.discriminant(sp.expand(e), x) == 0
+    return 20 * sp.sqrt(29) / 29
+V["p-own-parabola"] = _add_par()
+
 finish("geometry-2/G2.9", V, LETTER)

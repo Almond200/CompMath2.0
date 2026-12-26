@@ -243,4 +243,7 @@ for iid, slug in [("e-bmt24", "2024-bmt-discrete-math-9"), ("e-smt24", "2024-smt
     assert str(one(LIVE[slug])).strip('"') == str(V[iid]), (iid, LIVE[slug], V[iid])
 assert one(LIVE["1994-ahsme-15"]) == "B"
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+V["p-own-minussix"] = sum(any((n * n + 6) % p == 0 for n in range(p)) for p in sp.primerange(2, 100))
+
 finish("number-theory-3/N3.5", V, LETTER)

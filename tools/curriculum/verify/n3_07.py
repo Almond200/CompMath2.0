@@ -333,4 +333,9 @@ for iid, slug in [("e-smt23", "2023-smt-general-25"), ("e-amc24", "2024-amc-10b-
     got = str(one(LIVE[slug])).strip('"').replace(" ", "")
     assert got == str(V[iid]).replace(" ", ""), (iid, LIVE[slug], V[iid])
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add():
+    s = [n for n in range(1, 400000) if isqrt(2 * n + 1)**2 == 2 * n + 1 and isqrt(3 * n + 1)**2 == 3 * n + 1]; return s[2]
+V["p-own-two"] = _add()
+
 finish("number-theory-3/N3.7", V, LETTER)

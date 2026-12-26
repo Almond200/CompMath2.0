@@ -213,7 +213,9 @@ With $s=0$ and $m=n$ this is {{ref:thm-catalan}}. With $s=0$ and $m\ge n$ it giv
 
 {{item:p-score}}
 
-{{item:p-shift}}`
+{{item:p-shift}}
+
+{{item:p-own-lead}}`
     },
     "C2.7.6": {
       body: String.raw`A vote count is a path: a vote for $A$ is a step $R$, a vote for $B$ a step $U$, and "after every vote" is "at every point of the path". The reflection of {{ref:thm-reflect}} counts the orders in which one candidate leads; this section collects the forms the question takes, because the boundary conventions decide which line is reflected in.
@@ -621,6 +623,18 @@ possible output permutations.`
       problem: String.raw`A soccer game ends $7$ to $7$. In how many orders could the $14$ goals have been scored if the home team was never behind?`,
       answer: "429", prompt: "Enter the number of orders.",
       solution: String.raw`A home goal is $R$ and an away goal is $U$; "never behind" is "never above $y=x$". So the orders are the Dyck paths of semilength $7$: $C_7=\frac18\binom{14}7=\frac{3{,}432}8=429$.`
+    },
+    "p-own-lead": {
+      kind: "practice",
+      title: "A largest lead of exactly two",
+      answer: "275",
+      problem: String.raw`A soccer game ends $6$ to $6$. In how many orders could the $12$ goals have been scored if the largest lead of the home team during the game was exactly $2$ goals?`,
+      solution: String.raw`"Exactly $2$" is "at most $2$" without "at most $1$". Both are counted by {{ref:cor-shift}}, with home goals as steps up.
+
+- The lead is never more than $2$: $\binom{12}6-\binom{12}3=924-220=704$.
+- The lead is never more than $1$: $\binom{12}6-\binom{12}4=924-495=429$.
+
+The difference is $704-429=275$.`
     },
     "p-shift": {
       kind: "practice",

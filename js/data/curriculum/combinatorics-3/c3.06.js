@@ -244,7 +244,9 @@ The split also marks statistics. A path with $k$ returns to the starting level i
 
 {{item:p-total}}
 
-{{item:p-first}}`
+{{item:p-first}}
+
+{{item:p-cmimc18}}`
     }
   },
   close: {
@@ -610,6 +612,26 @@ The first two factors give $9$ distinct exponents $\{0,4,8,32,36,40,64,68,72\}$.
       answer: "90",
       problem: String.raw`Find the total number of returns to the starting level, over all Dyck paths of semilength $5$.`,
       solution: String.raw`Differentiate $\frac1{1-y\,xC}$ in $y$ at $y=1$: $\frac{xC}{(1-xC)^2}=xC\cdot C^2=xC^3$, using $\frac1{1-xC}=C$. So the total is $[x^4]C^3$. From $C^2=\frac{C-1}x$, $C^3=\frac{C^2-C}x$, and $[x^4]C^3=[x^5]C^2-[x^5]C=c_6-c_5=132-42=\boxed{90}$.`
+    },
+    "p-cmimc18": {
+      kind: "practice",
+      slug: "2018-cmimc-computer-science-8",
+      answer: "412",
+      solution: String.raw`The balanced phrases of length $14$ are Dyck words of semilength $7$, and there are $c_7=429$. Count the ones that $\mathcal R$ can reduce to $\texttt A$.
+
+A reducible phrase is a sequence of one or more blocks, where a block is $\texttt{(())}$ or a pair of parentheses around a reducible phrase. Cutting a phrase into its primitive pieces shows that this description is unique. Let $R(x)=\sum r_nx^n$ count the reducible phrases by semilength, and $P(x)=\sum p_nx^n$ the blocks. Then
+$$P=x^2+xR,\qquad R=P+PR.$$
+
+The first equation says $p_2=1$ and $p_n=r_{n-1}$ for $n\ge3$. The second says $r_n=p_n+\sum_kp_kr_{n-k}$. Starting from $r_2=p_2=1$:
+- $r_3=p_3=1$, so $p_4=1$;
+- $r_4=1+p_2r_2=2$, so $p_5=2$;
+- $r_5=2+p_2r_3+p_3r_2=4$, so $p_6=4$;
+- $r_6=4+p_2r_4+p_3r_3+p_4r_2=4+2+1+1=8$, so $p_7=8$;
+- $r_7=8+p_2r_5+p_3r_4+p_4r_3+p_5r_2=8+4+2+1+2=17$.
+
+So $\mathcal R$ fails on $429-17=\boxed{412}$ phrases.
+
+It is easy to be off by one here, because a length of $14$ is a semilength of $7$: the next coefficient, $r_8=37$, belongs to length $16$.`
     },
     "p-first": {
       kind: "practice",

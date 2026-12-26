@@ -85,7 +85,9 @@ So the units between $1$ and a bound $B$ are found by a finite search: $y\sqrt D
 
 {{item:p-149}}
 
-{{item:p-units2}}`
+{{item:p-units2}}
+
+{{item:p-own-minus}}`
     },
     "N3.7.2": {
       body: String.raw`### The least unit generates
@@ -129,7 +131,9 @@ One more warning. Chapter N2.9 found solutions of $x^2-Dy^2=\pm1$ among the conv
 
 {{item:p-29}}
 
-{{item:p-units5}}`
+{{item:p-units5}}
+
+{{item:p-own-minusone}}`
     },
     "N3.7.3": {
       body: String.raw`### One seed for each chain
@@ -225,6 +229,8 @@ A congruence condition on the solutions becomes a condition on the index $k$ in 
 ### Practice
 
 {{item:p-filter}}
+
+{{item:p-own-two}}
 
 {{item:p-bmt16}}`
     },
@@ -400,6 +406,19 @@ __The norm survives.__ $N\left(41+29\sqrt2\right)=1{,}681-1{,}682=-1$, and $N\le
 $$\left(4+\sqrt3\right)\left(26+15\sqrt3\right)=149+86\sqrt3,$$
 and $149^2-3\cdot86^2=22{,}201-22{,}188=13$. So $x=\boxed{149}$.`
     },
+    "p-own-minus": {
+      kind: "practice",
+      title: "Changing the sign of a norm",
+      proof: true,
+      problem: String.raw`Prove that an integer $n$ can be written as $x^2-2y^2$ with integers $x$, $y$ if and only if $-n$ can. Is the same true for $x^2-3y^2$?`,
+      solution: String.raw`The number $1+\sqrt2$ has norm $-1$. If $n=N(x+y\sqrt2)$, then by {{ref:norm}}
+$$-n=N\left(\left(x+y\sqrt2\right)\left(1+\sqrt2\right)\right)=(x+2y)^2-2(x+y)^2.$$
+So $-n$ has the same form. Starting from $-n$ instead gives the other direction.
+
+For $x^2-3y^2$ it is false. The number $1=1^2-3\cdot0^2$ has the form. If $-1=x^2-3y^2$, then $x^2\equiv-1\equiv2\pmod3$, but squares are $0$ or $1$ modulo $3$. So $-1$ does not have the form. $\square$
+
+What decides is whether some $x+y\sqrt D$ has norm $-1$.`
+    },
     "p-units2": {
       kind: "practice",
       title: "Units $x+y\\sqrt2$ below $100$",
@@ -470,6 +489,17 @@ __Least.__ For $y=1,\dots,12$, neither $29y^2-1$ nor $29y^2+1$ is a square (a ch
 __The norm-one unit.__ By part 2 of {{ref:fund}},
 $$\begin{aligned}\varepsilon_1=\varepsilon_0^2&=\left(4900+4901\right)+1820\sqrt{29}\\&=9801+1820\sqrt{29}.\end{aligned}$$
 So $x=\boxed{9801}$.`
+    },
+    "p-own-minusone": {
+      kind: "practice",
+      title: "When the norm cannot be $-1$",
+      proof: true,
+      problem: String.raw`Let $D$ be a positive integer for which $x^2-Dy^2=-1$ has a solution in integers. Prove that $D$ is not divisible by $4$ or by any prime $p\equiv3\pmod4$. Then use {{ref:e-34}} to show that the converse is false.`,
+      solution: String.raw`Every divisor of $D$ divides $x^2+1$, since $x^2+1=Dy^2$.
+
+If $4\mid D$, then $x^2\equiv-1\equiv3\pmod4$, and no square is $3$ modulo $4$. If a prime $p\equiv3\pmod4$ divided $D$, then $x^2\equiv-1\pmod p$, and $-1$ is not a square modulo such a prime (N2.6.3). So neither can happen.
+
+The converse would say that every $D$ without such divisors has a solution. But $34=2\cdot17$ is not divisible by $4$, and $17\equiv1\pmod4$, while {{ref:e-34}} shows that $x^2-34y^2=-1$ has no solution. $\square$`
     },
     "p-units5": {
       kind: "practice",
@@ -597,6 +627,19 @@ __The constant.__ For $n=1$: $F_2\cdot2-9=-2$, so $F_2=\frac72$. Then $t=\frac{F
 __The roots.__ A sequence $ar_1^n+br_2^n$ satisfies $F_{n+1}=(r_1+r_2)F_n-r_1r_2F_{n-1}$. Two values of $n$ determine the coefficients $r_1+r_2$ and $-r_1r_2$, because $F_0F_2-F_1^2=-2\ne0$. So they are $\frac12$ and $1$, and $r_1$, $r_2$ are the roots of $r^2-\frac12r-1=0$. Their difference is
 $$\sqrt{\frac14+4}=\boxed{\frac{\sqrt{17}}2}.$$
 A check: the recurrence gives $F_3=\frac74+3=\frac{19}4$, and the invariant at $n=2$ gives $3F_3=F_2^2+2=\frac{57}4$, the same.`
+    },
+    "p-own-two": {
+      kind: "practice",
+      title: "Two squares at once",
+      answer: "388080",
+      problem: String.raw`Find the third smallest positive integer $n$ for which $2n+1$ and $3n+1$ are both perfect squares.`,
+      solution: String.raw`Let $2n+1=a^2$ and $3n+1=b^2$ with $a,b\ge1$. Eliminating $n$ gives $3a^2-2b^2=1$. Conversely, a solution of this equation has $a$ odd, and $n=\frac{a^2-1}2$ satisfies both conditions.
+
+Multiply by $3$ and put $x=3a$: $x^2-6b^2=3$. In every solution $3\mid x$, so nothing is lost. The unit is $\varepsilon=5+2\sqrt6$. By {{ref:seeds}} a seed has $|b|\sqrt6<\frac{\varepsilon+3}2<6.5$, so $|b|\le2$. Only $b=\pm1$ makes $6b^2+3$ a square, and only $3+\sqrt6$ is at least $1$. So there is one chain, $\left(3+\sqrt6\right)\varepsilon^k$.
+
+The next member is $\left(3+\sqrt6\right)\left(5+2\sqrt6\right)=27+11\sqrt6$. By {{ref:trace}} each $x$ is $10$ times the one before it minus the one before that:
+$$x=3,\ 27,\ 267,\ 2643,\dots,\qquad a=1,\ 9,\ 89,\ 881,\dots$$
+The members with $k<0$ are the same numbers with $b$ negative. So $n=\frac{a^2-1}2$ is $0,\ 40,\ 3960,\ 388080,\dots$, and the third positive one is $\boxed{388080}$. (Check: $3\cdot388080+1=1079^2$.)`
     },
     "p-filter": {
       kind: "practice",

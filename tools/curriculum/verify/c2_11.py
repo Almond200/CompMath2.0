@@ -672,4 +672,26 @@ if "--print" in sys.argv:
     for k, v in V.items(): print(k, v)
 V = {k: (v if (v is None or isinstance(v, (str, sp.Basic))) else sp.nsimplify(v)) for k, v in V.items()}
 V = {k: v for k, v in V.items() if v is not None}
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add24():   # all 2^16 drawings; a drawing is 2-colorable when every inner corner has an even number of diagonals
+    good = 0
+    for m in range(1 << 16):
+        g = [(m >> k) & 1 for k in range(16)]
+        good += all((g[4*i+j] + (1 - g[4*i+j+1]) + (1 - g[4*i+4+j]) + g[4*i+5+j]) % 2 == 0 for i in range(3) for j in range(3))
+    return sp.Rational(good, 2**16)
+def _add11(n):   # walks from the first cell to row n, middle column
+    lay, ans = {(0, 0): 1}, 0
+    while lay:
+        nx = {}
+        for (r, q), w in lay.items():
+            if (r, q) == (n - 1, 1): ans += w
+            if q < 2: nx[r, q + 1] = nx.get((r, q + 1), 0) + w
+            if q and r < n - 1: nx[r + 1, q - 1] = nx.get((r + 1, q - 1), 0) + w
+        lay = nx
+    return ans
+V["p-hmmt24"] = _add24()
+assert [_add11(n) for n in range(1, 9)] == [2 ** (n - 1) for n in range(1, 9)]
+V["p-hmmt11"] = 2 ** (sp.Symbol("n") - 1)
+
 finish("combinatorics-2/C2.11", V, LETTER)

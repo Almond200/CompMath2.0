@@ -254,7 +254,9 @@ The unit cube goes to the parallelepiped on $\mathbf a$, $\mathbf b$, $\mathbf c
 
 {{item:p-image}}
 
-{{item:p-compose}}`
+{{item:p-compose}}
+
+{{item:p-own-octa}}`
     },
     "G2.14.7": {
       body: String.raw`This section returns to spheres with coordinates. The sphere with center $C$ and radius $R$ is the set of points $X$ with $|X-C|=R$, in coordinates $(x-a)^2+(y-b)^2+(z-c)^2=R^2$; the solid __ball__ is $|X-C|\le R$. The difference matters when a problem counts points or measures a region.
@@ -731,6 +733,17 @@ As a check, the center is $(r,r,r)$, at distance $r$ from the three coordinate p
       problem: String.raw`A linear map sends $\mathbf e_1$, $\mathbf e_2$, $\mathbf e_3$ to $(2,0,0)$, $(1,3,0)$ and $(0,1,1)$. What is the volume of the image of the tetrahedron with vertices $\mathbf 0$, $\mathbf e_1$, $\mathbf e_2$, $\mathbf e_3$?`,
       answer: "1", prompt: "Enter the volume.",
       solution: String.raw`$(1,3,0)\times(0,1,1)=(3,-1,1)$ and $(2,0,0)\cdot(3,-1,1)=6$, so volumes are multiplied by $6$. The tetrahedron has volume $\frac16$, so its image has volume $1$.`
+    },
+    "p-own-octa": {
+      kind: "practice",
+      title: "A solid with three absolute values",
+      answer: "2/3",
+      problem: String.raw`Find the volume of the solid of all points $(x,y,z)$ with $|x+y|+|y+z|+|z+x|\le1$.`,
+      solution: String.raw`Let $u=x+y$, $v=y+z$, $w=z+x$. This linear map sends the solid onto the solid $|u|+|v|+|w|\le1$, which is a regular octahedron with its vertices at distance $1$ from the origin on the axes. Each octant holds a tetrahedron with three perpendicular edges of length $1$, so its volume is $8\cdot\frac16=\frac43$.
+
+The map sends $\mathbf e_1,\mathbf e_2,\mathbf e_3$ to $(1,0,1)$, $(1,1,0)$, $(0,1,1)$. Its determinant is
+$$(1,0,1)\cdot\left((1,1,0)\times(0,1,1)\right)=(1,0,1)\cdot(1,-1,1)=2.$$
+So it doubles volumes, and it is one-to-one since the determinant is not $0$. The volume of the original solid is $\frac12\cdot\frac43=\frac23$.`
     },
     "p-compose": {
       kind: "practice",

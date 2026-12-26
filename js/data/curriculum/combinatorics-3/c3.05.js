@@ -73,6 +73,8 @@ The empty object counts $1$, not $0$: it is the rest when the first block is the
 
 {{item:p-smt22}}
 
+{{item:p-hmmt17}}
+
 {{item:p-hmmt14}}`
     },
     "C3.5.3": {
@@ -100,7 +102,9 @@ The danger is a word that two different closed histories read. Usually the state
 
 {{item:p-ring}}
 
-{{item:p-lucas}}`
+{{item:p-lucas}}
+
+{{item:p-own-lucasp}}`
     },
     "C3.5.4": {
       body: String.raw`### Symmetric states and lost modes
@@ -332,6 +336,20 @@ __The values.__ $g_2=2$, $f_2=2$; $g_3=4$, $f_3=5$; $g_4=9$, $f_4=11$; $g_5=20$,
 
 __States.__ After a rising pair both choices are allowed: the sum gives a rising pair, the difference a falling one. After a falling pair only the sum is allowed, and it gives a rising pair (since $a_{n-1}+a_{n-2}>a_{n-1}$). Starting from the falling pair $(1,1)$, with $r_k$ and $f_k$ the sequences of length $k$ ending rising or falling, $r_{k+1}=r_k+f_k$ and $f_{k+1}=r_k$: Fibonacci numbers, $r_2=0$, $f_2=1$, and the total for length $18$ is $F_{17}=\boxed{1{,}597}$.`
     },
+    "p-hmmt17": {
+      kind: "practice",
+      slug: "2017-hmmt-february-combinatorics-4",
+      answer: "167",
+      solution: String.raw`From $1$ or $3$ Sam can go to $2$ or $4$, whichever of the two squares he is on, and from $2$ or $4$ he can go to $1$ or $3$. So the state is only the parity of the square. Let $a_n$ be the number of ways to collect a sum of $n$ when the next square is $2$ or $4$, and $b_n$ the number when the next square is $1$ or $3$. Cutting off the first step,
+$$a_n=b_{n-2}+b_{n-4},\qquad b_n=a_{n-1}+a_{n-3},$$
+with $a_0=b_0=1$ for stopping, and $0$ for a negative sum. He starts at $1$, so we want $a_{20}$.
+
+Substitute the second rule into the first. For $n\ge5$,
+$$a_n=a_{n-3}+2a_{n-5}+a_{n-7},$$
+except that $b_0=1$ is a separate value. It enters only $a_2$ and $a_4$, so the rule holds from $n=5$ on (with $a_m=0$ for $m<0$). The first values are $a_0=1$, $a_1=0$, $a_2=1$, $a_3=1$, $a_4=1$. Then, for $n=5,6,\dots,20$,
+$$3,\ 1,\ 4,\ 5,\ 4,\ 11,\ 8,\ 15,\ 22,\ 20,\ 42,\ 42,\ 61,\ 94,\ 97,\ 167.$$
+The last step is $a_{20}=a_{17}+2a_{15}+a_{13}=61+84+22=\boxed{167}$.`
+    },
     "p-hmmt14": {
       kind: "practice",
       slug: "2014-hmmt-february-combinatorics-6",
@@ -373,6 +391,19 @@ __Check.__ A nonconstant word is cut by its runs into pairs of letters: choose a
       solution: String.raw`As in {{ref:e-aime16}}, fix the first color and record whether the current bead matches it ($S$) or not ($D$): from $S$ the next bead goes to $D$ in $2$ ways, from $D$ to $S$ in $1$ way or to $D$ in $1$. From $(1,0)$ the weights at $S$ after $1,\dots,7$ steps are $0,2,2,6,10,22,42$, so there are $42$ rings for each first color and $3\cdot42=\boxed{126}$ in all. {{ref:fig:ring7}} shows one coloring.
 
 {{fig:ring7}}`
+    },
+    "p-own-lucasp": {
+      kind: "practice",
+      title: "Ring tilings and a prime",
+      proof: true,
+      problem: String.raw`Let $p$ be an odd prime. A ring of $p$ labeled cells is tiled by squares covering one cell and dominoes covering two neighboring cells, as in {{ref:p-lucas}}. Prove that the number of tilings leaves remainder $1$ on division by $p$.`,
+      solution: String.raw`Turn a tiling by one cell again and again. After $p$ turns it is back where it began, so the number of different tilings in its rotation class divides $p$. It is $1$ or $p$.
+
+If it is $1$, the tiling does not change when it is turned by one cell. Then it has no domino: a domino on cells $i,i+1$ would be turned to a domino on cells $i+1,i+2$, and the two overlap. So the only such tiling is the one with squares alone.
+
+All the other tilings fall into classes of $p$. So their number is a multiple of $p$, and the total is $1$ more. $\square$
+
+For $p=3$, $5$ and $7$ the numbers are $4$, $11$ and $29$.`
     },
     "p-lucas": {
       kind: "practice",

@@ -475,4 +475,13 @@ def ssa_count(a_):
     t_ = sp.symbols("t"); return sum(1 for r_ in set(sp.solve(t_**2 - 10 * S(3) * t_ + 100 - a_**2, t_)) if r_.is_real and r_ > 0)
 V["p-ssa"] = sum(1 for a_ in range(1, 30) if ssa_count(a_) == 2)
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add_pumac24():
+    c = sp.Symbol("c", positive=True); s = sp.solve(6 * c - 150 / c - 25, c); assert s == [sp.Rational(15, 2)]
+    A = 2 * sp.acos(s[0] / 10)   # the angle at A, from AX = BX = 5
+    bc2 = sp.nsimplify(sp.expand(s[0]**2 + 144 - 2 * s[0] * 12 * (2 * (s[0] / 10)**2 - 1))); assert abs(sp.N(sp.cos(A)) - .125) < 1e-9
+    return bc2.p + bc2.q
+V["p-pumac24"] = _add_pumac24()
+V["p-own-altitude"] = sum(sp.Rational(12, 2) * abs(e * 5 + 9) for e in (1, -1))
+
 finish("geometry-2/G2.7", V, LETTER, {})

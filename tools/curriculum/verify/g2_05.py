@@ -336,4 +336,16 @@ dang = 2 * math.asin(11 / R0); assert 3 * math.degrees(dang) < 360 and math.degr
 assert near(2 * R0 * math.sin(1.5 * dang), float(zs[0]), 1e-7)
 V["ch-aime01"] = 9 + 165
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add():   # C at the origin, legs s; P with PA = 3, PB = 4 beyond AB; scan s
+    best = 0
+    for i in range(1, 100000):
+        s = 7 / 2 ** .5 * i / 100000; d = s * 2 ** .5
+        if d <= 1: continue
+        x = (9 - 16 + d * d) / (2 * d); h = math.sqrt(max(0, 9 - x * x))   # foot from A, height beyond AB
+        if 0 <= 9 - x * x: best = max(best, math.hypot(x - d / 2, h + d / 2))
+    assert abs(best - 7 / 2 ** .5) < 1e-6
+    return 7 * sp.sqrt(2) / 2
+V["p-own-right"] = _add()
+
 finish("geometry-2/G2.5", V, LETTER)

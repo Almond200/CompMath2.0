@@ -361,7 +361,9 @@ Two cautions. Squaring loses signs, so a value found this way must be checked ag
 
 {{item:pp-three}}
 
-{{item:pp-mix}}`
+{{item:pp-mix}}
+
+{{item:p-own-sum}}`
     },
     "A2.16.9": {
       body: String.raw`A bound on a trigonometric expression comes from three sources: the ranges, $|\sin x|\le1$ and $|\cos x|\le1$; the identities, which turn an expression in one angle into a function of a single quantity, such as $\tan x$ or $\sin x+\cos x$; and the inequalities of Chapters A2.11 and A2.12, applied to that quantity. In every case the bound is the answer only if some angle attains it, in the stated range or in an actual triangle.
@@ -858,6 +860,18 @@ Squaring may have added a solution, so test both. If $C=150^\circ$, then $A<30^\
       solution: String.raw`Move $\gamma$ to the right: $\cos\alpha+\cos\beta=-\cos\gamma$ and $\sin\alpha+\sin\beta=-\sin\gamma$. Square and add:
 $$2+2\cos(\alpha-\beta)=\cos^2\gamma+\sin^2\gamma=1,$$
 so $\cos(\alpha-\beta)=-\frac12$. By symmetry the same holds for every pair: the three points of the unit circle are $120^\circ$ apart, the vertices of an equilateral triangle centered at $O$, as in the Practice Problem on $\sin x+\sin\left(x+120^\circ\right)+\sin\left(x+240^\circ\right)$.`
+    },
+    "p-own-sum": {
+      kind: "practice",
+      title: "The cosine of the sum",
+      answer: "-3/5",
+      problem: String.raw`Angles $\alpha$ and $\beta$ satisfy $\cos\alpha+\cos\beta=\frac12$ and $\sin\alpha+\sin\beta=1$. Find $\cos(\alpha+\beta)$.`,
+      solution: String.raw`Call the two sums $C=\frac12$ and $S=1$. Squaring and adding gave $C^2+S^2=2+2\cos(\alpha-\beta)$. Squaring and subtracting brings in the sum of the angles:
+$$\begin{aligned}C^2-S^2&=\cos2\alpha+\cos2\beta+2\cos(\alpha+\beta)\\&=2\cos(\alpha+\beta)\cos(\alpha-\beta)+2\cos(\alpha+\beta)\\&=\cos(\alpha+\beta)\left(2+2\cos(\alpha-\beta)\right).\end{aligned}$$
+Here $\cos2\alpha+\cos2\beta=2\cos(\alpha+\beta)\cos(\alpha-\beta)$ is the sum of the formulas for the cosine of $(\alpha+\beta)\pm(\alpha-\beta)$.
+
+Dividing the two results,
+$$\cos(\alpha+\beta)=\frac{C^2-S^2}{C^2+S^2}=\frac{\frac14-1}{\frac14+1}=-\frac35.$$`
     },
     "pp-mix": {
       kind: "practice",

@@ -232,7 +232,11 @@ For problems the second form is the useful one. An ellipse with known foci tange
 
 ### Practice
 
-{{item:p-reflect}}`
+{{item:p-reflect}}
+
+{{item:p-own-axes}}
+
+{{item:p-own-parabola}}`
     },
     "G2.9.7": {
       body: String.raw`This section handles equations with an $xy$ term, which Section G2.9.4 set aside. The curve $x^2+xy+y^2=1$ is symmetric under exchanging $x$ and $y$, so its axes are probably the lines $y=x$ and $y=-x$, not the coordinate axes. Turning the coordinate axes to match removes the $xy$ term.
@@ -621,6 +625,27 @@ The small circle touches the parabola at two symmetric points; the large one tou
 Without the reflective property, one would minimize $PF_1+PF_2$ over points $P$ of the $x$-axis, which is the same reflection argument: the smallest focal sum on the tangent line is reached at the point of tangency, and equals $2a$.
 
 {{fig:aime85}}`
+    },
+    "p-own-axes": {
+      kind: "practice",
+      title: "An ellipse in a corner",
+      answer: "sqrt(26)",
+      problem: String.raw`An ellipse is tangent to both coordinate axes. One of its foci is $(2,1)$, the other is also in the first quadrant, and its major axis has length $5\sqrt2$. Find the distance between the foci.`,
+      solution: String.raw`By {{ref:thm-reflect}} the reflection of one focus in a tangent line is at distance $2a$ from the other focus. Reflect $(2,1)$ in the axes: the images are $(-2,1)$ and $(2,-1)$. So the second focus $F$ is at distance $5\sqrt2$ from both.
+
+The points equally far from $(-2,1)$ and $(2,-1)$ form the line $y=2x$. Put $F=(t,2t)$ with $t>0$. Then
+$$(t+2)^2+(2t-1)^2=5t^2+5=50,$$
+so $t=3$ and $F=(3,6)$. The distance between the foci is $\sqrt{1^2+5^2}=\sqrt{26}$. It is less than $5\sqrt2$, so the ellipse exists.`
+    },
+    "p-own-parabola": {
+      kind: "practice",
+      title: "A parabola tangent to both axes",
+      answer: "20sqrt(29)/29",
+      problem: String.raw`A parabola has focus $(2,5)$ and is tangent to both coordinate axes. Find the distance from its focus to its directrix.`,
+      solution: String.raw`Find out first what a reflection in a tangent line does for a parabola. Let the tangent touch at $P$, let $F$ be the focus, and let $H$ be the foot of the perpendicular from $P$ to the directrix, so $PF=PH$. A ray along the axis reflects at $P$ to the focus, so the tangent makes equal angles with $PF$ and $PH$. So the reflection in the tangent takes $F$ to $H$, a point of the directrix.
+
+Reflecting $(2,5)$ in the two axes gives $(-2,5)$ and $(2,-5)$. Both are on the directrix, so the directrix is the line $5x+2y=0$. Its distance from $(2,5)$ is
+$$\frac{5\cdot2+2\cdot5}{\sqrt{25+4}}=\frac{20}{\sqrt{29}}=\frac{20\sqrt{29}}{29}.$$`
     },
     "p-reflect": {
       kind: "practice",

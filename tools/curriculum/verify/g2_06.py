@@ -215,4 +215,27 @@ ss = [sv for sv in sp.solve(12 * s ** 2 - 24 * s + 5, s) if 15 - 40 * sv > 0]; g
 assert sp.simplify(g - (20 * sp.sqrt(21) - 75) / 3) == 0 and sp.simplify(pl_dist((0, 0), ss[0], -1, 20 * ss[0] - 15) - 10) == 0
 V["ch-amc25"] = "A"; LETTER["2025-amc-10a-20"] = ("A", 119)
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add_amc26():
+    h = sp.Symbol("h"); r1, r2 = 2 * h / 3, 1 + h / 3
+    hs = [x for x in sp.solve((4 - r1 - r2) ** 2 + (r2 - r1) ** 2 - (r1 + r2) ** 2, h) if 0 < x < 3]
+    assert len(hs) == 1 and sp.simplify(1 + hs[0] - (40 - 12 * sp.sqrt(10))) == 0
+    x1, x2 = float(r1.subs(h, hs[0])), float(r2.subs(h, hs[0])); H = float(hs[0])   # both circles touch AB, their leg and DC
+    assert abs((3 * x1 - 4 * x1 + 4 * H) / 5 - x1) < 1e-9 and abs((3 * (4 - x2) - 4 * x2 + 4 * H) / 5 - x2) < 1e-9
+    return 40 + 12 + 10
+V["p-amc26a"] = _add_amc26(); LETTER["2026-amc-12a-24"] = ("D", 62)
+def _add_aime83():
+    x, y = sp.symbols("x y", real=True)
+    s = [a**2 + b**2 for a, b in sp.solve([x**2 + (y - 6)**2 - 50, (x - 2)**2 + y**2 - 50], [x, y]) if a**2 + b**2 < 50]
+    assert len(s) == 1; return s[0]
+V["p-aime83"] = _add_aime83()
+def _add_chord():   # shortest chord through (3,1): scan directions
+    m = min(2 * math.sqrt(25 - ((3 - 1) * math.sin(t) - (1 - 2) * math.cos(t)) ** 2) for t in (math.pi * i / 200000 for i in range(200000)))
+    assert abs(m - 4 * math.sqrt(5)) < 1e-6; return 4 * sp.sqrt(5)
+V["p-own-shortest"] = _add_chord()
+def _add_least():
+    m = min(math.sqrt(x*x + y*y - 4*x + 2*y - 4) for x in (i / 1000 for i in range(-20000, 30000)) for y in [(52 - 3 * x) / 4])
+    assert abs(m - math.sqrt(91)) < 1e-6; return sp.sqrt(91)
+V["p-own-least"] = _add_least()
+
 finish("geometry-2/G2.6", V, LETTER)

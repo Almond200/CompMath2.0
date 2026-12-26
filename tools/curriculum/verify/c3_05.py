@@ -402,4 +402,12 @@ for _n in range(2, 6):
     assert sum(_s) == _triversible(_n)
 V["p-bmt26"] = sum(_s)
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add():
+    @lru_cache(None)
+    def go(sq, left):   # squares 1 2 / 4 3: neighbors share a side
+        return 1 if left == 0 else sum(go(k, left - k) for k in {1: (2, 4), 2: (1, 3), 3: (2, 4), 4: (1, 3)}[sq] if k <= left)
+    return go(1, 20)
+V["p-hmmt17"] = _add()
+
 finish("combinatorics-3/C3.5", V, LETTER)

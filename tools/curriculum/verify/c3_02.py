@@ -212,4 +212,14 @@ assert (V["e-open"], V["e-235"], V["e-boxes"], V["e-stress"], V["e-stair"]) == (
 # ---------------- added 2026-12-26: more practice for sections with one problem ----------------
 V["p-lines34"] = sum(1 for m in product((0, 1), repeat=12) if not any(all(m[4 * i:4 * i + 4]) for i in range(3)) and not any(all(m[j::4]) for j in range(4)))
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add():
+    n = 0
+    for p in permutations(range(1, 8)):
+        d = [0] * 8
+        for i, x in enumerate((0,) + p): d[(x - i) % 8] += 1
+        n += max(d) <= 3
+    return n
+V["p-pumac13"] = _add()
+
 finish("combinatorics-3/C3.2", V, LETTER)

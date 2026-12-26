@@ -63,7 +63,7 @@ If a later change breaks one of these, the lesson becomes main. A passing mentio
 
 | Lesson, with its new title | Today | What it covers |
 |---|---|---|
-| **A2.1.7** Russell’s paradox **(Optional)** | Marked | A set-theory curiosity with one Checkpoint and no Practice Problems. |
+| **A2.1.7** Russell’s paradox **(Optional)** | Marked | A set-theory curiosity with a worked example, one Checkpoint and two Practice Problems. |
 | **A2.10.5** Fixed-point methods **(Optional)** | Marked | Linear-fractional recurrences. The usual contest case is one reciprocal substitution. |
 | **A2.16.9** Trigonometric inequalities and optimization **(Optional)** | Marked | Bounds in a triangle; the everyday method is in A2.18.4. |
 | **A2.18.5** Graph transformations and periodic modeling **(Optional)** | New | Tides, wheels and springs. No contest problem is placed here. |

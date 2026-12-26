@@ -62,7 +62,7 @@ __When the book does not match.__ The bands are advice, not a rule. A lower rati
 Every chapter has the same parts, each on its own page.
 
 - __Introduction.__ A problem that the old methods cannot handle well, the chapter's plan, and a list headed "What you need" that names the earlier sections the chapter uses.
-- __Sections.__ Each teaches one idea: an explanation that starts from a question or a small case, the numbered statements (Theorems, Corollaries, Lemmas, Definitions), worked Examples, short Checkpoints, and Practice Problems. Just above the Practice Problems, "About this lesson" lists the topics, cards and results of the section, what to know before it, its numbers, and the sections that expand on it.
+- __Sections.__ Each teaches one idea: an explanation that starts from a question or a small case, the numbered statements (Theorems, Corollaries, Lemmas, Definitions), worked Examples, short Checkpoints, and Practice Problems. Just above the Practice Problems, "About this section" lists the topics, cards and results of the section, what to know before it, its numbers, and the sections that expand on it.
 - __Summary and next steps.__ The chapter's results in one place, the signals that call for each method, and a note on where they are used next.
 - __Review Problems and Challenge Problems.__ Two problem sets that close the chapter.
 

@@ -43,7 +43,9 @@ Finding an equation in $x$ and $y$ alone is called __eliminating the parameter__
 
 {{item:p-circ}}
 
-{{item:p-semi}}`
+{{item:p-semi}}
+
+{{item:p-own-cross}}`
     },
     "G2.10.2": {
       body: String.raw`The simplest motion is along a line at constant speed. To move from $P_0$ to $P_1$, add to $P_0$ a fraction $t$ of the displacement $P_1-P_0$:
@@ -276,6 +278,17 @@ The parametrization $x=s$, $y=2s^2-1$ traces the whole parabola, once, left to r
       solution: String.raw`It is the circle of radius $2$ about $(3,-1)$: $(x-3)^2+(y+1)^2=4\left(\cos^2t+\sin^2t\right)=4$ ({{ref:fig:p-circ}}). The area is $4\pi$.
 
 {{fig:p-circ}}`
+    },
+    "p-own-cross": {
+      kind: "practice",
+      title: "A curve that crosses itself",
+      answer: "3sqrt(5)",
+      problem: String.raw`The curve $x=t^2-2t$, $y=t^3-7t$ passes through one point twice. How far is this point from the origin?`,
+      solution: String.raw`Suppose that the parameters $s\ne t$ give the same point. From $s^2-2s=t^2-2t$, $(s-t)(s+t-2)=0$, so $s+t=2$. From $s^3-7s=t^3-7t$, dividing by $s-t$ gives $s^2+st+t^2=7$, that is,
+$$(s+t)^2-st=7,\qquad st=4-7=-3.$$
+So $s$ and $t$ are the roots of $u^2-2u-3=0$, which are $3$ and $-1$.
+
+At $t=3$ the point is $(3,6)$, and at $t=-1$ it is $(1+2,-1+7)=(3,6)$ as well. Its distance from the origin is $\sqrt{9+36}=3\sqrt5$.`
     },
     "p-semi": {
       kind: "practice",

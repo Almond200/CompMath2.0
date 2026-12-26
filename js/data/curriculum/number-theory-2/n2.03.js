@@ -148,7 +148,9 @@ A primitive root also finishes a question left open in Section N2.2.2. If $(p-1)
 
 {{item:p-count37}}
 
-{{item:p-pr41}}`
+{{item:p-pr41}}
+
+{{item:p-own-prodroots}}`
     },
     "N2.3.4": {
       body: String.raw`Fix a primitive root $g$ modulo $p$. Every unit $a$ is $g^t$ for exactly one $t$ in $0\le t\le p-2$; this $t$ is the __index__ (or discrete logarithm) of $a$, written $\operatorname{ind}_g a$. Modulo $13$ with $g=2$, the table of powers in Section N2.3.2 read backward gives the indices:
@@ -226,7 +228,9 @@ Often two are needed, as when Wilson's theorem modulo the prime part of a modulu
 
 {{item:p-prod98}}
 
-{{item:p-prod1000}}`
+{{item:p-prod1000}}
+
+{{item:p-own-which}}`
     }
   },
   close: {
@@ -402,6 +406,15 @@ Two tests per candidate replaced listing up to $21$ powers. Since $5^{11}\equiv-
       answer: "12",
       solution: String.raw`By {{ref:thm-primroot}}, if $g$ is one, the primitive roots are $g^k$ with $1\le k\le36$ and $\gcd(k,36)=1$. These $k$ are the numbers up to $36$ not divisible by $2$ or $3$: $36-18-12+6=12$.`
     },
+    "p-own-prodroots": {
+      kind: "practice",
+      title: "The product of all primitive roots",
+      answer: "1",
+      problem: String.raw`Multiply together all the primitive roots of $101$ among $1,2,\dots,100$. What is the remainder when the product is divided by $101$?`,
+      solution: String.raw`Pair each primitive root with its inverse. If $g$ is a primitive root, then so is $g^{-1}$: its powers are the same units in the opposite order.
+
+No primitive root is its own inverse, since $g^2\equiv1$ would make the order at most $2$, and the order is $100$. So the primitive roots fall into pairs with product $1$, and the whole product is $\equiv1$.`
+    },
     "p-pr41": {
       kind: "practice",
       problem: String.raw`Find the smallest positive primitive root modulo $41$.`,
@@ -476,6 +489,19 @@ The factorial was large compared with the small prime powers, which it swallows,
       problem: String.raw`Find the remainder when the product of all integers from $1$ to $97$ that are coprime to $98$ is divided by $98$.`,
       answer: "97",
       solution: String.raw`$98=2\cdot7^2$, so $x^2\equiv1\pmod{98}$ has $1\cdot2=2$ solutions. By {{ref:thm-unitprod}} the product is $\equiv-1\equiv97$.`
+    },
+    "p-own-which": {
+      kind: "practice",
+      title: "Which moduli give $-1$?",
+      answer: "48",
+      problem: String.raw`For how many integers $m$ with $3\le m\le100$ is the product of all the units modulo $m$ congruent to $-1$ modulo $m$?`,
+      solution: String.raw`By {{ref:thm-unitprod}} and the remark after it, the values are $m=4$, $m=p^j$ and $m=2p^j$ with an odd prime $p$.
+
+__$p^j\le100$.__ There are $24$ odd primes below $100$. The higher powers are $9,27,81,25,49$. That makes $29$.
+
+__$2p^j\le100$.__ Now $p^j\le50$. There are $14$ odd primes below $50$, and the higher powers are $9,27,25,49$. That makes $18$.
+
+With $m=4$ the total is $29+18+1=48$.`
     },
     "p-prod1000": {
       kind: "practice",

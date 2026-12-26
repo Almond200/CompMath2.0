@@ -360,4 +360,46 @@ def _merble(n):   # the least probability of failure, by backward induction on t
 assert all(_merble(n) == F(1, 2 ** (n - 1)) for n in range(1, 13))
 V["p-hmmt13"] = "1/2^2012"
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+@lru_cache(None)
+def _rps(n):
+    if n == 1: return F(0)
+    p = Counter_()
+    for w in product(range(3), repeat=n):
+        k = set(w)
+        if len(k) == 2: a, b = sorted(k); win = a if (a - b) % 3 == 1 else b; p[w.count(win)] += 1
+    return (3**n + sum(p[k] * _rps(k) for k in p)) / F(sum(p.values()))
+from collections import Counter as Counter_
+V["p-hmmt12"] = _rps(4)
+def _ban(pl, turn):   # Ana makes the minimum of the polynomial small, Banana large
+    if len(pl) == 3: return F(pl[2]) - F(pl[1]**2, 4 * pl[0]), 100 * pl[0] + 10 * pl[1] + pl[2]
+    o = [_ban({**pl, s: v}, turn + 1) for s in range(3) if s not in pl for v in range(1, 6) if v not in pl.values()]
+    return max(o) if turn % 2 else min(o)
+V["p-hmmt20"] = _ban({}, 0)[1]
+def _assassins(top):   # survivors among positions 1..n when 1 moves; act only if 1 survives
+    alive = {1}; stable = [1]
+    for n in range(2, top + 1):
+        line = list(range(3, n + 1)) + [1]; s = {line[i - 1] for i in alive}
+        if 1 in s: alive = s
+        else: alive = set(range(1, n + 1)); stable.append(n)
+    return len(alive), stable
+V["p-pumac23"], _st = _assassins(2023); assert _st == [2**k - 1 for k in range(1, 11)]
+def _planes():   # Monte Carlo check of 7 + 13 pi / 3: pieces = 1 + planes + lines + points inside the ball
+    import random; from math import floor, pi
+    rnd = random.Random(5); tot = 0; N = 40000
+    for _ in range(N):
+        c = [rnd.random() for _ in range(3)]; near = [[k - x for k in range(-2, 4) if abs(k - x) < 1] for x in c]
+        tot += 1 + sum(map(len, near)) + sum(a*a + b*b < 1 for i, j in combinations(range(3), 2) for a in near[i] for b in near[j])
+        tot += sum(a*a + b*b + d*d < 1 for a in near[0] for b in near[1] for d in near[2])
+    assert abs(tot / N - (7 + 13 * pi / 3)) < .05; return 7 + 13 * sp.pi / 3
+V["p-hmmt19"] = _planes()
+def _rook():
+    n = lambda q: [(r, q[1]) for r in range(8) if r != q[0]] + [(q[0], c) for c in range(8) if c != q[1]]
+    sq = [q for q in product(range(8), repeat=2) if q != (7, 7)]; A = sp.zeros(2)   # by classes: on or off the target's lines
+    on = lambda q: 0 if 7 in q else 1
+    rows = {on(q): tuple(sum(m != (7, 7) and on(m) == k for m in n(q)) for k in (0, 1)) for q in sq}
+    assert all(rows[on(q)] == tuple(sum(m != (7, 7) and on(m) == k for m in n(q)) for k in (0, 1)) for q in sq)
+    M = sp.eye(2) - sp.Matrix([rows[0], rows[1]]) / 14; return M.LUsolve(sp.ones(2, 1))[1]
+V["p-hmmt15"] = _rook()
+
 finish("combinatorics-3/C3.10", V, LETTER)

@@ -189,7 +189,9 @@ A __fixed observation time__ and a __first occurrence__ are different questions.
 
 {{item:p-race}}
 
-{{item:p-three}}`
+{{item:p-three}}
+
+{{item:p-aime95}}`
     }
   },
   close: {
@@ -531,6 +533,21 @@ __Compare $HT$.__ After a head, a tail completes $HT$ and a head keeps the progr
       answer: "14",
       q: String.raw`What is the expected number of flips of a fair coin until three heads in a row appear?`,
       solution: String.raw`With $e_k$ the expected further flips after $k$ heads in a row: $e_2=1+\frac12e_0$, $e_1=1+\frac12e_2+\frac12e_0$, $e_0=1+\frac12e_1+\frac12e_0$. Then $e_0=2+e_1$, $e_1=\frac32+\frac34e_0$, so $e_0=\frac72+\frac34e_0$ and $e_0=\boxed{14}$.`
+    },
+    "p-aime95": {
+      kind: "practice",
+      slug: "1995-aime-15",
+      prompt: "Enter $m+n$.",
+      answer: "37",
+      solution: String.raw`Let $h$ be the probability that the five heads come first when the last flip was a head that began a new run, and $t$ the same when the last flip was a tail that began a new run.
+
+After a first head, the next four flips are all heads with probability $\frac1{16}$, and the run of five is complete. Otherwise a tail comes first, and it begins a run of tails. So $h=\frac1{16}+\frac{15}{16}t$.
+
+After a first tail, the next flip is a tail with probability $\frac12$, which loses, or a head that begins a new run. So $t=\frac12h$.
+
+Then $h=\frac1{16}+\frac{15}{32}h$, which gives $h=\frac2{17}$ and $t=\frac1{17}$. The first flip is a head or a tail with probability $\frac12$ each, so
+$$p=\frac12\left(\frac2{17}+\frac1{17}\right)=\frac3{34},$$
+and $m+n=\boxed{37}$.`
     },
     "p-race": {
       kind: "practice",

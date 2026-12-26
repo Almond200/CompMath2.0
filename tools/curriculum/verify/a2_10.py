@@ -346,4 +346,12 @@ assert [_cands["B"](k) for k in range(4)] == [1, 4, 12, 32] and 4 * 12 - 4 * 4 =
 assert [_cands["A"](k) for k in range(4)] == [2, 0, 8, 0] and 4 * 8 - 4 * 0 == 32
 V["c-double"] = "B"
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add():
+    from fractions import Fraction as Q
+    v = Q(1)
+    for k in range(2, 7): v *= Q(k**3 - 1, k**3 + 1)
+    return v
+V["p-hmmt07"] = _add()
+
 finish("algebra-2/A2.10", V, LETTER)

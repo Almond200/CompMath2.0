@@ -946,7 +946,7 @@ The Learn section is the twelve textbooks of the curriculum: Algebra, Geometry, 
 
 **Adding or changing a section** means: edit the chapter file, give the section its topics, `needs` and `needCards` in `curriculum/data/section-links.json`, and run the two generators. The search, topic pages, card pages, Statistics and recommendations then follow.
 
-**About this lesson (owner, 2026-12-23).** Every section shows it between its teaching and its one `### Practice` heading, under a heading of the same size: What it teaches, Before you start, In numbers, What expands on it. `aboutHtml` in `js/textbooks.js` draws it. Topics and prerequisites come from the summary, "What expands on it" is `needs` read backwards, and the numbers are counted from the chapter and the problem ratings, so nothing else is kept by hand. Learning goals stay in the specification and are not shown (owner).
+**About this section (owner, 2026-12-23).** Every section shows it between its teaching and its one `### Practice` heading, under a heading of the same size: What it teaches, Before you start, In numbers, What expands on it. `aboutHtml` in `js/textbooks.js` draws it. Topics and prerequisites come from the summary, "What expands on it" is `needs` read backwards, and the numbers are counted from the chapter and the problem ratings, so nothing else is kept by hand. Learning goals stay in the specification and are not shown (owner).
 
 **Addresses.**
 

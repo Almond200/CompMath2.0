@@ -2,6 +2,15 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**More practice for thin textbook sections, and the last small points of the audit (Claude, 2026-12-26; asked for by the owner).**
+- *Practice:* 57 problems in sections that had one or two, each with a full solution: 26 from contests, 22 of our own where the archive had nothing good, and 9 proofs in Number Theory III and Combinatorics III at the level of a hard AIME. Every answer is recomputed in the chapter's verify script.
+- *Optional section A2.1.7 (Russell's paradox)* has a worked example, three rules for a barber.
+- *Left out on purpose:* Zeckendorf's Theorem and the special segments of a trapezoid stay cards that no section teaches.
+- *Corrected key:* 2018 CMIMC Computer Science #8 is 412, not 392. The official solution takes the value for length 16 where length 14 is asked. It has a grading note, a review record and a Mark your mistake follow-up.
+- *Corrected tag:* 2019 CMIMC Combinatorics and Computer Science #8 was filed under graph coloring; it is a count of perfect matchings by inclusion and exclusion. It has a review record and a follow-up.
+- *Wording:* the app calls a numbered part of a chapter a section everywhere: "About this section", "Sections that lead here", and the search's counts and badges, which said lesson. CONVENTIONS and AUTHORING-STANDARD use the new name of the panel.
+- *Search:* "area of triangle with 3 sides" finds Heron's Formula first.
+
 **One set of text sizes, weights, corners and screen widths (Claude, 2026-12-26; the last item of the audit).** Pages look almost as they did: sizes that differed by a pixel or two are now one.
 - *Shared steps:* every text size comes from fifteen steps, every corner from five, and every weight is 400, 500, 600, 700 or 800. The layout changes at twelve screen widths instead of about twenty. The list is in CONVENTIONS §16.
 - *Headings:* the headings over panels and groups had three sizes and two weights (Practice, Arena, Learn, Statistics, the subject pages); all are now 17px bold.

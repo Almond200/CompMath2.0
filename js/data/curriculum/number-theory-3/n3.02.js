@@ -89,6 +89,8 @@ The useful form is about an odd prime $p$ that divides $a^n+1$: the order of $a$
 
 {{item:p-aime04}}
 
+{{item:p-own-never}}
+
 {{item:p-cmimc20}}`
     },
     "N3.2.2": {
@@ -453,6 +455,18 @@ Since $133=7\cdot19$ and $780=2^2\cdot3\cdot5\cdot13$, the probability $\tfrac{1
 
 For $d=6k\le99$ there are $100-d$ pairs $(i,j)$, so the count is
 $$\sum_{k=1}^{16}(100-6k)=1600-6\cdot136=\boxed{784}.$$`
+    },
+    "p-own-never": {
+      kind: "practice",
+      title: "A number that never divides $2^n-1$",
+      proof: true,
+      hints: [String.raw`Look at the smallest prime factor of $n$.`],
+      problem: String.raw`Prove that no integer $n>1$ divides $2^n-1$.`,
+      solution: String.raw`Suppose that $n>1$ and $n\mid2^n-1$. Then $n$ is odd. Let $p$ be its smallest prime factor, and let $d$ be the order of $2$ modulo $p$.
+
+Since $p\mid2^n-1$, $d$ divides $n$. By Fermat's little theorem $d$ also divides $p-1$, so $d<p$. But a divisor of $n$ that is greater than $1$ has a prime factor of $n$ in it, so it is at least $p$. So $d=1$, which says $2^1\equiv1\pmod p$, or $p\mid1$. That is impossible. $\square$
+
+The smallest prime is what makes this work: $p-1$ is then too small to share a factor with $n$.`
     },
     "p-cmimc20": {
       kind: "practice",

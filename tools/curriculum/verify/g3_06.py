@@ -477,4 +477,15 @@ ks=solve(sq(Dt+k*(At-Dt)-It)-rt**2,k); kT=[kv_ for kv_ in ks if kv_!=0][0]; Tt=s
 Ep=meet(Tt,Et,Bt,Ct_); Fp=meet(Tt,Ft,Bt,Ct_)
 V["h-bmt13"]=simplify(Abs(1/Abs(Ep[0]-Dt[0])-1/Abs(Fp[0]-Dt[0]))); assert V["h-bmt13"]==F(1,110)
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add():   # sides 8, 10 and BC chosen so that MN touches the incircle where AD does
+    def gap(a, m):
+        b, c = 10., 8.; cA = (b*b + c*c - a*a) / (2*b*c); sA = math.sqrt(1 - cA*cA); s = (a + b + c) / 2
+        r = b*c*sA / 2 / s; I = np.array([s - a, r]); B = np.array([c, 0.]); C = np.array([b*cA, b*sA]); D = B + (s - b) / a * (C - B)
+        M = np.array([m, 0.]); N_ = np.array([4*cA, 4*sA]); u = N_ - M; dist = abs(u[0]*(I - M)[1] - u[1]*(I - M)[0]) / np.linalg.norm(u) - r
+        k = (M[0]*u[1] - M[1]*u[0]) / (D[0]*u[1] - D[1]*u[0]); return dist, np.linalg.norm(k*D - I) - r
+    assert max(map(abs, gap(46 / 7, 40 / 9))) < 1e-12   # the configuration exists, with AM = 40/9
+    x = 1 / ((F(1, 4) + F(1, 10)) / 2); m = 1 / (2 / x - F(1, 8)); assert x == 9 - F(46, 14); return m.p + m.q
+V["p-pumac15"] = _add()
+
 finish("geometry-3/G3.6",V,L)

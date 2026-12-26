@@ -58,6 +58,8 @@ __Proof.__ The quantity $|S|-(\text{bad configurations})$ has mean at least $t$,
 
 {{item:p-smt25}}
 
+{{item:p-own-cut}}
+
 {{item:p-hmmt18}}`
     },
     "C3.10.2": {
@@ -117,6 +119,8 @@ Check every reachable state. A __closed class__ is a set of states that the chai
 ### Practice
 
 {{item:p-smt18}}
+
+{{item:p-hmmt12}}
 
 {{item:p-aime94}}`
     },
@@ -184,7 +188,11 @@ A __greedy__ policy compares stopping with one more step only. It can be wrong, 
 
 {{item:p-greedy}}
 
-{{item:p-minimax}}`
+{{item:p-minimax}}
+
+{{item:p-hmmt20}}
+
+{{item:p-pumac23}}`
     },
     "C3.10.6": {
       body: String.raw`### Choosing an objective
@@ -222,7 +230,9 @@ If three chords pass through one point, the third chord meets the first two at t
 
 {{item:p-nocross}}
 
-{{item:p-fifty}}`
+{{item:p-fifty}}
+
+{{item:p-hmmt19}}`
     },
     "C3.10.8": {
       body: String.raw`### Expected visits
@@ -243,7 +253,9 @@ __Proof.__ The series converges because the block bound makes the surviving mass
 
 {{item:p-visits}}
 
-{{item:p-pointer}}`
+{{item:p-pointer}}
+
+{{item:p-hmmt15}}`
     },
     "C3.10.9": {
       body: String.raw`### Deciding with information
@@ -360,6 +372,17 @@ The bound is not sharp: for $20$ disjoint copies of a complete graph on $5$ vert
 $$8-\sum_{k=1}^8\frac1k=8-\frac{761}{280}=\frac{1{,}479}{280},$$
 and $m+n=\boxed{1{,}759}$.`
     },
+    "p-own-cut": {
+      kind: "practice",
+      title: "Half of the edges across a split",
+      proof: true,
+      problem: String.raw`A graph has $m\ge1$ edges.
+1. Prove that its vertices can be split into two groups so that at least half of the edges join different groups.
+2. The graph has $2k$ vertices. Prove that the two groups can be chosen with $k$ vertices each, and with more than half of the edges joining them.`,
+      solution: String.raw`__Part 1.__ Put each vertex into one of the two groups by a fair coin. The ends of an edge land in different groups with probability $\frac12$, so by {{ref:indicators}} the expected number of edges between the groups is $\frac m2$. Some outcome is at least as large as the expected value, so some split has at least $\frac m2$ such edges.
+
+__Part 2.__ Choose the first group at random among all sets of $k$ vertices. Take an edge $uv$. Wherever $u$ is, $k$ of the other $2k-1$ vertices are in the other group, and $v$ is equally likely to be any of the $2k-1$. So the edge joins the groups with probability $\frac k{2k-1}$, and the expected number of such edges is $\frac{km}{2k-1}>\frac m2$. Some choice reaches the expected value or more. $\square$`
+    },
     "p-hmmt18": {
       kind: "practice",
       slug: "2018-hmmt-february-combinatorics-8",
@@ -454,6 +477,20 @@ The first gives $e_0=6+e_1$; with the second, $e_0=7+\frac56e_0$, so $e_0=\boxed
       answer: "3",
       q: String.raw`A fair coin is flipped until two consecutive flips agree. What is the expected number of flips?`,
       solution: String.raw`After the first flip, each new flip agrees with the previous one with probability $\frac12$, so the wait after the first flip is $2$ on average: $1+2=\boxed3$.`
+    },
+    "p-hmmt12": {
+      kind: "practice",
+      slug: "2012-hmmt-november-theme-10",
+      answer: "45/14",
+      solution: String.raw`The state is the number of players left. With $n$ players, exactly $k$ of them win the round, for $1\le k\le n-1$, when those $k$ show one move and the others show the move it beats. That has probability $\frac{3\binom nk}{3^n}$. In every other round nobody is eliminated. Let $E_n$ be the expected number of rounds from $n$ players, with $E_1=0$. From every state the game ends with positive probability, so by {{ref:absorb}} the first-step equations decide the $E_n$.
+
+__Two players.__ A round decides with probability $\frac69=\frac23$, so $E_2=\frac32$.
+
+__Three players.__ One is left with probability $\frac9{27}=\frac13$, two with probability $\frac13$, and all three with probability $\frac13$. So $E_3=1+\frac13E_3+\frac13E_2$, which gives $\frac23E_3=\frac32$ and $E_3=\frac94$.
+
+__Four players.__ One, two or three are left with probabilities $\frac{12}{81}$, $\frac{18}{81}$, $\frac{12}{81}$, that is, $\frac4{27}$, $\frac6{27}$, $\frac4{27}$. All four stay with probability $\frac{13}{27}$. So
+$$\frac{14}{27}E_4=1+\frac6{27}\cdot\frac32+\frac4{27}\cdot\frac94=\frac{27+9+9}{27},$$
+and $E_4=\boxed{\frac{45}{14}}$.`
     },
     "p-smt18": {
       kind: "practice",
@@ -551,6 +588,42 @@ $$\begin{aligned}&\frac{4\cdot\frac{17}4+4\cdot\frac{13}2+4\cdot10+9+2\cdot12+16
       problem: String.raw`You may roll a die once or twice and keep the last roll. What is the value of the game, played well?`,
       solution: String.raw`Keep a first roll of $4$ or more: $\frac{4+5+6}6+\frac36\cdot\frac72=\boxed{\frac{17}4}$, as in {{ref:e-three}}.`
     },
+    "p-hmmt20": {
+      kind: "practice",
+      slug: "2020-hmmt-november-theme-7",
+      answer: "451",
+      solution: String.raw`For positive $a_1$ the minimum of the polynomial is $M=a_3-\frac{a_2^2}{4a_1}$. Ana wants it small: a large $a_2$, a small $a_1$ and a small $a_3$. She makes the first and the last choice.
+
+__Ana starts with $a_2=5$.__ Work backwards from each answer of Banana's.
+- If Banana sets $a_1=4$, Ana's best is $a_3=1$, and $M=1-\frac{25}{16}=-\frac9{16}$.
+- If Banana sets $a_1\le3$, Ana can set $a_3\le2$. The value is at most $1-\frac{25}{12}$ for $a_1=2$ or $3$, and $2-\frac{25}4$ for $a_1=1$. All are below $-1$.
+- If Banana sets $a_3=c$, Ana sets $a_1=1$, or $a_1=2$ if $c=1$. The value is at most $4-\frac{25}4=-\frac94$.
+
+So Banana answers $a_1=4$, and this start gives $M=-\frac9{16}$.
+
+__Every other start is worse for Ana,__ because Banana can keep $M$ positive.
+- If Ana sets $a_2\le4$, Banana sets $a_1=5$, and $M\ge1-\frac{16}{20}>0$.
+- If Ana sets $a_1$, Banana sets $a_2=1$, or $a_2=2$ if $a_1=1$. In the first case $M\ge2-\frac18$, and in the second $M\ge3-1$.
+- If Ana sets $a_3$, Banana sets $a_2=1$, or $a_2=2$ if $a_3=1$. In the first case $M\ge2-\frac14$, and in the second $a_1\ge3$ and $M\ge1-\frac13$.
+
+With best play the polynomial is $4x^2+5x+1$, and $100a_1+10a_2+a_3=\boxed{451}$.`
+    },
+    "p-pumac23": {
+      kind: "practice",
+      slug: "2023-pumac-division-a-combinatorics-5",
+      answer: "1023",
+      solution: String.raw`Try small numbers. One assassin is safe. Of two, the first kills the second. Of three, the first does nothing: after a kill, the third would move next and kill the first. So $1$ and $3$ are __stable__ numbers, at which nobody kills. At $2$ somebody does.
+
+__Claim.__ If $b$ is stable, then $b+1,b+2,\dots,2b$ are not stable, and from each of them the game goes down to $b$. The next stable number is $2b+1$.
+
+Take $b+t$ assassins, numbered from the one who is about to move, with $1\le t\le b+1$. Suppose the claim is known for smaller numbers.
+
+__For $t\le b$__ assassin $1$ can kill assassin $2$. That leaves $b+t-1$, with assassin $3$ to move and assassin $1$ last in line. The game then goes down to $b$: the assassins $4,6,\dots,2t$ are killed, the second, fourth and later ones in the new line. Since $2t\le b+t$, all of these are in line before assassin $1$. So assassin $1$ survives, and must kill.
+
+__For $t=b+1$__ there are $2b+1$ assassins. If assassin $1$ killed assassin $2$, then $2b$ would be left, and the game would go down to $b$ by killing every second one in the new line $3,4,\dots,2b+1,1$. The last of those is assassin $1$. So assassin $1$ must do nothing. The next assassin is in the same situation, so nobody kills, and $2b+1$ is stable.
+
+The stable numbers are $1,3,7,15,\dots$, one less than the powers of $2$. From $2023$ the game goes down to the largest stable number that is at most $2023$, which is $2^{10}-1=\boxed{1023}$.`
+    },
     "p-minimax": {
       kind: "practice",
       title: "A coin or an opponent",
@@ -612,6 +685,21 @@ So $5$ of the $15$ pairings have no crossing, and the probability is $\boxed{\fr
 
 {{fig:p-nocross}}`
     },
+    "p-hmmt19": {
+      kind: "practice",
+      slug: "2019-hmmt-november-theme-10",
+      answer: "7+13pi/3",
+      solution: String.raw`The count of regions by chords works one dimension higher. Add the planes that meet the ball one at a time. A new plane cuts the ball in a disk, and the earlier planes cut that disk into some regions. Each region of the disk splits one piece in two. By {{ref:chords}}, the disk has $1$ region, plus $1$ for each earlier plane that meets it in a chord, plus $1$ for each crossing point of two such chords. Adding over all the planes counts each line in which two planes meet and each point in which three planes meet once, when its last plane arrives. So
+$$\text{pieces}=1+(\text{planes})+(\text{lines})+(\text{points}),$$
+where only those that pass through the inside of the ball count. (At most one plane of each of the three directions passes through any point, so no point is counted more than once.)
+
+The radius is $1$, and the center is uniform in a unit cube. Take the expected values by linearity.
+- __Planes.__ In each of the three directions the planes are $1$ apart and the ball has width $2$, so exactly $2$ planes meet it. That is $6$.
+- __Lines.__ Look along the lines of one direction. They become the points with integer coordinates in a plane, and the ball becomes a disk of area $\pi$ in a random position. The expected number of such points in the disk is its area $\pi$. For three directions that is $3\pi$.
+- __Points.__ In the same way the expected number of integer points in the ball is its volume $\frac{4\pi}3$.
+
+The expected number of pieces is $1+6+3\pi+\frac{4\pi}3=\boxed{7+\frac{13\pi}3}$.`
+    },
     "p-fifty": {
       kind: "practice",
       title: "More than fifty regions",
@@ -637,6 +725,18 @@ $$v_1=1+\tfrac12v_2,\qquad v_2=\tfrac12v_1+\tfrac12v_3,\qquad v_3=\tfrac12v_2.$$
 Put the first and third into the second: $v_2=\frac12+\frac14v_2+\frac14v_2$, so $v_2=1$, and then $v_1=\frac32$ and $v_3=\boxed{\frac12}$.
 
 These are the entries of the row of $1$ in $(I-Q)^{-1}$. Their sum $\frac32+1+\frac12=3$ is the expected time to stop, which agrees with $k(m-k)=1\cdot3$ for the fair walk.`
+    },
+    "p-hmmt15": {
+      kind: "practice",
+      slug: "2015-hmmt-november-theme-8",
+      answer: "70",
+      solution: String.raw`Every square has $14$ squares that lead to it and leads to $14$, each with probability $\frac1{14}$. So the probabilities of arriving at a square add up to $1$, and {{ref:visits}} applies to the $64$ squares: from any square, the expected time to return to it is $64$.
+
+__From the row or column of the target.__ Start at the target corner itself. The first move goes to a square in its row or column, and by symmetry the expected time $h$ from there to the target is the same for all $14$ of them. So $64=1+h$, and $h=63$.
+
+__From the start.__ The lower left corner shares no row or column with the target. From any such square, one move along the row and one along the column reach the target's row or column, $2$ of the $14$ moves. The other $12$ lead to squares of the same kind. So the expected time to reach the row or column of the target is $\frac{14}2=7$, and then $63$ more are needed.
+
+The expected time is $7+63=\boxed{70}$ minutes.`
     },
     "p-pointer": {
       kind: "practice",
@@ -788,5 +888,5 @@ __The payoff.__ $h_1=\frac47+\frac23h_2$ and $h_2=\frac67+\frac13h_1$. Then $h_1
   },
   review: { title: "Review Problems", items: ["r-couples", "r-ruin", "r-stop", "r-twelve"] },
   challenge: { title: "Challenge Problems", items: ["h-guess", "h-redblack", "h-cond"] },
-  marks: { hard: ["p-hmmt18"] }
+  marks: { hard: ["p-hmmt18", "p-hmmt19"] }
 };
