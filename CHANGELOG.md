@@ -4,7 +4,7 @@
 - *Textbooks:* Checkpoint 5.5 of Number Theory II asks where the theorem applies directly, since one other choice works after regrouping. A2.9.1 and C1.1.1 say that examples can prove a statement when they cover every case.
 - *Problems:* the solutions of 2024 Duke #1 and 2026 Duke #10 are more exact.
 - *Cards:* a card without contest problems points to its own exercises.
-- *Tools:* one rule checks typed answers in chapters, front matter and volume reviews; a share of the browser checks that doesn't exist is refused; a changed answer key rebuilds the solution files; revising a solution keeps the old sources. The chapter packets name the copies linked earlier today.
+- *Tools:* one rule checks typed answers in chapters, front matter and volume reviews; a share of the browser checks that doesn't exist is refused; a changed answer key rebuilds the solution files; revising a solution keeps the old sources. When a file can't load, the app logs the failure once, as before (GitHub's browser checks found the second one). The chapter packets name the copies linked earlier today.
 
 **The friend's follow-up audit, first two parts (Claude, 2026-12-26; owner's request).** Each finding was checked first.
 - *One question in two papers is one problem.* 926 more copies are linked (1,655 in all), as the AMC 10 and 12 ones already were: divisions of one day at MBMT, PUMaC, CMIMC and Utah, the CEMC contests, SMT, HMMT, six AMC pairs with other wording, and ten questions used again in a later paper. A set no longer holds both copies, and an attempt on one counts for the other. About 50 pairs had different ratings, topics or cards; each question now has one of each. `node tools/check-twins.cjs --check` keeps it so.
