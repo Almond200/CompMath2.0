@@ -4817,7 +4817,7 @@
   // Practice: its sets and mocks, the answer box, results, and the study suggestions made from them. In js/practice-page.js.
   const {
     cancelPracticeFinishConfirm, isMock, practiceSetLabel, hasMockAnswer, isVoidedProblem, externalPracticePrompt,
-    practiceEligible, practiceFamsHtml, pastPapers, exactAnswerHtml, practiceMathKeysHtml, wirePracticeMathKeys,
+    practiceEligible, practiceFamsHtml, pastPapers, exactAnswerHtml, practiceMathKeysHtml, wirePracticeMathKeys, showNumberTip,
     mockPracticePanelHtml, wireMockPractice, savePractice, pausePractice, onPracticeSet, pullPractice,
     pastPracticeHtml, wirePracticeHistory, studyEventIncluded, studyReviewHash, mistakeReviewHtml,
     studyTypeFilterHtml, nextStepsHtml, wireMistakeReview, practiceExplanationHtml, practiceExactLabel,
@@ -4927,7 +4927,7 @@
       studyCardPractice: (id, elo) => cardPracticeLink(id, "Practice this card", undefined, elo),
       loadExplanation: p => Promise.all(solutionRequirements([p.year])),
       showPrompt: (p, hideCredit) => showStatement(p, ".arena-st", true, hideCredit),
-      choices: practiceAnswerChoices, exactLabel: practiceExactLabel, keypad: practiceMathKeysHtml, wireKeys: wirePracticeMathKeys,
+      choices: practiceAnswerChoices, exactLabel: practiceExactLabel, keypad: practiceMathKeysHtml, wireKeys: wirePracticeMathKeys, showNumberTip,
       answerHtml: exactAnswerHtml, renderMath, confirm: appConfirm, openDialog: appDialog, refresh: render
     };
   }

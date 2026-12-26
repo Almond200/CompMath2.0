@@ -1583,6 +1583,19 @@
     set.answers[slug] = text;
     return true;
   }
+  // A number typed with a unit, a word or a variable ("12 ways", "y=2x") for a key made only of
+  // numbers. Practice and Arena ask for the number alone instead of marking it wrong without a word.
+  const NUMBER_FORMATS = [undefined, 'set', 'sequence', 'tuple', 'tuple-set', 'percent', 'complex', 'complex-set'];
+  const NAMED_NOTATIONS = ['letter-list', 'fibonacci', 'repunit', 'smt-2014-recurrence'];
+  function wantsNumberOnly(slug, value) {
+    const exact = exactKey(slug), text = String(value || '').trim();
+    if (!text || !exact || !NUMBER_FORMATS.includes(exact.format) || Array.isArray(exact.notation) || NAMED_NOTATIONS.includes(exact.notation)) return false;
+    try {
+      const parts = exact.alternatives ? splitExactList(text, exact.format === 'sequence' ? ';' : ',') : [text];
+      parts.forEach(part => exactValues(part, exact.format, exact.notation));
+      return false;
+    } catch (err) { return !!symbolicTex(text); }
+  }
   function result(set, slug) {
     if (voidReason(slug)) return 'Voided';
     if (!set.answers[slug]) return 'Unanswered';
@@ -1608,7 +1621,7 @@
     return true;
   }
   const api = { KEY, read, open, sync, save, create, createMock, checkpoint, pause, resume, finish, timeLeft, pairWindow, submitPair, exactKey, voidReason,
-    officialKey, choiceAnswers, allowsMultipleChoices, needsSelfCheck, exactTex, answer, result, selfMark };
+    officialKey, choiceAnswers, allowsMultipleChoices, needsSelfCheck, exactTex, answer, wantsNumberOnly, result, selfMark };
   if (typeof module !== 'undefined') module.exports = api;
   else root.PracticeSessions = api;
 })(typeof window === 'undefined' ? globalThis : window);
