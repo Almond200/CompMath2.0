@@ -17,7 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | Brief solutions for the problems with none on their page or in a lesson: HMMT, PUMaC, SMT and BMT first, then the rest | `claude/project-thread-jmwy24` | 2026-12-26 | In progress; AHSME 1993 to 1999 done |
+| Claude | Brief solutions for the problems with none on their page or in a lesson: HMMT, PUMaC, SMT and BMT first, then the rest | `claude/project-thread-jmwy24` | 2026-12-26 | In progress; what is done is in PLAN.md, "Asked for" |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.
 
