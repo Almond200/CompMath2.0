@@ -1,5 +1,7 @@
 # Changelog
 
+**Settings (Claude, 2026-12-26; owner's request).** The note under Import progress ("Exported.") has more room above and below it.
+
 **The friend's audit, last part (Claude, 2026-12-26; owner's request).** Ten textbook sections that taught something new without a checkpoint now have one. In the repository, a misspelled browser check, an unreadable data file and a failed version bump now stop with a message instead of passing; the textbook checks try what a student types; the README's counts are right; and CONTRIBUTING lists how each kind of file reaches the browser. Rule for edited problems (owner): bulk moves and renames, voided problems and spelling fixes need no follow-up on each problem.
 
 **The friend's audit, technical and learning parts (Claude, 2026-12-25; owner's request).** Each finding was checked first; nearly all were right. The table is in AUDITS.md, "Audit by the owner's friend". The main changes:

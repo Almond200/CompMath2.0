@@ -1561,6 +1561,7 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
 }
 
 .settings-hint { font-size: var(--fs-sm); color: var(--text-faint); margin: 9px 0 0; }
+.settings-hint.progress-msg { margin: var(--sp-3) 0 var(--sp-4); }   /* "Exported." has room above and below */
 
 /* ---------- Settings page ----------
    Reuses the filter modal's group headings so the page reads as part of the same app. Each
