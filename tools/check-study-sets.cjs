@@ -8,6 +8,7 @@
 const fs = require("fs"), path = require("path"), root = path.dirname(__dirname);
 global.window = {};
 require(path.join(root, "js/data/study-sets.js"));
+require(path.join(root, "js/data/study-figures.js"));
 const { quizzes, packs } = window.MATH_STUDY_SETS;
 const s = d => Math.sin(d * Math.PI / 180), c = d => Math.cos(d * Math.PI / 180), t = d => Math.tan(d * Math.PI / 180);
 const isPrime = n => { if (n < 2) return false; for (let i = 2; i * i <= n; i++) if (n % i === 0) return false; return true; };
@@ -31,7 +32,7 @@ const VALUES = {
   "trig-values": [s(15), c(15), t(15), s(75), c(75), t(75), s(18), c(72), c(36), s(54), t(22.5), t(67.5), s(105), c(105), c(144), s(15)*c(15), c(15)**2-s(15)**2],
   "right-triangles": [13, 17, Math.hypot(7,24), Math.hypot(20,21), Math.hypot(9,40), Math.sqrt(37*37-144), Math.sqrt(61*61-121), 10, Math.sqrt(15*15-81), Math.hypot(15,20), Math.hypot(10,24), w3, 1/s(60),
     5*Math.SQRT2, Math.SQRT2, Math.sqrt(4*9), 9, 10/2, 3*4/5, (3+4-5)/2, (5+12-13)/2, 4*s(15)*c(15)],
-  "squares-and-powers": [11**2, 12**2, 13**2, 14**2, 15**2, 16**2, 17**2, 18**2, 19**2, 21**2, 22**2, 23**2, 24**2, 25**2, 65**2, 111**2, 6**3, 7**3, 8**3, 9**3, 11**3, 12**3, 13**3, 15**3, 2**7, 2**10, 2**11, 2**12,
+  "squares-and-powers": [11**2, 12**2, 13**2, 14**2, 15**2, 16**2, 17**2, 18**2, 19**2, 21**2, 22**2, 23**2, 24**2, 25**2, 65**2, 111**2, 6**3, 7**3, 8**3, 9**3, 11**3, 12**3, 13**3, 15**3, 2**7, 2**8, 2**9, 2**10, 2**11, 2**12,
     2**13, 2**16, 2**20, 3**4, 3**5, 3**7, 5**5, 5**6, 6**4, 6**5, 7**4, 9**4, 11**4],
   "primes-and-factors": ["prime", "prime", "prime", "prime", "not prime", "not prime", "not prime", "not prime", "not prime", "not prime", 1001, 37, 2021, 3599, sum(1,60,k=>60%k?0:1), sum(1,100,k=>100%k?0:1),
     sum(1,360,k=>360%k?0:1), x=>sum(1,x,k=>x%k?0:1)===3, sum(1,49,n=>isPrime(n)?1:0), sum(1,99,n=>isPrime(n)?1:0), Array.from({length:600},(_,k)=>k+1).filter(n=>sum(1,n-1,k=>n%k?0:k)===n)[2]],
@@ -50,7 +51,7 @@ const VALUES = {
   "divisibility": [x=>x%11===0, x=>x%9===0, x=>x%6===0, x=>x%4===0, x=>x%8===0, x=>x%7===0, x=>x%1001===0, 1234%9, Number(10n**20n%9n), Number(10n**15n%11n), Number(7n**2026n%10n), Number(2n**100n%10n),
     Number(3n**100n%10n), Number(9n**99n%10n), x=>![...Array(10).keys()].some(n=>n*n%10===x), x=>x===1, 60, [...Array(3000).keys()].find(n=>n&&[...Array(10).keys()].every(k=>n%(k+1)===0)),
     [...Array(200).keys()].find(n=>n>1&&n%4===1&&n%5===1&&n%6===1), 6, [1,2,3,4,5,6,7,8].map(n=>n*(n+1)*(n+2)*(n+3)*(n+4)).reduce(function g(x,y){return y?g(y,x%y):x;}),
-    sum(1,12,n=>n%2&&n%3?1:0), sum(1,100,n=>n%2&&n%5?1:0), Math.floor(100/7), Array.from({length:100},(_,k)=>k+1).reduce((x,k)=>x*k%101,1)],
+    sum(1,12,n=>n%2&&n%3?1:0), sum(1,100,n=>n%2&&n%5?1:0), Math.floor(100/7), x=>![...Array(8).keys()].some(n=>Number.isInteger(Math.sqrt(x-n*n))), Array.from({length:100},(_,k)=>k+1).reduce((x,k)=>x*k%101,1)],
   "dice-coins-and-cards": [dice((a,b)=>a+b===7), dice((a,b)=>a+b===11), dice((a,b)=>a+b===10), dice((a,b)=>a===b), dice((a,b)=>a===6||b===6), 120/216, 21/6, 6, (5/6)**3, coins(3,h=>h===2), coins(3,h=>h===0||h===3),
     coins(4,h=>h===2), coins(5,h=>h>0), 1/sum(1,7,()=>1), 6/4*4, sum(0,60,k=>.5*.25**k), 12/52, 16/52, 3/51, 12/51, C(4,2)/C(52,2),
     [...Array(200).keys()].find(n=>Array.from({length:n},(_,k)=>1-k/365).reduce((x,y)=>x*y,1)<.5), orders('01234').reduce((n,x)=>n+[...x].filter((d,i)=>+d===i).length,0)/120],
@@ -276,8 +277,8 @@ for (const pack of packs) for (const { name, card } of pack.items) if (!sources.
 }
 {
   // Logs, probability, solids, sequences, remainders
-  const L = (b, x) => Math.log(x) / Math.log(b); eq(5 ** L(5, 7), 7, "log undone"); eq(1 / L(3, 60) + 1 / L(5, 60), L(60, 15), "sum of reciprocals"); eq(8 ** (2 / 3), Math.cbrt(64), "fractional exponent");
-  eq(sum(0, 300, i => .3 * .7 ** (2 * i)), 1 / (2 - .3), "taking turns"); let fair = [0, 0, 1, 0, 0, 0, 0]; for (let i = 0; i < 2000; i++) fair = fair.map((_, j) => j === 0 || j === 6 ? fair[j] + (fair[j ? 5 : 1] / 2) : (j > 1 ? fair[j - 1] / 2 : 0) + (j < 5 ? fair[j + 1] / 2 : 0)); eq(fair[6], 2 / 6, "gambler's ruin");
+  const L = (b, x) => Math.log(x) / Math.log(b); eq(5 ** L(5, 7), 7, "log undone"); eq(8 ** (2 / 3), Math.cbrt(64), "fractional exponent");
+  let fair = [0, 0, 1, 0, 0, 0, 0]; for (let i = 0; i < 2000; i++) fair = fair.map((_, j) => j === 0 || j === 6 ? fair[j] + (fair[j ? 5 : 1] / 2) : (j > 1 ? fair[j - 1] / 2 : 0) + (j < 5 ? fair[j + 1] / 2 : 0)); eq(fair[6], 2 / 6, "gambler's ruin");
   eq(sum(1, 6, i => dice((p, q) => Math.max(p, q) >= i)), 161 / 36, "expected value from the tails"); eq(sum(0, 199, i => 3 * ((i + .5) / 200) ** 3 / 200).toFixed(3), 3 / 4, "largest of several");
   // The corners (1,0,0), (-1,0,0), (0,1,0) ... form an octahedron with edge sqrt 2 and volume 4/3; (1,1,1), (1,-1,-1), ... a tetrahedron with edge 2 sqrt 2 around radius sqrt 3.
   eq(Math.SQRT2 ** 3 * Math.SQRT2 / 3, 4 / 3, "octahedron"); eq(2 * Math.SQRT2 * Math.sqrt(6) / 4, Math.sqrt(3), "sphere around a tetrahedron"); eq(3 * 8 / 24, 1, "sphere inside a cube with edge 2");
@@ -285,8 +286,11 @@ for (const pack of packs) for (const { name, card } of pack.items) if (!sources.
   const side = [Math.hypot(2, 3), Math.hypot(3, 6), Math.hypot(6, 2)]; eq(heron(...side) ** 2, 3 ** 2 + 9 ** 2 + 6 ** 2, "de Gua"); eq(heron(...side) * (6 / Math.sqrt(14)) / 3, 2 * 3 * 6 / 6, "point and plane");
   const F = [0, 1]; for (let i = 2; i < 20; i++) F.push(F[i - 1] + F[i - 2]); eq(sum(1, 9, i => F[i]), F[11] - 1, "sum of Fibonacci numbers"); eq(sum(1, 9, i => F[i] ** 2), F[9] * F[10], "squared Fibonacci numbers");
   eq(F[12], (((1 + Math.sqrt(5)) / 2) ** 12 - ((1 - Math.sqrt(5)) / 2) ** 12) / Math.sqrt(5), "Binet"); eq(sum(1, 12, i => i * (i + 1) / 2), 12 * 13 * 14 / 6, "sum of triangular numbers"); eq(sum(1, 6, i => i * f(i)), f(7) - 1, "factorials that cancel");
+  // x^3 - 2x^2 - 5x + 6 has the roots 1, -2 and 3.
+  for (const x of [1, -2, 3]) eq(x ** 3 - 2 * x * x - 5 * x + 6, 0, "a cubic's roots"); eq(1 - 2 + 3, 2, "sum of a cubic's roots"); eq(1 * -2 + -2 * 3 + 3 * 1, -5, "products in pairs"); eq(1 * -2 * 3, -6, "product of a cubic's roots");
+  eq(3 * 3 + 8 * 8, 11 ** 2 - 2 * 24, "squares from the sum and product"); eq(8 * 15 * 17 / 4 / 60, 17 / 2, "circumradius of a right triangle"); eq(2 * Math.cos(.7) * Math.cos(.4), Math.cos(.3) + Math.cos(1.1), "product of two cosines");
   let p = 1, q = 7; for (let i = 0; i < 6; i++) [p, q] = [q, 5 * q - 6 * p]; eq(p, 5 * 3 ** 6 - 4 * 2 ** 6, "linear recurrence"); eq([5, 8, 11, 14, 17].length, (17 - 5) / 3 + 1, "number of terms");
-  for (let i = 1; i < 40; i += 2) eq(i * i % 8, 1, "odd squares modulo 8"); for (const i of [5, 13, 17, 29, 37, 41, 3, 7, 11, 19, 23, 31]) eq(+[...Array(7).keys()].some(j => Number.isInteger(Math.sqrt(i - j * j))), +(i % 4 === 1), "sums of two squares");
+  for (const i of [5, 13, 17, 29, 37, 41, 3, 7, 11, 19, 23, 31]) eq(+[...Array(7).keys()].some(j => Number.isInteger(Math.sqrt(i - j * j))), +(i % 4 === 1), "sums of two squares");
   eq(sum(0, 34, i => i % 5 === 3 && i % 7 === 2 ? 1 : 0), 1, "Chinese remainder theorem"); eq((5 ** 2 - 2 ** 2) ** 2 + 20 ** 2, 29 ** 2, "Pythagorean triples"); eq(3 * 3 ** 5 % 7, 1, "modular inverse");
 }
 // The numbers quoted in the explanations and notes: every equation without letters holds on both sides, and what "It is" names is the answer.
@@ -313,6 +317,19 @@ for (const pack of packs) for (const { name, card } of pack.items) if (!sources.
     if (process.argv.includes("--tried") && item.why && !/\$[^$]*=/.test(text) && !said) console.log("  by eye:", id, "|", item.q, "|", text);
   });
   if (process.argv.includes("--tried")) console.log(tried, "equations tried");
+}
+// The drawings: each one is used, exists, and stays inside the canvas that all of them share.
+{
+  const figures = window.MATH_STUDY_FIGURES, used = new Set([...quizzes, ...packs].flatMap(set => set.items.map(item => item.fig).filter(Boolean)));
+  used.forEach(name => { if (!figures[name]) fail(name, "is not a drawing in js/data/study-figures.js"); });
+  Object.entries(figures).forEach(([name, svg]) => {
+    if (!used.has(name)) fail(name, "is a drawing that nothing uses");
+    const [, w, h] = svg.match(/viewBox="0 0 (\d+) (\d+)"/).map(Number), xs = [], ys = [], put = (x, y, far) => { xs.push(+x - far, +x + far); ys.push(+y - far, +y + far); };
+    for (const [, x, y, r] of svg.matchAll(/cx="([^"]+)" cy="([^"]+)" r="([^"]+)"/g)) put(x, y, +r);
+    for (const [, x, y] of svg.matchAll(/<text[^>]* x="([^"]+)" y="([^"]+)"/g)) put(x, y, 7);
+    for (const [, d] of svg.matchAll(/ d="([^"]+)"/g)) for (const [, x, y] of d.replace(/A\S+ \S+ \S+ \S+ \S+ /g, "L").matchAll(/[ML](-?[\d.]+) (-?[\d.]+)/g)) put(x, y, 0);
+    if (w !== 260 || h !== 160 || Math.min(...xs) < 0 || Math.min(...ys) < 0 || Math.max(...xs) > w || Math.max(...ys) > h) fail(name, `leaves its canvas: ${[Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)].map(Math.round)}`);
+  });
 }
 console.log(bad ? `${bad} wrong` : `OK - ${questions} quiz questions and ${packs.reduce((n, pack) => n + pack.items.length, 0)} flashcards checked`);
 process.exit(bad ? 1 : 0);

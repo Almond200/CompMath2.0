@@ -2,6 +2,15 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Clearer flashcards, drawings, and one size for every card (Claude, 2026-12-26; asked for by the owner).** The last part of the round that made quizzes and flashcards quick.
+- *Drawings:* 21 cards and 7 quiz questions have one, such as Ceva's theorem, the tangent and secant, and the circle in the gap between two others. It shows on the page before a set, on both sides of the card and at the end.
+- *One size:* every card is as large as every other, front and back, in all packs, before a pack starts and while it runs. A new browser check measures all of them at four window sizes.
+- *Cards:* each asks for one thing now. 11 were fixed, 6 taken out because they were a procedure or a fact for a quiz, and 11 added for formulas that only a note mentioned, such as the double angle from the cosine alone and the common outer tangent. That makes 192.
+- *Three more quiz questions:* 2⁸, 2⁹, and which number is not the sum of two perfect squares. That makes 368.
+- *A card you want again* returns after four others and once more at the end, not only at the end. Its button says Again this round.
+- *Before a pack:* the list shows each card's question, the cards have the heading Look through the cards, and the choice Name only is gone, because a name alone doesn't say what to recall.
+- *Rules:* CONVENTIONS §16 has what a card asks, the drawings and the card size.
+
 **Generate a mock: no needless checkboxes (Claude, 2026-12-26; asked for by the owner).** With AMC 8 only, AMC 10 only, AMC 12 only or AIME only chosen, No trigonometry, No calculus and Only problems shown in the app are gone: those contests have no calculus, and all their problems are shown in the app. The boxes come back with Contests you choose, with the ticks they had, and do nothing while they are hidden. One AMC 10 problem with trigonometry that the box used to leave out can now appear in an AMC 10 only mock.
 
 **Flashcards: a sideways flip, the top card goes to the back, honest words (Claude, 2026-12-26; asked for by the owner).** A card turns over left to right. Going to another card, the top one slides out and goes in under the stack, before a pack starts and while it runs, and Previous brings it back; with reduced motion set on the device there is none. "Continue, 1 of 16 known" is now "1 of 16 viewed" and counts the cards seen so far. The same check changed four other lines that said more than the app can know: "4 of 17 known" (now "done"), "You knew every one the first time" ("You marked every card Got it the first time"), "These took more than one try" ("You wanted to see these again") and "This pack teaches" ("This pack covers"). The button "Practice the 3 you missed" says "Go through these 3 again" after a pack.

@@ -18,7 +18,7 @@ How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand 
 - **The problems** are filed in the topic tree, rated and, except for a few, keyed. Special:Statistics in the app has the current counts.
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
-**New on Learn:** 15 Quizzes and 12 Flashcard packs, asked for by the owner on 2026-12-26 (CONVENTIONS §16, "Quizzes and Flashcards"). Their second version, with a page before each set, options and See all, is from the same day. On the same day the owner asked for quick sets: quizzes for instant recall, flashcards for formulas, and drawings where they help (WHO-DOES-WHAT.md; CHANGELOG). The owner has not called them final; start nothing more on them, new sets included, until asked.
+**New on Learn:** 15 Quizzes (368 questions) and 12 Flashcard packs (192 cards), asked for by the owner on 2026-12-26 (CONVENTIONS §16, "Quizzes and Flashcards"; CHANGELOG). The round that made them quick is finished: quizzes for instant recall, flashcards for formulas, drawings where they help, one size for every card. The owner has not called them final; start nothing more on them, new sets included, until asked.
 
 **Clear instructions (2026-12-26):** every point of the instructions audit is fixed (CHANGELOG, "Clearer words across the app"); CONVENTIONS §16, "One name for each thing", has the names to use.
 

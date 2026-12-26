@@ -184,6 +184,7 @@ js/textbooks.js                the textbooks (Learn): pages, answers and book se
 js/textbook-progress.js        the textbooks' saved progress
 js/study-sets.js               Quizzes and Flashcards (Learn): their panels, See all, the page before a set, and the set
 js/data/study-sets.js          their questions, answers and formulas
+js/data/study-figures.js       the drawings on their cards and questions
 js/arena.js, js/arena-view.js  Arena: its ratings and choice of problems, and its pages
 js/learning-activity.js        one record of what was practised, across Arena, Learn and Practice
 js/study-storage.js            saved study activity (IndexedDB), shared by Arena and Practice
@@ -226,6 +227,7 @@ tools/check-links.cjs          browser check that every kind of link underlines 
 tools/check-practice-actions.cjs browser checks for finish confirmation and answer clearing
 tools/label-audit.html         the page check-labels drives; #show draws every offending figure
 tools/check-study-sets.cjs     computes every quiz answer and flashcard formula on Learn again
+tools/check-study-look.cjs     measures every flashcard in a browser: one size, and its content fits
 tools/check-lists.py           list ids resolve, every route is complete, Connected formulas resolve
 tools/check-topics.py          every card carries a topic chip, and no subsection title awards a wrong one
 tools/check-lab.sh             parse-checks the inline script of each lab page
