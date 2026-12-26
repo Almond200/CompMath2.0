@@ -25,6 +25,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | The last small points of the audit: practice for thin textbook sections, proof problems, one corrected key; and a read-only scan for sections that only house a card | [#825](https://github.com/Almond200/CompMath2.0/pull/825) and the one after it | 2026-12-26 |
 | Claude | The technical, learning and cleanup audit, and its fixes | [#810](https://github.com/Almond200/CompMath2.0/pull/810) to [#823](https://github.com/Almond200/CompMath2.0/pull/823) and the one after it | 2026-12-26 |
 | Claude | The follow-up audit by the owner's friend: each finding checked, and what holds fixed | [#807](https://github.com/Almond200/CompMath2.0/pull/807) and the one after it | 2026-12-26 |
 | Claude | Brief solutions, with the full treatment, for the 232 problems that had none anywhere | [#803](https://github.com/Almond200/CompMath2.0/pull/803), [#804](https://github.com/Almond200/CompMath2.0/pull/804), [#805](https://github.com/Almond200/CompMath2.0/pull/805) and the one after it | 2026-12-26 |
