@@ -1035,9 +1035,9 @@ window.AppContestPages = function (app) {
   function studyMoreHtml(p) {
     const volume = problemVolume(p);
     const ids = [...new Set([...p.cards, ...p.alternateCards])];
-    // The section that solves the problem is already linked beside the solution.
-    const solved = String(p.textbookPlace).split("#")[0];
-    const lessons = ids.map(fid => lessonForCard(fid, volume)).filter(x => x && x.code !== solved);
+    // The section that solves the problem may be linked beside the solution too: that link opens at the
+    // problem, this one at the start of the lesson (owner, 2026-12-26).
+    const lessons = ids.map(fid => lessonForCard(fid, volume)).filter(Boolean);
     const links = [...new Set(lessons.map(studyLessonLink))];
     return links.length ? `<div class="chain-study"><h4 class="chain-study-h">Study a concept more</h4><div class="chain-study-links">${links.join("")}</div></div>` : "";
   }

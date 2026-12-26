@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**A lesson can stand under Study a concept more as well as beside the solution (Claude, 2026-12-26; asked for by the owner).** A problem page left a lesson out of Study a concept more when "Full solution in the textbook" already linked it. The two links serve different readers: the one beside the solution opens the lesson at the problem, and the one at the foot opens it at the start, to learn the idea. So the lesson is now listed in both places. On pages like 2016 AMC 12A #12, where it was the only lesson, the whole section had been missing.
+
 **Three repairs from testing what had not been tested (Claude, 2026-12-26; asked for by the owner).** A full AIME placement, timers running out, every textbook section and Safari's engine (WebKitGTK, not Safari itself) were tried first. What they turned up:
 - *A letter in the textbooks:* where a problem asks for the letter of a choice (about 4,250 problems), the choice's value was marked wrong: "-2" for (E) −2. It now gets "This answer cannot be read yet. Enter the letter of your choice, not its value." and is no try. "E." and "Choice E" count as the letter. A value marked wrong earlier shows no verdict any more.
 - *Time running out in Arena:* when a rated set ends while the student is on another page, a note at the foot of the screen says so for 9 seconds. A running set is also watched after a reload outside Arena; before, it was graded only at the next visit to Arena.
