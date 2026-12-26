@@ -51,6 +51,8 @@ function valueOf(tex) {
     .replace(/[{}]/g, "").replace(/\\cdot/g, "*").replace(/(\d)\\(?=sqrt|pi)/g, "$1*\\").replace(/\\sqrt(\d)/g, "Math.sqrt($1)").replace(/\\pi/g, "Math.PI"));
 }
 let questions = 0;
+const drawings = [...quizzes, ...packs].map(({ art }) => art.join("|"));
+drawings.forEach((art, i) => { if (drawings.indexOf(art) !== i) fail([...quizzes, ...packs][i].id, "has the drawing of another set"); });
 for (const quiz of quizzes) {
   if (VALUES[quiz.id]?.length !== quiz.items.length) { fail(quiz.id, "needs one value for each question"); continue; }
   quiz.items.forEach(({ q, a }, i) => {

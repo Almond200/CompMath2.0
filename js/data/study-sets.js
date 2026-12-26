@@ -6,11 +6,12 @@
 // A pack: eight formulas to recall. `q` asks for one, `given` is an expression shown with the question, `f` is the
 // formula, `note` says what the letters mean or when it applies, and `card` is the reference card it comes from.
 // In the texts, math stands between dollar signs. tools/check-study-sets.cjs computes every answer again.
+// `art` is the set's own small drawing, in a square of 100 by 100: thin lines, thick lines, dots. No two sets share one.
 (() => {
 const tex = String.raw;
 window.MATH_STUDY_SETS = {
   quizzes: [
-    { id: "trig-values", name: "Trig values", about: "Exact values from 0° to 180°", subject: "algebra", art: "trig", ask: "What is the exact value?",
+    { id: "trig-values", name: "Trig values", about: "Exact values from 0° to 180°", subject: "algebra", art: ["M10 50H90", "M10 50C20 6 40 6 50 50S80 94 90 50", ""], ask: "What is the exact value?",
       items: [
         { q: tex`\sin 30^\circ`, a: [tex`\frac12`, tex`\frac{\sqrt3}2`, tex`\frac{\sqrt2}2`, tex`\frac{\sqrt3}3`],
           why: "In a 30-60-90 triangle, the side across from 30° is half the hypotenuse." },
@@ -33,7 +34,7 @@ window.MATH_STUDY_SETS = {
         { q: tex`\tan 150^\circ`, a: [tex`-\frac{\sqrt3}3`, tex`\frac{\sqrt3}3`, tex`-\sqrt3`, tex`-\frac{\sqrt3}2`],
           why: "It is the opposite of tan 30°." }
       ] },
-    { id: "right-triangles", name: "Right triangles", about: "Triples and special triangles", subject: "geometry", art: "tri",
+    { id: "right-triangles", name: "Right triangles", about: "Triples and special triangles", subject: "geometry", art: ["M18 66H34V82", "M18 82V18L86 82Z", ""],
       items: [
         { q: "Legs 5 and 12. How long is the hypotenuse?", a: ["13", "14", "15", "17"],
           why: "The 5-12-13 triple." },
@@ -56,7 +57,7 @@ window.MATH_STUDY_SETS = {
         { q: "A 45-45-90 triangle has legs of 1. How long is the hypotenuse?", a: [tex`\sqrt2`, tex`\sqrt3`, "2", tex`\frac{\sqrt2}2`],
           why: tex`$1^2+1^2=2$, so the hypotenuse is $\sqrt2$.` }
       ] },
-    { id: "squares-and-powers", name: "Squares and powers", about: "The powers worth knowing cold", subject: "algebra", art: "pow", ask: "What is the value?",
+    { id: "squares-and-powers", name: "Squares and powers", about: "The powers worth knowing cold", subject: "algebra", art: ["", "M10 36H62V88H10ZM70 10H90V30H70Z", ""], ask: "What is the value?",
       items: [
         { q: "17^2", a: ["289", "256", "279", "324"],
           why: "256 is $16^2$ and 324 is $18^2$." },
@@ -79,7 +80,7 @@ window.MATH_STUDY_SETS = {
         { q: "11^3", a: ["1331", "1221", "1321", "1441"],
           why: "The digits 1, 3, 3, 1 are a row of Pascal’s triangle." }
       ] },
-    { id: "primes-and-factors", name: "Primes and factors", about: "Spot the primes and the impostors", subject: "number-theory", art: "prime",
+    { id: "primes-and-factors", name: "Primes and factors", about: "Spot the primes and the impostors", subject: "number-theory", art: ["M46 20L26 50M46 20L68 50M68 50L50 82M68 50L86 82", "", "M46 18h.01M26 50h.01M68 50h.01M50 82h.01M86 82h.01"],
       items: [
         { q: "Which of these is prime?", a: ["97", "87", "91", "93"],
           why: tex`91 is $7\cdot13$, 87 is $3\cdot29$ and 93 is $3\cdot31$.` },
@@ -102,7 +103,7 @@ window.MATH_STUDY_SETS = {
         { q: "What does 323 factor into?", a: [tex`17\cdot19`, tex`13\cdot23`, tex`11\cdot29`, tex`13\cdot27`],
           why: tex`323 is $18^2-1$, so it is $17\cdot19$.` }
       ] },
-    { id: "counting-numbers", name: "Counting numbers", about: "Factorials, choices, Catalan numbers", subject: "counting", art: "count",
+    { id: "counting-numbers", name: "Counting numbers", about: "Factorials, choices, Catalan numbers", subject: "counting", art: ["", "", "M50 18h.01M37 40h.01M63 40h.01M24 62h.01M50 62h.01M76 62h.01M11 84h.01M37 84h.01M63 84h.01M89 84h.01"],
       items: [
         { q: "What is 6 factorial?", a: ["720", "120", "600", "5040"],
           why: "120 is 5 factorial and 5040 is 7 factorial." },
@@ -125,7 +126,7 @@ window.MATH_STUDY_SETS = {
         { q: "How many diagonals does an octagon have?", a: ["20", "16", "28", "40"],
           why: tex`$\frac{8\cdot5}2=20$. 28 also counts the 8 sides.` }
       ] },
-    { id: "fractions-as-decimals", name: "Fractions as decimals", about: "Eighths, sevenths, elevenths and more", subject: "number-theory", art: "frac", ask: "Which decimal is it?",
+    { id: "fractions-as-decimals", name: "Fractions as decimals", about: "Eighths, sevenths, elevenths and more", subject: "number-theory", art: ["", "M44 56V18A38 38 0 1 0 82 56ZM58 42V12A30 30 0 0 1 88 42Z", ""], ask: "Which decimal is it?",
       items: [
         { q: tex`\frac38`, a: ["0.375", "0.325", "0.385", "0.625"],
           why: tex`One eighth is 0.125. $\frac58$ is 0.625.` },
@@ -148,7 +149,7 @@ window.MATH_STUDY_SETS = {
         { q: tex`\frac58`, a: ["0.625", "0.58", "0.675", "0.375"],
           why: "A half is 0.5, and one more eighth is 0.125." }
       ] },
-    { id: "radians", name: "Radians and the unit circle", about: "Degrees, radians and turns", subject: "algebra", art: "trig",
+    { id: "radians", name: "Radians and the unit circle", about: "Degrees, radians and turns", subject: "algebra", art: ["M50 12a38 38 0 1 0 .01 0Z", "M50 50L69 17.1A38 38 0 0 1 88 50Z", ""],
       items: [
         { q: tex`What is $60^\circ$ in radians?`, a: [tex`\frac{\pi}3`, tex`\frac{\pi}6`, tex`\frac{\pi}4`, tex`\frac{2\pi}3`],
           why: tex`A half turn, 180°, is $\pi$, and 60° is a third of it.` },
@@ -171,7 +172,7 @@ window.MATH_STUDY_SETS = {
         { q: tex`What is $\sin\frac{3\pi}2$?`, a: ["-1", "1", "0", tex`-\frac12`],
           why: "After three quarters of a turn, the point is $(0,-1)$." }
       ] },
-    { id: "exponents-and-logs", name: "Exponents and logs", about: "Roots, negative powers and logarithms", subject: "algebra", art: "curve", ask: "What is the value?",
+    { id: "exponents-and-logs", name: "Exponents and logs", about: "Roots, negative powers and logarithms", subject: "algebra", art: ["M14 10V86H90", "M20 78C52 76 74 58 82 14", ""], ask: "What is the value?",
       items: [
         { q: tex`\log_2 64`, a: ["6", "5", "8", "32"],
           why: "$2^6=64$." },
@@ -194,7 +195,7 @@ window.MATH_STUDY_SETS = {
         { q: tex`\log_2 3\cdot\log_3 8`, a: ["3", "4", tex`\frac83`, "8"],
           why: tex`The 3s cancel, which leaves $\log_2 8$.` }
       ] },
-    { id: "polygons", name: "Polygons", about: "Angles and diagonals", subject: "geometry", art: "polygon",
+    { id: "polygons", name: "Polygons", about: "Angles and diagonals", subject: "geometry", art: ["", "M50 12L88 39.6L73.5 84.4H26.5L12 39.6Z", "M50 12h.01M88 39.6h.01M73.5 84.4h.01M26.5 84.4h.01M12 39.6h.01"],
       items: [
         { q: "How big is each angle of a regular pentagon?", a: [tex`108^\circ`, tex`120^\circ`, tex`72^\circ`, tex`135^\circ`],
           why: "72° is the outside angle." },
@@ -217,7 +218,7 @@ window.MATH_STUDY_SETS = {
         { q: "How big is the angle at each tip of a regular five-pointed star?", a: [tex`36^\circ`, tex`30^\circ`, tex`45^\circ`, tex`72^\circ`],
           why: "The five tips add up to 180°." }
       ] },
-    { id: "divisibility", name: "Divisibility and last digits", about: "Quick tests and remainders", subject: "number-theory", art: "clock",
+    { id: "divisibility", name: "Divisibility and last digits", about: "Quick tests and remainders", subject: "number-theory", art: ["", "M80 34A34 34 0 1 0 84 54M84 12V35H61", "M50 50h.01"],
       items: [
         { q: "Which of these is divisible by 9?", a: ["2853", "2843", "3257", "4633"],
           why: "Its digits add up to 18." },
@@ -240,7 +241,7 @@ window.MATH_STUDY_SETS = {
         { q: "What is the remainder when $2^{10}$ is divided by 7?", a: ["2", "1", "4", "5"],
           why: "$2^3=8$ leaves 1, so $2^9$ leaves 1 too." }
       ] },
-    { id: "dice-coins-and-cards", name: "Dice, coins and cards", about: "Chances worth knowing at sight", subject: "counting", art: "dice",
+    { id: "dice-coins-and-cards", name: "Dice, coins and cards", about: "Chances worth knowing at sight", subject: "counting", art: ["", "M26 14H74A12 12 0 0 1 86 26V74A12 12 0 0 1 74 86H26A12 12 0 0 1 14 74V26A12 12 0 0 1 26 14Z", "M34 34h.01M66 34h.01M50 50h.01M34 66h.01M66 66h.01"],
       items: [
         { q: "Two dice are rolled. What is the chance that they add up to 7?", a: [tex`\frac16`, tex`\frac7{36}`, tex`\frac1{12}`, tex`\frac5{36}`],
           why: "6 of the 36 rolls, more than for any other sum." },
@@ -263,7 +264,7 @@ window.MATH_STUDY_SETS = {
         { q: "Two dice are rolled. What is the chance that their product is odd?", a: [tex`\frac14`, tex`\frac12`, tex`\frac34`, tex`\frac13`],
           why: "Both dice have to be odd." }
       ] },
-    { id: "famous-shapes", name: "Famous shapes", about: "Areas and lengths that keep coming back", subject: "geometry", art: "cube",
+    { id: "famous-shapes", name: "Famous shapes", about: "Areas and lengths that keep coming back", subject: "geometry", art: ["", "M50 8L70 42H30ZM12 56H44V88H12ZM74 56a16 16 0 1 0 .01 0Z", ""],
       items: [
         { q: "What is the area of a triangle with sides 13, 14 and 15?", a: ["84", "91", "90", "78"],
           why: "Its height to the side of 14 is 12." },
@@ -286,7 +287,7 @@ window.MATH_STUDY_SETS = {
         { q: "What is the area of an equilateral triangle inscribed in a circle of radius 1?", a: [tex`\frac{3\sqrt3}4`, tex`\frac{\sqrt3}4`, tex`\frac{3\sqrt3}2`, tex`\sqrt3`],
           why: tex`Its side is $\sqrt3$.` }
       ] },
-    { id: "sums", name: "Sums to know", about: "Runs of numbers, squares and halves", subject: "algebra", art: "steps", ask: "What is the sum?",
+    { id: "sums", name: "Sums to know", about: "Runs of numbers, squares and halves", subject: "algebra", art: ["", "M78 26V14H22L54 50L22 86H78V74", ""], ask: "What is the sum?",
       items: [
         { q: tex`1+2+3+\cdots+20`, a: ["210", "200", "190", "420"],
           why: tex`$\frac{20\cdot21}2$.` },
@@ -309,7 +310,7 @@ window.MATH_STUDY_SETS = {
         { q: tex`\tfrac1{1\cdot2}+\tfrac1{2\cdot3}+\cdots+\tfrac1{9\cdot10}`, a: [tex`\frac9{10}`, "1", tex`\frac89`, tex`\frac{10}{11}`],
           why: tex`Each term is a difference, like $\frac12-\frac13$, so only $1-\frac1{10}$ is left.` }
       ] },
-    { id: "counting-classics", name: "Counting classics", about: "Words, seats, paths and handshakes", subject: "counting", art: "paths",
+    { id: "counting-classics", name: "Counting classics", about: "Words, seats, paths and handshakes", subject: "counting", art: ["M14 14H86V86H14ZM50 14V86M14 50H86", "M14 86V50H50V14H86", "M14 86h.01M86 14h.01"],
       items: [
         { q: "How many ways are there to arrange the letters of BANANA?", a: ["60", "120", "720", "30"],
           why: tex`$\frac{6!}{3!\,2!}$, for the three As and two Ns.` },
@@ -334,7 +335,7 @@ window.MATH_STUDY_SETS = {
       ] }
   ],
   packs: [
-    { id: "area-formulas", name: "Area formulas", about: "Triangles, and one for quadrilaterals", subject: "geometry", art: "tri",
+    { id: "area-formulas", name: "Area formulas", about: "Triangles, and one for quadrilaterals", subject: "geometry", art: ["M36 16V82M36 70H48V82", "M10 82H90L36 16Z", ""],
       items: [
         { name: "Heron’s formula", q: "What is the area of a triangle from its three sides?",
           f: tex`\sqrt{s(s-a)(s-b)(s-c)}`, card: "herons-formula",
@@ -361,7 +362,7 @@ window.MATH_STUDY_SETS = {
           f: tex`\sqrt{(s-a)(s-b)(s-c)(s-d)}`, card: "brahmaguptas-formula",
           note: "Only for a quadrilateral inscribed in a circle. $s$ is half the perimeter." }
       ] },
-    { id: "algebra-identities", name: "Algebra identities", about: "Factorizations and sums", subject: "algebra", art: "pow",
+    { id: "algebra-identities", name: "Algebra identities", about: "Factorizations and sums", subject: "algebra", art: ["", "M12 12H88V88H12ZM60 12V88M12 60H88", ""],
       items: [
         { name: "Sum of two cubes", q: "How does a sum of two cubes factor?",
           f: "a^3+b^3=(a+b)(a^2-ab+b^2)", card: "difference-of-squares",
@@ -388,7 +389,7 @@ window.MATH_STUDY_SETS = {
           f: tex`\left(\frac{n(n+1)}2\right)^2`, card: "power-sums",
           note: tex`It is the square of $1+2+\cdots+n$.` }
       ] },
-    { id: "divisors-and-remainders", name: "Divisors and remainders", about: "From divisor counts to Wilson", subject: "number-theory", art: "prime",
+    { id: "divisors-and-remainders", name: "Divisors and remainders", about: "From divisor counts to Wilson", subject: "number-theory", art: ["", "M14 50H86", "M50 24h.01M50 76h.01"],
       items: [
         { name: "Number of divisors", q: "How many positive divisors does this number have?", given: "n=p^aq^br^c",
           f: "(a+1)(b+1)(c+1)", card: "number-of-divisors",
@@ -415,7 +416,7 @@ window.MATH_STUDY_SETS = {
           f: tex`\left\lfloor\frac np\right\rfloor+\left\lfloor\frac n{p^2}\right\rfloor+\cdots`, card: "legendres-formula",
           note: "This is the exponent of $p$. With $p=5$ it counts the zeros at the end of $n!$." }
       ] },
-    { id: "counting-formulas", name: "Counting formulas", about: "Stars and bars, hockey stick and more", subject: "counting", art: "count",
+    { id: "counting-formulas", name: "Counting formulas", about: "Stars and bars, hockey stick and more", subject: "counting", art: ["", "M36 22V78M70 22V78", "M10 50h.01M23 50h.01M53 50h.01M83 50h.01"],
       items: [
         { name: "Stars and bars", q: "How many ways are there to split $n$ identical things among $k$ people?",
           f: tex`\binom{n+k-1}{k-1}`, card: "stars-and-bars",
@@ -442,7 +443,7 @@ window.MATH_STUDY_SETS = {
           f: tex`|A|+|B|-|A\cap B|`, card: "inclusion-exclusion",
           note: "Things in both sets were counted twice, so take them away once." }
       ] },
-    { id: "trig-identities", name: "Trig identities", about: "Sums, double and half angles", subject: "algebra", art: "trig",
+    { id: "trig-identities", name: "Trig identities", about: "Sums, double and half angles", subject: "algebra", art: ["M50 82A36 36 0 0 0 45 64M34.5 51.5A36 36 0 0 0 29.5 49.5", "M90 82H14L78 34M14 82L42 12", ""],
       items: [
         { name: "Sine of a sum", q: tex`What is $\sin(a+b)$?`,
           f: tex`\sin a\cos b+\cos a\sin b`, card: "angle-addition",
@@ -469,7 +470,7 @@ window.MATH_STUDY_SETS = {
           f: tex`\sin(a+b)+\sin(a-b)`, card: "product-sum",
           note: tex`Add the formulas for $\sin(a+b)$ and $\sin(a-b)$.` }
       ] },
-    { id: "circles", name: "Circles", about: "Power of a point, arcs and chords", subject: "geometry", art: "circle",
+    { id: "circles", name: "Circles", about: "Power of a point, arcs and chords", subject: "geometry", art: ["M17.1 31L85.7 63M37 85.7L69 17.1", "M50 12a38 38 0 1 0 .01 0Z", ""],
       items: [
         { name: "Power of a point", q: "Chords $AB$ and $CD$ of a circle cross at $P$. How are the four pieces related?",
           f: tex`PA\cdot PB=PC\cdot PD`, card: "power-of-a-point",
@@ -496,7 +497,7 @@ window.MATH_STUDY_SETS = {
           f: tex`\tfrac12r^2\theta`, card: "circle-basics",
           note: tex`Its arc has length $r\theta$.` }
       ] },
-    { id: "logarithms", name: "Logarithms", about: "Rules, bases and swaps", subject: "algebra", art: "curve",
+    { id: "logarithms", name: "Logarithms", about: "Rules, bases and swaps", subject: "algebra", art: ["M34 32V50M48 32V50M58 32V50M74 32V50", "M10 32H90V68H10Z", ""],
       items: [
         { name: "Log of a product", q: "What is the log of a product?",
           f: tex`\log_b(xy)=\log_bx+\log_by`, card: "log-rules",
@@ -523,7 +524,7 @@ window.MATH_STUDY_SETS = {
           f: tex`c^{\log_ba}`, card: "log-swap-identity",
           note: tex`Take $\log_b$ of both sides to see it.` }
       ] },
-    { id: "probability", name: "Probability", about: "Chances and expected values", subject: "counting", art: "dice",
+    { id: "probability", name: "Probability", about: "Chances and expected values", subject: "counting", art: ["M8 84H92", "M8 80C36 80 34 18 50 18S64 80 92 80", ""],
       items: [
         { name: "At least once", q: "What is the chance that something happens at least once?",
           f: tex`1-P(\text{never})`, card: "basic-probability",
@@ -550,7 +551,7 @@ window.MATH_STUDY_SETS = {
           f: tex`\frac1p`, card: "geometric-distribution",
           note: "$p$ is the chance on each try. The first 6 on a die takes 6 rolls on average." }
       ] },
-    { id: "triangle-theorems", name: "Triangle theorems", about: "The big laws, cevians and centers", subject: "geometry", art: "cevian",
+    { id: "triangle-theorems", name: "Triangle theorems", about: "The big laws, cevians and centers", subject: "geometry", art: ["M50 37a23.5 23.5 0 1 0 .01 0Z", "M50 12L90 84H10Z", ""],
       items: [
         { name: "Law of sines", q: "What does a side divided by the sine of its opposite angle equal?",
           f: tex`\frac a{\sin A}=2R`, card: "law-of-sines",
@@ -577,7 +578,7 @@ window.MATH_STUDY_SETS = {
           f: tex`90^\circ+\tfrac A2`, card: "triangle-center-angles",
           note: "It is always obtuse." }
       ] },
-    { id: "solids", name: "Solids", about: "Volumes, surfaces and diagonals", subject: "geometry", art: "cube",
+    { id: "solids", name: "Solids", about: "Volumes, surfaces and diagonals", subject: "geometry", art: ["", "M50 10L86 30V70L50 90L14 70V30ZM14 30L50 50L86 30M50 50V90", ""],
       items: [
         { name: "Pyramid and cone", q: "What is the volume of a pyramid or a cone?",
           f: tex`\tfrac13Bh`, card: "prism-pyramid-volumes",
@@ -604,7 +605,7 @@ window.MATH_STUDY_SETS = {
           f: "V-E+F=2", card: "eulers-polyhedron-formula",
           note: "A cube has $8-12+6=2$." }
       ] },
-    { id: "sequences-and-series", name: "Sequences and series", about: "Terms and sums", subject: "algebra", art: "steps",
+    { id: "sequences-and-series", name: "Sequences and series", about: "Terms and sums", subject: "algebra", art: ["", "M10 88V68H30V50H50V32H70V14H90V88Z", ""],
       items: [
         { name: "Arithmetic term", q: "What is the $n$th term of an arithmetic sequence?",
           f: "a_1+(n-1)d", card: "arithmetic-series",
@@ -631,7 +632,7 @@ window.MATH_STUDY_SETS = {
           f: tex`\frac x{(1-x)^2}`, card: "arithmetico-geometric",
           note: tex`Only when $|x|<1$. With $x=\frac12$ it is 2.` }
       ] },
-    { id: "modular-arithmetic", name: "Modular arithmetic", about: "Congruences, digits and multiples", subject: "number-theory", art: "clock",
+    { id: "modular-arithmetic", name: "Modular arithmetic", about: "Congruences, digits and multiples", subject: "number-theory", art: ["M50 12v9M88 50h-9M50 88v-9M12 50h9", "M50 12a38 38 0 1 0 .01 0ZM50 28V50L66 60", ""],
       items: [
         { name: "Euler’s theorem", q: "What is this power of $a$, modulo $n$?", given: tex`a^{\varphi(n)}`,
           f: tex`a^{\varphi(n)}\equiv1\pmod n`, card: "eulers-theorem",
