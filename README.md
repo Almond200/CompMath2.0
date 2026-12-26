@@ -36,7 +36,7 @@ Save and exit and Back to Practice both preserve progress. **Resume a set** and 
 contain unfinished and finished practice and mock sets respectively. Each group shows at most two rows,
 with its own full-width **Show all / Show less** control.
 
-**Finish and review** opens a results overview. Each result links to the submitted answer and any grading or source note. A problem's own page shows the same grading note under **How this problem works**. A question with distinct accepted answers earns full credit for any nonempty subset of those answers. A question that asks for all values requires the full set. Self-check questions explain the issue and let you mark your answer. Voided questions are omitted from new topic and card sets and from the untimed score denominator. For an audited problem, expand **Mark your mistake** on an incorrect result in Practice or Arena. Selecting a different follow-up replaces the suggested activity or card.
+**Finish and review** opens a results overview. Each result links to the submitted answer and any grading or source note. A problem's own page shows the same grading note under **Solution and topics**. A question with distinct accepted answers earns full credit for any nonempty subset of those answers. A question that asks for all values requires the full set. Self-check questions explain the issue and let you mark your answer. Voided questions are omitted from new topic and card sets and from the untimed score denominator. For an audited problem, expand **Mark your mistake** on an incorrect result in Practice or Arena. Selecting a different follow-up replaces the suggested activity or card.
 
 Almost every question is graded automatically. On 2026-12-25, 39 of the 19,677 were voided and about 30 were left to self-check.
 
@@ -47,17 +47,17 @@ saved practice and mock sets, keeping the newest version of each. Clearing brows
 
 ## Mock a contest
 
-A separate panel below Practice a concept lets you search for a **past contest** by name, round or year. Papers retain their original question order. The **Generate a mock** mode offers AMC 8, AMC 10, AMC 12 and AIME formats and draws from eligible contests using a recent difficulty curve. Each question retains its original answer format.
+A separate panel below Practice a concept lets you search for a **past paper** by name, round or year. Papers retain their original problem order. The **Generate a mock** mode offers AMC 8, AMC 10, AMC 12 and AIME formats, as hard as that contest's recent papers. It draws from the contest's own older papers, or from other contests with **Contests you choose**.
 
 Generated mocks and past papers with a supported timed format use a countdown. The other past papers are untimed. The clock pauses when you leave or hide the page, and the set submits automatically at zero. [Mock generation, scoring and source details](MOCK-CONTESTS.md)
 
 ## Arena
 
-Open **Arena** to estimate your starting Elo with 15 untimed placement problems. Use Save and exit to keep your current question, draft answer, and completed answers for next time. Placement presents one problem at a time and shows the current estimate as it adapts the next question’s difficulty. Arena compares each result with the problem's own Elo. The starting rating is provisional and applies to all four subjects.
+Open **Arena** to estimate your starting Elo with 15 untimed placement problems. Use Save and exit to keep your current question, draft answer, and completed answers for next time. Placement presents one problem at a time and shows the current estimate as it adapts the next question’s difficulty. Arena compares each result with the problem's own Elo. The starting rating is an early estimate and applies to all four subjects.
 
-After placement, choose one subject, a relative difficulty, and a set of 2, 3 or 5 problems. Warm-up targets about 200 Elo below the subject rating, with a minimum target of 0. Matched targets the next higher 50, and Stretch is 150 above Matched. Arena picks problems within 100 Elo of the target when available and aims to balance the set average. Recent misses and second tries in Arena and Practice help it choose one fresh problem on a weaker topic when one fits the subject and difficulty. Use the numbered links to switch problems. Placement and rated sets allow two tries per problem and keep the submitted answer visible. Submitting a rated set grades saved answers and counts blanks as misses. A set also submits three seconds after its final problem is resolved. Arena shows the set name and the selected subject’s Elo change. The results and problem reviews use the same charts and explanations as Practice.
+After placement, choose one subject, a relative difficulty, and a set of 2, 3 or 5 problems. Easier targets about 200 Elo below the subject rating, with a minimum target of 0. At your level targets the next higher 50, and Harder is 150 above that. Arena picks problems within 100 Elo of the target when available and aims to balance the set average. Recent misses and second tries in Arena and Practice help it choose one fresh problem on a weaker topic when one fits the subject and difficulty. Use the numbered links to switch problems. Placement and rated sets allow two tries per problem and keep the submitted answer visible. Submitting a rated set grades saved answers and counts blanks as misses. A set also submits three seconds after its final problem is resolved. Arena shows the set name and the selected subject’s Elo change. The results and problem reviews use the same charts and explanations as Practice.
 
-Each rated result changes the subjects the problem covers. First-try solves earn full Elo credit, and second-try solves earn half. Multiple-choice questions are discounted for guessing: a first-try solve earns half the usual gain, and a second-try solve costs 40% of what a miss costs. Arena serves multiple-choice questions only when no typed-answer question fits the difficulty band. A subject leaves provisional status after six correctly answered rated problems in that subject after placement. Overall Elo averages your three lowest subject ratings and stays provisional until all four subjects are established. Placement and subject ratings have a 0 Elo floor.
+Each rated result changes the subjects the problem covers. First-try solves earn full Elo credit, and second-try solves earn half. Multiple-choice questions are discounted for guessing: a first-try solve earns half the usual gain, and a second-try solve costs 40% of what a miss costs. Arena serves multiple-choice questions only when no typed-answer question fits the difficulty band. A subject's rating settles after six correctly answered rated problems in that subject after placement. Overall Elo averages your three lowest subject ratings and stays an early estimate until all four subjects have settled. Placement and subject ratings have a 0 Elo floor.
 
 Arena excludes previously opened or rated problems and known duplicate appearances recorded by the app. Expand a subject row to see recent results, its latest set’s Elo change and its rating chart. Both the overall and subject charts show dated ratings and the Elo change for the selected month, three months, year or all-time view. What to study gives recent misses and retries more weight, considers unanswered rated problems, and links directly to the saved Arena review. Arena and Practice show the answer breakdown for graded responses and separate unanswered problems. Open See all to filter recommendations by subject. Arena draws automatically graded problems with in-app statements by default. Settings → Arena can include automatically graded problems with external statements. Arena results, active sets and shared study activity live in IndexedDB. **Settings → Your progress** exports them and merges unique results on import.
 
@@ -100,7 +100,7 @@ CONVENTIONS §0 has the full model.
   so do the sidebar's group links. The sidebar shows only the current space; clicking the open
   subject's header folds it.
 - **Problem pages** (`#/problem/<slug>`): the statement with its figures (a contest whose statements
-  the app may not show links to its paper) and the link to its source, then "How this problem works",
+  the app may not show links to its paper) and the link to its source, then "Solution and topics",
   opened and closed with Show and Hide beside its heading: the topic, the difficulty, any figure we
   drew, the solutions with the cards they use (Pattern, Method, Formulas), and the textbook sections
   for studying more. Beside it stand the problems before and after it in the paper.
@@ -108,9 +108,9 @@ CONVENTIONS §0 has the full model.
   Combinatorics & Probability, each in three volumes. Below them,
   Lists holds your own lists and the built-in study lists. Use the green + to create a list.
   On its page (`#/list/<id>`), you can add a description under the title and search for cards.
-  With eight or more cards, **Auto group** organizes the list automatically; later additions wait under
-  **New cards** until **Regroup**. **Custom group** opens the section editor, with drag/move, search,
-  selection and Undo/Redo. **Edit groups** reopens it; **Ungroup** sets its sections aside for reuse.
+  With eight or more cards, **Auto sections** organizes the list automatically; later additions wait under
+  **New cards** until **Update sections**. **Make sections** opens the section editor, with drag/move, search,
+  selection and Undo/Redo. **Edit sections** reopens it; **Hide sections** sets its sections aside for reuse.
   **Export** saves a list, including its sections; the green + also imports exported lists.
   A list with named sections has an **On this list**
   sidebar. Its page tools follow the same setting as card pages. A book's contents (`#/learn/<book>`)

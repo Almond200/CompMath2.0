@@ -86,7 +86,7 @@ async function check(browser) {
   assert.equal(await page.locator('.arena-response [aria-checked="true"]').innerText(),correct);
   assert.match(await page.locator('[data-placement-elo]').innerText(), /^Current estimated Elo: .*→/);
   assert.equal(await page.locator('.arena-st .statement-credit').count(),0);
-  assert(await page.getByRole('button',{name:'Previous',exact:true}).isDisabled());
+  assert.equal(await page.getByRole('button',{name:'Previous',exact:true}).count(),0);
   for (let index=1; index<14; index++) {
     await page.getByRole('button',{name:'Next problem'}).click();
     await page.locator(`[data-problem-index="${index}"][aria-current="step"]`).waitFor();
@@ -152,7 +152,7 @@ async function check(browser) {
   // Placement decides the first suggestion, and the problems it drew differ from run to run.
   const suggested = await page.evaluate(async () => Arena.suggestedSubject(Arena.ratings((await Arena.read()).events)));
   const suggestedLabel = {alg:'Algebra',cp:'Counting & Probability',geo:'Geometry',nt:'Number Theory'}[suggested];
-  await page.locator('#arena-session').getByText('Suggested next topic: ' + suggestedLabel, {exact:true}).waitFor();
+  await page.locator('#arena-session').getByText('Suggested subject: ' + suggestedLabel, {exact:true}).waitFor();
   assert.equal(await page.locator('#arena-start [name="focus"]:checked').inputValue(),suggested,'the first rated set starts at the suggestion');
   const openStudy = recommendations.getByRole('button',{name:'See all',exact:true});
   const previewList = recommendations.locator('.arena-study-row h4');
@@ -249,20 +249,20 @@ async function check(browser) {
   assert(await page.locator('#arena-subject-alg').isVisible());
   assert.equal(await page.locator('#arena-subject-alg a[href^="#/practice"]').count(),0);
   await page.locator('label').filter({has:page.locator('[name="focus"][value="cp"]')}).click();
-  assert.match(await page.locator('[data-arena-target]').innerText(), /^This contest would be around -?[\d,]+ Elo\.$/);
+  assert.match(await page.locator('[data-arena-target]').innerText(), /^\d+ problems around -?[\d,]+ Elo, about \d+ minutes\. The clock starts right away/);
   await page.locator('label').filter({has:page.locator('[name="length"][value="2"]')}).click();
-  await page.getByRole('button',{name:'Start rated session'}).click();
+  await page.getByRole('button',{name:'Start rated set'}).click();
   await page.locator('.arena-st .prob-statement:not(:empty)').waitFor();
   const next = await page.evaluate(() => Arena.read());
   assert.equal(next.session.round.items.length,2);
   assert.match(await page.locator('.arena-set-nav h1').innerText(), /^Counting & Probability -?\d+$/);
   assert.equal(await page.locator('.arena-set-nav .cn-nums a').count(),2);
   await page.getByText('Arena overview',{exact:true}).click();
-  await page.getByRole('link',{name:'Resume session'}).waitFor();
+  await page.getByRole('link',{name:'Resume set'}).waitFor();
   const dashboardClock = page.locator('.arena-resume [role="timer"]');
   const left = await dashboardClock.innerText();
   await page.waitForFunction(before=>document.querySelector('.arena-resume [role="timer"]')?.textContent !== before,left);
-  await page.getByRole('link',{name:'Resume session'}).click();
+  await page.getByRole('link',{name:'Resume set'}).click();
   await page.getByRole('timer').waitFor();
   assert.equal(await page.evaluate(async () => (await Arena.read()).session.round.deadline),next.session.round.deadline);
   const time = await page.getByRole('timer').innerText();
@@ -353,14 +353,14 @@ async function checkPoolAndSubmission(browser) {
     };
     location.hash = '#/settings';
   });
-  const setting = page.getByRole('radiogroup',{name:'Arena problem pool'});
+  const setting = page.getByRole('radiogroup',{name:'Arena problems'});
   await setting.waitFor();
-  assert.equal(await setting.getByRole('radio',{name:'In-app statements'}).getAttribute('aria-checked'),'true');
+  assert.equal(await setting.getByRole('radio',{name:'Only shown in the app'}).getAttribute('aria-checked'),'true');
   await page.evaluate(() => { location.hash = '#/arena'; });
   await page.waitForFunction(() => window.savedArenaContext);
   const strict = await page.evaluate(() => savedArenaContext.pool.map(p=>p.slug));
   await page.evaluate(() => { location.hash = '#/settings'; });
-  await setting.getByRole('radio',{name:'Include external statements'}).click();
+  await setting.getByRole('radio',{name:'Also on other sites'}).click();
   await page.evaluate(() => { location.hash = '#/arena'; });
   await page.waitForFunction(() => savedArenaContext.allowExternal);
   const external = await page.evaluate(async original => {
@@ -430,7 +430,7 @@ async function checkPoolAndSubmission(browser) {
     assert.match(await page.locator('.arena-rating-change').innerText(),/Geometry.*→.*Elo/);
     assert.equal(await page.locator('.practice-result-badge small').count(),0);
     await page.getByText('Arena overview',{exact:true}).click();
-    await page.getByRole('heading',{name:'Contest history',exact:true}).waitFor();
+    await page.getByRole('heading',{name:'Set history',exact:true}).waitFor();
     await page.locator('.arena-history-row a').first().waitFor();
     assert.match(await page.locator('.arena-history-row a').first().innerText(),/^Geometry 1000 /);
   }

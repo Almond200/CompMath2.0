@@ -92,12 +92,12 @@ window.AppSettingsPage = function (app) {
           ${settingRow("Practice sets in Arena recommendations", state.setStudy === "on"
             ? "Arena uses your finished card and topic Practice sets, mistake reasons and follow-up answers to recommend skills to study."
             : "Your card and topic Practice set results and review answers stay in Practice.", "setStudy", state.setStudy, [["off", "Off"], ["on", "On"]], "arena")}
-          ${settingRow("Strategy", "On a problem's page, the strategy and the cards it uses. Click to show keeps them closed until you press Show, so you can try the problem first; Shown opens them at once. Either way, Show and Hide beside the heading open and close them.<br><button type='button' class='strategy-reset' data-reset-strategies>Reset opened strategies</button> Closes strategies you previously opened on problem pages.", "strategy", state.strategy, [["show", "Shown"], ["click", "Click to show"]], "problem")}
-          ${settingRow("Problem results in search", "What a problem shows in search results. Name only gives the problem, its contest and year, so a result never hints at the method; With cards and strategy also lists the cards it uses and the start of its strategy.", "searchSpoilers", state.searchSpoilers, [["off", "Name only"], ["on", "With cards and strategy"]], "search")}
+          ${settingRow("Solutions on problem pages", "Click to show keeps the solution and topics closed until you press Show, so you can try the problem first. Shown opens them at once.<br><button type='button' class='strategy-reset' data-reset-strategies>Reset opened solutions</button> Closes the ones you opened before.", "strategy", state.strategy, [["show", "Shown"], ["click", "Click to show"]], "problem")}
+          ${settingRow("Problem results in search", "What a problem shows in search results. Name only gives the problem, its contest and year, so a result never hints at the method; With cards and solution also lists the cards it uses and the start of its solution.", "searchSpoilers", state.searchSpoilers, [["off", "Name only"], ["on", "With cards and solution"]], "search")}
         </section>
         <section class="set-panel">
           <h3 class="set-panel-title">Arena</h3>
-          ${settingRow("Arena problem pool", "Arena uses automatically graded problems. Allow external statements to include questions you read in the original paper.", "arenaProblems", state.arenaProblems, [["automatic", "In-app statements"], ["all", "Include external statements"]], "arena")}
+          ${settingRow("Arena problems", "Some contests don't let the app show their problems. Arena can still use them: you read the problem in the original paper on another site and answer here.", "arenaProblems", state.arenaProblems, [["automatic", "Only shown in the app"], ["all", "Also on other sites"]], "arena")}
         </section>
         <section class="set-panel" id="set-commands">
           <h3 class="set-panel-title">Commands</h3>
@@ -203,7 +203,7 @@ window.AppSettingsPage = function (app) {
       if (e.target.closest("[data-reset-strategies]")) {
         app.strategyResetToken = String(Date.now());
         try { localStorage.setItem("mq-strategy-reset", app.strategyResetToken); } catch (err) { storageFailed(); }
-        toast("Opened strategies reset");
+        toast("Opened solutions reset");
         return;
       }
       const btn = e.target.closest("[data-set]");
@@ -244,13 +244,13 @@ window.AppSettingsPage = function (app) {
         layout: "a to z, alphabetical, index, list of names, list view, subject pages, layout",
         order: "sort, sorting, ordering, order, popular, most used, curated, arrange, rank",
         lessonLinks: "lesson links, section links, drawer, open cards beside, side panel, card links, links, preview, popup",
-        arenaProblems: "arena problem pool, external statements, auto grading, all problems",
+        arenaProblems: "arena problem pool, external statements, original papers, auto grading, all problems",
         mockStudy: "mock contests, mocks, recommendations, what to study, arena recommendations, mistakes, mark your mistake, practice affects arena, isolated, separate",
         setStudy: "practice sets, topic sets, card sets, recommendations, what to study, arena recommendations, mistakes, mark your mistake, practice affects arena, isolated, separate",
         studySidebars: "sidebar, side bar, navigation, drawer, hide menu, learn, practice, arena, more space",
         bookRail: "textbook, book, chapter, chapters, sidebar, side bar, rail, tabs, table of contents, navigation",
         contestLists: "contest sections, contest lists, show more, show all, expanded, collapsed, folded, unfolded, contests, statistics, stats, practice problems, years",
-        strategy: "spoilers, spoiler, solution, solutions, reveal, answers, answer, hide the strategy, show the strategy, how this problem works, hints",
+        strategy: "strategy, spoilers, spoiler, solution, solutions, reveal, answers, answer, hide the strategy, show the strategy, how this problem works, solution and topics, hints",
         searchSpoilers: "spoilers, spoiler, search results, search, results, hide tags, hide formulas, solution preview, trick, give away, method, cards in search",
         "Export progress": "export data, export, save data, my data, data, backup, back up, save my progress, save, download, file, json, transfer, move to another browser, keep my lists, history, stars",
         "Import progress": "import data, import, load data, data, restore, upload, load a backup, file, json, transfer, from another browser, reset",
@@ -428,12 +428,13 @@ window.AppSettingsPage = function (app) {
       if (!present.length) return [];
       const replace = !merge && present.some(k => localStorage.getItem(k) !== null);
       const protect = replace && keys.some(k => k === "mq-learn" || k === "mq-learn2");
-      return [{ id, label: (merge ? "Merge " : replace ? "Replace " : "Restore ") + name,
-        checked: !protect }];
+      return [{ id, label: name, checked: !protect,
+        note: merge ? "Adds to what you have. Nothing here is deleted."
+          : replace ? "Takes the place of what you have now." : "You have none here yet, so nothing is replaced." }];
     });
     if (!choices.length) throw new Error("This file holds no progress to import.");
     const selected = await app.appConfirm({ title: "Import progress?", ok: "Import", danger: true, choices,
-      text: "Replacing a category can erase newer work. Leave it unchecked to keep your current copy. Your browser will download a recovery file before import." });
+      text: "Leave a part unchecked to keep what you have. Before the import, your browser downloads a backup of your current progress." });
     if (!selected) return null;
     const keys = selected.flatMap(id => groups[id][1]);
     await exportProgress("compmath-before-import-");
@@ -609,7 +610,7 @@ window.AppSettingsPage = function (app) {
         <div class="back-row"><a class="back-link">${uiIcon("arrow-left")} Back to ${entry.section.title}</a></div>
         <p class="detail-crumb">${entry.section.title} ${uiIcon("chevron-right")} ${entry.subsection.title}</p>
         <div class="detail-head"><h1 class="card-name">${f.name}</h1><div class="card-meta detail-meta">${kindBadgeHtml(f)}${impBadgeHtml(f)}</div>
-          <span class="detail-actions">${starBtnHtml(f.id)}${addListBtnHtml(f.id)}${f.latex ? `<button class="copy-btn">Copy LaTeX</button>` : ""}</span></div>
+          <span class="detail-actions">${starBtnHtml(f.id)}${addListBtnHtml(f.id)}${f.latex ? `<button class="copy-btn">Copy formula code</button>` : ""}</span></div>
         ${f.latex ? `<div class="formula-display detail-formula" data-latex="${escapeAttr(latexFor(f))}"></div>` : ""}
         ${leadBoxHtml(f)}
         <p class="card-desc detail-summary">${linkifyCards(f.descriptionLinked || f.description)}</p>
@@ -619,7 +620,7 @@ window.AppSettingsPage = function (app) {
       ${state.tags ? `<div class="pv-foot detail"><div class="detail-body"><h4>Tags</h4></div>${tagRowHtml(f, null, entry.topics)}</div>` : ""}`;
     return state.tools === "on" ? `<div class="detail-with-tools"><div>${page}</div>${pageToolsHtml(entry)}</div>` : page;
   }
-  // A problem page's "How this problem works" box, as the Practice setting shows it.
+  // A problem page's "Solution and topics" box, as the Practice setting shows it.
   // A textbook page, for "Card links in textbooks", drawn by the page's own code: with "Opens beside
   // the page" a card is open in the drawer; with "Opens its page" the text keeps the whole width.
   const PV_SECTION = Textbooks.parse("#/learn/combinatorics-2/c2.5/1");

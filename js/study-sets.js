@@ -33,13 +33,13 @@ window.AppStudySets = function (app) {
   function studyPanelsHtml() {
     return `<section class="sh-section" id="learn-quizzes">
         <h3>Quizzes</h3>
-        <p class="learn-note">Quick questions with four answers to pick from. Know it, or find the one idea that gives it.</p>
+        <p class="learn-note">Facts to know in a second, such as sin 30° or 2¹⁰. Pick the right one of four answers.</p>
         <div class="qf-quizzes">${quizzes.map(set => tileHtml("quiz", set)).join("")}</div>
         ${seeAllHtml("quiz")}
       </section>
       <section class="sh-section" id="learn-cards">
         <h3>Flashcards</h3>
-        <p class="learn-note">Formulas to know by heart. Recall one yourself, then turn the card over to check.</p>
+        <p class="learn-note">Formulas to say from memory. Turn the card over to check.</p>
         <div class="qf-packs">${packs.map(set => tileHtml("cards", set)).join("")}</div>
         ${seeAllHtml("cards")}
       </section>`;
@@ -79,11 +79,10 @@ window.AppStudySets = function (app) {
   const OPTIONS = {
     quiz: [["order", "Order", [["mixed", "Shuffled"], ["listed", "As listed"]]],
       ["time", "Time for each question", [["0", "No limit"], ["30", "30 sec"], ["15", "15 sec"]]]],
-    cards: [["order", "Order", [["mixed", "Shuffled"], ["listed", "As listed"]]],
-      ["front", "Front of the card", [["question", "Question"], ["name", "Name only"]]]]
+    cards: [["order", "Order", [["mixed", "Shuffled"], ["listed", "As listed"]]]]
   };
   const FEWEST = 3;   // the slider goes from here to the whole set
-  const chosen = { quiz: { count: Infinity, order: "mixed", time: "0" }, cards: { count: Infinity, order: "mixed", front: "question" } };
+  const chosen = { quiz: { count: Infinity, order: "mixed", time: "0" }, cards: { count: Infinity, order: "mixed" } };
   let run = null;     // the set being taken (start)
   let shown = null;   // the set on this page: { kind, set, at, turned, answers }
   const onSetPage = () => !!shown && location.hash === address(shown.kind, shown.set) && !!$content.querySelector(".qf-set");
@@ -106,7 +105,7 @@ window.AppStudySets = function (app) {
             <div class="qf-start">${going ? `<a class="hp-btn" href="${address(kind, set)}/play">Continue, ${place}</a>` : ""}
               <button type="button" class="hp-btn${going ? " hp-btn-soft" : ""}" data-qf="start">${going ? "Start over" : quiz ? "Start quiz" : "Start flashcards"}</button></div>
           </section>
-          <div class="qf-inside">${quiz ? "" : `<section class="qf-browse${set.items.some(item => item.fig) ? " qf-tall" : ""}" aria-label="Look through the cards"></section>`}
+          <div class="qf-inside">${quiz ? "" : `<section aria-labelledby="qf-look"><h2 class="qf-look" id="qf-look">Look through the cards</h2><div class="qf-browse"></div></section>`}
             <section class="sh-section qf-list"></section></div>
         </div>
       </div>`;
@@ -123,8 +122,9 @@ window.AppStudySets = function (app) {
   function choose(button) {
     chosen[shown.kind][button.dataset.qfOption] = button.dataset.qfValue;
     markOptions();
-    if (button.dataset.qfOption === "front") { shown.turned = false; drawBrowse(); }
   }
+  // A card in a list: its name, which leads to the reference card, and what it asks, so that the formula beside it is complete.
+  const askedHtml = item => `${BY_ID[item.card] ? `<a href="#/f/${item.card}">${escapeAttr(item.name)}</a>` : escapeAttr(item.name)}<small>${mathHtml(item.q)}${item.given ? ` ${mathHtml(`$${item.given}$`)}` : ""}</small>`;
   // Every question or formula of the set in one list, without the answers until the reader asks for them.
   function drawList() {
     const { kind, set, answers } = shown, quiz = kind === "quiz";
@@ -132,7 +132,7 @@ window.AppStudySets = function (app) {
     const choices = item => /^Which of these/.test(item.q) ? `<small>${item.a.slice().sort((x, y) => x - y).join(", ")}</small>` : "";
     const row = item => quiz
       ? `<li><div class="qf-row"><span>${set.ask ? big(item.q) : mathHtml(item.q)}${figHtml(item)}${choices(item)}</span>${answers ? `<strong>${big(item.a[0])}</strong>` : ""}</div>${answers ? `<p>${mathHtml(item.why)}</p>` : ""}</li>`
-      : `<li><div class="qf-row"><span>${BY_ID[item.card] ? `<a href="#/f/${item.card}">${escapeAttr(item.name)}</a>` : escapeAttr(item.name)}</span>${answers ? `<strong class="qf-fit">${big(item.f)}</strong>` : ""}</div></li>`;
+      : `<li><div class="qf-row"><span>${askedHtml(item)}</span>${answers ? `<strong class="qf-fit">${big(item.f)}</strong>` : ""}</div></li>`;
     $content.querySelector(".qf-list").innerHTML = `<header><h2>${quiz ? set.ask ? escapeAttr(set.ask) : "Questions" : "Formulas in this pack"}</h2>
         <button type="button" class="hp-btn hp-btn-soft" data-qf="answers" aria-pressed="${answers}">${answers ? "Hide" : "Show"} ${quiz ? "answers" : "formulas"}</button></header>${quiz ? "" : `
       <p class="learn-note">The numbers match the flashcards above. This pack teaches ${escapeAttr(set.teaches)}.</p>`}
@@ -142,7 +142,7 @@ window.AppStudySets = function (app) {
   // The cards one at a time, to look through before starting.
   function drawBrowse() {
     const { set, at, turned } = shown, item = set.items[at], n = set.items.length;
-    $content.querySelector(".qf-browse").innerHTML = `${flipHtml(set, item, chosen.cards.front, turned, "flip", `${POINTER} to turn it over`)}
+    $content.querySelector(".qf-browse").innerHTML = `${flipHtml(set, item, turned, "flip", `${POINTER} to turn it over`)}
       <div class="qf-turner"><button type="button" class="hp-btn hp-btn-soft" data-qf="previous"${at ? "" : " disabled"}>Previous</button>
         <span aria-live="polite">${at + 1} of ${n}</span>
         <button type="button" class="hp-btn hp-btn-soft" data-qf="following"${at + 1 < n ? "" : " disabled"}>Next</button></div>`;
@@ -180,7 +180,7 @@ window.AppStudySets = function (app) {
     if (!items) items = options.count >= every.length ? every : shuffled(every).slice(0, options.count);
     items = items.slice().sort((a, b) => a - b);
     run = { kind, set, items, queue: options.order === "mixed" ? shuffled(items) : items.slice(), at: 0, picked: null, turned: false, missed: [], results: [], done: false,
-      orders: items.map(() => shuffled([0, 1, 2, 3])), front: options.front, time: Number(options.time || 0) };
+      orders: items.map(() => shuffled([0, 1, 2, 3])), time: Number(options.time || 0) };
     run.left = run.time;
   }
   const studySet = (kind, id) => KINDS[kind]?.sets.find(set => set.id === id) || null;
@@ -289,9 +289,9 @@ window.AppStudySets = function (app) {
 
   // ---------- Flashcards ----------
   // Both sides of a card lie on top of each other, and css/styles.css turns them over (qf-turned) in either direction.
-  function flipHtml(set, item, front, turned, action, tip) {
+  function flipHtml(set, item, turned, action, tip) {
     return `<button type="button" class="qf-card qf-${set.subject}${turned ? " qf-turned" : ""}" data-qf="${action}"><span class="qf-sides">
-        <span class="qf-side qf-front" aria-hidden="${turned}"><span class="qf-plain">${front === "name" ? escapeAttr(item.name) : mathHtml(item.q)}</span>${figHtml(item)}${item.given ? `<span class="qf-given qf-fit">${big(item.given)}</span>` : ""}<span class="qf-tip">${tip}</span></span>
+        <span class="qf-side qf-front" aria-hidden="${turned}"><span class="qf-plain">${mathHtml(item.q)}</span>${figHtml(item)}${item.given ? `<span class="qf-given qf-fit">${big(item.given)}</span>` : ""}<span class="qf-tip">${tip}</span></span>
         <span class="qf-side qf-back" aria-hidden="${!turned}"><strong>${escapeAttr(item.name)}</strong>${figHtml(item)}<span class="qf-formula qf-fit">${big(item.f)}</span><span class="qf-note">${mathHtml(item.note)}</span></span></span></button>`;
   }
   function turnCard(turned) {
@@ -301,9 +301,9 @@ window.AppStudySets = function (app) {
     card.querySelector(".qf-back").setAttribute("aria-hidden", String(!turned));
   }
   const rateHtml = () => run.turned
-    ? '<button type="button" class="hp-btn hp-btn-soft" data-qf="again">Show again later</button><button type="button" class="hp-btn" data-qf="got">Got it</button>'
-    : '<button type="button" class="hp-btn" data-qf="turn">Show the formula</button>';
-  const cardHtml = () => `<div class="qf-stage" tabindex="-1" data-qf-focus>${flipHtml(run.set, current(), run.front, run.turned, "turn", `Say or write the formula, then ${POINTER.toLowerCase()} to check`)}
+    ? '<button type="button" class="hp-btn hp-btn-soft" data-qf="again">Again this round</button><button type="button" class="hp-btn" data-qf="got">Got it</button>'
+    : '<button type="button" class="hp-btn" data-qf="turn">Show the answer</button>';
+  const cardHtml = () => `<div class="qf-stage" tabindex="-1" data-qf-focus>${flipHtml(run.set, current(), run.turned, "turn", "Say the answer, then turn the card")}
       <div class="qf-rate">${rateHtml()}</div></div>`;
   function turn() {
     run.turned = !run.turned;
@@ -312,11 +312,15 @@ window.AppStudySets = function (app) {
     rate.innerHTML = rateHtml();
     if (focused) $content.querySelector(".qf-stage").focus({ preventScroll: true });
   }
-  // A card not known yet goes to the back of the pack.
+  // A card not known yet comes back after four others, and once more at the end of the pack. Near the end, where the two
+  // would be next to each other, it comes back once.
+  const SOON = 4;
   function rate(known) {
     const card = run.queue[run.at];
     if (!known) {
-      run.queue.push(card);
+      const rest = run.queue.slice(run.at + 1).filter(other => other !== card);
+      if (rest.length > SOON + 1) rest.splice(SOON, 0, card);
+      run.queue = [...run.queue.slice(0, run.at + 1), ...rest, card];
       if (!run.missed.includes(card)) run.missed.push(card);
     }
     next();
@@ -326,8 +330,7 @@ window.AppStudySets = function (app) {
   function doneHtml() {
     const { set, items, missed } = run, quiz = run.kind === "quiz", n = items.length;
     const rows = missed.map(i => {
-      const item = set.items[i], card = !quiz && BY_ID[item.card];
-      const name = quiz ? set.ask ? big(item.q) : mathHtml(item.q) : card ? `<a href="#/f/${item.card}">${escapeAttr(item.name)}</a>` : escapeAttr(item.name);
+      const item = set.items[i], name = !quiz ? askedHtml(item) : set.ask ? big(item.q) : mathHtml(item.q);
       return `<li${quiz && !set.ask ? ' class="qf-words"' : ""}><span>${name}${figHtml(item)}</span><span class="qf-fact qf-fit">${big(quiz ? item.a[0] : item.f)}</span></li>`;
     }).join("");
     return `<section class="sh-section qf-done">
@@ -371,7 +374,7 @@ window.AppStudySets = function (app) {
     } else if (action && $content.contains(action)) ACTIONS[action.dataset.qf]();
   });
   // Keys. A quiz: A to D or 1 to 4 answer, then Enter or Space goes on. A running pack: Space, up and down turn the card;
-  // Enter turns it and then means Got it; left or 1 is Again, right or 2 is Got it. The page before a set: Enter starts,
+  // Enter turns it and then means Got it; left or 1 is Again this round, right or 2 is Got it. The page before a set: Enter starts,
   // and for a pack the left and right arrows look through the cards and Space turns one. Enter and Space on a link or
   // button, and every key in a field or a group of options, keep their own meaning.
   document.addEventListener("keydown", e => {

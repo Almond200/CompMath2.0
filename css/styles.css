@@ -498,6 +498,7 @@ input[type="search"]::-webkit-search-cancel-button {
   background: var(--bg-card);
   overflow: hidden;
 }
+.list-remove-note { margin: -8px 0 var(--sp-4); font-size: var(--fs-ui); color: var(--text-dim); }
 .list-add-row {
   display: flex;
   align-items: center;
@@ -1569,6 +1570,8 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
   background: var(--accent-soft);
 }
 
+.filter-state { margin: 0 0 var(--sp-4); font-size: var(--fs-md); }
+.filter-note { margin: -4px 0 9px; font-size: var(--fs-sm); line-height: 1.45; color: var(--text-dim); }
 .settings-hint { font-size: var(--fs-sm); color: var(--text-faint); margin: 9px 0 0; }
 .settings-hint.progress-msg { margin: var(--sp-3) 0 var(--sp-4); }   /* "Exported." has room above and below */
 
@@ -1859,6 +1862,7 @@ select.tool-in { cursor: pointer; }
   display: flex; flex-direction: column;
   padding: 14px 18px 0;
 }
+.adv-tag-note { flex: 0 0 auto; margin: 0 0 10px; font-size: var(--fs-md); line-height: 1.45; color: var(--text-dim); }
 .adv-pick-label {
   flex: 0 0 auto; font-size: var(--fs-xs); font-weight: 700; letter-spacing: 0.05em;
   text-transform: uppercase; color: var(--text-faint); margin: 0 0 var(--sp-2);
@@ -2101,14 +2105,14 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
 .detail-steps { padding-left: 22px; }
 .detail-steps li { margin: var(--sp-1) 0; line-height: 1.55; }
 
-/* Problem page: how this problem works (Pattern -> Method -> Formulas), then Think. */
+/* Problem page: solution and topics (Pattern -> Method -> Formulas), then Think. */
 /* A shade darker than the page (the panel blue-grey), with the three white cards on top. */
 .prob-chain {
   margin: var(--sp-4) 0; padding: 14px 16px; border-radius: var(--r-4);
   border: 1px solid var(--border-light); background: var(--bg-panel);
 }
 .prob-chain h4 { margin: 0 0 10px; }
-/* How this problem works: its heading, and beside it a small + Show / - Hide (owner, 2026-10-31).
+/* Solution and topics: its heading, and beside it a small + Show / - Hide (owner, 2026-10-31).
    It and the new-list + only brighten a little on hover (owner). */
 .chain-head { display: flex; align-items: center; gap: 10px; margin: 0 0 10px; }
 .chain-head h4 { margin: 0; }
@@ -2125,13 +2129,13 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
 }
 .chain-cards { display: flex; flex-wrap: wrap; gap: 6px; }
 .chain-empty { color: var(--text-faint); font-style: italic; font-size: var(--fs-ui); }
-/* "How this problem works": the strategy, then Pattern | Method | Formulas side by side. */
+/* "Solution and topics": the strategy, then Pattern | Method | Formulas side by side. */
 .chain-strategy { margin: 0 0 var(--sp-3); font-size: calc(var(--fs-body) * var(--tx)); line-height: 1.6; color: var(--text); }
 .chain-list { padding-left: 1.3em; }
 .chain-solution .katex-display { overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
 .chain-solution + .chain-solution { margin-top: 18px; }
 .prob-own-figure { margin: 14px 0; }
-/* A problem's own figure sits inside How this problem works, above the strategy. */
+/* A problem's own figure sits inside Solution and topics, above the strategy. */
 .prob-chain .prob-own-figure { margin: 4px 0 14px; }
 .chain-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .chain-col { padding: 9px 11px; border: 1px solid var(--border); border-radius: var(--r-3); background: var(--bg-card); }
@@ -2140,7 +2144,7 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
 /* Study a concept more: under the three columns, a hairline, then links to the lessons. */
 .chain-study { margin-top: var(--sp-3); padding-top: 10px; border-top: 1px solid var(--border); }
 /* Its heading matches the heading above it in the same box (owner, 2026-11-08): the problem page's
-   How this problem works (the .prob-chain h4 rules) or the practice review's and textbook's (below). */
+   Solution and topics (the .prob-chain h4 rules) or the practice review's and textbook's (below). */
 .chain-study-h { font-size: calc(var(--fs-md) * var(--tx)); font-weight: 600; color: var(--text); margin: 0 0 var(--sp-2); }
 .chain-study-links { display: flex; flex-wrap: wrap; gap: 6px 14px; }
 .chain-study-link { font-size: inherit; color: var(--accent); }
@@ -2369,8 +2373,8 @@ body[data-space="patterns"] .space-ref-menu [data-space-go="patterns"] { backgro
 .hp-btn:is(.rs-go, .tool-btn2) { padding-top: 5px; padding-bottom: 5px; }
 /* Secondary: panel fill, normal text, an outline that turns the area's color on hover. */
 .hp-btn-soft { background: var(--bg-panel); color: var(--text); border: 1px solid var(--border); font-weight: var(--btn-weight); }
-body .hp-btn.hp-btn-soft:not(:disabled):hover,
-:root[data-theme="dark"] .hp-btn.hp-btn-soft:not(:disabled):hover { border-color: var(--btn-hi); color: var(--btn-hi); filter: none; }
+body .hp-btn.hp-btn-soft:not(:disabled, [aria-disabled="true"]):hover,
+:root[data-theme="dark"] .hp-btn.hp-btn-soft:not(:disabled, [aria-disabled="true"]):hover { border-color: var(--btn-hi); color: var(--btn-hi); filter: none; }
 /* The add-to-list popup works the same on every page, so its Create button hovers in the app's
    blue everywhere; it was green on list pages and blue on card pages (owner, 2026-12-13). */
 :root body .lm-new .hp-btn.hp-btn-soft:not(:disabled):hover { border-color: var(--accent); color: var(--accent); }
@@ -3144,6 +3148,11 @@ html[data-text="large"] .try-block .try-sub, html[data-text="large"] .detail-bod
 .info-intro:last-child { margin-bottom: 0; }
 .info-intro a { color: var(--accent); }
 .info-label { margin-bottom: 6px; font-size: var(--fs-xs); font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-faint); }
+.info-labels { margin: 0; display: grid; gap: 7px; }
+.info-labels > div { display: grid; grid-template-columns: 92px 1fr; gap: 10px; align-items: baseline; }
+.info-labels dt { font-size: var(--fs-xs); font-weight: 700; color: var(--text); }
+.info-labels dd { margin: 0; font-size: var(--fs-ui); line-height: 1.45; color: var(--text-dim); }
+.info-labels + .info-label { margin-top: var(--sp-4); }
 .info-modal .modal-head h3 { color: var(--text); }
 
 /* A long subject page holds two hundred cards and some fifty thousand elements of typeset math.
@@ -3212,7 +3221,7 @@ html[data-density="spacious"] .pv-main { padding: 24px 34px; }
 .toc-counted .toc-n { flex: none; font-weight: 400; font-size: var(--fs-xs); color: var(--text-faint); }
 .list-section { scroll-margin-top: calc(var(--topbar-h, 66px) + 12px); }
 
-/* "How this problem works" is a quiet summary box: no rule after its heading. */
+/* "Solution and topics" is a quiet summary box: no rule after its heading. */
 .prob-chain h4::after { content: none; }
 
 /* ---------- Density reaches the small pieces too ----------
@@ -3762,6 +3771,7 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 .practice-session-top, .practice-session-actions { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-4); flex-wrap: wrap; }
 .practice-session-top :is(h1, h2) { margin: 0; font: inherit; font-size: calc(var(--fs-2xl) * var(--tx)); font-weight: 700; }
 .practice-session-top p { color: var(--text-dim); margin: 4px 0 10px; font-size: var(--fs-md); }
+.practice-session-top p + p { margin-top: -6px; }
 .practice-session .cn-nums:last-child { margin-bottom: 0; padding-bottom: 0; }
 .practice-session .cn-nums { justify-content: flex-start; gap: 6px; margin: 0 0 14px; padding: var(--sp-3) 0 var(--sp-2); flex-wrap: wrap; }
 .practice-session .cn-num { position: relative; display: grid; place-items: center; box-sizing: border-box; width: 36px; height: 36px; min-width: 36px; padding: 0; border-radius: var(--r-3); font: inherit; line-height: 1; cursor: pointer; }
@@ -4102,6 +4112,8 @@ dialog::backdrop { background: var(--backdrop); }
 .import-options legend { font-weight: 700; margin-bottom: 6px; }
 .import-options label { display: flex; align-items: baseline; gap: 8px; padding: 6px 0; cursor: pointer; }
 .import-options input { flex-shrink: 0; }
+.import-options label { flex-wrap: wrap; column-gap: 8px; row-gap: 0; }
+.import-options small { flex: 1 0 100%; padding-left: 24px; font-size: var(--fs-sm); color: var(--text-dim); }
 .app-confirm-actions { display: flex; justify-content: flex-end; gap: var(--sp-2); margin-top: 18px; }
 .app-confirm-actions[hidden] { display: none; }
 /* Import a list's Back (owner, 2026-12-15) goes back a step, so it sits at the left. */
@@ -4299,7 +4311,7 @@ dialog.app-confirm { inset-block: 0 12vh; }
 .space-ref-caret { display: inline-flex; align-items: center; }
 .space-ref-caret .ui-icon { display: block; }
 
-/* ---------- How this problem works in sections (owner, 2026-11-11) ---------- */
+/* ---------- Solution and topics in sections (owner, 2026-11-11) ---------- */
 /* Topic, Difficulty, Brief solution and Study a concept more, each under a hairline and a heading
    styled like Study a concept more. Topic and Difficulty share the first row on a wide page. */
 .chain-sec { margin-top: 14px; padding-top: var(--sp-3); }
@@ -4598,6 +4610,9 @@ a.pq-bar:hover .pq-n { color: var(--text); font-weight: 700; }
 .practice-self .rand-btns { margin: 0; }
 .practice-self [data-self][aria-pressed="true"] { background: var(--space); color: #fff; }
 
+/* Mock a contest: where a generated mock's problems come from, and the contests under it. */
+.mock-source-field .pr-fams { margin: 10px 0 0; }
+.mock-source-field[hidden] { display: none; }
 /* A folded contest list hides its extra contests in place (owner, 2026-11-15); the attribute must win over display rules. */
 [data-fam-extra][hidden] { display: none !important; }
 
@@ -4629,6 +4644,10 @@ a.pq-bar:hover .pq-n { color: var(--text); font-weight: 700; }
 .arena-placement { border-left: 1px solid var(--border); padding-left: var(--sp-5); color: var(--text-dim); font-size: calc(var(--fs-md) * var(--tx)); }
 .arena-placement h4 { color: var(--text); }
 .arena-placement p { margin-bottom: 0; }
+.arena-placement ul { margin: 0; }
+/* Placement: why Next problem is off, at the left of the row; the button stays at the right. */
+.arena-next-note { margin: auto 0; }
+.arena-next-note + button { margin-left: auto; }
 .arena-big { color: var(--space); font-size: calc(44px * var(--tx)); font-weight: 800; line-height: 1.2; font-variant-numeric: tabular-nums; }
 .arena-big small { font-size: calc(var(--fs-lg) * var(--tx)); font-weight: 600; }
 .arena-chart { display: block; width: 100%; }
@@ -4665,6 +4684,9 @@ a.pq-bar:hover .pq-n { color: var(--text); font-weight: 700; }
 .arena-options input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 .arena-options span { display: inline-block; }
 .arena-options input:focus-visible + span { outline: 2px solid var(--space); outline-offset: 2px; }
+.arena-rules :is(p, ul) { margin: 8px 0; }
+:is(.arena-rules, .arena-placement) ul { padding-left: 18px; }
+:is(.arena-rules, .arena-placement) li { margin: 3px 0; line-height: 1.5; }
 .arena-rules { margin-top: 15px; color: var(--text-dim); font-size: calc(var(--fs-ui) * var(--tx)); }
 .arena-table-wrap { overflow-x: auto; }
 .arena-subject-table { width: 100%; border-collapse: collapse; text-align: right; font-variant-numeric: tabular-nums; font-size: calc(var(--fs-md) * var(--tx)); margin-top: 10px; }

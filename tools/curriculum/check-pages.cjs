@@ -142,7 +142,7 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   const answer = async (id, val) => { await pg.fill(`[data-cp-input="${id}"]`, val); await pg.press(`[data-cp-input="${id}"]`, "Enter"); await pg.waitForTimeout(200); };
   const state = id => pg.evaluate(id => {
     const res = document.querySelector(`[data-cp-result="${id}"]`), sol = document.querySelector(`[data-cp-sol="${id}"]`), btn = document.querySelector(`[data-cp-show="${id}"]`);
-    return { cls: res.className, resHidden: res.hidden, solHidden: sol.hidden, showDisabled: btn.disabled, value: document.querySelector(`[data-cp-input="${id}"]`).value };
+    return { cls: res.className, resHidden: res.hidden, solHidden: sol.hidden, showDisabled: btn.getAttribute("aria-disabled") === "true", value: document.querySelector(`[data-cp-input="${id}"]`).value };
   }, id);
   await go("#/learn/geometry-2/g2.2/2");
   let s = await state("c-basic");
@@ -230,7 +230,7 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   if (!/lc-right/.test(c.cls) || c.sol || c.right.join() !== "B" || c.wrong.length) fail("the right choice is not marked: " + JSON.stringify(c));
   // Double-clicking the chosen answer takes it back; double-clicking a new choice still chooses it.
   await pg.dblclick('[data-cp-pick="ch-rotate"][data-choice="B"]'); await pg.waitForTimeout(200); c = await cstate("ch-rotate");
-  const unpicked = await pg.evaluate(() => ({ res: document.querySelector('[data-cp-result="ch-rotate"]').hidden, show: document.querySelector('[data-cp-show="ch-rotate"]').disabled,
+  const unpicked = await pg.evaluate(() => ({ res: document.querySelector('[data-cp-result="ch-rotate"]').hidden, show: document.querySelector('[data-cp-show="ch-rotate"]').getAttribute("aria-disabled") === "true",
     pressed: [...document.querySelectorAll('[data-cp-pick="ch-rotate"][aria-pressed="true"]')].length }));
   if (c.right.length || c.wrong.length || !c.sol || !unpicked.res || !unpicked.show || unpicked.pressed) fail("double-clicking the chosen answer did not clear it: " + JSON.stringify([c, unpicked]));
   await go("#/learn/geometry-2/g2.2/2"); c = await cstate("ch-rotate");
@@ -245,7 +245,7 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   const essentials = await pg.evaluate(() => { const ch = MATH_CURRICULUM["algebra-1/A1.3"]; return Object.values(ch.sections)[2].essential.map(id => [id, ch.items[id].answer]); });
   const typeIn = async (id, a) => { await pg.fill(`[data-cp-input="${id}"]`, a); if (a) await pg.click(`[data-cp-check="${id}"]`); };
   const passState = id => pg.evaluate(id => ({ box: document.querySelector(`[data-cp-input="${id}"]`).value, res: document.querySelector(`[data-cp-result="${id}"]`).hidden,
-    sol: document.querySelector(`[data-cp-sol="${id}"]`).hidden, show: document.querySelector(`[data-cp-show="${id}"]`).disabled,
+    sol: document.querySelector(`[data-cp-sol="${id}"]`).hidden, show: document.querySelector(`[data-cp-show="${id}"]`).getAttribute("aria-disabled") === "true",
     note: document.querySelector(".cp-marks-note").hidden, line: document.querySelector(".cp-pass").textContent }), id);
   for (const [id, a] of essentials) await typeIn(id, a);
   const [firstId, firstKey] = essentials[0], n = essentials.length;
@@ -300,7 +300,7 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   if (SHELF.written.includes("geometry-2/G2.3")) {
     await go("#/learn/geometry-2/g2.3/3");
     if (!await pg.locator("#proof-help-pp-trapezoid").isVisible()) fail("missing proof self-check guidance");
-    const dis = await pg.evaluate(() => document.querySelector('[data-cp-show="pp-trapezoid"]').disabled);
+    const dis = await pg.evaluate(() => document.querySelector('[data-cp-show="pp-trapezoid"]').getAttribute("aria-disabled") === "true");
     if (!dis) fail("a proof's solution is available before anything is written");
     await pg.fill('[data-cp-proof="pp-trapezoid"]', "The base angles are equal."); await pg.waitForTimeout(600);
     await pg.click('[data-cp-show="pp-trapezoid"]'); await pg.waitForTimeout(200);

@@ -45,7 +45,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
   assert.deepEqual(stats[0],[String(e.n),'problems']);assert.deepEqual(stats[1],[String(e.med),'median rating']);
   // The three medians sit together: the paper's, its opening questions', its closing five's.
   const open=e.n>=20?10:5,mid=(a,b)=>String(med(e.elos.slice(a-1,b)));
-  assert.deepEqual(stats[2],[mid(1,open),`median of questions 1–${open}`]);assert.deepEqual(stats[3],[mid(e.n-4,e.n),`median of questions ${e.n-4}–${e.n}`]);
+  assert.deepEqual(stats[2],[mid(1,open),`median of problems 1–${open}`]);assert.deepEqual(stats[3],[mid(e.n-4,e.n),`median of problems ${e.n-4}–${e.n}`]);
   const d=e.med-e.recent.med;assert.equal(stats[4][0],(d>0?'+':d<0?'−':'')+Math.abs(d));assert.match(stats[4][1],new RegExp('^median rating against the past '+e.recent.count+' (AMC|AIME)s$'));
   assert.equal(stats[5][0],ord(e.rank));assert.match(stats[5][1],new RegExp('^hardest of all '+e.papers+' '));
   // Tiles: a number and a rating, nothing else.
@@ -65,7 +65,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
    assert.equal(await shown().locator('[data-pp-base][aria-pressed="true"]').getAttribute('data-pp-base'),id);assert.equal(await page.evaluate(()=>scrollY),y0,'the page stays put');
    const words=shown().locator('.pp-sec').filter({has:page.locator('.pq')}).locator('.pp-words');
    const said=(await words.locator('a').allInnerTexts()).map(t=>+t.slice(1)).sort((a,b)=>a-b);
-   if(b.off.length<=4)assert.deepEqual(said,b.off,id+': questions 300 or more from the yardstick');
+   if(b.off.length<=4)assert.deepEqual(said,b.off,id+': problems 300 or more from the yardstick');
    if(!b.off.length)assert.match(await words.innerText(),/within 300 points/);
    const alg=shown().locator('.pp-table tbody tr').filter({hasText:'Algebra'}).locator('td');
    assert.equal(await alg.nth(1).innerText(),String(e.alg));assert.equal(await alg.nth(2).innerText(),b.algUsual);
@@ -82,7 +82,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
   const yw=await g.locator('.pp-sec').filter({has:page.locator('.py')}).locator('.pp-words').innerText();
   assert.match(yw,/points (harder|easier)\./);assert.match(yw,new RegExp('his paper is rated '+e.med+'\\.$'));
   if(e.twin)assert.match(yw,new RegExp('^Each bar is one sitting of the contest, with its (A and B|I and II) papers taken together\\..* averages '+e.sitMed+' over both papers; this paper is rated '));
-  assert.deepEqual(await g.locator('.pp-h').allInnerTexts(),['Problems','Difficulty by question','Subjects','Over the years','Topics']);
+  assert.deepEqual(await g.locator('.pp-h').allInnerTexts(),['Problems','Difficulty by problem','Subjects','Over the years','Topics']);
   assert(await g.locator('.pp-areas .br-kid').count()>0);
  };
  // Two papers in the year: the toggle switches without scrolling and writes the paper into the address.
@@ -97,14 +97,14 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  // A tile and a bar open the problem; a topic opens its page.
  await shown().locator('.pp-tiles .br-row').nth(4).click();await page.locator('.prob-chain').waitFor();assert.match(page.url(),/2025-amc-10b-5$/);await page.goBack();await page.locator('.ct-papers').waitFor();
  await shown().locator('.pp-areas .br-kid').first().click();await page.locator('.browse-topics').waitFor();
- // Mock this paper opens Mock a contest with the contest and the paper already chosen.
+ // Take as a mock opens Mock a contest with the contest and the paper already chosen.
  await page.goBack();await page.locator('.ct-papers').waitFor();assert.equal(await page.locator('.ct-papers [aria-selected="true"]').innerText(),'AMC 10B');
- assert.equal(await shown().locator('.pp-mock').innerText(),'Mock this paper');
+ assert.equal(await shown().locator('.pp-mock').innerText(),'Take as a mock');
  if(width===1280){await shown().locator('.pp-mock').hover();const area=await page.evaluate(()=>{const d=document.createElement('i');d.style.color='var(--btn-hi)';document.querySelector('.pp-mock').append(d);const c=getComputedStyle(d).color;d.remove();return c;});
   assert.deepEqual(await shown().locator('.pp-mock').evaluate(el=>[getComputedStyle(el).color,getComputedStyle(el).borderTopColor]),[area,area],'the mock button hovers in the area\'s color, like the other secondary buttons');}
  await shown().locator('.pp-mock').click();await page.locator('#mock-contest-form').waitFor();
  assert.match(page.url(),/#\/practice\/mock\/2025%20AMC%2010B$/);assert.equal(await page.locator('#mock-paper-name').inputValue(),'2025 AMC 10B');
- assert.equal(await page.locator('[data-mock-family][aria-checked="true"]').innerText(),'AMC 10');assert.equal(await page.locator('[data-mock-mode][aria-checked="true"]').innerText(),'Past contest');
+ assert.equal(await page.locator('[data-mock-family][aria-checked="true"]').innerText(),'AMC 10');assert.equal(await page.locator('[data-mock-mode][aria-checked="true"]').innerText(),'Past paper');
  assert.equal(await page.locator('#mock-contest-form [type="submit"]').isEnabled(),true);assert.equal(await page.locator('#mock-contest-info').innerText(),'25 problems · 75 minutes');
  await page.waitForFunction(()=>document.activeElement?.textContent==='Start mock');await page.waitForFunction(()=>{const r=document.getElementById('pr-mock').getBoundingClientRect();return r.top<innerHeight&&r.bottom>0;});
  // Opened the ordinary way, the panel starts empty again.
@@ -146,7 +146,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  // A round is compared only with the same round (owner, 2026-11-13): Algebra (and Number Theory)
  // with itself, so the 2011 two-subject papers are outside the series.
  const hmmtYears=[...new Set(db.filter(p=>/ HMMT February Algebra(?: and Number Theory)?$/.test(p.paper)).map(p=>+p.paper.slice(0,4)))],earlier=hmmtYears.filter(y=>y<2019).length;
- assert.equal(await shown().locator('.pp-mock').innerText(),'Mock this paper');
+ assert.equal(await shown().locator('.pp-mock').innerText(),'Take as a mock');
  assert.equal(await shown().locator('.pp-mock').getAttribute('href'),'#/practice/mock/2019%20HMMT%20February%20Algebra%20and%20Number%20Theory');
  // The paper is in the address (audit item 178), so the link opened fresh keeps it.
  {const fresh=await browser.newPage();await fresh.goto(base+'/#/practice/mock/2019%20HMMT%20February%20Algebra%20and%20Number%20Theory');await fresh.locator('#mock-contest-form').waitFor();
@@ -160,7 +160,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  // An HMMT problem has an inline statement, an archive button, and an official solution under Brief solution(s).
  await page.goto(base+'/#/problem/2019-hmmt-february-combinatorics-4');await page.locator('.prob-chain').waitFor();assert.equal(await page.locator('h1.card-name').innerText(),'2019 HMMT Feb Combo #4');
  const tg=page.locator('.prob-chain .chain-toggle');if(await tg.getAttribute('aria-expanded')==='false')await tg.click();
- assert.deepEqual(await page.locator('.aops-btn').evaluateAll(xs=>xs.map(x=>[x.textContent.trim(),x.getAttribute('href')])),[['Open in archive','https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/comb/problems.pdf'],['Open the official solution','https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/comb/solutions.pdf']]);
+ assert.deepEqual(await page.locator('.aops-btn').evaluateAll(xs=>xs.map(x=>[x.textContent.trim(),x.getAttribute('href')])),[['Open the original paper','https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/comb/problems.pdf'],['Open the official solution','https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/comb/solutions.pdf']]);
  const credit=page.locator('#prob-st .statement-credit');await credit.waitFor();assert.match(await credit.innerText(),/^© HMMT$/);assert.equal(await credit.locator('a').count(),0);
  assert.equal(await page.locator('[data-statement-fallback]').isVisible(),false);assert.match(await page.locator('.chain-official-note').innerText(),/as one PDF; this is problem 4\.$/);
  assert.equal(await page.locator('.ptree-node.is-filed').count(),1);assert.equal(await page.locator('.elo-box .elo-num').innerText(),String(JSON.parse(fs.readFileSync(path.join(__dirname,'data','manual-difficulty-ratings.json'),'utf8')).ratings['2019 HMMT February Combinatorics, Problem 4'][0]),'the rating comes from the data file');await fits();
@@ -183,6 +183,6 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  assert.match(page.url(), /\/pascal-contest\/2024\/pascal-contest$/);
  await fits();
  assert.equal(await page.locator('.katex-error').count(),0);assert.deepEqual(errors,[]);
- console.log(theme,width,'paper toggle, plain tiles, figures, compare-with choices, difficulty by question, subjects, years and 2021: passed');await page.close();
+ console.log(theme,width,'paper toggle, plain tiles, figures, compare-with choices, difficulty by problem, subjects, years and 2021: passed');await page.close();
 }
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1});

@@ -431,12 +431,12 @@ README, "The parts of the app", describes the pages and addresses; CONVENTIONS Â
   studying, Recently opened, Your progress), one thing to try, and the way to the textbooks and
   the library. The four-step chain left it in the home-page rework (2026-10-16).
 - **A problem page leads with the problem.** The statement with its figures and credit comes
-  first, then a link to its source, then "How this problem works": the topic, the difficulty,
+  first, then a link to its source, then "Solution and topics": the topic, the difficulty,
   the link to the official or AoPS solutions, the brief solution, and the Pattern, Method and Formulas it uses.
-- **Custom list grouping.** A new or older custom list without a grouping choice opens flat.
-  At eight visible cards, Auto group saves the current card IDs in that list's `groupedIds`.
-  Later additions appear under New cards, and the button becomes Regroup until the reader
-  applies it, then Ungroup. Refresh the sidebar as well as the card grid when list membership changes.
+- **Sections in the reader's own lists.** A new or older list without a choice of sections opens flat.
+  At eight visible cards, Auto sections saves the current card IDs in that list's `groupedIds`.
+  Later additions appear under New cards, and the button becomes Update sections until the reader
+  applies it, then Hide sections. Refresh the sidebar as well as the card grid when list membership changes.
 - **No holes from alignment.** Card grids are even rows: each face shows at most as many rows of
   its formulas as the Formula lines setting allows, 1 by default (`cardFormulaHtml` and `formulaRows`, with "+ N more lines"), a long formula is scaled to fit and,
   when that would be unreadable, cut back to its first equality or stacked at its arrows

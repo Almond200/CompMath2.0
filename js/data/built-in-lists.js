@@ -124,7 +124,7 @@ window.MATH_BUILTIN_LISTS = [
         note: "Which remainders a perfect square can leave, and how that rules out solutions.",
         ids: ["squares-mod-small"] },
       { title: "Primes, Factorials & Valuations",
-        note: "Counting how many times a prime divides something, which is most factorial questions.",
+        note: "Counting how many times a prime divides something, which is most factorial problems.",
         ids: ["legendres-formula", "trailing-zeros", "consecutive-product-factorial", "factor-out-factorial", "only-even-prime", "primes-6k", "prime-divides-binomial"] },
       { title: "Diophantine Equations",
         note: "Finding integer solutions, and proving there are no others.",
@@ -161,7 +161,7 @@ window.MATH_BUILTIN_LISTS = [
         note: "Counting up to a symmetry, where naive counting overcounts by a factor you must compute.",
         ids: ["permutation-cycle-structure"] },
       { title: "Probability",
-        note: "Turning a probability into a count, which is what nearly every contest probability question is.",
+        note: "Turning a probability into a count, which is what nearly every contest probability problem is.",
         ids: ["binomial-probability", "geometric-distribution", "turn-based-games", "hypergeometric", "bayes-theorem", "drawing-without-replacement", "product-of-uniforms", "polya-urn"] },
       { title: "Expectation & Variance",
         note: "Averages of random quantities, where linearity does most of the work.",
@@ -180,7 +180,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["indicator-variables", "generating-function-method"] }
     ] },
   { id: "route-aime-geometry", name: "AIME Geometry", kind: "route", tier: "AIME", subject: "Geometry",
-    blurb: "Builds on the AMC 10/12 geometry route: only the cards that are new at this level, so each list stays short. 92 cards across 12 sections, with a few older cards repeated because this level uses them in a broader way.",
+    blurb: "Builds on the AMC 10/12 list for geometry: only the cards that are new at this level, so each list stays short. 92 cards across 12 sections, with a few older cards repeated because this level uses them in a broader way.",
     sections: [
       { title: "Triangles: Sides, Areas & Radii",
         note: "The workhorses. Come here first when the figure hands you side lengths and wants another length or an area.",
@@ -220,7 +220,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["inversion-facts"] }
     ] },
   { id: "route-aime-algebra", name: "AIME Algebra", kind: "route", tier: "AIME", subject: "Algebra",
-    blurb: "Builds on the AMC 10/12 algebra route: only the cards that are new at this level, so each list stays short. 41 cards across 10 sections, with a few older cards repeated because this level uses them in a broader way.",
+    blurb: "Builds on the AMC 10/12 list for algebra: only the cards that are new at this level, so each list stays short. 41 cards across 10 sections, with a few older cards repeated because this level uses them in a broader way.",
     sections: [
       { title: "Polynomials & Their Roots",
         note: "Everything that follows from knowing a polynomial's roots without finding them.",
@@ -254,7 +254,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["cramers-rule", "determinant-basics", "matrix-multiplication", "cofactor-expansion", "matrix-inverse", "matrix-power-diagonalizing", "matrix-geometric-series"] },
     ] },
   { id: "route-aime-number", name: "AIME Number Theory", kind: "route", tier: "AIME", subject: "Number Theory",
-    blurb: "Builds on the AMC 10/12 number theory route: only the cards that are new at this level, so each list stays short. 30 cards across 7 sections.",
+    blurb: "Builds on the AMC 10/12 list for number theory: only the cards that are new at this level, so each list stays short. 30 cards across 7 sections.",
     sections: [
       { title: "Divisibility & GCD",
         note: "The foundation. Most number theory problems are a gcd statement wearing a disguise.",
@@ -269,7 +269,7 @@ window.MATH_BUILTIN_LISTS = [
         note: "Deciding whether something is a square modulo p by taking a single power.",
         ids: ["eulers-criterion"] },
       { title: "Primes, Factorials & Valuations",
-        note: "Counting how many times a prime divides something, which is most factorial questions.",
+        note: "Counting how many times a prime divides something, which is most factorial problems.",
         ids: ["p-adic-valuation", "kummers-theorem", "lucas-theorem", "bertrands-postulate", "hensel-lifting", "lte", "lte-lemma"] },
       { title: "Diophantine Equations",
         note: "Finding integer solutions, and proving there are no others.",
@@ -279,7 +279,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["fermat-numbers", "lattice-points-circle", "gaussian-integers", "pisano-periods", "farey-sequences", "continued-fraction-convergents", "zeckendorf-theorem", "floor-sum-reciprocity"] },
     ] },
   { id: "route-aime-counting", name: "AIME Counting & Probability", kind: "route", tier: "AIME", subject: "Counting & Probability",
-    blurb: "Builds on the AMC 10/12 counting and probability route: only the cards that are new at this level, so each list stays short. 22 cards across 8 sections, with one older card repeated because this level uses it more widely.",
+    blurb: "Builds on the AMC 10/12 list for counting and probability: only the cards that are new at this level, so each list stays short. 22 cards across 8 sections, with one older card repeated because this level uses it more widely.",
     sections: [
       { title: "Binomial Coefficients",
         note: "The identities worth knowing cold, since they turn a sum into a single coefficient.",
@@ -294,7 +294,7 @@ window.MATH_BUILTIN_LISTS = [
         note: "Counting up to a symmetry, where naive counting overcounts by a factor you must compute.",
         ids: ["necklace-formula", "partitions", "stirling-bell", "stirling-first-kind", "reflection-principle", "burnsides-lemma"] },
       { title: "Probability",
-        note: "Turning a probability into a count, which is what nearly every contest probability question is.",
+        note: "Turning a probability into a count, which is what nearly every contest probability problem is.",
         ids: ["markovs-inequality", "coprime-probability", "probability-generating-functions", "gamblers-ruin"] },
       { title: "Existence Arguments",
         note: "Proving something must exist without constructing it.",
@@ -308,7 +308,7 @@ window.MATH_BUILTIN_LISTS = [
     ] },
 
   { id: "route-olympiad-geometry", name: "Olympiad Geometry", kind: "route", tier: "Olympiad", subject: "Geometry",
-    blurb: "Builds on the AIME geometry route: only the cards that are new at this level, so each list stays short. 56 cards across 11 sections, with a few older cards repeated because this level uses them in a broader way.",
+    blurb: "Builds on the AIME list for geometry: only the cards that are new at this level, so each list stays short. 56 cards across 11 sections, with a few older cards repeated because this level uses them in a broader way.",
     sections: [
       { title: "Relations Between Centers",
         note: "The distances and incidences that tie the centers to one another. This is where olympiad triangle problems usually turn.",
@@ -345,7 +345,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["convex-position", "sylvester-gallai", "hellys-theorem", "minkowski-lattice"] },
     ] },
   { id: "route-olympiad-algebra", name: "Olympiad Algebra", kind: "route", tier: "Olympiad", subject: "Algebra",
-    blurb: "Builds on the AIME algebra route: only the cards that are new at this level, so each list stays short. 31 cards across 8 sections, with a few older cards repeated because this level uses them in a broader way.",
+    blurb: "Builds on the AIME list for algebra: only the cards that are new at this level, so each list stays short. 31 cards across 8 sections, with a few older cards repeated because this level uses them in a broader way.",
     sections: [
       { title: "The Inequality Toolkit",
         note: "The workhorses. Most olympiad inequalities fall to one of these, often after a substitution.",
@@ -373,7 +373,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["injectivity-surjectivity"] }
     ] },
   { id: "route-olympiad-number", name: "Olympiad Number Theory", kind: "route", tier: "Olympiad", subject: "Number Theory",
-    blurb: "Builds on the AIME number theory route: only the cards that are new at this level, so each list stays short. 17 cards across 7 sections, with a few older cards repeated because this level uses them in a broader way.",
+    blurb: "Builds on the AIME list for number theory: only the cards that are new at this level, so each list stays short. 17 cards across 7 sections, with a few older cards repeated because this level uses them in a broader way.",
     sections: [
       { title: "Multiplicative Functions",
         note: "Functions determined by their values on prime powers, and the inversion that recovers one from its sums.",
@@ -398,7 +398,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["beatty-theorem"] }
     ] },
   { id: "route-olympiad-counting", name: "Olympiad Counting & Probability", kind: "route", tier: "Olympiad", subject: "Counting & Probability",
-    blurb: "Builds on the AIME counting and probability route: only the cards that are new at this level, so each list stays short. 27 cards across 7 sections, with a few older cards repeated because this level uses them in a broader way.",
+    blurb: "Builds on the AIME list for counting and probability: only the cards that are new at this level, so each list stays short. 27 cards across 7 sections, with a few older cards repeated because this level uses them in a broader way.",
     sections: [
       { title: "Graph Theory",
         note: "The olympiad graph results. Most combinatorics problems about a network are one of these.",
@@ -424,7 +424,7 @@ window.MATH_BUILTIN_LISTS = [
     ] },
   // ---- Configurations: recurring shapes to recognize, not a syllabus ----
   { id: "config-geometry", name: "Geometry Configurations", kind: "configuration", subject: "Recognize",
-    blurb: "The configurations you actually meet. These are recurring figures to recognize on sight, and when a diagram matches one of them, the configuration usually supplies the missing step. 29 cards across 5 groups. Rarer named results are in Deeper Configurations.",
+    blurb: "The configurations you actually meet. These are recurring figures to recognize on sight, and when a diagram matches one of them, the configuration usually supplies the missing step. 29 cards across 5 sections. Rarer named results are in Deeper Configurations.",
     sections: [
       { title: "Circle Configurations",
         note: "A circle plus a point, a chord or a second circle. Most AIME circle problems are one of these wearing different letters.",
@@ -443,7 +443,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["homothety-monge", "rotation-trick", "reflect-across-the-line", "unfold-the-bounces"] }
     ] },
   { id: "config-triangle-centers", name: "Triangle Center Properties", kind: "configuration", subject: "Recognize",
-    blurb: "What the centers DO, rather than how to find them. Every card here states a property of a triangle center or a relation between two of them, such as a distance, a ratio, a reflection, or a concurrency. That is the form these facts actually arrive in on a contest. 34 cards across 6 groups. Definitions and the radius formulas live in the routes; this is the layer above them.",
+    blurb: "What the centers DO, rather than how to find them. Every card here states a property of a triangle center or a relation between two of them, such as a distance, a ratio, a reflection, or a concurrency. That is the form these facts actually arrive in on a contest. 34 cards across 6 sections. Definitions and the radius formulas live in the routes; this is the layer above them.",
     sections: [
       { title: "The Euler Line & the Nine-Point Circle",
         note: "The spine of the subject: four centers on one line in a fixed ratio, and the circle that carries nine named points. Start here, because most relations between two centers are read off this picture.",
@@ -465,7 +465,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["medial-triangle", "pedal-triangle", "incenter-coordinates", "barycentric-coordinates", "fermat-point"] }
     ] },
   { id: "config-geometry-deep", name: "Deeper Configurations", kind: "configuration", subject: "Recognize",
-    blurb: "The named-configuration catalog: results that are genuinely lovely and occasionally decisive, but that you will not meet often. Most cards here are of low importance, and many are olympiad-only. 57 cards across 8 groups. Work Geometry Configurations first; this is what is left after it.",
+    blurb: "The named-configuration catalog: results that are genuinely lovely and occasionally decisive, but that you will not meet often. Most cards here are of low importance, and many are olympiad-only. 57 cards across 8 sections. Work Geometry Configurations first; this is what is left after it.",
     sections: [
       { title: "Circle Configurations",
         note: "Named results about points on a circle. Beautiful, and worth knowing exist, but rarely the step a problem is waiting for.",
@@ -493,7 +493,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["shooting-lemma", "isogonal-line-lemma", "steiner-ratio-theorem", "humpty-queue-points", "dumpty-point"] },
     ] },
   { id: "config-area-toolkit", name: "Every Way to Find an Area", kind: "configuration", subject: "Recognize",
-    blurb: "Indexed by what the problem hands you rather than by what shape it is, because that is the order you actually need them in: you know what you have been given, and you are looking for the formula that eats it. 39 cards across 6 groups. If a figure's area is the unknown, the route to it is on this page.",
+    blurb: "Indexed by what the problem hands you rather than by what shape it is, because that is the order you actually need them in: you know what you have been given, and you are looking for the formula that eats it. 39 cards across 6 sections. If a figure's area is the unknown, the route to it is on this page.",
     sections: [
       { title: "From the Side Lengths Alone",
         note: "No angles, no height. Heron is the general answer and the one to reach for when a problem gives you three numbers and nothing else.",
@@ -515,7 +515,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["projected-area-cosine", "cone-formulas", "sphere-formulas", "de-guas-theorem", "cavalieris-principle"] }
     ] },
   { id: "config-lengths", name: "Lengths in a Triangle & Circle", kind: "configuration", subject: "Recognize",
-    blurb: "One page per kind of segment. A problem asking for a length has usually already told you which segment it is, such as a median, an altitude, a bisector, a tangent, or a chord. Each of those has its own formula, which the general ones only reproduce the long way. 24 cards across 6 groups.",
+    blurb: "One page per kind of segment. A problem asking for a length has usually already told you which segment it is, such as a median, an altitude, a bisector, a tangent, or a chord. Each of those has its own formula, which the general ones only reproduce the long way. 24 cards across 6 sections.",
     sections: [
       { title: "Cevians in General",
         note: "Any segment from a vertex to the opposite side. Stewart's covers every case, which is exactly why it is worth checking whether the cevian is special first.",
@@ -537,7 +537,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["chord-length", "common-chord-length", "equal-chords-arcs", "ptolemys-theorem", "law-of-cosines", "law-of-sines", "midsegment-theorem", "trapezoid-special-segments", "cotangent-rule"] }
     ] },
   { id: "config-solid-geometry", name: "The 3D Toolkit", kind: "configuration", subject: "Recognize",
-    blurb: "Solid geometry gathered into one place, because the library files it across three subsections and a handful of methods, and in a problem you need all of it at once. 33 cards across 5 groups, running from the volumes you memorize to the two moves that collapse a 3D problem into a 2D one.",
+    blurb: "Solid geometry gathered into one place, because the library files it across three subsections and a handful of methods, and in a problem you need all of it at once. 33 cards across 5 sections, running from the volumes you memorize to the two moves that collapse a 3D problem into a 2D one.",
     sections: [
       { title: "Volumes & Surface Areas",
         note: "The memorized layer. Everything else on this page assumes you can already get a volume once the solid is identified.",
@@ -733,7 +733,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["wlog-symmetry"] },
     ] },
   { id: "core-geometry", name: "Geometry Core", kind: "core", subject: "Geometry",
-    blurb: "The 58 cards of geometry that matter most, in an order to learn them. A first pass before the longer study routes. The last sections hold a few rarer cards that you can leave for later.",
+    blurb: "The 58 cards of geometry that matter most, in an order to learn them. A first pass before the longer study lists. The last sections hold a few rarer cards that you can leave for later.",
     sections: [
       { title: "Angles, Triangles & Similarity",
         note: "The base for everything else. Most geometry solutions use at least one of these.",
@@ -764,7 +764,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["point-plane-distance", "homothety-monge", "incenter-excenter-lemma", "anticomplementary-triangle", "nine-point-circle", "cross-ratio"] }
     ] },
   { id: "core-algebra", name: "Algebra Core", kind: "core", subject: "Algebra",
-    blurb: "The 43 cards of algebra that matter most, in an order to learn them. A first pass before the longer study routes. The last sections hold a few rarer cards that you can leave for later.",
+    blurb: "The 43 cards of algebra that matter most, in an order to learn them. A first pass before the longer study lists. The last sections hold a few rarer cards that you can leave for later.",
     sections: [
       { title: "Equations, Rates & Averages",
         note: "Turn a story into an equation and solve it. This is where most early problems sit.",
@@ -789,7 +789,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["determinant-basics", "determinant-geometric"] }
     ] },
   { id: "core-number", name: "Number Theory Core", kind: "core", subject: "Number Theory",
-    blurb: "The 22 cards of number theory that matter most, in an order to learn them. A first pass before the longer study routes. The last sections hold a few rarer cards that you can leave for later.",
+    blurb: "The 22 cards of number theory that matter most, in an order to learn them. A first pass before the longer study lists. The last sections hold a few rarer cards that you can leave for later.",
     sections: [
       { title: "Factors & Divisibility",
         note: "Write a number as a product of primes, and read off its divisors.",
@@ -808,7 +808,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["lattice-points-gcd", "lattice-points-circle"] }
     ] },
   { id: "core-counting", name: "Counting & Probability Core", kind: "core", subject: "Counting & Probability",
-    blurb: "The 24 cards of counting and probability that matter most, in an order to learn them. A first pass before the longer study routes. The last sections hold a few rarer cards that you can leave for later.",
+    blurb: "The 24 cards of counting and probability that matter most, in an order to learn them. A first pass before the longer study lists. The last sections hold a few rarer cards that you can leave for later.",
     sections: [
       { title: "First Ways to Count",
         note: "Cases, choices and the complement. Most counting problems need nothing more.",

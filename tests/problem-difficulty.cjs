@@ -67,9 +67,9 @@ const skewed=[...Array.from({length:90},(_,i)=>({slug:'low'+i,elo:500+i})),{slug
 assert.deepEqual(D.range(skewed,'very-hard'),{low:2901,high:3500});
 assert.deepEqual(D.filter(skewed,'very-hard').map(p=>p.slug),['top'],'a long tail is split by Elo width rather than population');
 assert.equal(D.filter(skewed,'medium').length,0,'gaps stay empty instead of silently drawing another range');
-assert.match(D.describe(skewed,'medium'),/No problems fall in this interval/);
+assert.match(D.describe(skewed,'medium'),/is at this level\. Choose another difficulty or Any/);
 assert.deepEqual(D.range([{elo:1000},{elo:2000}],'hard'),{low:1601,high:1800},'recalibrate from the selected pool');
-assert.match(D.describe([{elo:700}],'very-hard'),/same Elo rating.*Medium or Any/);
+assert.match(D.describe([{elo:700}],'very-hard'),/same rating.*Medium or Any/);
 assert.equal(D.range([],'hard'),null);
 const unrated = {slug:'future',elo:null};
 const mixed = [...tied,unrated];
