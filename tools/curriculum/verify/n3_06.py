@@ -343,4 +343,7 @@ for iid, slug in [("e-smt23", "2023-smt-general-7"), ("e-hmmt17", "2017-hmmt-feb
     got = str(one(LIVE[slug])).strip('"').replace(" ", "")
     assert got == str(V[iid]).replace(" ", ""), (iid, LIVE[slug], V[iid])
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+V["p-z91"] = sum(1 for x in range(1, 91) for y in range(x, 91) if x * x + x * y + y * y == 91 ** 2)
+
 finish("number-theory-3/N3.6", V, LETTER)

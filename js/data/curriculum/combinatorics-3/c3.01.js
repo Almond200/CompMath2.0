@@ -104,6 +104,8 @@ The profile is the record of a partial filling in the sense of Section C3.1.1, a
 
 {{item:p-margin}}
 
+{{item:p-pumac15}}
+
 {{item:p-mmaths}}
 
 {{fig:pennies}}`
@@ -234,7 +236,9 @@ The step that is easy to skip is the classification: before multiplying, check t
 
 {{item:p-smt13}}
 
-{{fig:smt13}}`
+{{fig:smt13}}
+
+{{item:p-mini4}}`
     },
     "C3.1.7": {
       body: String.raw`### Pairings across two groups
@@ -267,6 +271,8 @@ Part 3 does not count matchings: a matching with $k$ cross pairs is counted $k$ 
 {{item:e-hmmt08}}
 
 ### Practice
+
+{{item:p-siblings}}
 
 {{item:p-aime25i7}}
 
@@ -487,6 +493,21 @@ Recording a grid by its off-diagonal zeros replaced a capacity count by a single
 
 The total is $6+4\cdot2+1=\boxed{15}$.`
     },
+    "p-pumac15": {
+      kind: "practice", slug: "2015-pumac-division-a-combinatorics-7",
+      answer: "840",
+      solution: String.raw`Fill the grid column by column. A forbidden rectangle is two columns that have the same color in the same two rows. So each column __uses up__ some pairs of rows: a pair is used in orange if both its points are orange, and in black if both are black. A coloring is good exactly when no pair of rows is used twice in the same color. The record of a partial filling is therefore the set of pairs used in each color.
+
+There are $\binom42=6$ pairs for each color. A column with $2$ orange points uses one pair of each color. A column with $3$ orange points uses $3$ orange pairs, and one with $1$ orange point uses $3$ black pairs. A column in one color uses all $6$ pairs of that color, so each other column has at most one point of that color and uses at least $3$ pairs of the other. Three such columns would need $9$ pairs out of $6$. So no column is in one color.
+
+Two sets of three rows share a pair, so there is at most one column with $3$ orange points and at most one with $3$ black points.
+
+- __All columns have two orange points.__ Their orange pairs must be different, and then so are the black pairs, which are the complements. There are $6\cdot5\cdot4\cdot3=360$ colorings.
+- __One column has three orange points, the others two.__ Choose the column in $4$ ways and its black row $m$ in $4$ ways. The orange pair of every other column must contain row $m$. There are $3$ such pairs, one for each remaining column: $3!$ orders. This gives $4\cdot4\cdot6=96$, and $96$ more with the colors exchanged.
+- __One column of each kind.__ Let $m$ be the black row of the first and $m'$ the orange row of the second. The other two columns must have $m$ orange and $m'$ black, so $m\ne m'$. The second orange row is one of the other two rows, and the two columns must differ: $2$ orders. The two special columns are placed in $4\cdot3$ ways and $m,m'$ are chosen in $4\cdot3$ ways, which gives $12\cdot12\cdot2=288$.
+
+The total is $360+96+96+288=\boxed{840}$.`
+    },
     "p-mmaths": {
       kind: "practice",
       slug: "2019-mmaths-individual-12",
@@ -660,7 +681,7 @@ $$\begin{aligned}&\binom{15}3-\binom53-\binom63-\binom73\\&\quad=455-10-20-35=\b
 Write a point as $(150t,324t,375t)$ with $0<t<1$. The first coordinate is an integer at $149$ points, the second at $323$ and the third at $374$. The first two are both integers exactly when $t$ is a multiple of $\frac1{\gcd(150,324)}=\frac16$, which is $5$ points. For the first and third, $\gcd(150,375)=75$ gives $74$ points. For the second and third, $\gcd(324,375)=3$ gives $2$ points. All three are integers at the multiples of $\frac13$, again $2$ points.
 
 By inclusion and exclusion the number of cubes is
-$$1+(149+323+374)-(5+74+2)+2=\boxed{768}.$$`
+$$\begin{aligned}&1+(149+323+374)\\&\quad-(5+74+2)+2=\boxed{768}.\end{aligned}$$`
     },
     "p-amc17": {
       kind: "practice",
@@ -691,6 +712,25 @@ and the answer is $2\cdot16+3\cdot10+5\cdot1+7\cdot2=\boxed{81}$.`
       slug: "2018-cmimc-combinatorics-2",
       answer: "12",
       solution: String.raw`Look at the three horizontal layers ({{ref:fig:layers}}). In each layer every row and every column has one white cube, so the white cubes of a layer occupy one cell in each row and column. Each vertical line also has one white cube, so every cell position is white in exactly one layer. Write in each cell the number of the layer in which it is white: the result is a $3\times3$ grid in which each row and each column contains $1,2,3$ once, a Latin square, and conversely each Latin square gives an arrangement. Renaming the layers maps Latin squares to Latin squares, so each of the $3!$ first rows has the same number of completions. With first row $1,2,3$ the second row is $2,3,1$ or $3,1,2$, and the third is forced. The count is $6\cdot2=\boxed{12}$.`
+    },
+    "p-mini4": {
+      kind: "practice",
+      answer: "288",
+      problem: String.raw`Each cell of a $4\times4$ grid is filled with one of the numbers $1,2,3,4$. In how many ways can this be done so that each row, each column and each of the four $2\times2$ corner blocks contains all four numbers?`,
+      solution: String.raw`__A representative.__ Renaming the numbers maps fillings to fillings, so assume that the upper left block has rows $1\,2$ and $3\,4$, and multiply by $4!$ at the end. The first row then ends in $3,4$ in some order, and the first column ends in $2,4$ in some order. Exchanging the last two columns, or the last two rows, keeps every rule. So assume that the first row is $1\,2\,3\,4$ and the first column is $1,3,2,4$, and multiply by $2\cdot2$ ({{ref:fig:p-mini4}}).
+
+{{fig:p-mini4}}
+
+__What is left.__ The second row ends in $1\,2$ or $2\,1$, and the second column ends in $1,3$ or $3,1$. In the lower right block each cell must avoid its row and its column.
+
+| second row ends | second column ends | third row | fourth row |
+|---|---|---|---|
+| $1\,2$ | $1,3$ | $2\,1\,4\,3$ | $4\,3\,2\,1$ |
+| $1\,2$ | $3,1$ | $2\,3\,4\,1$ | $4\,1\,2\,3$ |
+| $2\,1$ | $1,3$ | $2\,1\,4\,3$ | $4\,3\,1\,2$ |
+| $2\,1$ | $3,1$ | none | |
+
+In the last case the third row still needs $1$ and $4$, but the last column already contains both. In the other cases the block is forced. So the representative has $3$ completions, and the count is $4!\cdot2\cdot2\cdot3=\boxed{288}$.`
     },
     "p-smt13": {
       kind: "practice",
@@ -732,6 +772,19 @@ __A first-object count instead.__ Pairing the first boy first, his partner is a 
 Choose the cow and the pig of the cow–pig pair, $5\cdot4=20$ ways. The other four cows and three pigs must all be paired with horses: choose which four horses go with cows, $\binom74=35$ ways, match them in $4!$ ways, and the other three horses with the pigs in $3!$ ways. The count is $20\cdot35\cdot24\cdot6=\boxed{100{,}800}$.
 
 The system of equations was the record, and solving it showed that there is only one fiber, so no case split was needed.`
+    },
+    "p-siblings": {
+      kind: "practice",
+      answer: "495",
+      problem: String.raw`Six boys and four girls are split into five pairs. One of the boys and one of the girls are brother and sister. In how many ways can the pairs be made so that exactly two of them consist of a boy and a girl, and the brother and sister are not paired with each other?`,
+      solution: String.raw`__Two mixed pairs.__ By part 2 of {{ref:pairings}} with $a=6$, $b=4$ and $k=2$, the number of splits with exactly two mixed pairs is
+$$\binom62\binom42\,2!\cdot3!!\cdot1!!=15\cdot6\cdot2\cdot3\cdot1=540.$$
+
+__Taking away the siblings.__ Suppose that the brother and sister are a pair. The other five boys and three girls must then form exactly one mixed pair. By the same formula there are
+$$\binom51\binom31\,1!\cdot3!!\cdot1!!=5\cdot3\cdot3=45$$
+ways.
+
+So the count is $540-45=\boxed{495}$. As a check, the $540$ splits contain $2\cdot540=1{,}080$ mixed pairs, shared equally among the $6\cdot4=24$ possible couples: $45$ each.`
     },
     "p-frogs": {
       kind: "practice",

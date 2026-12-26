@@ -169,6 +169,8 @@ The same steps work for $x^2+2y^2=z^2$, through the point $(-1,0)$ of $X^2+2Y^2=
 
 {{item:p-x2y2}}
 
+{{item:p-z91}}
+
 {{item:p-aime11}}`
     },
     "N3.6.4": {
@@ -606,6 +608,22 @@ __Count with $m^2+2n^2\le100$.__
 - $n=7$: $m=1$, so $1$.
 
 The total is $\boxed{23}$; the first few are $(1,2,3)$, $(7,4,9)$, $(7,6,11)$, $(1,12,17)$ and $(17,6,19)$.`
+    },
+    "p-z91": {
+      kind: "practice",
+      answer: "4",
+      problem: String.raw`A triangle has integer sides, a $120^\circ$ angle and longest side $91$. How many such triangles are there?`,
+      solution: String.raw`The side opposite the $120^\circ$ angle is the longest, so the other sides satisfy $x^2+xy+y^2=91^2$.
+
+__Primitive or not.__ Divide the three sides by their greatest common divisor. This gives a primitive triangle whose longest side $z$ divides $91$, so $z$ is $7$, $13$ or $91$ ($z=1$ is impossible). Conversely, each primitive triangle with such a $z$ gives one triangle, scaled by $\frac{91}z$. So we count the primitive triangles for each $z$.
+
+__The pairs.__ By {{ref:eis}} they come from coprime $m>n>0$ with $m^2+mn+n^2=z$ and $m\not\equiv n\pmod3$. Write the equation as $(2m+n)^2+3n^2=4z$, where $3n^2<z$ because $m>n$.
+
+- $z=7$: $n=1$ gives $25=5^2$, so $m=2$. The sides $3,5,7$ become $39,65,91$.
+- $z=13$: $n=1$ gives $49=7^2$, so $m=3$, and $n=2$ gives $40$, not a square. The sides $7,8,13$ become $49,56,91$.
+- $z=91$: for $n=1,2,3,4,5$ the number $364-3n^2$ is $361,352,337,316,289$. The squares are $19^2$ and $17^2$, so $(m,n)=(9,1)$ and $(6,5)$. The sides are $19,80,91$ and $11,85,91$.
+
+Every pair found satisfies $m\not\equiv n\pmod3$. In all there are $\boxed4$ triangles.`
     },
     "p-aime11": {
       kind: "practice",

@@ -373,4 +373,14 @@ def _add10(av, k=0):   # free blocks by layer
 V["p-hmmt10"] = _add10([1, 0, 0, 0])
 V["p-aime96"] = 1 + len({F(k, n) for n in (150, 324, 375) for k in range(1, n)})
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+V["p-pumac15"] = sum(all(bin(a & b).count("1") < 2 and bin(15 & ~a & ~b).count("1") < 2 for a, b in combinations(q, 2)) for q in product(range(16), repeat=4))
+_p4 = list(permutations(range(1, 5)))
+V["p-mini4"] = sum(1 for a in _p4 for b in _p4 if len({*a[:2], *b[:2]}) == 4 == len({*a[2:], *b[2:]}) for c in _p4 if all(c[i] not in (a[i], b[i]) for i in range(4)) for d in _p4 if len({*c[:2], *d[:2]}) == 4 == len({*c[2:], *d[2:]}) and all(len({a[i], b[i], c[i], d[i]}) == 4 for i in range(4)))
+def _mt(l):
+    if not l: yield []; return
+    for j in range(1, len(l)):
+        for m in _mt(l[1:j] + l[j + 1:]): yield [(l[0], l[j])] + m
+V["p-siblings"] = sum(1 for m in _mt(list(range(10))) if (0, 6) not in m and sum(a < 6 <= b for a, b in m) == 2)
+
 finish("combinatorics-3/C3.1", V, LETTER)

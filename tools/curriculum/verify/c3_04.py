@@ -278,4 +278,13 @@ def _add():
     return f[8, 6]
 V["p-own-lines"] = _add()
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+V["p-six47"] = sum(sum(s) == 47 for s in combinations(range(1, 13), 6))
+def _gp(l):
+    if not l: yield []; return
+    for k in (1, 2, 3):
+        for r in combinations(l[1:], k):
+            for s in _gp([x for x in l[1:] if x not in r]): yield [(l[0],) + r] + s
+V["p-groups9"] = sum(1 for s in _gp(list(range(9))) if len(s) == 3 and not any(0 in g and 1 in g for g in s))
+
 finish("combinatorics-3/C3.4", V, LETTER)

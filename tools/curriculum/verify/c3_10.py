@@ -402,4 +402,23 @@ def _rook():
     M = sp.eye(2) - sp.Matrix([rows[0], rows[1]]) / 14; return M.LUsolve(sp.ones(2, 1))[1]
 V["p-hmmt15"] = _rook()
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+_w = [F(0)] + [None] * 16
+_c = [F(0), F(1)]
+for _i in range(1, 16): _c.append((_c[_i] - F(1, 3) * _c[_i - 1]) / F(2, 3))
+V["p-lehigh20"] = _c[8] / _c[16]
+_nb = lambda a: [b for b in range(6) if b // 2 != a // 2]
+_u, _v = sp.symbols("u v")
+def _st(a, b):
+    t = 0
+    for x in _nb(a):
+        for y in _nb(b): t += sp.Rational(1, 16) * (1 if (x, y) == (b, a) else 0 if x == y else _u if x // 2 == y // 2 else _v)
+    return t
+V["p-smt12"] = sp.solve([_u - _st(0, 1), _v - _st(0, 2)], [_u, _v])[_u]
+@lru_cache(None)
+def _cv(n):
+    pd = F(2 ** n, 2 ** n + 1); t = (1 - pd) / 2
+    return 12 * pd if n > 30 else max(12 * pd, -1 + 12 * t + (1 - t) * _cv(n + 1))
+V["p-coin"] = _cv(0)
+
 finish("combinatorics-3/C3.10", V, LETTER)

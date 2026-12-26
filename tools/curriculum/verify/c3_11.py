@@ -174,4 +174,16 @@ def _ring(n):
 V["p-own-expected"] = F(sum(_ring(6)), len(_ring(6)))
 V["p-own-ten"] = _ring(10).count(4)
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _rb(n):
+    R = [r for r in range(1 << n) if all(bin(r >> i & 7).count("1") <= 1 for i in range(n - 2))]; d = Counter((a, b) for a in R for b in R)
+    for _ in range(n - 2):
+        e = Counter()
+        for (a, b), m in d.items():
+            for c in R:
+                if all(sum(bin(r >> i & 7).count("1") for r in (a, b, c)) == 1 for i in range(n - 2)): e[b, c] += m
+        d = e
+    return sum(d.values())
+assert all(_rb(3 * k) == 2 * 3 ** (k + 1) - 9 for k in (1, 2)); V["p-hmmt24"] = 2 * 3 ** 7 - 9
+
 finish("combinatorics-3/C3.11", V, LETTER)

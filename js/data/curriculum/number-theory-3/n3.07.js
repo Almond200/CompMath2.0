@@ -175,7 +175,9 @@ Signs follow from the conjugate. For a positive solution $\alpha=x+y\sqrt D$, $\
 
 {{item:p-gen7}}
 
-{{item:p-neg7}}`
+{{item:p-neg7}}
+
+{{item:p-threechains}}`
     },
     "N3.7.4": {
       body: String.raw`### The recurrence of a chain
@@ -260,6 +262,8 @@ The same idea works for a window cut out by a sequence of inequalities rather th
 ### Practice
 
 {{item:p-below}}
+
+{{item:p-justover}}
 
 {{item:p-aime98}}`
     },
@@ -567,6 +571,26 @@ The next members have $x=3{,}064$ and $2{,}075$. So there are $\boxed{10}$.`
 
 __The chain.__ $(x,y)\to(8x+21y,\ 3x+8y)$ gives $(3,1)$, $(45,17)$, $(717,271)$, then $x=11{,}427$. So there are $\boxed{3}$.`
     },
+    "p-threechains": {
+      kind: "practice",
+      answer: "7",
+      problem: String.raw`How many solutions of $x^2-10y^2=9$ in positive integers have $x<10^4$?`,
+      solution: String.raw`One family is easy to see: multiply a solution of $x^2-10y^2=1$ by $3$. The seeds show whether there are others.
+
+__The seeds.__ The fundamental unit is $\varepsilon_1=19+6\sqrt{10}<38$, from $19^2-10\cdot6^2=1$. A seed has $|x|<\frac{38+9}2$ and $|y|\sqrt{10}<\frac{38+9}2$, so $|y|\le7$. For $|y|=0,1,\dots,7$ the number $9+10y^2$ is
+$$9,\ 19,\ 49,\ 99,\ 169,\ 259,\ 369,\ 499,$$
+a square only for $|y|=0,2,4$. Of the candidates $3$, $7\pm2\sqrt{10}$ and $13\pm4\sqrt{10}$, those in $[1,\varepsilon_1)$ are
+$$3,\qquad7+2\sqrt{10}\approx13.3,\qquad13+4\sqrt{10}\approx25.6.$$
+So there are three chains.
+
+__The chains.__ Multiplying by $\varepsilon_1$ sends $(x,y)$ to $(19x+60y,\ 6x+19y)$. Going back from a seed gives a number below $1$, for which $y<0$. So we only go forward:
+
+- from $(3,0)$, which has $y=0$ and does not count: $(57,18)$, $(2{,}163,684)$, then $x=82{,}137$;
+- from $(7,2)$: $(7,2)$, $(253,80)$, $(9{,}607,3{,}038)$, then $x>10^4$;
+- from $(13,4)$: $(13,4)$, $(487,154)$, then $x=18{,}493$.
+
+The chains give $2+3+2=\boxed7$ solutions.`
+    },
     "p-neg7": {
       kind: "practice",
       title: "$x^2-2y^2=-7$",
@@ -638,7 +662,7 @@ A check: the recurrence gives $F_3=\frac74+3=\frac{19}4$, and the invariant at $
 Multiply by $3$ and put $x=3a$: $x^2-6b^2=3$. In every solution $3\mid x$, so nothing is lost. The unit is $\varepsilon=5+2\sqrt6$. By {{ref:seeds}} a seed has $|b|\sqrt6<\frac{\varepsilon+3}2<6.5$, so $|b|\le2$. Only $b=\pm1$ makes $6b^2+3$ a square, and only $3+\sqrt6$ is at least $1$. So there is one chain, $\left(3+\sqrt6\right)\varepsilon^k$.
 
 The next member is $\left(3+\sqrt6\right)\left(5+2\sqrt6\right)=27+11\sqrt6$. By {{ref:trace}} each $x$ is $10$ times the one before it minus the one before that:
-$$x=3,\ 27,\ 267,\ 2643,\dots,\qquad a=1,\ 9,\ 89,\ 881,\dots$$
+$$\begin{gathered}x=3,\ 27,\ 267,\ 2{,}643,\dots,\\a=1,\ 9,\ 89,\ 881,\dots\end{gathered}$$
 The members with $k<0$ are the same numbers with $b$ negative. So $n=\frac{a^2-1}2$ is $0,\ 40,\ 3960,\ 388080,\dots$, and the third positive one is $\boxed{388080}$. (Check: $3\cdot388080+1=1079^2$.)`
     },
     "p-filter": {
@@ -696,6 +720,21 @@ __$N=-1$.__ The solutions are the odd powers of $1+\sqrt2$ ({{ref:fund}}): $y=1,
 __$N=-2$.__ $x$ is even; with $x=2u$, $y^2-2u^2=1$, so $y=3,17,99,577$ (and $y=1$ gives $x=0$). Four more: $\frac43,\frac{24}{17},\frac{140}{99},\frac{816}{577}$.
 
 The total is $\boxed{9}$.`
+    },
+    "p-justover": {
+      kind: "practice",
+      answer: "99",
+      problem: String.raw`Find the smallest positive integer $y$ for which $y\sqrt2$ is more than an integer by less than $\frac1{100}$.`,
+      solution: String.raw`Let $x$ be the integer just below $y\sqrt2$, and let $N=2y^2-x^2$, a positive integer. Then
+$$y\sqrt2-x=\frac N{y\sqrt2+x},$$
+so the condition is $y\sqrt2+x>100N$.
+
+__The possible norms.__ Since $y\sqrt2+x<2\sqrt2\,y$, the condition needs $y>\frac{100N}{2\sqrt2}>35N$. For $N\ge3$ this means $y>105$. We look for a solution with $y\le105$ first, so $N=1$ or $N=2$.
+
+- $N=1$: $2y^2-x^2=1$ has $y=1,5,29,169,\dots$ ({{ref:fund}}, the odd powers of $1+\sqrt2$), and $y>35$ is needed. None is between $36$ and $105$.
+- $N=2$: $x=2u$ is even and $y^2-2u^2=1$, so $y=1,3,17,99,\dots$. Here $y>70$ is needed, and the first is $y=99$, with $u=70$ and $x=140$.
+
+__Check.__ $99\sqrt2+140>200$, so $99\sqrt2-140=\frac2{99\sqrt2+140}<\frac1{100}$. The smallest $y$ is $\boxed{99}$.`
     },
     "p-aime98": {
       kind: "practice",

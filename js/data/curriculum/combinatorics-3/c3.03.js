@@ -258,6 +258,8 @@ A second transformation changes what a step means. A step that changes two coord
 
 {{fig:lgv33}}
 
+{{item:p-duke24}}
+
 {{item:p-aime14}}
 
 {{fig:rotate}}`
@@ -655,6 +657,14 @@ __Each coordinate.__ To go from $0$ to $2010$ in $4020$ steps of $\pm1$, a coord
       problem: String.raw`How many pairs ($P$, $Q$) are there with $P$ an east-north path from $(0,0)$ to $(3,3)$ and $Q$ an east-north path from $(1,0)$ to $(4,3)$, such that $P$ and $Q$ share no point?`,
       solution: String.raw`A path from $(1,0)$ to $(3,3)$ runs from the bottom edge of the strip $0\le y\le3$ to the top edge, and a path from $(0,0)$ to $(4,3)$ starts to its left and ends to its right, so the two meet ({{ref:fig:lgv33}}), and {{ref:planar}} applies:
 $$\binom63\binom63-\binom73\binom52=400-35\cdot10=\boxed{50}.$$`
+    },
+    "p-duke24": {
+      kind: "practice", slug: "2024-duke-math-meet-individual-8",
+      answer: "12012",
+      solution: String.raw`Read the two factors as numbers of lattice paths with steps east and north. $\binom{m+n}m$ is the number of paths from $(0,0)$ to $(m,n)$, and $\binom{12-m-n}{6-m}$ is the number of paths from $(m,n)$ to $(6,6)$. So the product counts the paths from $(0,0)$ to $(6,6)$ through the point $(m,n)$.
+
+The sum over all $(m,n)$ counts the pairs (path, point on the path). Now count these pairs by the path. There are $\binom{12}6=924$ paths, and each has $12$ steps and so exactly $13$ points. The sum is
+$$13\cdot924=\boxed{12{,}012}.$$`
     },
     "p-aime14": {
       kind: "practice",

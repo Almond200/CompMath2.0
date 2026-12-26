@@ -18,7 +18,7 @@ How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand 
 - **The problems** are filed in the topic tree, rated and, except for a few, keyed. Special:Statistics in the app has the current counts.
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
-**Running:** more practice for the thin textbook sections (item 3 of "Long term"), subject by subject: Algebra and Geometry are done; Number Theory and Combinatorics & Probability follow. Other chats' work is in WHO-DOES-WHAT.md. The four repairs from the student walk-through of 2026-12-26 are done (CHANGELOG).
+**Running:** nothing here. Other chats' work is in WHO-DOES-WHAT.md. The four repairs from the student walk-through of 2026-12-26 are done (CHANGELOG).
 
 The technical, learning and cleanup audit of 2026-12-26 is worked through ([PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md)). Its small remaining points are done too (pull requests #825 to #831, in CHANGELOG): practice for the thin sections, a worked example for A2.1.7, the corrected key of 2018 CMIMC Computer Science #8, a card for Landau's Theorem, and the full width of search, tag pages and Settings. Then every guide was read against the others and against the app, and corrected (CHANGELOG, "Every guide read in full"). The owner decided the choices from the scan of the textbooks on 2026-12-26: every section stays as it is.
 
@@ -38,7 +38,6 @@ The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior an
 
 1. **Brief solutions for the rest of the archive.** AMC 8, AMC 10, AMC 12 and AIME are complete; about 14,300 problems, mostly of the other contests and the AHSME, have an answer key and no brief solution (2026-12-25). Full written solutions are deferred (owner, 2026-10-16).
 2. **The problem diagnostics** (re-solving problems and writing Mark your mistake follow-ups), paused at 840 reviewed problems (PR #515; with those done since for other reasons, the register has 1,068 on 2026-12-26) ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
-3. **More practice in the thin textbook sections** (owner, 2026-12-26). 70 sections of Volumes II and III had only two Practice Problems (71 before C3.5.6 got one in #836). `curriculum/packets/<chapter>.md`, "Added 2026-12-26", lists what each one got. Add a problem only where it teaches or tests something the section's others don't, from the archive first and otherwise our own, at the volume's level and with a full solution (AUTHORING-STANDARD §11).
 
 ### Not wanted (owner)
 

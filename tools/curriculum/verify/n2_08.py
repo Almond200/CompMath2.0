@@ -177,4 +177,7 @@ def nsol(n): return sum(1 for y in range(n // 3 + 1) if (n - 3 * y) % 2 == 0)
 V["ch-smt11"] = sum(n for n in range(0, 13000) if nsol(n) == 2011)
 assert all(nsol(n) < 2011 for n in range(0, 12060)) and all(nsol(n) > 2011 for n in range(12068, 12080))
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+V["p-congr"] = sum(1 for x in range(1, 200) for y in range(1, 200) if 5 * y + 8 * x == 3 * x * y)
+
 finish("number-theory-2/N2.8", V, LETTER)

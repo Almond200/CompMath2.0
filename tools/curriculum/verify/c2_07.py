@@ -421,4 +421,9 @@ def _add():
     return n
 V["p-own-lead"] = _add()
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+@lru_cache(None)
+def _beh(a, b): return 0 if a < 0 or b < 0 or b - a > 2 else 1 if a == b == 0 else _beh(a - 1, b) + _beh(a, b - 1)
+V["p-behind2"] = _beh(8, 5)
+
 finish("combinatorics-2/C2.7", V, LETTER)

@@ -225,7 +225,9 @@ Counting questions turn into divisor counting. The number of ordered positive so
 
 {{item:p-amc15}}
 
-{{item:p-count15}}`
+{{item:p-count15}}
+
+{{item:p-congr}}`
     },
     "N2.8.7": {
       body: String.raw`When unknowns appear in exponents, the solutions are usually few, and the work is to prove that the list is complete. Three tools do most of it.
@@ -552,6 +554,26 @@ Each satisfies both original equations: $3$ triples, choice (B).`
       kind: "practice", slug: "2015-amc-10a-15",
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`$\frac{x+1}{y+1}=\frac{11x}{10y}$ gives $10y(x+1)=11x(y+1)$, so $xy+11x-10y=0$ and $(x-10)(y+11)=-110$. Since $y+11>0$, $x-10<0$, so $x-10\in\{-1,-2,-5\}$ (those are the divisors of $110$ above $-10$), giving $(x,y)=(9,99)$, $(8,44)$, $(5,11)$. Only $\frac5{11}$ has $\gcd(x,y)=1$: one fraction, choice (B).`
+    },
+    "p-congr": {
+      kind: "practice",
+      answer: "4",
+      problem: String.raw`How many ordered pairs $(x,y)$ of positive integers satisfy $\frac5x+\frac8y=3$?`,
+      solution: String.raw`Multiply by $3xy$ and factor, as in the text with $a=5$, $b=8$ and $c=3$:
+$$(3x-5)(3y-8)=40.$$
+
+__Signs.__ $\frac5x<3$ gives $3x-5>0$, and in the same way $3y-8>0$. So $u=3x-5$ and $v=3y-8$ are positive divisors of $40$ with $uv=40$: eight pairs.
+
+__Congruences.__ $x$ is an integer only when $u\equiv-5\equiv1\pmod3$, and $y$ only when $v\equiv-8\equiv1\pmod3$. The divisors $1,4,10,40$ are $1$ modulo $3$, and $2,5,8,20$ are $2$. If $u\equiv1$, then $v\equiv1$ too, because $uv=40\equiv1$. So four pairs remain:
+
+| $(u,v)$ | $(x,y)$ |
+|---|---|
+| $(1,40)$ | $(2,16)$ |
+| $(4,10)$ | $(3,6)$ |
+| $(10,4)$ | $(5,4)$ |
+| $(40,1)$ | $(15,3)$ |
+
+There are $\boxed4$.`
     },
     "p-count15": {
       kind: "practice",

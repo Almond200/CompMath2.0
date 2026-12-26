@@ -146,7 +146,9 @@ Euler's question is about the edges, and its answer is a test that takes a momen
 
 {{item:p-ahsme57}}
 
-{{item:p-hmmt22}}`
+{{item:p-hmmt22}}
+
+{{item:p-cmimc21}}`
     },
     "C2.11.3": {
       body: String.raw`How few edges can a connected graph have, and what does it look like when it has that few?
@@ -476,7 +478,9 @@ Neither lemma is a test: a graph can pass both and still have no Hamilton path. 
 
 {{item:p-strokes}}
 
-{{item:p-pumac12}}`
+{{item:p-pumac12}}
+
+{{item:p-hmmt07}}`
     },
     "C2.11.8": {
       body: String.raw`Record every game of a round robin as an arrow from the winner to the loser.
@@ -700,6 +704,19 @@ The total is $4+12=16$: (D).`
       choices: ["It has an Euler circuit", "It has an Euler trail but no Euler circuit", "It has no Euler trail", "There is not enough information"],
       answer: "C",
       solution: String.raw`Four vertices have odd degree, while an Euler trail allows at most two ({{ref:thm-eulernec}}). So it has no Euler trail.`
+    },
+    "p-cmimc21": {
+      kind: "practice", slug: "2021-cmimc-combinatorics-and-computer-science-division-2-2",
+      answer: "18",
+      solution: String.raw`Draw the types $A$, $B$, $C$ as vertices and each function $f_{X,Y}$ as an arrow from $X$ to $Y$. Between any two vertices there are two arrows, one in each direction. An order in which all six functions can be composed is a walk that follows the arrows and uses each arrow exactly once: an Euler trail in which every edge has a direction.
+
+__The first arrow.__ Renaming the types turns any arrow into any other, so each of the $6$ first arrows starts the same number of walks. Let the first be $A\to B$. The arrows left are $B\to A$, $B\to C$, $C\to A$, $C\to B$ and $A\to C$.
+
+- $B\to A$ next: then $A\to C$ is forced. $C\to A$ would end the walk with two arrows unused, so $C\to B$, $B\to C$, $C\to A$ follow. One walk.
+- $B\to C\to A$ next: then $A\to C$, $C\to B$, $B\to A$ are forced. One walk.
+- $B\to C\to B$ next: then $B\to A$, $A\to C$, $C\to A$ are forced. One walk.
+
+So there are $3$ walks for each first arrow, and $6\cdot3=\boxed{18}$ orders. Every one of them ends at the type where it began, as the degrees require: each vertex has as many arrows in as out.`
     },
     "p-hmmt22": {
       kind: "practice", slug: "2022-hmmt-november-general-5",
@@ -1021,6 +1038,21 @@ __Count.__ The first step goes to one of $3$ neighbors, say $100$, and the next 
 
 {{fig:strokes}}`
     },
+    "p-hmmt07": {
+      kind: "practice", slug: "2007-hmmt-february-combinatorics-8",
+      answer: "6",
+      hints: [String.raw`After six edges that form one loop are removed, two edges are left at each vertex. What can the remaining six edges look like?`],
+      solution: String.raw`Every vertex has degree $4$, and a Hamilton cycle uses two edges at each vertex. So the other six edges also use two at each vertex. They form cycles that cover the six vertices: one cycle of length $6$, or two disjoint triangles. We count the Hamilton cycles and take away those of the second kind.
+
+__The Hamilton cycles.__ They are the circular orders of the six vertices in which no two opposite vertices are neighbors. There are $\frac{5!}2=60$ circular orders without a direction. Those in which a given set of opposite pairs are neighbors are counted by gluing the pairs. One pair: $\frac{4!\cdot2}2=24$. Two pairs: $\frac{3!\cdot2^2}2=12$. Three pairs: $\frac{2!\cdot2^3}2=8$. By inclusion and exclusion there are
+$$60-3\cdot24+3\cdot12-8=16.$$
+
+__The bad ones.__ Two disjoint triangles are a pair of opposite faces, and there are $4$ such pairs. Removing two opposite faces leaves six edges, two at each vertex, all joining one triangle to the other. So the vertices on them alternate between the two triangles, and no cycle of length $3$ is possible: they form one Hamilton cycle. So exactly $4$ of the $16$ cycles leave two triangles.
+
+__The partitions.__ The other $12$ leave a Hamilton cycle ({{ref:fig:p-hmmt07}} shows an example), and each partition into two cycles is counted twice. So there are $\frac{12}2=\boxed6$ ways.
+
+{{fig:p-hmmt07}}`
+    },
     "p-pumac12": {
       kind: "practice", slug: "2012-pumac-division-a-combinatorics-2",
       answer: "72", prompt: "Enter the number of ways.",
@@ -1288,5 +1320,5 @@ __Count.__ The group sizes, in order, are odd and add up to $6$: all six $1$s gi
     title: "Challenge Problems",
     items: ["ch-hmmt25", "ch-bmt21", "ch-cmimc19", "ch-cmimc20", "ch-aime17", "ch-hmmt14"]
   },
-  marks: { hard: ["p-hmmt00", "r-hmmt04", "r-hmmtnov17", "r-mantel", "ch-aime17"], veryHard: ["ch-bmt21", "ch-cmimc20", "ch-hmmt14"] }
+  marks: { hard: ["p-hmmt00", "p-hmmt07", "r-hmmt04", "r-hmmtnov17", "r-mantel", "ch-aime17"], veryHard: ["ch-bmt21", "ch-cmimc20", "ch-hmmt14"] }
 };

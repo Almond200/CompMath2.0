@@ -694,4 +694,12 @@ V["p-hmmt24"] = _add24()
 assert [_add11(n) for n in range(1, 9)] == [2 ** (n - 1) for n in range(1, 9)]
 V["p-hmmt11"] = 2 ** (sp.Symbol("n") - 1)
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+_dl = [(a, b) for a in "ABC" for b in "ABC" if a != b]
+V["p-cmimc21"] = sum(all(p[i][1] == p[i + 1][0] for i in range(5)) for p in itertools.permutations(_dl))
+_adj = lambda a, b: a // 2 != b // 2
+_hc = {frozenset(frozenset((q[i], q[(i + 1) % 6])) for i in range(6)) for q in ((0,) + p for p in itertools.permutations(range(1, 6))) if all(_adj(q[i], q[(i + 1) % 6]) for i in range(6))}
+_oe = frozenset(frozenset(e) for e in cmb(range(6), 2) if _adj(*e)); assert len(_hc) == 16 and len(_oe) == 12
+V["p-hmmt07"] = sum((_oe - c) in _hc for c in _hc) // 2
+
 finish("combinatorics-2/C2.11", V, LETTER)

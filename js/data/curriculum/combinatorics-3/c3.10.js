@@ -155,6 +155,8 @@ __Proof.__ The equation $w_i=pw_{i+1}+qw_{i-1}$ has characteristic roots $1$ and
 
 ### Practice
 
+{{item:p-lehigh20}}
+
 {{item:p-condfair}}
 
 {{item:p-cmimc21b}}`
@@ -207,7 +209,9 @@ Two options can have the same expected reward and still differ: one may vary mor
 
 {{item:p-lab}}
 
-{{item:p-mbmt24}}`
+{{item:p-mbmt24}}
+
+{{item:p-smt12}}`
     },
     "C3.10.7": {
       body: String.raw`### Random chords and regions
@@ -280,7 +284,9 @@ In a shuffled deck, the numbers of red and black cards left are the posterior st
 
 {{item:p-state}}
 
-{{item:p-hmmt13}}`
+{{item:p-hmmt13}}
+
+{{item:p-coin}}`
     }
   },
   close: {
@@ -541,6 +547,13 @@ So $h_1=\frac13+\frac13+\frac14h_1$ and $h_1=\frac89$. The answer is $\frac{h_1}
       problem: String.raw`A fair walk on $0,1,2,3,4$ starts at $1$ and stops at $0$ or $4$. Given that it reaches $4$, what is the expected time?`,
       solution: String.raw`Here $w_i=\frac i4$. By {{ref:condtime}}, $h_i=\frac i4+\frac12h_{i-1}+\frac12h_{i+1}$ with $h_0=h_4=0$. Try $h_i=ai^3+bi$: the second difference of $i^3$ is $6i$, so $\frac12(h_{i-1}+h_{i+1})-h_i=3ai$, and the equation asks $3ai=-\frac i4$, $a=-\frac1{12}$. Then $h_4=0$ gives $b=\frac43$. So $h_1=\frac54$ and $E[T\mid\text{win}]=\frac{5/4}{1/4}=\boxed5$.`
     },
+    "p-lehigh20": {
+      kind: "practice", slug: "2020-lehigh-math-contest-29",
+      answer: "256/257", prompt: "Enter the probability.",
+      solution: String.raw`Number the rope from $0$ at the backward end to $16$ at the forward end. The walker starts at $8$, steps up with probability $p=\frac23$ and down with $q=\frac13$. In {{ref:ruin}} take $r=\frac qp=\frac12$, $i=8$ and $N=16$. The denominator is a difference of squares:
+$$w_8=\frac{1-r^8}{1-r^{16}}=\frac1{1+r^8}=\frac1{1+\frac1{256}}=\boxed{\frac{256}{257}}.$$
+A small advantage at each step is almost certain to win over a long distance: a fair walker would have $\frac12$.`
+    },
     "p-cmimc21b": {
       kind: "practice",
       slug: "2021-cmimc-combinatorics-and-computer-science-division-2-5",
@@ -646,6 +659,25 @@ The objective matters. Without a cost, $A$ is better. If instead the goal is to 
       q: String.raw`Two games both pay $10$ on average. Game $A$ pays $10$ for certain; game $B$ pays $0$ or $20$ with equal chances. You need at least $15$. Which do you choose?`,
       choices: [String.raw`$A$, since its expected reward is as large and it has no variance`, String.raw`$B$, since only $B$ can reach $15$`, String.raw`Either, since the expected rewards are equal`, String.raw`Neither, since neither has mean $15$`],
       solution: String.raw`(B). The objective is the probability of reaching $15$: $\frac12$ for $B$ and $0$ for $A$. Equal means do not decide it.`
+    },
+    "p-smt12": {
+      kind: "practice", slug: "2012-smt-advanced-6",
+      answer: "2/11", prompt: "Enter the probability.",
+      solution: String.raw`__The states.__ As long as the ants have not met, they are at opposite vertices (state $O$) or at adjacent ones (state $A$). Let $u$ and $v$ be the probabilities that they meet on an edge from these states. The start is $O$. Each move gives $16$ equally likely pairs of choices.
+
+__From $O$.__ Both ants have the same four neighbors, which form a square. The second ant goes to the vertex chosen by the first with probability $\frac14$ (they meet at a vertex), to the opposite one with probability $\frac14$, and to one of the two adjacent ones with probability $\frac12$. They cannot meet on an edge in this move. So
+$$u=\tfrac14u+\tfrac12v,\qquad\text{that is,}\qquad u=\tfrac23v.$$
+
+__From $A$.__ Let the ants be at $P$ and $Q$, and let $R$ and $R'$ be the two vertices that are adjacent to both; they are opposite each other. The first ant goes to $Q$, to the vertex opposite $Q$, to $R$ or to $R'$, and the second to $P$, to the vertex opposite $P$, to $R$ or to $R'$.
+
+- They meet on the edge $PQ$ in $1$ of the $16$ cases.
+- They meet at $R$ or at $R'$ in $2$ cases.
+- They end at opposite vertices only when one goes to $R$ and the other to $R'$: $2$ cases.
+- The other $11$ cases leave them at adjacent vertices.
+
+So $v=\frac1{16}+\frac2{16}u+\frac{11}{16}v$, that is, $5v=1+2u$.
+
+With $v=\frac32u$ this gives $\frac{15}2u=1+2u$, so $u=\boxed{\frac2{11}}$.`
     },
     "p-mbmt24": {
       kind: "practice",
@@ -795,6 +827,26 @@ $$\frac2{16}+\frac8{16}\cdot\frac34+\frac6{16}\cdot\frac9{16}=\frac{182}{256}=\b
 __Backwards.__ $V(1,1)=\max\bigl(0,\frac12(1+0)+\frac12(-1+1)\bigr)=\frac12$. $V(1,2)=\max\bigl(0,\frac13+\frac23(-1+\frac12)\bigr)=0$. $V(2,1)=\frac23\bigl(1+\frac12\bigr)+\frac13(-1+2)=\frac43$. Then
 $$V(2,2)=\max\Bigl(0,\tfrac12(1+0)+\tfrac12\bigl(-1+\tfrac43\bigr)\Bigr)=\boxed{\frac23}.$$
 Here stopping is an action that changes what we receive, unlike a guess, and it turns a fair deck into a game worth $\frac23$.`
+    },
+    "p-coin": {
+      kind: "practice",
+      answer: "71/8", prompt: "Enter the value in dollars.",
+      problem: String.raw`One of two coins is chosen at random and given to you. One is fair, and the other has heads on both sides. You may flip the coin as many times as you like, paying $1$ dollar for each flip, and stop whenever you like. Then you say which coin it is, and you receive $12$ dollars if you are right. What is the value of the game, in dollars, played well?`,
+      solution: String.raw`__The state.__ One tail shows that the coin is fair, and then we stop and receive $12$. Otherwise only heads have appeared, and the state is their number $n$. The coins give $n$ heads with probabilities $\frac1{2^n}$ and $1$, so the probability that the coin is the two-headed one is $\frac{2^n}{2^n+1}$. By {{ref:posterior}} the best action depends only on $n$. Let $V_n$ be the value from here on, not counting what has been paid.
+
+__Stopping__ is worth $s_n=12\cdot\frac{2^n}{2^n+1}$:
+$$\begin{gathered}s_0=6,\quad s_1=8,\quad s_2=\tfrac{48}5,\\s_3=\tfrac{32}3,\quad s_4=\tfrac{192}{17}.\end{gathered}$$
+
+__Flipping__ costs $1$. The next flip is a tail with probability $t_n=\frac12\cdot\frac1{2^n+1}$, so flipping is worth $-1+12t_n+(1-t_n)V_{n+1}$.
+
+__Where to start.__ No plan can ever be worth more than $12$. For $n\ge4$, $s_n\ge\frac{192}{17}>11$, and one more flip costs $1$, so stopping is best: $V_n=s_n$. Now go backward.
+
+- $n=3$: $t_3=\frac1{18}$, and flipping is worth $-1+\frac{12}{18}+\frac{17}{18}\cdot\frac{192}{17}=\frac{31}3$. This is less than $s_3=\frac{32}3$, so stop: $V_3=\frac{32}3$.
+- $n=2$: $t_2=\frac1{10}$, and flipping is worth $-1+\frac{12}{10}+\frac9{10}\cdot\frac{32}3=\frac{49}5$. This is more than $s_2=\frac{48}5$: $V_2=\frac{49}5$.
+- $n=1$: $t_1=\frac16$, and flipping is worth $-1+2+\frac56\cdot\frac{49}5=\frac{55}6$, more than $8$: $V_1=\frac{55}6$.
+- $n=0$: $t_0=\frac14$, and flipping is worth $-1+3+\frac34\cdot\frac{55}6=\frac{71}8$, more than $6$.
+
+So flip until a tail appears, but at most three times. The value is $\boxed{\frac{71}8}$ dollars.`
     },
     "p-hmmt13": {
       kind: "practice",

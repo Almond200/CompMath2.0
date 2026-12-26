@@ -46,6 +46,8 @@ The theorem says nothing about histories that must return to where they started:
 
 {{item:p-pumac23}}
 
+{{item:p-noab}}
+
 {{item:p-aime05}}`
     },
     "C3.5.2": {
@@ -134,6 +136,8 @@ Merging the two states gives one state with weight $a+b$. It counts open histori
 
 {{item:p-k5}}
 
+{{item:p-hmmt13}}
+
 {{item:p-bmt26}}`
     },
     "C3.5.5": {
@@ -163,7 +167,9 @@ The same bookkeeping can be done with a table indexed by the state and both coun
 
 {{item:p-smt11}}
 
-{{item:p-budget}}`
+{{item:p-budget}}
+
+{{item:p-apart}}`
     },
     "C3.5.6": {
       body: String.raw`### Carries as states
@@ -213,7 +219,9 @@ A __borderless__ pattern such as $HHT$ cannot overlap itself: after a match the 
 
 {{item:p-smt25}}
 
-{{item:p-nohth}}`
+{{item:p-nohth}}
+
+{{item:p-twohh}}`
     }
   },
   close: {
@@ -288,6 +296,22 @@ __The table.__ After one letter the weights are $(a,o)=(1,2)$. Each step sends $
       solution: String.raw`Read the grid column by column. The state is the shading of the current column: empty, top, or bottom (both is not allowed). An empty column may follow anything; a top column may follow an empty or a bottom one, and similarly for a bottom column. With $(e,t,b)$ the numbers of shadings ending in each state, one column gives $(1,1,1)$, and each step sends $(e,t,b)$ to $(e+t+b,\ e+b,\ e+t)$: the totals for $1,2,3,4$ columns are $3,7,17,41$. Excluding the empty shading leaves $\boxed{40}$. {{ref:fig:pumac23}} shows one shading.
 
 {{fig:pumac23}}`
+    },
+    "p-noab": {
+      kind: "practice",
+      answer: "2258",
+      problem: String.raw`How many words of length $6$ in the letters $a$, $b$, $c$, $d$ have no $a$ next to a $b$, in either order?`,
+      solution: String.raw`__Merge.__ The last letter is a sufficient state. After $a$ the next letter can be $a$, $c$ or $d$, and after $b$ it can be $b$, $c$ or $d$. So each of $a$ and $b$ has one step into $\{a,b\}$ and two into $\{c,d\}$. After $c$ or $d$ any letter can follow: two steps into each class. By {{ref:lump}} the classes $\{a,b\}$ and $\{c,d\}$ can serve as two merged states.
+
+__Count.__ Let $X_n$ and $Y_n$ be the numbers of good words of length $n$ that end in $\{a,b\}$ and in $\{c,d\}$. Then $X_1=Y_1=2$ and
+$$X_{n+1}=X_n+2Y_n,\qquad Y_{n+1}=2X_n+2Y_n.$$
+
+| $n$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |
+|---|---|---|---|---|---|---|
+| $X_n$ | $2$ | $6$ | $22$ | $78$ | $278$ | $990$ |
+| $Y_n$ | $2$ | $8$ | $28$ | $100$ | $356$ | $1{,}268$ |
+
+There are $990+1{,}268=\boxed{2{,}258}$ words.`
     },
     "p-aime05": {
       kind: "practice",
@@ -443,6 +467,21 @@ __The count.__ The walks of length $7$ that return to $A$ number $\frac{3^7-3}4=
 
 {{fig:tetra}}`
     },
+    "p-hmmt13": {
+      kind: "practice", slug: "2013-hmmt-november-theme-4",
+      answer: "2/3+(1/4)^2013/3", prompt: "Enter the probability.",
+      solution: String.raw`__The states.__ Only the distance between the runners matters. It starts at $1$, and both runners switch sides of the usual two-coloring of the hexagon at every step, so the distance stays odd: it is $1$ or $3$.
+
+__The steps.__ Each second there are four equally likely pairs of moves.
+
+- From distance $1$: if both move the same way, the distance stays $1$. If they move toward each other, they change places, and the distance is again $1$. If they move apart, it becomes $3$. So the probabilities are $\frac34$ and $\frac14$.
+- From distance $3$: if both move the same way, the distance stays $3$ (two of the four pairs). Otherwise they come nearer on one side or the other, and the distance becomes $1$. So the probabilities are $\frac12$ and $\frac12$.
+
+__The recurrence.__ Let $p_n$ be the probability of distance $1$ after $n$ seconds. Then $p_0=1$ and
+$$p_{n+1}=\tfrac34p_n+\tfrac12(1-p_n)=\tfrac14p_n+\tfrac12.$$
+The fixed point is $\frac23$, so $p_n-\frac23$ is multiplied by $\frac14$ each time: $p_n=\frac23+\frac13\left(\frac14\right)^n$. For $n=2013$ the probability is
+$$\boxed{\frac23+\frac13\left(\frac14\right)^{2013}}.$$`
+    },
     "p-bmt26": {
       kind: "practice",
       slug: "2026-bmt-discrete-math-8",
@@ -496,6 +535,24 @@ __The count.__ The first column can be oriented in $2$ ways once its missing res
       solution: String.raw`__A flag.__ Use the state (position, whether the backward jump has been used). Let $f(x)$ be the number of ways from $x$ to $7$ with the backward jump still unused and $g(x)$ the number with it used. Then $g(x)=g(x+1)+g(x+2)$ with $g(7)=1$ and $g(8)=0$, so $g(x)$ is a Fibonacci number: $g(6),\dots,g(0)=1,2,3,5,8,13,21$. And $f(x)=f(x+1)+f(x+2)+g(x-1)$ for $x\ge1$, with $f(0)=f(1)+f(2)$, $f(7)=0$ and $f(8)=0$ (the backward jump must happen before reaching $7$).
 
 __The values.__ $f(6)=g(5)=2$, $f(5)=2+0+3=5$, $f(4)=5+2+5=12$, $f(3)=12+5+8=25$, $f(2)=25+12+13=50$, $f(1)=50+25+21=96$, and $f(0)=96+50=\boxed{146}$.`
+    },
+    "p-apart": {
+      kind: "practice",
+      answer: "44",
+      problem: String.raw`How many words of length $7$ in the letters $a$, $b$, $c$ use at most two $a$'s and at most two $b$'s and have no two equal letters next to each other?`,
+      solution: String.raw`A state needs the last letter and both counters. Before building a table with all of them, use the budgets to see which totals are possible.
+
+__The totals.__ At most four letters are $a$ or $b$, so there are at least three $c$'s. No two $c$'s are neighbors, so there are at most four.
+
+__Four $c$'s.__ The word is $c\,\square\,c\,\square\,c\,\square\,c$. The three places take $a$ or $b$, but not three equal letters: $2^3-2=6$ words.
+
+__Three $c$'s.__ Then there are exactly two $a$'s and two $b$'s. Write these four letters first and insert the $c$'s, at most one in each of the $5$ gaps (before, between and after). A gap between two equal letters must receive a $c$.
+
+- $abab$, $baba$: no gap is forced, $\binom53=10$ words each.
+- $abba$, $baab$: one gap is forced, $\binom42=6$ words each.
+- $aabb$, $bbaa$: two gaps are forced, $\binom31=3$ words each.
+
+This gives $2(10+6+3)=38$ words. The total is $6+38=\boxed{44}$.`
     },
     "p-budget": {
       kind: "practice",
@@ -574,6 +631,27 @@ __The other pattern.__ For $HHT$ the same method gives $48$ rings. Avoiding $HHT
       slug: "2025-smt-discrete-2",
       answer: "63",
       solution: String.raw`After an $a$ only another $a$ may follow, so every letter after the first $a$ is $a$. A valid word is a prefix of $b$'s and $c$'s of length $k$ followed by $5-k$ $a$'s: $\sum_{k=0}^52^k=1+2+4+8+16+32=\boxed{63}$.`
+    },
+    "p-twohh": {
+      kind: "practice",
+      answer: "60",
+      problem: String.raw`How many sequences of $8$ coin flips contain $HH$ exactly twice, overlapping occurrences included? (For example, $HHH$ contains $HH$ twice.)`,
+      solution: String.raw`__The states.__ The pattern $HH$ has the border $H$. By {{ref:pattern}} the states are $\varnothing$ (the last flip is not $H$) and $H$, and after a match the state stays $H$. Mark each match with $x$. If $e$ and $h$ are the totals of the two states, one more flip gives
+$$e'=e+h,\qquad h'=e+xh.$$
+
+__The table.__ Start with $e=1$, $h=0$, and drop every power above $x^2$, since the number of matches never decreases.
+
+| flips | $e$ | $h$ |
+|---|---|---|
+| $1$ | $1$ | $1$ |
+| $2$ | $2$ | $1+x$ |
+| $3$ | $3+x$ | $2+x+x^2$ |
+| $4$ | $5+2x+x^2$ | $3+3x+x^2$ |
+| $5$ | $8+5x+2x^2$ | $5+5x+4x^2$ |
+| $6$ | $13+10x+6x^2$ | $8+10x+7x^2$ |
+| $7$ | $21+20x+13x^2$ | $13+18x+16x^2$ |
+
+After $8$ flips the total is $e'+h'=2e+(1+x)h$. The coefficient of $x^2$ is $2\cdot13+16+18=\boxed{60}$.`
     },
     "p-nohth": {
       kind: "practice",

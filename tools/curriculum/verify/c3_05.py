@@ -411,4 +411,20 @@ def _add():
     return go(1, 20)
 V["p-hmmt17"] = _add()
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+V["p-noab"] = sum(all({x, y} != {0, 1} for x, y in zip(w, w[1:])) for w in product(range(4), repeat=6))
+def _run(n):
+    d = {(0, 1): F(1)}
+    for _ in range(n):
+        e = Counter_run()
+        for (a, b), q in d.items():
+            for s in (1, -1):
+                for t in (1, -1): e[(a + s) % 6, (b + t) % 6] += q / 4
+        d = e
+    return sum(q for (a, b), q in d.items() if (a - b) % 6 in (1, 5))
+from collections import Counter as Counter_run
+assert all(_run(n) == F(2, 3) + F(1, 3) * F(1, 4) ** n for n in range(9)); V["p-hmmt13"] = "2/3+(1/4)^2013/3"
+V["p-apart"] = sum(w.count("a") <= 2 and w.count("b") <= 2 and all(x != y for x, y in zip(w, w[1:])) for w in product("abc", repeat=7))
+V["p-twohh"] = sum(sum(x & y for x, y in zip(w, w[1:])) == 2 for w in product((0, 1), repeat=8))
+
 finish("combinatorics-3/C3.5", V, LETTER)

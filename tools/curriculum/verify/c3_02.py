@@ -222,4 +222,9 @@ def _add():
     return n
 V["p-pumac13"] = _add()
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+V["p-lastface"] = sum(len(set(w)) == 4 and len(set(w[:6])) == 3 for w in product(range(4), repeat=7))
+_an = sum(all(p[i] // 2 != i // 2 for i in range(6)) for p in permutations(range(6))); assert F(_an, 4 ** 6) == F(5, 256)
+V["p-amc05ants"] = "A"; LETTER["2005-amc-12b-25"] = ("A", F(5, 256))
+
 finish("combinatorics-3/C3.2", V, LETTER)
