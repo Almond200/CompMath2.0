@@ -1,5 +1,10 @@
 # Changelog
 
+**More practice in the thinnest textbook sections (Claude, 2026-12-26; owner's request).** Twelve chapters gain 22 problems, each with a full solution of ours and a recomputed answer: 18 contest problems no book used before and four of our own.
+- *Practice* in sections that had one problem: G2.2.1, A2.2.1, A2.16.1, A3.8.5, G3.3.7 to G3.3.9, C3.1.7, C3.1.8, C3.2.5, C3.4.2, C3.5.4, C3.7.5, C3.10.6, C3.10.9 and C3.11.2.
+- *Worked examples* in two sections that had none: 2017 AMC 10B 22 in G2.2.1 and 2023 HMMT November Theme 7 in C3.11.4.
+- *Limit:* the textbook standard and `check-pages.cjs` no longer cap a chapter at 20 Practice Problems (owner).
+
 **Study suggestions at the student's level (Claude, 2026-12-26; owner's request).**
 - *Which section:* Arena's "What to study" opens the textbook section nearest the student's rating in that subject; a problem page and the practice review use the problem's own rating. Below 1600 is Volume I, below 2100 Volume II, then Volume III (`Textbooks.volumeFor`), which is about halfway between the median ratings of the books' own problems. Before, an AIME problem always began at Volume II and any other at the first section listed.
 - *Broad topics* such as Distance, speed and time and Combinations and committees listed only one volume's section, sometimes Volume III. They now list sections of their subtopics from the other volumes too (32 of them had no early section).

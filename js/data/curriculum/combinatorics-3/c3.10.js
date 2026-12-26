@@ -197,7 +197,9 @@ Two options can have the same expected reward and still differ: one may vary mor
 
 ### Practice
 
-{{item:p-lab}}`
+{{item:p-lab}}
+
+{{item:p-mbmt24}}`
     },
     "C3.10.7": {
       body: String.raw`### Random chords and regions
@@ -264,7 +266,9 @@ In a shuffled deck, the numbers of red and black cards left are the posterior st
 
 ### Practice
 
-{{item:p-state}}`
+{{item:p-state}}
+
+{{item:p-hmmt13}}`
     }
   },
   close: {
@@ -570,6 +574,14 @@ The objective matters. Without a cost, $A$ is better. If instead the goal is to 
       choices: [String.raw`$A$, since its expected reward is as large and it has no variance`, String.raw`$B$, since only $B$ can reach $15$`, String.raw`Either, since the expected rewards are equal`, String.raw`Neither, since neither has mean $15$`],
       solution: String.raw`(B). The objective is the probability of reaching $15$: $\frac12$ for $B$ and $0$ for $A$. Equal means do not decide it.`
     },
+    "p-mbmt24": {
+      kind: "practice",
+      slug: "2024-mbmt-upper-counting-7",
+      answer: "23",
+      solution: String.raw`Here the objective is the probability of one event, so write it as a function of $x$. The sum is $24$ when the first die shows $a$ and the second $24-a$. Since $a\le20$, the second die must show at least $4$, and it can show at most $23$. So the number of good pairs is $x-3$ for $4\le x\le23$, and $20$ for $x\ge23$. The probability is
+$$\begin{gathered}\frac{x-3}{20x}=\frac1{20}\left(1-\frac3x\right)\quad(4\le x\le23),\\\frac{20}{20x}=\frac1x\quad(x\ge23).\end{gathered}$$
+The first expression increases with $x$ and the second decreases, so the best choice is $x=\boxed{23}$. More faces help while they add good pairs, and after that they only spread the probability out.`
+    },
     "p-lab": {
       kind: "practice",
       title: "A threshold for waiting",
@@ -683,6 +695,19 @@ $$\frac2{16}+\frac8{16}\cdot\frac34+\frac6{16}\cdot\frac9{16}=\frac{182}{256}=\b
 __Backwards.__ $V(1,1)=\max\bigl(0,\frac12(1+0)+\frac12(-1+1)\bigr)=\frac12$. $V(1,2)=\max\bigl(0,\frac13+\frac23(-1+\frac12)\bigr)=0$. $V(2,1)=\frac23\bigl(1+\frac12\bigr)+\frac13(-1+2)=\frac43$. Then
 $$V(2,2)=\max\Bigl(0,\tfrac12(1+0)+\tfrac12\bigl(-1+\tfrac43\bigr)\Bigr)=\boxed{\frac23}.$$
 Here stopping is an action that changes what we receive, unlike a guess, and it turns a fair deck into a game worth $\frac23$.`
+    },
+    "p-hmmt13": {
+      kind: "practice",
+      slug: "2013-hmmt-february-combinatorics-3",
+      answer: "1/2^2012",
+      hints: [String.raw`One red marble and one blue marble together give exactly one point. When can Merble get one of each?`],
+      solution: String.raw`The state is the current score and the number of marbles still to come. The colors already seen say nothing about the later ones.
+
+__A policy.__ Keep the first marble. Then pass until a marble of the other color appears, keep it, and pass on all the rest. The score is $3-2=1$, so this succeeds whenever both colors appear.
+
+__No policy does better.__ If all the marbles are red, every possible score is a multiple of $3$. If all are blue, every possible score is $0$ or negative. Neither can be $1$, so every policy fails on these two sequences.
+
+The probability of failure is $\frac2{2^{2013}}=\boxed{\frac1{2^{2012}}}$. The information that matters is only which color is still needed.`
     },
     "p-state": {
       kind: "practice",

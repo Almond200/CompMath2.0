@@ -47,7 +47,9 @@ For an irrational exponent, such as $x^{\sqrt2}$, the power is defined only for 
 
 ### Practice
 
-{{item:p-domain}}`
+{{item:p-domain}}
+
+{{item:p-twelfths}}`
     },
     "A2.2.2": {
       body: String.raw`{{ref:fig:powers}} shows four power functions for $x>0$. Every one of them passes through $(1,1)$, because $1^\alpha=1$.
@@ -312,6 +314,14 @@ For $m=2$ the exponent is $4-4-3=-3$, and $f(x)=x^{-3}=\dfrac1{x^3}$: as $x$ gro
 For $m=-1$ the exponent is $1+2-3=0$, and $f(x)=x^0=1$ for $x\ne0$, a constant function, which is not decreasing.
 
 So $m=2$. The first condition alone would have given two answers; the coefficient fixes the candidates, and the monotonicity chooses among them.`
+    },
+    "p-twelfths": {
+      kind: "practice",
+      answer: "15",
+      problem: String.raw`For how many integers $k$ with $1\le k\le60$ is $x^{k/12}$ defined for every real $x$?`,
+      solution: String.raw`Write $\frac k{12}$ in lowest terms. The exponent is positive, so the function is defined for every real $x$ exactly when the denominator is odd. The denominator divides $12=4\cdot3$, so it is odd exactly when the factor $4$ cancels, that is, when $4$ divides $k$. There are $\frac{60}4=15$ such integers.
+
+For example, $k=4$ gives $x^{1/3}$ and $k=12$ gives $x$, while $k=6$ gives $x^{1/2}$, which needs $x\ge0$.`
     },
     "p-domain": {
       kind: "practice",

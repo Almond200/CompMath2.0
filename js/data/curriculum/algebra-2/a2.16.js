@@ -49,7 +49,11 @@ In degrees the same facts read $\frac{\pi r\theta}{180}$ and $\frac{\pi r^2\thet
 
 ### Practice
 
-{{item:pp-seg}}`
+{{item:pp-seg}}
+
+{{item:pp-hmmt10}}
+
+{{item:pp-columbus04}}`
     },
     "A2.16.2": {
       body: String.raw`In Section A2.15.1 an acute angle $\theta$ put the point $(\cos\theta,\sin\theta)$ on the unit circle. The definition for every angle keeps that picture and lets the ray turn as far as it likes.
@@ -437,6 +441,30 @@ In degrees the area would be $\frac{\pi r^2\theta}{360}$ and the arc $\frac{\pi 
       solution: String.raw`The time is $135$ minutes, or $\frac94$ hours, and clock hands turn clockwise, which is the negative direction. The minute hand makes one turn an hour, so it turns through $-\frac94\cdot2\pi=-\frac{9\pi}2$. The hour hand makes one turn in $12$ hours, so it turns through $-\frac94\cdot\frac{2\pi}{12}=-\frac{3\pi}8$.
 
 Check with coterminal angles: $-\frac{9\pi}2=-2\cdot2\pi-\frac\pi2$, a quarter-turn clockwise after two full turns, and indeed the minute hand moves from the $12$ to the $3$.`
+    },
+    "pp-hmmt10": {
+      kind: "practice",
+      slug: "2010-hmmt-february-geometry-1",
+      answer: "3pi/7",
+      solution: String.raw`The seven points of the star lie on a circle and cut it into $7$ equal arcs of $\frac{2\pi}7$ radians each. Name the points in order around the circle, starting at the upper left, $P_1,P_2,\dots,P_7$. The angle $a$ is formed where the sides $P_1P_4$ and $P_2P_6$ cross, at a point $X$: $a=\angle P_1XP_2$.
+
+Join $P_2P_4$. In triangle $XP_2P_4$ the angle $a$ is an exterior angle, so it is the sum of the angles at $P_2$ and $P_4$. Both are inscribed angles:
+
+- $\angle P_6P_2P_4$ stands on the arc from $P_4$ to $P_6$, two of the seven arcs, so it is $\frac{2\pi}7$.
+- $\angle P_1P_4P_2$ stands on the arc from $P_1$ to $P_2$, one of the seven arcs, so it is $\frac\pi7$.
+
+So $a=\frac{2\pi}7+\frac\pi7=\frac{3\pi}7$.`
+    },
+    "pp-columbus04": {
+      kind: "practice",
+      slug: "2004-columbus-state-tournament-32",
+      prompt: "Enter the letter of your choice.",
+      answer: "D",
+      solution: String.raw`One of the two lines touches the circles at different points. The other goes through the point where the circles touch, so it is perpendicular to the line of centers.
+
+Draw the radii to the points where the first line touches the circles. They are perpendicular to that line, and their lengths are $3$ and $9$. Through the center of the small circle draw a parallel to the line. It cuts off a right triangle whose hypotenuse is the distance between the centers, $3+9=12$, and whose leg along the large radius is $9-3=6$. The cosine of the angle at the large center is $\frac6{12}$, so that angle is $\frac\pi3$.
+
+Now look at the quadrilateral formed by the large center, the two points of contact on the large circle and the point where the lines meet. It has two right angles, so its angle where the lines meet is $\pi-\frac\pi3=\frac{2\pi}3$. The angle $A$ is next to it along a line, so $A=\frac\pi3$, choice (D).`
     },
     "pp-seg": {
       kind: "practice",

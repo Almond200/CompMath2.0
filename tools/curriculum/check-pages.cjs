@@ -124,7 +124,7 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   for (const c of PART === "app" ? [] : RUN.filter(c => !c.matter)) {
     const count = kind => Object.keys(seen).filter(l => l.startsWith(c.chId + "|" + kind + " ")).length;
     const kinds = ["Example", "Checkpoint", "Practice Problem", "Review Problem", "Challenge Problem"];
-    if (c.chId === "G2.2") { const ranges = { "Practice Problem": [15, 20], "Review Problem": [12, 18], "Challenge Problem": [5, 8] };
+    if (c.chId === "G2.2") { const ranges = { "Practice Problem": [15, Infinity], "Review Problem": [12, 18], "Challenge Problem": [5, 8] };
       for (const [kind, [lo, hi]] of Object.entries(ranges)) if (count(kind) < lo || count(kind) > hi) fail(`G2.2: ${count(kind)} ${kind}s, outside ${lo}-${hi}`); }
     console.log(`${c.chId}: ${c.pages.length} pages; ` + kinds.map(k => `${count(k)} ${k}s`).join(", "));
   }

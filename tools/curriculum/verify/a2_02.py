@@ -305,4 +305,8 @@ xr3 = [mp.log(mp.mpf(str(r)), 2) / 111 for r in tr]
 assert all(r > 0 for r in tr) and all(abs(E(t)) < 1e-30 for t in xr3) and abs(sum(xr3) - mp.mpf(2) / 111) < 1e-40
 V["ch-aime05"] = 113
 
+# ---------------- added 2026-12-26: more practice for sections with one problem ----------------
+from math import gcd as _gcd
+V["p-twelfths"] = sum(1 for k in range(1, 61) if (12 // _gcd(k, 12)) % 2)
+
 finish("algebra-2/A2.2", V, LETTER)

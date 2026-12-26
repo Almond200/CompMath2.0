@@ -94,7 +94,9 @@ __Proof.__ 1. Either $\lambda_1<b$, and $\lambda$ fits in an $a\times(b-1)$ rect
 
 ### Practice
 
-{{item:p-umd}}`
+{{item:p-umd}}
+
+{{item:p-lehigh26}}`
     },
     "C3.4.3": {
       body: String.raw`### Two walls
@@ -365,6 +367,17 @@ __The answer.__ The coefficient of $q^6$ is $\boxed3$: the partitions $3+3$, $3+
       solution: String.raw`__The condition.__ Taking $j=i+1$ gives $f(i+1)<f(i)+1$, that is, $f(i+1)\le f(i)$. Conversely, if $f$ is nonincreasing then $f(j)\le f(i)<f(i)+j-i$ for all $i<j$. So the functions are the nonincreasing ones.
 
 __A path.__ The values $f(1)\ge\cdots\ge f(2013)$, each between $1$ and $2013$, are the parts $f(i)-1\le2012$ of a partition in a $2013\times2012$ rectangle, with zero parts allowed. By the path picture there are $\binom{2013+2012}{2013}=\boxed{\binom{4025}{2013}}$.`
+    },
+    "p-lehigh26": {
+      kind: "practice",
+      slug: "2026-lehigh-math-contest-13",
+      answer: "60",
+      hints: [String.raw`A choice of $0$, $1$, $2$ or $3$ equal weights is the same as a choice of two binary digits.`],
+      solution: String.raw`We count the partitions of $263$ into powers of $2$ up to $64$, with each part used at most $3$ times. Let $a_n$ be the number of weights $2^n$ that are used, so $0\le a_n\le3$.
+
+Every number from $0$ to $3$ is $x_n+2y_n$ for exactly one pair of binary digits $x_n,y_n$. So
+$$\begin{gathered}263=\sum_{n=0}^6a_n2^n=X+2Y,\\X=\sum x_n2^n,\quad Y=\sum y_n2^n.\end{gathered}$$
+As the digits vary, $X$ and $Y$ each take every value from $0$ to $127$ exactly once. We need $0\le263-2Y\le127$, so $68\le Y\le131$, and also $Y\le127$. This leaves $127-68+1=\boxed{60}$ ways.`
     },
     "p-umd": {
       kind: "practice",

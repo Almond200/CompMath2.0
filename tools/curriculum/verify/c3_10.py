@@ -347,4 +347,17 @@ for i_ in range(1, 10):
         if j_: A_[i_ - 1, j_ - 1] -= pr_
 T_ = A_.LUsolve(sp.ones(9, 1)); V["p-pointer"] = 1 + T_[0] / 3 + 2 * T_[1] / 3; assert V["p-pointer"] == 10
 
+# ---------------- added 2026-12-26: more practice for sections with one problem ----------------
+_pr = lambda x: F(sum(1 for a in range(1, 21) if 1 <= 24 - a <= x), 20 * x)
+_best = max(_pr(x) for x in range(1, 201)); assert [x for x in range(1, 201) if _pr(x) == _best] == [23]
+V["p-mbmt24"] = 23
+def _merble(n):   # the least probability of failure, by backward induction on the score
+    @lru_cache(None)
+    def v(s, k):
+        if k == 0: return F(int(s == 1))
+        return F(1, 2) * (max(v(s + 3, k - 1), v(s, k - 1)) + max(v(s - 2, k - 1), v(s, k - 1)))
+    return 1 - v(0, n)
+assert all(_merble(n) == F(1, 2 ** (n - 1)) for n in range(1, 13))
+V["p-hmmt13"] = "1/2^2012"
+
 finish("combinatorics-3/C3.10", V, LETTER)

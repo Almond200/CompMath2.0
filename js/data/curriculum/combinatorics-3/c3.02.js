@@ -203,7 +203,9 @@ The pattern is chosen so that the intersection is easy: the number of runs of ad
 
 {{item:p-cmimc17c5}}
 
-{{fig:k6}}`
+{{fig:k6}}
+
+{{item:p-lines34}}`
     }
   },
   close: {
@@ -510,6 +512,19 @@ __Marked counts.__ By {{ref:pattern}}:
 So the number of seatings is $720-1{,}200+768-228+32-2=\boxed{90}$.
 
 __Why not the first violation.__ Counting by the first pair that sits together (C3.1.3) leaves a seating in which the later pairs are still restricted, so the remainder is not free; the marked counts have no such problem.`
+    },
+    "p-lines34": {
+      kind: "practice",
+      title: "No full row and no full column",
+      answer: "2161",
+      problem: String.raw`Each cell of a grid with $3$ rows and $4$ columns is colored black or white. How many colorings have no row and no column that is completely black?`,
+      solution: String.raw`Take one event for each row and each column that is completely black, $7$ events in all. The pattern of a set of events is the pair $(i,j)$: how many rows and how many columns it contains. The chosen rows and columns are black, and the other $(3-i)(4-j)$ cells are free. By {{ref:pattern}} the count is
+$$\sum_{i,j}(-1)^{i+j}\binom3i\binom4j2^{(3-i)(4-j)}.$$
+
+For a fixed $i$, the sum over $j$ is $\left(2^{3-i}-1\right)^4$, by the binomial theorem. So the count is
+$$7^4-3\cdot3^4+3\cdot1^4-0=2401-243+3=\boxed{2161}.$$
+
+The sum over $j$ has a direct meaning. When $i$ given rows are black, each of the $4$ columns can be completed in $2^{3-i}-1$ ways that leave it not completely black.`
     },
     "p-cmimc17c5": {
       kind: "practice",

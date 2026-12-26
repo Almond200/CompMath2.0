@@ -157,7 +157,7 @@ The stages of §2 are a toolbox, not a template. A section uses those its purpos
 Students become independent through the progression of problem difficulty and structure, not through partial solutions. Each chapter therefore has substantial independent practice, mostly from the contest archive, with our own problems where they serve a purpose the archive cannot (a reverse problem with chosen numbers, a conceptual contrast, a small first application).
 
 **How much.** For a substantial intermediate chapter, aim for about:
-- 15–20 Practice Problems, distributed across the concept sections;
+- 15 or more Practice Problems, distributed across the concept sections, with no upper limit (owner, 2026-12-26);
 - 12–18 Review Problems;
 - 5–8 Challenge Problems.
 

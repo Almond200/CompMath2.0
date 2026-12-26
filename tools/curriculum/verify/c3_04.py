@@ -266,4 +266,7 @@ assert one(LIVE["2013-hmmt-november-general-10"]).replace(" ", "") == "choose(40
 assert one(LIVE["2021-cmimc-combinatorics-and-computer-science-division-1-7"]).replace(" ", "") == "(choose(32,16)+choose(16,8))/2"
 assert (V["e-open"], V["e-hetero"], V["e-sat"], V["e-box"], V["e-twelve"], V["e-sum"], V["e-classes"]) == (162, 33, 12, 3, 486, 10, 55)
 
+# ---------------- added 2026-12-26: more practice for sections with one problem ----------------
+V["p-lehigh26"] = sum(1 for a in product(range(4), repeat=7) if sum(x << i for i, x in enumerate(a)) == 263)
+
 finish("combinatorics-3/C3.4", V, LETTER)

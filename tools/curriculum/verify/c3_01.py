@@ -323,4 +323,31 @@ for iid, slug in [("e-cards", "1997-aime-10"), ("e-medians", "2017-aime-i-11"), 
 assert str(one(LIVE["1993-ahsme-28"])).strip('"') == "D" and LETTER["1993-ahsme-28"][1] == 516
 assert (V["e-open"], V["e-diag"], V["e-rank"], V["e-pairs"]) == (5, 9, 420, 105)
 
+# ---------------- added 2026-12-26: more practice for sections with one problem ----------------
+# 2003 HMMT February Combinatorics 2: columns empty, top or bottom.
+V["p-hmmt03"] = sum(1 for c in product(range(3), repeat=10) if c.count(0) == 1 and all(not (a and a == b) for a, b in zip(c, c[1:])))
+# 2018 HMMT February Combinatorics 3: row by row, every pane with exactly two neighbors of its color.
+def _windows():
+    rows = list(product(range(3), repeat=4)); same = lambda r, j: (j > 0 and r[j - 1] == r[j]) + (j < 3 and r[j + 1] == r[j])
+    ok = lambda up, r, dn: all(same(r, j) + (up is not None and up[j] == r[j]) + (dn is not None and dn[j] == r[j]) == 2 for j in range(4))
+    st = {(None, r): 1 for r in rows}
+    for _ in range(3):
+        new = {}
+        for (u, r), w in st.items():
+            for d in rows:
+                if ok(u, r, d): new[(r, d)] = new.get((r, d), 0) + w
+        st = new
+    return sum(w for (u, r), w in st.items() if ok(u, r, None))
+V["p-hmmt18c"] = _windows()
+# 2017 HMMT February Combinatorics 7: all friend choices for 3, 4 and 5 frogs give the values 0 and 2^c, 1 <= c <= n/2.
+for n in (3, 4, 5):
+    prs = list(combinations(range(n), 2)); vals = set()
+    for g in product(prs, repeat=n):
+        vals.add(sum(1 for ch in product((0, 1), repeat=n) if len({g[i][ch[i]] for i in range(n)}) == n))
+        if vals == {0} | {2 ** c for c in range(1, n // 2 + 1)} and n == 5: break
+    assert vals == {0} | {2 ** c for c in range(1, n // 2 + 1)}, (n, vals)
+_vals = [0] + [2 ** c for c in range(1, 2017 // 2 + 1)]
+assert (len(_vals), sum(_vals)) == (1009, 2 ** 1009 - 2)
+V["p-frogs"] = "(1009, 2^1009-2)"
+
 finish("combinatorics-3/C3.1", V, LETTER)

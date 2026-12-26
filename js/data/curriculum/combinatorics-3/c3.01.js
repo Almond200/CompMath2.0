@@ -260,7 +260,9 @@ Part 3 does not count matchings: a matching with $k$ cross pairs is counted $k$ 
 
 ### Practice
 
-{{item:p-aime25i7}}`
+{{item:p-aime25i7}}
+
+{{item:p-frogs}}`
     },
     "C3.1.8": {
       body: String.raw`### Forced entries first
@@ -293,6 +295,10 @@ Part 2 is the reason a clever choice of which cell to split on is allowed: the c
 {{item:e-qi}}
 
 ### Practice
+
+{{item:p-hmmt03}}
+
+{{item:p-hmmt18c}}
 
 {{item:p-hmmt23}}
 
@@ -673,6 +679,20 @@ Choose the cow and the pig of the cow–pig pair, $5\cdot4=20$ ways. The other f
 
 The system of equations was the record, and solving it showed that there is only one fiber, so no case split was needed.`
     },
+    "p-frogs": {
+      kind: "practice",
+      slug: "2017-hmmt-february-combinatorics-7",
+      prompt: "Enter the ordered pair in the form $(D,S)$.",
+      answer: "(1009, 2^1009-2)",
+      hints: [String.raw`Draw the toads as vertices and each frog as an edge joining its two friends. What does a pairing do to each edge?`],
+      solution: String.raw`Draw the $2017$ toads as vertices and each frog as an edge between its two friends. Two frogs may have the same friends, which gives a double edge. A pairing chooses one end of every edge so that every vertex is chosen exactly once.
+
+__One component.__ If a component has $v$ vertices and $e$ edges, a pairing needs $e=v$. If some component has $e\ne v$, then $N=0$. If $e=v$, the component is connected with exactly one cycle, where a double edge is a cycle of length $2$. A vertex of degree $1$ must take its only edge. Remove both and repeat: every edge outside the cycle is forced. The cycle itself can be assigned in $2$ ways, one for each direction. So $N=2^c$, where $c$ is the number of components.
+
+__Possible values.__ Every such component has at least $2$ vertices, so $1\le c\le1008$. Each value occurs: take $c-1$ double edges and one cycle on the other $2017-2(c-1)\ge3$ vertices. The value $N=0$ occurs too, for example with three frogs that have the same two friends.
+
+So the values are $0,2,4,\dots,2^{1008}$. There are $D=1009$ of them, and $S=2^{1009}-2$. The answer is $\boxed{(1009,\,2^{1009}-2)}$.`
+    },
     "p-aime25i7": {
       kind: "practice",
       slug: "2025-aime-i-7",
@@ -716,6 +736,26 @@ __Removing $n$.__ In a quasi-increasing permutation of $1,\dots,n$, the term aft
 __Inserting $n$.__ Conversely, in a quasi-increasing permutation of $1,\dots,n-1$, the number $n$ can be put at the end, or immediately before $n-1$, or immediately before $n-2$. In each case $n\le y+2$ for the next term $y$, and the term before $n$ is at most $n+2$. In any other position $n$ would precede a term below $n-2$. For $n\ge3$ these are $3$ different permutations.
 
 Each permutation of $1,\dots,n-1$ has exactly $3$ extensions, so the count triples from $n=2$ on, where both permutations work: $2\cdot3^5=\boxed{486}$.`
+    },
+    "p-hmmt03": {
+      kind: "practice",
+      slug: "2003-hmmt-february-combinatorics-2",
+      answer: "36",
+      solution: String.raw`Each of the $10$ columns has two adjacent squares, so it holds at most one mark. Nine marks leave exactly one column empty.
+
+Inside a run of consecutive marked columns the first mark forces all the others, because neighboring columns must use different rows. So a run can be filled in $2$ ways. If the empty column is at an end ($2$ positions), there is one run: $2\cdot2=4$ ways. If it is one of the $8$ inner columns, there are two independent runs: $8\cdot2\cdot2=32$ ways. The total is $\boxed{36}$.`
+    },
+    "p-hmmt18c": {
+      kind: "practice",
+      slug: "2018-hmmt-february-combinatorics-3",
+      answer: "24",
+      solution: String.raw`Number the panes by row and column. A corner has only two neighbors, so both match it: $(1,1)$, $(1,2)$ and $(2,1)$ have one color, and the same holds at every corner. Now $(1,2)$ matches $(1,1)$ and needs exactly one more match, either $(2,2)$ or $(1,3)$.
+
+__Case 1: $(2,2)$ matches.__ The top left $2\times2$ block has one color, and each of its panes has its two matches inside the block. So $(1,3)$ and $(3,1)$ have other colors than this block. Then $(1,3)$ needs a match besides $(1,4)$, and it can only be $(2,3)$. The top right block has one color too, and in the same way so do the other two blocks. Blocks that share a side have different colors. The four blocks form a ring of $4$ with $3$ colors, which has $2^4+2=18$ colorings.
+
+__Case 2: $(1,3)$ matches.__ The first row has one color. Then $(1,3)$ already has two matches, so $(2,3)$ differs from it, and $(2,2)$ differs from $(1,2)$. Now $(2,1)$ needs a second match, which must be $(3,1)$. Continuing around, the whole border has one color and the four center panes do not match it. A center pane then has only its two center neighbors to match, so the center has one color as well: $3\cdot2=6$ colorings.
+
+In all $18+6=\boxed{24}$.`
     },
     "p-hmmt23": {
       kind: "practice",
@@ -859,5 +899,5 @@ The total is $4+536+536=\boxed{1{,}076}$.`
   },
   review: { title: "Review Problems", items: ["r-margin2", "r-mixed", "r-dist", "r-tri53", "r-smt14", "r-tower", "r-hmmt17"] },
   challenge: { title: "Challenge Problems", items: ["h-hmmt04", "h-hmmt15", "h-gon24", "h-hmmt19", "h-hmmt21"] },
-  marks: { hard: ["r-tower", "h-hmmt04", "h-hmmt19"], veryHard: ["h-hmmt21"] }
+  marks: { hard: ["p-frogs", "r-tower", "h-hmmt04", "h-hmmt19"], veryHard: ["h-hmmt21"] }
 };

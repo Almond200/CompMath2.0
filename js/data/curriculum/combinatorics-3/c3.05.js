@@ -128,7 +128,9 @@ Merging the two states gives one state with weight $a+b$. It counts open histori
 
 ### Practice
 
-{{item:p-k5}}`
+{{item:p-k5}}
+
+{{item:p-bmt26}}`
     },
     "C3.5.5": {
       body: String.raw`### Two statistics and a budget
@@ -407,6 +409,29 @@ __The merger.__ Each vertex has three choices per step, so merging gives one sta
 __The count.__ The walks of length $7$ that return to $A$ number $\frac{3^7-3}4=546$, out of $3^7$ walks, so $p=\frac{546}{2{,}187}=\frac{182}{729}$ and $n=\boxed{182}$. {{ref:fig:tetra}} shows the tetrahedron.
 
 {{fig:tetra}}`
+    },
+    "p-bmt26": {
+      kind: "practice",
+      slug: "2026-bmt-discrete-math-8",
+      answer: "31488",
+      hints: [String.raw`Go column by column. What must you remember about the newest column besides which of its cells can be reached?`],
+      solution: String.raw`Add the columns from left to right and record which cells of the newest column can be reached from the first one. In a column with two different colors, a path that reaches one cell can step to the other. So a column that still works has one of three states:
+
+- $D$: different colors, both cells reachable;
+- $E$: equal colors, both reachable;
+- $O$: equal colors, one reachable.
+
+The names of the colors, and which cell is reachable in state $O$, make no difference to what can follow, so these states are enough.
+
+__Transitions.__ A cell of the new column is reached directly when its color differs from the reachable cell beside it.
+
+- From $D$ with colors $p,q$: of the $6$ columns with different colors only $(p,q)$ fails, so $5$ give $D$. Of the $3$ columns with equal colors, the third color gives $E$, and $p$ and $q$ each give $O$.
+- From $E$ with color $p$: every column with different colors works, $6$ to $D$. The two other colors, used twice, give $E$.
+- From $O$: the new cell beside the reachable one must change color. That leaves $2\cdot2=4$ columns of type $D$ and $2$ of type $O$.
+
+So $D'=5D+6E+4O$, $E'=D+2E$ and $O'=2D+2O$, starting from $(D,E,O)=(6,3,0)$:
+$$\begin{gathered}(48,12,12),\quad(360,72,120),\\(2712,504,960),\quad(20424,3720,7344).\end{gathered}$$
+The fifth column gives $20{,}424+3{,}720+7{,}344=\boxed{31{,}488}$.`
     },
     "p-k5": {
       kind: "practice",

@@ -209,4 +209,7 @@ for iid, slug in [("e-hmmt04", "2004-hmmt-february-combinatorics-2"), ("e-aime01
 assert str(one(LIVE["2013-hmmt-february-combinatorics-9"])).replace(" ", "") in ("15*2013!", "15\\cdot2013!", "15(2013!)"), LIVE["2013-hmmt-february-combinatorics-9"]
 assert (V["e-open"], V["e-235"], V["e-boxes"], V["e-stress"], V["e-stair"]) == (8, 233, 240, 20, 3)
 
+# ---------------- added 2026-12-26: more practice for sections with one problem ----------------
+V["p-lines34"] = sum(1 for m in product((0, 1), repeat=12) if not any(all(m[4 * i:4 * i + 4]) for i in range(3)) and not any(all(m[j::4]) for j in range(4)))
+
 finish("combinatorics-3/C3.2", V, LETTER)
