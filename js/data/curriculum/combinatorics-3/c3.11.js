@@ -222,8 +222,7 @@ __By fixed colorings.__ The rotation by $0$ fixes all $40$; by $1$ or $5$, the $
 - $d=3$: the block has one pair, so it is $011$ up to rotation: $1$ class, with $3$ colorings.
 - $d=9$: count all the colorings with $3$ pairs and remove those $3$.
 
-__All colorings.__ If the $m$ black sites form $r$ runs, there are $m-r$ pairs, so $m=r+3$. The $9-m=6-r$ white sites also form $r$ runs, so $r\le3$. Choose the lengths of the black and the white runs in order, and then where the first black run starts. Each coloring arises $r$ times, once for each run that can be called the first. The count is $\frac9r\binom{r+2}{r-1}\binom{5-r}{r-1}$:
-$$9\cdot1\cdot1=9,\qquad\tfrac92\cdot4\cdot3=54,\qquad3\cdot10\cdot1=30.$$
+__All colorings.__ If the $m$ black sites form $r$ runs, there are $m-r$ pairs, so $m=r+3$. The $9-m=6-r$ white sites also form $r$ runs, so $r\le3$. Choose the lengths of the black and the white runs in order, and then where the first black run starts. Each coloring arises $r$ times, once for each run that can be called the first. The count is $\frac9r\binom{r+2}{r-1}\binom{5-r}{r-1}$, which is $9\cdot1\cdot1=9$ for $r=1$, $\frac92\cdot4\cdot3=54$ for $r=2$ and $3\cdot10\cdot1=30$ for $r=3$.
 
 The total is $93$, so $93-3=90$ colorings have least period $9$. They form $\frac{90}9=10$ classes. In all there are $10+1=\boxed{11}$.`
     },
