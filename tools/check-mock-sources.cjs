@@ -11,13 +11,17 @@ const base = process.env.COMPMATH_URL || 'http://localhost:8765';
   const form = page.locator('#mock-contest-form'), submit = form.locator('[type="submit"]');
   await form.waitFor(); assert.equal(await form.locator('.mock-source-field').isVisible(), false);
   await form.locator('[data-mock-mode="generated"]').click();
-  assert.match(await form.locator('#mock-contest-info').innerText(), /25 problems · 40 minutes · Modeled on 2022–2026/);
-  await form.locator('.mock-source-field summary').click();
+  assert.match(await form.locator('#mock-contest-info').innerText(), /25 problems · 40 minutes · As hard as the 2022–2026 papers/);
+  // A mock starts with its own contest's problems; the chooser opens with Contests you choose.
+  assert.equal(await form.locator('[data-mock-sources="own"]').getAttribute('aria-checked'), 'true');
+  assert.match(await form.locator('#mock-contest-status').innerText(), /^\d[\d,]* AMC 8 problems to choose from\.$/);
+  assert.equal(await form.locator('.mock-source-field summary').count(), 0);
+  await form.locator('[data-mock-sources="chosen"]').click();
   await form.locator('[data-mock-source-all="off"]').click();
-  assert.equal(await submit.isDisabled(), true); assert.match(await form.locator('#mock-contest-status').innerText(), /^0 eligible questions/);
+  assert.equal(await submit.isDisabled(), true); assert.match(await form.locator('#mock-contest-status').innerText(), /^0 problems to choose from/);
   // Every indexed problem of this source has an answer key, so the set is graded in the app.
   await form.locator('[data-mock-source="PUMaC Division B"]').click();
-  assert.equal(await submit.isEnabled(), true); assert.match(await form.locator('#mock-contest-status').innerText(), /^\d[\d,]* eligible questions in the selected contests\./);
+  assert.equal(await submit.isEnabled(), true); assert.match(await form.locator('#mock-contest-status').innerText(), /^\d[\d,]* problems to choose from\./);
   await page.locator('#pr-topic .pr-fams summary').click();
   await page.locator('#pr-topic [data-pr-all="off"]').click();
   assert.equal(await form.locator('[data-mock-source="PUMaC Division B"]').getAttribute('aria-pressed'), 'true', 'concept contest changes do not replace the mock chooser');

@@ -5,7 +5,8 @@
   const A = window.Arena, grade = window.PracticeSessions;
   const number = n => String(Math.round(n)), signed = n => (n > 0 ? '+' : '') + n;
   const hasAnswer = event => !!(event.answer || event.firstMiss);
-  const paceNames = { warmup: 'Warm-up', matched: 'Matched', stretch: 'Stretch' };
+  const paceNames = { warmup: 'Easier', matched: 'At your level', stretch: 'Harder' };
+  const eloMeans = 'Elo is a rating. The higher the number, the harder the problem or the stronger the student.';
   const trendRanges = [[0,'All time'],[1,'Past 1 month'],[3,'Past 3 months'],[12,'Past 1 year']];
   const trendPeriod = {0:'over all time',1:'over the past month',3:'over the past 3 months',12:'over the past year'};
   const trendDates = new Intl.DateTimeFormat(undefined,{month:'short',day:'numeric',year:'numeric'});
@@ -135,10 +136,16 @@
     draw();
   }
   const rules = `<details class="arena-rules"><summary>How ratings work</summary>
-    <p>Placement is untimed. The next problem adapts to how you answered the previous ones. You get two tries per problem in placement and in rated sets. Each result is compared with that problem’s own Elo. A first-try solve earns full rating credit and a second-try solve half. Multiple-choice questions allow for guessing: a first-try solve earns half the usual gain, and a second-try solve lowers your rating a little, less than a miss. Arena serves a multiple-choice question only when no typed-answer question fits your level.</p>
-    <p>The placement set establishes a provisional starting rating for all four subjects. Later sets update each subject independently. Each subject stays provisional until you correctly answer ${A.SUBJECT_PROVISIONAL} rated problems in that subject. Overall Elo stays provisional while any subject rating is provisional.</p>
-    <p>Rated sets share one timer across all problems. Each problem adds 3 to 20 minutes based on its difficulty. The same timing scale applies to every subject. Submitting grades any saved answers. Unanswered problems count as misses.</p>
-    <p>Each problem updates the subjects it covers. Overall Elo is the average of your three lowest subject ratings. Solving a harder problem earns more Elo, and missing an easier one costs more. Early ratings adjust faster. The minimum rating is 0 Elo.</p></details>`;
+    <p>${eloMeans} You get two tries per problem.</p>
+    <ul>
+      <li><strong>First try right:</strong> full credit.</li>
+      <li><strong>Second try right:</strong> half credit.</li>
+      <li><strong>Multiple choice:</strong> half credit on the first try, because you can guess. A second try there lowers your rating a little.</li>
+      <li><strong>Missed or left blank:</strong> your rating goes down.</li>
+    </ul>
+    <p>A harder problem earns more, and missing an easier one costs more.</p>
+    <p><strong>Rated sets</strong> have one clock for the whole set, with 3 to 20 minutes per problem. It keeps running if you leave. At zero, your saved answers are graded.</p>
+    <p><strong>Your ratings:</strong> placement has no clock and gives all four subjects the same starting rating. Each one is an early estimate until you solve ${A.SUBJECT_PROVISIONAL} rated problems in that subject. Your overall Elo is the average of your three lowest subjects.</p></details>`;
   function selector(name, legend, options, value) {
     return `<fieldset class="arena-options"><legend>${legend}</legend><div>${options.map(([id, label]) =>
       `<label><input type="radio" name="${name}" value="${id}" ${id === value ? 'checked' : ''}><span>${label}</span></label>`).join('')}</div></fieldset>`;
@@ -253,7 +260,7 @@
     const latest = results.slice(-3).reverse();
     const correct = subject?.wins || 0;
     const provisional = stats.baseline && correct < A.SUBJECT_PROVISIONAL ?
-      `<p class="arena-note">${correct} of ${A.SUBJECT_PROVISIONAL} correctly answered rated problems to finish subject placement.</p>` : '';
+      `<p class="arena-note">Early estimate. It settles after ${A.SUBJECT_PROVISIONAL} solved problems, and you have ${correct}.</p>` : '';
     const focus = results.filter(point => !point.calibration && point.event.focus === id);
     const session = focus.at(-1)?.event.session;
     const {before,after} = ratingRange(focus.filter(point => point.event.session === session),id);
@@ -294,37 +301,42 @@
     ctx.container.innerHTML = `<div class="space-home arena">${overviewHeader}
       <section class="sh-section arena-hero" id="arena-overview"><div><h3>${title}</h3>
       ${placed ? `<div class="arena-big">${number(t.rating)} <small>Elo</small></div>
-        ${established < ctx.roots.length ? '<p class="arena-note">Provisional · ' + established + '/' + ctx.roots.length + ' subjects established</p>' : ''}
+        ${established < ctx.roots.length ? '<p class="arena-note">Early estimate: ' + established + ' of ' + ctx.roots.length + ' subjects settled</p>' : ''}
         <p class="arena-note">${!postPlacement.length ? 'Starting rating from placement' : signed(delta) + ' overall Elo in your latest rated set'}</p>` :
         `<p>Take one set of ${placementTotal} problems across a range of difficulties. Your starting rating applies to all four subjects.</p>
         ${placementCompleted ? `<small>${placementCompleted} of ${placementTotal} placement problems completed</small>` : ''}`}</div>
       ${placed ? trendPlot('Overall') :
-        `<div class="arena-placement"><h4>How placement works</h4><p>You get two tries per problem. A second-try solve earns half credit toward your placement rating. On a multiple-choice question a first-try solve earns half the usual gain, and a second-try solve lowers the estimate a little, less than a miss. Save and exit whenever you need a break.</p></div>`}
+        `<div class="arena-placement"><h4>How placement works</h4><ul>
+          <li>There is no clock. Save and exit whenever you need a break.</li>
+          <li>You get two tries per problem. The second try earns half credit.</li>
+          <li>Multiple choice counts for less, because you can guess.</li>
+          <li>The next problem gets harder or easier depending on how you did.</li></ul>
+          <p>${eloMeans}</p></div>`}
       ${placed ? `<div class="arena-metrics">
         <div><strong>${number(setPoints(stats.points).reduce((max,p) => Math.max(max, p.rating), stats.baseline.rating))}</strong><small>Peak Elo</small></div>
         ${postPlacement.length ? `<div><strong>${new Set(postPlacement.map(p => p.event.session)).size}</strong><small>Rated sets</small></div>` : ''}</div>
         ${arenaAnswerBreakdown(ctx,postPlacement.map(point => point.event),'Rated problems solved within two tries')}` : ''}
       </section>
-      <section class="sh-section" id="arena-session"><h3>${rated ? 'Rated session' : 'Placement set'}</h3>
-      ${suggestion ? `<p class="arena-note">Suggested next topic: <strong>${suggestion}</strong></p>` : ''}
+      <section class="sh-section" id="arena-session"><h3>${rated ? 'Rated set' : 'Placement set'}</h3>
+      ${suggestion ? `<p class="arena-note">Suggested subject: <strong>${suggestion}</strong></p>` : ''}
       ${active ? `<p class="arena-note">${s.placement ? 'Mixed subjects' : (opts.get(s.focus) || 'Mixed subjects') + ' · ' + paceNames[s.pace]} · ${s.round ? s.placement ? s.length + ' problems · Untimed' : s.round.items.length + ' problems · ' + s.round.limitMs / 60000 + ' min' : (s.length - A.remaining(state)) + ' of ' + s.length + ' answered'}</p>
-        <div class="arena-resume"><a class="hp-btn arena-primary" href="${sessionUrl}">${A.remaining(state) ? (s.placement ? 'Resume placement' : 'Resume session') : 'View results'} ${ctx.icon('arrow-right')}</a>
+        <div class="arena-resume"><a class="hp-btn arena-primary" href="${sessionUrl}">${A.remaining(state) ? (s.placement ? 'Resume placement' : 'Resume set') : 'View results'} ${ctx.icon('arrow-right')}</a>
         ${s.round && !s.placement ? '<span class="arena-resume-time"><span class="arena-clock" aria-label="Time remaining" role="timer"></span> left</span>' : ''}</div>` :
-        `<form id="arena-start">${placed ? `${selector('focus', 'Subject', [...opts], opts.has(prev.focus) ? prev.focus : suggested)}
+        `<form id="arena-start">${placed ? `${selector('focus', 'Subject', [...opts], suggested)}
         ${selector('pace','Difficulty',Object.entries(paceNames),prev.pace || 'matched')}
         ${selector('length','Problems',A.LENGTHS.map(n => [String(n), String(n)]), String(A.LENGTHS.includes(prev.length) ? prev.length : 5))}<p class="arena-note" data-arena-target aria-live="polite"></p>` :
         `<p class="arena-note">Work at your own pace.</p>${t.count ? '' : selector('level','Your experience',[['easy','I’m new to math competition'],['usual','I have some experience']],'usual')}${t.count ? '' : '<p class="arena-note">If you’re new, your first problems will be easier, and they get harder as you solve them. Your final rating should come out about the same whichever you pick.</p>'}`}
-        <button class="hp-btn arena-primary">${placed ? 'Start rated session' : t.count ? 'Continue placement' : 'Start placement'} ${ctx.icon('arrow-right')}</button></form>`}${rules}</section>
+        <button class="hp-btn arena-primary">${placed ? 'Start rated set' : t.count ? 'Continue placement' : 'Start placement'} ${ctx.icon('arrow-right')}</button></form>`}${rules}</section>
       <section class="sh-section" id="arena-subjects"><h3>Subject ratings</h3>
-        <div class="arena-table-wrap"><table class="arena-subject-table"><thead><tr><th>Subject</th><th>Elo</th><th>Solved within two tries</th></tr></thead><tbody>
+        <div class="arena-table-wrap"><table class="arena-subject-table"><thead><tr><th>Subject</th><th>Elo</th><th>Solved, of those answered</th></tr></thead><tbody>
         ${[...opts].map(([id, label]) => { const r = stats.subjects.get(id);
-          return `<tr><th scope="row"><button type="button" class="arena-subject-toggle" data-subject-toggle aria-expanded="false" aria-controls="arena-subject-${id}">${label}</button></th><td>${placed && r ? number(r.rating) : '—'}${placed && r && r.wins < A.SUBJECT_PROVISIONAL ? '<small>Provisional</small>' : ''}</td>
+          return `<tr><th scope="row"><button type="button" class="arena-subject-toggle" data-subject-toggle aria-expanded="false" aria-controls="arena-subject-${id}">${label}</button></th><td>${placed && r ? number(r.rating) : '—'}${placed && r && r.wins < A.SUBJECT_PROVISIONAL ? '<small>Early estimate</small>' : ''}</td>
           <td>${accuracy(stats.points.filter(p => hasAnswer(p.event) && p.event.subjects.includes(id)))}</td></tr>
           <tr class="arena-subject-details" id="arena-subject-${id}" data-subject="${id}" hidden><td colspan="3">${subjectDetails(ctx,id,label,stats,reviews)}</td></tr>`; }).join('')}</tbody></table></div></section>
       <section class="sh-section" id="arena-study">${studyHeading}
         <div data-study-items aria-live="polite">${initialStudy}</div>
         <button type="button" class="show-more-btn" data-study-all aria-haspopup="dialog"${allStudy.length > studyPreviewSize ? '' : ' hidden'}>See all</button></section>
-      <section class="sh-section" id="arena-history"><h3>Contest history</h3><div id="arena-history-list"></div><button type="button" class="show-more-btn" data-arena-history-toggle aria-controls="arena-history-list" aria-expanded="false" hidden>Show all</button></section></div>`;
+      <section class="sh-section" id="arena-history"><h3>Set history</h3><div id="arena-history-list"></div><button type="button" class="show-more-btn" data-arena-history-toggle aria-controls="arena-history-list" aria-expanded="false" hidden>Show all</button></section></div>`;
     const overallPlot = ctx.container.querySelector('#arena-overview [data-rating-plot]');
     if (overallPlot) wireTrend(overallPlot,ratingHistory(stats));
     for (const button of ctx.container.querySelectorAll('[data-subject-toggle]')) {
@@ -348,10 +360,11 @@
     const reportTarget = () => {
       const target = startForm?.querySelector('[data-arena-target]');
       if (!target) return;
-      const {focus, pace} = Object.fromEntries(new FormData(startForm));
-      const value = document.createElement('strong');
-      value.textContent = number(A.targetRating(stats,focus,pace));
-      target.replaceChildren('This contest would be around ',value,' Elo.');
+      const {focus, pace, length} = Object.fromEntries(new FormData(startForm));
+      const elo = A.targetRating(stats,focus,pace), value = document.createElement('strong');
+      value.textContent = number(elo) + ' Elo';
+      target.replaceChildren(length + ' problems around ',value,', about ' + length * A.problemMinutes(elo) +
+        ' minutes. The clock starts right away and keeps running if you leave. Your rating can go up or down.');
     };
     reportTarget();
     startForm?.addEventListener('change', reportTarget);
@@ -538,12 +551,13 @@
     const given = answerCounts(events);
     const figures = [[counts.Correct + '/' + rated,'Correct'],[given.incorrect,'Incorrect'],[given.unanswered,'Unanswered']];
     if (placement && Number.isFinite(rating)) figures.unshift([number(rating),
-      startedHere ? 'Provisional starting rating' : 'Placement estimate']);
+      startedHere ? 'Starting Elo (early estimate)' : 'Placement estimate']);
     const placementCount = stats.points.filter(p => p.calibration && p.event.at <= events.at(-1).at).length;
     const note = [
       events.some(e => e.timedOut) ? 'Submitted when time ran out.' : '',
       placement ? startedHere ? `Your starting rating applies to all four subjects. Textbooks at this level: ${inSentence(ctx.startingBooks(rating))}.` :
-        `${placementCount} of ${A.PLACEMENT_SIZE} placement problems completed. Return to Arena to continue.` : ''
+        `${placementCount} of ${A.PLACEMENT_SIZE} placement problems completed. Return to Arena to continue.` : '',
+      ctx.oldNames(events.map(event => event.slug))
     ].filter(Boolean).join(' ');
     ctx.container.innerHTML = ctx.reviewResults({back:back(ctx), title, subtitle, arena:true, stats:figures, rows,
       reviewUrl:detailUrl(0), insights:ctx.reviewInsights(outcomes,counts,detailUrl,
@@ -656,7 +670,7 @@
     response.innerHTML = `<form class="practice-answer"><h3>Your answer</h3>
       <p class="arena-note" role="status">${locked ? (retry ? 'Try 2 of 2' : 'Try 1 of 2') :
         retry ? 'First try was incorrect. You have one try left.' : 'Try 1 of 2'}</p>
-      ${exact || numeric ? `<label for="practice-answer">${ctx.escape(ctx.exactLabel(exact))}</label>
+      ${exact || numeric ? `<label for="practice-answer">${ctx.escape(ctx.exactLabel(exact, p))}</label>
         <input id="practice-answer" type="text" maxlength="120" autocomplete="off" value="${ctx.escape(visibleAnswer)}" aria-describedby="arena-answer-status practice-answer-error" ${locked ? 'readonly' : ''}>${ctx.keypad()}` :
         ctx.choices({answers:{[p.slug]:visibleAnswer}},p.slug,locked)}
       <button type="button" class="practice-answer-clear" data-clear ${locked || !savedDraft ? 'disabled' : ''}>Clear answer</button>
@@ -724,7 +738,7 @@
       finish(result);
     };
     if (isPlacement) form.querySelector('[data-giveup]').onclick = async () => {
-      if (await ctx.confirm({title:'Give up on this problem?', text:'This ends your tries for this question.', ok:'Give up'}))
+      if (await ctx.confirm({title:'Give up on this problem?', text:'This counts as a miss and can lower your rating.', ok:'Give up'}))
         finish({outcome:'incorrect', answer:''});
     };
     if (isPlacement) return saveDraft;
@@ -867,7 +881,7 @@
     box.parentElement.classList.add('practice-session');
     box.insertAdjacentHTML('beforebegin', `<section class="sh-section arena-set-nav">
       <div class="practice-session-top"><div><h1>${s.placement ? 'Placement set' : ratedSetTitle(ctx,s.focus,round.items)}</h1><p>${s.placement ?
-        `${placementOffset ? s.length + ' remaining' : s.length + ' problems'} · <span data-placement-elo aria-live="polite">${placementEstimate(state)}</span>` : round.items.length + ' problems · ' + round.limitMs/60000 + ' minutes'}</p></div>
+        `${placementOffset ? s.length + ' remaining' : s.length + ' problems'} · <span data-placement-elo aria-live="polite">${placementEstimate(state)}</span>` : round.items.length + ' problems · ' + round.limitMs/60000 + ' minutes'}</p>${s.placement ? '' : '<p>The clock keeps running if you leave.</p>'}</div>
       ${s.placement ? '' : '<span class="arena-clock" aria-label="Time remaining" role="timer"></span>'}</div>
       <nav class="cn-nums" aria-label="Set problems">${Array.from({length:s.placement ? s.length : round.items.length},(_,i) => {
         const row = round.items[i];
@@ -915,7 +929,7 @@
     box.classList.add('practice-question');
     box.innerHTML = `<h2 class="arena-question-heading" tabindex="-1">Problem ${problemNumber}</h2>`;
     const selected = nav.querySelector('[aria-current="step"]');
-    let nextButton;
+    let nextButton, nextNote;
     const lastPlacementProblem = () => round.adaptive ? round.items.length >= s.length :
       latest.session.round.items.every(row => row.outcome);
     function showSlot(slot) {
@@ -944,13 +958,16 @@
       if (nextButton) {
         nextButton.disabled = !slot.outcome;
         nextButton.textContent = lastPlacementProblem() && slot.outcome ? 'See results' : 'Next problem';
+        nextNote.hidden = !!slot.outcome;
       }
     }
     if (s.placement) {
       const actions = document.createElement('div');
       actions.className = 'practice-problem-nav';
-      actions.innerHTML = `${navButton('Previous')}<button type="button" class="hp-btn hp-btn-soft" data-placement-next>Next problem</button>`;
+      // Placement never goes back, so the reason Next problem is off stands where Previous would.
+      actions.innerHTML = `<p class="arena-note arena-next-note">Answer or give up to go on.</p><button type="button" class="hp-btn hp-btn-soft" data-placement-next>Next problem</button>`;
       nextButton = actions.querySelector('[data-placement-next]');
+      nextNote = actions.querySelector('.arena-next-note');
       showSlot(item);
       box.append(actions);
       nextButton.onclick = async () => {
@@ -969,7 +986,7 @@
               // Next stays available either way (audit item 150): after a wider pool is chosen in
               // Settings, the same press draws from it, so placement never gets stuck.
               note.textContent = status === 'offline' ? 'The next problem could not load. Try again.'
-                : 'No fresh problems remain in your Arena problem pool. In Settings, Arena problem pool can include external statements; then choose Next problem again. Save and exit keeps your progress.';
+                : 'You have seen every problem Arena can use here. In Settings, under Arena problems, you can also allow problems on other sites. Then press Next problem again. Save and exit keeps your progress.';
               nextButton.disabled = false;
               return;
             }

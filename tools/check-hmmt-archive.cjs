@@ -77,7 +77,7 @@ for (const refs of sharedPapers) {
             await credit.waitFor();
             assert.match(await credit.innerText(), /^© HMMT$/);
             assert.equal(await credit.locator('a').count(), 0);
-            assert.equal(await page.getByRole('link', { name: 'Open in archive', exact: true }).count(), 1);
+            assert.equal(await page.getByRole('link', { name: 'Open the original paper', exact: true }).count(), 1);
             if (year === 2000 && round === 'Geometry') {
               const figure = statement.locator('img.prob-figure');
               if (number === 2) assert.equal(await figure.count(), 0);

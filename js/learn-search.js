@@ -303,7 +303,7 @@ window.AppLearnSearch = function (app) {
         const st = window.MATH_STATEMENTS?.[p.slug];
         if (!st || !el.isConnected) return;
         el.textContent = (typeof st === "string" ? st : st.s).replace(/@@[^@]*@@/g, " ").replace(/\n\(A\) [\s\S]*$/, "").replace(/\$\$([\s\S]*?)\$\$/g, (m, x) => /\\begin/.test(x) ? " \u2026 " : ` $${x.trim()}$ `).trim();
-        renderMath(el);
+        renderMath(el.parentElement);   // typesets what is inside, so not the text's own element
       });
     });
   }

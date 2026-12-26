@@ -14,6 +14,7 @@
 //   minutes     the time allowed for a past paper (sources in MOCK-CONTESTS.md)
 //   pairs       its questions come in timed pairs
 //   aka         other names a search knows it by
+//   was         the contest's old name in references, and the last year it was used (oldNames below)
 //   statements  the folder of its statement files and their credit line, for the years they cover;
 //               none means a problem links out (the MAA contests keep theirs by year)
 //   archive     where its problems link; none means a page per problem on the AoPS wiki
@@ -30,10 +31,10 @@
   // the other contests; a series (AMC, HMMT, PUMaC, ARML, MATHCOUNTS, UKMT, CEMC, MBMT) stays together, junior first.
   const CONTESTS = [
     // Also the AJHSME, its name until 1998.
-    { name: "AMC 8", group: "maa", series: "AMC", color: "--level-mc", choice: true, format: { count: 25, minutes: 40, correct: 1, blank: 0 }, aka: ["AJHSME"] },
+    { name: "AMC 8", group: "maa", series: "AMC", color: "--level-mc", choice: true, format: { count: 25, minutes: 40, correct: 1, blank: 0 }, aka: ["AJHSME"], was: ["AJHSME", 1998] },
     { name: "AMC 10", group: "maa", series: "AMC", color: "--level-10", choice: true, format: { count: 25, minutes: 75, correct: 6, blank: 1.5 } },
     // Also the AHSME, its name until 1999 (owner, 2026-11-13).
-    { name: "AMC 12", group: "maa", series: "AMC", color: "--level-12", choice: true, format: { count: 25, minutes: 75, correct: 6, blank: 1.5 }, aka: ["AHSME"] },
+    { name: "AMC 12", group: "maa", series: "AMC", color: "--level-12", choice: true, format: { count: 25, minutes: 75, correct: 6, blank: 1.5 }, aka: ["AHSME"], was: ["AHSME", 1999] },
     { name: "AIME", group: "maa", color: "--level-aime", format: { count: 15, minutes: 180, correct: 1, blank: 0 } },
     // The two HMMT tournaments of a year differ in difficulty, so they are two contests.
     { name: "HMMT February", group: "college", series: "HMMT", color: "--level-oly", short: "HMMT Feb", rounds: true, byRound: true, minutes: 50, aka: ["HMMT", "Harvard MIT Mathematics Tournament"],
@@ -151,9 +152,13 @@
   const BY_NAME = new Map(CONTESTS.map(c => [c.name, c]));
   const contest = name => BY_NAME.get(name) || {};
   const contestNames = (test = () => true) => CONTESTS.filter(test).map(c => c.name);
+  // The old contest names that some of these references use, each with the name it has now:
+  // [["AHSME", "AMC 12", 1999]].
+  const oldNames = refs => CONTESTS.filter(c => c.was && refs.some(ref => new RegExp(`\\b${c.was[0]}\\b`).test(ref)))
+    .map(c => [c.was[0], c.name, c.was[1]]);
   // A piece of a regular expression that matches any of these contests' names, the longest first
   // ("ARML Local" before "ARML").
   const nameRe = test => contestNames(test).sort((a, b) => b.length - a.length).join("|");
-  const api = { GROUPS, CONTESTS, contest, contestNames, nameRe };
+  const api = { GROUPS, CONTESTS, contest, contestNames, oldNames, nameRe };
   if (typeof module !== "undefined") module.exports = api; else root.ContestFacts = api;
 })(typeof window !== "undefined" ? window : globalThis);

@@ -17,6 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
+| Claude | Clear instructions across the app; generated mocks from their own contest | CHANGELOG | 2026-12-26 |
 | | Nothing at the moment | | | |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.

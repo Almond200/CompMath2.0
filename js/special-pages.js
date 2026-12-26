@@ -170,7 +170,7 @@ window.AppSpecialPages = function (app) {
     { name: "Book", arg: "book", example: "Special:Book/Geometry II",
       desc: "Open one of the Learn textbooks.",
       go: arg => { if (!String(arg || "").trim()) return "#/learn"; const b = bookFromArg(arg); return b ? Textbooks.contentsHash(b) : null; } },
-    { name: "WhatLinksHere", arg: "card", example: "Special:WhatLinksHere/Ceva's Theorem",
+    { name: "WhatLinksHere", editors: true, arg: "card", example: "Special:WhatLinksHere/Ceva's Theorem",
       desc: "Every card whose explanation links to a given card.",
       page: arg => {
         const e = cardFromArg(arg);
@@ -188,7 +188,7 @@ window.AppSpecialPages = function (app) {
         return { title: `Problems using ${e.formula.name}`,
           body: `<p class="special-note">${probs.length} problem${probs.length === 1 ? " is" : "s are"} tagged with <a href="#/f/${e.formula.id}">${e.formula.name}</a>.</p>` + (probs.length ? problemLinks(probs) : "") };
       } },
-    { name: "Unclassified", example: "Special:Unclassified",
+    { name: "Unclassified", editors: true, example: "Special:Unclassified",
       desc: "Practice problems still waiting for a pattern, a method, or any card at all.",
       page: () => {
         const kinds = p => new Set(p.cards.map(id => BY_ID[id].kind));
@@ -222,7 +222,7 @@ window.AppSpecialPages = function (app) {
     { name: "AllCards", formerNames: ["allpages"], example: "Special:AllCards",
       desc: "Every card in the library, A to Z.",
       page: () => ({ title: "All cards", body: `<p class="special-note">${ALL.length} cards, A to Z.</p>` + cardIndex(ALL) }) },
-    { name: "LonelyPages", example: "Special:LonelyPages",
+    { name: "LonelyPages", editors: true, example: "Special:LonelyPages",
       desc: "Cards that no other card's explanation links to.",
       page: () => { const bl = getBacklinks(); const lonely = ALL.filter(e => !(bl[e.formula.id] || []).length);
         return { title: "Lonely pages", body: `<p class="special-note">${lonely.length} of ${ALL.length} cards have no incoming links.</p>` + cardIndex(lonely) }; } },
@@ -395,9 +395,11 @@ window.AppSpecialPages = function (app) {
       <div class="special-page">${body}</div>`;
   }
   function commandListHtml() {
-    return `<ul class="command-list">${COMMANDS.filter(c => !c.hidden).map(c => `
+    const list = cs => `<ul class="command-list">${cs.map(c => `
       <li><button type="button" class="command-chip" data-command="${escapeAttr(c.example)}">${c.example}</button>
         <span class="command-desc">${c.desc}</span></li>`).join("")}</ul>`;
+    const shown = COMMANDS.filter(c => !c.hidden);
+    return list(shown.filter(c => !c.editors)) + `<p class="settings-hint">For people who edit the site:</p>` + list(shown.filter(c => c.editors));
   }
   // While a command is being typed in the search box, list the commands it could be instead of
   // searching the cards for the word "special".
