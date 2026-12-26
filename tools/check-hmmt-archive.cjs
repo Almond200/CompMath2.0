@@ -93,7 +93,7 @@ for (const refs of sharedPapers) {
               `https://hmmt-archive.s3.amazonaws.com/tournaments/${year}/feb/${folder}/problems.pdf`,
               `https://hmmt-archive.s3.amazonaws.com/tournaments/${year}/feb/${folder}/solutions.pdf`
             ]);
-            assert.equal(await page.locator('.chain-strategy:not(.chain-official)').count(), 0);
+            assert.equal(await page.locator('.chain-strategy:not(.chain-official, .chain-book)').count(), 0);
             assert(await page.locator('.ptree-node.is-filed').count() >= 1);
             assert.match(await page.locator('.elo-box .elo-num').innerText(), /^\d+$/);
             const note = await page.locator('.chain-official-note').innerText();

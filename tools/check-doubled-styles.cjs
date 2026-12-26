@@ -1,6 +1,7 @@
 // Finds a style value that a later rule always replaces: the same selector, on the same screen size, given the
 // same property again further down. Such a leftover does nothing until someone edits the later rule, and then an
 // old look comes back (the contest box on 2026-12-24). Delete the older value it names.
+// Also fails on a font weight or a screen width that is not one of the app's steps (CONVENTIONS §16).
 //   node tools/check-doubled-styles.cjs     (part of tools/gates.sh)
 // A value in a rule for several selectors counts only when every one of them is replaced, so a group's value with
 // a later exception is fine. So are two values in one rule: the first is for browsers that lack the second.
@@ -73,4 +74,13 @@ for (const d of all) {
   console.log(`${d.where}  ${d.selectors[0]}${d.selectors.length > 1 ? ' (and the others in its rule)' : ''}: "${d.prop}: ${d.value}" is always replaced at ${later[0].where}. Delete the older one.`);
 }
 console.log(found ? `${found} style values are set again further down.` : `OK - none of ${all.length} style values is replaced by a later one for the same style`);
-process.exit(found ? 1 : 0);
+const WEIGHTS = new Set(['400', '500', '600', '700', '800']), WIDTHS = new Set([360, 500, 560, 600, 640, 700, 760, 900, 1000, 1100, 1280, 1400]);
+const off = all.filter(d => d.prop === 'font-weight' && /^\d+$/.test(d.value) && !WEIGHTS.has(d.value)).map(d => `${d.where}  font-weight ${d.value}: use 400, 500, 600, 700 or 800`);
+for (const file of ['css/styles.css', 'css/textbooks.css']) fs.readFileSync(path.join(root, file), 'utf8').split('\n').forEach((text, i) => {
+  if (!/^\s*@media/.test(text)) return;
+  // A minimum may stand one above a step, and a maximum one below it, so that two rules meet without overlapping.
+  for (const [, side, px] of text.matchAll(/\((max|min)-width: (\d+)px\)/g)) if (!WIDTHS.has(+px) && !WIDTHS.has(+px + (side === 'min' ? -1 : 1))) off.push(`${file}:${i + 1}  ${side}-width ${px}px: use one of ${[...WIDTHS].join(', ')}`);
+});
+off.forEach(line => console.log(line));
+if (!off.length) console.log('OK - every font weight and screen width is one of the steps');
+process.exit(found || off.length ? 1 : 0);

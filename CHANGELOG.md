@@ -2,6 +2,13 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**One set of text sizes, weights, corners and screen widths (Claude, 2026-12-26; the last item of the audit).** Pages look almost as they did: sizes that differed by a pixel or two are now one.
+- *Shared steps:* every text size comes from fifteen steps, every corner from five, and every weight is 400, 500, 600, 700 or 800. The layout changes at twelve screen widths instead of about twenty. The list is in CONVENTIONS §16.
+- *Headings:* the headings over panels and groups had three sizes and two weights (Practice, Arena, Learn, Statistics, the subject pages); all are now 17px bold.
+- *Colors:* three near-identical grays for reading text in dark mode are one, and error messages, Yes and No in a tool's table, and names of missing cards use the app's shared red and green. The titles of Learn, Practice and Arena keep their color in dark mode, where they were gray.
+- *Checks:* `tools/check-doubled-styles.cjs`, in the gates, also fails on a weight or screen width outside the list. `check-hmmt-archive` and `check-focus-archives` now allow for the link to a problem's textbook solution, which had turned them red, and `check-accessibility` tries its Ctrl+click twice.
+- *Answer reading, no change:* Practice and the textbooks were given the same typed answers, in 84 cases. They differed only on percents: a textbook accepts 60% for 3/5, while Practice says that the format isn't supported, unless the problem asks for a percent. It never marks it wrong.
+
 **One home for every rule (Claude, 2026-12-26; asked for by the owner).** Each rule is written out in one file, and CLAUDE.md, "Where a rule is kept", says which.
 - *CONVENTIONS:* the interface rules, which stood in four lists, are one section (§16), grouped by subject, with the long ones split into points. The rules without a section number moved to the section of their subject, and a table at the top says what to read for which work.
 - *Repeats removed:* the rules for cards from CONTRIBUTING and README, the arrangements from WHO-DOES-WHAT, the limits and the handoff rule from PLAN, the rules of the topic tree from CONVENTIONS. Those files point to the one that has the rule.

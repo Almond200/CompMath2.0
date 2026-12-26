@@ -18,11 +18,7 @@ How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand 
 - **The problems** are filed in the topic tree, rated and, except for a few, keyed. Special:Statistics in the app has the current counts.
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
-**Running:** the fixes from the technical, learning and cleanup audit of 2026-12-26 (owner's request), in this order: technical and interface, then learning, then cleanup. Done: technical and interface; learning (solution links, study suggestions, practice for the thinnest sections). Open:
-1. Cleanup, the last item: a fixed scale of styles, one area at a time with screenshots before and after. `css/styles.css` has 77 different font-size values beside its nine tokens, 14 weights, 30 corner sizes and about 20 screen widths (2026-12-26). The aim is about 8 sizes, 4 weights, 4 corners and 4 widths, without a page looking different on purpose. The rules are in CONVENTIONS §16, "Text sizes, numbers and status colors".
-2. With it, look whether the books and Practice still need to share more of how they read a typed answer (`js/learn-answer.js`, `js/practice-sessions.js`). `LearnAnswer.tidy` has closed the known differences, so this may need nothing.
-
-Done: the leftovers, the history folders, the shorter CLAUDE.md, and one home for every rule.
+**Running:** nothing. The technical, learning and cleanup audit of 2026-12-26 is worked through ([PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md)).
 
 Finished before it, 2026-12-26: the friend's follow-up audit ([AUDITS.md](docs/history/audits/app.md#follow-up-audit-by-the-owners-friend-2026-12-26)), and before it brief solutions with the full treatment for all 232 problems that had neither a solution of ours nor a linked one ([PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md)).
 
