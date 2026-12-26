@@ -85,7 +85,9 @@ Note that the two equations must have the __same__ $A$ and $B$ before the consta
 
 {{item:p-area}}
 
-{{item:p-ahsme61b}}`
+{{item:p-ahsme61b}}
+
+{{item:p-amc26a}}`
     },
     "G2.6.3": {
       body: String.raw`The reflection of $P=(x_1,y_1)$ in a point $M=(x_0,y_0)$ is $(2x_0-x_1,\,2y_0-y_1)$, since $M$ is the midpoint. The reflection of $P$ in a line $\ell$ is the point $Q$ with $PQ\perp\ell$ and the midpoint of $PQ$ on $\ell$. Both conditions are linear, so $Q$ is found by solving two linear equations; with the normal vector of Section G2.6.1 they can be solved once and for all.
@@ -132,7 +134,9 @@ There are two ways to find the circle through three noncollinear points. Substit
 
 {{item:p-pumac16}}
 
-{{item:p-lehigh01}}`
+{{item:p-lehigh01}}
+
+{{item:p-aime83}}`
     },
     "G2.6.5": {
       body: String.raw`Chapter G2.2 measured a point's power with lengths along a line. In coordinates it costs one substitution.
@@ -158,6 +162,10 @@ So the left side of a circle's equation, evaluated at a point, is that point's p
 ### Practice
 
 {{item:p-power}}
+
+{{item:p-own-shortest}}
+
+{{item:p-own-least}}
 
 {{item:p-lattice}}`
     },
@@ -408,6 +416,24 @@ __A common slip.__ Comparing $6$ and $c$ directly, as if the distance were $|6-c
 
 {{fig:p-area}}`
     },
+    "p-amc26a": {
+      kind: "practice",
+      slug: "2026-amc-12a-24",
+      prompt: "Enter the letter of your choice.",
+      answer: "D",
+      solution: String.raw`Put $A=(0,0)$, $B=(4,0)$ and $D=(0,h)$. The parallel sides are $AD$ and $BC$, and $CD=5$ with a horizontal run of $4$, so $C$ is $3$ higher or $3$ lower than $D$. The two cases are mirror images of each other. Take $C=(4,h+3)$. Line $DC$ is $3x-4y+4h=0$.
+
+__The radii.__ The circle in the corner at $A$ has center $(r_1,r_1)$. Its distance to line $DC$ is $r_1$. The center is on the same side of the line as $A$, where $3x-4y+4h$ is positive, so
+$$\frac{3r_1-4r_1+4h}5=r_1,\qquad r_1=\frac{2h}3.$$
+The circle in the corner at $B$ has center $(4-r_2,r_2)$, and
+$$\frac{3(4-r_2)-4r_2+4h}5=r_2,\qquad r_2=1+\frac h3.$$
+
+__Tangency.__ The distance between the centers is $r_1+r_2=1+h$. The horizontal difference is $4-r_1-r_2=3-h$ and the vertical difference is $r_2-r_1=1-\frac h3$. So
+$$(3-h)^2+\left(1-\tfrac h3\right)^2=(1+h)^2,$$
+which simplifies to $h^2-78h+81=0$. The first center is to the left of the second, so $h<3$, and $h=39-12\sqrt{10}$.
+
+The distance is $1+h=40-12\sqrt{10}$, and $40+12+10=62$, choice (D).`
+    },
     "p-ahsme61b": {
       kind: "practice", slug: "1961-ahsme-40",
       answer: "A", prompt: "Enter the letter of your choice.",
@@ -480,6 +506,19 @@ __The synthetic view.__ The angle at the origin is right, so the circle has diam
 
 {{fig:amc26}}`
     },
+    "p-aime83": {
+      kind: "practice",
+      slug: "1983-aime-4",
+      prompt: "Enter the square of the distance.",
+      answer: "26",
+      solution: String.raw`Use the right angle. Put $B=(0,0)$, $A=(0,6)$ and $C=(2,0)$, and let the center be $(x,y)$. Both $A$ and $C$ are on the circle, so
+$$x^2+(y-6)^2=50,\qquad (x-2)^2+y^2=50.$$
+Subtracting removes the squares: $4x-12y+32=0$, so $x=3y-8$. Then
+$$(3y-10)^2+y^2=50,\qquad y^2-6y+5=0,$$
+so $y=1$ or $y=5$, and the center is $(-5,1)$ or $(7,5)$.
+
+There are two circles because two points and a radius do not decide a circle. The figure decides: the notch cuts into the disk, so $B$ is inside the circle, and its distance to the center is less than $\sqrt{50}$. For $(7,5)$ the square of the distance is $74$, which is too large. So the center is $(-5,1)$, and the square of the distance is $25+1=26$.`
+    },
     "p-lehigh01": {
       kind: "practice", slug: "2001-lehigh-math-contest-18",
       answer: "6", prompt: "Enter the y-coordinate.",
@@ -523,6 +562,15 @@ __The tangent.__ If $T$ is the point of contact, the power of $P$ is $PT^2$ (Sec
 
 __A check.__ The circle is $(x-2)^2+(y-3)^2=25$: center $O=(2,3)$, radius $5$. Then $PO^2=64+36=100$ and $PT^2=PO^2-r^2=75$, by Pythagoras in the right triangle $PTO$ ({{ref:fig:power}}).`
     },
+    "p-own-shortest": {
+      kind: "practice",
+      title: "The shortest chord through a point",
+      answer: "4sqrt(5)",
+      problem: String.raw`Find the length of the shortest chord of the circle $x^2+y^2-2x-4y-20=0$ that passes through $(3,1)$.`,
+      solution: String.raw`The power of $P=(3,1)$ is $9+1-6-4-20=-20$. So $P$ is inside, and every chord $AB$ through it has $PA\cdot PB=20$.
+
+By AM–GM $AB=PA+PB\ge2\sqrt{PA\cdot PB}=2\sqrt{20}=4\sqrt5$. Equality needs $PA=PB$, so that $P$ is the midpoint of the chord. The chord perpendicular to the radius through $P$ has that property, so the shortest length is $4\sqrt5$.`
+    },
     "p-power": {
       kind: "practice",
       problem: String.raw`A line through $P=(7,1)$ meets the circle $x^2+y^2-2x-4y-20=0$ at $A$ and $B$. Find $PA\cdot PB$.`,
@@ -530,6 +578,15 @@ __A check.__ The circle is $(x-2)^2+(y-3)^2=25$: center $O=(2,3)$, radius $5$. T
       solution: String.raw`$S(P)=49+1-14-4-20=12>0$, so $P$ is outside and $PA\cdot PB=12$ for every such line ({{ref:thm-point-circle}}) ({{ref:fig:p-power}}).
 
 {{fig:p-power}}`
+    },
+    "p-own-least": {
+      kind: "practice",
+      title: "The shortest tangent from a line",
+      answer: "sqrt(91)",
+      problem: String.raw`A point $P$ moves along the line $3x+4y=52$. Find the least possible length of a tangent from $P$ to the circle $x^2+y^2-4x+2y-4=0$.`,
+      solution: String.raw`Completing the squares gives $(x-2)^2+(y+1)^2=9$, so the center is $O=(2,-1)$ and the radius is $3$. A tangent from $P$ has length $\sqrt{S(P)}=\sqrt{PO^2-9}$, which is least when $PO$ is least.
+
+The distance from $O$ to the line is $\frac{|3\cdot2+4\cdot(-1)-52|}5=10$. It is more than $3$, so the line misses the circle and every point of it has tangents. The least length is $\sqrt{100-9}=\sqrt{91}$.`
     },
     "p-lattice": {
       kind: "practice",

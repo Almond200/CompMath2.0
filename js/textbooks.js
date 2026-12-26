@@ -870,11 +870,11 @@
     const later = buildsOn(code), shown = later.slice(0, 6), rest = later.slice(6);
     const front = matterUnits(b).front;
     const part = (title, body) => `<div class="cp-about-part"><h6>${title}</h6>${body}</div>`;
-    return `<section class="cp-about" aria-labelledby="cp-about-h"><h5 class="try-sub body-sub" id="cp-about-h">About this lesson</h5><div class="cp-about-grid">
+    return `<section class="cp-about" aria-labelledby="cp-about-h"><h5 class="try-sub body-sub" id="cp-about-h">About this section</h5><div class="cp-about-grid">
       ${part("What it teaches", `<dl>${row("Topics", topics.map(kit.topicLink).filter(Boolean), "Mixed: it draws on the whole book.")}${row("Cards", cards(taught), "No card of its own.")}${results.length ? row("Results", results, "") : ""}</dl>`)}
-      ${part("Before you start", `<dl>${row("Lessons that lead here", needs.map(lesson), `None. The <a class="cp-ref" href="${hashFor(b, front, "prerequisites")}">Prerequisites</a> page lists what the book assumes.`)}${row("Cards to understand first", cards(needCards), "None.")}</dl>`)}
+      ${part("Before you start", `<dl>${row("Sections that lead here", needs.map(lesson), `None. The <a class="cp-ref" href="${hashFor(b, front, "prerequisites")}">Prerequisites</a> page lists what the book assumes.`)}${row("Cards to understand first", cards(needCards), "None.")}</dl>`)}
       ${part("In numbers", `<dl class="cp-about-facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>`)}
-      ${part("What expands on it", later.length ? list(shown.map(lesson)) + (rest.length ? `<details><summary>${plural(rest.length, "more lesson")}</summary>${list(rest.map(lesson))}</details>` : "") : '<p class="cp-about-none">No later lesson expands on it directly.</p>')}
+      ${part("What expands on it", later.length ? list(shown.map(lesson)) + (rest.length ? `<details><summary>${plural(rest.length, "more section")}</summary>${list(rest.map(lesson))}</details>` : "") : '<p class="cp-about-none">No later lesson expands on it directly.</p>')}
     </div></section>`;
   }
   function mainHtml(b, ch, page, info) {

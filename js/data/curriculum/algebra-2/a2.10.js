@@ -56,6 +56,8 @@ When the recurrence involves two earlier terms, the differences $d_n=a_{n+1}-a_n
 
 {{item:p-chmmc15}}
 
+{{item:p-hmmt07}}
+
 {{item:p-umd26}}`
     },
     "A2.10.2": {
@@ -379,6 +381,20 @@ The product had no obvious structure until each term was written as a ratio of c
 $$\begin{aligned}&-\frac2{n+2}+\frac4{n+1}-\frac2n\\&\quad=2\left[\left(\frac1{n+1}-\frac1{n+2}\right)-\left(\frac1n-\frac1{n+1}\right)\right].\end{aligned}$$
 Adding for $n=1,\dots,14$, each difference in parentheses telescopes:
 $$\begin{aligned}a_{15}&=1+2\left[\left(\frac12-\frac1{16}\right)-\left(1-\frac1{15}\right)\right]\\&=1+2\left(-\frac12+\frac1{240}\right)=\frac1{120}.\end{aligned}$$`
+    },
+    "p-hmmt07": {
+      kind: "practice",
+      slug: "2007-hmmt-february-algebra-4",
+      answer: "43/63",
+      solution: String.raw`Factor each fraction as a difference and a sum of cubes:
+$$\frac{k^3-1}{k^3+1}=\frac{k-1}{k+1}\cdot\frac{k^2+k+1}{k^2-k+1}.$$
+Each of the two factors telescopes when they are multiplied separately for $k=2,\dots,6$.
+
+In $\frac13\cdot\frac24\cdot\frac35\cdot\frac46\cdot\frac57$, every numerator from $3$ on cancels a denominator two places earlier, which leaves $\frac{1\cdot2}{6\cdot7}=\frac1{21}$.
+
+For the second factor let $b_k=k^2-k+1$. Then $b_{k+1}=k^2+k+1$, so the factor is $\frac{b_{k+1}}{b_k}$, a ratio of neighboring terms, and the product is $\frac{b_7}{b_2}=\frac{43}3$.
+
+The whole product is $\frac1{21}\cdot\frac{43}3=\frac{43}{63}$.`
     },
     "p-umd26": {
       kind: "practice", slug: "2026-umd-hsmc-part-i-21",

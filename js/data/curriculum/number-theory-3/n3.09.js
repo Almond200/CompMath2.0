@@ -201,7 +201,9 @@ An existence question has two halves. A congruence, a parity or a size bound rul
 
 {{item:p-lehigh13}}
 
-{{item:p-pumac14}}`
+{{item:p-pumac14}}
+
+{{item:p-own-squares}}`
     },
     "N3.9.5": {
       body: String.raw`### A laboratory
@@ -621,6 +623,17 @@ __The answer.__ The unobtainable counts are these plus $1$: $2,5,8,11,14$ and $3
 
 __The smallest digit sum of $12$.__ We need the least $n$ whose factorial digits add to at least $12$. Below $3\cdot120$ the digit $f_5$ is at most $2$. If $f_5\le1$, the sum is at most $1+2+3+4+1=11$. So $f_5=2$, and the lower digits must reach their maximum, $1+2+3+4=10$:
 $$n=2\cdot120+4\cdot24+3\cdot6+2\cdot2+1=\boxed{359}.$$`
+    },
+    "p-own-squares": {
+      kind: "practice",
+      title: "A long run without squarefree numbers",
+      proof: true,
+      problem: String.raw`The numbers $48$, $49$, $50$ are three consecutive integers that are each divisible by a perfect square greater than $1$. Prove that for every $k$ there are $k$ consecutive positive integers with this property.`,
+      solution: String.raw`Choose $k$ different primes $p_1,\dots,p_k$, and ask that $p_i^2$ divide the $i$-th number:
+$$x\equiv-1\pmod{p_1^2},\quad x\equiv-2\pmod{p_2^2},\quad\dots,\quad x\equiv-k\pmod{p_k^2}.$$
+The moduli are squares of different primes, so any two of them are coprime, and by the Chinese remainder theorem the system has a solution. Adding a multiple of the product of the moduli makes $x$ positive. Then $x+1,x+2,\dots,x+k$ are consecutive, and $x+i$ is divisible by $p_i^2$. $\square$
+
+We never needed to know where the run is. The Chinese remainder theorem lets each number have its own reason.`
     },
     "p-pumac14": {
       kind: "practice",

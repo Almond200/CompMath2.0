@@ -66,6 +66,8 @@ The grid problem needed the backward reading of part 3 twice: the row sum fixed 
 
 {{item:p-even}}
 
+{{item:p-own-nine}}
+
 {{item:p-amc18}}`
     },
     "N3.8.2": {
@@ -379,6 +381,17 @@ $$10(a+b+c)+(d+e+f)=99.$$
 Substituting $d+e+f=27-(a+b+c)$ gives $9(a+b+c)+27=99$, so $a+b+c=8$.
 
 Each choice of digits $a,b,c\ge0$ with $a+b+c=8$ determines $d=9-a$, $e=9-b$, $f=9-c$. The number of choices is $\binom{10}2=\boxed{45}$.`
+    },
+    "p-own-nine": {
+      kind: "practice",
+      title: "Nine digits in one addition",
+      answer: "981",
+      problem: String.raw`In the addition $\overline{ABC}+\overline{DEF}=\overline{GHI}$, each of the digits $1,2,\dots,9$ is used exactly once. Find the largest possible value of $\overline{GHI}$.`,
+      solution: String.raw`Let $s$ be the sum of the six digits that are added, $z=G+H+I$, and $c$ the number of carries. Adding the column equations of {{ref:column}} over the three columns, each carry takes away $10$ in one column and adds $1$ in the next, so $s=z+9c$.
+
+All nine digits are used, so $s+z=45$, and $2z+9c=45$. So $c$ is odd. The last column passes on no carry, because the total has three digits, so $c\le2$. That leaves $c=1$ and $z=18$, for every such addition.
+
+The largest number with three different nonzero digits and digit sum $18$ is $981$: the first digit is $9$, the second is $8$, and the third must be $1$. It is reached by $746+235=981$. So the answer is $\boxed{981}$.`
     },
     "p-even": {
       kind: "practice",

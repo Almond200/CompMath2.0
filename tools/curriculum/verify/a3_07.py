@@ -306,4 +306,11 @@ for slug, want in (("2008-lehigh-math-contest-19", V["e-lehigh08"]), ("2006-lehi
 _q = sp.interpolate([(0, 2), (1, 5), (2, 11)], x_); assert _q.subs(x_, -1) == 2 and sp.Poly(_q, x_).LC() == sp.Rational(3, 2)
 V["p-intneg"] = sp.interpolate([(0, 1), (1, 2), (2, 4), (3, 8)], x_).subs(x_, -2)
 V["p-intc"] = sum(all((k ** 3 + c * k) % 6 == 0 for k in range(-30, 31)) for c in range(1, 101))
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add():
+    s = sum(F(k * (k + 1), 2 * 3**k) for k in range(1, 80)); r = s.limit_denominator(1000); assert abs(r - s) < F(1, 10**30)
+    return r.numerator + r.denominator
+V["p-amc26b"] = _add(); LETTER["2026-amc-12b-21"] = ("D", 17)
+
 finish("algebra-3/A3.7", V, LETTER)

@@ -79,7 +79,9 @@ __Proof.__ If $x$ is a solution, then $ax-b$ is a multiple of $m$, so $d$ divide
 
 {{item:p-lin14}}
 
-{{item:p-lin15}}`
+{{item:p-lin15}}
+
+{{item:p-own-solvable}}`
     },
     "N2.1.3": {
       body: String.raw`Now the main question: several conditions $x\equiv a_i\pmod{m_i}$ at once. When the moduli are pairwise coprime, there is always exactly one answer modulo their product.
@@ -314,6 +316,15 @@ __The common mistake__ is to divide $12x\equiv18$ by $6$ and keep the modulus $3
       problem: String.raw`Find the least positive integer $x$ with $14x\equiv22\pmod{36}$.`,
       answer: "17",
       solution: String.raw`$\gcd(14,36)=2$ divides $22$. Divide by $2$: $7x\equiv11\pmod{18}$. Since $7\cdot13=91=5\cdot18+1$, $7^{-1}\equiv13$, and $x\equiv143\equiv17\pmod{18}$. The least positive solution is $17$: $14\cdot17=238=6\cdot36+22$.`
+    },
+    "p-own-solvable": {
+      kind: "practice",
+      title: "For which coefficients is there a solution?",
+      answer: "36",
+      problem: String.raw`For how many integers $a$ with $1\le a\le60$ does the congruence $ax\equiv18\pmod{60}$ have a solution?`,
+      solution: String.raw`By {{ref:thm-linear}} there is a solution exactly when $d=\gcd(a,60)$ divides $18$. Since $d$ also divides $60$, it divides $\gcd(18,60)=6$. So the condition is that $d\mid6$. Since $60=2^2\cdot3\cdot5$, this fails exactly when $4\mid a$ or $5\mid a$.
+
+Among $1,\dots,60$ there are $15$ multiples of $4$, $12$ multiples of $5$ and $3$ multiples of $20$. So $60-15-12+3=36$ values work.`
     },
     "p-lin15": {
       kind: "practice",

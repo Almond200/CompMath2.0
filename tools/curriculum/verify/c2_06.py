@@ -264,4 +264,20 @@ V["r-pumac18"] = ikey("2018-pumac-division-a-combinatorics-1", sum(1 for w in it
 if "--print" in sys.argv:
     for k, v in V.items(): print(k, v)
 V = {k: (v if isinstance(v, str) or isinstance(v, sp.Basic) else sp.nsimplify(v)) for k, v in V.items()}
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add(rows, cols):   # fill the first free cell with a small or a large square
+    def go(g):
+        for c in range(cols):
+            for r in range(rows):
+                if not g >> (c * rows + r) & 1:
+                    i = c * rows + r; n = go(g | 1 << i)
+                    if c + 1 < cols and r + 1 < rows:
+                        m = 1 << i | 1 << i + 1 | 1 << i + rows | 1 << i + rows + 1
+                        if not g & m: n += go(g | m)
+                    return n
+        return 1
+    return go(0)
+V["p-own-big"] = _add(4, 5)
+
 finish("combinatorics-2/C2.6", V, LETTER)

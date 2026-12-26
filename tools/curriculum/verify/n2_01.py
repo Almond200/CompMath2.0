@@ -160,4 +160,8 @@ for p_ in (3, 5, 7, 11):
 assert [r for r in range(8) if r * r % 8 == 1] == [1, 3, 5, 7]
 V = {k: (v if isinstance(v, str) else I(v)) for k, v in V.items()}
 LETTER = {k: (l, sp.nsimplify(v)) for k, (l, v) in LETTER.items()}
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+V["p-own-solvable"] = sum(any((a * x - 18) % 60 == 0 for x in range(60)) for a in range(1, 61))
+
 finish("number-theory-2/N2.1", V, LETTER)

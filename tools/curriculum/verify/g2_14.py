@@ -435,4 +435,13 @@ nrm = cross(sub(feet[1], Bk), sub(feet[2], Bk)); hh = abs(dot(nrm, sub(T, Bk))) 
 assert close(hh, 144 / math.sqrt(1585), 1e-9) and math.floor(144 + math.sqrt(1585)) == 183; V["ch-aime06"] = sp.Integer(183)
 
 V["c-cut"] = 1 - sp.Rational(1, 2)**3
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add():
+    M = sp.Matrix([[1, 1, 0], [0, 1, 1], [1, 0, 1]]); v = Fr(8, 6) / Fr(int(abs(M.det())))
+    n = 80; g = [(2 * i + 1 - n) / n for i in range(n)]   # a grid count of the cube [-1,1]^3
+    c = sum(abs(x + y) + abs(y + z) + abs(z + x) <= 1 for x in g for y in g for z in g) * 8 / n**3
+    assert abs(c - float(v)) < .02; return v
+V["p-own-octa"] = _add()
+
 finish("geometry-2/G2.14", V, LETTER)

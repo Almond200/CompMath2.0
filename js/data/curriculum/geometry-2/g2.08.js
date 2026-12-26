@@ -393,6 +393,8 @@ Isogonal lines behave well together. If cevians $AP$, $BP$, $CP$ meet at $P$, th
 
 {{item:p-tangent}}
 
+{{item:p-hmmt24}}
+
 {{item:p-isoproof}}`
     }
   },
@@ -892,6 +894,16 @@ __What the long statement hides.__ All the construction (midpoints, bisector fee
       solution: String.raw`Angle $A$ is acute ($64<25+49$), so by the {{ref:thm-symmedian}} $AT$ is the symmedian from $A$: $BD:DC=25:49$ and $BD=\frac{25}{74}\cdot8=\frac{100}{37}$ ({{ref:fig:p-tangent}}).
 
 {{fig:p-tangent}}`
+    },
+    "p-hmmt24": {
+      kind: "practice",
+      slug: "2024-hmmt-february-geometry-2",
+      answer: "20",
+      solution: String.raw`The right angle makes the altitude and the median isogonal. In the right triangle $ABD$, $\angle BAD=90^\circ-B=C$. The midpoint $F$ of the hypotenuse is equally far from all three vertices, so $FA=FC$ and $\angle FAC=C$. The two angles are equal, so the bisector $AE$ of angle $A$ also bisects angle $DAF$.
+
+Now use triangle $ADF$. By the angle bisector theorem $\frac{AD}{AF}=\frac{DE}{EF}=\frac35$. The angle at $D$ is right, so with $AD=3k$ and $AF=5k$ the third side is $DF=4k$. Since $DF=3+5=8$, $k=2$ and $AF=10$.
+
+The hypotenuse is twice the median to it: $BC=2AF=20$.`
     },
     "p-isoproof": {
       kind: "practice", proof: true,

@@ -6757,7 +6757,7 @@ window.MATH_PROBLEM_DB = [
   { ref: "2018 CMIMC Computer Science, Problem 5", cards: ["indicator-variables", "expected-value"], strategy: "", tree: ["cp.exp.linear"] },
   { ref: "2018 CMIMC Computer Science, Problem 6", cards: ["expected-value", "small-cases-pattern"], strategy: "", tree: ["cp.exp.basic"] },
   { ref: "2018 CMIMC Computer Science, Problem 7", cards: ["expected-value", "order-statistics"], strategy: "", tree: ["cp.prob.geom.segment"] },
-  { ref: "2018 CMIMC Computer Science, Problem 8", cards: ["recursive-counting", "catalan-numbers"], strategy: "", tree: ["cp.struct.catalan"] },
+  { ref: "2018 CMIMC Computer Science, Problem 8", cards: ["recursive-counting", "catalan-numbers"], strategy: "Count the phrases that the rules can reduce, by cutting each one into its outermost blocks, and subtract from the Catalan number of balanced phrases.", tree: ["cp.struct.catalan"] },
   { ref: "2018 CMIMC Computer Science, Problem 9", cards: ["casework-method"], strategy: "", tree: ["alg.ineq.optimize.constraint"] },
   { ref: "2018 CMIMC Computer Science, Problem 10", cards: ["tree-basics", "casework-method"], strategy: "", tree: ["cp.graph.basic.trees"] },
   // ---- 2018 CMIMC Geometry. Topics, cards and rating only (Step H); the official PDFs are linked by the app.
@@ -6801,7 +6801,7 @@ window.MATH_PROBLEM_DB = [
   { ref: "2019 CMIMC Combinatorics and Computer Science, Problem 5", cards: ["turn-based-games", "casework-method"], strategy: "", tree: ["cp.prob.process.game"] },
   { ref: "2019 CMIMC Combinatorics and Computer Science, Problem 6", cards: ["dimension-arguments", "modular-basics"], strategy: "", tree: ["cp.logic.invariant.ops"] },
   { ref: "2019 CMIMC Combinatorics and Computer Science, Problem 7", cards: ["necklace-formula", "mobius-inversion"], strategy: "", tree: ["cp.struct.words.forbidden"] },
-  { ref: "2019 CMIMC Combinatorics and Computer Science, Problem 8", cards: ["graph-coloring", "recursive-counting"], strategy: "", tree: ["cp.graph.basic.degree"] },
+  { ref: "2019 CMIMC Combinatorics and Computer Science, Problem 8", cards: ["inclusion-exclusion"], strategy: "The algorithm returns true exactly when the graph has a perfect matching. Count the pairs of a graph and one of its perfect matchings, then subtract the graphs that were counted twice.", tree: ["cp.tech.pie.general"] },
   { ref: "2019 CMIMC Combinatorics and Computer Science, Problem 9", cards: ["double-counting", "bound-and-construct"], strategy: "", tree: ["cp.graph.basic.paths"] },
   { ref: "2019 CMIMC Combinatorics and Computer Science, Problem 10", cards: ["bijection-method", "catalan-numbers"], strategy: "", tree: ["cp.graph.basic.trees"] },
   // ---- 2019 CMIMC Geometry. Topics, cards and rating only (Step H); the official PDFs are linked by the app.

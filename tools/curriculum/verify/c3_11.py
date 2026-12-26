@@ -166,4 +166,12 @@ def _dots(n):
 assert _dots(2) == 44
 V["e-dots"] = _dots(4)
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _ring(n):
+    s = {}
+    for w in product((0, 1), repeat=n): s.setdefault(min(w[i:] + w[:i] for i in range(n)), 0)
+    return [sum(w[i] & w[(i + 1) % n] for i in range(n)) for w in s]
+V["p-own-expected"] = F(sum(_ring(6)), len(_ring(6)))
+V["p-own-ten"] = _ring(10).count(4)
+
 finish("combinatorics-3/C3.11", V, LETTER)

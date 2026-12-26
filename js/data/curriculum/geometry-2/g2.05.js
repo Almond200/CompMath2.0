@@ -93,7 +93,9 @@ The inequality gives a bound, and the cyclic case shows the bound is reached. Th
 
 {{item:pp-largest}}
 
-{{item:pp-amgm}}`
+{{item:pp-amgm}}
+
+{{item:p-own-right}}`
     },
     "G2.5.3": {
       body: String.raw`Section G2.5.2 found that equality in Ptolemy's inequality comes exactly when the auxiliary point $E$ lands on the diagonal. So suppose the six lengths of a convex quadrilateral satisfy Ptolemy's equation. Must it be cyclic?
@@ -369,6 +371,17 @@ __The diagonal.__ Then $BD=\dfrac{24}{5}$. Check another way: $BD$ is twice the 
 __Reaching it.__ Equality needs $P$ on arc $BC$ of the circumcircle, where $PA=PB+PC$ by the {{ref:cor-equilateral}}; so we need a point of the arc with $PA=8$. As $P$ moves along the arc from $B$ to its midpoint, $PA$ grows from $AB=7$ to the diameter $\tfrac{14}{\sqrt3}\approx8.08$, so it passes $8$. At that point $PB+PC=PA=8$, and the largest value is $8$.
 
 {{fig:pp-largest}}`
+    },
+    "p-own-right": {
+      kind: "practice",
+      title: "Farthest from the right angle",
+      answer: "7sqrt(2)/2",
+      problem: String.raw`Triangle $ABC$ has a right angle at $C$, and $CA=CB$. A point $P$ inside angle $ACB$, on the other side of line $AB$ from $C$, has $PA=3$ and $PB=4$. The size of the triangle is not given. Find the largest possible value of $PC$.`,
+      solution: String.raw`The quadrilateral $CAPB$ is convex, with diagonals $CP$ and $AB$. Let $CA=CB=s$, so $AB=s\sqrt2$. By {{ref:thm-ptolemy-ineq}}
+$$PC\cdot s\sqrt2\le PA\cdot s+PB\cdot s=7s,$$
+and the unknown $s$ cancels: $PC\le\frac7{\sqrt2}=\frac{7\sqrt2}2$.
+
+Equality holds when $CAPB$ is cyclic. Then $\angle APB=180^\circ-90^\circ=90^\circ$, so $AB=5$. Such a figure exists: draw the $3$-$4$-$5$ right triangle $APB$ and, on the other side of $AB$, the isosceles right triangle on the same hypotenuse. So the largest value is $\frac{7\sqrt2}2$.`
     },
     "pp-amgm": {
       kind: "practice",

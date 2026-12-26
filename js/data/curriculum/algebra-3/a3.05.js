@@ -128,6 +128,8 @@ The proof also counts square roots. Each way to split the cycles into single odd
 
 {{item:p-own-roots}}
 
+{{item:p-aime26}}
+
 {{item:p-own-inj}}` },
     "A3.5.3": { body: String.raw`### Composition is matrix multiplication
 
@@ -429,6 +431,18 @@ In all, $1+3=\boxed{4}$.`
       choices: [String.raw`Yes: $g=(1\,3\,2\,4\,5\,6)$.`, String.raw`No: it has one cycle of length $2$ and one of length $4$, and each needs a partner of the same length.`, String.raw`No: a cycle of length $4$ never appears in a square.`, String.raw`Yes, once two fixed points are added.`],
       answer: "B",
       solution: String.raw`By {{ref:roots}}, cycles of each even length must come in pairs. Here there is one $2$-cycle and one $4$-cycle, so no $g$ exists. A $4$-cycle can appear in a square, but only together with a second $4$-cycle (from an $8$-cycle of $g$), and adding fixed points adds no cycles of even length.`
+    },
+    "p-aime26": {
+      kind: "practice",
+      slug: "2026-aime-i-7",
+      answer: "396",
+      solution: String.raw`The function maps $A$ onto $A$, so it is a permutation. The sixth power moves each element six steps along its own cycle, and that brings it back exactly when the length of the cycle divides $6$. So every cycle must have length $1$, $2$, $3$ or $6$, and it is shorter to count the permutations of six elements that have a cycle of length $4$ or $5$.
+
+A cycle of length $5$: choose its elements in $6$ ways and arrange them in $4!$ ways, $144$ in all. The last element is fixed.
+
+A cycle of length $4$: choose its elements in $\binom64=15$ ways and arrange them in $3!$ ways, $90$ in all. The other two elements are both fixed or form a cycle of length $2$, so there are $180$.
+
+No permutation of six elements has both. The number is $720-144-180=\boxed{396}$.`
     },
     "p-own-roots": {
       kind: "practice",

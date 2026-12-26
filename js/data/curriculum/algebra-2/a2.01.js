@@ -258,7 +258,11 @@ Some sets are elements of themselves (the set of all sets with more than one ele
 
 {{item:c-russell}}
 
-The same knot appears in the barber of a village who shaves exactly those villagers who do not shave themselves: does he shave himself? Either answer contradicts the rule, so no such barber exists. Mathematicians resolved the paradox by restricting how sets may be formed: a set-builder condition must select elements from a set already known to exist, as in $\{x\in\mathbb R: x^2<2\}$. That is one reason the part before the colon matters.
+The same knot appears in the barber of a village who shaves exactly those villagers who do not shave themselves: does he shave himself? Either answer contradicts the rule, so no such barber exists. The rule has to be tested on the one person it did not have in mind, the barber.
+
+{{item:ex-barber}}
+
+Mathematicians resolved the paradox in the way of the second village. A set-builder condition may only select elements from a set already known to exist, as in $\{x\in\mathbb R: x^2<2\}$. The new set is then allowed to turn out to be outside the set it was selected from, just as that barber lives outside the village. That is one reason the part before the colon matters. The practice problems carry this out for the subsets of a given set.
 
 ### Practice
 
@@ -631,6 +635,23 @@ Each of (A)–(D) would allow some $x$ with $x\ne\tfrac1x$, and with it a contra
       problem: String.raw`The function $f(x)=\dfrac{2x+1}{x-3}$, on its natural domain, takes every real value except one. Which?`,
       answer: "2",
       solution: String.raw`A value $y$ is in the range when $\dfrac{2x+1}{x-3}=y$ has a solution $x\ne3$. Clearing the denominator, $x(y-2)=3y+1$. For $y\ne2$ this gives $x=\dfrac{3y+1}{y-2}$, which is never $3$ (that would need $3y+1=3y-6$). For $y=2$ it reads $0=7$, with no solution. So the range is $\mathbb R\setminus\{2\}$.`
+    },
+    "ex-barber": {
+      kind: "example",
+      title: "Three barbers",
+      problem: String.raw`Which of these rules can a barber really follow?
+1. The barber lives in the village and shaves exactly those villagers who do not shave themselves.
+2. The barber lives outside the village and shaves exactly those villagers who do not shave themselves.
+3. The barber lives in the village and shaves exactly those villagers who do shave themselves.`,
+      solution: String.raw`For every villager other than the barber, each rule is clear. So ask what the rule says about the barber.
+
+__Rule 1__ applies to the barber, who is a villager. If the barber does not shave himself, the rule says that he does. If he does, the rule says that he does not. Both answers are ruled out, so no barber can follow this rule.
+
+__Rule 2__ speaks about villagers only, and the barber is not one of them. It says nothing about who shaves the barber, so there is nothing to contradict. The rule can be followed.
+
+__Rule 3__ applies to the barber again. If he shaves himself, the rule says that he does. If he does not, the rule says that he does not. Either way it agrees with itself. The rule can be followed, but it does not decide whether the barber shaves himself.
+
+So a rule that speaks about itself can be impossible, as in rule 1, or can leave a question open, as in rule 3. Limiting whom the rule is about, as in rule 2, avoids both. Russell's set has the form of rule 1: "is not an element of itself" plays the part of "does not shave himself".`
     },
     "p-diag": {
       kind: "practice",

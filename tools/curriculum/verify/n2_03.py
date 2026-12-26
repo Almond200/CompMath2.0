@@ -182,4 +182,19 @@ V["ch-chmmc22"] = tot % 2022
 V = {k: (v if isinstance(v, str) else sp.Integer(v)) for k, v in V.items()}
 LETTER = {k: (l, sp.nsimplify(v)) for k, (l, v) in LETTER.items()}
 assert pow(2, 6, 13) == 77 % 13; V["c-index"] = 6
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add_roots(p):
+    q = 1
+    for g in range(1, p):
+        if len({pow(g, k, p) for k in range(p - 1)}) == p - 1: q = q * g % p
+    return q
+V["p-own-prodroots"] = _add_roots(101)
+def _add_units(m):
+    q = 1
+    for k in range(1, m):
+        if math.gcd(k, m) == 1: q = q * k % m
+    return q
+V["p-own-which"] = sum(_add_units(m) == m - 1 for m in range(3, 101))
+
 finish("number-theory-2/N2.3", V, LETTER)

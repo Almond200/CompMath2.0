@@ -350,4 +350,27 @@ _vals = [0] + [2 ** c for c in range(1, 2017 // 2 + 1)]
 assert (len(_vals), sum(_vals)) == (1009, 2 ** 1009 - 2)
 V["p-frogs"] = "(1009, 2^1009-2)"
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add25(balls):
+    if not balls: return 1
+    a = balls[0]
+    return sum(_add25([b for b in balls if b not in g]) for r in combinations(balls[1:], 3) for g in [(a,) + r]
+               if all(x - 1 in g or x + 1 in g for x in g))
+V["p-hmmt25"] = _add25(list(range(1, 17)))
+def _add24():
+    f = [{(i, x) for i, x in enumerate(c) if x != 1} for c in product(range(3), repeat=3)]
+    return sum(len(a | b) == 4 for a, b in combinations(f, 2))
+V["p-hmmt24"] = _add24()
+def _add10(av, k=0):   # free blocks by layer
+    if k == 5: return 1
+    t = 0
+    for l, n in enumerate(av):
+        if n:
+            a = list(av); a[l] -= 1
+            if l < 3: a[l + 1] += 4
+            t += n * _add10(a, k + 1)
+    return t
+V["p-hmmt10"] = _add10([1, 0, 0, 0])
+V["p-aime96"] = 1 + len({F(k, n) for n in (150, 324, 375) for k in range(1, n)})
+
 finish("combinatorics-3/C3.1", V, LETTER)

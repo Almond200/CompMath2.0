@@ -269,4 +269,13 @@ assert (V["e-open"], V["e-hetero"], V["e-sat"], V["e-box"], V["e-twelve"], V["e-
 # ---------------- added 2026-12-26: more practice for sections with one problem ----------------
 V["p-lehigh26"] = sum(1 for a in product(range(4), repeat=7) if sum(x << i for i, x in enumerate(a)) == 263)
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add():
+    f = {(0, 0): 1}
+    for x in range(9):
+        for y in range(7):
+            if (x, y) != (0, 0): f[x, y] = (f.get((x - 1, y), 0) + f.get((x, y - 1), 0)) if x - 4 < y < x + 2 else 0
+    return f[8, 6]
+V["p-own-lines"] = _add()
+
 finish("combinatorics-3/C3.4", V, LETTER)

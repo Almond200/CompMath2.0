@@ -490,4 +490,16 @@ for _ in range(5):
 V["c-arcmid"] = sp.Integer(4)
 def hm09(a): t = tri(a, 5, 16); return d(t[0], incenter(*t)) - 4
 s_ = roots(hm09, 11.001, 20.999); assert len(s_) == 1 and close(s_[0], 14); V["ex-hmmt09"] = sp.Integer(14)
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add():   # right triangle, AD altitude, F midpoint, AE bisector: D = 0, B = -b, C = c, AD^2 = bc
+    b, c = sp.symbols("b c", positive=True); h = sp.sqrt(b * c); F = (c - b) / 2; AF = (b + c) / 2
+    E = F * h / (h + AF)   # the bisector of angle DAF
+    f = sp.lambdify((b, c), [E - 3, F - 8]); x = sp.nsolve([E - 3, F - 8], [b, c], [3.5, 19])
+    assert abs(x[0] + x[1] - 20) < 1e-9
+    B, C, A = -x[0], x[1], sp.sqrt(x[0] * x[1])   # AE also bisects the right angle
+    assert abs(sp.sqrt(B**2 + A**2) / sp.sqrt(C**2 + A**2) - (3 - B) / (C - 3)) < 1e-9
+    return 20
+V["p-hmmt24"] = _add()
+
 finish("geometry-2/G2.8", V, LETTER)

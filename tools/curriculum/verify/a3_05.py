@@ -417,4 +417,15 @@ for iid, slug in (("e-bmt21", "2021-bmt-algebra-6"), ("e-aime12", "2012-aime-ii-
 assert str(one(LIVE["1971-ahsme-30"])).strip('"') == "D"
 assert str(one(LIVE["2011-hmmt-february-algebra-and-combinatorics-9"])).replace(" ", "") == "2011^2011"
 print("live 2002-lehigh-36:", LIVE["2002-lehigh-math-contest-36"], " 2014-lehigh-36:", LIVE["2014-lehigh-math-contest-36"])
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add():
+    n = 0
+    for p in itertools.permutations(range(6)):   # an onto map of a finite set is a permutation
+        q = range(6)
+        for _ in range(6): q = [p[i] for i in q]
+        n += list(q) == list(range(6))
+    return n
+V["p-aime26"] = _add()
+
 finish("algebra-3/A3.5", V, LETTER)

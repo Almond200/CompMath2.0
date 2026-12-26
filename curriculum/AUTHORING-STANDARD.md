@@ -372,5 +372,5 @@ The owner asked for the books to be consistent and, where they differed on a lar
 
 ### 16.1 Every section, every guide page (owner, 2026-12-23)
 - A section teaches first and ends with exactly one `### Practice` heading, with at least one Practice Problem under it and none before it (`check-chapters.cjs`).
-- The page shows "About this lesson" just above that heading (CONVENTIONS §14). A new section needs its `topics`, `needs` (the lessons that lead directly to it, usually one to four) and `needCards` (cards to understand fully beforehand, never ones it teaches) in `curriculum/data/section-links.json`. Learning goals are not shown.
+- The page shows "About this section" just above that heading (CONVENTIONS §14). A new section needs its `topics`, `needs` (the lessons that lead directly to it, usually one to four) and `needCards` (cards to understand fully beforehand, never ones it teaches) in `curriculum/data/section-links.json`. Learning goals are not shown.
 - How to Use This Book opens with "Who this book is for": five rating bands in the book's subject, from too early to too easy, with a sentence for a student without a rating, and the middle half of the ratings of the book's contest problems. The bands are set for each book from its own problems, so the same volume of two subjects may differ.

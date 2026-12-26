@@ -47,6 +47,8 @@ Data can also fail by being redundant: two pieces of information that look indep
 
 {{item:p-sss}}
 
+{{item:p-own-altitude}}
+
 {{item:p-ssa}}`
     },
     "G2.7.2": {
@@ -305,6 +307,8 @@ __Proof.__ The subtracted term is never negative, and it is zero exactly when $\
 
 {{item:p-amc25b}}
 
+{{item:p-pumac24}}
+
 {{item:p-aime01}}`
     },
     "G2.7.9": {
@@ -429,6 +433,17 @@ Chapter G2.8 asks where special lines of a triangle meet, and uses the laws here
       solution: String.raw`Extend the side of length $10$ beyond the vertex of the $150^\circ$ angle ({{ref:fig:c-open}}). The side of length $7$ makes an angle of $180^\circ-150^\circ=30^\circ$ with that extension, so the perpendicular from its far end to the line is $7\sin30^\circ=\frac72$, a $30^\circ$–$60^\circ$–$90^\circ$ triangle. The area is $\frac12\cdot10\cdot\frac72=\frac{35}2$.
 
 {{fig:c-open}}`
+    },
+    "p-own-altitude": {
+      kind: "practice",
+      title: "Two sides and an altitude",
+      answer: "108",
+      problem: String.raw`Two sides of a triangle have lengths $13$ and $15$, and the altitude to the third side has length $12$. Find the sum of all possible areas.`,
+      solution: String.raw`Let the sides $13$ and $15$ meet at $A$, and let $H$ be the foot of the altitude from $A$. The two right triangles give $HB=\sqrt{13^2-12^2}=5$ and $HC=\sqrt{15^2-12^2}=9$.
+
+The data do not say where $H$ is. If it is between $B$ and $C$, the third side is $5+9=14$. If it is beyond $B$, the third side is $9-5=4$, and the angle at $B$ is obtuse. Both triangles fit the data.
+
+Their areas are $\frac12\cdot14\cdot12=84$ and $\frac12\cdot4\cdot12=24$, with sum $108$.`
     },
     "p-sss": {
       kind: "practice",
@@ -839,6 +854,21 @@ __The largest area.__ By {{ref:cor-cyclicmax}}, $K\le\sqrt{(21-14)(21-9)(21-7)(2
 __Equality.__ Take the cyclic quadrilateral with these sides, of area $42\sqrt6$. It also has an incircle, because $AB+CD=14+7=21=BC+DA$. That is the converse of Pitot's theorem (G1.7.6), which has a short proof: the circle tangent to $AB$, $BC$ and $DA$ (its center is where the bisectors of $A$ and $B$ meet) has a second tangent from $D$, meeting line $BC$ at $C'$. In the tangential quadrilateral $ABC'D$, $AB+C'D=BC'+DA$; comparing with $AB+CD=BC+DA$ gives $|CD-C'D|=CC'$, which the triangle inequality in triangle $DCC'$ allows only when $C'=C$. The incircle's radius is $\frac Ks=2\sqrt6$, so the bound is attained: choice (C) ({{ref:fig:amc11}}).
 
 {{fig:amc11}}`
+    },
+    "p-pumac24": {
+      kind: "practice",
+      slug: "2024-pumac-division-a-geometry-5",
+      prompt: "Enter $m+n$.",
+      answer: "715",
+      solution: String.raw`Let $N$ be the midpoint of $AC$, so $AN=6$, and let $AB=c$. The point $X$ is on the perpendicular bisector of $AB$, so $BX=AX=5$.
+
+__Triangle $ABN$.__ Its bisector from $A$ is $AX$. So $\frac{XN}{XB}=\frac{AN}{AB}=\frac6c$ and $XN=\frac{30}c$. Stewart's theorem for a bisector says $AX^2=AB\cdot AN-XB\cdot XN$:
+$$25=6c-\frac{150}c,\qquad 6c^2-25c-150=0,\qquad (2c-15)(3c+10)=0.$$
+So $c=\frac{15}2$, $XN=4$ and the median is $BN=9$.
+
+__The side $BC$.__ The angles of triangles $ABN$ and $CBN$ at $N$ are supplementary, so the cosines cancel when the law of cosines is written in both and added:
+$$AB^2+BC^2=2\left(BN^2+AN^2\right)=2(81+36)=234.$$
+So $BC^2=234-\frac{225}4=\frac{711}4$, and $711+4=715$.`
     },
     "p-aime01": {
       kind: "practice", slug: "2001-aime-i-4",

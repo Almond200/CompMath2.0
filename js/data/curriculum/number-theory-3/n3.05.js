@@ -136,6 +136,8 @@ Over a prime $p\nmid 2a$, the values of $ax^2+bx+c$ are the $c'$ with $\left(\fr
 
 {{item:p-72}}
 
+{{item:p-own-tri}}
+
 {{item:p-hmmt16}}`
     },
     "N3.5.3": {
@@ -264,6 +266,8 @@ Reciprocity also turns "for which primes $p$ is $a$ a residue" into a congruence
 ### Practice
 
 {{item:p-seven}}
+
+{{item:p-own-minussix}}
 
 {{item:p-smt20}}`
     },
@@ -491,6 +495,19 @@ so $1+31u\equiv0\pmod3$ and $u\equiv2$. The solution is $x\equiv5+162=\boxed{167
       q: String.raw`How many of the residues $0,1,\dots,10$ modulo $11$ are triangular numbers $\frac{n(n+1)}2$ modulo $11$?`,
       solution: String.raw`$\frac{n(n+1)}2\equiv c$ exactly when $n^2+n-2c\equiv0$, that is, $(2n+1)^2\equiv8c+1$. As $c$ runs over the residues, so does $8c+1$, and $c$ is attained exactly when $8c+1$ is $0$ or a residue: $1+5=\boxed{6}$ values. They are $0,1,3,6,10,4$.`
     },
+    "p-own-tri": {
+      kind: "practice",
+      title: "Triangular numbers modulo a power of two",
+      proof: true,
+      problem: String.raw`Modulo $11$ the triangular numbers miss five residues ({{ref:c-tri}}). Prove that modulo $2^k$ they miss none: the numbers $\frac{n(n+1)}2$ for $n=0,1,\dots,2^k-1$ leave all the $2^k$ different remainders.`,
+      solution: String.raw`There are $2^k$ numbers and $2^k$ remainders, so it is enough that no two of the numbers leave the same remainder. Suppose that $0\le b<a\le2^k-1$ and
+$$\frac{a(a+1)}2\equiv\frac{b(b+1)}2\pmod{2^k}.$$
+Multiplying by $2$ and factoring, $2^{k+1}$ divides
+$$a^2+a-b^2-b=(a-b)(a+b+1).$$
+The two factors differ by $2b+1$, which is odd, so one of them is odd, and $2^{k+1}$ divides the other. But both are positive and less than $2^{k+1}$: $a-b<2^k$, and $a+b+1\le(2^k-1)+(2^k-2)+1<2^{k+1}$. This is a contradiction. $\square$
+
+Modulo an odd number we could complete the square, and then half of the residues are missed. Here $2$ has no inverse, and the outcome is the opposite.`
+    },
     "p-72": {
       kind: "practice",
       title: "Three roots modulo $72$",
@@ -675,6 +692,19 @@ __Conversely__, let $p$ be odd and $x^2-2xy-y^2\equiv P\cdot Q$. The terms of de
 __$p=2$.__ $x^2-2xy-y^2\equiv x^2+y^2\equiv(x+y)^2\pmod2$, so $2$ qualifies.
 
 __Odd $p$.__ By {{ref:supp}}, $2$ is a residue exactly when $p\equiv\pm1\pmod8$. Below $50$ these are $7,17,23,31,41,47$. The sum, with $2$, is $\boxed{168}$.`
+    },
+    "p-own-minussix": {
+      kind: "practice",
+      title: "Prime divisors of $n^2+6$",
+      answer: "13",
+      problem: String.raw`How many primes less than $100$ divide at least one number of the form $n^2+6$ with an integer $n$?`,
+      solution: String.raw`The primes $2$ and $3$ divide $0^2+6$. For $p>3$ the question is whether $-6$ is a quadratic residue modulo $p$. Write $-6=2\cdot(-3)$.
+
+By {{ref:recip}} and {{ref:supp}}, $\left(\frac{-3}p\right)=\left(\frac p3\right)$: the signs from $\left(\frac{-1}p\right)$ and from the reciprocity law for $3$ and $p$ are the same, $(-1)^{(p-1)/2}$, and cancel. So $\left(\frac{-3}p\right)=1$ exactly when $p\equiv1\pmod3$, and $\left(\frac2p\right)=1$ exactly when $p\equiv\pm1\pmod8$. The product is $1$ in two cases:
+- both are $1$: $p\equiv1$ or $7\pmod{24}$;
+- both are $-1$: $p\equiv\pm3\pmod8$ and $p\equiv2\pmod3$, which is $p\equiv5$ or $11\pmod{24}$.
+
+Below $100$ these are $73,97$; $7,31,79$; $5,29,53$; and $11,59,83$. That makes $11$ primes, and with $2$ and $3$ there are $\boxed{13}$.`
     },
     "p-seven": {
       kind: "practice",

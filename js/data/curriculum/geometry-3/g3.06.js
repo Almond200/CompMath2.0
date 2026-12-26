@@ -248,6 +248,8 @@ Dividing this identity for two points $P$ and $Q$ of the arc shows that the cros
 
 {{item:p-pumac17}}
 
+{{item:p-pumac15}}
+
 {{item:p-bmt17}}`
     },
     "G3.6.5": {
@@ -466,7 +468,7 @@ In {{ref:fig:maxtri}} the vertex $C$ is at the top of the ellipse, and $A$ and $
       kind: "practice",
       answer: "-11/2",
       problem: String.raw`The triangle with vertices $A=(0,0)$, $B=(4,1)$ and $C=(1,3)$ is reflected in the line $y=2x$. The reflection fixes $A$ and sends $B$ to $E$ and $C$ to $F$. Find the signed area $\tfrac12\det(E,F)$ of triangle $AEF$.`,
-      solution: String.raw`With the reflection matrix found for the hyperbola earlier in this lesson, $E=\bigl(-\tfrac85,\tfrac{19}5\bigr)$ and $F=\bigl(\tfrac95,\tfrac{13}5\bigr)$. Then
+      solution: String.raw`With the reflection matrix found for the hyperbola earlier in this section, $E=\bigl(-\tfrac85,\tfrac{19}5\bigr)$ and $F=\bigl(\tfrac95,\tfrac{13}5\bigr)$. Then
 $$\begin{aligned}\tfrac12\det(E,F)&=\tfrac12\cdot\frac{-8\cdot13-19\cdot9}{25}\\&=\tfrac12\cdot\frac{-275}{25}=-\frac{11}2.\end{aligned}$$
 The original triangle has signed area $\tfrac12\det(B,C)=\tfrac12(12-1)=\tfrac{11}2$. A reflection has determinant $-1$, so it keeps the area and reverses the orientation ({{ref:fig:orient}}).
 
@@ -536,7 +538,7 @@ The circle touches the parabola at $(\pm b,c)$, symmetric in the axis, so $c$ is
 
 The condition $a+c=4b^2-1=4c-1$ becomes $2c+\tfrac12=4c-1$, so $c=\tfrac34$, $a=\tfrac54$ and $r=1$ ({{ref:fig:smt22}}).
 
-The finite region lies between the parabola and the lower arc of the circle. Draw the chord $y=\tfrac34$ between the contacts $x=\pm\tfrac{\sqrt3}2$. Between this chord and the parabola is a parabolic segment of width $\sqrt3$, of area $\tfrac16(\sqrt3)^3=\tfrac{\sqrt3}2$, by the segment formula found earlier in this lesson. The region is that segment with one piece removed: the circular segment between the chord and the lower arc. Its chord is at distance $\tfrac12$ from the center, so it subtends $120^\circ$ and the piece has area $\tfrac12\bigl(\tfrac{2\pi}3-\tfrac{\sqrt3}2\bigr)$. So the area is
+The finite region lies between the parabola and the lower arc of the circle. Draw the chord $y=\tfrac34$ between the contacts $x=\pm\tfrac{\sqrt3}2$. Between this chord and the parabola is a parabolic segment of width $\sqrt3$, of area $\tfrac16(\sqrt3)^3=\tfrac{\sqrt3}2$, by the segment formula found earlier in this section. The region is that segment with one piece removed: the circular segment between the chord and the lower arc. Its chord is at distance $\tfrac12$ from the center, so it subtends $120^\circ$ and the piece has area $\tfrac12\bigl(\tfrac{2\pi}3-\tfrac{\sqrt3}2\bigr)$. So the area is
 $$\frac{\sqrt3}2-\Bigl(\frac\pi3-\frac{\sqrt3}4\Bigr)=\boxed{\frac{3\sqrt3}4-\frac\pi3}.$$
 
 {{fig:smt22}}`
@@ -700,6 +702,24 @@ The tangent $DA$ makes triangles $DAB$ and $DCA$ similar, since they share the a
 By the law of sines, $\sin C=\tfrac{AB}{AC}\sin B=\tfrac2{\sqrt5}\sin B\le\tfrac2{\sqrt5}$, with equality when $\angle B=90^\circ$. That triangle works: with $AB=2$ and $BC=1$ the whole configuration exists and gives $\tfrac{BF}{FC}=\tfrac45$ ({{ref:fig:bmt17}}). The maximum is $\dfrac{2}{\sqrt5}=\dfrac{2\sqrt5}5$.
 
 {{fig:bmt17}}`
+    },
+    "p-pumac15": {
+      kind: "practice",
+      slug: "2015-pumac-division-a-geometry-8",
+      prompt: "Enter $a+b$.",
+      answer: "49",
+      solution: String.raw`__Two harmonic points on $AD$.__ The tangents from $A$ touch the incircle at $E$ and $F$, so $EF$ is the polar of $A$ ({{ref:polar}}). Let $AD$ meet $EF$ at $Q$. The line $AD$ meets the circle at $P$ and $D$, so by {{ref:harmonic}} $(P,D;A,Q)=-1$.
+
+__A point to project from.__ The tangents at $P$ and at $D$ are the lines $MN$ and $BC$. Let them meet at $R$. The polar of $R$ is their chord of contact $PD$, which passes through $A$. By reciprocity $R$ lies on the polar of $A$, which is $EF$. So the four lines $RP$, $RD$, $RA$, $RQ$ are $MN$, $BC$, $RA$ and $EF$.
+
+__Projecting onto the sides.__ From $R$, the points $P,D,A,Q$ go to $M,B,A,F$ on line $AB$ and to $N,C,A,E$ on line $AC$. The cross ratio is kept ({{ref:crossratio}}), so
+$$(M,B;A,F)=-1,\qquad (N,C;A,E)=-1.$$
+
+__Lengths.__ Measure from $A$ and let $AE=AF=x$. With $AM=m$ and $AB=8$, the first relation is
+$$\frac{0-m}{0-8}=-\frac{x-m}{x-8},$$
+which simplifies to $\frac2x=\frac1m+\frac18$. In the same way the second gives $\frac2x=\frac14+\frac1{10}=\frac7{20}$. So
+$$\frac1m=\frac7{20}-\frac18=\frac9{40},$$
+and $AM=\frac{40}9$. The answer is $40+9=\boxed{49}$.`
     },
     "p-pumac17": {
       kind: "practice",

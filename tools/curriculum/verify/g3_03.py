@@ -512,4 +512,22 @@ V["p-aime95"] = 4 * (81 - _sols[0]**2)
 _p = symbols("p", positive=True)
 _mp = 5 + 4; V["p-bmt21"] = _mp - F(25, _mp)
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add_axes():   # nine random circles: count the different finite meeting points of the 36 axes
+    import random
+    rnd = random.Random(3); C = [(rnd.randrange(-9999, 9999), rnd.randrange(-9999, 9999), rnd.randrange(1, 10**7)) for _ in range(9)]
+    P = [(a*a + b*b - r) for a, b, r in C]; L = [(2 * (C[j][0] - C[i][0]), 2 * (C[j][1] - C[i][1]), P[j] - P[i]) for i, j in combinations(range(9), 2)]
+    pts = set()
+    for (a, b, c), (d, e, f) in combinations(L, 2):
+        D_ = a * e - b * d
+        if D_: pts.add((Fr(c * e - b * f, D_), Fr(a * f - c * d, D_)))
+    return len(pts)
+V["p-hmmt16"] = _add_axes()
+def _add_given():
+    t = symbols("t"); tot = 0
+    for r in solve(5 * t**2 - 66 * t + 125, t):
+        R, d = sqrt(r**2 - 1), sqrt((r - 3)**2 + 16); assert min(abs(N(d - R - 2)), abs(N(abs(R - 2) - d))) < 1e-9; tot += R
+    x = 12 * sqrt(29) / 5; assert abs(N(tot - x)) < 1e-9; return x
+V["p-own-given"] = _add_given()
+
 finish("geometry-3/G3.3",V,L)

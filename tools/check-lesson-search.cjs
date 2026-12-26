@@ -48,7 +48,7 @@ const NONE = ['zzzqqq', 'hello world', 'calculus', '2024 aime 1', '2023 amc 10a 
   const look = async (width, scheme) => {
     const page = await open(width, scheme);
     await search(page, 'mass points lesson');
-    assert.match(await page.locator('.card-lesson-result .badge-lesson').first().textContent(), /LESSON/);
+    assert.match(await page.locator('.card-lesson-result .badge-lesson').first().textContent(), /SECTION/);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `no overflow at ${width}`);
     await page.locator('.card-lesson-result').first().click();
     await page.waitForFunction(() => location.hash === '#/learn/geometry-2/g2.8/2', null, { timeout: 5000 });

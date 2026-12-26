@@ -281,4 +281,16 @@ for iid, slug in [("e-smt20", "2020-smt-discrete-2"), ("e-aime26", "2026-aime-ii
 # chapter answers for the Examples whose keys are pairs or expressions
 for iid in ("e-open", "e-ring", "e-orbit", "e-pond", "e-nested"): V.pop(iid)
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add():
+    @_ft.lru_cache(None)
+    def go(h, t, n):   # probability of five heads before two tails within n more flips
+        if h == 5: return 1.0
+        if t == 2 or n == 0: return 0.0
+        return (go(h + 1, 0, n - 1) + go(0, t + 1, n - 1)) / 2
+    p = F(go(0, 0, 600)).limit_denominator(1000); assert abs(float(p) - go(0, 0, 600)) < 1e-12
+    return p.numerator + p.denominator
+import functools as _ft
+V["p-aime95"] = _add()
+
 finish("combinatorics-3/C3.9", V, LETTER)

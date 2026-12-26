@@ -277,4 +277,10 @@ _cl = {min(tuple(c[g[i]] for i in range(9)) for g in _G) for c in _ok}
 assert sum(1 for c in _cl if c[4] == 0) == 4
 LETTER["2025-amc-10b-21"] = ("C", len(_cl)); V["p-amc25"] = "C"
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add():
+    c = len({min(w, w[::-1]) for w in product(range(3), repeat=7)}); assert c == (3**7 + 3**4) // 2   # the same count with 3 heights
+    t = (9**7 + 9**4) // 2; return next(n for n in range(1, 2000) if 9 * n * (n + 1) // 2 == t)
+V["p-hmmt01"] = _add()
+
 finish("combinatorics-3/C3.7", V, LETTER)

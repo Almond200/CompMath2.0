@@ -129,6 +129,8 @@ The terms come in a clear pattern: the start $a$ has images $a+2km$ counted with
 
 {{item:p-gamble}}
 
+{{item:p-own-lines}}
+
 {{item:p-long}}`
     },
     "C3.4.4": {
@@ -404,6 +406,19 @@ The two images at distance $12$ add back the two walks of {{ref:c-open}}.`
       answer: "121",
       q: String.raw`How many walks of $11$ steps $\pm1$ from $1$ to $4$ stay in $1,2,3,4,5$?`,
       solution: String.raw`The walls are $0$ and $6$, with $a=1$, $b=4$. The nonzero terms of {{ref:images}} are $N_{11}(3)-N_{11}(5)=330-165$ for $k=0$ and $N_{11}(-9)-N_{11}(-7)=11-55$ for $k=1$. The count is $330-165+11-55=\boxed{121}$. The second pair of terms corrects for the walks that would reach both walls.`
+    },
+    "p-own-lines": {
+      kind: "practice",
+      title: "Paths between two lines",
+      answer: "1093",
+      problem: String.raw`How many lattice paths from $(0,0)$ to $(8,6)$, with steps one unit right or up, stay strictly between the lines $y=x+2$ and $y=x-4$?`,
+      solution: String.raw`Follow $d=x-y+2$. A step to the right adds $1$ and a step up subtracts $1$. The path starts at $d=2$, ends at $d=4$, has $14$ steps, and must keep $0<d<6$.
+
+In {{ref:images}} take $a=2$, $b=4$, $m=6$ and $n=14$:
+- the terms $N_{14}(2-12k)$ with a plus sign: $N_{14}(2)+N_{14}(-10)+N_{14}(14)=\binom{14}8+\binom{14}2+1=3003+91+1=3095$;
+- the terms $N_{14}(6-12k)$ with a minus sign: $N_{14}(6)+N_{14}(-6)=2\binom{14}4=2002$.
+
+The number of paths is $3095-2002=\boxed{1093}$.`
     },
     "p-gamble": {
       kind: "practice",

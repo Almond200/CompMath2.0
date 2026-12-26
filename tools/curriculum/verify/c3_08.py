@@ -314,4 +314,21 @@ V["p-top4"] = sum(1 for s_ in score_lists(5) if s_[-1] == 4)
 xs = sorted({s_[-1] for s_ in landau_lists(8) if s_.count(s_[-1]) == 4})
 V["p-tie"] = ",".join(map(str, xs)); assert V["p-tie"] == "4,5"
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add19():
+    E = list(combinations(range(6), 2))
+    PM = [set(t) for t in combinations(E, 3) if len({x for e in t for x in e}) == 6]; assert len(PM) == 15
+    c = [sum(m <= set(g) for m in PM) for g in combinations(E, 6)]; assert max(c) == 2 and c.count(2) == 510
+    return sum(k > 0 for k in c)
+V["p-cmimc19"] = _add19()
+def _add_cube():
+    f = {0: 1}
+    for s in range(1, 8):
+        g = Counter()
+        for v, w in f.items():
+            for b in (1, 2, 4): g[v ^ b] += w
+        hit = g.pop(7, 0); f = g
+    return hit
+V["p-own-cube"] = _add_cube()
+
 finish("combinatorics-3/C3.8", V, LETTER)

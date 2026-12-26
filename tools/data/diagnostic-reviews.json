@@ -14142,5 +14142,29 @@
       "elo": 1430,
       "reason": "Keep 1430. Solved again, and the level fits the route."
     }
+  },
+  "2018-cmimc-computer-science-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Noted while adding it to C3.6.5. Every reduction of all 429 balanced strings of length 14 was searched: 17 can be reduced to A and 412 cannot. By hand: a reducible phrase is a sequence of blocks, each (()) or a pair of parentheses around a reducible phrase, so r_n = p_n + sum p_k r_(n-k) with p_2 = 1 and p_n = r_(n-1), which gives 1, 1, 2, 4, 8, 17, 37 for n = 2 to 8. The official solution has the same recurrence but uses 37, the value for length 16, and so gets 429 - 37 = 392. The key was changed from 392 to 412.",
+    "ratingReview": {
+      "previous": 2800,
+      "elo": 2800,
+      "reason": "Unchanged. A unique decomposition, a Catalan count and a convolution carried to the seventh term."
+    }
+  },
+  "2019-cmimc-combinatorics-and-computer-science-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Noted while adding it to C3.8.2. All 5005 graphs with 6 of the 15 edges were tested against the 15 perfect matchings: 2790 have one, 510 have exactly two, none has three. By hand 15*220 - 450 - 60 = 2790. The cards were Graph Coloring and Recursive Counting, which the solution does not use; the card is now Inclusion-Exclusion.",
+    "ratingReview": {
+      "previous": 2700,
+      "elo": 2700,
+      "reason": "Unchanged. The algorithm has to be read as a perfect matching, and the double count needs the shape of two matchings laid over each other."
+    }
   }
 }

@@ -410,4 +410,15 @@ V["ch-aime14"] = ikey("2014-aime-i-12", aime14().numerator)
 if "--print" in sys.argv:
     for k, v in V.items(): print(k, v)
 V = {k: (v if isinstance(v, str) or isinstance(v, sp.Basic) else sp.nsimplify(v)) for k, v in V.items()}
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add():
+    n = 0
+    for S in itertools.combinations(range(12), 6):
+        d = m = 0
+        for i in range(12): d += 1 if i in S else -1; m = max(m, d)
+        n += m == 2
+    return n
+V["p-own-lead"] = _add()
+
 finish("combinatorics-2/C2.7", V, LETTER)

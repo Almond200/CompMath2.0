@@ -678,7 +678,7 @@ window.AppLearnSearch = function (app) {
     const n = { formula: 0, method: 0, pattern: 0 };
     sorted.forEach(e => n[e.kind]++);
     const counts = [[n.formula, "formula", "formulas"], [n.method, "method", "methods"], [n.pattern, "pattern", "patterns"],
-      [bookHits.length, "book", "books"], [lessonHits.length, "lesson", "lessons"], [topicHits.length, "topic", "topics"], [papers.length, "contest", "contests"], [probs.length + quoted.hits.length, "problem", "problems"], [listHits.length + (describedList && !listHits.some(h => h.list === describedList) ? 1 : 0), "study list", "study lists"]]
+      [bookHits.length, "book", "books"], [lessonHits.length, "section", "sections"], [topicHits.length, "topic", "topics"], [papers.length, "contest", "contests"], [probs.length + quoted.hits.length, "problem", "problems"], [listHits.length + (describedList && !listHits.some(h => h.list === describedList) ? 1 : 0), "study list", "study lists"]]
       .filter(c => c[0]).map(c => `${c[0].toLocaleString("en-US")} ${c[0] === 1 ? c[1] : c[2]}`).join(" &middot; ");
     const total = items.length;
     const kindLabel = Object.fromEntries(app.LIST_KINDS);
@@ -714,7 +714,7 @@ window.AppLearnSearch = function (app) {
             + (ls.length > 4 ? `<div class="rs-line rs-more-line">+ ${ls.length - 4} more section${ls.length > 5 ? "s" : ""}</div>` : "");
         }
         return `<a class="card card-result card-lesson-result" href="${x.href}">
-            <div class="card-head"><h4 class="card-name">${mathHtml(x.title)}</h4><span class="card-tags"><span class="badge badge-lesson">${x.section ? "LESSON" : "CHAPTER"}</span></span></div>
+            <div class="card-head"><h4 class="card-name">${mathHtml(x.title)}</h4><span class="card-tags"><span class="badge badge-lesson">${x.section ? "SECTION" : "CHAPTER"}</span></span></div>
             <div class="card-meta">${learnCrumb([x.b.title, x.code])}</div>
             <div class="rs-box">${inner}</div>
             <p class="card-desc">${mathHtml(lessonLead(x))}</p>

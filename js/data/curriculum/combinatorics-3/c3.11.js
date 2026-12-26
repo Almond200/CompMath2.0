@@ -43,6 +43,8 @@ The property must be the same for every member of an orbit. "Site $1$ is black" 
 
 {{item:p-four}}
 
+{{item:p-own-expected}}
+
 {{item:p-trace}}`
     },
     "C3.11.2": {
@@ -68,7 +70,9 @@ So a class of least period $d$ has a given statistic exactly when its block has 
 
 {{item:p-mod}}
 
-{{item:p-nine3}}`
+{{item:p-nine3}}
+
+{{item:p-own-ten}}`
     },
     "C3.11.3": {
       body: String.raw`### Exact answers, checked twice
@@ -170,6 +174,25 @@ The answers are $\boxed{\frac{15}{64}\text{ and }\frac3{14}}$. Neither is "the" 
       choices: [String.raw`$\frac12$, since half of all colorings have site $1$ black`, String.raw`$\frac{7}{14}$, the classes whose least representative ends in $1$`, String.raw`The question has no answer until the device says how it places a class on the sites; with a uniform rotation of the chosen class it is $\frac12$`, String.raw`$\frac9{14}$, the classes that contain a black site`],
       solution: String.raw`(C). "Site $1$ is black" changes from one rotation of a coloring to another, so it is not a property of a class. Once the device places the chosen class by a uniform rotation, the experiment is complete. Swapping black and white maps the classes to the classes one to one, so it keeps the device's experiment the same, and site $1$ is black or white with equal chances: $\frac12$. (A) answers for device $A$; (B) and (D) depend on how a class is written down.`
     },
+    "p-own-expected": {
+      kind: "practice",
+      title: "Neighbors in a random class",
+      answer: "11/7",
+      problem: String.raw`One of the rotation classes of black and white rings of $6$ sites is chosen uniformly. What is the expected number of black neighboring pairs? Compare with a ring colored by fair coins.`,
+      solution: String.raw`The number of pairs is the same for all members of a class, so the question makes sense. By {{ref:orbitweight}} each class counts once, whatever its size. Sort the classes by the number of black sites.
+
+| black sites | classes | their numbers of pairs | sum |
+| $0$ or $1$ | $1$ each | $0$ | $0$ |
+| $2$ | $3$ | $1,0,0$ | $1$ |
+| $3$ | $4$ | $2,1,1,0$ | $4$ |
+| $4$ | $3$ | $3,2,2$ | $7$ |
+| $5$ | $1$ | $4$ | $4$ |
+| $6$ | $1$ | $6$ | $6$ |
+
+There are $14$ classes and the sum is $22$, so the expected number is $\frac{22}{14}=\boxed{\frac{11}7}$.
+
+With fair coins each of the $6$ pairs is black with probability $\frac14$, and the expected number is $\frac32$. The class model gives more, because the ring that is all black counts as much as a class of six.`
+    },
     "p-four": {
       kind: "practice",
       title: "Four beads",
@@ -211,6 +234,22 @@ __By fixed colorings.__ The rotation by $0$ fixes all $40$; by $1$ or $5$, the $
       answer: "1",
       q: String.raw`Among the rotation classes of $8$-site rings, how many classes of least period $4$ have exactly two black neighboring pairs?`,
       solution: String.raw`By {{ref:scale}} the block needs exactly one pair around a ring of $4$: the blocks $0011$, $0110$, $1100$, $1001$, which are rotations of one another and form $\boxed1$ class.`
+    },
+    "p-own-ten": {
+      kind: "practice",
+      title: "Ten sites and four pairs",
+      answer: "14",
+      problem: String.raw`How many rotation classes of colorings of a ring of $10$ sites in black and white have exactly $4$ black neighboring pairs?`,
+      solution: String.raw`__Colorings.__ If the black sites form $r$ runs, a run of $k$ sites has $k-1$ pairs, so there are $4+r$ black sites and $6-r$ white ones. Mark one of the runs and place its first site in $10$ ways. Then choose the lengths of the $r$ black runs and of the $r$ white gaps, and divide by $r$ for the mark:
+- $r=1$: $10$;
+- $r=2$: $\frac{10}2\binom51\binom31=75$;
+- $r=3$: $\frac{10}3\binom62\binom22=50$.
+
+For $r\ge4$ there are fewer white sites than gaps. The total is $135$.
+
+__Periods.__ By {{ref:scale}} a coloring of least period $d$ has a block with $\frac{4d}{10}$ pairs, which is a whole number only for $d=5$ and $d=10$. For $d=5$ the block is a ring of $5$ with $2$ pairs: one run of three black sites, in $5$ positions. (Two runs would need four black sites and two gaps.) Those $5$ colorings form one class.
+
+The other $130$ colorings form classes of $10$, so there are $13+1=\boxed{14}$ classes.`
     },
     "p-nine3": {
       kind: "practice",

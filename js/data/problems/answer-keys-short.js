@@ -696,6 +696,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2024-duke-math-meet-individual-3": "Organizer ruling. The organizers voided the question because the given numbers contradict each other. The three lengths make the area about 23.9, not 12.",
   },
   notes: {
+    "2018-cmimc-computer-science-8": "The official answer is 392, but 412 is right. Of the 429 balanced phrases of length 14, the model can reduce 17, so it fails on 429 − 17 = 412. The official solution has the right recurrence, whose values are 1, 1, 2, 4, 8, 17, 37 for lengths 4, 6, 8, 10, 12, 14, 16. It takes 37, the value for length 16, where 17 is needed.",
     "2016-utah-state-math-contest-junior-17": "The official solution finds 8 but names it choice (e). In the printed list, 8 is choice (d), so D is right. The senior paper's key is D.",
     "2016-utah-state-math-contest-junior-29": "The junior answer list says C, but D is right. From each of the 200 vertices 197 diagonals start, and each diagonal is counted twice, so there are 200 · 197 / 2 = 19,700. The senior paper asks the same question with the same choices, and its key is D.",
     "2016-utah-state-math-contest-senior-16": "The official solution finds 8 but names it choice (e). In the printed list, 8 is choice (d), so D is right. The senior paper's key is D.",
@@ -4924,7 +4925,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2018-cmimc-computer-science-5": {"answers": ["833"]},
     "2018-cmimc-computer-science-6": {"answers": ["4033"]},
     "2018-cmimc-computer-science-7": {"answers": ["101/100"]},
-    "2018-cmimc-computer-science-8": {"answers": ["392"]},
+    "2018-cmimc-computer-science-8": {"answers": ["412"]},
     "2018-cmimc-computer-science-9": {"answers": ["20/27"]},
     "2018-cmimc-geometry-1": {"answers": ["35"]},
     "2018-cmimc-geometry-10": {"answers": ["128"]},

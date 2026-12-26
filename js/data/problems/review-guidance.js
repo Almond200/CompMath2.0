@@ -37350,5 +37350,74 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2018-cmimc-computer-science-8": {
+    "practiceCard": "catalan-numbers",
+    "insight": "Count what the model can reduce, not what it misses. A reducible phrase is a row of blocks, and each block is (()) or a pair of parentheses around a shorter reducible phrase.",
+    "check": "The numbers of reducible phrases of lengths 4, 6, 8, 10, 12, 14 are 1, 1, 2, 4, 8, 17, and 429 − 17 = 412. The published 392 uses 37, which belongs to length 16.",
+    "diagnostic": {
+      "question": "Which step needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The total number of phrases",
+          "task": "Find how many balanced phrases have 3 pairs of parentheses, then 7 pairs.",
+          "card": "catalan-numbers"
+        },
+        "recognition": {
+          "label": "Which phrases can be reduced",
+          "task": "List the balanced phrases of length 6 and say which one the model can reduce."
+        },
+        "concept": {
+          "label": "The recurrence",
+          "task": "Split a reducible phrase at the end of its first block, and find the numbers for lengths 8 and 10.",
+          "card": "recursive-counting"
+        },
+        "carelessness": {
+          "label": "Length and number of pairs",
+          "task": "Check that length 14 means 7 pairs, not 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test it on length 6, where 4 of the 5 balanced phrases cannot be reduced."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-combinatorics-and-computer-science-8": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "The algorithm returns true exactly when the six vertices can be paired off along edges, that is, when the graph has a perfect matching.",
+    "check": "There are 15 perfect matchings, and each lies in 220 graphs. A graph with two of them was counted twice, and there are 510 such graphs: 3300 − 510 = 2790.",
+    "diagnostic": {
+      "question": "Which step needs practice?",
+      "choices": {
+        "starting": {
+          "label": "What the algorithm tests",
+          "task": "Run the algorithm on a path with 4 vertices, and on a star with 4 vertices."
+        },
+        "recognition": {
+          "label": "Graphs counted twice",
+          "task": "Find a graph on 6 vertices with 6 edges that has two different perfect matchings."
+        },
+        "concept": {
+          "label": "Laying two matchings together",
+          "task": "Explain why two different perfect matchings on 6 vertices together form a 6-cycle, or a 4-cycle and one edge.",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Counting the cycles",
+          "task": "Check that there are 60 different 6-cycles on 6 labeled vertices, not 120."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test it on 4 vertices with 3 edges, where 12 of the 20 graphs return true."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

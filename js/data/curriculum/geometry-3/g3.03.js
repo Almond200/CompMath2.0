@@ -119,7 +119,9 @@ So the equation of the third axis is the sum of the other two equations, provide
 
 {{item:p-chords}}
 
-{{item:p-pumac5}}`
+{{item:p-pumac5}}
+
+{{item:p-hmmt16}}`
     },
     "G3.3.3": {
       body: String.raw`A tangent segment from a point $P$ to a circle has squared length equal to the power of $P$. So a tangency is already an equal-power statement, and a common tangent of two circles gives two of them at once. We use the tangent lengths from Section G2.6.10 without deriving them again: for centers $d$ apart, an external common tangent has length $\sqrt{d^2-(r_1-r_2)^2}$, and an internal one has length $\sqrt{d^2-(r_1+r_2)^2}$.
@@ -328,7 +330,9 @@ To find a member with an extra property, write that property as an equation in $
 
 {{item:p-member}}
 
-{{item:p-two-tangent}}`
+{{item:p-two-tangent}}
+
+{{item:p-own-given}}`
     },
     "G3.3.8": {
       body: String.raw`Sometimes the circle itself is unknown and only its contacts are given: tangent to these lines, touching those circles. Let the unknown circle have center $X=(u,v)$ and radius $r>0$.
@@ -753,6 +757,16 @@ The line through $Z$ and $I$ has slope $\tfrac72\big/\tfrac75=\tfrac52$. The alt
 {{fig:chords}}`,
       solution: String.raw`$P$ is the radical center. The powers are $x^2+y^2-25$, $x^2+y^2-16x+23$ and $x^2+y^2-4x-12y+15$. Equating the first two gives $x=3$, and equating the first and third gives $4x+12y=40$, so $y=7/3$. Then $OP^2=9+49/9=130/9$. The power $130/9-25$ is negative, so $P$ is inside all three circles, where the chords cross.`
     },
+    "p-hmmt16": {
+      kind: "practice",
+      slug: "2016-hmmt-february-geometry-5",
+      answer: "462",
+      solution: String.raw`The line through the two common points of two circles is their radical axis. If no two of the $36$ lines were parallel and no three met in one point, there would be $\binom{36}2=630$ points.
+
+Take three of the circles. If their centers are not on one line, their three axes pass through one point, the radical center ({{ref:center}}). The three pairs of these axes then give $1$ point instead of $3$. If the centers are on one line, the axes are parallel and the pairs give no point. So each of the $\binom93=84$ triples of circles loses at least $2$ points. No pair of axes belongs to two different triples, because the two axes together name the three circles. So there are at most $630-2\cdot84=462$ points.
+
+Nothing else is forced. Two axes that belong to four different circles, such as the axes of circles $1,2$ and of circles $3,4$, meet at a point that moves when the radius of circle $4$ alone is changed, while the axis of $1,2$ stays. So all accidental coincidences can be avoided by small changes of the circles, and the maximum is $\boxed{462}$.`
+    },
     "p-pumac5": {
       kind: "practice",
       answer: "497",
@@ -887,6 +901,21 @@ $$\begin{aligned}
 using circle $AEFM$ in the second step and circle $BFDM$ in the fourth. Hence $M,C,E,D$ are concyclic. With ordinary angles, the step at $D$ would turn an equality into a pair of supplementary angles, and the case would need its own argument. $\square$
 
 {{fig:miquel2}}`
+    },
+    "p-own-given": {
+      kind: "practice",
+      title: "Tangent to a given circle",
+      answer: "12sqrt(29)/5",
+      problem: String.raw`Find the sum of the radii of all members of the family $x^2+y^2-2tx+1=0$ that are tangent to the circle $(x-3)^2+(y-4)^2=4$.`,
+      solution: String.raw`The member has center $(t,0)$ and radius $r$ with $r^2=t^2-1$. The square of the distance to the center $(3,4)$ is $d^2=(t-3)^2+16=t^2-6t+25$. The circles are tangent when $d=r+2$ or $d=|r-2|$, that is, when $d^2=(r\pm2)^2$:
+$$t^2-6t+25=t^2-1\pm4r+4,\qquad 11-3t=\pm2r.$$
+Squaring with $r^2=t^2-1$ covers both signs:
+$$(11-3t)^2=4t^2-4,\qquad 5t^2-66t+125=0,\qquad t=\frac{33\pm4\sqrt{29}}5.$$
+
+Test the roots. They are about $10.9$ and $2.3$. Both are greater than $1$, so both members are real circles, and each satisfies one of the two conditions. For the larger root $11-3t<0$ and $d=r-2$: the given circle is inside the member. For the smaller root $11-3t>0$ and $d=r+2$: the circles touch from outside.
+
+So the radii are $\frac{3t_1-11}2$ and $\frac{11-3t_2}2$, and their sum is
+$$\frac32(t_1-t_2)=\frac32\cdot\frac{8\sqrt{29}}5=\boxed{\frac{12\sqrt{29}}5}.$$`
     },
     "p-two-tangent": {
       kind: "practice",

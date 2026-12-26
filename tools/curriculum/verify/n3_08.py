@@ -229,4 +229,10 @@ for iid, slug in [("e-aime24", "2024-aime-ii-3"), ("e-bmt21", "2021-bmt-discrete
 assert (V["e-open"], V["e-odd"], V["e-mid"], V["e-eleven"], V["e-cyclic"], V["e-primitive"], V["e-pal7"], V["e-poly"]) == \
        (81, 625, 64, 2899999, 6, 166485, 140, 2)
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _add():
+    t = [int("".join(d[6:])) for d in permutations("123456789") if int("".join(d[:3])) + int("".join(d[3:6])) == int("".join(d[6:]))]
+    assert all(sum(map(int, str(x))) == 18 for x in t); return max(t)
+V["p-own-nine"] = _add()
+
 finish("number-theory-3/N3.8", V, LETTER)

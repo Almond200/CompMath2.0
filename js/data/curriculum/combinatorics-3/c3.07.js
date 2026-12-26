@@ -88,6 +88,8 @@ __Proof.__ The cycle of position $p$ is $p,p+r,p+2r,\dots$ modulo $n$, of length
 
 {{item:p-umd14}}
 
+{{item:p-hmmt01}}
+
 {{item:p-weight}}`
     },
     "C3.7.3": {
@@ -320,6 +322,19 @@ Dividing $924$ by $12$ would not even give an integer.`
       solution: String.raw`(B). By {{ref:rings}}, the identity fixes $\binom84=70$ colorings; the rotations by $1,3,5,7$ (one cycle of $8$) fix none; the rotations by $2$ and $6$ ($2$ cycles of $4$) fix $\binom21=2$ each; the rotation by $4$ ($4$ cycles of $2$) fixes $\binom42=6$. By {{ref:burnside}}, $\frac{70+2+2+6}8=\boxed{10}$. {{ref:fig:umd14}} shows colorings fixed by rotations.
 
 {{fig:umd14}}`
+    },
+    "p-hmmt01": {
+      kind: "practice",
+      slug: "2001-hmmt-february-advanced-topics-4",
+      prompt: "Enter $n$.",
+      answer: "729",
+      solution: String.raw`A shape is decided by how many checkers are in each column, a number from $0$ to $8$. So there are $9^7$ shapes on the seven columns.
+
+The group has two elements. The identity fixes all $9^7$ shapes. The flip exchanges the columns in three pairs and keeps the middle one, so a shape is fixed when each pair has equal heights: $9^4$ shapes. By {{ref:burnside}} the number of classes is $\frac{9^7+9^4}2$.
+
+Set this equal to $9\cdot\frac{n(n+1)}2$. Then
+$$n(n+1)=9^6+9^3=9^3\left(9^3+1\right)=729\cdot730,$$
+so $n=\boxed{729}$.`
     },
     "p-weight": {
       kind: "practice",
