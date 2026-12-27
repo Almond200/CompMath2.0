@@ -119969,5 +119969,1440 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2019-girls-in-math-at-yale-individual-1": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Nine evenly spaced numbers have the middle one as their average.",
+    "check": "The middle week (week 5) has 70 miles.",
+    "diagnostic": {
+      "question": "Which step in finding the total needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The last week",
+          "task": "How many miles are there in week 9?"
+        },
+        "carelessness": {
+          "label": "The sum",
+          "task": "Multiply the average by the number of weeks.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "After how many weeks has she run more than 1000 miles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-girls-in-math-at-yale-individual-3": {
+    "practiceCard": "proportion-properties",
+    "insight": "Go through 5 percent, which divides both numbers.",
+    "check": "x is 160, and 55 percent of 160 is 88.",
+    "diagnostic": {
+      "question": "Which step in finding the percentage needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A small step",
+          "task": "Which percentage divides both 35 and 55?"
+        },
+        "carelessness": {
+          "label": "Up again",
+          "task": "Multiply to get 55 percent.",
+          "card": "proportion-properties"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find 70 percent of x without finding x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-girls-in-math-at-yale-individual-4": {
+    "practiceCard": "fit-copies",
+    "insight": "One large square and an L of five small ones fill the figure.",
+    "check": "Sides 4 and 2: along one side 4 + 2 = 6, along the other 2 + 2 + 2 = 6.",
+    "diagnostic": {
+      "question": "Which step in finding the largest square needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corners",
+          "task": "How many squares are needed for the four corners?"
+        },
+        "recognition": {
+          "label": "One big square",
+          "task": "Put one large square in a corner. Which shape is left?"
+        },
+        "carelessness": {
+          "label": "Five equal ones",
+          "task": "Find the sides so that five equal squares fill the rest.",
+          "card": "fit-copies"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Cut a square into 7 and into 8 squares."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-girls-in-math-at-yale-individual-6": {
+    "practiceCard": "linear-elimination",
+    "insight": "The width can be written in two ways, and this connects the two sides.",
+    "check": "Seven small rectangles: 7 times 5 times 7.5 = 262.5.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two names",
+          "task": "Call the sides of a small rectangle a and b."
+        },
+        "recognition": {
+          "label": "The width",
+          "task": "Write the width in two ways."
+        },
+        "carelessness": {
+          "label": "The perimeter",
+          "task": "Find a and b, then the area.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the perimeter were 78?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-girls-in-math-at-yale-individual-7": {
+    "practiceCard": "transforming-equations",
+    "insight": "Subtract 1 from each fraction on the left; then all have the same top.",
+    "check": "(x - 5)/107 - 1 = (x - 112)/107.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Compare",
+          "task": "Add the number in the top and the bottom of each fraction on the left."
+        },
+        "recognition": {
+          "label": "Subtract 1",
+          "task": "Write each fraction minus 1.",
+          "card": "transforming-equations"
+        },
+        "carelessness": {
+          "label": "The right side",
+          "task": "Do the same there with 4 in all. What follows for x?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Make a similar equation with the solution 50."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-girls-in-math-at-yale-individual-8": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Areas of similar figures on the sides of a right triangle add up like the squares.",
+    "check": "pi cancels, so no radius is needed.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One square",
+          "task": "Which part of a square does its circle cover?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Use the Pythagorean theorem for the areas.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is it also true for half circles on the sides?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-girls-in-math-at-yale-individual-11": {
+    "practiceCard": "continued-fraction-convergents",
+    "insight": "With each step inward, large and small change places.",
+    "check": "x is a little less than 1 and y a little less than 1/10.",
+    "diagnostic": {
+      "question": "Which step in finding the largest and smallest value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The outside",
+          "task": "Should a be large or small to make the value large?"
+        },
+        "recognition": {
+          "label": "One step in",
+          "task": "Then what must b and c be?",
+          "card": "continued-fraction-convergents"
+        },
+        "carelessness": {
+          "label": "Both values",
+          "task": "Do the same for the smallest value and subtract."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What changes with a fourth number d?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-girls-in-math-at-yale-individual-1": {
+    "practiceCard": "linear-elimination",
+    "insight": "Start with the equation that has only one unknown.",
+    "check": "3 times 224 + 1 = 673 and 3 times 673 + 1 = 2020.",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Which first",
+          "task": "Which equation has only one unknown?"
+        },
+        "carelessness": {
+          "label": "Go back",
+          "task": "Put b into the other equation.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the number before a be, if the rule went on?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-girls-in-math-at-yale-individual-4": {
+    "practiceCard": "thales-theorem",
+    "insight": "A diameter gives right angles, and the last condition tells whether to add or subtract.",
+    "check": "On the same side the angle would be 63 - 30 = 33 degrees.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The diameter",
+          "task": "What is special about BC?",
+          "card": "thales-theorem"
+        },
+        "recognition": {
+          "label": "Two angles",
+          "task": "Find the angles ACB and BCD.",
+          "card": "inscribed-angle-theorem"
+        },
+        "carelessness": {
+          "label": "Add or subtract",
+          "task": "On which sides of BC are A and D?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the angle ABD."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-girls-in-math-at-yale-individual-8": {
+    "practiceCard": "triangle-similarity",
+    "insight": "Parallels to the diagonal cut both sides in the same ratio.",
+    "check": "r is about 0.618, so t is about 0.382 and s about 0.764.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio of the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ratios",
+          "task": "Write AE, AF, CG and CH as parts of the sides.",
+          "card": "triangle-similarity"
+        },
+        "recognition": {
+          "label": "One half",
+          "task": "What does the second condition say about these parts?"
+        },
+        "concept": {
+          "label": "Congruent",
+          "task": "Which sides are equal? Keep the order of the letters."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Find an equation for the ratio of the sides."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if triangle AFE were congruent to triangle BGE?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-girls-in-math-at-yale-individual-10": {
+    "practiceCard": "tiling-a-board",
+    "insight": "The pluses of five squares tile the grid, and there is only one way up to a mirror image.",
+    "check": "One fifth of 400 is 80.",
+    "diagnostic": {
+      "question": "Which step in counting the colored squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A plus",
+          "task": "Which squares belong to one colored square?",
+          "card": "tiling-a-board"
+        },
+        "recognition": {
+          "label": "Next to it",
+          "task": "Start with one colored square. Which squares near it must be colored?",
+          "card": "forced-entries"
+        },
+        "concept": {
+          "label": "A row",
+          "task": "How often does a colored square appear in one row?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the colored squares in 20 rows."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is the number the same in every 5 by 5 subgrid?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-girls-in-math-at-yale-individual-2": {
+    "practiceCard": "proportion-properties",
+    "insight": "First count boxes, then berries.",
+    "check": "6 times 2 = 12 dollars and 4 times 3 = 12 dollars.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Boxes",
+          "task": "How many boxes of each kind can she buy?",
+          "card": "proportion-properties"
+        },
+        "carelessness": {
+          "label": "Berries",
+          "task": "Multiply and subtract."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many berries of both kinds together does she get if she spends half on each?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-girls-in-math-at-yale-individual-4": {
+    "practiceCard": "casework-method",
+    "insight": "Adding one and subtracting another means that two pairs have the same sum.",
+    "check": "30 + 78 - 42 = 66.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The list",
+          "task": "Find all products of three different primes below 100."
+        },
+        "recognition": {
+          "label": "Claire's fact",
+          "task": "Write it as an equation between two sums."
+        },
+        "carelessness": {
+          "label": "The one left",
+          "task": "Which number is not used?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for products of two different primes below 25."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-girls-in-math-at-yale-individual-5": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Cut off the two right triangles; an isosceles triangle is left.",
+    "check": "15, 20, 25 is 5 times 3, 4, 5, and 7, 24, 25 is a known triple.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cut",
+          "task": "Which two diagonals make right triangles?",
+          "card": "area-by-pieces"
+        },
+        "recognition": {
+          "label": "Right triangles",
+          "task": "Find the diagonals and two areas.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "The rest",
+          "task": "Find the height of the triangle in the middle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the perimeter of the pentagon."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-girls-in-math-at-yale-individual-7": {
+    "practiceCard": "tangent-facts",
+    "insight": "The tangent is a diagonal of the quadrilateral and a common height line for both parts.",
+    "check": "7, 24, 25 is a right triangle, and the area is half of 24 times 7.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right angles",
+          "task": "Where are right angles in the figure?",
+          "card": "tangent-facts"
+        },
+        "recognition": {
+          "label": "Length of AB",
+          "task": "Move the tangent to the center of one circle.",
+          "card": "common-tangent-lengths"
+        },
+        "carelessness": {
+          "label": "Two triangles",
+          "task": "Cut the quadrilateral along AB."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the length of the outer tangent of the two circles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-girls-in-math-at-yale-individual-10": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "The ratio and the ratio plus 1 have no common prime, but both divide a power of 20.",
+    "check": "a_20 = 2^42 times 5^20, and four times it added gives 5 times it: 2^42 times 5^21.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest first term needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The ratio",
+          "task": "Why must the ratio be an integer?"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Write the condition with a_1 and r.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "concept": {
+          "label": "Neighbors",
+          "task": "Which r fit, if r and r + 1 have only the primes 2 and 5?",
+          "card": "euclidean-algorithm"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Find a_1 for each r and take the smaller one."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 6^21 in place of 20^21."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-girls-in-math-at-yale-individual-1": {
+    "practiceCard": "casework-method",
+    "insight": "The blue 7 must be the tens digit.",
+    "check": "79 has none of the digits 1, 3 and 4.",
+    "diagnostic": {
+      "question": "Which step in finding the Primle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The 7",
+          "task": "Where must the digit 7 be?"
+        },
+        "carelessness": {
+          "label": "Primes",
+          "task": "List the primes with this digit and use the other clues.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which guess would have been better than 47?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-girls-in-math-at-yale-individual-5": {
+    "practiceCard": "casework-method",
+    "insight": "Find the short list first; then two equations pick four numbers and one of them.",
+    "check": "24 is divisible by 2 and by 4.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The list",
+          "task": "Which digits A and B are possible?"
+        },
+        "recognition": {
+          "label": "Same sum",
+          "task": "Which four numbers form two pairs with the same sum?"
+        },
+        "carelessness": {
+          "label": "The square",
+          "task": "Which of the four has a square equal to a product of two others?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which numbers would be on the list if equal digits were allowed?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-girls-in-math-at-yale-individual-6": {
+    "practiceCard": "time-per-leg",
+    "insight": "Two equations have the common factor t, so divide them.",
+    "check": "5 seconds of walking (10 feet) and 25 seconds of running (250 feet).",
+    "diagnostic": {
+      "question": "Which step in finding the running speed needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Times",
+          "task": "Write both times with t and n."
+        },
+        "recognition": {
+          "label": "Two equations",
+          "task": "Write the total time and the total distance.",
+          "card": "time-per-leg"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Remove t and solve for n."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the street were 200 feet wide and the time 20 seconds?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-girls-in-math-at-yale-individual-8": {
+    "practiceCard": "special-right-triangles",
+    "insight": "One length x fixes the whole figure, and the area is a product with a fixed sum.",
+    "check": "For x = 1/2 the point E is on BC, since BE = root 3 / 2 is less than root 3.",
+    "diagnostic": {
+      "question": "Which step in finding the largest area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles",
+          "task": "Find the angles of triangle ABC and all angles at D.",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "Two legs",
+          "task": "Write DF and DE with x = AD."
+        },
+        "carelessness": {
+          "label": "Largest product",
+          "task": "When is x(1 - x) largest?",
+          "card": "max-product-fixed-sum"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which x is DEF isosceles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-girls-in-math-at-yale-individual-12": {
+    "practiceCard": "angle-bisector-theorem",
+    "insight": "G is where the outer bisector of angle BDC meets BC, so T is always a midpoint of an arc.",
+    "check": "AM = 7.51 is less than the diameter 8.08.",
+    "diagnostic": {
+      "question": "Which step in finding the largest AT^2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bisectors",
+          "task": "Write the ratios in which E and F divide the sides.",
+          "card": "angle-bisector-theorem"
+        },
+        "recognition": {
+          "label": "A line",
+          "task": "Find the ratio GB : GC.",
+          "card": "menelaus-theorem"
+        },
+        "concept": {
+          "label": "The point T",
+          "task": "What does the line GD do with the angle BDC?",
+          "card": "angle-bisector-circumcircle"
+        },
+        "carelessness": {
+          "label": "Lengths",
+          "task": "Find AT for both positions of T.",
+          "card": "ptolemys-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which points D is T the midpoint of the arc BC that contains A?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-1": {
+    "practiceCard": "casework-method",
+    "insight": "Start with the guess that has no hits.",
+    "check": "268 against 819: only the 8 fits, and it is in the wrong place.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "No hits",
+          "task": "Which digits can be removed?"
+        },
+        "recognition": {
+          "label": "Two hits",
+          "task": "Which two digits of 362 are in the number?"
+        },
+        "carelessness": {
+          "label": "Places",
+          "task": "Find their places and then the third digit.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which of the guesses was not needed?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-3": {
+    "practiceCard": "casework-method",
+    "insight": "The words \"without knowing that\" mean that each statement is tested with the full list.",
+    "check": "13 gives 10, and the digits 1 and 0 are also in 61 and 40.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The list",
+          "task": "Write all seven multiples and the sums of the squares of their digits."
+        },
+        "recognition": {
+          "label": "Averages",
+          "task": "Which averages belong to only one pair?"
+        },
+        "concept": {
+          "label": "Digits",
+          "task": "Which digits belong to only one of the sums of squares?"
+        },
+        "carelessness": {
+          "label": "Both",
+          "task": "Which number passes both tests?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the answer be if the averages were not mentioned?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-5": {
+    "practiceCard": "coordinate-bash",
+    "insight": "All needed triangles have their base on CD, so only the heights of G, H and I matter.",
+    "check": "[ABF] = half of 4 times 6 = 12.",
+    "diagnostic": {
+      "question": "Which step in finding the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Place the trapezoid and find E.",
+          "card": "coordinate-bash"
+        },
+        "recognition": {
+          "label": "Heights",
+          "task": "Find the heights of G, H and I."
+        },
+        "concept": {
+          "label": "Triangles",
+          "task": "Find the areas of the triangles with a side on CD."
+        },
+        "carelessness": {
+          "label": "Pieces",
+          "task": "Write the two quadrilaterals as differences of triangles.",
+          "card": "area-by-pieces"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the ratio DG : GH : HI : IE."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-6": {
+    "practiceCard": "organized-listing",
+    "insight": "In a rhombus the two diagonals have the same midpoint.",
+    "check": "The diagonals are (7, -7) and (1, 1), with the lengths 7 root 2 and root 2, and half of their product is 7.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The list",
+          "task": "Find all two-digit sums of two cubes.",
+          "card": "organized-listing"
+        },
+        "recognition": {
+          "label": "Midpoints",
+          "task": "Which two pairs of points have the same sum?"
+        },
+        "carelessness": {
+          "label": "The area",
+          "task": "Check the sides and find the area.",
+          "card": "shoelace-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is there another parallelogram among the points?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-8": {
+    "practiceCard": "digit-count",
+    "insight": "A power with the first digit 9 is the third one of its length.",
+    "check": "1, 3, 9 are three powers with 1 digit; 27, 81 are two with 2 digits.",
+    "diagnostic": {
+      "question": "Which step in counting the powers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Same length",
+          "task": "Write the first ten powers of 3 and group them by the number of digits.",
+          "card": "digit-count"
+        },
+        "recognition": {
+          "label": "Two or three",
+          "task": "When does a length have three powers? What is the first digit of the third one?"
+        },
+        "concept": {
+          "label": "The end",
+          "task": "Which lengths are completely filled up to 3^2022?",
+          "card": "log-rules"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Compare the number of powers with twice the number of lengths.",
+          "card": "double-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of these powers start with the digit 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-11": {
+    "practiceCard": "base-conversion",
+    "insight": "The multiples of a number made of ten 1s keep the number of 1s for 1024 steps.",
+    "check": "For two 1s the same idea gives 3, 6, 9, 12, as in the problem.",
+    "diagnostic": {
+      "question": "Which step in finding the longest sequence needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The example",
+          "task": "What do 3, 6, 9, 12 have in common? Which number takes the place of 3?"
+        },
+        "recognition": {
+          "label": "Multiples",
+          "task": "Why does every multiple up to the 1024th have ten 1s?",
+          "card": "base-conversion"
+        },
+        "concept": {
+          "label": "Not longer",
+          "task": "Look at the last ten binary digits of the terms.",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Find n and the second term.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the longest sequence with three 1s."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-girls-in-math-at-yale-individual-1": {
+    "practiceCard": "time-per-leg",
+    "insight": "Add the two rides and the waiting time.",
+    "check": "90 + 15 + 240 = 345.",
+    "diagnostic": {
+      "question": "Which step in finding the travel time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First ride",
+          "task": "When does she arrive in New Haven?",
+          "card": "time-per-leg"
+        },
+        "recognition": {
+          "label": "Waiting",
+          "task": "When does the next train leave?"
+        },
+        "carelessness": {
+          "label": "Second ride",
+          "task": "Find the arrival time and count the minutes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long does it take if she leaves New York at 6:30?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-girls-in-math-at-yale-individual-2": {
+    "practiceCard": "casework-method",
+    "insight": "The digit of 2-Across connects both other words.",
+    "check": "The grid is 91, 1111 and 169.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "Find all three-digit squares with rising digits."
+        },
+        "recognition": {
+          "label": "Crossing",
+          "task": "Which digit do all three words share?"
+        },
+        "carelessness": {
+          "label": "Only one way",
+          "task": "For which number does Claire know everything?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if 3-Down had falling digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-girls-in-math-at-yale-individual-4": {
+    "practiceCard": "thales-theorem",
+    "insight": "Each point sees the diameter from A under a right angle.",
+    "check": "The average of the nine squares is 20/9, a little more than 2.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The diameter",
+          "task": "Which point is opposite A?",
+          "card": "thales-theorem"
+        },
+        "recognition": {
+          "label": "Right triangles",
+          "task": "What is AX^2 + XF^2 for the other points?",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Symmetry",
+          "task": "Compare the sum for A with the sum for F."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for 12 points?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-girls-in-math-at-yale-individual-6": {
+    "practiceCard": "recursive-counting",
+    "insight": "Count words as the letters come in and correct for letters that appear a second time.",
+    "check": "Without the correction there would be 11 choose 4 = 330.",
+    "diagnostic": {
+      "question": "Which step in counting the subsequences needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One letter",
+          "task": "How many different letters are there after each step?"
+        },
+        "recognition": {
+          "label": "The rule",
+          "task": "How many new words of length 2 does each letter bring?",
+          "card": "recursive-counting"
+        },
+        "concept": {
+          "label": "Twice",
+          "task": "Which words are counted twice for the second M, A and T?",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Go on",
+          "task": "Make the table for lengths 3 and 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the 4 letter subsequences of BANANAS."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-girls-in-math-at-yale-individual-7": {
+    "practiceCard": "cevas-theorem",
+    "insight": "The figure is symmetric in good coordinates, and one number e describes it.",
+    "check": "E is the midpoint of AM, and D divides AC in the ratio 1 : 2.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Why may you choose a simple triangle? Place it."
+        },
+        "recognition": {
+          "label": "Points",
+          "task": "Find D, F, G and H in terms of the height e of E.",
+          "card": "cevas-theorem"
+        },
+        "concept": {
+          "label": "Areas",
+          "task": "Write the three areas in the condition.",
+          "card": "same-base-area-ratio"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Find e and then the ratio."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the ratio [HEG] : [BEC]."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-girls-in-math-at-yale-individual-12": {
+    "practiceCard": "transforming-equations",
+    "insight": "With the sum s and the sum q of the reciprocals, everything becomes linear or simple.",
+    "check": "At s = 6 both upper bounds for q are 12: 18 - 6 and 36/3.",
+    "diagnostic": {
+      "question": "Which step in finding the range of the expression needs practice?",
+      "choices": {
+        "starting": {
+          "label": "New names",
+          "task": "Write everything with a + b and 1/a + 1/b.",
+          "card": "transforming-equations"
+        },
+        "recognition": {
+          "label": "Smallest value",
+          "task": "Use AM-GM for a + 4/a.",
+          "card": "am-gm"
+        },
+        "concept": {
+          "label": "Largest value",
+          "task": "Which two bounds for the second sum do you have?"
+        },
+        "carelessness": {
+          "label": "Where they meet",
+          "task": "At which s are both bounds equal? Check that it is allowed.",
+          "card": "slope-to-a-point"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest value if 18 is replaced by 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-1": {
+    "practiceCard": "folded-paper",
+    "insight": "Every fold halves the area, and the shape stays a right isosceles triangle.",
+    "check": "The square has side 10 and the first hypotenuse is 14.14; after three halvings by root 2 it is 5.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the square needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One fold",
+          "task": "What happens to the area with each fold?",
+          "card": "folded-paper"
+        },
+        "carelessness": {
+          "label": "The last triangle",
+          "task": "Find its area and go back."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many folds are needed until the hypotenuse is shorter than 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-2": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Count how often each prime appears; multiplying out is not needed.",
+    "check": "720 is 6 factorial.",
+    "diagnostic": {
+      "question": "Which step in counting the divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "In how many of the five numbers is each prime?"
+        },
+        "carelessness": {
+          "label": "Divisors",
+          "task": "Use the exponents plus 1.",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many divisors does the n-th priprimorial have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-4": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "At each corner the leash gets 7 meters shorter and turns by 60 degrees.",
+    "check": "The parts do not overlap: the last sectors have only radius 1 and lie at two different corners.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First corner",
+          "task": "Which angle is free, and how far can Sarah go?",
+          "card": "regular-hexagon-area"
+        },
+        "recognition": {
+          "label": "Around the corners",
+          "task": "How much leash is left at the next corners?",
+          "card": "tethered-animal"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the sectors on both sides."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "From which length on do the areas on both sides meet?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-6": {
+    "practiceCard": "geometric-distribution",
+    "insight": "Going second only adds one factor 2/3.",
+    "check": "Both players together expect 2 times 9/5 = 18/5 points in two rounds.",
+    "diagnostic": {
+      "question": "Which step in finding the expected points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One turn",
+          "task": "With which probability does she end the round on her n-th turn?",
+          "card": "geometric-distribution"
+        },
+        "recognition": {
+          "label": "The sum",
+          "task": "Write the expected points as a series and add it.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Second player",
+          "task": "What changes if she goes second? Add both rounds."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the expected number of points if every round gives 1 point?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-7": {
+    "practiceCard": "log-rules",
+    "insight": "Split each factor in two; then both products cancel.",
+    "check": "For k up to 3 the product is 3/4 times 8/9 = 2/3 = 4/6.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One logarithm",
+          "task": "Write the sum as the logarithm of a product.",
+          "card": "log-rules"
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "Factor each term and cancel.",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What does the product come close to if k goes on forever?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-8": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "Each new polynomial adds one root, and the value at n fixes it.",
+    "check": "a_5(5) = 25 times 9 times 1 = 225 = 15^2.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One new factor",
+          "task": "How is a_n connected with a_(n-1)?",
+          "card": "factor-remainder-theorem"
+        },
+        "recognition": {
+          "label": "First cases",
+          "task": "Find the roots for n = 1 to 4."
+        },
+        "concept": {
+          "label": "Pattern",
+          "task": "Show that the pattern gives the right values for all n."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many different roots does a_n have? Add."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of the graphs cross the x-axis at some point?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-12": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Only the number of pentagon edges in a row matters, and a tip sets it back to zero.",
+    "check": "The probability is about 1.2 percent; going straight around at once has 1/2 times 1/81 = 0.6 percent.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The 5-cycle",
+          "task": "Which ways around have exactly 5 steps?"
+        },
+        "recognition": {
+          "label": "Three choices",
+          "task": "What can happen after a pentagon edge, and what after a tip?"
+        },
+        "concept": {
+          "label": "Equations",
+          "task": "Write equations for the probabilities.",
+          "card": "states-recursion-prob"
+        },
+        "carelessness": {
+          "label": "The first step",
+          "task": "Solve them and start at A."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the expected number of steps until a cycle appears."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-girls-in-math-at-yale-individual-1": {
+    "practiceCard": "defined-operation",
+    "insight": "Each number is counted twice and taken away once.",
+    "check": "491 + 149 - 85 = 555.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The rule",
+          "task": "Write the three terms with the definition.",
+          "card": "defined-operation"
+        },
+        "carelessness": {
+          "label": "Collect",
+          "task": "How often is each number added and taken away?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is the operation the same if you swap a and b?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-girls-in-math-at-yale-individual-4": {
+    "practiceCard": "change-of-base",
+    "insight": "Write both logarithms with the base 3.",
+    "check": "log_3(9) - 2 log_9(3) = 2 - 1 = 1.",
+    "diagnostic": {
+      "question": "Which step in solving the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Same base",
+          "task": "Write the second logarithm with the base 3.",
+          "card": "change-of-base"
+        },
+        "carelessness": {
+          "label": "One logarithm",
+          "task": "Combine, remove the logarithm and check.",
+          "card": "log-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it with + in place of the minus sign."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-girls-in-math-at-yale-individual-6": {
+    "practiceCard": "thales-theorem",
+    "insight": "All four points lie on one circle, the one over EF.",
+    "check": "X_1 X_4 is a diameter too, with length 50.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right angles",
+          "task": "Where are all points that see EF under a right angle?",
+          "card": "thales-theorem"
+        },
+        "recognition": {
+          "label": "Coordinates",
+          "task": "Find the center and the radius of this circle.",
+          "card": "circle-equation"
+        },
+        "concept": {
+          "label": "Four points",
+          "task": "Where does the circle meet the sides?"
+        },
+        "carelessness": {
+          "label": "The area",
+          "task": "Use the coordinates of the four points."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Does the circle meet the side AD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-girls-in-math-at-yale-individual-7": {
+    "practiceCard": "modular-basics",
+    "insight": "The condition moves whole remainder classes by the same amount.",
+    "check": "The 5 from the choice of c adds one more factor 5 to the five from the factorials.",
+    "diagnostic": {
+      "question": "Which step in counting the divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rewrite",
+          "task": "Bring i and f(i) to one side. What is the same for all i?",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "Count the functions for a fixed shift.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Divisors",
+          "task": "Factor N and use the exponents."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the numbers 1 to 9 and mod 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-girls-in-math-at-yale-individual-10": {
+    "practiceCard": "chord-length",
+    "insight": "The distances from the center are cosines times the radius, and the cosines of a triangle are connected by one identity.",
+    "check": "The area 18.75 is less than 27, the largest possible one for BC = 6 in this circle.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distances",
+          "task": "Find the distance to BC and write the others with the angles.",
+          "card": "chord-length"
+        },
+        "recognition": {
+          "label": "An identity",
+          "task": "How are the cosines of the three angles connected?",
+          "card": "triangle-angle-identities"
+        },
+        "concept": {
+          "label": "Which is longest?",
+          "task": "Treat the cases for the hypotenuse.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The area",
+          "task": "Write it with the sines.",
+          "card": "trig-area-circumradius"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which of the angles is obtuse?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-girls-in-math-at-yale-individual-11": {
+    "practiceCard": "small-cases-pattern",
+    "insight": "Number the ones; then each kind of move can only be used a limited number of times.",
+    "check": "For length 8 the string 01011010 allows 1 + 2 + 1 = 4 moves, which is 4^2/4.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number of moves needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small cases",
+          "task": "Find the best strings of length 4 and 8.",
+          "card": "small-cases-pattern"
+        },
+        "recognition": {
+          "label": "The ones",
+          "task": "Describe a move by which ones it pushes apart."
+        },
+        "concept": {
+          "label": "Twice the same",
+          "task": "What must happen between two moves of the same kind?",
+          "card": "monovariant"
+        },
+        "connect": {
+          "label": "Zeros",
+          "task": "Why may you also count with the zeros?"
+        },
+        "carelessness": {
+          "label": "Bound and example",
+          "task": "Add the bounds and find a string that reaches them.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show that the sum of the squares of the positions of the ones grows by 4 with each move."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

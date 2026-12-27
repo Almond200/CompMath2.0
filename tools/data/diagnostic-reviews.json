@@ -63365,5 +63365,987 @@
       "elo": 2050,
       "reason": "Keep 2050: three equations and a range."
     }
+  },
+  "2019-girls-in-math-at-yale-individual-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand by adding the nine numbers.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2019_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-girls-in-math-at-yale-individual-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 160.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2019_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 600,
+      "elo": 600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-girls-in-math-at-yale-individual-4": {
+    "subject": "geometry",
+    "verification": "A computer listed all ways to cut a square of side up to 12 (whole numbers) into six squares; the largest always has 2/3 of the side.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the task is to find the picture, so a figure would give the answer away"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2019_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-girls-in-math-at-yale-individual-6": {
+    "subject": "geometry",
+    "verification": "Checked by hand in two ways, as 15 times 17.5 and as seven small areas.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-girls-in-math-at-yale-individual-7": {
+    "subject": "algebra",
+    "verification": "A computer put in x = 112: both sides are 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-girls-in-math-at-yale-individual-8": {
+    "subject": "geometry",
+    "verification": "Checked by hand: each circle covers pi/4 of its square.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2019_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1000,
+      "elo": 1000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-girls-in-math-at-yale-individual-11": {
+    "subject": "algebra",
+    "verification": "A computer tested all choices of 1 and 10 and 100000 random ones; no value is outside of these two.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2019_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-girls-in-math-at-yale-individual-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand by putting the numbers in.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2020_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 600,
+      "elo": 600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-girls-in-math-at-yale-individual-4": {
+    "subject": "geometry",
+    "verification": "Both positions were computed in coordinates: on the same side the segments cross and the angle is 33 degrees, otherwise it is 93.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2020_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-girls-in-math-at-yale-individual-8": {
+    "subject": "geometry",
+    "verification": "Put in as decimals: both equations hold, 0.2361 = 0.2361 and 0.3820 = 0.3820.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2020_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-girls-in-math-at-yale-individual-10": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all five positions of the pattern in a 20 by 20 grid: 80 each time.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2020_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-girls-in-math-at-yale-individual-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2021_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 800,
+      "elo": 800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-girls-in-math-at-yale-individual-4": {
+    "subject": "combinatorics",
+    "verification": "A computer checked all groups of four: only 30, 42, 66, 78 fit.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-girls-in-math-at-yale-individual-5": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 7^2 + 24^2 = 625 = 25^2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2021_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-girls-in-math-at-yale-individual-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 49 + 576 = 625.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-girls-in-math-at-yale-individual-10": {
+    "subject": "algebra",
+    "verification": "A computer tested the ratios up to 29: only 1 and 4 fit, and 4 gives 2^4 times 5^20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2021_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-girls-in-math-at-yale-individual-1": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand with the list of primes.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-girls-in-math-at-yale-individual-5": {
+    "subject": "combinatorics",
+    "verification": "A computer went through the statements: 12, 15, 24, 36, 48, then the four numbers, then 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-girls-in-math-at-yale-individual-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 10 + 250 = 260 and 5 + 25 = 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2022_individual_round.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-girls-in-math-at-yale-individual-8": {
+    "subject": "geometry",
+    "verification": "A computer tried 100001 values of x; the largest squared area is 0.046875 = 3/64.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2022_individual_round.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-girls-in-math-at-yale-individual-12": {
+    "subject": "geometry",
+    "verification": "A computer placed D at 40 points of the circle; AT^2 is always 9 or 56.3333.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2022_individual_round.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-1": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all three-digit numbers; only 268 fits all clues.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2023_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1000,
+      "elo": 1000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-3": {
+    "subject": "combinatorics",
+    "verification": "A computer tested both statements: 13, 78, 91 and 13, 39, 52.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-5": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the three heights are 2.4, 4 and 4.8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2023_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-6": {
+    "subject": "geometry",
+    "verification": "A computer looked for all rhombi among the seven points and found only this one, with the area 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the task is to list the points and find the rhombus among them"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2023_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-8": {
+    "subject": "algebra",
+    "verification": "A computer wrote out all 2024 powers; 93 start with 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2023_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-11": {
+    "subject": "number theory",
+    "verification": "A computer checked the 1024 multiples. For one, two and three 1s it searched all sequences below 512: the longest have 2, 4 and 8 terms.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2023_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-girls-in-math-at-yale-individual-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand by adding the three parts.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2024_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-girls-in-math-at-yale-individual-2": {
+    "subject": "combinatorics",
+    "verification": "A computer listed the squares and the multiples of 13; only 91 has exactly one matching square.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-girls-in-math-at-yale-individual-4": {
+    "subject": "geometry",
+    "verification": "A computer added the nine squares: 20.000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2024_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-girls-in-math-at-yale-individual-6": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all of them: 300 different words.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2024_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-girls-in-math-at-yale-individual-7": {
+    "subject": "geometry",
+    "verification": "Put into coordinates with e = 1/2: both sides of the condition are 2/3, and the ratio is 0.2222.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2024_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-girls-in-math-at-yale-individual-12": {
+    "subject": "algebra",
+    "verification": "A computer searched a grid of a and b: with the sign as in this statement the values go from 8.000 to 53.92 (the exact corner is 54), and with the printed sign from 9.28 to 71.32.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2024_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2500,
+      "elo": 2500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-1": {
+    "subject": "geometry",
+    "verification": "Checked by hand in two ways, with areas and with the lengths of the hypotenuses.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: folding a square along its diagonal and then in half, step by step"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2025_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-2": {
+    "subject": "number theory",
+    "verification": "A computer counted the divisors of the product: 720.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2025_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-4": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 150 + 64/3 + 1/3 = 515/3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2025_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-6": {
+    "subject": "combinatorics",
+    "verification": "Computed with exact fractions: 27/25 + 18/25 = 9/5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2025_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-7": {
+    "subject": "algebra",
+    "verification": "A computer multiplied the 99 factors: 0.505.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-8": {
+    "subject": "algebra",
+    "verification": "A computer found all 100 roots one after the other; the numbers of different roots add up to 2550.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2025_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-12": {
+    "subject": "combinatorics",
+    "verification": "A computer followed all walks with their last six points: 0.0122951, which is 3/244. The official form of the answer is the sum 247.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-girls-in-math-at-yale-individual-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand in both ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2026_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-girls-in-math-at-yale-individual-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand by putting in x = 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2026_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-girls-in-math-at-yale-individual-6": {
+    "subject": "geometry",
+    "verification": "A computer computed the area from the four points: 648.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2026_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-girls-in-math-at-yale-individual-7": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the divisors of 5 times 120^5: 672.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2026_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-girls-in-math-at-yale-individual-10": {
+    "subject": "geometry",
+    "verification": "A computer went through all shapes of the triangle in two million steps of the angle B; only the area 18.7500 appears.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2026_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-girls-in-math-at-yale-individual-11": {
+    "subject": "combinatorics",
+    "verification": "A computer found the exact maximum for all lengths from 4 to 18; for even lengths n it is n^2/16, rounded down.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2026_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   }
 }

@@ -7835,6 +7835,69 @@
     return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C D", DIM, ACCS]], segs: [["A", "E", DIM, 1.9], ["B", "E", ACC, 1.9]], arcs: [["B", "A", "E", 20, ""], ["B", "E", "C", 26, ""]], lens: [["A", "B", "55", -1, 13], ["B", "C", "45", -1, 12]], cap: "BE cuts the angle ABC in half.", ok: eq(dist(A, E), dist(A, B)) }, 460, 380);
   })();
 
+  // ---- Girls in Math at Yale -------------------------------------------------------------------
+
+  PROB["2019-girls-in-math-at-yale-individual-8"] = (() => {
+    const B = [0, 0], A = [0, 3], C = [3.4641, 0], sq = (P, Q) => { const d = sub(Q, P), n = [d[1], -d[0]]; return [P, Q, add(Q, n), add(P, n)]; }, s1 = sq(B, A).map(p => [-p[0], p[1]]), s2 = [B, C, [3.4641, -3.4641], [0, -3.4641]], s3 = sq(C, A), mid = s => mul(add(s[0], s[2]), 0.5), rad = s => dist(s[0], s[1]) / 2, pts = { A, B, C };
+    [s1, s2, s3].forEach((s, i) => { pts["p" + i] = s[2]; pts["q" + i] = s[3]; });
+    return planeFig({ pts, quiet: ["p0", "q0", "p1", "q1", "p2", "q2"], polys: [["B A p0 q0", DIM], ["B C p1 q1", DIM], ["C A p2 q2", DIM], ["A B C", DIM, ACCS]], circles: [s1, s2, s3].map(s => [mid(s), rad(s), ACC, 1.8]), place: { B: [-10, 14] }, more: at => [txt(at(mid(s1)), "18", DIM, 13), txt(at(mid(s2)), "24", DIM, 13), txt(at(mid(s3)), "?", DIM, 13)], cap: "The numbers are the areas of the circles.", ok: eq(inner(sub(A, B), sub(C, B)), 0) }, 420, 420);
+  })();
+
+  PROB["2020-girls-in-math-at-yale-individual-4"] = (() => {
+    const O = [0, 0], B = [-4, 0], C = [4, 0], A = onC(O, 4, 54), D = onC(O, 4, -120);
+    return planeFig({ pts: { A, B, C, D }, circles: [[O, 4, ACC, 1.9]], segs: [["B", "C", DIM, 1.9], ["A", "B", DIM, 1.9], ["A", "C", DIM, 1.9], ["B", "D", DIM, 1.9], ["C", "D", DIM, 1.9]], arcs: [["B", "C", "A", 34, "27°"]], lens: [["B", "C", "8", 1, 12], ["B", "D", "4", 1, 11]], cap: "AB and CD do not cross.", ok: eq(dist(B, D), 4) }, 380, 380);
+  })();
+
+  PROB["2020-girls-in-math-at-yale-individual-8"] = (() => {
+    const r = (Math.sqrt(5) - 1) / 2, h = 10, w = r * h, t = r / (1 + r), A = [0, 0], B = [w, 0], C = [w, h], D = [0, h], E = [t * w, 0], F = [0, t * h], G = [w, (1 - 2 * t) * h], H = [(1 - 2 * t) * w, h];
+    return planeFig({ pts: { A, B, C, D, E, F, G, H }, polys: [["A B C D", DIM], ["A F E", ACC, ACCS], ["B E G", ACC, ACCS]], segs: [["B", "D", FNT, 1.6], ["G", "H", GLD, 1.9]], cap: "EF and GH are parallel to BD.", ok: eq(dist(A, F), dist(B, E)) && eq(dist(A, E), dist(B, G)) }, 340, 440);
+  })();
+
+  PROB["2021-girls-in-math-at-yale-individual-5"] = (() => {
+    const A = [-7, 24], T = [7, 24], E = [0, 0], d = Math.atan2(24, 7) / deg, g = Math.acos(0.6) / deg, H = onC(E, 15, d - g), M = onC(E, 15, 180 - d + g);
+    return planeFig({ pts: { A, T, H, E, M }, polys: [["A T H E M", DIM, ACCS]], right: [["H", "T", "E"], ["M", "E", "A"]], lens: [["A", "T", "14", -1, 12], ["T", "H", "20", -1, 13], ["H", "E", "15", -1, 13], ["E", "M", "15", -1, 13], ["M", "A", "20", -1, 13]], cap: "", ok: eq(dist(T, H), 20) && eq(dist(A, M), 20) }, 420, 380);
+  })();
+
+  PROB["2022-girls-in-math-at-yale-individual-8"] = (() => {
+    const x = 0.6, s = Math.sqrt(3), B = [0, 0], A = [0, 1], C = [s, 0], D = [0, 1 - x], E = [s * (1 - x), 0], F = foot(D, A, C);
+    return planeFig({ pts: { A, B, C, D, E, F }, polys: [["A B C", DIM], ["D E F", ACC, ACCS]], right: [["D", "E", "F"], ["F", "D", "A"], ["B", "A", "C"]], cap: "One position of D, E and F.", ok: eq(inner(sub(E, D), sub(F, D)), 0) }, 460, 310);
+  })();
+
+  PROB["2022-girls-in-math-at-yale-individual-12"] = (() => {
+    const B = [0, 0], C = [7, 0], x = (25 + 49 - 64) / 14, A = [x, Math.sqrt(25 - x * x)], O = circumcenterOf(A, B, C), R = dist(O, A), D = onC(O, R, -118), a = dist(D, A), E = add(A, mul(sub(B, A), a / (a + dist(D, B)))), F = add(A, mul(sub(C, A), a / (a + dist(D, C)))), G = lineInt(E, F, B, C), T = secondHit(O, D, G);
+    return planeFig({ pts: { A, B, C, D, E, F, G, T }, circles: [[O, R, FNT, 1.7]], polys: [["A B C", DIM, ACCS]], segs: [["D", "E", ACC, 1.7], ["D", "F", ACC, 1.7], ["G", "F", GLD, 1.8], ["G", "C", DIM, 1.7], ["G", "T", GLD, 1.8]], lens: [["A", "B", "5", 1, 11], ["A", "C", "8", -1, 11]], cap: "DE and DF cut the angles ADB and ADC in half.", ok: eq(dist(T, B), dist(T, C)) }, 520, 380);
+  })();
+
+  PROB["2023-girls-in-math-at-yale-individual-5"] = (() => {
+    const D = [0, 0], C = [8, 0], A = [2, 6], B = [6, 6], F = [4, 0], E = [8, 6], G = lineInt(D, E, A, F), H = lineInt(D, E, B, F), I = lineInt(D, E, B, C);
+    return planeFig({ pts: { A, B, C, D, E, F, G, H, I }, polys: [["A B C D", DIM], ["D F G", ACC, ACCS], ["C F H I", ACC, ACCS], ["A G H B", GLD, GLDS]], segs: [["B", "E", DIM, 1.8], ["E", "C", DIM, 1.8], ["D", "E", DIM, 1.8]], right: [["E", "B", "C"]], place: { H: [11, 13], I: [13, 7] }, cap: "", ok: eq(dist(A, F), dist(B, F)) }, 460, 380);
+  })();
+
+  PROB["2024-girls-in-math-at-yale-individual-4"] = (() => {
+    const O = [0, 0], pts = {}, nm = "ABCDEFGHIJ".split(""); nm.forEach((k, i) => { pts[k] = onC(O, 1, 90 + 36 * i); });
+    return planeFig({ pts, circles: [[O, 1, FNT, 1.8]], segs: nm.slice(1).map(k => ["A", k, ACC, 1.6]), cap: "The nine segments from A.", ok: eq(dist(pts.A, pts.F), 2) }, 380, 390);
+  })();
+
+  PROB["2024-girls-in-math-at-yale-individual-7"] = (() => {
+    const B = [0, 0], C = [6, 0], A = [2.6, 5.4], M = [3, 0], E = mul(add(A, M), 0.5), D = lineInt(B, E, A, C), F = lineInt(C, E, A, B), a1 = add(A, [1, 0]), G = lineInt(B, E, A, a1), H = lineInt(C, E, A, a1);
+    return planeFig({ pts: { A, B, C, M, D, E, F, G, H }, polys: [["A B C", DIM, ACCS]], segs: [["A", "M", FNT, 1.6], ["B", "G", ACC, 1.8], ["C", "H", ACC, 1.8], ["H", "G", DIM, 1.7]], place: { A: [0, -11], E: [13, 4] }, cap: "GH is a part of the line ℓ, parallel to BC.", ok: eq(G[1], A[1]) && eq(H[1], A[1]) }, 460, 350);
+  })();
+
+  PROB["2025-girls-in-math-at-yale-individual-4"] = (() => {
+    const H = [0, 1, 2, 3, 4, 5].map(i => onC([0, 0], 7, 60 * i)), V = H[0], S = onC(V, 15, 35);
+    return planeFig({ pts: { V, S, a: H[1], b: H[2], c: H[3], d: H[4], e: H[5] }, quiet: ["a", "b", "c", "d", "e"], polys: [["V a b c d e", DIM, ACCS]], segs: [["V", "S", GLD, 2]], place: { V: [4, 15] }, lens: [["V", "S", "15", 1, 13], ["b", "a", "7", -1, 12]], cap: "The leash is tied at V. S is one position of Sarah.", ok: eq(dist(V, H[1]), 7) }, 460, 330);
+  })();
+
+  PROB["2026-girls-in-math-at-yale-individual-6"] = (() => {
+    const A = [0, 0], B = [40, 0], C = [40, 40], D = [0, 40], E = [1, 0], F = [31, 40], X = [40, 27];
+    return planeFig({ pts: { A, B, C, D, E, F, X }, polys: [["A B C D", DIM, ACCS]], segs: [["E", "F", ACC, 1.8], ["E", "X", GLD, 1.8], ["F", "X", GLD, 1.8]], right: [["X", "E", "F"]], place: { A: [-10, 10], E: [6, 15] }, cap: "X is one of the four points.", ok: eq(inner(sub(E, X), sub(F, X)), 0) }, 380, 390);
+  })();
+
+  PROB["2026-girls-in-math-at-yale-individual-10"] = (() => {
+    const O = [0, 0], B = [-3, -4], C = [3, -4], A = onC(O, 5, 60), M = foot(O, B, C), N = foot(O, A, C), L = foot(O, A, B);
+    return planeFig({ pts: { O, A, B, C, M, N, L }, quiet: ["M", "N", "L"], circles: [[O, 5, FNT, 1.8]], polys: [["A B C", DIM, ACCS]], segs: [["O", "M", ACC, 1.8], ["O", "N", ACC, 1.8], ["O", "L", ACC, 1.8]], right: [["M", "O", "C"], ["N", "O", "C"], ["L", "O", "B"]], lens: [["B", "C", "6", 1, 12]], cap: "The three distances from O. The position of A is only an example.", ok: eq(dist(B, C), 6) }, 380, 390);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
