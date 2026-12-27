@@ -87,7 +87,7 @@ Point $S$ is on $PQ$, point $T$ is on $PR$, and point $U$ is on $ST$ so that $QS
 Also, $Z$ is on $PQ$ and $X$ is on $RS$. If $Y$ is located between $PQ$ and $RS$ so that $\angle YXS = 20^\circ$ and $\angle ZYX = 50^\circ$, what is the measure of $\angle QZY$?
 
 (A) $30^\circ$  (B) $20^\circ$  (C) $40^\circ$  (D) $50^\circ$  (E) $60^\circ$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2013/2013CayleyContest.html" },
-"2013-cayley-contest-20": { s: String.raw`Jack and Jill exercise along the same route. Jill jogs the first half of the route at 6 km/h, runs the remainder of the route at 12 km/h and takes a total time of $x$ hours. Jack walks the first third of the route at 5 km/h, runs the remainder at km/h and takes a total time of $y$ hours. Which of the following is equal to $\dfrac{x}{y}$?
+"2013-cayley-contest-20": { s: String.raw`Jack and Jill exercise along the same route. Jill jogs the first half of the route at 6 km/h, runs the remainder of the route at 12 km/h and takes a total time of $x$ hours. Jack walks the first third of the route at 5 km/h, runs the remainder at 15 km/h and takes a total time of $y$ hours. Which of the following is equal to $\dfrac{x}{y}$?
 
 (A) $\dfrac{9}{8}$  (B) $\dfrac{7}{5}$  (C) $\dfrac{15}{16}$  (D) $\dfrac{9}{16}$  (E) $\dfrac{10}{9}$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2013/2013CayleyContest.html" },
 "2013-cayley-contest-21": { s: String.raw`In the addition shown, the letters $X$, $Y$, and $Z$ each represent a different non-zero digit.
