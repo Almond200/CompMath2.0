@@ -21939,7 +21939,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2000-hmmt-february-algebra-9": {
-    "practiceCard": "substitute-repeated-block",
+    "practiceCard": "proportion-properties",
     "insight": "Both roots are a common multiple of c and of d. The wanted expression factors into differences of the same letters.",
     "check": "With matching signs the difference of c and d is 12 and that of a and b is 9. The printed conditions also allow other signs.",
     "diagnostic": {
@@ -21948,7 +21948,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "Replacing a and b",
           "task": "Write a and b with c and d and put them under the roots.",
-          "card": "substitute-repeated-block"
+          "card": "proportion-properties"
         },
         "recognition": {
           "label": "Factoring the expression",
@@ -25776,8 +25776,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "Checking both cases",
-          "task": "Decide whether the angle at C can be acute or obtuse.",
-          "card": "circle-equation"
+          "task": "Decide whether the angle at A can be obtuse, and whether the result changes."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -43640,7 +43639,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2021-hmmt-november-general-4": {
-    "practiceCard": "divisibility-rules",
+    "practiceCard": "casework-method",
     "insight": "Without a change of hour the digit sum goes up by 10 or 1, so an hour must have passed.",
     "check": "12:50 has digit sum 8 and 01:09 has 10.",
     "diagnostic": {
@@ -43649,7 +43648,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "recognition": {
           "label": "Deciding on the hour",
           "task": "Find how the digit sum changes when the hour stays the same.",
-          "card": "divisibility-rules"
+          "card": "casework-method"
         },
         "starting": {
           "label": "Following the minutes",
@@ -45639,7 +45638,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "Finding P",
           "task": "Intersect AS with the line OM.",
-          "card": "triangle-similarity"
+          "card": "line-forms"
         },
         "concept": {
           "label": "Finding the ratio",
@@ -47300,7 +47299,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "concept": {
           "label": "Finding E and F",
           "task": "Use the direction of the line through A to find both points.",
-          "card": "triangle-similarity"
+          "card": "line-forms"
         },
         "carelessness": {
           "label": "Finding the length",
@@ -48397,8 +48396,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "Using the altitudes",
-          "task": "Write the angles at A and D as 90 degrees minus an angle of ABD.",
-          "card": "orthocenter-properties"
+          "task": "Write the angles at A and D as 90 degrees minus an angle of ABD."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -49056,7 +49054,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2009-hmmt-february-combinatorics-5": {
-    "practiceCard": "numeral-as-polynomial",
+    "practiceCard": "generating-function-method",
     "insight": "The binary digits of n turn the sum into a product of four brackets.",
     "check": "The largest term is 2^15 with a plus sign, since 15 has four digits 1.",
     "diagnostic": {
@@ -49065,7 +49063,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "recognition": {
           "label": "Seeing a product",
           "task": "Write 2^n as a product over the binary digits of n.",
-          "card": "numeral-as-polynomial"
+          "card": "generating-function-method"
         },
         "starting": {
           "label": "Tracking the signs",
@@ -49471,7 +49469,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "concept": {
           "label": "Finding the radius",
           "task": "Put the two opposite points on BC and compare with AB = 6.",
-          "card": "triangle-similarity"
+          "card": "line-forms"
         },
         "carelessness": {
           "label": "Cutting out the segment",
@@ -51316,7 +51314,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2002-hmmt-february-geometry-4": {
-    "practiceCard": "constructive-counting",
+    "practiceCard": "bound-and-construct",
     "insight": "Two committees without a common member already force four more.",
     "check": "With four professors, the committee without a common member to {1, 2} is {3, 4}.",
     "diagnostic": {
@@ -51328,8 +51326,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "concept": {
           "label": "Mixed pairs",
-          "task": "Say why different mixed pairs are on different committees.",
-          "card": "constructive-counting"
+          "task": "Say why different mixed pairs are on different committees."
         },
         "connect": {
           "label": "An example with six",
@@ -55207,7 +55204,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "carelessness": {
           "label": "Placing the primes",
           "task": "Compare the ways to pair 2, 3, 5 and 7.",
-          "card": "rearrangement"
+          "card": "bound-and-construct"
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -56895,7 +56892,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2022-bmt-algebra-1": {
-    "practiceCard": "first-order-recurrence",
+    "practiceCard": "defined-operation",
     "insight": "The first step gives back 20, so all the later steps do too.",
     "check": "12a - 220 = a has the solution a = 20, so 20 does not change.",
     "diagnostic": {
@@ -56904,12 +56901,12 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "Reading the operation",
           "task": "Compute 20 ◇ 22 from the definition.",
-          "card": "first-order-recurrence"
+          "card": "defined-operation"
         },
         "concept": {
           "label": "Repeating the step",
           "task": "Compare the result with the number you started from.",
-          "card": "first-order-recurrence"
+          "card": "defined-operation"
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -58604,8 +58601,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "concept": {
           "label": "Finding the ratio",
-          "task": "Find EC from the sides of the parallelogram.",
-          "card": "parallelogram-vertices"
+          "task": "Find EC from the sides of the parallelogram."
         },
         "recognition": {
           "label": "Finding FD",
@@ -59581,7 +59577,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1987-ahsme-14": {
-    "practiceCard": "coordinate-bash",
+    "practiceCard": "area-by-pieces",
     "insight": "The area of triangle AMN can be found in two ways.",
     "check": "The angle is about 36.9 degrees, and the other two angles at A are 26.6 degrees each.",
     "diagnostic": {
@@ -59594,7 +59590,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "concept": {
           "label": "Finding the area",
           "task": "Subtract three right triangles from the square.",
-          "card": "coordinate-bash"
+          "card": "area-by-pieces"
         },
         "recognition": {
           "label": "Using the sine formula",
@@ -63070,7 +63066,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1973-ahsme-18": {
-    "practiceCard": "divisibility-rules",
+    "practiceCard": "modular-basics",
     "insight": "Look at the three consecutive numbers p - 1, p, p + 1.",
     "check": "p = 5 gives 24, p = 7 gives 48 and p = 11 gives 120.",
     "diagnostic": {
@@ -63083,7 +63079,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "concept": {
           "label": "Finding the factor 8",
           "task": "Use that p is odd.",
-          "card": "divisibility-rules"
+          "card": "modular-basics"
         },
         "recognition": {
           "label": "Finding the factor 3",
@@ -63435,7 +63431,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1972-ahsme-18": {
-    "practiceCard": "similar-figures-ratios",
+    "practiceCard": "triangle-similarity",
     "insight": "The diagonals of a trapezoid divide each other in the ratio of the bases.",
     "check": "AE is then 22/3, twice as long.",
     "diagnostic": {
@@ -63444,7 +63440,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "Finding similar triangles",
           "task": "Compare the triangles on the two bases.",
-          "card": "similar-figures-ratios"
+          "card": "triangle-similarity"
         },
         "concept": {
           "label": "Dividing the diagonal",
@@ -67731,7 +67727,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1960-ahsme-19": {
-    "practiceCard": "divisibility-rules",
+    "practiceCard": "modular-basics",
     "insight": "Write the sum of consecutive integers with the first one.",
     "check": "10 + 11 + 12 + 13 = 46.",
     "diagnostic": {
@@ -67740,7 +67736,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "Testing three numbers",
           "task": "Say by which number the sum is divisible.",
-          "card": "divisibility-rules"
+          "card": "modular-basics"
         },
         "concept": {
           "label": "Testing four consecutive integers",
@@ -67749,7 +67745,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "recognition": {
           "label": "Testing even and odd integers",
           "task": "Say by which number the sum is divisible.",
-          "card": "divisibility-rules"
+          "card": "modular-basics"
         },
         "different": {
           "label": "I attempted a different approach.",
