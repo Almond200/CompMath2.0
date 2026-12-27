@@ -8078,6 +8078,67 @@
     return planeFig({ pts: { A, B, C, D }, polys: [["A B D", ACC, ACCS], ["A D C", GLD, GLDS]], cap: "ABD is equilateral.", ok: eq(dist(A, D), 3) }, 440, 330);
   })();
 
+  PROB["2018-bmmt-individual-4"] = (() => {
+    const s = [[0, 0], [0, 6], [4, 0]], u = [[7, 0], [7, 9], [13, 0]];
+    return planeFig({ pts: { a: s[0], b: s[1], c: s[2], d: u[0], e: u[1], f: u[2] }, quiet: ["a", "b", "c", "d", "e", "f"], polys: [["a b c", FNT, ACCS], ["d e f", FNT, GLDS]], segs: [["a", "b", ACC, 2.4], ["d", "e", GLD, 2.4]], right: [["a", "b", "c"], ["d", "e", "f"]], lens: [["a", "b", "6 ft", 1, 18], ["a", "c", "4 ft", -1, 14], ["d", "f", "6 ft", -1, 14], ["d", "e", "?", 1, 12]], cap: "Heights and shadows at the same time", ok: eq(6 / 4, 9 / 6) }, 480, 320);
+  })();
+
+  PROB["2015-bmmt-individual-11"] = (() => {
+    const h = Math.sqrt(3) / 2, A = [0, 0], B = [1, 0], C = [0.5, h], arc = (O, a) => Array.from({ length: 31 }, (_, i) => onC(O, 1, a + 2 * i)), out = [...arc(A, 0), ...arc(B, 120), ...arc(C, 240)], O = [1.9, 0.42];
+    return planeFig({ pts: { A, B, C }, polys: [], circles: [[O, 0.5, DIM, 1.9]], more: at => [poly(out.map(at), ACC, 1.9, ACCS), poly([A, B, C].map(at), DIM, 1.5, "none"), dot(at(A)), dot(at(B)), dot(at(C)), seg(at([1.4, 0.42]), at([2.4, 0.42]), GLD, 1.6)], place: { A: [-10, 4], B: [10, 4], C: [0, -12] }, cap: "Each arc has its center at the opposite corner. AB equals the diameter of the circle.", ok: eq(dist(A, C), 1) }, 540, 300);
+  })();
+
+  PROB["2015-bmmt-individual-13"] = (() => {
+    const q = Math.sqrt(2), A = [0, 4 * q], B = [4 * q, 4 * q], C = [4 * q, 0], D = [0, 0], P = [3.6, 4.5];
+    return planeFig({ pts: { A, B, C, D, P }, polys: [["A B C D", DIM]], segs: [["P", "A", ACC, 1.7], ["P", "B", ACC, 1.7], ["P", "C", GLD, 1.7], ["P", "D", ACC, 1.7]], lens: [["A", "P", "5", -1, 11], ["P", "D", "7", -1, 11], ["P", "C", "?", 1, 11]], place: { P: [-10, -12] }, cap: "PB = 1. Not to scale.", ok: eq(dist(A, B), dist(B, C)) }, 380, 380);
+  })();
+
+  PROB["2014-bmmt-individual-7"] = (() => {
+    const q = 2 * Math.sqrt(2), C = [0, 0], B = [0, 4], D = [4, 0], E = [4 + q, q], A = [4.6, 6.2];
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C D E", DIM, ACCS]], segs: [["B", "E", GLD, 1.9]], right: [["C", "B", "D"]], arcs: [["D", "C", "E", 18, "135°"]], lens: [["B", "C", "4", 1, 12], ["C", "D", "4", 1, 13], ["D", "E", "4", 1, 13]], cap: "The position of A is not given.", ok: eq(dist(D, E), 4) }, 420, 390);
+  })();
+
+  PROB["2014-bmmt-individual-9"] = (() => {
+    const A = [-1, 5], B = [3, 8], C = [3, -1], D = [-1, -2];
+    return planeFig({ pts: { a: A, b: B, c: C, d: D, x: [-3.4, 0], X: [5.4, 0], y: [0, -3], Y: [0, 9] }, quiet: ["a", "b", "c", "d", "x", "X", "y", "Y"], more: at => [seg(at([-3.4, 0]), at([5.4, 0]), FNT, 1.4), seg(at([0, -3]), at([0, 9]), FNT, 1.4), poly([A, B, C, D].map(at), ACC, 1.9, ACCS), ...[A, B, C, D].map(p => dot(at(p))), txt(at([-2.1, 5.2]), "(−1, 5)", DIM, 12), txt(at([4, 8.1]), "(3, 8)", DIM, 12), txt(at([4.2, -1.3]), "(3, −1)", DIM, 12), txt(at([-2.3, -2.2]), "(−1, −2)", DIM, 12)], cap: "", ok: eq(A[0], D[0]) && eq(B[0], C[0]) }, 380, 470);
+  })();
+
+  PROB["2014-bmmt-individual-14"] = (() => {
+    const v = k => onC([0, 0], 6, 120 - 60 * k), A = v(0), B = v(1), C = v(2), D = v(3), E = v(4), F = v(5), O = [0, 0];
+    return planeFig({ pts: { A, B, C, D, E, F, O }, polys: [["A B O D E", ACC, ACCS], ["A B C D E F", DIM]], place: { O: [14, 0] }, cap: "The pentagon ABODE is blue. AB = 6.", ok: eq(dist(A, B), 6) }, 420, 400);
+  })();
+
+  PROB["2014-bmmt-individual-17"] = (() => {
+    const W = 440, H = 300, cx = 220, k = 20, y0 = 130, y1 = y0 + 3 * k * 1.5, R = 8 * k, r = 4 * k, e = 0.2;
+    const el = (y, a) => `<ellipse cx="${cx}" cy="${y}" rx="${a}" ry="${a * e}" fill="none" stroke="${DIM}" stroke-width="1.8"/>`;
+    return wrap(W, H, [poly([[cx - r, y0], [cx + r, y0], [cx + R, y1], [cx - R, y1]], "none", 0, ACCS), el(y0, r), el(y1, R), seg([cx - r, y0], [cx - R, y1], DIM, 1.8), seg([cx + r, y0], [cx + R, y1], DIM, 1.8), seg([cx, y0], [cx + r, y0], ACC, 1.8), seg([cx, y1], [cx + R, y1], ACC, 1.8), seg([cx, y0], [cx, y1], GLD, 1.8), txt([cx + r / 2, y0 + 11], "4", ACC, 13), txt([cx + R / 2, y1 - 7], "8", ACC, 13), txt([cx - 12, (y0 + y1) / 2 + 4], "3", GLD, 13), cap(W, H, "The frustum. The heights are stretched a little." + MM(eq(R, 2 * r)))]);
+  })();
+
+  PROB["2014-bmmt-individual-18"] = (() => {
+    const A = [2, -1], B = [3, 6], C = [6, 10], D = [5, -2];
+    return planeFig({ pts: { A, B, C, D, x: [0, 0], X: [8, 0], y: [0, -3], Y: [0, 11] }, quiet: ["x", "X", "y", "Y"], segs: [["x", "X", FNT, 1.4], ["y", "Y", FNT, 1.4], ["A", "C", GLD, 1.7], ["B", "D", GLD, 1.7]], polys: [["A B C D", DIM, ACCS]], cap: "The quadrilateral with its two diagonals", ok: true }, 340, 470);
+  })();
+
+  PROB["2013-bmmt-individual-11"] = (() => {
+    const B = [0, 0], C = [10, 0], A = [3.6, 4.8], D = [3.6, 0];
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C", DIM, ACCS]], segs: [["A", "D", GLD, 1.8]], right: [["A", "B", "C"], ["D", "A", "C"]], lens: [["A", "B", "6", 1, 12], ["A", "C", "8", -1, 12]], cap: "", ok: eq(dist(A, B), 6) && eq(dist(A, C), 8) }, 480, 290);
+  })();
+
+  PROB["2013-bmmt-individual-17"] = (() => {
+    const B = [0, 0], C = [4, 0], M = [2, 0], A = [1, Math.sqrt(3)];
+    return planeFig({ pts: { A, B, C, M }, polys: [["A B C", DIM, ACCS]], segs: [["A", "M", GLD, 1.8]], arcs: [["C", "A", "B", 30, "30°"]], lens: [["B", "M", "2", 1, 13], ["M", "C", "2", 1, 13], ["A", "M", "2", -1, 11]], cap: "", ok: eq(dist(A, M), 2) }, 460, 270);
+  })();
+
+  PROB["2012-bmmt-individual-1"] = (() => {
+    const P = [0, 9], Q = [4, 0];
+    return planeFig({ pts: { p: P, q: Q, x: [-4, 0], X: [7, 0], y: [0, -2], Y: [0, 11], u: [-0.6, 10.35], w: [4.7, -1.575] }, quiet: ["p", "q", "x", "X", "y", "Y", "u", "w"], more: at => [seg(at([-4, 0]), at([7, 0]), FNT, 1.4), seg(at([0, -2]), at([0, 11]), FNT, 1.4), seg(at([-0.6, 10.35]), at([4.7, -1.575]), ACC, 2), dot(at(P)), dot(at(Q)), txt(at([-1.6, 8.7]), "(0, 9)", DIM, 13), txt(at([5.4, 0.6]), "(4, 0)", DIM, 13)], cap: "The graph of x/4 + y/9 = 1", ok: eq(10.35, 9 + 0.6 * 9 / 4) }, 380, 420);
+  })();
+
+  PROB["2012-bmmt-individual-19"] = (() => {
+    const t = Math.PI / 180, D = [37 * Math.cos(110 * t), -37 * Math.sin(110 * t)], A = [0, 0], B = [13, 0], C = add(B, D), F = [D[1] / Math.tan(-55 * t), D[1]], E = [D[1] / Math.tan(-145 * t), D[1]];
+    return planeFig({ pts: { A, B, C, D, E, F }, polys: [["A B C D", DIM, ACCS]], segs: [["E", "F", FNT, 1.6], ["A", "E", GLD, 1.8], ["A", "F", ACC, 1.8]], lens: [["A", "B", "13", -1, 12], ["B", "C", "37", -1, 14]], place: { D: [0, 17], C: [0, 17] }, cap: "k is the line AE, and l is the line AF.", ok: true }, 520, 330);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
