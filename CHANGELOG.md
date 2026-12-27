@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**A loose guide to the Elo ranges (Claude, 2026-12-27; asked for by the owner).** DIFFICULTY-RATINGS.md, "What each range is like", describes what solving a problem of each range is like, from 100 to above 3500, where it usually sits in recent papers and a typical problem. It rests on the AMC, AIME and HMMT papers of 2020 to 2026, and a table shows how much harder the same question numbers have become. It helps when a comparison is vague and never decides alone. No rating changed.
+
 **The rules for working on a problem put straight, and the mistakes of the rules audit repaired (Claude, 2026-12-27; asked for by the owner).** An audit of the documents, the textbooks, the cards and the answer keys found rules that disagreed and some wrong statements. No rating changed and no solution was written.
 - *One list of steps:* CONVENTIONS §11, "Finishing a problem", is the only list of what a new or edited problem needs, figures included. The other files link to it.
 - *One rule for ratings:* DIFFICULTY-RATINGS.md opens with it. A rating stays unless it is way off after two separate judgments. Ratings from LIVE and from official solve counts are never changed, only listed for the owner. The ten reference problems are gone.
