@@ -45720,5 +45720,887 @@
       "elo": 1780,
       "reason": "Keep 1780: the foot of the perpendicular is the midpoint of LK."
     }
+  },
+  "2021-cmimc-algebra-and-number-theory-division-1-4": {
+    "subject": "geometry",
+    "verification": "A computer minimized the length over all points of the parabola: 5.07107.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2021_AlgNT_D1.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-cmimc-algebra-and-number-theory-division-1-8": {
+    "subject": "algebra",
+    "verification": "For v = 2, 7 and 26 a computer found the rational combination, and for the other v up to 30 the discriminant is not a square.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 3200,
+      "elo": 3200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-cmimc-combinatorics-and-computer-science-division-1-5": {
+    "subject": "combinatorics",
+    "verification": "A computer tiled 2 by n rectangles for n = 2, 4, 6, 8, 10; the numbers of multisets agree with the parity rule.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2700,
+      "elo": 2700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-cmimc-combinatorics-and-computer-science-division-1-8": {
+    "subject": "combinatorics",
+    "verification": "A computer listed the graphs reachable from one edge with up to 5 vertices; H and its complement are both reachable only for n = 3 and 4. From a triangle the least n is 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 3200,
+      "elo": 3200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-cmimc-combinatorics-and-computer-science-division-2-1": {
+    "subject": "combinatorics",
+    "verification": "The bound was checked by hand, and a computer played the 18 moves without two kings on one square.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-cmimc-combinatorics-and-computer-science-division-2-4": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all orders for sizes 0 to 2; the probability is 5/12, as the formula says.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-cmimc-geometry-division-1-1": {
+    "subject": "geometry",
+    "verification": "The region was measured in coordinates by computer: 6.28319.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2021_Geo_D1.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-cmimc-geometry-division-1-6": {
+    "subject": "geometry",
+    "verification": "In coordinates AC/BC = 0.604938, which is 49/81.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2021_Geo_D1.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2900,
+      "elo": 2900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-cmimc-geometry-division-1-7": {
+    "subject": "geometry",
+    "verification": "For the ellipse with a = 12.5 and focus distance 8.5, a computer drew several pairs of perpendicular tangents; the meeting points are all 15.5 from the center.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2021_Geo_D1.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3000,
+      "elo": 3000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-cmimc-geometry-division-1-8": {
+    "subject": "geometry",
+    "verification": "For two triangles a computer built the excircles and the circle; O is on the altitude, the circles touch, and the ratio of the areas equals KD/JD.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2021_Geo_D1.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3300,
+      "elo": 3300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-cmimc-geometry-division-2-1": {
+    "subject": "geometry",
+    "verification": "In coordinates XY is the root of 400 + 441, which is 29.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2021_Geo_D2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-cmimc-geometry-division-2-3": {
+    "subject": "geometry",
+    "verification": "In coordinates with these angles the distance is 2.00000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2021_Geo_D2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-cmimc-geometry-division-2-4": {
+    "subject": "geometry",
+    "verification": "The volume for 228 degrees was integrated numerically: 194.779, which is 62 pi.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2021_Geo_D2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-cmimc-geometry-division-2-5": {
+    "subject": "geometry",
+    "verification": "The region was counted on a fine grid by computer: 9.3416, and the formula gives 9.3416.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2021_Geo_D2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-algebra-and-number-theory-division-1-2": {
+    "subject": "algebra",
+    "verification": "For the box 4, 7, 10 the six fees are 7.80, 8.10, 8.10, 8.70, 8.70 and 9.00.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_AlgNT_D1.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-algebra-and-number-theory-division-1-3": {
+    "subject": "number theory",
+    "verification": "A computer tested all N from 1 on; the first that works is 485.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-algebra-and-number-theory-division-1-4": {
+    "subject": "algebra",
+    "verification": "The equation was solved by computer; the absolute values are 0 for all solutions except z = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-algebra-and-number-theory-division-1-5": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the a up to 2022 with an odd binomial coefficient: 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-algebra-and-number-theory-division-1-7": {
+    "subject": "combinatorics",
+    "verification": "A computer wrote the squares in base 43: 42 digits equal 42 for n = 923 and 43 for n = 924.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 3100,
+      "elo": 3100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-algebra-and-number-theory-division-1-8": {
+    "subject": "algebra",
+    "verification": "With the example a computer gets the bound 0.3404 for n = 200, close to the limit 0.33871.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 3300,
+      "elo": 3300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-algebra-and-number-theory-division-2-1": {
+    "subject": "algebra",
+    "verification": "With total times of 20 and 30 minutes they meet after 1/(1/20 + 1/30) = 12 minutes.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_AlgNT_D2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-algebra-and-number-theory-division-2-2": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all three-digit numbers with these products; only 842, 751 and 933 fit.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_AlgNT_D2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-algebra-and-number-theory-division-2-5": {
+    "subject": "algebra",
+    "verification": "With numerical roots the product is 20.00000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_AlgNT_D2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-algebra-and-number-theory-division-2-7": {
+    "subject": "algebra",
+    "verification": "For p = 1, q = 2, r = 4 a computer found the roots; the sum is 10 and the product 32.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_AlgNT_D2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2500,
+      "elo": 2500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-combinatorics-and-computer-science-division-1-1": {
+    "subject": "combinatorics",
+    "verification": "The 256 ways were listed by computer; 36 end in the center.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_ComboCS_D1.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-combinatorics-and-computer-science-division-1-4": {
+    "subject": "combinatorics",
+    "verification": "A computer solved the recursion for the expected numbers exactly: 269/32.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_ComboCS_D1.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-combinatorics-and-computer-science-division-1-5": {
+    "subject": "combinatorics",
+    "verification": "A computer played the full game for up to 5 bulbs and got the same numbers 0, 2, 4, 5, 6 as the recursion; the recursion gives 4084.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-combinatorics-and-computer-science-division-1-6": {
+    "subject": "combinatorics",
+    "verification": "The recursion for the expected numbers gives E - 2n/7 = 0.4761905 for n = 299, which is 10/21.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2700,
+      "elo": 2700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-combinatorics-and-computer-science-division-1-7": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the orders for 3, 6, 9 and 12 students: 2, 28, 980 and 63700.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2900,
+      "elo": 2900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-combinatorics-and-computer-science-division-1-8": {
+    "subject": "combinatorics",
+    "verification": "A computer found p exactly; it differs from 77/689 by about 2.2 times 10^(-13).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 3100,
+      "elo": 3100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-combinatorics-and-computer-science-division-2-1": {
+    "subject": "combinatorics",
+    "verification": "All 64 pairs of steps were listed; 24 of them end at this distance.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_ComboCS_D2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-combinatorics-and-computer-science-division-2-3": {
+    "subject": "geometry",
+    "verification": "A computer listed all partitions: 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: a 3 by 3 grid cut into bars and L pieces"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_ComboCS_D2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-combinatorics-and-computer-science-division-2-4": {
+    "subject": "combinatorics",
+    "verification": "The recursion was run for 12 laps with fractions; the value is 2/3 after every lap.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_ComboCS_D2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-combinatorics-and-computer-science-division-2-5": {
+    "subject": "combinatorics",
+    "verification": "For first to 2, 3 and 4 wins a computer listed all sequences; the counts agree with the same formula.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_ComboCS_D2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-geometry-division-1-1": {
+    "subject": "geometry",
+    "verification": "In coordinates Q = (40, 9), and 52 - 41 = 11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_Geo_D1.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-geometry-division-1-2": {
+    "subject": "geometry",
+    "verification": "With the sides 31.524 and 51.524 in coordinates, DE = 45.000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_Geo_D1.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-geometry-division-1-3": {
+    "subject": "geometry",
+    "verification": "A computer found the circle and the touching point in coordinates; the ratio is 0.533333.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_Geo_D1.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-geometry-division-1-4": {
+    "subject": "geometry",
+    "verification": "In coordinates the circle through A, B and D also passes through F, and its area is 7.9587.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_Geo_D1.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-geometry-division-1-8": {
+    "subject": "geometry",
+    "verification": "With O = (0, 0) and E = (6, 0) a computer checked every condition; the area is 11.9059.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_Geo_D1.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3200,
+      "elo": 3200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-geometry-division-2-1": {
+    "subject": "geometry",
+    "verification": "The corner coordinates were put into the shoelace formula: 500.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_Geo_D2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-geometry-division-2-4": {
+    "subject": "geometry",
+    "verification": "In coordinates the distance is 6.9282, which is 4 root 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_Geo_D2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-cmimc-geometry-division-2-5": {
+    "subject": "geometry",
+    "verification": "With t = 0.641742 in coordinates, XY = 4.00000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2022_Geo_D2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   }
 }

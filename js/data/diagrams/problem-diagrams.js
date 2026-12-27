@@ -7452,7 +7452,7 @@
   PROB["2017-cmimc-geometry-9"] = (() => {
     const q = Math.sqrt(29), d = Math.acos(3 / 2 / q), e = Math.acos(7 / 2 / q), A0 = onC([0, 0], q, 90), D0 = onC([0, 0], q, 90 + 2 * e / deg), E0 = onC([0, 0], q, 90 - 2 * d / deg), H = add(add(A0, D0), E0);
     const P = level({ A: A0, D: D0, E: E0, O: H, B: mirror(A0, D0, H), C: mirror(A0, E0, H) }), F = foot(P.A, P.B, P.C), Q = secondHit(P.O, P.A, F), w = circumcenterOf(P.B, P.O, P.C), R = dist(P.O, P.A);
-    return planeFig({ pts: { ...P, Q }, polys: [["A B C", DIM, ACCS]], circles: [[P.O, R, FNT, 1.7], [w, dist(w, P.O), GLD, 1.7]], segs: [["A", "D", DIM, 1.6], ["A", "E", DIM, 1.6], ["D", "E", ACC, 1.8], ["A", "Q", ACC, 2], ["O", "D", GLD, 1.8], ["O", "E", GLD, 1.8]], lens: [["O", "D", "3", 1, 9], ["O", "E", "7", 1, 9]], cap: "The lines AQ, BC and DE meet in one point.", ok: eq(dist(F, foot(F, P.D, P.E)), 0) && eq(dist(P.O, P.D), 3) && eq(dist(P.O, P.E), 7) && eq(dist(P.O, P.B), R) && eq(dist(w, P.D), dist(w, P.O)) && eq(dist(P.A, Q), 2 * q) }, 440, 440, 24);
+    return planeFig({ pts: { ...P, Q }, polys: [["A B C", DIM, ACCS]], circles: [[P.O, R, FNT, 1.7], [w, dist(w, P.O), GLD, 1.7]], segs: [["A", "E", DIM, 1.6], ["D", "E", ACC, 1.8], ["A", "Q", ACC, 2], ["O", "D", GLD, 1.8], ["O", "E", GLD, 1.8]], lens: [["O", "D", "3", 1, 9], ["O", "E", "7", 1, 9]], cap: "The lines AQ, BC and DE meet in one point.", ok: eq(dist(F, foot(F, P.D, P.E)), 0) && eq(dist(P.O, P.D), 3) && eq(dist(P.O, P.E), 7) && eq(dist(P.O, P.B), R) && eq(dist(w, P.D), dist(w, P.O)) && eq(dist(P.A, Q), 2 * q) }, 440, 440, 24);
   })();
 
   PROB["2017-cmimc-geometry-10"] = (() => {
@@ -7473,7 +7473,7 @@
   PROB["2018-cmimc-geometry-9"] = (() => {
     const X = [6, Math.sqrt(45)], A = [0, 0], B = [8, 0], Y = [-12, 0], el = (P, Q, s) => { const m = mid(P, Q), c = dist(P, Q) / 2, a = s / 2, b = Math.sqrt(a * a - c * c), u = norm(sub(Q, P)), v = [-u[1], u[0]]; return Array.from({ length: 121 }, (_, i) => add(m, add(mul(u, a * Math.cos(i * Math.PI / 60)), mul(v, b * Math.sin(i * Math.PI / 60))))); };
     const e1 = el(X, A, 15), e2 = el(X, B, 17), t1 = mid(X, [0, 15]), t2 = mid(X, [0, -15]), far = (p, k) => add(Y, mul(norm(sub(p, Y)), k)), box = [...e1, ...e2], lo = f => Math.min(...box.map(f)), hi = f => Math.max(...box.map(f));
-    return planeFig({ pts: { X, "X₁": A, "X₂": B, Y, a: far(t1, 27), b: far(t2, 24), c: [lo(p => p[0]), lo(p => p[1])], d: [hi(p => p[0]), hi(p => p[1])] }, quiet: ["a", "b", "c", "d"], segs: [["Y", "a", DIM, 1.8], ["Y", "b", DIM, 1.8], ["X₁", "X₂", FNT, 1.5], ["X", "X₁", FNT, 1.5], ["X", "X₂", FNT, 1.5], ["Y", "X", GLD, 1.8]], lens: [["X₁", "X₂", "8", -1, 10], ["X", "X₂", "7", 1, 9], ["X", "X₁", "9", -1, 9]], more: at => [pline(e1.map(at), ACC, 2), pline(e2.map(at), DIM, 2)], cap: "The first ellipse is blue. The tangents meet at Y.", ok: eq(dist(X, A), 9) && eq(dist(X, B), 7) }, 440, 330, 20);
+    return planeFig({ pts: { X, "X₁": A, "X₂": B, Y, a: far(t1, 27), b: far(t2, 24), c: [lo(p => p[0]), lo(p => p[1])], d: [hi(p => p[0]), hi(p => p[1])] }, quiet: ["a", "b", "c", "d"], segs: [["Y", "a", DIM, 1.8], ["Y", "b", DIM, 1.8], ["Y", "X₂", FNT, 1.5], ["X", "X₁", FNT, 1.5], ["X", "X₂", FNT, 1.5], ["Y", "X", GLD, 1.8]], lens: [["X₁", "X₂", "8", -1, 10], ["X", "X₂", "7", 1, 9], ["X", "X₁", "9", -1, 9]], more: at => [pline(e1.map(at), ACC, 2), pline(e2.map(at), DIM, 2)], cap: "The first ellipse is blue. The tangents meet at Y.", ok: eq(dist(X, A), 9) && eq(dist(X, B), 7) }, 440, 330, 20);
   })();
 
   // ---- CMIMC 2019 and 2020 ---------------------------------------------------------------------
@@ -7516,6 +7516,97 @@
   PROB["2020-cmimc-geometry-9"] = (() => {
     const O = [0, 0], B = onC(O, 1, 220), C = onC(O, 1, 320), A = onC(O, 1, 100), md = mid(B, C), P = mul(md, 1 / (md[0] ** 2 + md[1] ** 2)), pb = (X, Y) => { const m = mid(X, Y), v = sub(Y, X); return [m, add(m, [-v[1], v[0]])]; }, M = lineInt(A, B, ...pb(A, C)), N = lineInt(A, C, ...pb(A, B));
     return planeFig({ pts: { A, B, C, M, N, P }, polys: [["A B C", DIM, ACCS], ["P M N", GLD, GLDS]], circles: [[O, 1, FNT, 1.6]], segs: [["C", "M", ACC, 1.6], ["B", "N", ACC, 1.6], ["P", "B", DIM, 1.8], ["P", "C", DIM, 1.8]], lens: [["P", "B", "5", -1, 10]], cap: "AM = MC and AN = NB. PB and PC are tangents. Not to scale.", ok: eq(dist(M, A), dist(M, C)) && eq(dist(N, A), dist(N, B)) && eq(dist(P, B) ** 2 + 1, dist(P, O) ** 2) }, 420, 460, 24);
+  })();
+
+  // ---- CMIMC 2021 and 2022 ---------------------------------------------------------------------
+
+  const inner = (u, v) => u[0] * v[0] + u[1] * v[1];
+
+  PROB["2021-cmimc-algebra-and-number-theory-division-1-4"] = PROB["2021-cmimc-algebra-and-number-theory-division-2-8"] = (() => {
+    const par = Array.from({ length: 49 }, (_, i) => { const x = -4 + i * 0.25; return [x, x * x / 8]; });
+    return planeFig({ pts: { A: [7, 3], x0: [-5, 0], x1: [9, 0], y0: [0, -1], y1: [0, 6.5] }, quiet: ["x0", "x1", "y0", "y1"], names: { A: "(7, 3)" }, segs: [["x0", "x1", FNT, 1.6], ["y0", "y1", FNT, 1.6]], more: at => [pline(par.map(at), ACC, 2), dot(at([7, 3]), GLD, 4), txt(add(at([-4, 2]), [10, -10]), "y = x²/8", ACC, 13)], cap: "Find the shortest path from (7, 3) to the parabola and then to the x-axis.", ok: eq(Math.hypot(7, 1), 5 * Math.SQRT2) }, 460, 300);
+  })();
+
+  PROB["2021-cmimc-geometry-division-1-1"] = PROB["2021-cmimc-geometry-division-2-2"] = (() => {
+    const O = [0, 0], a = r => (from, to) => Array.from({ length: 21 }, (_, i) => onC(O, r, from + (to - from) * i / 20)), A = O, B = [8, 0], C = [10, 0], B1 = onC(O, 8, 20), C1 = onC(O, 10, -20);
+    return planeFig({ pts: { A, B, C, B1, C1 }, names: { B1: "B′", C1: "C′" }, more: at => [poly([...a(8)(20, 0), C].map(at), ACC, 1.8, ACCS), poly([B, ...a(10)(0, -20)].map(at), ACC, 1.8, ACCS)], segs: [["A", "B1", DIM, 1.7], ["A", "C1", DIM, 1.7], ["A", "C", DIM, 1.7]], arcs: [["A", "B", "B1", 62, "20°"], ["A", "C", "C1", 74, "20°"]], place: { B: [-6, -10] }, cap: "AB = 8 and BC = 2. The two curves are arcs about A.", ok: eq(dist(A, B1), 8) && eq(dist(A, C1), 10) }, 480, 350);
+  })();
+
+  PROB["2021-cmimc-geometry-division-1-6"] = (() => {
+    const X = [0, 0], q = Math.cos(35 * deg), O1 = onC(X, 42, 247.5), A = onC(X, 84 * q, 282.5), B = onC(X, 108 * q, 317.5), O2 = onC(X, 54, 352.5), P = lineInt(A, O2, B, O1), C = lineInt(X, P, A, B);
+    return planeFig({ pts: { X, A, B, O1, O2, P, C }, names: { O1: "O₁", O2: "O₂" }, circles: [[O1, 42, ACC, 1.6], [O2, 54, GLD, 1.6]], segs: [["O1", "X", DIM, 1.6], ["O2", "X", DIM, 1.6], ["X", "A", DIM, 1.8], ["X", "B", DIM, 1.8], ["A", "B", DIM, 1.8], ["A", "O2", FNT, 1.6], ["B", "O1", FNT, 1.6], ["X", "C", GRN, 1.8]], arcs: [["X", "O1", "A", 26, ""], ["X", "A", "B", 32, ""], ["X", "B", "O2", 26, ""]], place: { X: [0, -12], O1: [-13, 0], P: [12, -2] }, cap: "The three marked angles at X are equal. O₁X = 42 and O₂X = 54.", ok: eq(dist(A, C) / dist(B, C), 49 / 81) && eq(dist(O1, A), 42) && eq(dist(O2, B), 54) }, 460, 420);
+  })();
+
+  PROB["2021-cmimc-geometry-division-1-7"] = (() => {
+    const a = 12.5, b = Math.sqrt(84), t = 1.0318772748848795, E = [15.5 * Math.cos(t), 15.5 * Math.sin(t)], p = E[0] / a, q = E[1] / b, w = Math.atan2(q, p), d = Math.acos(1 / Math.hypot(p, q)), el = u => [a * Math.cos(u), b * Math.sin(u)], A = el(w + d), D = el(w - d), Q = mul(E, -1 / Math.hypot(p, q)), P = lineInt(E, A, Q, add(Q, sub(A, D))), M = [0, 0], B = [-8.5, 0], C = [8.5, 0];
+    return planeFig({ pts: { A, B, C, D, E, M, N: mid(A, D), P, Q, G: mid(A, Q) }, polys: [["A B C D E", DIM, ACCS]], segs: [["A", "D", ACC, 1.7], ["E", "P", FNT, 1.6], ["P", "Q", ACC, 1.7], ["E", "Q", GLD, 1.7], ["P", "M", FNT, 1.6], ["A", "Q", FNT, 1.6]], right: [["E", "A", "D"]], place: { M: [11, 9], N: [12, -4], A: [-6, -10] }, cap: "M, N and G are midpoints. PQ is parallel to AD.", ok: eq(dist(A, B), 2 * dist(C, D)) && eq(dist(B, D) + dist(C, D), 25) && eq(dist(Q, B) + dist(Q, C), 25) && eq(inner(sub(A, E), sub(D, E)), 0) }, 460, 420);
+  })();
+
+  PROB["2021-cmimc-geometry-division-1-8"] = (() => {
+    const a = 11.8477, b = 16.6219, c = 8.7093, x = (a * a + c * c - b * b) / (2 * a), A = [x, Math.sqrt(c * c - x * x)], B = [0, 0], C = [a, 0], ex = (u, v, w) => mul(add(add(mul(A, u), mul(B, v)), mul(C, w)), 1 / (u + v + w)), IB = ex(a, -b, c), IC = ex(a, b, -c), w = sub(IB, A), s = (inner(w, w) - IB[1] ** 2) / (2 * w[1] + 2 * IB[1]), O = [x, A[1] + s], J = lineInt(O, IC, B, C), K = lineInt(O, IB, B, C), oth = V => { const v = sub(V, A), k = 2 * inner(sub(O, A), v) / inner(v, v); return add(A, mul(v, k)); };
+    return planeFig({ pts: { A, B, C, O, J, K, IB, IC, X: oth(B), Y: oth(C) }, quiet: ["IB", "IC"], more: at => [["B", IB], ["C", IC]].flatMap(([t, Z]) => [dot(at(Z), DIM, 3.4), txt(add(at(Z), [-19, -6]), "I", DIM, 14), txt(add(at(Z), [-10, -2]), t, DIM, 10)]), polys: [["A B C", DIM, ACCS]], circles: [[IB, IB[1], FNT, 1.5, "none", true], [IC, IC[1], FNT, 1.5, "none", true], [O, s, GLD, 1.8]], segs: [["K", "C", FNT, 1.5], ["K", "IB", ACC, 1.6], ["J", "O", ACC, 1.6], ["IB", "IC", DIM, 1.6], ["A", "X", DIM, 1.4], ["A", "Y", DIM, 1.4]], place: { X: [2, -11], Y: [-13, 2], O: [24, -12], A: [15, 3] }, cap: "The gold circle ω has center O and touches both excircles.", ok: Math.abs(dist(J, K) - 4) < 0.01 && Math.abs(dist(O, IC) - s - IC[1]) < 0.01 }, 600, 480);
+  })();
+
+  PROB["2021-cmimc-geometry-division-2-1"] = (() => {
+    const A = [0, 0], B = [20, 0], C = [0, 21], M = [10, 10.5], r = 14.5;
+    return planeFig({ pts: { A, B, C, M, X: [10, -10.5], Y: [-10, 10.5] }, polys: [["A B C", DIM, ACCS]], circles: [[A, r, ACC, 1.6], [B, r, FNT, 1.5], [C, r, FNT, 1.5]], segs: [["X", "Y", GLD, 2]], right: [["A", "B", "C"]], lens: [["A", "B", "20", 1, 10], ["A", "C", "21", 1, 12]], place: { A: [-10, -9], M: [12, -4] }, cap: "All three circles pass through M, the midpoint of BC.", ok: eq(dist(B, [10, -10.5]), r) && eq(dist(C, [-10, 10.5]), r) }, 440, 440);
+  })();
+
+  PROB["2021-cmimc-geometry-division-2-3"] = (() => {
+    const k = 4, h = k * Math.sin(15 * deg) * Math.cos(15 * deg), D = [0, 0], C = [9, 0], A = [h / Math.tan(75 * deg), h], B = [A[0] + 5, h];
+    return planeFig({ pts: { A, B, C, D, M1: mid(A, B), M2: mid(C, D) }, names: { M1: "M₁", M2: "M₂" }, polys: [["A B C D", DIM, ACCS]], segs: [["M1", "M2", ACC, 2]], arcs: [["C", "B", "D", 46, "15°"], ["D", "C", "A", 18, "75°"]], cap: "AB = 5 and CD = 9 are parallel.", ok: eq(Math.atan2(h, 9 - B[0]) / deg, 15) && eq(dist(mid(A, B), mid(C, D)), 2) }, 480, 210);
+  })();
+
+  PROB["2021-cmimc-geometry-division-2-4"] = (() => {
+    const P = [0, 0], Q = [10, 0], R = [2, 4], S = [8, -4], e = [-1.5, 0], f = [11.5, 0];
+    return planeFig({ pts: { P, Q, R, S, e, f }, quiet: ["P", "Q", "R", "S", "e", "f"], polys: [["P R Q S", DIM, ACCS]], segs: [["e", "f", ACC, 1.8]], right: [["R", "P", "Q"], ["S", "P", "Q"]], lens: [["P", "R", "2√5", 1, 16], ["R", "Q", "4√5", 1, 16]], cap: "The rectangle turns about the line through its diagonal.", ok: eq(dist(P, R), 2 * Math.sqrt(5)) && eq(dist(R, Q), 4 * Math.sqrt(5)) }, 440, 300);
+  })();
+
+  PROB["2021-cmimc-geometry-division-2-5"] = (() => {
+    return planeFig({ pts: { E: [0, 0], S: [1, 0], H: [2 + Math.SQRT2, 0], x0: [-0.6, 0], x1: [4, 0], y0: [0, -0.8], y1: [0, 1.2] }, quiet: ["x0", "x1", "y0", "y1"], names: { E: "start", S: "spider", H: "home" }, segs: [["x0", "x1", FNT, 1.5], ["y0", "y1", FNT, 1.5]], place: { E: [-20, 15], S: [0, 17], H: [0, 17] }, cap: "The start is (0, 0), the spider (1, 0) and the home (2 + √2, 0).", ok: true }, 440, 240);
+  })();
+
+  PROB["2022-cmimc-geometry-division-1-1"] = PROB["2022-cmimc-geometry-division-2-2"] = (() => {
+    const O = [0, 0], A = [52, 0], P = [28, 0], Q = [40, 9], B = mul(Q, 52 / 41);
+    return planeFig({ pts: { O, A, P, Q, B }, circles: [[O, 52, FNT, 1.6]], segs: [["O", "A", DIM, 1.8], ["O", "B", DIM, 1.8], ["Q", "A", ACC, 1.8], ["Q", "P", ACC, 1.8]], lens: [["O", "P", "28", 1, 13], ["Q", "A", "15", 1, 13]], place: { Q: [-4, -11], O: [-10, -4], P: [0, 15], A: [12, 5] }, cap: "The circle has radius 52, and QA = QP = 15.", ok: eq(dist(Q, A), 15) && eq(dist(Q, P), 15) }, 440, 430);
+  })();
+
+  PROB["2022-cmimc-geometry-division-1-2"] = PROB["2022-cmimc-geometry-division-2-3"] = (() => {
+    const c = -10 + Math.sqrt(1725), a = c + 20, B = [0, 0], C = [a, 0], A = onC(B, c, 60), D = onC(B, a, 60), E = [c, 0];
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A E B", GLD, GLDS], ["C D B", ACC, ACCS]], segs: [["A", "C", DIM, 1.8], ["D", "E", GRN, 1.9]], arcs: [["B", "C", "A", 20, "60°"]], lens: [["D", "E", "45", 1, 13]], cap: "CDB and AEB are equilateral triangles.", ok: eq(dist(D, E), 45) && eq(3 * (a - c), 60) }, 420, 380);
+  })();
+
+  PROB["2022-cmimc-geometry-division-1-3"] = PROB["2022-cmimc-geometry-division-2-7"] = (() => {
+    const O = [0, 0], A = [-3, 0], B = [0, -4], m = [-1.5, -2], w = [-0.8, -0.6], ctr = s => add(m, mul(w, s)), f = s => dist(ctr(s), O) - dist(ctr(s), A) - 1;
+    let lo = 0, hi = 60; for (let i = 0; i < 80; i++) { const h = (lo + hi) / 2; if (f(lo) * f(h) <= 0) hi = h; else lo = h; }
+    const Z = ctr(lo), R = dist(Z, A), P = add(O, mul(norm(sub(Z, O)), 1));
+    return planeFig({ pts: { A, B, P }, circles: [[O, 1, DIM, 1.7], [A, 2, DIM, 1.7], [B, 3, DIM, 1.7], [Z, R, ACC, 1.9]], segs: [["P", "A", GLD, 1.8], ["P", "B", GLD, 1.8]], more: at => [txt(at([0, 0.3]), "Γ₁", DIM, 14), txt(at([-3.6, 0.9]), "Γ₂", DIM, 14), txt(at([1.2, -5.2]), "Γ₃", DIM, 14)], cap: "The radii of the three circles are 1, 2 and 3.", ok: eq(dist(P, A) ** 2 / dist(P, B) ** 2, 8 / 15) }, 420, 460);
+  })();
+
+  PROB["2022-cmimc-geometry-division-1-4"] = PROB["2022-cmimc-geometry-division-2-8"] = (() => {
+    const s = Math.sqrt(10), A = [-s / 2, 0], B = [s / 2, 0], C = [0, s * Math.sqrt(3) / 2], E = [Math.SQRT1_2, 0], D = mid(C, E), F = add(E, sub(E, D)), O = [0, -1 / Math.sqrt(30)], R = Math.sqrt(38 / 15);
+    return planeFig({ pts: { A, B, C, D, E, F }, polys: [["A B C", DIM, ACCS]], circles: [[O, R, ACC, 1.8]], segs: [["C", "F", GLD, 1.9]], place: { E: [12, -7], D: [11, -5] }, more: at => [txt(add(at(onC(O, R, 215)), [-11, 8]), "Γ", DIM, 14)], cap: "ABC is equilateral with side √10, and CD = DE = EF.", ok: eq(dist(O, D), R) && eq(dist(O, F), R) && eq(dist(O, A), R) }, 420, 420);
+  })();
+
+  PROB["2022-cmimc-geometry-division-1-8"] = (() => {
+    const O = [0, 0], E = [6, 0], h = Math.sqrt(7), F = [6, 2 * h], C = mid(O, F), A = [3, -h], B = [4, 0], M = mid(B, F);
+    const ce = circumcenterOf(O, E, A), DD = (() => { const v = sub(E, C), k = -2 * inner(C, v) / inner(v, v); return add(C, mul(v, k)); })();
+    return planeFig({ pts: { O, E, F, C, A, B, D: DD }, polys: [["A B C D", DIM, ACCS]], circles: [[O, 4, FNT, 1.6], [ce, dist(ce, O), ACC, 1.7]], segs: [["O", "E", DIM, 1.6], ["O", "F", DIM, 1.6], ["A", "F", DIM, 2], ["D", "E", DIM, 2], ["A", "E", GLD, 1.8], ["C", "E", GLD, 1.8], ["C", "F", GLD, 1.8]], more: at => [dot(at(M), ACC, 3.6)], cap: "The gold segments are 4 long. The blue circle passes through O, D, E and the midpoint of BF.", ok: eq(dist(C, E), 4) && eq(dist(A, E), 4) && eq(dist(DD, O), 4) && eq(dist(ce, DD), dist(ce, O)) && eq(dist(ce, M), dist(ce, O)) }, 460, 460);
+  })();
+
+  PROB["2022-cmimc-geometry-division-2-1"] = (() => {
+    const g = [[1, 0], [2, 0], [2, 1], [3, 1], [3, 2], [2, 2], [2, 3], [1, 3], [1, 2], [0, 2], [0, 1], [1, 1]].map(p => mul(p, 10));
+    return planeFig({ pts: { a: g[0], b: g[1], c: g[2], d: g[4], e: g[9], f: g[7] }, quiet: ["a", "b", "c", "d", "e", "f"], more: at => [poly(g.map(at), DIM, 2, ACCS)], right: [["b", "a", "c"]], lens: [["a", "b", "10", -1, 13]], cap: "Every side is 10.", ok: true }, 360, 360);
+  })();
+
+  PROB["2022-cmimc-geometry-division-2-4"] = (() => {
+    const O = [0, 0], A = [-3, 0], B = [3, 0], C = [9, 0], D = onC(O, 3, Math.acos(1 / 3) / deg), U = circumcenterOf(A, D, C);
+    return planeFig({ pts: { A, B, C, D, U }, circles: [[O, 3, FNT, 1.6], [U, dist(U, A), ACC, 1.6, "none", true]], polys: [["A D C", DIM, ACCS]], more: at => [dot(at(O), DIM, 3), txt(add(at(O), [0, 15]), "O", DIM, 13)], place: { B: [9, 13] }, cap: "CD touches the circle. U is the circumcenter of ADC.", ok: eq(inner(sub(D, O), sub(D, C)), 0) }, 460, 400);
+  })();
+
+  PROB["2022-cmimc-geometry-division-2-5"] = (() => {
+    const t = (11 - Math.sqrt(21)) / 10, B = [0, 0], C = [1, 0], A = [0.5, Math.sqrt(3) / 2], D = [t / (1 + t), 0], M = mid(A, B), N = mid(A, C), X = lineInt(A, B, N, D), Y = lineInt(A, C, M, D);
+    return planeFig({ pts: { A, B, C, D, M, N, X, Y }, polys: [["A B C", DIM, ACCS]], segs: [["X", "A", DIM, 2], ["Y", "C", DIM, 2], ["X", "N", ACC, 1.7], ["Y", "D", ACC, 1.7], ["X", "Y", GLD, 1.8]], lens: [["X", "Y", "4", 1, 13]], cap: "M and N are midpoints, and the triangle has side 1.", ok: eq(dist(X, Y), 4) }, 420, 540);
   })();
 
   // ==== end: CMIMC to UMD ====

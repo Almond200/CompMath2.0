@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Brief solutions for CMIMC 2021 and 2022 (Claude, 2026-12-27; asked for by the owner).** The last 53 CMIMC problems without a solution (42 different ones and their copies in the other division) have one now, so all 140 are done. Each went through the table in CONVENTIONS §11: solved again and checked against the key, cards and topic compared with the solution, a Mark your mistake follow-up, and an entry in the register. 17 geometry problems and their copies have a figure. All keys hold. In two older figures (2017 Geometry 9 and 2018 Geometry 9) labels that ran into a line were moved.
+
 **Brief solutions for Pascal 1998 to 2003 (Claude, 2026-12-27; asked for by the owner).** 113 Pascal problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, together with their copies on the Cayley and Fermat contests. Two copying errors are fixed: 2001 Pascal 22 had the letter T in place of π, and in 2000 Pascal 4 (also Cayley 2 and Fermat 2) two of the five arrows showed as the words "earrow" and "warrow". Every answer key holds. No rating changed.
 
 **Brief solutions for SMT 2023 to 2025 (Claude, 2026-12-27; asked for by the owner).** The last 57 SMT problems (50 different ones and their copies on the General test) that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11. 17 problems printed without a figure have one. Every answer key holds. 2024 Algebra 10 and 2025 Algebra 10 have a full proof that no other case is possible. No rating changed.
