@@ -7539,12 +7539,12 @@
 
   PROB["2021-cmimc-geometry-division-1-7"] = (() => {
     const a = 12.5, b = Math.sqrt(84), t = 1.0318772748848795, E = [15.5 * Math.cos(t), 15.5 * Math.sin(t)], p = E[0] / a, q = E[1] / b, w = Math.atan2(q, p), d = Math.acos(1 / Math.hypot(p, q)), el = u => [a * Math.cos(u), b * Math.sin(u)], A = el(w + d), D = el(w - d), Q = mul(E, -1 / Math.hypot(p, q)), P = lineInt(E, A, Q, add(Q, sub(A, D))), M = [0, 0], B = [-8.5, 0], C = [8.5, 0];
-    return planeFig({ pts: { A, B, C, D, E, M, N: mid(A, D), P, Q, G: mid(A, Q) }, polys: [["A B C D E", DIM, ACCS]], segs: [["A", "D", ACC, 1.7], ["A", "P", FNT, 1.6], ["P", "Q", ACC, 1.7], ["E", "Q", GLD, 1.7], ["P", "M", FNT, 1.6], ["A", "Q", FNT, 1.6]], right: [["E", "A", "D"]], place: { M: [11, 9], N: [12, -4], A: [-6, -10] }, cap: "M, N and G are midpoints. PQ is parallel to AD.", ok: eq(dist(A, B), 2 * dist(C, D)) && eq(dist(B, D) + dist(C, D), 25) && eq(dist(Q, B) + dist(Q, C), 25) && eq(inner(sub(A, E), sub(D, E)), 0) }, 460, 420);
+    return planeFig({ pts: { A, B, C, D, E, M, N: mid(A, D), P, Q, G: mid(A, Q) }, polys: [["A B C D E", DIM, ACCS]], segs: [["A", "D", ACC, 1.7], ["E", "P", FNT, 1.6], ["P", "Q", ACC, 1.7], ["E", "Q", GLD, 1.7], ["P", "M", FNT, 1.6], ["A", "Q", FNT, 1.6]], right: [["E", "A", "D"]], place: { M: [11, 9], N: [12, -4], A: [-6, -10] }, cap: "M, N and G are midpoints. PQ is parallel to AD.", ok: eq(dist(A, B), 2 * dist(C, D)) && eq(dist(B, D) + dist(C, D), 25) && eq(dist(Q, B) + dist(Q, C), 25) && eq(inner(sub(A, E), sub(D, E)), 0) }, 460, 420);
   })();
 
   PROB["2021-cmimc-geometry-division-1-8"] = (() => {
     const a = 11.8477, b = 16.6219, c = 8.7093, x = (a * a + c * c - b * b) / (2 * a), A = [x, Math.sqrt(c * c - x * x)], B = [0, 0], C = [a, 0], ex = (u, v, w) => mul(add(add(mul(A, u), mul(B, v)), mul(C, w)), 1 / (u + v + w)), IB = ex(a, -b, c), IC = ex(a, b, -c), w = sub(IB, A), s = (inner(w, w) - IB[1] ** 2) / (2 * w[1] + 2 * IB[1]), O = [x, A[1] + s], J = lineInt(O, IC, B, C), K = lineInt(O, IB, B, C), oth = V => { const v = sub(V, A), k = 2 * inner(sub(O, A), v) / inner(v, v); return add(A, mul(v, k)); };
-    return planeFig({ pts: { A, B, C, O, J, K, IB, IC, X: oth(B), Y: oth(C) }, names: { IB: "I_B", IC: "I_C" }, polys: [["A B C", DIM, ACCS]], circles: [[IB, IB[1], FNT, 1.5, "none", true], [IC, IC[1], FNT, 1.5, "none", true], [O, s, GLD, 1.8]], segs: [["K", "B", FNT, 1.5], ["K", "IB", ACC, 1.6], ["J", "O", ACC, 1.6], ["IB", "IC", DIM, 1.6], ["A", "X", DIM, 1.4], ["A", "Y", DIM, 1.4]], place: { X: [2, -11], Y: [-13, 2], O: [24, -12], A: [15, 3], IB: [-14, -8], IC: [-14, 2] }, cap: "The gold circle ω has center O and touches both excircles.", ok: Math.abs(dist(J, K) - 4) < 0.01 && Math.abs(dist(O, IC) - s - IC[1]) < 0.01 }, 600, 480);
+    return planeFig({ pts: { A, B, C, O, J, K, IB, IC, X: oth(B), Y: oth(C) }, quiet: ["IB", "IC"], more: at => [["B", IB], ["C", IC]].flatMap(([t, Z]) => [dot(at(Z), DIM, 3.4), txt(add(at(Z), [-19, -6]), "I", DIM, 14), txt(add(at(Z), [-10, -2]), t, DIM, 10)]), polys: [["A B C", DIM, ACCS]], circles: [[IB, IB[1], FNT, 1.5, "none", true], [IC, IC[1], FNT, 1.5, "none", true], [O, s, GLD, 1.8]], segs: [["K", "C", FNT, 1.5], ["K", "IB", ACC, 1.6], ["J", "O", ACC, 1.6], ["IB", "IC", DIM, 1.6], ["A", "X", DIM, 1.4], ["A", "Y", DIM, 1.4]], place: { X: [2, -11], Y: [-13, 2], O: [24, -12], A: [15, 3] }, cap: "The gold circle ω has center O and touches both excircles.", ok: Math.abs(dist(J, K) - 4) < 0.01 && Math.abs(dist(O, IC) - s - IC[1]) < 0.01 }, 600, 480);
   })();
 
   PROB["2021-cmimc-geometry-division-2-1"] = (() => {
@@ -7591,7 +7591,7 @@
   PROB["2022-cmimc-geometry-division-1-8"] = (() => {
     const O = [0, 0], E = [6, 0], h = Math.sqrt(7), F = [6, 2 * h], C = mid(O, F), A = [3, -h], B = [4, 0], M = mid(B, F);
     const ce = circumcenterOf(O, E, A), DD = (() => { const v = sub(E, C), k = -2 * inner(C, v) / inner(v, v); return add(C, mul(v, k)); })();
-    return planeFig({ pts: { O, E, F, C, A, B, D: DD }, polys: [["A B C D", DIM, ACCS]], circles: [[O, 4, FNT, 1.6], [ce, dist(ce, O), ACC, 1.7]], segs: [["O", "E", DIM, 1.6], ["O", "F", DIM, 1.6], ["B", "F", DIM, 1.6], ["C", "E", DIM, 1.6], ["A", "E", GLD, 1.8], ["C", "E", GLD, 1.8], ["C", "F", GLD, 1.8]], more: at => [dot(at(M), ACC, 3.6)], cap: "The gold segments are 4 long. The blue circle passes through O, D, E and the midpoint of BF.", ok: eq(dist(C, E), 4) && eq(dist(A, E), 4) && eq(dist(DD, O), 4) && eq(dist(ce, DD), dist(ce, O)) && eq(dist(ce, M), dist(ce, O)) }, 460, 460);
+    return planeFig({ pts: { O, E, F, C, A, B, D: DD }, polys: [["A B C D", DIM, ACCS]], circles: [[O, 4, FNT, 1.6], [ce, dist(ce, O), ACC, 1.7]], segs: [["O", "E", DIM, 1.6], ["O", "F", DIM, 1.6], ["A", "F", DIM, 2], ["D", "E", DIM, 2], ["A", "E", GLD, 1.8], ["C", "E", GLD, 1.8], ["C", "F", GLD, 1.8]], more: at => [dot(at(M), ACC, 3.6)], cap: "The gold segments are 4 long. The blue circle passes through O, D, E and the midpoint of BF.", ok: eq(dist(C, E), 4) && eq(dist(A, E), 4) && eq(dist(DD, O), 4) && eq(dist(ce, DD), dist(ce, O)) && eq(dist(ce, M), dist(ce, O)) }, 460, 460);
   })();
 
   PROB["2022-cmimc-geometry-division-2-1"] = (() => {
@@ -7606,7 +7606,7 @@
 
   PROB["2022-cmimc-geometry-division-2-5"] = (() => {
     const t = (11 - Math.sqrt(21)) / 10, B = [0, 0], C = [1, 0], A = [0.5, Math.sqrt(3) / 2], D = [t / (1 + t), 0], M = mid(A, B), N = mid(A, C), X = lineInt(A, B, N, D), Y = lineInt(A, C, M, D);
-    return planeFig({ pts: { A, B, C, D, M, N, X, Y }, polys: [["A B C", DIM, ACCS]], segs: [["X", "B", DIM, 1.6], ["Y", "A", DIM, 1.6], ["X", "N", ACC, 1.7], ["Y", "D", ACC, 1.7], ["X", "Y", GLD, 1.8]], lens: [["X", "Y", "4", 1, 13]], cap: "M and N are midpoints, and the triangle has side 1.", ok: eq(dist(X, Y), 4) }, 420, 540);
+    return planeFig({ pts: { A, B, C, D, M, N, X, Y }, polys: [["A B C", DIM, ACCS]], segs: [["X", "A", DIM, 2], ["Y", "C", DIM, 2], ["X", "N", ACC, 1.7], ["Y", "D", ACC, 1.7], ["X", "Y", GLD, 1.8]], lens: [["X", "Y", "4", 1, 13]], cap: "M and N are midpoints, and the triangle has side 1.", ok: eq(dist(X, Y), 4) }, 420, 540);
   })();
 
   // ==== end: CMIMC to UMD ====
