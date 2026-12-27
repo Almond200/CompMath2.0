@@ -111305,5 +111305,1835 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2014-mmaths-individual-1": {
+    "practiceCard": "sign-chart",
+    "insight": "Look at the signs of the factors before you use calculus.",
+    "check": "f(2) = 6 and f(4) = 8, both larger than 0.",
+    "diagnostic": {
+      "question": "Which step in finding the lowest point needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Signs",
+          "task": "Say which signs the two factors have for x > 0.",
+          "card": "sign-chart"
+        },
+        "carelessness": {
+          "label": "Zero",
+          "task": "For which x > 0 is the product 0?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What changes if negative x are allowed?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-mmaths-individual-2": {
+    "practiceCard": "subset-sum-facts",
+    "insight": "The new sums are the old ones, moved up by X, and they must not meet the old ones.",
+    "check": "14 + 15 = 29.",
+    "diagnostic": {
+      "question": "Which step in finding the fifth coin needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Four coins",
+          "task": "List all sums of 1, 3, 5 and 7.",
+          "card": "subset-sum-facts"
+        },
+        "recognition": {
+          "label": "The fifth coin",
+          "task": "How many new sums can X give at most?"
+        },
+        "carelessness": {
+          "label": "No overlap",
+          "task": "Which X make an old and a new sum equal?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the number of sums for X = 14."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-mmaths-individual-5": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Cutting off the first strip leaves a similar triangle with 99/100 of the area.",
+    "check": "The value is about 199.5: the first strip is about 1/200 of the width, since it is tall.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "What is left",
+          "task": "Which figure remains to the right of the first line, and what is its area?"
+        },
+        "recognition": {
+          "label": "Similar triangles",
+          "task": "Turn the ratio of the areas into a ratio of lengths.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "The ratio",
+          "task": "Solve and clear the root in the denominator."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the ratio of the whole width to the last strip."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-mmaths-individual-8": {
+    "practiceCard": "power-of-a-point",
+    "insight": "The tangent length gives BC, and then triangle ABC has only one unknown.",
+    "check": "r is about 4.51, so AC is about 7.8 and BC = 12 is less than 6 + 7.8.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The tangent",
+          "task": "Use the tangent AB to find BC.",
+          "card": "power-of-a-point"
+        },
+        "recognition": {
+          "label": "Angles at A",
+          "task": "Find AC and the angle BAC in terms of r."
+        },
+        "carelessness": {
+          "label": "One equation",
+          "task": "Use the law of cosines in triangle ABC and solve.",
+          "card": "law-of-cosines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What radius comes out if the angle BAC is acute?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-mmaths-individual-11": {
+    "practiceCard": "geometric-probability",
+    "insight": "The chance that two points on a ball have different colors is their angle divided by 180 degrees.",
+    "check": "The answer is close to 1 - 1/8, which would hold for independent contacts.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One ball",
+          "task": "How far apart are its two contact points, seen from the center?"
+        },
+        "recognition": {
+          "label": "Two colors",
+          "task": "Find the chance that these two points have different colors.",
+          "card": "geometric-probability"
+        },
+        "concept": {
+          "label": "The opposite",
+          "task": "All contacts have different colors. How many cases are there?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Multiply the chances of the three balls in each case.",
+          "card": "independent-events"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for two balls that touch at one point."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mmaths-individual-1": {
+    "practiceCard": "linear-elimination",
+    "insight": "The sum and the difference differ by twice b.",
+    "check": "For a = 5: 7 is 4 more than 3.",
+    "diagnostic": {
+      "question": "Which step in finding b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write the sentence as an equation."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Take a away on both sides.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can you find a too?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mmaths-individual-2": {
+    "practiceCard": "special-right-triangles",
+    "insight": "The quadrilateral is half of the rectangle minus one small right triangle.",
+    "check": "The two triangles are similar with the ratio 1 to root 3, so one area is a third of the other.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The diagonal",
+          "task": "Find AC and the angle CAB.",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "The small triangle",
+          "task": "Find AP and PQ.",
+          "card": "perpendicular-bisector-locus"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Which two triangles give the quadrilateral?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the perimeter of PQBC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mmaths-individual-5": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "The rounded corners and edges fit together to one ball and three cylinders.",
+    "check": "The value is about 1464. The faces alone give 752.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One distance",
+          "task": "Describe all points within a distance d of the box."
+        },
+        "recognition": {
+          "label": "The pieces",
+          "task": "Find the volume of the slabs, edge pieces and corner pieces.",
+          "card": "prism-pyramid-volumes"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Put in d = 3 and d = 1.",
+          "card": "sphere-formulas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the surface area of the outer solid."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mmaths-individual-6": {
+    "practiceCard": "odd-even-functions",
+    "insight": "Only the case with two odd exponents misses a quadrant.",
+    "check": "The line x + y = 1 (both odd) misses exactly the third quadrant.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even and odd",
+          "task": "What does an even exponent mean for the graph?",
+          "card": "odd-even-functions"
+        },
+        "recognition": {
+          "label": "Three cases",
+          "task": "Count the quadrants in each case.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Average",
+          "task": "Find the probability of each case."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the answer for x^a - y^b = 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mmaths-individual-2": {
+    "practiceCard": "distance-3d",
+    "insight": "Take out the common factor 1008 before you square.",
+    "check": "2017 + 1007 = 3024.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distance",
+          "task": "Find the distance of the two centers.",
+          "card": "distance-3d"
+        },
+        "carelessness": {
+          "label": "Touching",
+          "task": "How is this distance connected with the radii?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What radius would B have if A were inside B and touched it?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mmaths-individual-12": {
+    "practiceCard": "useful-factorizations",
+    "insight": "One root is easy to find, and with it the expression splits into two factors without a common prime.",
+    "check": "For t = 6 the second factor is 125, a cube, but 6 is not.",
+    "diagnostic": {
+      "question": "Which step in finding the largest x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Try",
+          "task": "Find an integer x that makes the expression 0."
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Take out this factor and use t = x + 3.",
+          "card": "useful-factorizations"
+        },
+        "concept": {
+          "label": "Common divisors",
+          "task": "What can divide both factors?",
+          "card": "euclidean-algorithm"
+        },
+        "carelessness": {
+          "label": "Between cubes",
+          "task": "Show that the second factor lies between two cubes for large t.",
+          "card": "squeeze-between-squares"
+        },
+        "connect": {
+          "label": "Small t",
+          "task": "Check the values that are left.",
+          "card": "bounding-diophantine"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which negative t work?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mmaths-individual-2": {
+    "practiceCard": "mean-median-mode",
+    "insight": "The median depends on where x stands, so there are three cases.",
+    "check": "1, 3, 6, 8, 12 add up to 30, and the average is 6.",
+    "diagnostic": {
+      "question": "Which step in finding all x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Average",
+          "task": "Write the average with x.",
+          "card": "mean-median-mode"
+        },
+        "recognition": {
+          "label": "Median",
+          "task": "Say what the median is for small, middle and large x.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve each case and check that x fits."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find x if the average should be 1 more than the median."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mmaths-individual-9": {
+    "practiceCard": "polya-urn",
+    "insight": "Every order of the flips has the same probability, because the factors only change places.",
+    "check": "The next flip is a head with probability 2/3, so 4 of 6 is a typical result.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The start",
+          "task": "How many heads and tails are there after three flips, and how many are missing?"
+        },
+        "recognition": {
+          "label": "One order",
+          "task": "Multiply the probabilities for one order. Do they depend on the order?",
+          "card": "polya-urn"
+        },
+        "carelessness": {
+          "label": "All orders",
+          "task": "Count the orders and multiply."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability of eight heads and one tail."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mmaths-individual-11": {
+    "practiceCard": "forced-entries",
+    "insight": "A ranking is possible if the smallest amounts that fit it add up to at most 21.",
+    "check": "For the ranking 2, 3, 4, 5, 6, 1 the smallest amounts are 1, 2, 3, 4, 5, 6, exactly 21.",
+    "diagnostic": {
+      "question": "Which step in counting the rankings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The rules",
+          "task": "Write what each player must have at least at the end."
+        },
+        "recognition": {
+          "label": "Smallest amounts",
+          "task": "For a given ranking find the smallest possible amounts.",
+          "card": "forced-entries"
+        },
+        "concept": {
+          "label": "The extra money",
+          "task": "How much more than 0 + 1 + 2 + 3 + 4 + 5 can be used?"
+        },
+        "carelessness": {
+          "label": "Three cases",
+          "task": "Count the rankings by the size of the largest jump.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for four players with 1, 2, 3 and 4 dollars. [constructive-counting]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mmaths-individual-1": {
+    "practiceCard": "modular-basics",
+    "insight": "The mistake counts twice, so the watch is off by 10 hours.",
+    "check": "10 hours behind is the same as 2 hours ahead on a 12-hour watch: 6:00 means 4:00.",
+    "diagnostic": {
+      "question": "Which step in finding the hours of sleep needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The mistake",
+          "task": "How far off is the watch?"
+        },
+        "carelessness": {
+          "label": "Real time",
+          "task": "Find the real time at 6:00 on the watch.",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if he had not moved the watch at all?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mmaths-individual-2": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "Each time the leash bends around a corner, the rest of it draws a smaller sector.",
+    "check": "A full circle with radius 20 would be 400 pi.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first corner",
+          "task": "How large is the angle outside the house, and how far can he go?",
+          "card": "regular-hexagon-area"
+        },
+        "recognition": {
+          "label": "Around a corner",
+          "task": "How much leash is left at the next corner, and how far can it turn?",
+          "card": "tethered-animal"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the three sectors."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area for a leash of length 30."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mmaths-individual-3": {
+    "practiceCard": "conditional-probability",
+    "insight": "Count orders, not only the kinds of numbers.",
+    "check": "The number of ways to write 6 as an ordered sum of three positive numbers is 5 choose 2 = 10.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sums",
+          "task": "List all kinds of three numbers with the sum 6."
+        },
+        "carelessness": {
+          "label": "Orders",
+          "task": "Count the orders of each kind and compare.",
+          "card": "conditional-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the sum 7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mmaths-individual-10": {
+    "practiceCard": "forced-difference-of-squares",
+    "insight": "The integer 2xy leads to a difference of two squares.",
+    "check": "361 - 289 = 72, and 361 + 289 = 650.",
+    "diagnostic": {
+      "question": "Which step in finding the largest value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "What is an integer",
+          "task": "What does the third condition say about 2xy?"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Write a difference of squares with the sum s = x^2 + y^2.",
+          "card": "forced-difference-of-squares"
+        },
+        "carelessness": {
+          "label": "Factor pairs",
+          "task": "Test the factor pairs of 72^2, the most uneven ones first.",
+          "card": "factor-pair-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the smallest possible value."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mmaths-individual-11": {
+    "practiceCard": "casework-method",
+    "insight": "Such a triangulation is a chain of triangles, and each step has two choices.",
+    "check": "For 5 sides the formula gives 5 triangulations, for 6 sides 12 of the 14.",
+    "diagnostic": {
+      "question": "Which step in counting the triangulations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "Count how many triangles have two sides of the polygon."
+        },
+        "recognition": {
+          "label": "A chain",
+          "task": "Start at an end triangle. How many choices has each next one?"
+        },
+        "concept": {
+          "label": "Count twice",
+          "task": "How often is each triangulation counted?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Powers of 2",
+          "task": "Find the power of 2 in N.",
+          "card": "p-adic-valuation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which triangulations of a hexagon are missing?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-mmaths-individual-1": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Two neighboring triples share two digits, so the digits repeat after three places.",
+    "check": "The number is 643643643.",
+    "diagnostic": {
+      "question": "Which step in finding D needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Repeat",
+          "task": "Compare the first and the fourth digit.",
+          "card": "periodic-sequences"
+        },
+        "carelessness": {
+          "label": "Fill in",
+          "task": "Which places have the digits 6 and 3?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for sums of four digits in a row."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-mmaths-individual-7": {
+    "practiceCard": "angle-chasing",
+    "insight": "The equal sides move the angle C to D, and the right angle moves it on to A.",
+    "check": "AC is 6 root 5, about 13.4, and EC is about 5.0, so E is on AC.",
+    "diagnostic": {
+      "question": "Which step in finding DE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal sides",
+          "task": "Which angle at D equals the angle C?",
+          "card": "angle-chasing"
+        },
+        "recognition": {
+          "label": "The right angle",
+          "task": "Find the angle BAD and then BD.",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "Isosceles triangle",
+          "task": "Find DE from DC."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of triangle ADE."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-mmaths-individual-11": {
+    "practiceCard": "coordinate-bash",
+    "insight": "All right angles over AM lie on one circle, and angle bisectors meet it in the middle of an arc.",
+    "check": "MP is about 2.44, and P is lower than the center of the circle at height 3.35.",
+    "diagnostic": {
+      "question": "Which step in finding MP needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The altitude",
+          "task": "Find BD, AD and AM, and choose coordinates.",
+          "card": "coordinate-bash"
+        },
+        "recognition": {
+          "label": "One circle",
+          "task": "Which points see AM under a right angle?",
+          "card": "concyclicity-tests"
+        },
+        "concept": {
+          "label": "Bisectors",
+          "task": "Where do the two bisectors meet the circle again?",
+          "card": "inscribed-angle-theorem"
+        },
+        "connect": {
+          "label": "E and F",
+          "task": "Find these two points from AE and AF."
+        },
+        "carelessness": {
+          "label": "Intersection",
+          "task": "Find P from the two lines."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is P always above M?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mmaths-individual-1": {
+    "practiceCard": "log-rules",
+    "insight": "The prime factorization is unique, so the exponents can be compared.",
+    "check": "21/42 = 1/2, 21/21 = 1 and 21/14 = 3/2, and their product is 3/4.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "Write 20^21 with powers of 2 and 5."
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "Find all six exponents.",
+          "card": "log-rules"
+        },
+        "carelessness": {
+          "label": "The fraction",
+          "task": "Cancel before you multiply.",
+          "card": "take-logs-linearize"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the result for 20^42?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mmaths-individual-3": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "The gaps between the squares are equilateral triangles.",
+    "check": "360 - 120 - 90 - 90 = 60.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Around a corner",
+          "task": "Which angles meet at a corner of the hexagon?",
+          "card": "polygon-angle-sums"
+        },
+        "carelessness": {
+          "label": "The gap",
+          "task": "Which triangle fills the gap, and how long is its third side?",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of the dodecagon."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mmaths-individual-4": {
+    "practiceCard": "casework-method",
+    "insight": "Each statement removes some numbers from a short list.",
+    "check": "31 is prime, and only 13 has the units digit 3 in the list.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The list",
+          "task": "Find all primes that fit the first statement."
+        },
+        "recognition": {
+          "label": "No chance",
+          "task": "Which of them have a digit that no other one has?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Units digit",
+          "task": "Which number is known from its units digit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the number be if Cat had said the tens digit?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mmaths-individual-7": {
+    "practiceCard": "quadratic-perfect-square",
+    "insight": "The discriminant depends only on the difference of k and j.",
+    "check": "Four numbers in b blocks have 4 - b pairs of neighbors.",
+    "diagnostic": {
+      "question": "Which step in counting the choices needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add two",
+          "task": "Write the sum of two of the polynomials."
+        },
+        "recognition": {
+          "label": "Discriminant",
+          "task": "When are the roots real, and when are they integers?",
+          "card": "quadratic-perfect-square"
+        },
+        "concept": {
+          "label": "Blocks",
+          "task": "What do four numbers with exactly two pairs of neighbors look like?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Place the blocks."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many choices have exactly one such sum?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mmaths-individual-8": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "The next letter needed is always a neighbor of the vertex where he stands.",
+    "check": "The shortest string has 4 letters, so 16 is a sensible average.",
+    "diagnostic": {
+      "question": "Which step in finding the expected length needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three goals",
+          "task": "Which vertex must he reach next, each time?"
+        },
+        "recognition": {
+          "label": "One goal",
+          "task": "Set up equations for the expected time to reach a vertex.",
+          "card": "states-recursion-prob"
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "Show that d(6 - d) fits.",
+          "card": "gamblers-ruin"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the three times and the first letter.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length if he starts at the other M?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mmaths-individual-9": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "The integer condition only depends on P(0), and it makes P(0) the square of a prime.",
+    "check": "For p = 17: 2(289 - 1) = 576 = 24^2.",
+    "diagnostic": {
+      "question": "Which step in finding P(0) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Integer values",
+          "task": "For which a is P(a)/a an integer?",
+          "card": "factor-remainder-theorem"
+        },
+        "recognition": {
+          "label": "Six values",
+          "task": "What does this say about P(0)?",
+          "card": "number-of-divisors"
+        },
+        "concept": {
+          "label": "The roots",
+          "task": "Which roots are possible? Why must 1 be one of them?"
+        },
+        "carelessness": {
+          "label": "A square",
+          "task": "Write the condition and find the primes.",
+          "card": "pell-equation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the next value of P(0) after 289."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mmaths-individual-10": {
+    "practiceCard": "incenter-excenter-lemma",
+    "insight": "Because AB + AC = 2 BC, the line OI is a mirror that turns A into the arc midpoint M.",
+    "check": "The half perimeter is 30, and 30 - 14 = 16, 30 - 26 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Side lengths",
+          "task": "What is special about 14, 20 and 26? What does it say about AI and OI?",
+          "card": "incenter-excenter-lemma"
+        },
+        "recognition": {
+          "label": "A known circle",
+          "task": "Which circle touches AB and AC on the line through I perpendicular to AI?"
+        },
+        "concept": {
+          "label": "Mirror",
+          "task": "Reflect this circle over the line OI.",
+          "card": "reflection-principle"
+        },
+        "connect": {
+          "label": "A right angle",
+          "task": "Why is the angle ARI a right angle?"
+        },
+        "carelessness": {
+          "label": "Similar triangles",
+          "task": "Find the ratio with the touch points of the incircle.",
+          "card": "spiral-similarity"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find TC : TB for the other touching point T. [incircle-tangent-lengths]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mmaths-individual-12": {
+    "practiceCard": "vector-bash",
+    "insight": "With D as the origin all volumes are determinants times the volume of ABCD.",
+    "check": "The volume is about 0.559, a little less than 5 small tetrahedra (0.589).",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Vectors",
+          "task": "Put D at the origin and write X, Y, Z with A, B, C.",
+          "card": "vector-bash"
+        },
+        "recognition": {
+          "label": "Pyramids",
+          "task": "Cut the solid into pyramids with the top D."
+        },
+        "concept": {
+          "label": "Determinants",
+          "task": "Find the volume of each pyramid.",
+          "card": "determinant-geometric"
+        },
+        "carelessness": {
+          "label": "Add or subtract",
+          "task": "On which side of XYZ is D? Add everything.",
+          "card": "regular-tetrahedron"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the side lengths of triangle XYZ."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mmaths-individual-2": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "All parts are made of triangles that share an angle with triangle ABC.",
+    "check": "The hexagon is made of 13 triangles of area 6.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The triangle",
+          "task": "What kind of triangle is it, and what is its area?",
+          "card": "triangle-area-standard"
+        },
+        "recognition": {
+          "label": "Corner pieces",
+          "task": "Compare the triangles outside the corners with triangle ABC.",
+          "card": "shared-angle-area-ratio"
+        },
+        "concept": {
+          "label": "Side pieces",
+          "task": "Compare triangle BEF with triangle ABC."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add all seven pieces."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is the factor 13 the same for every triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mmaths-individual-4": {
+    "practiceCard": "casework-method",
+    "insight": "After each statement make the list shorter before you use the next one.",
+    "check": "36 has the digit sum 9 like 81 and the difference 3 like 25.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The list",
+          "task": "Write all two-digit squares."
+        },
+        "recognition": {
+          "label": "A chance",
+          "task": "Which of them have a digit that no other one has?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Sum and difference",
+          "task": "Which of the rest share both their sum and their difference with another one?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if Cat had said only the part about the sum?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mmaths-individual-6": {
+    "practiceCard": "basic-probability",
+    "insight": "The sixteen sign choices give sixteen equally spaced values.",
+    "check": "The smallest value is 1/32 and the largest is 31/32.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Values",
+          "task": "Find all values of the expression.",
+          "card": "basic-probability"
+        },
+        "recognition": {
+          "label": "Far apart",
+          "task": "How many places must the two values be apart?"
+        },
+        "carelessness": {
+          "label": "Count pairs",
+          "task": "Count the pairs, with both orders.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability that both values are equal."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mmaths-individual-9": {
+    "practiceCard": "linear-recurrence",
+    "insight": "The denominators follow the Fibonacci rule, and the product cancels.",
+    "check": "The sum of the first nine Fibonacci numbers is F_11 - 1 = 88.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First terms",
+          "task": "Write a_2, a_3, a_4 with m = a_1.",
+          "card": "linear-recurrence"
+        },
+        "recognition": {
+          "label": "Products",
+          "task": "Multiply them. What cancels?"
+        },
+        "concept": {
+          "label": "The bound",
+          "task": "What happens for large m?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the numbers 1/b_k."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the largest lower bound for the products."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mmaths-individual-10": {
+    "practiceCard": "multiplicative-functions",
+    "insight": "The sum splits into one factor 1 + 2p for each prime.",
+    "check": "7 comes from the prime 3, and 15 = 3 times 5 comes from the prime 7.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest M needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Prime powers",
+          "task": "Find f(1), f(p) and f(p^2)."
+        },
+        "recognition": {
+          "label": "The sum",
+          "task": "Write the sum over all divisors as a product.",
+          "card": "multiplicative-functions"
+        },
+        "carelessness": {
+          "label": "Even or odd",
+          "task": "Which N are possible? Test the smallest one.",
+          "card": "sum-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Does the product 3 times 7 times 11 work too?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mmaths-individual-11": {
+    "practiceCard": "de-moivre",
+    "insight": "In polar form the imaginary parts are sines of multiples of one angle.",
+    "check": "k is about 0.569.",
+    "diagnostic": {
+      "question": "Which step in finding k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Polar form",
+          "task": "Write 1/w, 1/w^2 and 1/w^3 with r and the angle.",
+          "card": "de-moivre"
+        },
+        "recognition": {
+          "label": "Two equations",
+          "task": "Write the sines of the double and the triple angle and divide.",
+          "card": "double-angle"
+        },
+        "concept": {
+          "label": "The cosine",
+          "task": "Find cos of the angle.",
+          "card": "triple-angle"
+        },
+        "carelessness": {
+          "label": "Find k",
+          "task": "Put it in and clear the root.",
+          "card": "complex-modulus-argument"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the real part of w is negative?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mmaths-individual-1": {
+    "practiceCard": "casework-method",
+    "insight": "The second hint has to be checked with the full list, not with the shorter one.",
+    "check": "100 - 77 = 23, and no other number in the list has the tens digit 2.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The list",
+          "task": "Write all two-digit multiples of 7."
+        },
+        "recognition": {
+          "label": "Tens digit",
+          "task": "Which tens digits appear twice?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "100 minus the number",
+          "task": "Which tens digits appear only once here? Compare the two lists."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the multiples of 8 were used?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mmaths-individual-2": {
+    "practiceCard": "basic-probability",
+    "insight": "Only the square and its four neighbors matter.",
+    "check": "10/16 + 2/16 = 12/16.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Neighbors",
+          "task": "In how many ways are 0, 1, 2, 3 or 4 neighbors shaded?",
+          "card": "basic-probability"
+        },
+        "carelessness": {
+          "label": "Cases",
+          "task": "When is the square shaded on day 2? Add the cases.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if each square is shaded with probability 1/3 on day 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mmaths-individual-3": {
+    "practiceCard": "sfft",
+    "insight": "Call the two factors u and v; then a and b don't matter.",
+    "check": "2 + 2 = 2 times 2, and 0 + 0 = 0 times 0.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Short names",
+          "task": "Write the condition with u = m - a and v = n - b."
+        },
+        "carelessness": {
+          "label": "Factor",
+          "task": "Add 1 to get a product.",
+          "card": "sfft"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there if the result is one more than the product?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mmaths-individual-4": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "Only the six small corners outside count, and they are largest for a turn by 30 degrees.",
+    "check": "The value is about 0.187, small compared with the hexagon (2.598).",
+    "diagnostic": {
+      "question": "Which step in finding the difference of the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Smallest union",
+          "task": "When do the hexagons cover the least area?",
+          "card": "regular-hexagon-area"
+        },
+        "recognition": {
+          "label": "Largest union",
+          "task": "Which angle between the hexagons is best? Why?",
+          "card": "figure-symmetries"
+        },
+        "concept": {
+          "label": "One corner",
+          "task": "Find the height and the angle of a small triangle outside.",
+          "card": "regular-polygon-area"
+        },
+        "carelessness": {
+          "label": "Six corners",
+          "task": "Add them and read off the numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for two unit squares."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mmaths-individual-9": {
+    "practiceCard": "triangle-congruence",
+    "insight": "The midpoint D invites a half turn, which brings the lengths 1 and 13 to one corner.",
+    "check": "s is about 7.8. The triangle has AB = 10 and AC = 18, so AF = 9 and AE = 5.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Half turn",
+          "task": "Turn F about the midpoint D. Where does BF go?",
+          "card": "triangle-congruence"
+        },
+        "recognition": {
+          "label": "The angle at D",
+          "task": "Find the length EF' in terms of the side s."
+        },
+        "concept": {
+          "label": "The angle at C",
+          "task": "Show that the angle ECF' is 120 degrees.",
+          "card": "parallelogram-vertices"
+        },
+        "carelessness": {
+          "label": "Law of cosines",
+          "task": "Find s and the area.",
+          "card": "law-of-cosines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find AB and AC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mmaths-individual-11": {
+    "practiceCard": "invariants-coloring",
+    "insight": "Three limits and one parity rule describe all squares, and nothing inside is missing.",
+    "check": "The formula 7n^2 + 4n + 1 gives 70401 for n = 100, and 76 for n = 3.",
+    "diagnostic": {
+      "question": "Which step in counting the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Color",
+          "task": "Which color has the square after 100 moves?",
+          "card": "invariants-coloring"
+        },
+        "recognition": {
+          "label": "Limits",
+          "task": "How far can the knight get in x, in y and in x + y?"
+        },
+        "concept": {
+          "label": "Nothing is missing",
+          "task": "Show that you can step back from every allowed square.",
+          "card": "induction"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the points in the square and take away the corners.",
+          "card": "lattice-points-gcd"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many squares are possible after exactly 2 moves?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mmaths-individual-12": {
+    "practiceCard": "contact-triangle",
+    "insight": "Four of the five points lie on the incircle, so the conic is a mix of the circle and a pair of lines.",
+    "check": "82.5 degrees is also the angle between AD and EF: 180 - 45 - 52.5.",
+    "diagnostic": {
+      "question": "Which step in finding the angle between the asymptotes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The point P",
+          "task": "Where is P compared with the second point of AD on the incircle?",
+          "card": "contact-triangle"
+        },
+        "recognition": {
+          "label": "A family of conics",
+          "task": "Write all conics through D', P, E, F and use that I is on it.",
+          "card": "conic-classification"
+        },
+        "concept": {
+          "label": "Directions",
+          "task": "Which directions make the quadratic part 0?",
+          "card": "hyperbola-properties"
+        },
+        "connect": {
+          "label": "The numbers",
+          "task": "Find both distances and the angle between the normals."
+        },
+        "carelessness": {
+          "label": "The angle",
+          "task": "Find the angle between the two directions.",
+          "card": "angle-between-lines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for angles BAD = x and CAD = y?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mmaths-individual-1": {
+    "practiceCard": "transforming-equations",
+    "insight": "You don't need the four numbers, only the right quotient of the equations.",
+    "check": "In the quotient a and c have the power 1 - 2 = -1, and b and d have 2 - 1 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the quotient needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers",
+          "task": "Which equations have b^2 and d^2?"
+        },
+        "carelessness": {
+          "label": "Multiply and divide",
+          "task": "Combine the four equations.",
+          "card": "transforming-equations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the product abcd."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mmaths-individual-3": {
+    "practiceCard": "functional-substitution",
+    "insight": "Go from 1/2 to 2 and then to the square root of 2.",
+    "check": "The function f(x) = 1/x fits all rules.",
+    "diagnostic": {
+      "question": "Which step in finding f of root 2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Known values",
+          "task": "Find f(1/2) and f(1)."
+        },
+        "recognition": {
+          "label": "From 1/2 to 2",
+          "task": "Use the product rule.",
+          "card": "functional-substitution"
+        },
+        "carelessness": {
+          "label": "The root",
+          "task": "Use the product rule with root 2 twice. Which sign is right?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find f(2/3)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mmaths-individual-4": {
+    "practiceCard": "perpendicular-bisector-locus",
+    "insight": "Each comparison cuts along a perpendicular bisector.",
+    "check": "This is half of the area of the triangle, root 3 / 4.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two points",
+          "task": "Where are the points that are closer to M than to B?",
+          "card": "perpendicular-bisector-locus"
+        },
+        "recognition": {
+          "label": "The region",
+          "task": "Do the same for C and A. Which figure is left?",
+          "card": "bisector-closer-region"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Does this figure fit into the triangle? Find its area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a triangle with a right angle at A."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mmaths-individual-7": {
+    "practiceCard": "fx-pairing",
+    "insight": "The terms for x and -x add up to 1, whatever the base is.",
+    "check": "There are 121 terms with the average 1/4.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "Write the double sum as a product of two sums."
+        },
+        "carelessness": {
+          "label": "Pairs",
+          "task": "Add the terms for x and -x.",
+          "card": "fx-pairing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum from -n to n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mmaths-individual-8": {
+    "practiceCard": "tangent-circles",
+    "insight": "In the best position the picture is symmetric, and everything touches.",
+    "check": "r is about 3.67 and x is about -3.86.",
+    "diagnostic": {
+      "question": "Which step in finding the largest radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Centers",
+          "task": "Which distances do the centers have from the centers of A and B?",
+          "card": "tangent-circles"
+        },
+        "recognition": {
+          "label": "The best position",
+          "task": "Why must both circles touch A as well?",
+          "card": "extremal-principle"
+        },
+        "concept": {
+          "label": "Equations",
+          "task": "Write two equations with x and r.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Subtract them and find r."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which radius do you get if B has radius 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mmaths-individual-9": {
+    "practiceCard": "casework-method",
+    "insight": "Follow the bills, not the frogs: they move independently.",
+    "check": "About 70 percent of the frogs still have money.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One bill",
+          "task": "Where can a bill be after 3 minutes, and with which probabilities?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "One frog",
+          "task": "Which bills can reach it? Find the chance that none does.",
+          "card": "independent-events"
+        },
+        "carelessness": {
+          "label": "All frogs",
+          "task": "Add the chances of all frogs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 2 minutes."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mmaths-individual-11": {
+    "practiceCard": "distance-3d",
+    "insight": "The numbers 9 and 1 left over are squares of heights above or below the plane.",
+    "check": "At (-11/4, 3/4) the roots are 3/4 and 1/4 of the total length.",
+    "diagnostic": {
+      "question": "Which step in finding the least value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "Complete the squares under both roots."
+        },
+        "recognition": {
+          "label": "Distances",
+          "task": "Read each root as a distance in space.",
+          "card": "distance-3d"
+        },
+        "carelessness": {
+          "label": "Shortest way",
+          "task": "Put the points on different sides of the plane.",
+          "card": "triangle-inequality"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which x and y is the least value reached?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mmaths-individual-12": {
+    "practiceCard": "orthocenter-properties",
+    "insight": "The angle at A' is 60 degrees too, and one angle t describes the whole figure.",
+    "check": "The area is about 9.55; the largest possible one for BC = 5 and A = 60 degrees is 10.83.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles",
+          "task": "Find the angles of triangle A'BC."
+        },
+        "recognition": {
+          "label": "The orthocenter",
+          "task": "Show that A', B, H and C lie on a circle.",
+          "card": "orthocenter-properties"
+        },
+        "concept": {
+          "label": "The length A'D",
+          "task": "Use the law of sines twice.",
+          "card": "law-of-sines"
+        },
+        "connect": {
+          "label": "One unknown",
+          "task": "Write B and C as 60 degrees plus and minus t.",
+          "card": "double-angle"
+        },
+        "carelessness": {
+          "label": "The area",
+          "task": "Write the area with t and use the equation.",
+          "card": "trig-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is A'D for an equilateral triangle with side 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mmaths-individual-3": {
+    "practiceCard": "parallel-exterior-angles",
+    "insight": "A bisector and a parallel line always give an isosceles triangle.",
+    "check": "E is past D because 55 is larger than 45.",
+    "diagnostic": {
+      "question": "Which step in finding DE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal angles",
+          "task": "Find an angle at E equal to an angle at B.",
+          "card": "parallel-exterior-angles"
+        },
+        "carelessness": {
+          "label": "Isosceles triangle",
+          "task": "Find AE and subtract AD.",
+          "card": "isosceles-triangle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where does the bisector meet CD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mmaths-individual-4": {
+    "practiceCard": "casework-method",
+    "insight": "Each sentence tells what the speaker can or can't know, and so it shortens the list.",
+    "check": "63 + 28 = 91 = 7 times 13.",
+    "diagnostic": {
+      "question": "Which step in finding both numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First sentence",
+          "task": "Which numbers would let Cat be sure?"
+        },
+        "recognition": {
+          "label": "Second and third",
+          "task": "Show that both numbers are multiples of 7."
+        },
+        "concept": {
+          "label": "Never 11",
+          "task": "For which number of Claire's is the sum never a multiple of 11?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "13",
+          "task": "Find Cat's number."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the last sentence said 12 in place of 13?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mmaths-individual-6": {
+    "practiceCard": "geometric-series",
+    "insight": "The three series give a sum of 1/(1 - root), and this comes from a shifted polynomial.",
+    "check": "1/(1 - a) adds up to P'(1)/P(1) = 5/1.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One series",
+          "task": "Write the sum of all powers of one root.",
+          "card": "geometric-series"
+        },
+        "recognition": {
+          "label": "Does it converge?",
+          "task": "Show that all roots are smaller than 1 in size.",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "Shift",
+          "task": "Find a polynomial with the roots 1 - a, 1 - b, 1 - c and add the reciprocals.",
+          "card": "root-transformations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the sum that starts with n = 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mmaths-individual-9": {
+    "practiceCard": "working-backwards",
+    "insight": "Look at the place where the right side becomes 0, and go one step back.",
+    "check": "With a_0 = 1 the right side is |N - n|, and it is 0 for n = N.",
+    "diagnostic": {
+      "question": "Which step in finding the power needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A zero",
+          "task": "For which n is the right side 0? What does this say about a_n?"
+        },
+        "recognition": {
+          "label": "One step back",
+          "task": "Use the equation for the number before it.",
+          "card": "working-backwards"
+        },
+        "carelessness": {
+          "label": "The first term",
+          "task": "Find a_0 and the power.",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a term of the sequence that must be 0. [casework-method]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mmaths-individual-10": {
+    "practiceCard": "order-statistics",
+    "insight": "The worst of the 45 shirts blocks its stack until the other stack is done.",
+    "check": "Without the extra information it would be 20/45.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Which shirts matter",
+          "task": "Which shirts must be worn before a_20 or b_25?"
+        },
+        "recognition": {
+          "label": "The worst one",
+          "task": "What happens while the worst of them is on top?",
+          "card": "order-statistics"
+        },
+        "concept": {
+          "label": "Where is it?",
+          "task": "Say in which stack the worst shirt must be.",
+          "card": "symmetry-probability"
+        },
+        "carelessness": {
+          "label": "The condition",
+          "task": "Use that a_20 is better than b_25.",
+          "card": "bayes-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for a_1 and b_1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mmaths-individual-11": {
+    "practiceCard": "eulers-totient",
+    "insight": "Primes have simple values and there are infinitely many of them, so they suggest the polynomial.",
+    "check": "For n = 10: 2 times 18 plus 10 times 4 is 76, which is less than 112.",
+    "diagnostic": {
+      "question": "Which step in finding the polynomial needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "Find both functions for a prime.",
+          "card": "eulers-totient"
+        },
+        "recognition": {
+          "label": "A guess",
+          "task": "Which polynomial gives equality for all primes?"
+        },
+        "concept": {
+          "label": "Composite numbers",
+          "task": "Compare the divisors with the numbers that share a factor with n.",
+          "card": "coprime-residue-sum"
+        },
+        "carelessness": {
+          "label": "The value",
+          "task": "Put in n = 10.",
+          "card": "sum-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which composite n is there equality?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

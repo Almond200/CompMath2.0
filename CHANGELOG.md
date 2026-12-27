@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Solutions for MMATHS (Claude, 2026-12-27; asked for by the owner).** The 57 MMATHS problems without a solution (2014 to 2025) have a brief solution, cards and topic compared, a Mark your mistake follow-up and a register entry. Sixteen figures were drawn. All stored answers were confirmed. No rating was changed.
+
 **Solutions for CHMMC 2019 to 2026 (Claude, 2026-12-27; asked for by the owner).** The other 63 CHMMC problems (Individual rounds of 2019 to 2022 and 2024 to 2026) have a brief solution, cards and topic compared, a Mark your mistake follow-up and a register entry, so CHMMC is complete with 128 problems. Eleven figures were drawn. One stored answer was wrong: 2019 Problem 3 is 2/3, as the official solutions say, and the page had lost the fraction bar and showed 23. A note on 2019 Problem 9 explains a slip in a sign, which does not change the answer. No rating was changed.
 
 **Brief solutions for Cayley 1998 to 2003 (Claude, 2026-12-27; asked for by the owner).** 81 Cayley problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, together with their copies on the Fermat contest. Every answer key holds. No rating changed.
