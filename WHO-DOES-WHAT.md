@@ -17,8 +17,8 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | Brief solutions for PUMaC, then SMT (the row below has the other contests) | `claude/project-thread-f9tcnw` | 2026-12-26 | In progress again since 2026-12-27: PUMaC 2008 and 2009, then SMT; what is done is in PLAN.md, "Asked for" |
-| Claude | Brief solutions for the problems with none on their page or in a lesson: HMMT and BMT, then the rest except PUMaC and SMT (the row above) | `claude/project-thread-jmwy24` | 2026-12-26 | In progress: the missing steps of the 1,253 solved problems, then CMIMC; what is done is in PLAN.md, "Asked for" |
+| Claude | Brief solutions for PUMaC, then SMT (the row below has the other contests) | `claude/project-thread-f9tcnw` | 2026-12-26 | Stopped 2026-12-27, free to take: PUMaC 2010 to 2025 is done, 2008, 2009 and SMT are left (PLAN.md, "Asked for") |
+| Claude | Brief solutions for the problems with none on their page or in a lesson: HMMT and BMT, then the rest except PUMaC and SMT (the row above) | `claude/project-thread-jmwy24` | 2026-12-26 | Stopped 2026-12-27, free to take: HMMT, BMT, AHSME and Duke are solved; what they still miss and the next contests are in PLAN.md, "Asked for" |
 | Claude | The rules for working on a problem put straight, and the repairs of the rules audit | `claude/project-thread-0izu94` | 2026-12-27 | Finished |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.

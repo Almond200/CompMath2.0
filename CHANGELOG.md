@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**The two brief-solution chats have stopped (Claude, 2026-12-27; asked for by the owner).** The owner continues the work in another tool. PLAN.md, "Asked for", says what is done, what comes next and where the notes are, and both rows in WHO-DOES-WHAT.md are free to take.
+
 **Brief solutions for PUMaC 2010 to 2012 (Claude, 2026-12-27; asked for by the owner).** 82 problems (60 different ones and their copies in the other division) that had no solution anywhere now have a brief solution, and each went through the table in CONVENTIONS §11: solved again and checked against the key, cards and topic compared with the solution, a Mark your mistake follow-up, and an entry in the register. Sixteen geometry problems that were printed without a figure have one now. 47 problems have changed cards and 20 a changed topic. No key and no rating changed. Where the printed question has a gap (2010 A Algebra 8 does not say that the asked integer exists), the solution says so.
 
 **83 figures for AHSME geometry problems (Claude, 2026-12-27; asked for by the owner).** Geometry problems of 1950 to 1996 whose statement prints no figure now have one in Solution and topics, showing only what the statement gives. The other 92 without a figure need none. The solution of 2026 HMMT February Algebra 7 had two sums swapped and is repaired; its answer was right.
