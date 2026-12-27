@@ -45,7 +45,7 @@ The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior an
 1. **Brief solutions for the rest of the archive.** AMC 8, AMC 10, AMC 12 and AIME are complete; about 12,500 problems, mostly of the other contests, have an answer key and no brief solution (2026-12-27); those without a textbook solution either are under "Asked for". Full written solutions are deferred (owner, 2026-10-16).
 2. **The problem diagnostics** (re-solving problems and writing Mark your mistake follow-ups), paused at 840 reviewed problems (PR #515). The brief solutions do the same work for their problems, so together the register has 2,364 entries on 2026-12-27 ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
 
-3. **The ratings.** Asked for by the owner on 2026-12-27 and on hold until the owner says so, separately from the brief solutions: put right the ratings that the November audits of PUMaC, BMT and SMT moved down too far, then go through the others, by the rule at the top of DIFFICULTY-RATINGS.md.
+3. **The ratings.** Asked for by the owner on 2026-12-27 and on hold until the owner says so, separately from the brief solutions: put right the ratings that the November audits of PUMaC, BMT and SMT moved down too far, then go through the others, by the rule at the top of DIFFICULTY-RATINGS.md. The loose guide to the ranges, which the owner asked for first, is written ("What each range is like" there, 2026-12-27).
 
 ### Not wanted (owner)
 

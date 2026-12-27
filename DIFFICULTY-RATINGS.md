@@ -7,14 +7,56 @@ Every problem has an Elo rating. Practice, the random problem, mocks, Arena, con
 This is the whole rule (owner, 2026-12-27). It replaces every other method described in this file or in the audits.
 
 1. **There is one scale, the app's current one.** It began with LIVE's ratings of AMC and AIME problems, and every estimate and formula was fitted to it. A single LIVE number can still be wrong. A rating stays unless it is way off beside others in its contest and beside modern problems of the same kind.
-2. **Solve the problem first.** Then compare it with problems whose routes ask for about as much: what must be known, the hardest step to find, and the work after it. A loose description of a range (the table below) helps when a comparison is vague. It never decides alone.
+2. **Solve the problem first.** Then compare it with problems whose routes ask for about as much: what must be known, the hardest step to find, and the work after it. A loose description of a range ("What each range is like" below) helps when a comparison is vague. It never decides alone.
 3. **A change needs two separate judgments** that agree on the direction and are both far from the old number. The second is made without seeing the first. One judgment of a middle or hard problem can be off by several hundred points, so a smaller difference is no reason to move a rating. Record the old number, the new one and why, on every copy of the problem.
 4. **Ratings from LIVE or from official solve counts are not changed** (HMMT from 2010 on, and Lehigh's years with counts). One that looks wrong goes on a list for the owner. LIVE's values are refreshed only when the owner asks, and what would change is shown first.
 5. **Moving a whole contest is the owner's decision.**
 
 A new problem has no old number: place it by step 2, with a one-line reason. A rating that nobody has judged is recorded as not judged (CONVENTIONS §11, "Finishing a problem").
 
-**What the current ratings look like.** Medians of the papers of 2020 to 2026, taken on 2026-12-27. Compare with recent papers, since the AIME and most contests have become harder.
+## What each range is like
+
+A loose guide (owner, 2026-12-27), for when a direct comparison is vague. It describes where the app's ratings of **modern problems**, 2020 to 2026, sit now. It was written from the AMC, the AIME and HMMT, whose ratings come from LIVE or nearly all from official solve counts, after reading 161 of their problems spread over the ranges. It is a description, not a rule:
+
+- **It is never a reason by itself to move a rating.** Solve the problem and compare it with others first (the rule above).
+- **The edges are soft.** A problem near one fits either side.
+- **A question number is only a hint.** Among recent papers of one contest, the ratings at the same number usually spread over 250 to 500 points. The last problem of the 2026 AMC 10A has 2030; the usual one has about 2450.
+
+| Elo | What solving it is like | Usual place in recent papers | A typical one |
+|---|---|---|---|
+| 100 to 350 | One operation with small numbers, such as half of 30. **Nothing in the app is here now:** the lowest rating is 370 | easier than any contest's first problem | none |
+| 350 to 500 | Do the arithmetic the statement asks for | AMC 8 #1 | 2023 AMC 8 #1 (370): the value of an expression |
+| 500 to 800 | Two or three familiar steps in a row: a ratio, a percent, an area | AMC 8 #2 to #5, AMC 10 #1 | 2026 AMC 8 #4 (770): savings fall by 20%, then grow by 50% |
+| 800 to 1100 | Turn a short story or a figure into one familiar rule, then calculate | AMC 8 #6 to #11, AMC 10 #2 to #4, AMC 12 #1 and #2 | 2021 Spring AMC 10A #5 (900): the mean of the remaining scores, from totals |
+| 1100 to 1400 | A standard technique, with one condition or case to watch | AMC 8 #12 to #14, AMC 10 #5 to #9, AMC 12 #3 to #6 | 2023 AMC 10B #8 (1250): a units digit from two cycles of powers |
+| 1400 to 1700 | Choose the right method or set-up. After that it is routine | AMC 8 #15 to #22, AMC 10 #10 to #16, AMC 12 #7 to #13 | 2021 Spring AMC 12A #11 (1600): unfold the path of a laser that bounces twice |
+| 1700 to 2000 | One step that isn't obvious, or a careful count with several cases | the last three of an AMC 8, AMC 10 #17 to #19, AMC 12 #14 to #18, AIME #1 | 2023 AMC 12A #17 (1910): every path of the frog has the same probability, so only the number of paths matters |
+| 2000 to 2300 | The statement doesn't suggest the method, or two standard tools must be joined | AMC 10 #20 to #23, AMC 12 #19 to #22, AIME #2 and #3 | 2022 AMC 10A #23 (2170): subtract squared distances so that the unknowns cancel |
+| 2300 to 2600 | **AIME #4 to #7.** One key idea has to be found, and several exact steps follow | also the last two of an AMC 10 and the last three of an AMC 12 | 2021 AIME II #6 (2440): the condition on two sets factors, so one contains the other |
+| 2600 to 2900 | A longer chain: a strong idea and careful work, or two ideas that need each other | AIME #8, and the hardest last problems of the AMC 12 | 2023 AIME II #6 (2740): when is the midpoint of two random points in an L-shape inside it |
+| 2900 to 3200 | Several linked ideas. The natural first approach gets stuck or becomes very long | AIME #9 to #13 | 2025 AIME I #9 (2920): two reflections replace the rotation of a parabola and avoid a quartic |
+| 3200 to 3500 | A hidden structure has to be found, and real work is left after it, with cases that are easy to miss | AIME #14 and #15, HMMT February #8 | 2022 AIME I #15 (3270): a trigonometric substitution turns three equations into sums of angles |
+| 3500 and up | The hardest short-answer problems. Few strong students solve one during the contest | the hardest AIME #15, HMMT February #9 and #10 | 2025 AIME I #14 (3500): an inequality used twice gives the least sum of five distances |
+
+**AIME #5 to #7** have a median of 2510 in recent papers, and most lie between 2390 and 2720.
+
+**Rating and student.** In Arena's formula, a student has an even chance on a problem with the student's own rating. Against a problem 400 points higher the chance is 1 in 11.
+
+**HMMT's last problems** are rated by how many students solved them in the round, so lack of time counts too. A short solution can still have a very high rating: 2024 HMMT February Algebra and Number Theory #9 has 4130.
+
+### Compare with modern problems
+
+Contests have become harder, the AIME most of all, so the same question number means less in an old paper. An old problem is not rated wrongly because it is below the table above.
+
+| Median rating | 1983 to 1989 | 1990 to 1999 | 2000 to 2009 | 2010 to 2019 | 2020 to 2026 |
+|---|---:|---:|---:|---:|---:|
+| AIME #5 to #7 | 2110 | 2260 | 2410 | 2490 | 2510 |
+| AIME #13 to #15 | 2650 | 2650 | 3160 | 3270 | 3320 |
+| AMC 12 #21 to #25 | | | 2240 | 2390 | 2380 |
+| AMC 10 #21 to #25 | | | 1780 | 2110 | 2140 |
+| AMC 8 #21 to #25 | | | 1560 | 1540 | 1700 |
+
+The papers of 2020 to 2026 by fifths, medians again (all taken on 2026-12-27):
 
 | Contest | First fifth of the paper | Second | Middle | Fourth | Last fifth |
 |---|---:|---:|---:|---:|---:|
@@ -22,6 +64,10 @@ A new problem has no old number: place it by step 2, with a one-line reason. A r
 | AMC 10 | 1000 | 1300 | 1540 | 1800 | 2140 |
 | AMC 12 | 1080 | 1480 | 1690 | 2010 | 2380 |
 | AIME | 2110 | 2390 | 2780 | 2990 | 3320 |
+| HMMT November | 1110 | 1400 | 1730 | 2030 | 2450 |
+| HMMT February | 1590 | 2060 | 2460 | 3210 | 3780 |
+
+PUMaC, BMT and SMT are left out on purpose: many of their ratings may be too low (the history below).
 
 ## Data and provenance
 
