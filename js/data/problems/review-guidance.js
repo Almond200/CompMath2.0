@@ -14035,40 +14035,37 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2016-cmimc-number-theory-4": {
-    "practiceCard": "multiplicative-functions",
-    "insight": "R(n) and Q(n) are products over the primes of n, so compare the whole of R(n) with the whole of Q(n): an exponent e ≥ 2 adds the primes of e^e to R, and those can be supplied by any prime power in Q, not only by the prime that carries e.",
-    "check": "Only n with a repeated prime can fail. Check 18 = 2·3²: R = 4 and Q = 2²·3³, so it works, although 4 does not divide 3³.",
+    "practiceCard": "exponent-tracking",
+    "insight": "Only exponents of 2 or more matter, so it is quicker to count the failures.",
+    "check": "For 18 the exponents are 1 and 2, so R = 4, and Q = 4 times 27 = 108.",
     "diagnostic": {
-      "question": "Which step in deciding when R(n) divides Q(n) needs practice?",
+      "question": "Which step in counting the values of n needs practice?",
       "choices": {
-        "concept": {
-          "label": "Comparing two products prime by prime",
-          "task": "For n = 50 = 2·5², write R(n) and Q(n) as products of prime powers and decide whether R(n) divides Q(n).",
-          "card": "multiplicative-functions"
+        "recognition": {
+          "label": "Which n can fail",
+          "task": "Say what R(n) is when every exponent is 1."
         },
         "starting": {
-          "label": "Seeing which n can fail",
-          "task": "Explain why R(n) = 1 when every exponent of n is 1, and list the n ≤ 70 with some exponent at least 2."
+          "label": "One exponent of 2",
+          "task": "Test n = 12, n = 9 and n = 50."
         },
-        "recognition": {
-          "label": "Matching each prime of R(n) with the same prime in Q(n)",
-          "task": "For n = 54 = 2·3³, find v₃(R(n)) and v₃(Q(n)), then v₂ of each, and decide."
+        "concept": {
+          "label": "Larger exponents",
+          "task": "Find which primes R brings for the exponents 3, 4, 5 and 6.",
+          "card": "exponent-tracking"
         },
         "carelessness": {
-          "label": "Leaving out n = 1, or testing each prime on its own",
-          "task": "Say what R(1) and Q(1) are, and why 4 ∤ 3³ does not stop 18 from working."
+          "label": "Two exponents above 1",
+          "task": "Test n = 36 and n = 72."
         },
         "timing": {
-          "label": "Checking every n one at a time",
-          "task": "Group the n ≤ 70 with a repeated prime by their exponent pattern (2², 3², 2³, …) and decide each group once."
-        },
-        "connect": {
-          "label": "I understood the steps but could not connect them.",
-          "task": "List the n ≤ 70 that have a repeated prime, compute R(n) and Q(n) for each, count the failures and subtract from 70."
+          "label": "Counting the failures",
+          "task": "List the failures up to 70 and subtract.",
+          "card": "complementary-counting"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "If you counted failures prime by prime, recheck 18, 50 and 54 with the whole products, and compare your count with 57."
+          "task": "Test n = 18 and n = 54 directly."
         },
         "none": {
           "label": "None of these describes my difficulty."
