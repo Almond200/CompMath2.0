@@ -22589,7 +22589,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the probability by first ignoring the UNC game and then adding it. [binomial-theorem]"
+          "task": "Find the probability by first ignoring the UNC game and then adding it."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -22619,7 +22619,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Expand your product as far as the fourth power of x and compare it. [comparing-coefficients]"
+          "task": "Expand your product as far as the fourth power of x and compare it."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -22649,7 +22649,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Put O at the origin, use complex numbers for A and B, and find S. [complex-basics]"
+          "task": "Put O at the origin, use complex numbers for A and B, and find S."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -22897,7 +22897,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Compare the rectangle with a trapezoid that also touches all three circles. [extremal-principle]"
+          "task": "Compare the rectangle with a trapezoid that also touches all three circles."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -23182,7 +23182,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Check every solution in the original equation. [complex-modulus-argument]"
+          "task": "Check every solution in the original equation."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -23440,7 +23440,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the area with a height instead of Heron's formula. [herons-formula]"
+          "task": "Find the area with a height instead of Heron's formula."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -23577,7 +23577,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Compute the fraction to four levels and compare the decimals. [continued-fraction-convergents]"
+          "task": "Compute the fraction to four levels and compare the decimals."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -24386,7 +24386,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Compute the first six numbers of each family with decimals. [infinite-nest]"
+          "task": "Compute the first six numbers of each family with decimals."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -25150,7 +25150,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Check that the distance from the center of T to the line EF is 30. [point-line-distance]"
+          "task": "Check that the distance from the center of T to the line EF is 30."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -26100,7 +26100,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Draw the triangle through the vertices parallel to the opposite sides, and find its circumcircle. [anticomplementary-triangle]"
+          "task": "Draw the triangle through the vertices parallel to the opposite sides, and find its circumcircle."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -26279,7 +26279,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Write both circle equations and subtract them. [power-of-a-point]"
+          "task": "Write both circle equations and subtract them."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -36248,7 +36248,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Check the sum with a regular pentagon. [polygon-angle-sums]"
+          "task": "Check the sum with a regular pentagon."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -58887,7 +58887,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find EF and DE, and check them with the Pythagorean theorem. [pythagorean-theorem]"
+          "task": "Find EF and DE, and check them with the Pythagorean theorem."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -61294,7 +61294,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Extend the figure by the tangent at T and find the incircle of a larger equilateral triangle. [tangent-circles]"
+          "task": "Extend the figure by the tangent at T and find the incircle of a larger equilateral triangle."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -63452,7 +63452,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the ratio of the areas of the four triangles at E. [same-base-area-ratio]"
+          "task": "Find the ratio of the areas of the four triangles at E."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -71566,7 +71566,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Show that AC and BD are perpendicular. [thales-theorem]"
+          "task": "Show that AC and BD are perpendicular."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -77234,7 +77234,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Solve it with states for a lead of one point. [states-recursion-prob]"
+          "task": "Solve it with states for a lead of one point."
         },
         "none": {
           "label": "None of these describes my difficulty."

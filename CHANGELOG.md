@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**PUMaC 2016 to 2025: figures, ratings and topics reviewed (Claude, 2026-12-27; asked for by the owner).** The 157 problems with new brief solutions were compared with their solutions once more. 30 geometry problems without a printed figure (43 with copies) have one in Solution and topics. The ratings were judged on the project's own scale; 33 problems (41 with copies) changed, and the register gives a reason for each of the 157. 20 problems (31 with copies) moved to better topics. All recorded computer checks were run again and hold; one side value in the record of 2020 A Algebra 8 is corrected. Follow-up tasks no longer show a card's internal name.
+
 **Every lesson lists only the cards it teaches (Claude, 2026-12-27; asked for by the owner).** Each of the 816 lessons was compared with the cards listed as taught there, and with cards it teaches but did not list.
 - *Taken off:* cards that a lesson only uses or mentions. Trigonometric Menelaus is no longer listed as taught in G3.5.3, which teaches Menelaus' Theorem; it stays there as related.
 - *Moved or added:* a card now points to the lesson that states and explains it. Coordinate Bash is at G1.8.5, Counting Paths by Filling the Grid at C1.8.2, and Point Inside an Equilateral Triangle at G3.1.4.
