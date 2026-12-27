@@ -87511,5 +87511,1707 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2023-smt-algebra-10": {
+    "practiceCard": "comparing-coefficients",
+    "insight": "Large x limits the degrees, and x = 2 limits the coefficients.",
+    "check": "3/32 = 0.09375 lies between 0.0833 and 0.1.",
+    "diagnostic": {
+      "question": "Which step in finding the polynomials needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The degrees",
+          "task": "Look at the three expressions for large x.",
+          "card": "comparing-coefficients"
+        },
+        "concept": {
+          "label": "The test x = 2",
+          "task": "Turn the condition into numbers at x = 2.",
+          "card": "bounding-diophantine"
+        },
+        "recognition": {
+          "label": "Small products",
+          "task": "Rule out the products 1 and 2."
+        },
+        "carelessness": {
+          "label": "An example",
+          "task": "Check the example for every x from 2 on."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try q = x^2 + x + 1 and q = x^2 + 2 with p = x^n and see why they fail."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-discrete-2": {
+    "practiceCard": "graph-coloring",
+    "insight": "The corners decide the squares between them, so only the center can still be free.",
+    "check": "The corners alone can be colored in 18 ways, 6 + 12.",
+    "diagnostic": {
+      "question": "Which step in counting the colorings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The corners",
+          "task": "Color the four corners first.",
+          "card": "graph-coloring"
+        },
+        "recognition": {
+          "label": "Forced squares",
+          "task": "See that a square between two corners has no choice."
+        },
+        "concept": {
+          "label": "The two cases",
+          "task": "Count the center for each kind of corners.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Start with the center and count the four middle squares."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-discrete-8": {
+    "practiceCard": "expected-value",
+    "insight": "The chance that c is at least n is simple, so add the steps of the Fibonacci numbers.",
+    "check": "The first terms 1 * 3/4 + 0 * 7/16 + 1 * 15/64 + ... grow to about 1.727.",
+    "diagnostic": {
+      "question": "Which step in writing the expected value as a sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The chance",
+          "task": "Find the chance that c is at least n."
+        },
+        "recognition": {
+          "label": "Steps",
+          "task": "Write F_c as a sum of differences.",
+          "card": "expected-value"
+        },
+        "concept": {
+          "label": "The power series",
+          "task": "Use the series of the Fibonacci numbers at 1/2 and 1/4.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "The two parts",
+          "task": "Take the first part twice and subtract the second one."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use Binet's formula and add four geometric series."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-geometry-2": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The triangle is obtuse, so the solid is a large cone with a smaller cone taken out.",
+    "check": "15, 20, 25 and 15, 36, 39 are right triangles.",
+    "diagnostic": {
+      "question": "Which step in finding the solid needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The foot",
+          "task": "Find the height from A to line BC.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Outside",
+          "task": "See on which side of C the foot lies."
+        },
+        "concept": {
+          "label": "Two cones",
+          "task": "Subtract the small cone from the large one.",
+          "card": "cone-formulas"
+        },
+        "carelessness": {
+          "label": "The heights",
+          "task": "Use 36 and 20, and their difference 16."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the height from the area of the triangle. [herons-formula]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-geometry-3": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Each corner is a smaller copy of the whole triangle.",
+    "check": "11 pi/6 is about 5.76, less than the area 4 sqrt(3) = 6.93 of the triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio of the circles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first circle",
+          "task": "Find the inradius from the height.",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "The smaller copy",
+          "task": "Find the height of the small triangle in the corner.",
+          "card": "tangent-circle-packing"
+        },
+        "concept": {
+          "label": "The series",
+          "task": "Add the areas with the ratio 1/9.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Three corners",
+          "task": "Count the first circle once and each chain three times."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the second radius from the distance of the centers and the angle 30 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-geometry-8": {
+    "practiceCard": "triangle-similarity",
+    "insight": "The equal angles make RC parallel to AB, and a trapezoid on a circle is isosceles.",
+    "check": "x is about 2.317, so AC is 2.772, and 2.772^2 = 7.686 = x^2 + x.",
+    "diagnostic": {
+      "question": "Which step in finding the equation for AR needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Parallel lines",
+          "task": "Compare the angles at A and C."
+        },
+        "starting": {
+          "label": "Similar triangles",
+          "task": "Write QC with x.",
+          "card": "triangle-similarity"
+        },
+        "concept": {
+          "label": "The trapezoid",
+          "task": "Find the sides and diagonals of APCR.",
+          "card": "isosceles-trapezoid"
+        },
+        "timing": {
+          "label": "Ptolemy",
+          "task": "Write AC^2 with the sides.",
+          "card": "ptolemys-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the power of the point B or Q instead of Ptolemy's theorem."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-geometry-9": {
+    "practiceCard": "tangent-facts",
+    "insight": "P and Q are the midpoints of two tangents, so every point of PQ is as far from B as its tangent to the excircle is long.",
+    "check": "The value is about 0.857, and SB = 1.059 * 0.809 = 0.857.",
+    "diagnostic": {
+      "question": "Which step in finding ST needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The excircle",
+          "task": "Find where it touches the lines BA and BC.",
+          "card": "tangent-facts"
+        },
+        "recognition": {
+          "label": "The line PQ",
+          "task": "See that P and Q have the same special property.",
+          "card": "radical-axis"
+        },
+        "concept": {
+          "label": "The length SB",
+          "task": "Use the right triangle BSP."
+        },
+        "timing": {
+          "label": "The golden ratio",
+          "task": "Write the perimeter and cos 36 with g.",
+          "card": "golden-ratio-pentagon"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the distance of S and I_B and the exradius, and use a right triangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-geometry-10": {
+    "practiceCard": "incenter-excenter-lemma",
+    "insight": "Split the hexagon at the center of the circle. Each piece has perpendicular diagonals.",
+    "check": "The value 170.6 is between the area 84 of the triangle and the area 207 of the circle.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the hexagon needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The points",
+          "task": "Show that D, E and F are midpoints of arcs.",
+          "card": "incenter-excenter-lemma"
+        },
+        "recognition": {
+          "label": "The center",
+          "task": "Split the hexagon into three quadrilaterals at O."
+        },
+        "concept": {
+          "label": "Perpendicular diagonals",
+          "task": "Find the area of OBDC."
+        },
+        "carelessness": {
+          "label": "The radius",
+          "task": "Use the area 84 to find R.",
+          "card": "triangle-13-14-15"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Reflect the incenter in the sides of triangle DEF and show that the hexagon has twice the area of DEF."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-general-1": {
+    "practiceCard": "circle-basics",
+    "insight": "Both letters are made of two equal pieces, so one piece of each is enough.",
+    "check": "4 * 9 pi = 36 pi.",
+    "diagnostic": {
+      "question": "Which step in setting the areas equal needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The annulus",
+          "task": "Subtract the areas of two circles.",
+          "card": "circle-basics"
+        },
+        "concept": {
+          "label": "Three quarters",
+          "task": "Take away the sector of 90 degrees."
+        },
+        "carelessness": {
+          "label": "Two pieces",
+          "task": "Use two pieces for each letter.",
+          "card": "area-by-pieces"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare one piece of the S with one rectangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-general-2": {
+    "practiceCard": "conditional-probability",
+    "insight": "Choose a convenient number of chocolates and count.",
+    "check": "5 + 6 = 11 square ones and 4 + 3 = 7 circular ones make 18.",
+    "diagnostic": {
+      "question": "Which step in counting the square chocolates needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A number",
+          "task": "Choose a number that the fractions divide."
+        },
+        "concept": {
+          "label": "Square ones",
+          "task": "Count the square chocolates of each kind."
+        },
+        "carelessness": {
+          "label": "The whole",
+          "task": "Divide by the square chocolates, not by all of them.",
+          "card": "conditional-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Work with the fractions 5/18 and 6/18 of all chocolates."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-general-8": {
+    "practiceCard": "plane-regions",
+    "insight": "Every new line adds one region and one more for each crossing.",
+    "check": "With only the two diagonals the rule gives 1 + 2 + 1 = 4 regions.",
+    "diagnostic": {
+      "question": "Which step in counting the regions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The lines",
+          "task": "Find where the seven lines from one corner end."
+        },
+        "recognition": {
+          "label": "The rule",
+          "task": "Count regions from lines and crossings.",
+          "card": "plane-regions"
+        },
+        "concept": {
+          "label": "The crossings",
+          "task": "Count the pairs that cross, by kind."
+        },
+        "carelessness": {
+          "label": "The top side",
+          "task": "Lines that end at the same point don't cross inside."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the problem with 4 equal parts and count the regions in a drawing."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-general-12": {
+    "practiceCard": "law-of-cosines",
+    "insight": "The two shapes are similar, so compare one length from the center.",
+    "check": "OB_1 = 2.732 and OA_1 = 1.932, and 2.732/1.932 = 1.414.",
+    "diagnostic": {
+      "question": "Which step in finding the two distances needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Similar shapes",
+          "task": "Use the square of a length ratio."
+        },
+        "concept": {
+          "label": "The radius",
+          "task": "Find OA_1 from the side.",
+          "card": "law-of-cosines"
+        },
+        "recognition": {
+          "label": "The outer distance",
+          "task": "Add the height of the triangle.",
+          "card": "regular-dodecagon"
+        },
+        "carelessness": {
+          "label": "The ratio",
+          "task": "Square the lengths before you divide.",
+          "card": "special-trig-values"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show that triangle O A_1 B_1 has the angles 15, 45 and 120 degrees and use the Law of Sines."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-general-13": {
+    "practiceCard": "casework-method",
+    "insight": "Find how often each sum comes up for one frog, and then square these numbers.",
+    "check": "1 + 3 + 6 + 7 + 6 + 3 + 1 = 27 = 3^3.",
+    "diagnostic": {
+      "question": "Which step in counting the sums needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One frog",
+          "task": "Count the ways for each sum of three jumps.",
+          "card": "casework-method"
+        },
+        "concept": {
+          "label": "Two frogs",
+          "task": "Add the squares of the counts.",
+          "card": "basic-probability"
+        },
+        "carelessness": {
+          "label": "The fraction",
+          "task": "Divide by 27^2 and cancel 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Look at the difference of the two frogs after each jump instead."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-general-15": {
+    "practiceCard": "triangle-similarity",
+    "insight": "The middle triangle has the same angle as the first one, and one side is k times as long.",
+    "check": "1 + 10 + 100 = 111.",
+    "diagnostic": {
+      "question": "Which step in finding the area of triangle XBY needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three pieces",
+          "task": "Split the quadrilateral at B."
+        },
+        "concept": {
+          "label": "The large triangle",
+          "task": "Use the square of the ratio.",
+          "card": "triangle-similarity"
+        },
+        "recognition": {
+          "label": "The middle angle",
+          "task": "Find the angle XBY.",
+          "card": "angle-chasing"
+        },
+        "timing": {
+          "label": "The middle area",
+          "task": "Write it with two sides and a sine.",
+          "card": "trig-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Extend AX and CY until they meet and use similar triangles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-general-16": {
+    "practiceCard": "independent-events",
+    "insight": "Chances of nothing happening multiply over time, so take a cube root.",
+    "check": "0.8^3 = 0.512.",
+    "diagnostic": {
+      "question": "Which step in finding the chance for one day needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "No tree",
+          "task": "Work with the chance that nothing happens.",
+          "card": "independent-events"
+        },
+        "concept": {
+          "label": "Eight hours",
+          "task": "Take the cube root of 0.512."
+        },
+        "starting": {
+          "label": "The complement",
+          "task": "Find the chances for 0 and 1 canceled finals.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Exactly one",
+          "task": "Multiply by the 5 days.",
+          "card": "binomial-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add the chances for 2, 3, 4 and 5 canceled finals."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-general-23": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Only the angle to the east matters, so three unknowns are enough.",
+    "check": "The values are 5, 8 and 9, and they fit all three equations.",
+    "diagnostic": {
+      "question": "Which step in writing the equations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The states",
+          "task": "Name the directions by the angle to the east."
+        },
+        "concept": {
+          "label": "The equations",
+          "task": "Write one equation for each state.",
+          "card": "states-recursion-prob"
+        },
+        "recognition": {
+          "label": "Both sides",
+          "task": "Use the symmetry of left and right.",
+          "card": "expected-value"
+        },
+        "carelessness": {
+          "label": "The first turn",
+          "task": "Don't count the first turn."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use that the ant is in each of the 6 directions a sixth of the time."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-algebra-10": {
+    "practiceCard": "proof-by-cases",
+    "insight": "A root can only be negative, and the value at -1 already decides whether there is one.",
+    "check": "x^8 + x^7 + x + 1 has the root -1, with o = 2 and e = 0.",
+    "diagnostic": {
+      "question": "Which step in finding which polynomials have a root needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Negative x",
+          "task": "Replace x by -y and look at the signs."
+        },
+        "recognition": {
+          "label": "The value at -1",
+          "task": "Count the even and the odd terms."
+        },
+        "concept": {
+          "label": "No other roots",
+          "task": "Prove that the other polynomials stay positive.",
+          "card": "proof-by-cases"
+        },
+        "carelessness": {
+          "label": "The count",
+          "task": "Choose the odd and the even terms.",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Worst case",
+          "task": "Compare the powers for y at most 1.",
+          "card": "am-gm"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the polynomials with two odd terms and one even term at x = -0.8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-discrete-4": {
+    "practiceCard": "casework-method",
+    "insight": "The three numbers on the vertices decide everything.",
+    "check": "The triple 2, 4, 5 gives the edges 6, 7 and 9.",
+    "diagnostic": {
+      "question": "Which step in counting the triples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The vertices",
+          "task": "See that the edges follow from the vertices."
+        },
+        "concept": {
+          "label": "The list",
+          "task": "Count the triples with b + c at most 10.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Equal numbers",
+          "task": "Take out the triples with a + b = c."
+        },
+        "recognition": {
+          "label": "The total",
+          "task": "Count all labelings of six places.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the 15 triples by their largest number."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-discrete-10": {
+    "practiceCard": "permutation-cycle-structure",
+    "insight": "The orders of the swaps cancel the k! in the count, and what is left is a power series.",
+    "check": "The sum 1 + 1 + 4/24 + 8/720 + ... is about 2.178, the value of (e^1.414 + e^-1.414)/2.",
+    "diagnostic": {
+      "question": "Which step in finding f(n) needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Two rounds",
+          "task": "Show that every cycle needs at most two rounds.",
+          "card": "permutation-cycle-structure"
+        },
+        "starting": {
+          "label": "One round",
+          "task": "Describe the assignments that need at most one round."
+        },
+        "concept": {
+          "label": "The sum",
+          "task": "Count the assignments with k pairs and multiply by k!."
+        },
+        "connect": {
+          "label": "The series",
+          "task": "Recognize the even part of e^x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute f(2) by listing the assignments of 4 students."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-geometry-1": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "The perpendicular from P to BC makes two easy triangles.",
+    "check": "12, 35, 37 is a right triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The midpoint",
+          "task": "Drop the perpendicular from P to BC.",
+          "card": "isosceles-triangle"
+        },
+        "concept": {
+          "label": "The height",
+          "task": "Use the right triangle with 12 and 37.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "The diagonal",
+          "task": "Use the angle of 45 degrees at C."
+        },
+        "carelessness": {
+          "label": "The side",
+          "task": "Add the two parts of BC."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put B at the origin and let P be on the line x + y = s."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-geometry-2": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "For a circle inside another one that touches it, the distance of the centers is the difference of the radii.",
+    "check": "r is about 2.54, and 2.54 + 3.46 = 6.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The center",
+          "task": "Find the distance from O to A.",
+          "card": "equilateral-triangle-facts"
+        },
+        "concept": {
+          "label": "Touching inside",
+          "task": "Subtract the radii.",
+          "card": "tangent-circles"
+        },
+        "carelessness": {
+          "label": "One circle is enough",
+          "task": "Use the symmetry of the three circles."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Follow the line AO to the point where it leaves the circle around A."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-geometry-8": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Replace the ratio on line BD by a ratio of two triangles with the base AC.",
+    "check": "OM = 24, and 7, 24, 25 is a right triangle.",
+    "diagnostic": {
+      "question": "Which step in finding DO/DB needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The radius",
+          "task": "Use the right triangle with M and O.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "The same height",
+          "task": "Turn the areas into a ratio of lengths.",
+          "card": "same-base-area-ratio"
+        },
+        "concept": {
+          "label": "Two triangles over AC",
+          "task": "Compare the areas of AOC and ABC.",
+          "card": "cevian-area-ratio"
+        },
+        "carelessness": {
+          "label": "The area of AOC",
+          "task": "Use the base OC and the height AM."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put M at the origin and compute the point D."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-geometry-10": {
+    "practiceCard": "simson-line",
+    "insight": "The symmedian makes M the midpoint of NP. Then E has the same distance from N and P.",
+    "check": "N = (16, 0) and P = (8, 13.86), and EN = EP = NP = 16.",
+    "diagnostic": {
+      "question": "Which step in finding EP needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The Simson line",
+          "task": "Show that M, N and P are on one line.",
+          "card": "simson-line"
+        },
+        "concept": {
+          "label": "The midpoint",
+          "task": "Compare MN and MP with sines.",
+          "card": "harmonic-quadrilateral"
+        },
+        "starting": {
+          "label": "Coordinates",
+          "task": "Put E at the origin and use the 120 degrees."
+        },
+        "timing": {
+          "label": "Two right angles",
+          "task": "Use DP perpendicular to CP and DM perpendicular to AB.",
+          "card": "symmedian-lemoine"
+        },
+        "carelessness": {
+          "label": "The last triangle",
+          "task": "Use the angle of 120 degrees in triangle CEP."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show that triangle ENP is equilateral and look for equal angles at C and D."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-1": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "Three edges at the origin are perpendicular, so a base and its height are easy to see.",
+    "check": "It is a sixth of the unit cube.",
+    "diagnostic": {
+      "question": "Which step in finding the base and the height needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The base",
+          "task": "Choose the triangle in the plane z = 0."
+        },
+        "concept": {
+          "label": "The formula",
+          "task": "Take a third of the base times the height.",
+          "card": "prism-pyramid-volumes"
+        },
+        "carelessness": {
+          "label": "The area",
+          "task": "The base is half of a unit square."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Cut a unit cube into pyramids and compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-5": {
+    "practiceCard": "right-triangle-inradius",
+    "insight": "The region is a triangle, and the largest circle in a triangle is the incircle.",
+    "check": "The area 1 divided by half of the perimeter, 1 + sqrt(2), is sqrt(2) - 1 as well.",
+    "diagnostic": {
+      "question": "Which step in finding the inradius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The corners",
+          "task": "Find where the lines meet."
+        },
+        "recognition": {
+          "label": "The largest circle",
+          "task": "Think of the incircle."
+        },
+        "concept": {
+          "label": "The radius",
+          "task": "Use the formula for right triangles.",
+          "card": "right-triangle-inradius"
+        },
+        "carelessness": {
+          "label": "The sides",
+          "task": "Find the sides of the 45-45-90 triangle.",
+          "card": "special-right-triangles"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put the center at (1, r) and use its distance from the line y = x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-7": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Subtract 1 from each die, and then share out what is left.",
+    "check": "For a sum of 4 the same count gives C(3,3) = 1 way.",
+    "diagnostic": {
+      "question": "Which step in counting the rolls needs practice?",
+      "choices": {
+        "starting": {
+          "label": "At least 1",
+          "task": "Give each die 1 point first."
+        },
+        "concept": {
+          "label": "Share the rest",
+          "task": "Count the ways for 5 points on 4 dice.",
+          "card": "stars-and-bars"
+        },
+        "recognition": {
+          "label": "At most 6",
+          "task": "Check that no die gets too much."
+        },
+        "carelessness": {
+          "label": "The fraction",
+          "task": "Divide by 6^4 and cancel.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the rolls by their largest number."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-15": {
+    "practiceCard": "regular-dodecagon",
+    "insight": "Write everything with horizontal and vertical steps along the sides.",
+    "check": "AB = 7.464 is twice the height 3.732 of one slice.",
+    "diagnostic": {
+      "question": "Which step in finding the horizontal distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sides",
+          "task": "Find the width of each side.",
+          "card": "regular-dodecagon"
+        },
+        "recognition": {
+          "label": "The overlap",
+          "task": "Find how far apart the centers are."
+        },
+        "concept": {
+          "label": "The length",
+          "task": "Use the horizontal and the vertical distance.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "The root",
+          "task": "Write 28 + 16 sqrt(3) as a square.",
+          "card": "denesting-radicals"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show that AB goes through the center of the middle slice and compute half of it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-16": {
+    "practiceCard": "geometric-series",
+    "insight": "Multiply by x - 1, and the equation becomes x^(n+1) = 1.",
+    "check": "x + 1 = 0 has the root -1, and x^2 + x + 1 = 0 has no real root.",
+    "diagnostic": {
+      "question": "Which step in finding the real roots needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The series",
+          "task": "Write the sum as one fraction.",
+          "card": "geometric-series"
+        },
+        "concept": {
+          "label": "Real roots",
+          "task": "Find the real solutions of x^(n+1) = 1.",
+          "card": "roots-of-unity"
+        },
+        "carelessness": {
+          "label": "x = 1",
+          "task": "Leave out x = 1."
+        },
+        "starting": {
+          "label": "Small cases",
+          "task": "Try n = 1, 2 and 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Group the terms for odd n and take out the factor x + 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-19": {
+    "practiceCard": "simulate-the-process",
+    "insight": "The smallest possible sequence repeats after 72 numbers.",
+    "check": "The multiple of 9 must be at least 2 more than the multiple of 8, so after 8 comes 18 and not 9.",
+    "diagnostic": {
+      "question": "Which step in finding the pattern needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small terms",
+          "task": "Take each term as small as possible."
+        },
+        "concept": {
+          "label": "The first block",
+          "task": "Write the terms up to 72.",
+          "card": "simulate-the-process"
+        },
+        "recognition": {
+          "label": "The period",
+          "task": "See why it starts again after 72.",
+          "card": "lcm-common-multiples"
+        },
+        "carelessness": {
+          "label": "The end",
+          "task": "Look at the terms after 2016.",
+          "card": "periodic-sequences"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write a table of the multiples of 8 up to 72 with the next usable multiple of 9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-22": {
+    "practiceCard": "root-transformations",
+    "insight": "Reversing the coefficients turns the roots into their reciprocals.",
+    "check": "With the roots 2 and 4: 2 + 4 + 2 + 1 = 9.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest sum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The roots of Q",
+          "task": "Compare Q with P(1/x).",
+          "card": "root-transformations"
+        },
+        "concept": {
+          "label": "The inequality",
+          "task": "Find the smallest value of r + 4/r.",
+          "card": "am-gm"
+        },
+        "carelessness": {
+          "label": "Different roots",
+          "task": "See why 8 is not possible."
+        },
+        "starting": {
+          "label": "An example",
+          "task": "Find two roots with the sum 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use Vieta to write the sum with a, b and c."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-algebra-1": {
+    "practiceCard": "percent-change",
+    "insight": "The total doesn't change, so the change in percent belongs to a fixed number of beans.",
+    "check": "1% of 24000 is 240, and 2.5 * 240 = 600.",
+    "diagnostic": {
+      "question": "Which step in finding the change needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Red and green",
+          "task": "Find the change of each color."
+        },
+        "concept": {
+          "label": "The difference",
+          "task": "Subtract the changes with their signs."
+        },
+        "carelessness": {
+          "label": "Percent",
+          "task": "Divide 600 by 2.5%.",
+          "card": "percent-change"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Choose a number of red and green beans and follow the replacements."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-algebra-3": {
+    "practiceCard": "only-even-prime",
+    "insight": "The sum 0 needs an even number, and 2 is the only even prime.",
+    "check": "2 + 11 - 13 = 0, and 22 - 26 - 143 = -147.",
+    "diagnostic": {
+      "question": "Which step in finding the roots needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The even prime",
+          "task": "Use the sum of the roots.",
+          "card": "only-even-prime"
+        },
+        "concept": {
+          "label": "The equation",
+          "task": "Write the products in pairs with one unknown.",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "Take care of the signs of the roots."
+        },
+        "starting": {
+          "label": "The constant",
+          "task": "Multiply the three roots."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use r^2 + rs + s^2 = 147 for two of the roots and try small primes."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-algebra-7": {
+    "practiceCard": "log-rules",
+    "insight": "Taking the logarithm turns the double product into the square of one sum.",
+    "check": "For F_2 to F_4: 1 + 2 + 3 = 6 = F_6 - F_3 = 8 - 2.",
+    "diagnostic": {
+      "question": "Which step in writing the logarithm needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One factor",
+          "task": "Write x and y as powers of 2.",
+          "card": "log-rules"
+        },
+        "recognition": {
+          "label": "The square",
+          "task": "See that a sum over all pairs is a product of two sums.",
+          "card": "product-sum"
+        },
+        "concept": {
+          "label": "The Fibonacci sum",
+          "task": "Add F_2 to F_28 with a telescoping sum.",
+          "card": "telescoping"
+        },
+        "carelessness": {
+          "label": "The first term",
+          "task": "The sum starts with F_2, not with F_1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the product for the set with 2 and 4 only."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-algebra-8": {
+    "practiceCard": "roots-of-unity",
+    "insight": "The exponents 8, 6, 5, 3, 2, 0 are the sums of an exponent 0 or 2 and an exponent 0, 3 or 6.",
+    "check": "The five angles are different, and 435 = 0 + 30 + 120 + 135 + 150.",
+    "diagnostic": {
+      "question": "Which step in factoring the polynomial needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The exponents",
+          "task": "See which factors give the exponents 8, 6, 5, 3, 2 and 0."
+        },
+        "concept": {
+          "label": "The roots",
+          "task": "Find the angles for z^3 = 1, z^3 = i and z^2 = -i.",
+          "card": "roots-of-unity"
+        },
+        "carelessness": {
+          "label": "The interval",
+          "task": "Take only the angles below 180 degrees.",
+          "card": "complex-modulus-argument"
+        },
+        "starting": {
+          "label": "One root",
+          "task": "Test z = 1 first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Group the terms with z^2 + i."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-algebra-10": {
+    "practiceCard": "working-backwards",
+    "insight": "Work backwards from the root 0. A common fixed point gives the fewest roots.",
+    "check": "For n steps with a common fixed point there are 2n + 1 roots: 3, 5, 7 and so on.",
+    "diagnostic": {
+      "question": "Which step in counting the roots needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Backwards",
+          "task": "Write the roots with the inverse functions.",
+          "card": "working-backwards"
+        },
+        "recognition": {
+          "label": "The special case",
+          "task": "Try functions with a common fixed point."
+        },
+        "concept": {
+          "label": "The count",
+          "task": "Count the values of 4^i 6^j 9^l with i + j + l = 20."
+        },
+        "timing": {
+          "label": "The lower bound",
+          "task": "Show that each step adds at least two roots.",
+          "card": "bound-and-construct"
+        },
+        "carelessness": {
+          "label": "The first steps",
+          "task": "Check the cases with one or two roots after the first step.",
+          "card": "extremal-principle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the roots for 1, 2 and 3 compositions with random a, b and c."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-discrete-7": {
+    "practiceCard": "digit-count",
+    "insight": "Two numbers of different length are compared by repeating their digits.",
+    "check": "The numbers just before and after 2025 in the order are 20252 and 20251.",
+    "diagnostic": {
+      "question": "Which step in comparing the numbers needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The rule",
+          "task": "Find when x comes before y.",
+          "card": "digit-count"
+        },
+        "concept": {
+          "label": "Each length",
+          "task": "Count the larger numbers with 1 to 5 digits.",
+          "card": "organized-listing"
+        },
+        "carelessness": {
+          "label": "The border",
+          "task": "Compare 2, 20, 202 and 20252 with 2025 by hand."
+        },
+        "starting": {
+          "label": "The place",
+          "task": "Add 1 for the number 2025 itself."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the same problem for the numbers from 1 to 99 and the number 20."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-discrete-9": {
+    "practiceCard": "power-sums",
+    "insight": "Sums of powers modulo a prime pick out one coefficient of a polynomial.",
+    "check": "f(0) = 0 means that the constant term is 0.",
+    "diagnostic": {
+      "question": "Which step in finding a coefficient needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Sums of powers",
+          "task": "Use that the sum of n^k is 0 or -1.",
+          "card": "power-sums"
+        },
+        "starting": {
+          "label": "The top coefficient",
+          "task": "Check whether the degree is 12 or 11."
+        },
+        "concept": {
+          "label": "a_11",
+          "task": "Add the products of the pairs."
+        },
+        "timing": {
+          "label": "a_1",
+          "task": "Write n^11 as 1/n and add the inverses.",
+          "card": "fermats-little-theorem"
+        },
+        "carelessness": {
+          "label": "Inverses",
+          "task": "Find the inverses of 1 to 6 modulo 13.",
+          "card": "modular-inverse"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use Lagrange's formula and read off the coefficients. [lagrange-interpolation-formula]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-discrete-10": {
+    "practiceCard": "complex-bash",
+    "insight": "Turn the picture around: keep the last square fixed and find where the first one lies in it.",
+    "check": "After one step the chance is 1, because s_1 always contains half of s_0.",
+    "diagnostic": {
+      "question": "Which step in finding the position of s_0 needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The other view",
+          "task": "Keep the last square fixed and follow s_0."
+        },
+        "starting": {
+          "label": "One step",
+          "task": "Write the new coordinate with a complex number.",
+          "card": "complex-bash"
+        },
+        "concept": {
+          "label": "The random sum",
+          "task": "Split the sum into even and odd steps.",
+          "card": "symmetry-probability"
+        },
+        "timing": {
+          "label": "The chance",
+          "task": "Compare two random points of a square.",
+          "card": "geometric-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the chances after 2 and 3 steps by listing the squares."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-geometry-1": {
+    "practiceCard": "triangle-congruence",
+    "insight": "The three corners are congruent, so the large triangle has four equal parts.",
+    "check": "D, E and F are the midpoints of the sides.",
+    "diagnostic": {
+      "question": "Which step in comparing the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The corners",
+          "task": "Show that the three corner triangles are congruent.",
+          "card": "triangle-congruence"
+        },
+        "concept": {
+          "label": "Four parts",
+          "task": "Add the areas.",
+          "card": "area-by-pieces"
+        },
+        "recognition": {
+          "label": "The side",
+          "task": "Take the square root of the area ratio.",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Let AD = x and AF = 6 - x and compute both areas."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-geometry-2": {
+    "practiceCard": "cube-stack-views",
+    "insight": "A place can be red only if it is red in all three views.",
+    "check": "The T is complete with its bar in the top layer and one column below it.",
+    "diagnostic": {
+      "question": "Which step in counting the places needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Three views",
+          "task": "Say when a place can be red.",
+          "card": "cube-stack-views"
+        },
+        "starting": {
+          "label": "The top layer",
+          "task": "Use the full rows of the M and the T."
+        },
+        "concept": {
+          "label": "The other layers",
+          "task": "Find the places that the M and the T allow.",
+          "card": "layer-by-layer-search"
+        },
+        "carelessness": {
+          "label": "The letters",
+          "task": "Count the red squares of the S."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count along the columns from front to back instead."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-geometry-3": {
+    "practiceCard": "tangent-circles",
+    "insight": "The center of the small circle is on the angle bisector and on the line to A.",
+    "check": "The angles of triangle OBA are 20, 125 and 35, with the sum 180.",
+    "diagnostic": {
+      "question": "Which step in finding the angle at B needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The center K",
+          "task": "Find the angle BOK."
+        },
+        "recognition": {
+          "label": "One line",
+          "task": "Use that O, K and A are on one line.",
+          "card": "tangent-circles"
+        },
+        "concept": {
+          "label": "The radius",
+          "task": "Use the right angle at B.",
+          "card": "tangent-facts"
+        },
+        "carelessness": {
+          "label": "The isosceles triangle",
+          "task": "Take half of 70 degrees.",
+          "card": "angle-chasing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with an angle of 60 degrees between the radii and compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-geometry-4": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Corners of both rectangles lie on the same circle, so their distances from the center are equal.",
+    "check": "With r = 3 and s = 4.899: 6 + 2.25 = 8.25 and 0.96 + 7.29 = 8.25.",
+    "diagnostic": {
+      "question": "Which step in writing the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Put the center of the circle at the origin."
+        },
+        "concept": {
+          "label": "The two corners",
+          "task": "Find a corner of each rectangle.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "One radius",
+          "task": "Set the two distances equal.",
+          "card": "chord-length"
+        },
+        "carelessness": {
+          "label": "The heights",
+          "task": "Add the half height of L1 and the whole height of L2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Set r = 1 and write the radius in two ways."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-geometry-7": {
+    "practiceCard": "tangent-facts",
+    "insight": "Equal angles at the vertices and one circle mean equal distances to its center.",
+    "check": "r is about 2.10, and the inradius of the triangle is 4.",
+    "diagnostic": {
+      "question": "Which step in finding the center needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The tangents",
+          "task": "See which lines through A_1 touch the circle.",
+          "card": "tangent-facts"
+        },
+        "recognition": {
+          "label": "Equal distances",
+          "task": "Compare the distances of P from the vertices."
+        },
+        "concept": {
+          "label": "The circumradius",
+          "task": "Use the area 84.",
+          "card": "triangle-13-14-15"
+        },
+        "carelessness": {
+          "label": "sin 15",
+          "task": "Write sin 15 degrees with roots.",
+          "card": "special-trig-values"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the lines from the circumcenter to the vertices and turn them by 15 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-geometry-9": {
+    "practiceCard": "coordinate-bash",
+    "insight": "Q is the foot of the perpendicular from D, so Q and E are on one circle over AD.",
+    "check": "AQ and DQ are 6 and 8, in some order, and 36 + 64 = 100.",
+    "diagnostic": {
+      "question": "Which step in finding the point Q needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Place the square and find where BP meets AD.",
+          "card": "coordinate-bash"
+        },
+        "recognition": {
+          "label": "The right angle",
+          "task": "See that Q is the foot of a perpendicular."
+        },
+        "concept": {
+          "label": "The circle",
+          "task": "Use the right angles at Q and E.",
+          "card": "cyclic-quadrilateral"
+        },
+        "timing": {
+          "label": "The sum",
+          "task": "Find AQ + DQ.",
+          "card": "ptolemys-theorem"
+        },
+        "carelessness": {
+          "label": "The difference",
+          "task": "Use the sum and the sum of the squares."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Turn triangle AQE by 90 degrees around E to see AQ + DQ = EQ * sqrt(2)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-geometry-10": {
+    "practiceCard": "ellipse-properties",
+    "insight": "The congruent triangles say that the focus is as far from the center as the ellipse is high.",
+    "check": "F_1Y = 70.98 and ZQ = 65.88, and half of the product is 2338.3 = 1350 sqrt(3).",
+    "diagnostic": {
+      "question": "Which step in finding the ellipse needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Symmetry",
+          "task": "Find the center of the ellipse and the points W and Z."
+        },
+        "recognition": {
+          "label": "The half axes",
+          "task": "Read a, b and f from the congruent triangles.",
+          "card": "ellipse-properties"
+        },
+        "concept": {
+          "label": "The point Y",
+          "task": "Find where a line with the slope -1 touches the ellipse.",
+          "card": "ellipse-tangent-line"
+        },
+        "timing": {
+          "label": "The area",
+          "task": "Use the two perpendicular diagonals.",
+          "card": "quadrilateral-diagonal-area"
+        },
+        "carelessness": {
+          "label": "The length ZQ",
+          "task": "Compare the slopes of ZQ and F_1Y."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Stretch the picture vertically by sqrt(2), so that the ellipse becomes a circle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-general-1": {
+    "insight": "With b = 0 the unknown e cancels.",
+    "check": "11 - 3 = 8 = 2^3.",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The values",
+          "task": "Put the four numbers into the equation."
+        },
+        "concept": {
+          "label": "Cancel e",
+          "task": "See that e is not 0."
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "Add 3 on both sides."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Choose e = 1 and solve again."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-general-2": {
+    "practiceCard": "factor-out-factorial",
+    "insight": "Every length is a multiple of 8!, so it can be left out.",
+    "check": "6^2 + 8^2 = 10^2.",
+    "diagnostic": {
+      "question": "Which step in finding the height needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The factor",
+          "task": "Write 9! as 9 * 8!.",
+          "card": "factor-out-factorial"
+        },
+        "concept": {
+          "label": "Half of the base",
+          "task": "Halve the base before you use the height."
+        },
+        "carelessness": {
+          "label": "The triangle",
+          "task": "Solve m^2 + 8^2 = 10^2.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 2! and 3! in place of 8! and 9!."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-general-6": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Add the two triangles and subtract the part that is counted twice.",
+    "check": "The rectangle has the area 6, so 5/2 is a bit less than half of it.",
+    "diagnostic": {
+      "question": "Which step in finding the common part needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The triangles",
+          "task": "Read the corners from the grid.",
+          "card": "area-by-pieces"
+        },
+        "concept": {
+          "label": "The corners of the kite",
+          "task": "Find where the sides cross.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Counted twice",
+          "task": "Subtract the common part once."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Cut the shaded region into triangles at the height 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-general-13": {
+    "practiceCard": "casework-method",
+    "insight": "The signs are forced: a is negative, b and c are positive.",
+    "check": "The number of pairs (b, c) with the product m is the number of divisors of m.",
+    "diagnostic": {
+      "question": "Which step in counting the triples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The signs",
+          "task": "Find the signs of a, b and c."
+        },
+        "concept": {
+          "label": "The product",
+          "task": "Go through the values of bc.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The bounds",
+          "task": "a goes only down to -7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Go through a = -2 to -7 and count the pairs with bc less than -a."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

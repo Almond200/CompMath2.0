@@ -6783,7 +6783,7 @@
     ],
     "2023 SMT Algebra, Problem 10": [
       3000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): degrees and leading terms pin p and q."
+      "Author estimate: the behavior for large x and the test x = 2 leave few polynomials."
     ],
     "2023 SMT Discrete, Problem 1": [
       1600,
@@ -6791,7 +6791,7 @@
     ],
     "2023 SMT Discrete, Problem 2": [
       1900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): colour the corners first, then the edges and centre."
+      "Author estimate: two cases for the corners decide the grid."
     ],
     "2023 SMT Discrete, Problem 3": [
       2000,
@@ -6815,7 +6815,7 @@
     ],
     "2023 SMT Discrete, Problem 8": [
       2900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): expected maximum of two Fibonacci values over geometric waits."
+      "Author estimate: an expected value as a sum over tails and two power series."
     ],
     "2023 SMT Discrete, Problem 9": [
       3100,
@@ -6831,11 +6831,11 @@
     ],
     "2023 SMT Geometry, Problem 2": [
       1900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): a difference of two cones about BC."
+      "Author estimate: the difference of two cones."
     ],
     "2023 SMT Geometry, Problem 3": [
       2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): each new circle scales by a fixed ratio toward the corner."
+      "Author estimate: a chain of circles with a constant ratio."
     ],
     "2023 SMT Geometry, Problem 4": [
       2400,
@@ -6855,19 +6855,19 @@
     ],
     "2023 SMT Geometry, Problem 8": [
       2900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): RC parallel to AB; similar triangles and power of B."
+      "Author estimate: parallel lines, similar triangles and a cyclic trapezoid."
     ],
     "2023 SMT Geometry, Problem 9": [
       3000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the 36-72-72 triangle and its excircle tangent points."
+      "Author estimate: the line PQ is a radical axis, so ST = SB."
     ],
     "2023 SMT Geometry, Problem 10": [
       3100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): D, E, F are centres of circles through I."
+      "Author estimate: the hexagon is six triangles with a radius as height."
     ],
     "2025 SMT Algebra, Problem 1": [
       1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): track counts, then percentages of a fixed total."
+      "Author estimate: the change of a difference in percent."
     ],
     "2025 SMT Algebra, Problem 2": [
       1700,
@@ -6875,7 +6875,7 @@
     ],
     "2025 SMT Algebra, Problem 3": [
       1900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the roots sum to 0, so one prime is 2 up to sign."
+      "Author estimate: Vieta and the only even prime."
     ],
     "2025 SMT Algebra, Problem 4": [
       1800,
@@ -6891,11 +6891,11 @@
     ],
     "2025 SMT Algebra, Problem 7": [
       2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): log2 P is (sum of exponents)^2 log3 2; the Fibonacci sum telescopes."
+      "Author estimate: a double product becomes the square of a sum."
     ],
     "2025 SMT Algebra, Problem 8": [
       2700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): factor the polynomial into cyclotomic-like pieces on the unit circle."
+      "Author estimate: a factorization, and then the angles of the roots."
     ],
     "2025 SMT Algebra, Problem 9": [
       2800,
@@ -6903,7 +6903,7 @@
     ],
     "2025 SMT Algebra, Problem 10": [
       3100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): compositions of three linear maps; count distinct roots, no card fits."
+      "Author estimate: a set of roots that grows by at least two in each step."
     ],
     "2025 SMT Discrete, Problem 1": [
       1200,
@@ -6931,7 +6931,7 @@
     ],
     "2025 SMT Discrete, Problem 7": [
       2800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): order by the concatenation comparison and count those before 2025."
+      "Author estimate: compare repeated digits, and then count by length."
     ],
     "2025 SMT Discrete, Problem 8": [
       2600,
@@ -6939,27 +6939,27 @@
     ],
     "2025 SMT Discrete, Problem 9": [
       3000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the interpolating polynomial mod 13 by sums of x^k."
+      "Author estimate: coefficients of a polynomial modulo 13 from sums of powers."
     ],
     "2025 SMT Discrete, Problem 10": [
       3100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): each step multiplies by a random complex factor; average the factors."
+      "Author estimate: a random sum of complex numbers with a simple limit."
     ],
     "2025 SMT Geometry, Problem 1": [
       1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): four triangles of equal area, so DEF is a quarter."
+      "Author estimate: three equal corner triangles."
     ],
     "2025 SMT Geometry, Problem 2": [
       2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): transparent squares force whole lines transparent."
+      "Author estimate: count layer by layer which places are allowed."
     ],
     "2025 SMT Geometry, Problem 3": [
       2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): centres collinear with the tangency point; angle chase."
+      "Author estimate: a chain of angles from the center of the small circle."
     ],
     "2025 SMT Geometry, Problem 4": [
       2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): rotate L2 to make a symmetric rectangle in the circle."
+      "Author estimate: the same radius written with two corners."
     ],
     "2025 SMT Geometry, Problem 5": [
       2200,
@@ -6971,7 +6971,7 @@
     ],
     "2025 SMT Geometry, Problem 7": [
       2800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): congruent right triangles at the incircle tangency points."
+      "Author estimate: the center has the same distance from all three vertices."
     ],
     "2025 SMT Geometry, Problem 8": [
       2700,
@@ -6979,11 +6979,11 @@
     ],
     "2025 SMT Geometry, Problem 9": [
       2800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): parallel lines through the centre give equal ratios."
+      "Author estimate: a hidden right angle, and then Ptolemy's theorem."
     ],
     "2025 SMT Geometry, Problem 10": [
       3300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): foci of the inscribed ellipse; scale to a unit case."
+      "Author estimate: the shape of the ellipse, one tangent point and an area from two diagonals."
     ],
     "2024 SMT Algebra, Problem 1": [
       1600,
@@ -7023,7 +7023,7 @@
     ],
     "2024 SMT Algebra, Problem 10": [
       3000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): only negative roots; a real root exists exactly when a coefficient condition holds."
+      "Author estimate: the value at -1 decides, but this needs a proof."
     ],
     "2024 SMT Discrete, Problem 1": [
       1200,
@@ -7039,7 +7039,7 @@
     ],
     "2024 SMT Discrete, Problem 4": [
       1900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): choose the vertex labels; the edge labels must be distinct and new."
+      "Author estimate: a list of triples, and then one division."
     ],
     "2024 SMT Discrete, Problem 5": [
       2400,
@@ -7063,15 +7063,15 @@
     ],
     "2024 SMT Discrete, Problem 10": [
       3200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): each cycle is fixed in at most two rounds of swaps."
+      "Author estimate: two reflections for every cycle, and then a sum that becomes a power series."
     ],
     "2024 SMT Geometry, Problem 1": [
       1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): P is above the midpoint of BX; symmetry about AC."
+      "Author estimate: one right triangle and the diagonal."
     ],
     "2024 SMT Geometry, Problem 2": [
       1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): internal tangency: radius 6 minus the centre distance."
+      "Author estimate: the distance of the centers and one subtraction."
     ],
     "2024 SMT Geometry, Problem 3": [
       2000,
@@ -7095,7 +7095,7 @@
     ],
     "2024 SMT Geometry, Problem 8": [
       2700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the radius from AC and AB; ratio of areas on a common height."
+      "Author estimate: the radius, and then one ratio of areas."
     ],
     "2024 SMT Geometry, Problem 9": [
       2800,
@@ -7103,7 +7103,7 @@
     ],
     "2024 SMT Geometry, Problem 10": [
       3200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): CT is a symmedian, ACBD harmonic; the Simson line gives the ratio."
+      "Author estimate: a midpoint from a symmedian, and then coordinates or angles."
     ],
     "2009 ARML Local Individual, Problem 1": [
       800,
@@ -8859,11 +8859,11 @@
     ],
     "2023 SMT General, Problem 1": [
       1200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): annulus area minus a sector of it."
+      "Author estimate: two areas and one square root."
     ],
     "2023 SMT General, Problem 2": [
       1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): a two-by-two table of filling and shape."
+      "Author estimate: shares of the square chocolates."
     ],
     "2023 SMT General, Problem 3": [
       1200,
@@ -8887,7 +8887,7 @@
     ],
     "2023 SMT General, Problem 8": [
       2100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): count intersections inside the square."
+      "Author estimate: the points on the sides, and then a count of the crossings."
     ],
     "2023 SMT General, Problem 9": [
       1500,
@@ -8903,11 +8903,11 @@
     ],
     "2023 SMT General, Problem 12": [
       2000,
-      "Author estimate: the same problem as 2023 SMT Geometry, Problem 1; its rating is carried over."
+      "Author estimate: two distances from the center and their ratio."
     ],
     "2023 SMT General, Problem 13": [
       1900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): track the gap between the frogs."
+      "Author estimate: the distribution of three jumps, squared."
     ],
     "2023 SMT General, Problem 14": [
       2000,
@@ -8915,11 +8915,11 @@
     ],
     "2023 SMT General, Problem 15": [
       2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): areas of the pieces in the similarity ratio."
+      "Author estimate: the triangle in the middle has the area k when the outer ones have 1 and k^2."
     ],
     "2023 SMT General, Problem 16": [
       1800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the chance of a cancelled exam on each day."
+      "Author estimate: the chance for 8 hours, and then the complement."
     ],
     "2023 SMT General, Problem 17": [
       1900,
@@ -8947,7 +8947,7 @@
     ],
     "2023 SMT General, Problem 23": [
       2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): states by heading relative to east."
+      "Author estimate: a walk on six directions with three equations."
     ],
     "2023 SMT General, Problem 24": [
       2500,
@@ -8959,7 +8959,7 @@
     ],
     "2024 SMT General, Problem 1": [
       800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): a third of base times height."
+      "Author estimate: one use of the volume formula."
     ],
     "2024 SMT General, Problem 2": [
       900,
@@ -8975,7 +8975,7 @@
     ],
     "2024 SMT General, Problem 5": [
       1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the triangle bounded by the three lines."
+      "Author estimate: the incircle of a right triangle in coordinates."
     ],
     "2024 SMT General, Problem 6": [
       1100,
@@ -8983,7 +8983,7 @@
     ],
     "2024 SMT General, Problem 7": [
       1400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): compositions of 9 into four parts at most 6."
+      "Author estimate: one count with stars and bars, no die can be too large."
     ],
     "2024 SMT General, Problem 8": [
       1700,
@@ -8999,7 +8999,7 @@
     ],
     "2024 SMT General, Problem 11": [
       1500,
-      "Author estimate: the same problem as 2024 SMT Geometry, Problem 2; its rating is carried over."
+      "Author estimate: the distance of the centers and one subtraction."
     ],
     "2024 SMT General, Problem 12": [
       2200,
@@ -9015,11 +9015,11 @@
     ],
     "2024 SMT General, Problem 15": [
       2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): inclusion-exclusion on the overlapping dodecagons."
+      "Author estimate: the width of a dodecagon and a nested root."
     ],
     "2024 SMT General, Problem 16": [
       1600,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the sum is (x^(n+1) - 1)/(x - 1); a real root only at -1 for odd n."
+      "Author estimate: the sum is a geometric series, so only -1 is possible."
     ],
     "2024 SMT General, Problem 17": [
       2100,
@@ -9031,7 +9031,7 @@
     ],
     "2024 SMT General, Problem 19": [
       2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): build the least terms greedily."
+      "Author estimate: the smallest possible sequence and its period."
     ],
     "2024 SMT General, Problem 20": [
       2300,
@@ -9043,7 +9043,7 @@
     ],
     "2024 SMT General, Problem 22": [
       2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): Q's roots are the reciprocals of P's."
+      "Author estimate: reciprocal roots, and then an inequality that isn't reached."
     ],
     "2024 SMT General, Problem 23": [
       2400,
@@ -9059,11 +9059,11 @@
     ],
     "2025 SMT General, Problem 1": [
       900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): substitute and simplify."
+      "Author estimate: put in the numbers."
     ],
     "2025 SMT General, Problem 2": [
       1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): factor 8! from every length; the height by Pythagoras."
+      "Author estimate: take out 8! and use a right triangle."
     ],
     "2025 SMT General, Problem 3": [
       1800,
@@ -9071,7 +9071,7 @@
     ],
     "2025 SMT General, Problem 4": [
       1300,
-      "Author estimate: the same problem as 2025 SMT Algebra, Problem 1; its rating is carried over."
+      "Author estimate: the change of a difference in percent."
     ],
     "2025 SMT General, Problem 5": [
       1200,
@@ -9079,7 +9079,7 @@
     ],
     "2025 SMT General, Problem 6": [
       1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): union of two triangles: sum minus the overlap."
+      "Author estimate: two equal triangles minus their common part."
     ],
     "2025 SMT General, Problem 7": [
       1700,
@@ -9099,7 +9099,7 @@
     ],
     "2025 SMT General, Problem 11": [
       2000,
-      "Author estimate: the same problem as 2025 SMT Geometry, Problem 2; its rating is carried over."
+      "Author estimate: count layer by layer which places are allowed."
     ],
     "2025 SMT General, Problem 12": [
       1600,
@@ -9107,7 +9107,7 @@
     ],
     "2025 SMT General, Problem 13": [
       1700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): signs of a, b, c, then count."
+      "Author estimate: the signs first, and then a short list."
     ],
     "2025 SMT General, Problem 14": [
       1800,
@@ -9119,7 +9119,7 @@
     ],
     "2025 SMT General, Problem 16": [
       2200,
-      "Author estimate: the same problem as 2025 SMT Geometry, Problem 3; its rating is carried over."
+      "Author estimate: a chain of angles from the center of the small circle."
     ],
     "2025 SMT General, Problem 17": [
       1800,
@@ -9127,7 +9127,7 @@
     ],
     "2025 SMT General, Problem 18": [
       2300,
-      "Author estimate: the same problem as 2025 SMT Geometry, Problem 4; its rating is carried over."
+      "Author estimate: the same radius written with two corners."
     ],
     "2025 SMT General, Problem 19": [
       2400,
@@ -9151,11 +9151,11 @@
     ],
     "2025 SMT General, Problem 24": [
       2800,
-      "Author estimate: the same problem as 2025 SMT Discrete, Problem 7; its rating is carried over."
+      "Author estimate: compare repeated digits, and then count by length."
     ],
     "2025 SMT General, Problem 25": [
       2800,
-      "Author estimate: the same problem as 2025 SMT Geometry, Problem 9; its rating is carried over."
+      "Author estimate: a hidden right angle, and then Ptolemy's theorem."
     ],
     "2026 UMD HSMC Part I, Problem 1": [
       700,

@@ -42711,5 +42711,980 @@
       "elo": 3100,
       "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
     }
+  },
+  "2023-smt-algebra-10": {
+    "subject": "algebra",
+    "verification": "Checked x^2 + 2x and x^5 by computer for x from 2 to 1000, and all pairs with a product of 1 or 2 at x = 2 by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 3000,
+      "elo": 3000,
+      "reason": "Keep 3000: the behavior for large x and the test x = 2 leave few polynomials."
+    }
+  },
+  "2023-smt-discrete-2": {
+    "subject": "combinatorics",
+    "verification": "Counted all 3^9 colorings by computer: 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900: two cases for the corners decide the grid."
+    }
+  },
+  "2023-smt-discrete-8": {
+    "subject": "combinatorics",
+    "verification": "Computed the sum over 200 terms: 1.7272727 = 19/11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2900,
+      "elo": 2900,
+      "reason": "Keep 2900: an expected value as a sum over tails and two power series."
+    }
+  },
+  "2023-smt-geometry-2": {
+    "subject": "geometry",
+    "verification": "Computed: the height is 15 and the volume is 1200 pi.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2023/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900: the difference of two cones."
+    }
+  },
+  "2023-smt-geometry-3": {
+    "subject": "geometry",
+    "verification": "Computed: 4/3 + 1/2 = 11/6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2023/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200: a chain of circles with a constant ratio."
+    }
+  },
+  "2023-smt-geometry-8": {
+    "subject": "geometry",
+    "verification": "Solved the figure by computer: AR = 2.3170906.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2023/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2900,
+      "elo": 2900,
+      "reason": "Keep 2900: parallel lines, similar triangles and a cyclic trapezoid."
+    }
+  },
+  "2023-smt-geometry-9": {
+    "subject": "geometry",
+    "verification": "Computed with coordinates: ST = 0.8567627 = (7 + 3 sqrt(5))/16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2023/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3000,
+      "elo": 3000,
+      "reason": "Keep 3000: the line PQ is a radical axis, so ST = SB."
+    }
+  },
+  "2023-smt-geometry-10": {
+    "subject": "geometry",
+    "verification": "Computed the hexagon as six triangles with the central angles: 170.625.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2023/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3100,
+      "elo": 3100,
+      "reason": "Keep 3100: the hexagon is six triangles with a radius as height."
+    }
+  },
+  "2023-smt-general-1": {
+    "subject": "geometry",
+    "verification": "Computed: 72 pi = 226.19 = 8 * 5.3174^2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: two areas and one square root."
+    }
+  },
+  "2023-smt-general-2": {
+    "subject": "combinatorics",
+    "verification": "Computed with fractions: 5/11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2023/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: shares of the square chocolates."
+    }
+  },
+  "2023-smt-general-8": {
+    "subject": "geometry",
+    "verification": "Counted the crossings from the coordinates of the end points: 16 + 24 + 3 = 43.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2023/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: the points on the sides, and then a count of the crossings."
+    }
+  },
+  "2023-smt-general-12": {
+    "subject": "geometry",
+    "verification": "Computed: (1 + sqrt(3))^2/(2 + sqrt(3)) = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2023/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000: two distances from the center and their ratio."
+    }
+  },
+  "2023-smt-general-13": {
+    "subject": "combinatorics",
+    "verification": "Counted all 729 cases by computer: 141.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2023/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900: the distribution of three jumps, squared."
+    }
+  },
+  "2023-smt-general-15": {
+    "subject": "geometry",
+    "verification": "Computed with coordinates for one triangle and k = 10: the areas are 1, 10 and 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2023/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000: the triangle in the middle has the area k when the outer ones have 1 and k^2."
+    }
+  },
+  "2023-smt-general-16": {
+    "subject": "combinatorics",
+    "verification": "Computed with fractions: 821/3125.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2023/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: the chance for 8 hours, and then the complement."
+    }
+  },
+  "2023-smt-general-23": {
+    "subject": "combinatorics",
+    "verification": "Checked the solution 5, 8, 9 in the three equations.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2023/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300: a walk on six directions with three equations."
+    }
+  },
+  "2024-smt-algebra-10": {
+    "subject": "algebra",
+    "verification": "Counted the real roots of all 128 polynomials exactly by computer: 29 have one.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2024/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3000,
+      "elo": 3000,
+      "reason": "Keep 3000: the value at -1 decides, but this needs a proof."
+    }
+  },
+  "2024-smt-discrete-4": {
+    "subject": "combinatorics",
+    "verification": "Counted by computer: 90 of the 720 ordered triples for the vertices work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2024/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900: a list of triples, and then one division."
+    }
+  },
+  "2024-smt-discrete-10": {
+    "subject": "combinatorics",
+    "verification": "Computed the sum for n = 10: 2.178183, the same as (e^sqrt(2) + e^(-sqrt(2)))/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 3200,
+      "elo": 3200,
+      "reason": "Keep 3200: two reflections for every cycle, and then a sum that becomes a power series."
+    }
+  },
+  "2024-smt-geometry-1": {
+    "subject": "geometry",
+    "verification": "By hand: P = (12, 35) lies on x + y = 47 and has the distance 37 from (0, 0) and (24, 0).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2024/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Keep 1500: one right triangle and the diagonal."
+    }
+  },
+  "2024-smt-geometry-2": {
+    "subject": "geometry",
+    "verification": "Computed: 6 - 3.4641 = 2.5359.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2024/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Keep 1500: the distance of the centers and one subtraction."
+    }
+  },
+  "2024-smt-geometry-8": {
+    "subject": "geometry",
+    "verification": "Computed with A = (-7, 0), B = (7, 0), C = (0, 49) and O = (0, 24): DO/DB = 0.255102 = 25/98.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2024/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2700,
+      "elo": 2700,
+      "reason": "Keep 2700: the radius, and then one ratio of areas."
+    }
+  },
+  "2024-smt-geometry-10": {
+    "subject": "geometry",
+    "verification": "Computed the whole figure for t = 16: A, B, C and D lie on one circle, and CP = 19.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2024/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3200,
+      "elo": 3200,
+      "reason": "Keep 3200: a midpoint from a symmedian, and then coordinates or angles."
+    }
+  },
+  "2024-smt-general-1": {
+    "subject": "geometry",
+    "verification": "By hand: 1/3 * 1/2 * 1 = 1/6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 800,
+      "elo": 800,
+      "reason": "Keep 800: one use of the volume formula."
+    }
+  },
+  "2024-smt-general-5": {
+    "subject": "geometry",
+    "verification": "Computed: the area 1 divided by 2.41421 is 0.41421.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2024/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: the incircle of a right triangle in coordinates."
+    }
+  },
+  "2024-smt-general-7": {
+    "subject": "combinatorics",
+    "verification": "Counted by computer: 56 of 1296 rolls.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2024/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Keep 1400: one count with stars and bars, no die can be too large."
+    }
+  },
+  "2024-smt-general-15": {
+    "subject": "geometry",
+    "verification": "Computed: sqrt(6.4641^2 + 3.7321^2) = 7.4641 = 4 + 2 sqrt(3). The overlap was read from the printed figure.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200: the width of a dodecagon and a nested root."
+    }
+  },
+  "2024-smt-general-16": {
+    "subject": "algebra",
+    "verification": "By hand for n = 1 to 4: 1, 0, 1 and 0 real roots.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Keep 1600: the sum is a geometric series, so only -1 is possible."
+    }
+  },
+  "2024-smt-general-19": {
+    "subject": "number theory",
+    "verification": "Built the smallest sequence by computer: the first term above 2024 is number 590.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2024/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200: the smallest possible sequence and its period."
+    }
+  },
+  "2024-smt-general-22": {
+    "subject": "algebra",
+    "verification": "By hand: the roots 2 and 4 give 2, 4, 2 and 1 on the board.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2024/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200: reciprocal roots, and then an inequality that isn't reached."
+    }
+  },
+  "2025-smt-algebra-1": {
+    "subject": "algebra",
+    "verification": "By hand: 600 is 2.5% of 24000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: the change of a difference in percent."
+    }
+  },
+  "2025-smt-algebra-3": {
+    "subject": "algebra",
+    "verification": "Searched all primes below 150 by computer: only 2 and 11 with 13 fit.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900: Vieta and the only even prime."
+    }
+  },
+  "2025-smt-algebra-7": {
+    "subject": "algebra",
+    "verification": "Computed the sum: 832038. The largest term is F_28 = 317811, as in the question.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400: a double product becomes the square of a sum."
+    }
+  },
+  "2025-smt-algebra-8": {
+    "subject": "algebra",
+    "verification": "Computed the 8 roots: the angles are 0, 30, 120, 135, 150, 240, 270 and 315 degrees.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2700,
+      "elo": 2700,
+      "reason": "Keep 2700: a factorization, and then the angles of the roots."
+    }
+  },
+  "2025-smt-algebra-10": {
+    "subject": "algebra",
+    "verification": "Computed exactly: with a common fixed point the counts are 3, 5, 7, ... for 1 to 12 steps. With two equal values after the first step every coincidence was tried, and there are at least 5 values after the second step.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3100,
+      "elo": 3100,
+      "reason": "Keep 3100: a set of roots that grows by at least two in each step."
+    }
+  },
+  "2025-smt-discrete-7": {
+    "subject": "combinatorics",
+    "verification": "Sorted all 99999 numbers by computer: 2025 is number 88607.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2800,
+      "elo": 2800,
+      "reason": "Keep 2800: compare repeated digits, and then count by length."
+    }
+  },
+  "2025-smt-discrete-9": {
+    "subject": "number theory",
+    "verification": "Computed all coefficients and checked f(n) for the 13 values: a_11 = 6 and a_1 = 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3000,
+      "elo": 3000,
+      "reason": "Keep 3000: coefficients of a polynomial modulo 13 from sums of powers."
+    }
+  },
+  "2025-smt-discrete-10": {
+    "subject": "combinatorics",
+    "verification": "Computed the integral exactly: 5/6. The limit was also simulated by computer.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3100,
+      "elo": 3100,
+      "reason": "Keep 3100: a random sum of complex numbers with a simple limit."
+    }
+  },
+  "2025-smt-geometry-1": {
+    "subject": "geometry",
+    "verification": "By hand: with AD = x the area condition gives x(6 - x) = 9, so x = 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Keep 1500: three equal corner triangles."
+    }
+  },
+  "2025-smt-geometry-2": {
+    "subject": "geometry",
+    "verification": "Counted by hand with the letters in the printed figure, read as 5 by 5 grids.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000: count layer by layer which places are allowed."
+    }
+  },
+  "2025-smt-geometry-3": {
+    "subject": "geometry",
+    "verification": "Computed with coordinates: the angle ABC is 55 degrees.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200: a chain of angles from the center of the small circle."
+    }
+  },
+  "2025-smt-geometry-4": {
+    "subject": "geometry",
+    "verification": "Computed: s/r = 1.63299, and both corners have the same distance from the center.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300: the same radius written with two corners."
+    }
+  },
+  "2025-smt-geometry-7": {
+    "subject": "geometry",
+    "verification": "Computed: 8.125 * sin(15 degrees) = 2.102905, the same as the formula.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2800,
+      "elo": 2800,
+      "reason": "Keep 2800: the center has the same distance from all three vertices."
+    }
+  },
+  "2025-smt-geometry-9": {
+    "subject": "geometry",
+    "verification": "Computed with coordinates: for p = 7.5 and p = 13.33 EQ = 9.8995 = 7 sqrt(2) and |AQ - DQ| = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2800,
+      "elo": 2800,
+      "reason": "Keep 2800: a hidden right angle, and then Ptolemy's theorem."
+    }
+  },
+  "2025-smt-geometry-10": {
+    "subject": "geometry",
+    "verification": "Computed with coordinates: the area of F_1QYZ is 2338.2686 = 1350 sqrt(3).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3300,
+      "elo": 3300,
+      "reason": "Keep 3300: the shape of the ellipse, one tangent point and an area from two diagonals."
+    }
+  },
+  "2025-smt-general-1": {
+    "subject": "algebra",
+    "verification": "By hand: 8 = 11 - 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 900,
+      "elo": 900,
+      "reason": "Keep 900: put in the numbers."
+    }
+  },
+  "2025-smt-general-2": {
+    "subject": "geometry",
+    "verification": "By hand: 100 - 64 = 36.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the sides are given, and the height is the only line to add"
+    },
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: take out 8! and use a right triangle."
+    }
+  },
+  "2025-smt-general-6": {
+    "subject": "geometry",
+    "verification": "Computed the area of the union from the coordinates: 2.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Keep 1500: two equal triangles minus their common part."
+    }
+  },
+  "2025-smt-general-13": {
+    "subject": "combinatorics",
+    "verification": "Counted all triples by computer: 41.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Keep 1700: the signs first, and then a short list."
+    }
   }
 }
