@@ -160370,5 +160370,1874 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2017-utah-state-math-contest-junior-1": {
+    "practiceCard": "graph-coloring",
+    "insight": "Color the middle first.",
+    "check": "Middle red, ring blue, green, blue, green.",
+    "diagnostic": {
+      "question": "Which step in coloring the regions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The middle",
+          "task": "It touches every other region.",
+          "card": "graph-coloring"
+        },
+        "concept": {
+          "label": "The ring",
+          "task": "Four regions, two colors in turn."
+        },
+        "carelessness": {
+          "label": "5",
+          "task": "Opposite outer regions may be equal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a ring of five."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-2": {
+    "practiceCard": "grid-paths",
+    "insight": "Write a way as five letters.",
+    "check": "On the grid: 1, 3, 6, 10 ways to the corners of the second street.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Five steps",
+          "task": "NNEEE in some order.",
+          "card": "grid-paths"
+        },
+        "concept": {
+          "label": "Choose",
+          "task": "Two of five places."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 3 blocks north and 3 blocks east."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-3": {
+    "practiceCard": "several-rates",
+    "insight": "Find both speeds first.",
+    "check": "The current is 12/7: 28/7 and 4/7.",
+    "diagnostic": {
+      "question": "Which step in using both speeds needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two speeds",
+          "task": "4 and 4/7.",
+          "card": "several-rates"
+        },
+        "concept": {
+          "label": "The mean",
+          "task": "The current cancels."
+        },
+        "carelessness": {
+          "label": "16 miles in 16 hours",
+          "task": "This is the average speed of the trip."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how far she gets downstream in 7 hours."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-4": {
+    "practiceCard": "basic-probability",
+    "insight": "List the pairs.",
+    "check": "4 + 2 = 6.",
+    "diagnostic": {
+      "question": "Which step in listing the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Difference 4 or 5",
+          "task": "Both count."
+        },
+        "concept": {
+          "label": "Both orders",
+          "task": "Double each pair.",
+          "card": "basic-probability"
+        },
+        "carelessness": {
+          "label": "1/9",
+          "task": "Difference 5 is missing there."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a difference of at least 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-6": {
+    "practiceCard": "parabola-focus-directrix",
+    "insight": "The parabola opens toward its focus.",
+    "check": "At the focus x = 0: (y - 5)^2 = 16, so y = 1 and 9, each 4 from the focus and 4 from the directrix x = 4.",
+    "diagnostic": {
+      "question": "Which step in finding the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The direction",
+          "task": "To the left, so y is squared.",
+          "card": "parabola-focus-directrix"
+        },
+        "concept": {
+          "label": "The factor",
+          "task": "4 times the distance 2."
+        },
+        "carelessness": {
+          "label": "Vertex coordinates",
+          "task": "5 goes with y."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a focus 2 units above the vertex."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-7": {
+    "practiceCard": "time-per-leg",
+    "insight": "Find how long the bee flies.",
+    "check": "30 + 60 = 90 miles.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The time",
+          "task": "90 miles at 30 mph.",
+          "card": "time-per-leg"
+        },
+        "carelessness": {
+          "label": "Adding the legs",
+          "task": "The single flights are not needed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if one train stands still."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-9": {
+    "practiceCard": "herons-formula",
+    "insight": "Drop the height from A.",
+    "check": "30, 40, 50.",
+    "diagnostic": {
+      "question": "Which step in finding the height needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The height",
+          "task": "It halves BC."
+        },
+        "concept": {
+          "label": "The area",
+          "task": "Half of 60 times 40."
+        },
+        "recognition": {
+          "label": "Or Heron",
+          "task": "root(80 * 30 * 30 * 20).",
+          "card": "herons-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for BC = 80."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-10": {
+    "insight": "Go through the eight sets one by one.",
+    "check": "A point only in A lies in the complement of B, so it is not in VII.",
+    "diagnostic": {
+      "question": "Which step in comparing the sets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "With P",
+          "task": "Meeting P changes nothing, joining P gives all of P."
+        },
+        "concept": {
+          "label": "Two bars",
+          "task": "Not (not A or not B) is A and B."
+        },
+        "carelessness": {
+          "label": "VIII",
+          "task": "Not (not A and not B) is A or B."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the part only in A in two ways."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-11": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Write terms until they repeat.",
+    "check": "-3 - (-4) = 1 and 1 - (-3) = 4.",
+    "diagnostic": {
+      "question": "Which step in finding the cycle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The rule",
+          "task": "The last term minus the one before."
+        },
+        "concept": {
+          "label": "Six terms",
+          "task": "Their sum is 0.",
+          "card": "periodic-sequences"
+        },
+        "carelessness": {
+          "label": "Remainder 4",
+          "task": "Take the first four, not the last ones."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the sum of the first 2017 terms."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-14": {
+    "practiceCard": "casework-method",
+    "insight": "Write the conditions as chains.",
+    "check": "M = 3, P = 4 and M = 4, P = 3 are both possible with N = 2, O = 1.",
+    "diagnostic": {
+      "question": "Which step in joining the inequalities needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Chains",
+          "task": "O < N < M and N < P."
+        },
+        "concept": {
+          "label": "Must",
+          "task": "Look for a counterexample to the others.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "M > P",
+          "task": "This doesn't follow."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find all orders of the four numbers that are possible."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-15": {
+    "practiceCard": "special-right-triangles",
+    "insight": "pi/6 is 30 degrees.",
+    "check": "16 + 48 = 64.",
+    "diagnostic": {
+      "question": "Which step in finding AH needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The triangle ABH",
+          "task": "4, 4 root 3 and 8.",
+          "card": "special-right-triangles"
+        },
+        "concept": {
+          "label": "Double",
+          "task": "AC is twice AH."
+        },
+        "carelessness": {
+          "label": "The drawing",
+          "task": "It shows 45 degrees, but it is not to scale."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the angle pi/4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-16": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Count the numbers and find their mean.",
+    "check": "155 * 700 = 108500.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "How many",
+          "task": "154 steps, 155 numbers."
+        },
+        "concept": {
+          "label": "The mean",
+          "task": "700.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "107 800",
+          "task": "This is 154 times 700."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the odd numbers between."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-22": {
+    "practiceCard": "line-forms",
+    "insight": "Find the slope from the two intercepts.",
+    "check": "From x = 2 it is 1/4 more to the intercept, and 2/3 of 1/4 is 1/6.",
+    "diagnostic": {
+      "question": "Which step in finding the slope needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The slope",
+          "task": "3/2 down on 9/4.",
+          "card": "line-forms"
+        },
+        "concept": {
+          "label": "At x = 2",
+          "task": "Start at 3/2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find x for y = 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-23": {
+    "practiceCard": "casework-method",
+    "insight": "Compare the five lengths.",
+    "check": "Turning a way around doesn't change its length.",
+    "diagnostic": {
+      "question": "Which step in measuring the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The distances",
+          "task": "Pythagoras for each step."
+        },
+        "concept": {
+          "label": "(a) and (c)",
+          "task": "They differ in the steps to (0, 3).",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Straight order",
+          "task": "The nearest next point is not always best."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check all other orders."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-24": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "A third of base times height.",
+    "check": "A cylinder with the same base has the volume 1.",
+    "diagnostic": {
+      "question": "Which step in using the formula needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The formula",
+          "task": "One third.",
+          "card": "prism-pyramid-volumes"
+        },
+        "carelessness": {
+          "label": "pi",
+          "task": "The area of the base is given, so no pi is needed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a base twice as wide."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-27": {
+    "practiceCard": "proportion-properties",
+    "insight": "Rectangles in one row have the same height.",
+    "check": "60 * 80 = 100 * 48.",
+    "diagnostic": {
+      "question": "Which step in comparing the rows needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Same height",
+          "task": "Areas go like widths.",
+          "card": "proportion-properties"
+        },
+        "carelessness": {
+          "label": "40",
+          "task": "Differences are not equal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find possible side lengths."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-29": {
+    "practiceCard": "drawing-without-replacement",
+    "insight": "No blue means three red.",
+    "check": "56/220.",
+    "diagnostic": {
+      "question": "Which step in drawing the marbles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three red",
+          "task": "8, 7 and 6 of what is left.",
+          "card": "drawing-without-replacement"
+        },
+        "concept": {
+          "label": "Or choose",
+          "task": "56 of 220."
+        },
+        "carelessness": {
+          "label": "Replacement",
+          "task": "The marbles are not put back."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for exactly one blue marble."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-30": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Compare the sheets with what they cover.",
+    "check": "187 - 64 = 123.",
+    "diagnostic": {
+      "question": "Which step in finding the covered part needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The table",
+          "task": "36 inches on each side."
+        },
+        "concept": {
+          "label": "The overlap",
+          "task": "It is counted twice in 187.",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "9 square feet",
+          "task": "Change feet to inches first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if 1150 square inches are free."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-31": {
+    "practiceCard": "bounding-diophantine",
+    "insight": "Let the other coins be as cheap as possible.",
+    "check": "175 + 30 = 205.",
+    "diagnostic": {
+      "question": "Which step in finding the bound needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The other coins",
+          "task": "At least 5 cents each.",
+          "card": "bounding-diophantine"
+        },
+        "concept": {
+          "label": "The bound",
+          "task": "20q is at most 155."
+        },
+        "recognition": {
+          "label": "An example",
+          "task": "It must have all three kinds.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "8",
+          "task": "200 cents and four coins are already 220."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 3 dollars."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-32": {
+    "practiceCard": "casework-method",
+    "insight": "Helpers can also meet the plane from the other side.",
+    "check": "A flies alone from 2/8 to 6/8, exactly one tank.",
+    "diagnostic": {
+      "question": "Which step in planning the flight needs practice?",
+      "choices": {
+        "starting": {
+          "label": "On the way out",
+          "task": "Two helpers fill A up."
+        },
+        "concept": {
+          "label": "On the way back",
+          "task": "They come from the other side."
+        },
+        "recognition": {
+          "label": "Fewer planes",
+          "task": "Show how far one helper can bring A.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Return of the helpers",
+          "task": "They need fuel for the way home too."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the times: is B back early enough?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-34": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "Look at powers of 3.",
+    "check": "13^5 = 371293 ends in 3.",
+    "diagnostic": {
+      "question": "Which step in finding the cycle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The cycle",
+          "task": "3, 9, 7, 1.",
+          "card": "last-digit-patterns"
+        },
+        "concept": {
+          "label": "The remainder",
+          "task": "2017 leaves 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 17^2017."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-37": {
+    "practiceCard": "useful-factorizations",
+    "insight": "The numbers 1, 2 and -3 add up to 0.",
+    "check": "Multiply out: x^3 + 3x^2y + 3xy^2 - x^2y - 3xy^2 - 3y^3.",
+    "diagnostic": {
+      "question": "Which step in factoring needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One factor",
+          "task": "x - y.",
+          "card": "useful-factorizations"
+        },
+        "concept": {
+          "label": "The other",
+          "task": "A sum of squares."
+        },
+        "carelessness": {
+          "label": "Complex solutions",
+          "task": "x and y are real."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for x^3 - 3x^2 y + 2y^3 = 0. What is different?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-junior-40": {
+    "practiceCard": "circular-segment",
+    "insight": "Join the centers with a crossing point.",
+    "check": "2.618 - 1.732 = 0.886.",
+    "diagnostic": {
+      "question": "Which step in cutting the overlap needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The triangle",
+          "task": "Sides 1, root 3 and 2."
+        },
+        "concept": {
+          "label": "Two sectors",
+          "task": "120 and 60 degrees.",
+          "card": "circular-segment"
+        },
+        "recognition": {
+          "label": "The kite",
+          "task": "Two triangles with the area root 3 over 2 each."
+        },
+        "carelessness": {
+          "label": "Double angles",
+          "task": "Each sector has twice the angle of the triangle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for two circles with the radius 1 and centers 1 apart."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-senior-3": {
+    "practiceCard": "derangements",
+    "insight": "Follow owner 1 first.",
+    "check": "24 (1 - 1 + 1/2 - 1/6 + 1/24) = 9.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Owner 1",
+          "task": "Three equal cases."
+        },
+        "concept": {
+          "label": "Owner 2",
+          "task": "Key 1 or not.",
+          "card": "derangements"
+        },
+        "carelessness": {
+          "label": "1/4",
+          "task": "The four chances are not independent."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for five owners."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-senior-8": {
+    "practiceCard": "relative-motion",
+    "insight": "Find both ways.",
+    "check": "root 104 is about 10.2.",
+    "diagnostic": {
+      "question": "Which step in finding the distances needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The ways",
+          "task": "10 and 2 miles.",
+          "card": "relative-motion"
+        },
+        "concept": {
+          "label": "The right angle",
+          "task": "Pythagoras.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "30 minutes",
+          "task": "This is half an hour."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for an hour."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-senior-11": {
+    "insight": "The length of the ladder stays the same.",
+    "check": "After 0.1 seconds x = 12.4 and y = 15.69, about 0.31 lower.",
+    "diagnostic": {
+      "question": "Which step in joining the rates needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One equation",
+          "task": "Pythagoras for the ladder."
+        },
+        "concept": {
+          "label": "The derivative",
+          "task": "Both squares change."
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "y gets smaller."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the rate when the top is 12 feet high."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-senior-13": {
+    "insight": "Count the positive solutions first.",
+    "check": "At the top of the last arch, x = 95.8, the line is at 0.958.",
+    "diagnostic": {
+      "question": "Which step in counting the crossings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The range",
+          "task": "|x| is at most 100."
+        },
+        "concept": {
+          "label": "Each arch",
+          "task": "Two crossings."
+        },
+        "recognition": {
+          "label": "The first arch",
+          "task": "One of them is 0."
+        },
+        "carelessness": {
+          "label": "64",
+          "task": "x = 0 counts once."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for x/50 = sin x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-senior-18": {
+    "practiceCard": "permutations-combinations",
+    "insight": "See the X's as fixed places.",
+    "check": "120 (1/2 - 1/6 + 1/24 - 1/120) = 44.",
+    "diagnostic": {
+      "question": "Which step in seeing the pattern needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One circle in each row",
+          "task": "An order of the columns.",
+          "card": "permutations-combinations"
+        },
+        "concept": {
+          "label": "The X's",
+          "task": "One in each row and column."
+        },
+        "recognition": {
+          "label": "Step by step",
+          "task": "4 (9 + 2).",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "120",
+          "task": "This ignores the X's."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a board with 6 rows."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-senior-38": {
+    "practiceCard": "casework-method",
+    "insight": "Start with the largest number that fits.",
+    "check": "6 + 30 + 233 + 1856 + 3717 + 29731 = 35573.",
+    "diagnostic": {
+      "question": "Which step in choosing the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "From above",
+          "task": "Take the largest that fits."
+        },
+        "recognition": {
+          "label": "Why",
+          "task": "All smaller ones together are too small.",
+          "card": "casework-method"
+        },
+        "concept": {
+          "label": "The rest",
+          "task": "5842, 2125, 269, 36, 6.",
+          "card": "base-conversion"
+        },
+        "carelessness": {
+          "label": "Skipping",
+          "task": "14865 is above 5842, so it is out."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the sum 9999."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-3": {
+    "practiceCard": "several-rates",
+    "insight": "Same time means that the ways go like the speeds.",
+    "check": "200 and 100 km/hr, 2 hours each.",
+    "diagnostic": {
+      "question": "Which step in setting up the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The speeds",
+          "task": "v + 50 and v - 50.",
+          "card": "several-rates"
+        },
+        "concept": {
+          "label": "The ratio",
+          "task": "2 to 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 500 km and 300 km."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-4": {
+    "practiceCard": "complementary-counting",
+    "insight": "Count the opposite.",
+    "check": "33/36.",
+    "diagnostic": {
+      "question": "Which step in counting the opposite needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The opposite",
+          "task": "Sums 2 and 3.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Sum 4",
+          "task": "It counts here."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a sum of at least 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-5": {
+    "practiceCard": "reflection-coordinates",
+    "insight": "Find the foot of the perpendicular first.",
+    "check": "Both points are root 40 from the origin.",
+    "diagnostic": {
+      "question": "Which step in finding the foot needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The perpendicular",
+          "task": "Slope -1/2."
+        },
+        "concept": {
+          "label": "The foot",
+          "task": "(2, 4), the midpoint of A and B.",
+          "card": "reflection-coordinates"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the line y = x/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-6": {
+    "practiceCard": "parabola-focus-directrix",
+    "insight": "Find the distance from the vertex to the directrix.",
+    "check": "The focus is (7, 7), and (15, 7) is 8 from it and 8 from the directrix.",
+    "diagnostic": {
+      "question": "Which step in finding the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The distance",
+          "task": "p = 4.",
+          "card": "parabola-focus-directrix"
+        },
+        "concept": {
+          "label": "The factor",
+          "task": "4p = 16."
+        },
+        "carelessness": {
+          "label": "The vertex",
+          "task": "7 goes with x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the directrix y = 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-8": {
+    "practiceCard": "partitions",
+    "insight": "List by the largest number.",
+    "check": "1 + 1 + 2 + 3 + 4 + 3 + 1 = 15.",
+    "diagnostic": {
+      "question": "Which step in listing the sums needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Order",
+          "task": "Largest number first.",
+          "card": "partitions"
+        },
+        "concept": {
+          "label": "The rest",
+          "task": "Its parts must not be larger."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-9": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Find the angle at C.",
+    "check": "The height is root 3.",
+    "diagnostic": {
+      "question": "Which step in finding the angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The outer angle",
+          "task": "60 degrees inside."
+        },
+        "concept": {
+          "label": "Equal sides",
+          "task": "Equal angles.",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for an outer angle of 135 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-10": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Fill the diagram from the middle.",
+    "check": "Eric 6, Kim 12, Ryan 36 = 29 + 4 + 1 + 2.",
+    "diagnostic": {
+      "question": "Which step in filling the diagram needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The middle",
+          "task": "4, then 1 and 0.",
+          "card": "inclusion-exclusion"
+        },
+        "concept": {
+          "label": "Kim and Eric",
+          "task": "k = 2e."
+        },
+        "recognition": {
+          "label": "The choices",
+          "task": "25 + 4e."
+        },
+        "carelessness": {
+          "label": "One free number",
+          "task": "The conditions alone don't fix e."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the next possible number."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-11": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Find the last term.",
+    "check": "100 * 134.",
+    "diagnostic": {
+      "question": "Which step in finding the last term needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The 100th term",
+          "task": "99 steps of 2."
+        },
+        "concept": {
+          "label": "The sum",
+          "task": "100 times the mean.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "13 500",
+          "task": "This takes 100 steps."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the sum of the first 50 terms."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-13": {
+    "practiceCard": "crt",
+    "insight": "List the ages for the larger divisor.",
+    "check": "16 = 15 + 1 = 9 + 7.",
+    "diagnostic": {
+      "question": "Which step in using the remainders needs practice?",
+      "choices": {
+        "starting": {
+          "label": "List",
+          "task": "7, 16, 25.",
+          "card": "crt"
+        },
+        "concept": {
+          "label": "Test",
+          "task": "The remainder by 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the ages with the remainders 2 and 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-15": {
+    "practiceCard": "triangle-inequality",
+    "insight": "Use both bounds.",
+    "check": "1, 6, 6.",
+    "diagnostic": {
+      "question": "Which step in finding the bounds needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The bounds",
+          "task": "5 and 7.",
+          "card": "triangle-inequality"
+        },
+        "carelessness": {
+          "label": "5 and 7",
+          "task": "These triangles would be flat."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 6 and 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-16": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Subtract number by number.",
+    "check": "For 3 numbers each: 12 - 9 = 3.",
+    "diagnostic": {
+      "question": "Which step in pairing the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Each even number and the odd one before it."
+        },
+        "concept": {
+          "label": "How many",
+          "task": "500.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the first 500 multiples of 3 and of 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-18": {
+    "practiceCard": "log-rules",
+    "insight": "Join the logarithms to one.",
+    "check": "4480 over 70 is 64.",
+    "diagnostic": {
+      "question": "Which step in joining the logarithms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The difference",
+          "task": "The log of the quotient.",
+          "card": "log-rules"
+        },
+        "concept": {
+          "label": "Cancel",
+          "task": "x + 3."
+        },
+        "carelessness": {
+          "label": "-67",
+          "task": "x + 3 must be positive."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the right side 1/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-20": {
+    "practiceCard": "conditional-probability",
+    "insight": "Leave out only the family with four boys.",
+    "check": "1/16 over 15/16.",
+    "diagnostic": {
+      "question": "Which step in finding the condition needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The condition",
+          "task": "At least one girl.",
+          "card": "conditional-probability"
+        },
+        "concept": {
+          "label": "What is left",
+          "task": "15 families."
+        },
+        "carelessness": {
+          "label": "1/16",
+          "task": "This ignores Nancy."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if the oldest child is a girl."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-21": {
+    "practiceCard": "exponent-laws",
+    "insight": "Use the base 5 or 25.",
+    "check": "25^(4/3) and 625^(2/3) are equal.",
+    "diagnostic": {
+      "question": "Which step in comparing the exponents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One base",
+          "task": "5.",
+          "card": "exponent-laws"
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "2x + 2 = 8x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 125 in place of 625."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-22": {
+    "practiceCard": "triangle-similarity",
+    "insight": "Work out the height for any distance.",
+    "check": "6/15 + 6/10 = 1.",
+    "diagnostic": {
+      "question": "Which step in using similar triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two similar pairs",
+          "task": "One for each line.",
+          "card": "triangle-similarity"
+        },
+        "concept": {
+          "label": "Add",
+          "task": "The distance cancels.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "One equation for d",
+          "task": "There is none."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for poles of 20 and 30 feet."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-23": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Compare the difference with Jerry's way.",
+    "check": "1.414/2 = 0.707.",
+    "diagnostic": {
+      "question": "Which step in comparing the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The diagonal",
+          "task": "root 2.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "40%",
+          "task": "This compares the difference with Silvia's way."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a field twice as long as wide."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-27": {
+    "practiceCard": "proportion-properties",
+    "insight": "Rectangles in one row have the same height.",
+    "check": "210 * 104 = 240 * 91.",
+    "diagnostic": {
+      "question": "Which step in comparing the rows needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The ratio",
+          "task": "7 to 8.",
+          "card": "proportion-properties"
+        },
+        "carelessness": {
+          "label": "121",
+          "task": "Differences are not equal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find possible side lengths."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-28": {
+    "practiceCard": "linear-elimination",
+    "insight": "Look at what is asked before you solve.",
+    "check": "400 children, 400 seniors, 200 adults: 1000 people and 600 dollars.",
+    "diagnostic": {
+      "question": "Which step in setting up the equations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The fares",
+          "task": "A child and a senior pay 1 dollar together.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "200",
+          "task": "This is only the adults."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 700 dollars."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-29": {
+    "practiceCard": "basic-probability",
+    "insight": "Fix your own coin.",
+    "check": "HTT and THH of 8.",
+    "diagnostic": {
+      "question": "Which step in counting the outcomes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Your coin",
+          "task": "Either side."
+        },
+        "concept": {
+          "label": "The other two",
+          "task": "Both must show the other side.",
+          "card": "basic-probability"
+        },
+        "carelessness": {
+          "label": "1/3",
+          "task": "With 1/4 nobody pays for all."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for four people where one differs from the three others."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-31": {
+    "practiceCard": "bounding-diophantine",
+    "insight": "Factor 841.",
+    "check": "4 + 25 = 29 with 9 coins.",
+    "diagnostic": {
+      "question": "Which step in factoring the total needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The total",
+          "task": "29 times 29.",
+          "card": "bounding-diophantine"
+        },
+        "concept": {
+          "label": "The coins",
+          "task": "4 cents and 5 nickels.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "A dime",
+          "task": "Then four coins would have to make 15 cents, and four nickels are 20 already."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 9.61 dollars and the same rule."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-34": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "Find the cycle.",
+    "check": "3^1000 ends in 1, and 7 * 3 = 21.",
+    "diagnostic": {
+      "question": "Which step in finding the cycle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The cycle",
+          "task": "3, 9, 7, 1.",
+          "card": "last-digit-patterns"
+        },
+        "concept": {
+          "label": "The remainder",
+          "task": "999 leaves 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 7^999."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-36": {
+    "practiceCard": "vertex-form",
+    "insight": "Measure from the road at the center.",
+    "check": "a = 500/4000000 = 1/8000, and 1000000/8000 = 125.",
+    "diagnostic": {
+      "question": "Which step in placing the parabola needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The vertex",
+          "task": "At the road in the center.",
+          "card": "vertex-form"
+        },
+        "concept": {
+          "label": "The tower",
+          "task": "500 feet above the road."
+        },
+        "carelessness": {
+          "label": "180",
+          "task": "720 feet is measured from the base."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the height 500 feet from the center."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-40": {
+    "practiceCard": "circle-equation",
+    "insight": "The right sides are the squares of the radii.",
+    "check": "Radii 2 and 3.",
+    "diagnostic": {
+      "question": "Which step in reading the equations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The right side",
+          "task": "r^2, not r.",
+          "card": "circle-equation"
+        },
+        "carelessness": {
+          "label": "The centers",
+          "task": "They don't matter."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say whether one disk lies inside the other."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-senior-1": {
+    "practiceCard": "proportion-properties",
+    "insight": "Follow the chain to the rear wheel.",
+    "check": "384/12 = 32.",
+    "diagnostic": {
+      "question": "Which step in following the turns needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The chain wheels",
+          "task": "3 turns become 6.",
+          "card": "proportion-properties"
+        },
+        "concept": {
+          "label": "One turn",
+          "task": "64 pi inches.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Inches",
+          "task": "Divide by 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a rear chain wheel of 2 inches."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-senior-8": {
+    "practiceCard": "pythagorean-triples",
+    "insight": "Look for a multiple of a known triple.",
+    "check": "6400 + 22500 = 28900.",
+    "diagnostic": {
+      "question": "Which step in finding the triple needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The right angle",
+          "task": "South and east.",
+          "card": "pythagorean-triples"
+        },
+        "concept": {
+          "label": "Or an equation",
+          "task": "x^2 + (x + 70)^2 = 28900."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 130 miles apart and 70 miles farther."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-senior-11": {
+    "practiceCard": "circle-basics",
+    "insight": "The angle is a fiftieth of a full turn.",
+    "check": "7.2 * 50 = 360.",
+    "diagnostic": {
+      "question": "Which step in finding the part needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The angle at the center",
+          "task": "Equal to 7.2, by parallel rays.",
+          "card": "circle-basics"
+        },
+        "concept": {
+          "label": "The part",
+          "task": "1/50.",
+          "card": "proportion-properties"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for an angle of 9 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-senior-15": {
+    "practiceCard": "digit-count",
+    "insight": "Count by the length of the page number.",
+    "check": "9 + 180 + 678 = 867.",
+    "diagnostic": {
+      "question": "Which step in counting the digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One and two digits",
+          "task": "189 in all.",
+          "card": "digit-count"
+        },
+        "concept": {
+          "label": "Three digits",
+          "task": "226 pages."
+        },
+        "carelessness": {
+          "label": "226",
+          "task": "Add the first 99 pages."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 1000 digits. What is wrong?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-senior-16": {
+    "insight": "Look at the bottoms alone.",
+    "check": "1/2, 2/3, 4/5, 6/7, 10/11.",
+    "diagnostic": {
+      "question": "Which step in finding the pattern needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The bottoms",
+          "task": "Primes."
+        },
+        "concept": {
+          "label": "The tops",
+          "task": "One less."
+        },
+        "carelessness": {
+          "label": "16/17",
+          "task": "13 comes first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the tenth number."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-senior-20": {
+    "practiceCard": "herons-formula",
+    "insight": "Drop the height to the side 8.",
+    "check": "3, 4, 5.",
+    "diagnostic": {
+      "question": "Which step in finding the height needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The height",
+          "task": "3."
+        },
+        "concept": {
+          "label": "Or Heron",
+          "task": "root(9 * 4 * 4 * 1).",
+          "card": "herons-formula"
+        },
+        "carelessness": {
+          "label": "24",
+          "task": "Take half."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 5, 5, 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-senior-25": {
+    "practiceCard": "angle-chasing",
+    "insight": "Look for two equal angles over the same side.",
+    "check": "With OZ = 1: OW = 0.577, OX = 0.484, OY = 0.839, and OY/OX = 1.732.",
+    "diagnostic": {
+      "question": "Which step in finding the equal angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right triangles",
+          "task": "Fill in the angles at Z and W.",
+          "card": "angle-chasing"
+        },
+        "concept": {
+          "label": "Four points on a circle",
+          "task": "Equal angles over XY."
+        },
+        "recognition": {
+          "label": "The angle at X",
+          "task": "Equal to the angle at W over ZY."
+        },
+        "carelessness": {
+          "label": "Not enough information",
+          "task": "The angles at O alone don't show it, the lengths do."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it with tangents."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-senior-28": {
+    "practiceCard": "change-of-base",
+    "insight": "Change everything to one base.",
+    "check": "Two minus signs cancel.",
+    "diagnostic": {
+      "question": "Which step in changing the base needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One base",
+          "task": "Each log becomes a quotient.",
+          "card": "change-of-base"
+        },
+        "concept": {
+          "label": "Exponents",
+          "task": "They come out as factors.",
+          "card": "log-rules"
+        },
+        "carelessness": {
+          "label": "1.2 and -2",
+          "task": "Powers of the base go to the bottom."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a^(0.8)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-senior-32": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Look at the prime factors.",
+    "check": "4 * 5 * 5 = 100.",
+    "diagnostic": {
+      "question": "Which step in finding the prime factors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "Their primes are 2, 3, 5 and 7.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "concept": {
+          "label": "The large number",
+          "task": "It needs many digits, but it is possible."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the smallest n with f(n) = 100."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-senior-33": {
+    "practiceCard": "geometric-series",
+    "insight": "Find the ratio of the added areas.",
+    "check": "1.6 times the first triangle.",
+    "diagnostic": {
+      "question": "Which step in summing the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The ratio",
+          "task": "4 times as many, a ninth as large.",
+          "card": "geometric-series"
+        },
+        "concept": {
+          "label": "The sum",
+          "task": "3/5."
+        },
+        "recognition": {
+          "label": "Small triangles",
+          "task": "A third of the side, a ninth of the area.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Infinity",
+          "task": "The length grows without end, the area doesn't."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area at Stage 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-senior-34": {
+    "practiceCard": "vertex-form",
+    "insight": "Write the parabola in vertex form.",
+    "check": "(3, 1): 0 + 9 = 9.",
+    "diagnostic": {
+      "question": "Which step in finding the focus needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The vertex",
+          "task": "(3, 1).",
+          "card": "vertex-form"
+        },
+        "concept": {
+          "label": "The focus",
+          "task": "3 below it."
+        },
+        "recognition": {
+          "label": "The circle",
+          "task": "Center at the focus, radius 3.",
+          "card": "circle-equation"
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "The parabola opens downward."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for +12 in place of -12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-senior-39": {
+    "insight": "Write f(x + 1) first.",
+    "check": "The derivative of (a) is x^3 + 4x^2 - x - 4.",
+    "diagnostic": {
+      "question": "Which step in finding f(x + 1) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The shift",
+          "task": "From x - 1 to x + 1 it is 2."
+        },
+        "concept": {
+          "label": "Multiply out",
+          "task": "A polynomial of degree 3."
+        },
+        "carelessness": {
+          "label": "Choice (A)",
+          "task": "It is the antiderivative of -f(x + 1)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find f(x)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

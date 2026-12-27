@@ -38,7 +38,7 @@ Object.assign(window.MATH_STATEMENTS = window.MATH_STATEMENTS || {}, {
 
 @@fig:utah/2017/junior-10.png@@
 
-I. $A\cup B$  II. $A\cap B$  III. $P\cup(A\cup B)$  IV. $P\cap(A\cup B)$  V. $P\cap(A\cap B)$  VI. $P\cup(A\cap B)$  VII. $\overline A\cup\overline B$  VIII. $\overline A\cap\overline B$
+I. $A\cup B$  II. $A\cap B$  III. $P\cup(A\cup B)$  IV. $P\cap(A\cup B)$  V. $P\cap(A\cap B)$  VI. $P\cup(A\cap B)$  VII. $\overline{\overline A\cup\overline B}$  VIII. $\overline{\overline A\cap\overline B}$
 
 (a) only II.  (b) only V.  (c) only VIII.  (d) II., V., and VII.  (e) III., V., and VIII.`, u: "https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2017_Junior_Exam.pdf" },
 "2017-utah-state-math-contest-junior-11": { s: String.raw`In the sequence of numbers $1,4,3,-1,\cdots$ each term after the first two is equal to the term preceding it minus the term preceding that. Find the sum of the first one hundred terms of the sequence.
@@ -164,7 +164,7 @@ $$\frac{x^2}{y+z}+\frac{y^2}{z+x}+\frac{z^2}{x+y}.$$
 
 @@fig:utah/2017/junior-10.png@@
 
-I. $A\cup B$  II. $A\cap B$  III. $P\cup(A\cup B)$  IV. $P\cap(A\cup B)$  V. $P\cap(A\cap B)$  VI. $P\cup(A\cap B)$  VII. $\overline A\cup\overline B$  VIII. $\overline A\cap\overline B$
+I. $A\cup B$  II. $A\cap B$  III. $P\cup(A\cup B)$  IV. $P\cap(A\cup B)$  V. $P\cap(A\cap B)$  VI. $P\cup(A\cap B)$  VII. $\overline{\overline A\cup\overline B}$  VIII. $\overline{\overline A\cap\overline B}$
 
 (a) only II.  (b) only V.  (c) only VIII.  (d) II., V., and VII.  (e) III., V., and VIII.`, u: "https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2017_Senior_Exam.pdf" },
 "2017-utah-state-math-contest-senior-5": { s: String.raw`A rectangle is partitioned into $4$ subrectangles as shown below. If the subrectangles have the indicated areas, find the area of the unknown rectangle.
