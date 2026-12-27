@@ -5876,14 +5876,21 @@
   },
   "2016-cmimc-number-theory-4": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Found while selecting problems for the Number Theory III Review. R(n) = ∏ e_i^{e_i} divides Q(n) = ∏ p_i^{p_i} unless an exponent e ≥ 2 contributes primes Q cannot cover. Every n ≤ 70 with all exponents 1 works, and so does n = 1 (empty products). Checking the rest: 4 (R = 4 | 4), 12, 20, 28, 44, 52, 60, 68 (R = 4, and 2² | Q), 18 and 50 (R = 4 divides 2²·3³ and 2²·5⁵), 27 and 54 (R = 27 | 3³), all work; 8, 16, 32, 64 (R = 27, 256, 3125, 6^6), 9, 25, 49 (R = 4, Q odd), 36 (R = 16, Q = 108), 40, 48, 56 (R = 27 or 256, 3 ∤ Q or too many 2s), 45 and 63 (R = 4, Q odd) fail: 13 failures, so 57. A direct check of every n from 1 to 70 gives 57. The official solution lists 18, 50 and 54 as failures as well, giving 54.",
+    "verification": "A computer tested every n from 1 to 70 and found 57 values, with the 13 failures listed here.",
     "ratingReview": {
+      "judged": false,
       "previous": 2300,
       "elo": 2300,
-      "reason": "Unchanged. A case check over the n ≤ 70 with a repeated prime; the trap is treating the condition prime by prime."
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2016-cmimc-algebra-8": {
@@ -10292,13 +10299,25 @@
   },
   "2017-cmimc-computer-science-5": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "12/2 + 1 - 1/13 = 90/13.",
+    "verification": "A computer sorted all permutations of up to 8 numbers; the differences agree with (n + 1)/2 - 1/n each time.",
     "sources": [
       "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2017_ComputerScience_S.pdf"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2017-duke-math-meet-individual-3": {
     "subject": "combinatorics",
@@ -10312,13 +10331,26 @@
   },
   "2018-cmimc-combinatorics-4": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The region depends on the joint distribution of the two schedules, so the problem uses self-check.",
+    "verification": "Computed as an integral as well: 1/4 + 7/16 = 11/16. This agrees with the official solution.",
     "sources": [
-      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2018_Combinatorics_S.pdf"
-    ]
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2018_Combinatorics_S.pdf",
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2018_Combinatorics.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2018-cmimc-combinatorics-6": {
     "subject": "combinatorics",
@@ -11781,13 +11813,25 @@
   },
   "2017-cmimc-combinatorics-7": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "M(200) = 199 (collinear points need a plane in each of the 199 gaps, and parallel planes always suffice). The sum C(k,0)+C(k,1)+C(k,2)+C(k,3) is 176 at k = 10 and 232 at k = 11, so m(200) = 11 and the product is 2189. The statement read \"miniumum\"; the official paper prints \"mininum\", so the word is now spelled correctly. The card on regions was added, since the fewest planes come from it. Rating kept at 2600.",
+    "verification": "Both bounds and both examples were checked by hand, and 176 and 232 by computer.",
     "sources": [
       "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2017_Combinatorics.pdf"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the answer needs only the number of regions, not a picture of the planes"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2023-aime-i-13": {
     "subject": "geometry",
@@ -40068,6 +40112,1746 @@
       "previous": 2200,
       "elo": 2200,
       "reason": "Keep 2200: count the isosceles triangles, with a check for equilateral ones."
+    }
+  },
+  "2016-cmimc-algebra-1": {
+    "subject": "algebra",
+    "verification": "By hand; 45 and 60 were put back into both sentences.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2016_Algebra.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-algebra-9": {
+    "subject": "algebra",
+    "verification": "A computer tested every x^2 = m/n with n up to 60; exactly two values work for each n, and the sum is 1275.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 3000,
+      "elo": 3000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-combinatorics-4": {
+    "subject": "combinatorics",
+    "verification": "A computer checked all 84 choices of three squares; 36 have two or more completing squares.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2016_Combinatorics.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-combinatorics-5": {
+    "subject": "combinatorics",
+    "verification": "A computer checked all 816 sets of three vertices and found 240.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2016_Combinatorics.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-combinatorics-8": {
+    "subject": "combinatorics",
+    "verification": "The volume was computed exactly by inclusion and exclusion, and a simulation of four million cases agreed.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2016_Combinatorics.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2800,
+      "elo": 2800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-combinatorics-10": {
+    "subject": "combinatorics",
+    "verification": "A computer tested for every m up to 22 which patterns come from a graph; it found exactly this list. The count to 100 was done by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 3300,
+      "elo": 3300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-computer-science-2": {
+    "subject": "combinatorics",
+    "verification": "A computer ran all 70 orders; the least value is -684.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-computer-science-3": {
+    "subject": "number theory",
+    "verification": "By computer: 64 times 40320 is divisible by 8192 and not by 16384.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2016_ComputerScience.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-computer-science-4": {
+    "subject": "algebra",
+    "verification": "By computer: both programs were run with a counter, 341 and 5 calls.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-computer-science-5": {
+    "subject": "combinatorics",
+    "verification": "A computer checked all orders of the nine vertices; the least weight is 65.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-computer-science-6": {
+    "subject": "algebra",
+    "verification": "A computer listed all 2017 terms of both sequences; 617 agree, 616 of them below k = 2016.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-computer-science-7": {
+    "subject": "combinatorics",
+    "verification": "A computer found the longest increasing part, which has 6 elements.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-computer-science-8": {
+    "subject": "number theory",
+    "verification": "A computer listed the numbers with no two neighboring 1s; the 200th, starting with 0, is 1280.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2500,
+      "elo": 2500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-computer-science-9": {
+    "subject": "algebra",
+    "verification": "A computer solved the game exactly for up to 103 floors: 23 drops handle 98 floors and 24 are needed for 99 to 103. The plan above was checked step by step.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2016_ComputerScience.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2700,
+      "elo": 2700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-computer-science-10": {
+    "subject": "number theory",
+    "verification": "A computer built the whole tree from 2016 and found 462 vertices.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 3200,
+      "elo": 3200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-geometry-1": {
+    "subject": "geometry",
+    "verification": "By hand in two ways; the law of cosines gives 2500 + 6400 - 4000 = 4900 as well.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2016_Geometry.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-geometry-2": {
+    "subject": "geometry",
+    "verification": "The bases 28.27 and 1.73 were computed; the circles touch and the area is 105.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2016_Geometry.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-geometry-4": {
+    "subject": "geometry",
+    "verification": "By hand in coordinates: the straight line crosses four faces and has length 10.583.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-geometry-8": {
+    "subject": "geometry",
+    "verification": "In coordinates with BC = 1 the angle is 130.000 degrees.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2016_Geometry.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2700,
+      "elo": 2700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-geometry-9": {
+    "subject": "geometry",
+    "verification": "The two values of k and X = (14, -28) were checked by computer; X is on both circles and AX is 88.685.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2016_Geometry.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3000,
+      "elo": 3000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-geometry-10": {
+    "subject": "geometry",
+    "verification": "The whole figure was built in coordinates; PX/XN = 63.0000 and X is at the height of A.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2016_Geometry.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3300,
+      "elo": 3300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-cmimc-number-theory-2": {
+    "subject": "number theory",
+    "verification": "By computer: the ten products add to 440, and the sequence passes every condition.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2016_NumberTheory.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-hmmt-february-advanced-topics-7": {
+    "subject": "algebra",
+    "verification": "By hand; the numbers 12, 3, 16, 4 were put into both conditions and into the expression.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2000/feb/adv/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2350,
+      "elo": 2350,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-algebra-4": {
+    "subject": "algebra",
+    "verification": "By computer: the first 40 terms add to 10.591409, which is 5e - 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-algebra-5": {
+    "subject": "algebra",
+    "verification": "A computer tested all multiples of 1/6 up to 10, and the lengths were added by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-algebra-9": {
+    "subject": "algebra",
+    "verification": "A computer ran the sequence: the 94th term is 2000 and the 95th is 2044.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2017_Algebra.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2900,
+      "elo": 2900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-algebra-10": {
+    "subject": "algebra",
+    "verification": "The identity for z^2 + 1/4 was multiplied out, and the sum was computed exactly as 13/23.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 3200,
+      "elo": 3200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-combinatorics-1": {
+    "subject": "combinatorics",
+    "verification": "A computer checked all 512 colorings and found 34.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2017_Combinatorics.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-combinatorics-2": {
+    "subject": "combinatorics",
+    "verification": "A computer checked all sets of remainders; the largest total is 865.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2017_Combinatorics.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-combinatorics-10": {
+    "subject": "combinatorics",
+    "verification": "A computer followed the three probabilities exactly for 2017 steps; the result equals (3^1008 - 1)/3^1009.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 3100,
+      "elo": 3100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-computer-science-1": {
+    "subject": "combinatorics",
+    "verification": "The edges in the figure were counted by hand, and five strokes that cover it were found.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-computer-science-2": {
+    "subject": "combinatorics",
+    "verification": "By computer: the function was run on the list, and four entries differ.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-computer-science-3": {
+    "subject": "number theory",
+    "verification": "A computer counted the table: the column counts are as given, and 111101 is the only number that appears three times.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-computer-science-6": {
+    "subject": "combinatorics",
+    "verification": "By computer: the recurrence gives 1024 for 2046.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2017_ComputerScience.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-computer-science-7": {
+    "subject": "combinatorics",
+    "verification": "By hand, both directions; for the 2nd and the 3rd smallest value the same reasoning gives 2 and 5 dollars. The function in the official solution was tested and is not increasing at the cell before (a, b).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-computer-science-8": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all lines with up to 16 balls; the greatest difference is n - 2 for n from 2 to 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2800,
+      "elo": 2800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-computer-science-9": {
+    "subject": "combinatorics",
+    "verification": "A computer built the 2048 rows of this plan; any two differ in at least 3 places.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2017_ComputerScience.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3000,
+      "elo": 3000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-computer-science-10": {
+    "subject": "combinatorics",
+    "verification": "A computer evaluated the determinant of the reduced matrix: 60466176, which is 6^10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 3100,
+      "elo": 3100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-geometry-2": {
+    "subject": "geometry",
+    "verification": "By hand; with BC = 17 the angle at A is about 108 degrees, obtuse as stated.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2017_Geometry.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-geometry-3": {
+    "subject": "geometry",
+    "verification": "The triangle 72, 108, 120 fits all data; there D gives 72 - 48 = 24 and E gives 87 - 33 = 54.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2017_Geometry.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-geometry-9": {
+    "subject": "geometry",
+    "verification": "The figure was built in coordinates; the three lines meet, OD = 3, OE = 7 and AQ = 10.7703.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2017_Geometry.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3000,
+      "elo": 3000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-geometry-10": {
+    "subject": "geometry",
+    "verification": "With d = 4 root 3 both slopes are 1.7321 by computer, and the ratio is 5.7575.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2017_Geometry.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3200,
+      "elo": 3200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-cmimc-number-theory-4": {
+    "subject": "number theory",
+    "verification": "A computer tried all pairs a1, a5 with sum 3150; only these three pairs give whole a2 and a4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2017_NumberTheory.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-cmimc-algebra-1": {
+    "subject": "algebra",
+    "verification": "By hand; a computer search over all trades from 8 dollars never reaches a city, and from 9 it does.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2018_Algebra.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-cmimc-algebra-4": {
+    "subject": "algebra",
+    "verification": "By hand, with the bound and the example checked.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2018_Algebra.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-cmimc-algebra-6": {
+    "subject": "algebra",
+    "verification": "A computer found the least number of Fibonacci terms for every number up to 1600; the first that needs eight is 1596.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2500,
+      "elo": 2500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-cmimc-algebra-10": {
+    "subject": "algebra",
+    "verification": "A computer factored F3 to F100: the least number of factors is 3, and it occurs 24 times, for the odd primes.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 3200,
+      "elo": 3200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-cmimc-combinatorics-9": {
+    "subject": "combinatorics",
+    "verification": "A computer counted for 2 to 7 numbers: 1, 4, 11, 26, 57, 120, always 2^n - n - 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2018_Combinatorics.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3000,
+      "elo": 3000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-cmimc-combinatorics-10": {
+    "subject": "combinatorics",
+    "verification": "A computer checked all 32768 subsets: 94 work, with the counts by size given above.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2018_Combinatorics.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3300,
+      "elo": 3300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-cmimc-computer-science-1": {
+    "subject": "algebra",
+    "verification": "The six weights given were put into all equations. The weights are not fixed by the equations, but their sum is.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-cmimc-computer-science-3": {
+    "subject": "combinatorics",
+    "verification": "A computer searched all plans: no plan with 3 calls works for all 120 orders, and a plan with 4 calls does.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2018_ComputerScience.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-cmimc-computer-science-4": {
+    "subject": "combinatorics",
+    "verification": "By computer, row by row: the least sum is 196.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-cmimc-computer-science-6": {
+    "subject": "combinatorics",
+    "verification": "A computer averaged over all cases for n = 2 to 5; the results equal 2n - 3 + 1/2^(n-1).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2018_ComputerScience.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2800,
+      "elo": 2800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-cmimc-computer-science-9": {
+    "subject": "algebra",
+    "verification": "A computer computed the total cost for every w exactly: it is 7364 tokens just for w above 20/27 and up to 74/99, and 7369 at 20/27.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2900,
+      "elo": 2900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-cmimc-computer-science-10": {
+    "subject": "combinatorics",
+    "verification": "A computer ran the search on all graphs with up to 5 vertices (3, 17, 171) and the recurrence gives 3113 for 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2018_ComputerScience.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3100,
+      "elo": 3100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-cmimc-geometry-8": {
+    "subject": "geometry",
+    "verification": "E and F were computed in coordinates; both lie on their semicircles, CEF is equilateral and its area is 6.3128.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2018_Geometry.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2900,
+      "elo": 2900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-cmimc-geometry-9": {
+    "subject": "geometry",
+    "verification": "The two lines through (-12, 0) were tested by computer: each meets both ellipses in exactly one point.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2018_Geometry.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3100,
+      "elo": 3100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-cmimc-number-theory-4": {
+    "subject": "number theory",
+    "verification": "A computer tried every start from 2; the first with seven different terms is 46.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2018_NumberTheory.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-cmimc-number-theory-10": {
+    "subject": "algebra",
+    "verification": "A computer multiplied all differences: the logarithm of S agrees with 30 log 7 + 33 log 13 to ten digits.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 3200,
+      "elo": 3200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-cmimc-algebra-and-number-theory-1": {
+    "subject": "algebra",
+    "verification": "By hand; a numerical check with r = 1.0198 gives 0.8889.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-cmimc-algebra-and-number-theory-6": {
+    "subject": "algebra",
+    "verification": "The roots were computed numerically; the sum is 0.125.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-cmimc-combinatorics-and-computer-science-4": {
+    "subject": "number theory",
+    "verification": "A computer ran the search for all 64 positions; the looks add to 808.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-cmimc-combinatorics-and-computer-science-5": {
+    "subject": "combinatorics",
+    "verification": "A computer checked all 126 full grids; 45 have no row or column in one color.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2019_CCS.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-cmimc-combinatorics-and-computer-science-6": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all patterns for 4, 6 and 8 bulbs; the averages equal (n/2)/(1 - 1/2^(n-2)).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2019_CCS.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2500,
+      "elo": 2500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-cmimc-combinatorics-and-computer-science-10": {
+    "subject": "combinatorics",
+    "verification": "A computer listed the trees with up to 7 edges and sorted them by similarity; the counts 1, 2, 4, 10, 26, 80, 246 equal the formula.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 3200,
+      "elo": 3200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-cmimc-geometry-1": {
+    "subject": "geometry",
+    "verification": "By hand in two ways; the second uses the directions of the two lines.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-cmimc-geometry-3": {
+    "subject": "geometry",
+    "verification": "In coordinates X and Y lie on the sides, the angle at M is 90 degrees and XY = 1.26795.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2019_GEO.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-cmimc-geometry-6": {
+    "subject": "geometry",
+    "verification": "In coordinates BX/XC = 0.162679, which is 34/209.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2019_GEO.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-cmimc-geometry-8": {
+    "subject": "geometry",
+    "verification": "A computer reflected (16, 0) in the third, second and first line; the result is (0, -2).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2800,
+      "elo": 2800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-cmimc-geometry-9": {
+    "subject": "geometry",
+    "verification": "A computer drew the region on a fine grid; its area is 0.1242, and the formula gives 0.12420.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2019_GEO.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3000,
+      "elo": 3000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-cmimc-algebra-and-number-theory-1": {
+    "subject": "algebra",
+    "verification": "By hand and numerically with both roots.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2020_ANT.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-cmimc-algebra-and-number-theory-3": {
+    "subject": "number theory",
+    "verification": "A computer tested all three-digit numbers; only 135 and 144 have the property.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2020_ANT.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-cmimc-algebra-and-number-theory-6": {
+    "subject": "number theory",
+    "verification": "A computer tested x up to 200: 20 times 6^x plus 1 is a square only for x = 1 and x = 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-cmimc-algebra-and-number-theory-10": {
+    "subject": "algebra",
+    "verification": "A computer built all blocks up to degree 12, checked that each divides P(x^2), and counted 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2020_ANT.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3200,
+      "elo": 3200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-cmimc-combinatorics-and-computer-science-3": {
+    "subject": "combinatorics",
+    "verification": "A computer applied the action until nothing new appeared and found 20 orders.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-cmimc-combinatorics-and-computer-science-4": {
+    "subject": "combinatorics",
+    "verification": "The three rings were counted by hand, and a computer matching program also pairs 54 of the 55 points.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2020_CCS.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2500,
+      "elo": 2500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-cmimc-combinatorics-and-computer-science-5": {
+    "subject": "combinatorics",
+    "verification": "A computer followed all orders of the seven cards for 10 shuffles; the exact probability agrees.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2020_CCS.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-cmimc-combinatorics-and-computer-science-8": {
+    "subject": "combinatorics",
+    "verification": "A computer counted with the table for 50 pairs and got exactly F(104) + 1223; a direct search for 2, 4 and 6 columns gives 6, 20 and 56.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2800,
+      "elo": 2800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-cmimc-combinatorics-and-computer-science-9": {
+    "subject": "combinatorics",
+    "verification": "A computer ran all machines with 1 to 4 states and all rows for 6 states; the number for 6 states is 306.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 3000,
+      "elo": 3000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-cmimc-combinatorics-and-computer-science-10": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 262144 strings; 8104 are doubly palindromic, and 40 of them have more than one split.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2020_CCS.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3200,
+      "elo": 3200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-cmimc-geometry-1": {
+    "subject": "geometry",
+    "verification": "By hand and in coordinates: AB = 9.79796.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2020_GEO.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-cmimc-geometry-4": {
+    "subject": "geometry",
+    "verification": "Computed in coordinates with 36 degrees: E is equally far from A and D, and CE halves the angle.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2020_GEO.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-cmimc-geometry-7": {
+    "subject": "geometry",
+    "verification": "Two examples were computed in coordinates (AB = 9, AC = 12 and AB = 11, AC = 14); both give DX = 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2020_GEO.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2800,
+      "elo": 2800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-cmimc-geometry-9": {
+    "subject": "geometry",
+    "verification": "The triangle was solved numerically from the two perimeters and PB = 5; BC = 9.5238 and MN = 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2020_GEO.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3100,
+      "elo": 3100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
     }
   }
 }

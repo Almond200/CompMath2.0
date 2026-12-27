@@ -735,6 +735,16 @@ check(kite, '5', 'Correct');
 check(kite, '15', 'Incorrect');
 assert.match(notes[kite], /concave/);
 
+const typo = '2016-cmimc-computer-science-6';
+check(typo, '617', 'Correct');
+check(typo, '616', 'Incorrect');
+assert.match(notes[typo], /617 values/);
+
+const mystery = '2017-cmimc-computer-science-7';
+check(mystery, '189', 'Correct');
+check(mystery, '209', 'Incorrect');
+assert.match(notes[mystery], /one diagonal too many/);
+
 const quartics = '2023-pumac-division-a-algebra-7';
 check(quartics, '(120*1643751-1)/119', 'Correct');
 check(quartics, '1643751', 'Incorrect');
