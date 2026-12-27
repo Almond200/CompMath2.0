@@ -75415,5 +75415,1897 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2022-duke-math-meet-individual-1": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Half of the star body is covered by the triangle.",
+    "check": "X is about 4.43, a bit more than the triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the star body",
+          "task": "Subtract four quarter circles from a square.",
+          "card": "area-by-pieces"
+        },
+        "concept": {
+          "label": "Avoiding double counting",
+          "task": "Say which part of the body lies in the triangle.",
+          "card": "area-by-pieces"
+        },
+        "recognition": {
+          "label": "Reading the answer",
+          "task": "Multiply by 6 and compare with a - bπ."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the perimeter of the shooting star."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-duke-math-meet-individual-2": {
+    "practiceCard": "multiset-permutations",
+    "insight": "Forget the other letters and look only at the places of the S's.",
+    "check": "Counting all letters: (8!/2!)/(11!/(4! 2!)) is the same number.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting the places",
+          "task": "Choose the places of the four S's.",
+          "card": "multiset-permutations"
+        },
+        "concept": {
+          "label": "Counting the good choices",
+          "task": "Count the blocks of 4 neighboring places."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability that the two I's are together."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-duke-math-meet-individual-4": {
+    "practiceCard": "independent-events",
+    "insight": "Group the 27 cubes by the number of visible faces.",
+    "check": "8 + 12 + 6 + 1 = 27.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Grouping the cubes",
+          "task": "Count the cubes with 3, 2, 1 and 0 visible faces."
+        },
+        "concept": {
+          "label": "Finding each probability",
+          "task": "Find the chance that the red face is hidden."
+        },
+        "recognition": {
+          "label": "Multiplying",
+          "task": "Use that the cubes are placed independently.",
+          "card": "independent-events"
+        },
+        "carelessness": {
+          "label": "Collecting the exponents",
+          "task": "Write 4/6 and 5/6 with primes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability that exactly one red face is visible in a 2 by 2 by 2 cube."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-duke-math-meet-individual-5": {
+    "practiceCard": "pigeonhole-argument",
+    "insight": "4 + 7 = 11, so look at blocks of 11 numbers.",
+    "check": "The differences of 0, 2, 5, 8, 10 modulo 11 are 1, 2, 3, 5, 6, 8, 9, 10, without 4 and 7.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the block length",
+          "task": "Say why 11 numbers are a natural block."
+        },
+        "concept": {
+          "label": "Finding the cycle",
+          "task": "Connect numbers that differ by 4 or 7.",
+          "card": "pigeonhole-argument"
+        },
+        "recognition": {
+          "label": "Bounding",
+          "task": "Count how many of a cycle of 11 can be chosen.",
+          "card": "pigeonhole-argument"
+        },
+        "carelessness": {
+          "label": "Building an example",
+          "task": "Repeat one good block and check the borders.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it for the differences 2 and 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-duke-math-meet-individual-7": {
+    "practiceCard": "sophie-germain",
+    "insight": "The left side factors into two sums of two squares.",
+    "check": "14641 + 2500 = 17141 = 61 · 281.",
+    "diagnostic": {
+      "question": "Which step in finding the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factoring",
+          "task": "Use the identity for a⁴ + 4b⁴.",
+          "card": "sophie-germain"
+        },
+        "concept": {
+          "label": "Splitting the number",
+          "task": "Match the factors with 61 and 281."
+        },
+        "recognition": {
+          "label": "Finding a and b",
+          "task": "Subtract the two equations to find ab."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a⁴ + 4b⁴ = 5 · 17 in the same way."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-duke-math-meet-individual-8": {
+    "practiceCard": "walk-counting-dp",
+    "insight": "A wall may be connected through corners, because fire does not pass corners.",
+    "check": "The numbers are Fibonacci numbers.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Describing a wall",
+          "task": "Say how neighboring firebreaks may touch."
+        },
+        "concept": {
+          "label": "Using the number 5",
+          "task": "Say why each row has exactly one."
+        },
+        "recognition": {
+          "label": "Counting row by row",
+          "task": "Add the ways from the neighboring columns.",
+          "card": "walk-counting-dp"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the ways for a field with 3 rows."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-duke-math-meet-individual-10": {
+    "practiceCard": "expected-value",
+    "insight": "Split the wait into the time to leave and the time to come back.",
+    "check": "The formula 5 = 1 + R/4 gives R = 16.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number of steps needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the time to leave",
+          "task": "Say when the last coin moves.",
+          "card": "expected-value"
+        },
+        "concept": {
+          "label": "Finding the long-run share",
+          "task": "Show that all orders are equally likely."
+        },
+        "recognition": {
+          "label": "Finding the return time",
+          "task": "Condition on the first step.",
+          "card": "states-recursion-prob"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it with one unknown for each position of the half-dollar."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-duke-math-meet-individual-1": {
+    "practiceCard": "reflect-across-the-line",
+    "insight": "Unfold the path into a straight line.",
+    "check": "The end point at 35 itself is a corner and not a bounce.",
+    "diagnostic": {
+      "question": "Which step in counting the bounces needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Unfolding",
+          "task": "Replace each bounce by a reflected rectangle.",
+          "card": "reflect-across-the-line"
+        },
+        "concept": {
+          "label": "Finding the end",
+          "task": "Find the first common multiple of 5 and 7.",
+          "card": "lcm-common-multiples"
+        },
+        "recognition": {
+          "label": "Counting the crossings",
+          "task": "Leave out the start and the end."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find at which corner the ray ends."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-duke-math-meet-individual-5": {
+    "practiceCard": "arithmetic-series",
+    "insight": "The integers may be negative, and most of them cancel.",
+    "check": "Everything from -44 to 44 cancels, and 45 is left.",
+    "diagnostic": {
+      "question": "Which step in finding the largest k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the sum",
+          "task": "Use the first number and k.",
+          "card": "arithmetic-series"
+        },
+        "concept": {
+          "label": "Bounding k",
+          "task": "Say which number k divides.",
+          "card": "factor-pair-counting"
+        },
+        "recognition": {
+          "label": "Finding the example",
+          "task": "Solve for the first number."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the largest k if all integers are positive."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-duke-math-meet-individual-6": {
+    "practiceCard": "handshakes-diagonals",
+    "insight": "Group the diagonals by their direction.",
+    "check": "Each direction is parallel to one side, and 4 chords have it, one side and 3 diagonals.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting the diagonals",
+          "task": "Leave out the sides.",
+          "card": "handshakes-diagonals"
+        },
+        "concept": {
+          "label": "Finding the directions",
+          "task": "Say how many diagonals are parallel to a given side."
+        },
+        "recognition": {
+          "label": "Counting the good choices",
+          "task": "Choose directions first, then one diagonal each."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability that all four are parallel to a side of an octagon."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-duke-math-meet-individual-7": {
+    "practiceCard": "circular-segment",
+    "insight": "Add the five circles and subtract the overlaps.",
+    "check": "4 + 3π is about 13.4, less than 5π, about 15.7.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading the figure",
+          "task": "Find the distance of two neighboring centers."
+        },
+        "concept": {
+          "label": "Finding an overlap",
+          "task": "Subtract triangles from quarter circles.",
+          "card": "circular-segment"
+        },
+        "recognition": {
+          "label": "Counting the overlaps",
+          "task": "Subtract each once.",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the length of the outer boundary of the figure."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-duke-math-meet-individual-9": {
+    "practiceCard": "log-rules",
+    "insight": "Every prime gives one linear equation.",
+    "check": "a + b + c = -1/2 - 1 + 5/2 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Combining the logarithms",
+          "task": "Write the left side as one logarithm.",
+          "card": "log-rules"
+        },
+        "concept": {
+          "label": "Comparing exponents",
+          "task": "Write one equation for each prime.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Solving",
+          "task": "Subtract two equations to find b."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for log 6, log 15 and log 40 with the right side log 100."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-duke-math-meet-individual-10": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Different orders of rows and columns can give the same board.",
+    "check": "For a 3 by 3 board the formula gives 3! · 2! = 12.",
+    "diagnostic": {
+      "question": "Which step in counting the boards needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting the orders",
+          "task": "Say which orders of rows and columns are possible.",
+          "card": "permutations-combinations"
+        },
+        "concept": {
+          "label": "Finding equal boards",
+          "task": "Find when two pairs of orders give the same board.",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Dividing",
+          "task": "Divide by the number of pairs for one board."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the boards by their first row and first column."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-duke-math-meet-individual-1": {
+    "practiceCard": "relative-motion",
+    "insight": "The pair with the smallest difference of speeds decides.",
+    "check": "After 10 seconds all four are at the start again.",
+    "diagnostic": {
+      "question": "Which step in finding the total distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the time for one pair",
+          "task": "Use the difference of the speeds.",
+          "card": "relative-motion"
+        },
+        "concept": {
+          "label": "Finding the last pair",
+          "task": "Say which difference is the smallest."
+        },
+        "recognition": {
+          "label": "Adding the distances",
+          "task": "Add for all four witches."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the time for speeds 1, 3, 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-duke-math-meet-individual-2": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Compare the two triangles by their inradii.",
+    "check": "If B is turned, its corners are the midpoints of the sides of A.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Comparing the radii",
+          "task": "Use the inradius and the circumradius.",
+          "card": "equilateral-triangle-facts"
+        },
+        "concept": {
+          "label": "Comparing the areas",
+          "task": "Square the ratio.",
+          "card": "similar-figures-ratios"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with squares."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-duke-math-meet-individual-8": {
+    "practiceCard": "power-of-a-point",
+    "insight": "The parallel line turns the two power equations into the ratio of BF² and BG².",
+    "check": "BF² = 105 and BG² = 168, with the ratio 5 : 8.",
+    "diagnostic": {
+      "question": "Which step in finding BC² needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the two points",
+          "task": "Write the power of F and of G.",
+          "card": "power-of-a-point"
+        },
+        "concept": {
+          "label": "Using the parallel line",
+          "task": "Compare BF : FD with BG : GE.",
+          "card": "triangle-similarity"
+        },
+        "recognition": {
+          "label": "Finding the shape",
+          "task": "Write BF² and BG² with one unknown."
+        },
+        "carelessness": {
+          "label": "Finishing",
+          "task": "Write BC² with the same unknown."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use Stewart's theorem in place of the altitude."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-duke-math-meet-individual-9": {
+    "practiceCard": "stirling-bell",
+    "insight": "Such a group has one devil and one angel, or both devils and one or two angels.",
+    "check": "The other 28 splittings have no such group.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting all splittings",
+          "task": "Count the ways to form three groups.",
+          "card": "stirling-bell"
+        },
+        "concept": {
+          "label": "Listing the good groups",
+          "task": "Say which numbers of devils and angels are possible."
+        },
+        "recognition": {
+          "label": "Counting the cases",
+          "task": "Treat the devils together and apart.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Avoiding double counting",
+          "task": "Subtract the splittings with two good groups."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the splittings without a good group directly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-duke-math-meet-individual-10": {
+    "practiceCard": "bijection-method",
+    "insight": "The number of powers with a given number of digits tells whether one of them starts with 4.",
+    "check": "2132/22000 is about 0.0969, the logarithm of 5/4.",
+    "diagnostic": {
+      "question": "Which step in counting the powers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Grouping the powers",
+          "task": "Put powers with equally many digits together."
+        },
+        "concept": {
+          "label": "Finding the possible groups",
+          "task": "List the first digits that can follow each other.",
+          "card": "bijection-method"
+        },
+        "recognition": {
+          "label": "Counting",
+          "task": "Compare the number of powers with three times the number of groups."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the powers that start with 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-duke-math-meet-individual-2": {
+    "practiceCard": "divisibility-rules",
+    "insight": "The last digit is 0, so divide by 10.",
+    "check": "200 and 201 have no 7.",
+    "diagnostic": {
+      "question": "Which step in counting the values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Dividing by 10",
+          "task": "Turn the condition into one for a smaller number.",
+          "card": "divisibility-rules"
+        },
+        "concept": {
+          "label": "Counting the numbers with a 7",
+          "task": "Treat the units and the tens digit.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Removing multiples of 3",
+          "task": "List them and find the common one.",
+          "card": "divisibility-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for x ≤ 1000."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-duke-math-meet-individual-3": {
+    "practiceCard": "squeeze-between-squares",
+    "insight": "Compare the left side with the next square.",
+    "check": "b = 1 gives 3, b = 2 gives 7, b = 3 gives 13.",
+    "diagnostic": {
+      "question": "Which step in finding the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the bounds",
+          "task": "Compare with b² and (b + 1)².",
+          "card": "squeeze-between-squares"
+        },
+        "concept": {
+          "label": "Treating b = 0",
+          "task": "Say why this case is different."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve b² + b + 1 = a² for all integers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-duke-math-meet-individual-4": {
+    "practiceCard": "primitive-roots",
+    "insight": "The fourth powers over a full period add to a multiple of 53.",
+    "check": "The formula for the sum of fourth powers has the factor n, and 53 does not divide 30.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the period",
+          "task": "Say how the remainders of n⁴ repeat."
+        },
+        "concept": {
+          "label": "Adding a full period",
+          "task": "Use powers of a primitive root.",
+          "card": "primitive-roots"
+        },
+        "recognition": {
+          "label": "Adding the rest",
+          "task": "Find how many terms are left over."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Prove the same with the formula for 1⁴ + ... + n⁴."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-duke-math-meet-individual-5": {
+    "practiceCard": "special-right-triangles",
+    "insight": "The side BC is the square's side plus a leg of a small right triangle.",
+    "check": "The side is about 1.577 and the area about 1.077.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding BF",
+          "task": "Use the right triangle with the angle of 60 degrees.",
+          "card": "special-right-triangles"
+        },
+        "concept": {
+          "label": "Finding BC",
+          "task": "Add the side of the square."
+        },
+        "recognition": {
+          "label": "Finding the area",
+          "task": "Use the formula for an equilateral triangle.",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of the part of the square outside the triangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-duke-math-meet-individual-7": {
+    "practiceCard": "fx-pairing",
+    "insight": "Pair the first term with the last.",
+    "check": "With 3 in place of 2019: 1/9 + 2/6 + 4/6 + 8/9 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairing",
+          "task": "Add the terms for i and 2019 - i.",
+          "card": "fx-pairing"
+        },
+        "concept": {
+          "label": "Counting the pairs",
+          "task": "Count the terms from 0 to 2019."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the sum if the index goes from 0 to 2020 and 2019 becomes 2020."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-duke-math-meet-individual-10": {
+    "practiceCard": "casework-method",
+    "insight": "After the first block the function is forced, so only three numbers can be chosen.",
+    "check": "For S = {1, 2, 3} there is one: f(1) = 1, f(2) = 1, f(3) = 2.",
+    "diagnostic": {
+      "question": "Which step in counting the functions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Seeing the order",
+          "task": "Say what the inequality means for the values."
+        },
+        "concept": {
+          "label": "Using the equation at a jump",
+          "task": "Find f of a new value."
+        },
+        "recognition": {
+          "label": "Finding the block lengths",
+          "task": "Show that later blocks have one number.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Counting",
+          "task": "Say which three numbers determine the function.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all such functions for S = {1, 2, 3, 4}."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-duke-math-meet-individual-2": {
+    "practiceCard": "non-adjacent-selection",
+    "insight": "Place the yews first and put the oaks into the gaps.",
+    "check": "The counts for 1, 2, 3 trees are 2, 3, 5, Fibonacci numbers, and 144 is one too.",
+    "diagnostic": {
+      "question": "Which step in counting the arrangements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the gaps",
+          "task": "Count the gaps between the yews.",
+          "card": "non-adjacent-selection"
+        },
+        "concept": {
+          "label": "Adding over k",
+          "task": "Say how many oaks are possible."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a rule from the last tree: yew or oak."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-duke-math-meet-individual-4": {
+    "practiceCard": "abs-value-graphing",
+    "insight": "Work backward from 0 to the possible values of the first function.",
+    "check": "f₀ = 10 at x = -10 and at x = 30.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Going backward",
+          "task": "Find the values of f₀ that lead to 0."
+        },
+        "concept": {
+          "label": "Drawing f₀",
+          "task": "Remove the absolute values on three intervals.",
+          "card": "abs-value-graphing"
+        },
+        "recognition": {
+          "label": "Counting the crossings",
+          "task": "Count how often each value is taken.",
+          "card": "piecewise-graph-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the solutions of f₂(x) = 0."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-duke-math-meet-individual-8": {
+    "practiceCard": "pythagorean-triples",
+    "insight": "Only the integer right triangles with the leg 20 matter.",
+    "check": "The legs are then 101 and 101, or 20 and 25.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the area",
+          "task": "Use the height 20."
+        },
+        "concept": {
+          "label": "Finding the possible legs",
+          "task": "Factor l² - p² = 400.",
+          "card": "pythagorean-triples"
+        },
+        "recognition": {
+          "label": "Finding the smallest base",
+          "task": "List the sums and differences of the sideways parts."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the height 12 and AB = 18."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-duke-math-meet-individual-4": {
+    "practiceCard": "dodecahedron-icosahedron",
+    "insight": "The ten vertices between the top and the bottom face make the outline.",
+    "check": "The inner vertices are at distance 0.85 and the outer ones at 1.38 times the edge.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sorting the vertices",
+          "task": "Say which vertices belong to the top and bottom face.",
+          "card": "dodecahedron-icosahedron"
+        },
+        "concept": {
+          "label": "Using the symmetry",
+          "task": "Say why the other ten form a regular polygon."
+        },
+        "recognition": {
+          "label": "Finding the angle",
+          "task": "Use the angle sum of a decagon.",
+          "card": "polygon-angle-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for an icosahedron and one of its vertices."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-duke-math-meet-individual-6": {
+    "practiceCard": "tangent-circles",
+    "insight": "Go from the center of C over the center of a small circle to the point of tangency.",
+    "check": "The ratio is about 0.215, and three times this is less than 1.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing the centers",
+          "task": "Find the triangle of the three centers.",
+          "card": "tangent-circles"
+        },
+        "concept": {
+          "label": "Finding the large radius",
+          "task": "Add the distance to a vertex and the small radius.",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "Simplifying",
+          "task": "Square the ratio and rationalize."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for four equal circles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-duke-math-meet-individual-7": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Count the ways back for fixed pairs on the way there.",
+    "check": "8 also follows directly: the first student has 4 new partners, and then there are 2 ways.",
+    "diagnostic": {
+      "question": "Which step in counting the scenarios needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting the ways there",
+          "task": "Give two students to each path.",
+          "card": "permutations-combinations"
+        },
+        "concept": {
+          "label": "Counting new pairings",
+          "task": "Avoid the three old pairs.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Giving out the paths",
+          "task": "Say in how many ways the pairs can take the paths."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 4 students and 2 paths."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-duke-math-meet-individual-10": {
+    "practiceCard": "truth-tellers-logic",
+    "insight": "The number of liars in binary shows which groups lie.",
+    "check": "9 + 64 = 73, so the 61st is in the third group.",
+    "diagnostic": {
+      "question": "Which step in finding the liar needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the groups",
+          "task": "Say who makes the same claim.",
+          "card": "truth-tellers-logic"
+        },
+        "concept": {
+          "label": "Using the number 201",
+          "task": "Write it with powers of 2."
+        },
+        "recognition": {
+          "label": "Counting",
+          "task": "Find the group with the 61st liar."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the 100th liar."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-duke-math-meet-individual-1": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Turn averages into totals.",
+    "check": "The 50 is 10 too low, so the fifth must be 10 above 60.",
+    "diagnostic": {
+      "question": "Which step in finding the score needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the totals",
+          "task": "Multiply each average by the number of tests.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "Subtracting",
+          "task": "Take away the known scores."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the fifth score for a final average of 64."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-duke-math-meet-individual-7": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Three lines make a triangle when no two are parallel and they do not meet in one point.",
+    "check": "Directly: 20 + 15 · 12 + 6 · 36 = 416.",
+    "diagnostic": {
+      "question": "Which step in counting the triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing the new lines",
+          "task": "Say what position is best."
+        },
+        "concept": {
+          "label": "Counting all choices",
+          "task": "Choose three of 18 lines.",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Removing the bad ones",
+          "task": "Count the choices with parallel lines.",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count by the number of new lines in the triangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-duke-math-meet-individual-9": {
+    "practiceCard": "palindromic-polynomials",
+    "insight": "The coefficients 1, -3, 0, 3, 1 suggest dividing by x² and using x - 1/x.",
+    "check": "(x² - x - 1)(x² - 2x - 1) = x⁴ - 3x³ + 3x + 1.",
+    "diagnostic": {
+      "question": "Which step in finding the root needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Dividing by x²",
+          "task": "Group the terms in pairs.",
+          "card": "palindromic-polynomials"
+        },
+        "concept": {
+          "label": "Substituting",
+          "task": "Write x² + 1/x² with u.",
+          "card": "palindromic-polynomials"
+        },
+        "recognition": {
+          "label": "Solving",
+          "task": "Solve both quadratics and compare the roots.",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve x⁴ + 2x³ - x² - 2x + 1 = 0."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-duke-math-meet-individual-10": {
+    "practiceCard": "indicator-variables",
+    "insight": "Find the average for one column; the columns need not be independent.",
+    "check": "The mean difference of two different numbers from 1 to n is (n + 1)/3.",
+    "diagnostic": {
+      "question": "Which step in finding the average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Looking at one column",
+          "task": "Say which pairs are possible.",
+          "card": "indicator-variables"
+        },
+        "concept": {
+          "label": "Finding the mean difference",
+          "task": "Count the pairs for each difference."
+        },
+        "recognition": {
+          "label": "Adding the columns",
+          "task": "Use linearity.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the largest and the smallest value of F."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-duke-math-meet-individual-9": {
+    "insight": "Observers may overlap, so the distance is not simply 6 meters.",
+    "check": "6 m, with six observers one after the other, lies between 4 and 10.",
+    "diagnostic": {
+      "question": "Which step in finding the two distances needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bounding from above",
+          "task": "Remove observers who are not needed."
+        },
+        "concept": {
+          "label": "Bounding from below",
+          "task": "Find observers whose minutes do not overlap."
+        },
+        "recognition": {
+          "label": "Finding examples",
+          "task": "Let Tony walk only for short moments."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it for 2 minutes in place of 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-duke-math-meet-individual-2": {
+    "practiceCard": "round-robin-tournaments",
+    "insight": "The total number of points limits the number of matches.",
+    "check": "The points are 6, 3, 4, 4, 4, with the sum 21.",
+    "diagnostic": {
+      "question": "Which step in finding n + p needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bounding the matches",
+          "task": "Say how many points one match gives.",
+          "card": "round-robin-tournaments"
+        },
+        "concept": {
+          "label": "Counting the draws",
+          "task": "Compare 21 with 3 points for each match."
+        },
+        "recognition": {
+          "label": "Finding the first place",
+          "task": "Follow the team that won."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a total of 16 points."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-duke-math-meet-individual-5": {
+    "practiceCard": "triangular-numbers",
+    "insight": "The number of squares in each rectangle is even.",
+    "check": "20 + 12 + 18 + 4 + 14 + 6 + 8 + 16 + 2 = 100.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the sizes",
+          "task": "Say which numbers of squares are possible."
+        },
+        "concept": {
+          "label": "Bounding p",
+          "task": "Add the smallest different sizes.",
+          "card": "triangular-numbers"
+        },
+        "recognition": {
+          "label": "Finding a decomposition",
+          "task": "Draw one with 9 rectangles.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it for an 8 by 8 board."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-duke-math-meet-individual-7": {
+    "practiceCard": "exponent-laws",
+    "insight": "The last term is a multiple of a high power of p.",
+    "check": "128 = 2 · 2⁶ and 1458 = 2 · 3⁶.",
+    "diagnostic": {
+      "question": "Which step in finding the longest progression needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the terms",
+          "task": "Use a ratio p/q in lowest terms.",
+          "card": "exponent-laws"
+        },
+        "concept": {
+          "label": "Bounding the length",
+          "task": "Say what 8 terms would need.",
+          "card": "bounding-diophantine"
+        },
+        "recognition": {
+          "label": "Finding an example",
+          "task": "Try the ratio 3/2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the longest progression between 1 and 2014."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-duke-math-meet-individual-8": {
+    "practiceCard": "triangular-numbers",
+    "insight": "After the first ball breaks, the floors must be tested one by one from below.",
+    "check": "If the first ball breaks at 27, the floors 15 to 26 need 12 more drops, in all 14.",
+    "diagnostic": {
+      "question": "Which step in finding the number of drops needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the last ball",
+          "task": "Say how you must go on when one ball is left."
+        },
+        "concept": {
+          "label": "Choosing the steps",
+          "task": "Say why the steps become shorter."
+        },
+        "recognition": {
+          "label": "Bounding",
+          "task": "Add the lengths of the steps.",
+          "card": "triangular-numbers"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it with three balls for 25 floors."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-duke-math-meet-individual-10": {
+    "practiceCard": "double-counting",
+    "insight": "Look at how the other groups meet one fixed group.",
+    "check": "The seven groups are the complements of the lines of the plane with seven points.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fixing a group",
+          "task": "Sort the others by their pair in it.",
+          "card": "double-counting"
+        },
+        "concept": {
+          "label": "Treating opposite pairs",
+          "task": "Say what happens if both occur."
+        },
+        "recognition": {
+          "label": "Treating one pair alone",
+          "task": "Use a group that does not contain the pair."
+        },
+        "carelessness": {
+          "label": "Finding an example",
+          "task": "Give seven groups on seven students."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show that the condition on all groups together is needed."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-duke-math-meet-individual-2": {
+    "practiceCard": "triangular-numbers",
+    "insight": "Give the children 1, 2, 3, ... apples.",
+    "check": "2014 - 1953 = 61.",
+    "diagnostic": {
+      "question": "Which step in finding the number of children needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the smallest total",
+          "task": "Add the first k numbers.",
+          "card": "triangular-numbers"
+        },
+        "concept": {
+          "label": "Finding k",
+          "task": "Test k near the root of 4028."
+        },
+        "recognition": {
+          "label": "Using the rest",
+          "task": "Say who gets the remaining apples."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same if each number of apples must be odd."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-duke-math-meet-individual-3": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Treat the odd and the even minutes apart.",
+    "check": "667 were taken out.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Splitting the minutes",
+          "task": "Count the odd and the even ones."
+        },
+        "concept": {
+          "label": "Adding the even ones",
+          "task": "Use the sum of an arithmetic series.",
+          "card": "arithmetic-series"
+        },
+        "recognition": {
+          "label": "Adding the rest",
+          "task": "Remember the 4 jellies."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how many are left after the 20th minute."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-duke-math-meet-individual-6": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Cut the region into the triangle and three equal segments.",
+    "check": "The area is about 0.705, between 0.433 and the circle's 3.14.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the triangle",
+          "task": "Find the distances between the centers.",
+          "card": "equilateral-triangle-facts"
+        },
+        "concept": {
+          "label": "Finding a segment",
+          "task": "Subtract the triangle from a sixth of the circle.",
+          "card": "circular-segment"
+        },
+        "recognition": {
+          "label": "Adding",
+          "task": "Count the segments."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area that at least one circle covers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-duke-math-meet-individual-10": {
+    "practiceCard": "square-of-sum",
+    "insight": "The root is 100 times the root of A plus a small number.",
+    "check": "408² = 166464, with 16, 64, 64.",
+    "diagnostic": {
+      "question": "Which step in finding the root needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the root",
+          "task": "Use 100a + k.",
+          "card": "square-of-sum"
+        },
+        "concept": {
+          "label": "Comparing",
+          "task": "Find M and W with a and k."
+        },
+        "recognition": {
+          "label": "Trying the cases",
+          "task": "Use that M is a square below 100.",
+          "card": "bounding-diophantine"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find all solutions without the condition A < W."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-duke-math-meet-individual-1": {
+    "practiceCard": "derangements",
+    "insight": "List the orders in which no letter is in its place.",
+    "check": "One order has all right, three have exactly one right, two have none.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting all orders",
+          "task": "Count the ways for three letters."
+        },
+        "concept": {
+          "label": "Counting the good ones",
+          "task": "Count the orders without a letter in its place.",
+          "card": "derangements"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for four letters."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-duke-math-meet-individual-2": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Only the movement across the lane matters.",
+    "check": "The 6th hit is after 11 meters across, and the 7th would be after 13.",
+    "diagnostic": {
+      "question": "Which step in counting the hits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the movement across",
+          "task": "Use the angle of 60 degrees.",
+          "card": "special-right-triangles"
+        },
+        "concept": {
+          "label": "Unfolding the path",
+          "task": "Say how far apart the hits are.",
+          "card": "reflect-across-the-line"
+        },
+        "recognition": {
+          "label": "Counting",
+          "task": "Start with 1 meter from the middle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the number for a start at one bumper."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-duke-math-meet-individual-7": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Take two steps at once, because the ant can only be back after an even number.",
+    "check": "In the long run the value is 1/4, and 61/243 is about 0.251.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing the states",
+          "task": "Sort the vertices by their distance from the start.",
+          "card": "states-recursion-prob"
+        },
+        "concept": {
+          "label": "Finding the two-step chances",
+          "task": "Find them from both states.",
+          "card": "states-recursion-prob"
+        },
+        "recognition": {
+          "label": "Repeating",
+          "task": "Apply the rule three times."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability of being at the opposite vertex after 5 steps."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-duke-math-meet-individual-2": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Forget the other numbers.",
+    "check": "For n = 2 it is 1, and for n = 3 it is 2/3.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting the pairs of places",
+          "task": "Choose two of n places.",
+          "card": "permutations-combinations"
+        },
+        "concept": {
+          "label": "Counting the neighbors",
+          "task": "Count the pairs of neighboring places."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability if the numbers stand in a circle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-duke-math-meet-individual-6": {
+    "practiceCard": "casework-method",
+    "insight": "Every plate serves an arc of 2 or 3 zombies, and the arcs fill the circle.",
+    "check": "3 · 3 + 2 · 2 = 13.",
+    "diagnostic": {
+      "question": "Which step in counting the arrangements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the numbers of plates",
+          "task": "Write two equations."
+        },
+        "concept": {
+          "label": "Seeing the arcs",
+          "task": "Say what the plates make of the circle."
+        },
+        "recognition": {
+          "label": "Counting",
+          "task": "Choose a first arc and correct for it.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 8 zombies and 3 plates."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-duke-math-meet-individual-7": {
+    "practiceCard": "figure-symmetries",
+    "insight": "Cut with the mirror images of the axes, and almost everything cancels.",
+    "check": "4 · 10 · 31 = 1240.",
+    "diagnostic": {
+      "question": "Which step in finding the alternating sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the symmetry",
+          "task": "Reflect both axes in the center of the ellipse.",
+          "card": "figure-symmetries"
+        },
+        "concept": {
+          "label": "Naming the parts",
+          "task": "Write each quadrant with the parts.",
+          "card": "area-by-pieces"
+        },
+        "recognition": {
+          "label": "Cancelling",
+          "task": "Combine with the given signs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a circle with center (3, 4) and radius 100."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-duke-math-meet-individual-9": {
+    "practiceCard": "modular-basics",
+    "insight": "Two of the averages differ by (a_j - a_i)/(n - 1).",
+    "check": "The divisors of 2008 are 1, 2, 4, 8, 251 and larger ones.",
+    "diagnostic": {
+      "question": "Which step in finding the largest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Comparing two averages",
+          "task": "Subtract the sums without a_i and without a_j."
+        },
+        "concept": {
+          "label": "Using remainders",
+          "task": "Say what holds for all numbers modulo n - 1.",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Bounding n",
+          "task": "Use the gaps between neighbors.",
+          "card": "bounding-diophantine"
+        },
+        "carelessness": {
+          "label": "Finding an example",
+          "task": "Check the sum itself."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it with 1000 in place of 2009."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-duke-math-meet-individual-1": {
+    "practiceCard": "percent-change",
+    "insight": "Percent changes are multiplications, and their order does not matter.",
+    "check": "The final value is about 186,500 dollars in every case.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the factors",
+          "task": "Turn each change into a factor.",
+          "card": "percent-change"
+        },
+        "concept": {
+          "label": "Comparing orders",
+          "task": "Say what a new order does to the product."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the final value."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-duke-math-meet-individual-3": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Compare the distances for the same step in x.",
+    "check": "The ratio is about 1.034; the steeper path is a bit faster.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the common x",
+          "task": "Find both distances for one unit of x.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Dividing",
+          "task": "Divide and rationalize."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the ratio of the distances they have gone at the end."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-duke-math-meet-individual-4": {
+    "practiceCard": "geometric-probability",
+    "insight": "The prize is the reciprocal of the chance to win.",
+    "check": "The prize is about 302 dollars.",
+    "diagnostic": {
+      "question": "Which step in finding the prize needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the first chance",
+          "task": "Compare the square with the mat.",
+          "card": "geometric-probability"
+        },
+        "concept": {
+          "label": "Finding the second chance",
+          "task": "Say where the small disk's center must be.",
+          "card": "geometric-probability"
+        },
+        "recognition": {
+          "label": "Averaging over the pairs",
+          "task": "Use the three sums of radii."
+        },
+        "carelessness": {
+          "label": "Breaking even",
+          "task": "Compare the fee with the average win."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the prize if you may choose the best pair."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-duke-math-meet-individual-6": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Express all edges with the common height.",
+    "check": "The cosine is about 0.877, so the angle is about 28.7 degrees.",
+    "diagnostic": {
+      "question": "Which step in finding the cosine needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the edges",
+          "task": "Use the angles of 30 and 60 degrees.",
+          "card": "special-right-triangles"
+        },
+        "concept": {
+          "label": "Finding the diagonals",
+          "task": "Find the diagonals of a face and of the prism.",
+          "card": "space-diagonal"
+        },
+        "recognition": {
+          "label": "Using the right angle",
+          "task": "Say where triangle CEG has it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the angle between AF and AH."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-duke-math-meet-individual-7": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "After each move the other player is the one to move, so use 1 minus the chance.",
+    "check": "The first mover cannot win at once, so the chance is below 1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing the states",
+          "task": "Describe the possible positions of the two pieces.",
+          "card": "states-recursion-prob"
+        },
+        "concept": {
+          "label": "Writing the equations",
+          "task": "Follow the four moves from each position.",
+          "card": "states-recursion-prob"
+        },
+        "recognition": {
+          "label": "Solving",
+          "task": "Eliminate one unknown."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it on a tetrahedron."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-duke-math-meet-individual-1": {
+    "practiceCard": "hypergeometric",
+    "insight": "All three must come from the 18 balls of other colors.",
+    "check": "One by one: 18/32 · 17/31 · 16/30.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting the other balls",
+          "task": "Add blue, red and yellow."
+        },
+        "concept": {
+          "label": "Choosing three",
+          "task": "Divide the numbers of choices.",
+          "card": "hypergeometric"
+        },
+        "recognition": {
+          "label": "Reducing",
+          "task": "Simplify the fraction.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability of exactly one brown ball."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-duke-math-meet-individual-2": {
+    "practiceCard": "circle-basics",
+    "insight": "The area of an inscribed square is twice the radius squared.",
+    "check": "The square has about 1.013, and circle A about 1.592.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding circle B",
+          "task": "Find its area from the circumference.",
+          "card": "circle-basics"
+        },
+        "concept": {
+          "label": "Finding circle A",
+          "task": "Take 20 percent and find r²."
+        },
+        "recognition": {
+          "label": "Finding the square",
+          "task": "Use the diameter as its diagonal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of the square around circle A."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-duke-math-meet-individual-4": {
+    "practiceCard": "geometric-series",
+    "insight": "Take the matches in pairs and ignore the pairs that end in a tie.",
+    "check": "The chance is about 0.155, less than 0.3.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Understanding the rule",
+          "task": "Say when the game ends from 9 to 9."
+        },
+        "concept": {
+          "label": "Taking two matches",
+          "task": "Find the chances of the three results."
+        },
+        "recognition": {
+          "label": "Ignoring the ties",
+          "task": "Compare the two ways to finish.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it with states for a lead of one point. [states-recursion-prob]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-duke-math-meet-individual-7": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Name the repeated block y, and get a system that is symmetric in x and y.",
+    "check": "For x = -3 + √3, y = x and the equation says y = x again.",
+    "diagnostic": {
+      "question": "Which step in solving the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Naming the block",
+          "task": "Write two equations with x and y.",
+          "card": "substitute-repeated-block"
+        },
+        "concept": {
+          "label": "Subtracting",
+          "task": "Factor out x - y."
+        },
+        "recognition": {
+          "label": "Treating both cases",
+          "task": "Solve the two quadratics."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve (x² - 2)² - 2 = x in the same way."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-duke-math-meet-individual-8": {
+    "practiceCard": "thales-theorem",
+    "insight": "Both D and E are feet of altitudes.",
+    "check": "The value is about 18.1.",
+    "diagnostic": {
+      "question": "Which step in finding ED needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the first circle",
+          "task": "Find the angle at D and the length AD.",
+          "card": "thales-theorem"
+        },
+        "concept": {
+          "label": "Finding the second right angle",
+          "task": "Test the triangle ADC.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Using similar triangles",
+          "task": "Compare CDE with CAB.",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "Checking all cases",
+          "task": "Say where D can lie on line BC."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute E with coordinates for BC = 36."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
