@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**No stray asterisks in brief solutions (Claude, 2026-12-27; asked for by the owner).** Brief solutions written today marked step names with asterisks (*Step.*), which the pages show as plain asterisks. All 622 of these marks are gone, and tools/add-problems.py now refuses them.
+
 **Solutions for Calgary Junior (Claude, 2026-12-27; asked for by the owner).** All 126 Calgary Junior problems that had no solution anywhere (2004 to 2025) now have a brief one, a Mark your mistake follow-up and a review entry. All stored answers were solved again and agree. Five figures were drawn for geometry problems that were printed without one. No rating was changed.
 
 **Solutions for the MBMT problems of 2016 to 2019 (Claude, 2026-12-27; asked for by the owner).** The 94 MBMT problems of 2016 to 2019 that had no solution (119 with their copies in the other division) now have a brief one, with a Mark your mistake follow-up and a review register entry. 2019 Upper Algebra 6 now grades 3018!/(1018! · 2^1000); the stored answer had 3038!. The official paper could not be opened from here, so it is still to be compared with it. 15 new figures. No rating was changed.

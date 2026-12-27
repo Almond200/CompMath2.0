@@ -59,6 +59,8 @@ DATA = ROOT / 'js/data/problems'
 STEP = {'C': 'concept', 'S': 'starting', 'R': 'recognition', 'X': 'carelessness', 'T': 'timing', 'N': 'connect'}
 SUBJECT = {'alg': 'algebra', 'cp': 'combinatorics', 'geo': 'geometry', 'nt': 'number theory'}
 KEYS = 'redo kept cards main alt as tree elo ans fmt letter s i c q D v src same also note sub figure'.split() + list(STEP)
+# *word* reaches the reader as asterisks (CONVENTIONS); formulas and the * of a product with spaces are fine
+markdown = lambda t: re.search(r'(?<![\w^_{*])\*(?![\s*])[^*\n]+?(?<!\s)\*(?![\w*])', re.sub(r'\$[^$]*\$', 'M', t))
 slug = lambda ref: re.sub(r'^-+|-+$', '', re.sub(r'[^a-z0-9]+', '-', re.sub(r',?\s*problem\s+', '-', ref.lower())))
 J = lambda v: json.dumps(v, ensure_ascii=False)
 
@@ -252,6 +254,7 @@ def finish(blocks, check):
                 if '$' in b.get(k, ''): err(b, k + ' is plain text, without $')
         for k, v in b.items():
             if isinstance(v, str) and k != 'row' and '\u2014' in v: err(b, k + ' has an em dash')
+            if isinstance(v, str) and k != 'row' and markdown(v): err(b, k + ' has *emphasis*, which readers see as asterisks')
         old = manual['ratings'].get(b['ref'])
         if 'elo' in b:
             if not re.match(r'\d+ ; .', b['elo']): err(b, 'elo needs a number and a reason')
@@ -377,6 +380,7 @@ def main():
         if any('$' in s[1] + s[2] for s in b['steps']): err(b, 'steps are plain text, without $')
         for k, v in b.items():
             if isinstance(v, str) and ('—' in v): err(b, k + ' has an em dash')
+            if isinstance(v, str) and markdown(v): err(b, k + ' has *emphasis*, which readers see as asterisks')
     if problems: raise SystemExit('\n'.join(problems))
     print(len(blocks), 'blocks are valid'); 
     if a.check: return
