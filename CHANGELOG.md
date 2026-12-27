@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Solutions for Lehigh 1999 to 2003 (Claude, 2026-12-27; asked for by the owner).** The 115 problems of these five years that had no solution anywhere now have a short one, with a check question, steps and follow-up questions for Mark your mistake. With them all 503 open Lehigh problems are done. All stored answers were confirmed. 17 problems got a figure. No rating changed.
+
 **Solutions for Lehigh 2004 to 2007 (Claude, 2026-12-27; asked for by the owner).** The 88 problems of these four years that had no solution anywhere now have a short one, with a check question, steps and follow-up questions for Mark your mistake. One stored answer was wrong: 2006 Problem 34 had 4/5, the right answer is 4√5 (the root sign was probably lost). 18 problems got a figure (17 drawings, one shared by two problems). No rating changed.
 
 **Columbus State 2002 to 2004 have solutions (Claude, 2026-12-27; asked for by the owner).** The 80 problems of the 2002, 2003 and 2004 Columbus State tournaments that had no solution now have a short one that a student can follow, a check, and a Mark your mistake follow-up. One damaged problem text is repaired from the official paper, and four problems got a drawing.
