@@ -30391,7 +30391,7 @@
     ],
     "2017 Columbus State Tournament, Problem 41": [
       1560,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): C(6, 1) C(5, 2)/C(11, 3)."
+      "Author estimate: two choices of one total."
     ],
     "2017 Columbus State Tournament, Problem 42": [
       1890,
@@ -31019,11 +31019,11 @@
     ],
     "2013 Columbus State Tournament, Problem 1": [
       1260,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): 18 men are 40 percent of 45 people: 3 more women."
+      "Author estimate: a number that stays."
     ],
     "2013 Columbus State Tournament, Problem 2": [
       1260,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): expand to one quadratic: 2x^2 + 14x + 20, product 10."
+      "Author estimate: one common factor."
     ],
     "2013 Columbus State Tournament, Problem 3": [
       1460,
@@ -31031,11 +31031,11 @@
     ],
     "2013 Columbus State Tournament, Problem 4": [
       1560,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): f(x) - f(x - 2) = s(4x - 4) + 2t = 4x - 2 gives s = 1, t = 1."
+      "Author estimate: two coefficients compared."
     ],
     "2013 Columbus State Tournament, Problem 5": [
       1260,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): apply the successive discounts as factors."
+      "Author estimate: three percent steps."
     ],
     "2013 Columbus State Tournament, Problem 6": [
       1690,
@@ -31043,7 +31043,7 @@
     ],
     "2013 Columbus State Tournament, Problem 7": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the price per room falls linearly with the number of rooms; write the revenue R."
+      "Author estimate: count the extra rooms."
     ],
     "2013 Columbus State Tournament, Problem 8": [
       1460,
@@ -31051,11 +31051,11 @@
     ],
     "2013 Columbus State Tournament, Problem 9": [
       1460,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): ab = 16 and a + b = 10: a = 8, b = 2."
+      "Author estimate: sum and product."
     ],
     "2013 Columbus State Tournament, Problem 10": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): equate exponents of x, with the cases x = 1 and x = -1 checked separately."
+      "Author estimate: equal powers with an unknown base."
     ],
     "2013 Columbus State Tournament, Problem 11": [
       1560,
@@ -31063,11 +31063,11 @@
     ],
     "2013 Columbus State Tournament, Problem 12": [
       1370,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): rewrite in powers of 3 using 3^(2 - 3y) = pi."
+      "Author estimate: one power replaced."
     ],
     "2013 Columbus State Tournament, Problem 13": [
       1460,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the x-intercepts are -b times the reciprocal slopes; their sum fixes b."
+      "Author estimate: three intercepts."
     ],
     "2013 Columbus State Tournament, Problem 14": [
       1690,
@@ -31075,11 +31075,11 @@
     ],
     "2013 Columbus State Tournament, Problem 15": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): 200 = 140 + (double layer) + 2(triple layer): solve with the given triple area."
+      "Author estimate: layers counted."
     ],
     "2013 Columbus State Tournament, Problem 16": [
       1460,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): read the parabola's intercepts to write it as a(x + 1)(x - 4)."
+      "Author estimate: one mirror line."
     ],
     "2013 Columbus State Tournament, Problem 17": [
       1890,
@@ -31087,15 +31087,15 @@
     ],
     "2013 Columbus State Tournament, Problem 18": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the stated probability fixes the second die's blue faces."
+      "Author estimate: one linear equation."
     ],
     "2013 Columbus State Tournament, Problem 19": [
       1370,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): convert to polar form and simplify."
+      "Author estimate: an angle of 45 degrees many times."
     ],
     "2013 Columbus State Tournament, Problem 20": [
       1560,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): equal differences give two equations in x and y."
+      "Author estimate: two equations for the step."
     ],
     "2013 Columbus State Tournament, Problem 21": [
       1370,
@@ -31115,7 +31115,7 @@
     ],
     "2013 Columbus State Tournament, Problem 25": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): rewrite y as a log and x^y as a power of a and b."
+      "Author estimate: one exponent simplified."
     ],
     "2013 Columbus State Tournament, Problem 26": [
       1790,
@@ -31127,11 +31127,11 @@
     ],
     "2013 Columbus State Tournament, Problem 28": [
       1790,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the bisector of angle D from the 60-degree line and the stated geometry locate B."
+      "Author estimate: half of 60 degrees."
     ],
     "2013 Columbus State Tournament, Problem 29": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the left side reduces to s/t = 199, so s + t = 200t <= 2013: t from 1 to 10."
+      "Author estimate: one common factor."
     ],
     "2013 Columbus State Tournament, Problem 30": [
       1790,
@@ -31139,7 +31139,7 @@
     ],
     "2013 Columbus State Tournament, Problem 31": [
       1790,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): subtract to find the common root, then each other root by Vieta."
+      "Author estimate: two factored quadratics."
     ],
     "2013 Columbus State Tournament, Problem 32": [
       2100,
@@ -31147,7 +31147,7 @@
     ],
     "2013 Columbus State Tournament, Problem 33": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): ABD and BCD are equilateral; E lies on the perpendicular bisector of AC; compute DE."
+      "Author estimate: one height and two pieces."
     ],
     "2013 Columbus State Tournament, Problem 34": [
       1890,
@@ -31159,7 +31159,7 @@
     ],
     "2013 Columbus State Tournament, Problem 36": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): both arguments factor as (5x + 9)(x + 3) and (x + 3)^2; set t = log base and solve."
+      "Author estimate: one letter for one logarithm."
     ],
     "2013 Columbus State Tournament, Problem 37": [
       2100,
@@ -31167,7 +31167,7 @@
     ],
     "2013 Columbus State Tournament, Problem 38": [
       1790,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the line through (-1, -25) with slope 1 meets the axes; count the lattice points between."
+      "Author estimate: one integer point and a step."
     ],
     "2013 Columbus State Tournament, Problem 39": [
       1990,
@@ -31183,15 +31183,15 @@
     ],
     "2013 Columbus State Tournament, Problem 44": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the circle centered on AC tangent to two sides has radius equal to E's distance to them."
+      "Author estimate: one tangent and one right angle."
     ],
     "2013 Columbus State Tournament, Problem 45": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): cos x is a root of t^2 - t - 1, so cos 2x = 2 cos^2 x - 1 satisfies a matching quadratic."
+      "Author estimate: the equation of the doubled cosine."
     ],
     "2013 Columbus State Tournament, Problem 46": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the tangent circles' centers and their distances fix the requested length."
+      "Author estimate: two tangents and one line of symmetry."
     ],
     "2013 Columbus State Tournament, Problem 48": [
       1890,
@@ -31203,11 +31203,11 @@
     ],
     "2013 Columbus State Tournament, Problem 50": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): BC parallel to PR makes QBC similar to QPR; the areas fix the ratio."
+      "Author estimate: one area cut into three."
     ],
     "2012 Columbus State Tournament, Problem 1": [
       1130,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): count the outcomes of the stated event among the 36."
+      "Author estimate: six of 36."
     ],
     "2012 Columbus State Tournament, Problem 2": [
       1260,
@@ -31223,7 +31223,7 @@
     ],
     "2012 Columbus State Tournament, Problem 5": [
       980,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): 1/3 + 1/6 = 1/2 job an hour: 2 hours."
+      "Author estimate: two rates added."
     ],
     "2012 Columbus State Tournament, Problem 6": [
       1370,
@@ -31231,7 +31231,7 @@
     ],
     "2012 Columbus State Tournament, Problem 7": [
       1790,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): locate the quartic's roots in (0, 1) by its sign changes."
+      "Author estimate: four powers of one half."
     ],
     "2012 Columbus State Tournament, Problem 8": [
       1690,
@@ -31239,7 +31239,7 @@
     ],
     "2012 Columbus State Tournament, Problem 9": [
       1790,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the three angles have tangents 1, 1/2, 1/3, and arctan(1/2) + arctan(1/3) = 45."
+      "Author estimate: two angles that make 45 degrees."
     ],
     "2012 Columbus State Tournament, Problem 10": [
       1690,
@@ -31255,11 +31255,11 @@
     ],
     "2012 Columbus State Tournament, Problem 13": [
       1460,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): tan k tan(90 - k) = 1 pairs the factors, leaving tan 45 = 1."
+      "Author estimate: pairs with the product 1."
     ],
     "2012 Columbus State Tournament, Problem 14": [
       1560,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): log_3(9 - 3^x) = 3 - x gives a quadratic in 3^x."
+      "Author estimate: one equation with two cases."
     ],
     "2012 Columbus State Tournament, Problem 15": [
       1690,
@@ -31271,11 +31271,11 @@
     ],
     "2012 Columbus State Tournament, Problem 17": [
       1370,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): test each proposition about lines and planes in space."
+      "Author estimate: one difference between plane and space."
     ],
     "2012 Columbus State Tournament, Problem 18": [
       1460,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): count the draws with the stated colors over C(10, 5)."
+      "Author estimate: two choices of one total."
     ],
     "2012 Columbus State Tournament, Problem 19": [
       1690,
@@ -31283,7 +31283,7 @@
     ],
     "2012 Columbus State Tournament, Problem 20": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): square carefully and check each root in the original."
+      "Author estimate: three ways to the value 1."
     ],
     "2012 Columbus State Tournament, Problem 21": [
       1890,
@@ -31291,19 +31291,19 @@
     ],
     "2012 Columbus State Tournament, Problem 22": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the double sum separates into telescoping parts."
+      "Author estimate: a product of two sums."
     ],
     "2012 Columbus State Tournament, Problem 23": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the trajectory is a quadratic in x; read the requested height or range."
+      "Author estimate: the second zero of a parabola."
     ],
     "2012 Columbus State Tournament, Problem 24": [
       1560,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): Q(t) = Q0(1 - e^(-t/a)): solve for the time to reach the stated charge."
+      "Author estimate: one exponential equation."
     ],
     "2012 Columbus State Tournament, Problem 25": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): with BD = AC + 2 and the isosceles right triangle, compute OD."
+      "Author estimate: coordinates from the right angle."
     ],
     "2012 Columbus State Tournament, Problem 26": [
       1790,
@@ -31311,7 +31311,7 @@
     ],
     "2012 Columbus State Tournament, Problem 27": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the board's pattern repeats along its length: count grey squares per period."
+      "Author estimate: one white square in three."
     ],
     "2012 Columbus State Tournament, Problem 28": [
       1560,
@@ -31319,11 +31319,11 @@
     ],
     "2012 Columbus State Tournament, Problem 29": [
       1460,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the radius is 17: half the chord sqrt(17^2 - 15^2) = 8, so AB = 16."
+      "Author estimate: one right triangle."
     ],
     "2012 Columbus State Tournament, Problem 30": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the tangent length from C to the circle on AB."
+      "Author estimate: two steps to one length."
     ],
     "2012 Columbus State Tournament, Problem 31": [
       1690,
@@ -31331,7 +31331,7 @@
     ],
     "2012 Columbus State Tournament, Problem 32": [
       1460,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the hexagon of area 54 sqrt 3 has side 6, perimeter 36: square of side 9, area 81."
+      "Author estimate: the side of the hexagon first."
     ],
     "2012 Columbus State Tournament, Problem 33": [
       1370,
@@ -31339,31 +31339,31 @@
     ],
     "2012 Columbus State Tournament, Problem 34": [
       1790,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): phi^n = F_n phi + F_(n - 1): read the coefficients."
+      "Author estimate: a power reduced step by step."
     ],
     "2012 Columbus State Tournament, Problem 35": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): EFGH is a square; its side from the legs 1509 and 503."
+      "Author estimate: four equal units."
     ],
     "2012 Columbus State Tournament, Problem 36": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): solve the two circles' equations for the intersection A."
+      "Author estimate: two circles subtracted."
     ],
     "2012 Columbus State Tournament, Problem 37": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the condition on |z| becomes a circle or line in x and y."
+      "Author estimate: one distance."
     ],
     "2012 Columbus State Tournament, Problem 39": [
       1790,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the nearest point is along the perpendicular from the center to the line."
+      "Author estimate: one direction from the center."
     ],
     "2012 Columbus State Tournament, Problem 40": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): square cos x - sin x to get sin 2x, then cos 2x by the Pythagorean identity with the sign from the interval."
+      "Author estimate: one square and one sign."
     ],
     "2012 Columbus State Tournament, Problem 41": [
       1460,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): n = 64: the sum of i^k for k = 1 to 64 is 0."
+      "Author estimate: blocks of four."
     ],
     "2012 Columbus State Tournament, Problem 42": [
       1890,
@@ -31383,7 +31383,7 @@
     ],
     "2012 Columbus State Tournament, Problem 49": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): Menelaus on triangle ABC with the transversal LNM."
+      "Author estimate: the right triangle for the theorem."
     ],
     "2012 Columbus State Tournament, Problem 50": [
       2100,
@@ -31391,7 +31391,7 @@
     ],
     "2011 Columbus State Tournament, Problem 1": [
       980,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the largest three each exceed the smallest three by 4: 36 + 12 = 48."
+      "Author estimate: one shift of four."
     ],
     "2011 Columbus State Tournament, Problem 2": [
       980,
@@ -31403,7 +31403,7 @@
     ],
     "2011 Columbus State Tournament, Problem 4": [
       980,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): slopes -3/4 and a/6 multiply to -1: a = 8."
+      "Author estimate: two slopes."
     ],
     "2011 Columbus State Tournament, Problem 5": [
       1460,
@@ -31415,7 +31415,7 @@
     ],
     "2011 Columbus State Tournament, Problem 7": [
       980,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): x^2 - 5x + 1 = 0."
+      "Author estimate: sum and product."
     ],
     "2011 Columbus State Tournament, Problem 8": [
       980,
@@ -31427,19 +31427,19 @@
     ],
     "2011 Columbus State Tournament, Problem 10": [
       1370,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): log_3 x = 1 or 3: x = 3 or 27, sum 30."
+      "Author estimate: a quadratic in the logarithm."
     ],
     "2011 Columbus State Tournament, Problem 11": [
       1560,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): test n from 10 to 30 for the least n/s(n): 19/10."
+      "Author estimate: the last digit as large as possible."
     ],
     "2011 Columbus State Tournament, Problem 12": [
       1790,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): each circle's regions share a common sum; place 1 to 9 to satisfy the circles."
+      "Author estimate: four overlaps with the sum 10."
     ],
     "2011 Columbus State Tournament, Problem 13": [
       1460,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): 2011 consecutive integers averaging 1 run from -1004 to 1006."
+      "Author estimate: the middle number."
     ],
     "2011 Columbus State Tournament, Problem 14": [
       1560,
@@ -31459,7 +31459,7 @@
     ],
     "2011 Columbus State Tournament, Problem 18": [
       1790,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): substitute the given values to get linear equations in m and n."
+      "Author estimate: two good values of x."
     ],
     "2011 Columbus State Tournament, Problem 19": [
       1790,
@@ -31499,11 +31499,11 @@
     ],
     "2011 Columbus State Tournament, Problem 28": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): 3 plus or minus 2 sqrt 2 = (sqrt 2 plus or minus 1)^2; clear and compare."
+      "Author estimate: three hidden squares."
     ],
     "2011 Columbus State Tournament, Problem 29": [
       1790,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): subtract the equations to find the common root, then solve for a."
+      "Author estimate: one difference."
     ],
     "2011 Columbus State Tournament, Problem 30": [
       1560,
@@ -31511,11 +31511,11 @@
     ],
     "2011 Columbus State Tournament, Problem 31": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): sin x(1 + 2 cos x) >= 0: sign chart on [0, 2 pi)."
+      "Author estimate: one product and its signs."
     ],
     "2011 Columbus State Tournament, Problem 32": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): set the equal ratios to k and add numerators and denominators."
+      "Author estimate: three equal numbers behind letters."
     ],
     "2011 Columbus State Tournament, Problem 33": [
       1890,
@@ -31523,15 +31523,15 @@
     ],
     "2011 Columbus State Tournament, Problem 34": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the midline MN and the trapezoid's 60-degree geometry give the requested length."
+      "Author estimate: half the difference of the bases."
     ],
     "2011 Columbus State Tournament, Problem 35": [
       1370,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): 10, 24, 26 is right-angled at A: the median to BC is 13."
+      "Author estimate: a right triangle in a circle."
     ],
     "2011 Columbus State Tournament, Problem 36": [
       1560,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): C(6, 1) C(5, 2)/C(11, 3)."
+      "Author estimate: two choices of one total."
     ],
     "2011 Columbus State Tournament, Problem 37": [
       1690,
@@ -31539,7 +31539,7 @@
     ],
     "2011 Columbus State Tournament, Problem 38": [
       1990,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): extend BC with CD = BC and construct E; compute with the law of cosines."
+      "Author estimate: one angle of 120 degrees."
     ],
     "2011 Columbus State Tournament, Problem 39": [
       1690,
@@ -31547,7 +31547,7 @@
     ],
     "2011 Columbus State Tournament, Problem 40": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): a segment parallel to the bases splitting the area equally has length sqrt((a^2 + b^2)/2)."
+      "Author estimate: a mean of squares."
     ],
     "2011 Columbus State Tournament, Problem 41": [
       1890,
@@ -31571,7 +31571,7 @@
     ],
     "2011 Columbus State Tournament, Problem 48": [
       2240,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the tetrahedron exists for a region of (x, y) in the unit square; compute its area."
+      "Author estimate: a hinge of two triangles."
     ],
     "2010 Columbus State Tournament, Problem 1": [
       980,
@@ -50511,31 +50511,31 @@
     ],
     "2011 Columbus State Tournament, Problem 43": [
       2100,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): the base a with x^a <= a^x for all x, by the maximum of ln x / x."
+      "Author estimate: one function with one peak."
     ],
     "2011 Columbus State Tournament, Problem 47": [
       1890,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): the angle between the tangent lines of sin x and cos x."
+      "Author estimate: two slopes and one angle."
     ],
     "2011 Columbus State Tournament, Problem 49": [
       1690,
-      "Author estimate, 2026-11-21 (a physics problem kept so its paper is complete): the time for a projectile to return along a frictionless slope."
+      "Author estimate: one steady slowing down."
     ],
     "2011 Columbus State Tournament, Problem 50": [
       1790,
-      "Author estimate, 2026-11-21 (a physics problem kept so its paper is complete): recoil of a thrower in space, by conservation of momentum."
+      "Author estimate: one conservation law."
     ],
     "2012 Columbus State Tournament, Problem 38": [
       1690,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): the slope of an exponential at its y-intercept."
+      "Author estimate: one derivative."
     ],
     "2012 Columbus State Tournament, Problem 44": [
       1890,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): a limit of a difference of square roots."
+      "Author estimate: one derivative counted twice."
     ],
     "2012 Columbus State Tournament, Problem 45": [
       1890,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): a limit of the form (1 + c/x)^x."
+      "Author estimate: the definition of e."
     ],
     "2012 Columbus State Tournament, Problem 46": [
       1890,
@@ -50543,15 +50543,15 @@
     ],
     "2013 Columbus State Tournament, Problem 41": [
       1790,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): the limit of a cube-root quotient at 0."
+      "Author estimate: the difference of cubes."
     ],
     "2013 Columbus State Tournament, Problem 43": [
       2100,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): the parameter for which 9x^3 = a + ln x has exactly one solution, by tangency."
+      "Author estimate: two graphs that touch."
     ],
     "2013 Columbus State Tournament, Problem 47": [
       1890,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): the derivative of an inverse function."
+      "Author estimate: the slope of an inverse."
     ],
     "2014 Columbus State Tournament, Problem 50": [
       2240,

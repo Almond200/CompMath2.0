@@ -10088,4 +10088,14 @@
     const pts = { A: [-1, -1], B: [1, -1], C: [1, 1], D: [-1, 1] };
     return planeFig({ pts, quiet: Object.keys(pts), polys: [["A B C D", ACC, "none", 2.2]], circles: [[[0, 0], Math.SQRT2, FNT, 2]], lens: [["A", "B", "π", -1, 14]], cap: "The square inscribed in the circle.", ok: eq(Math.hypot(1, 1), Math.SQRT2) }, 280, 290, 20);
   })();
+
+  // ---- Columbus State 2011 to 2013 --------------------------------------------------------------
+  PROB["2011-columbus-state-tournament-35"] = (() => {
+    const pts = { B: [0, 0], C: [26, 0], M: [13, 0], A: [100 / 26, 240 / 26] };
+    return planeFig({ pts, names: { M: "" }, polys: [["A B C", ACC, "none", 2.2]], segs: [["A", "M", GLD, 2]], quiet: ["M"], place: { A: [0, -12], B: [-12, 8], C: [12, 8] }, lens: [["A", "B", "10", 1, 14], ["A", "C", "24", -1, 14], ["B", "C", "26", 1, 16]], cap: "Triangle ABC with the median to BC.", ok: eq(Math.hypot(100 / 26, 240 / 26), 10) && eq(Math.hypot(26 - 100 / 26, 240 / 26), 24) }, 380, 210, 32);
+  })();
+  PROB["2012-columbus-state-tournament-39"] = (() => {
+    const pts = { X: [-2.6, 0], X2: [4.6, 0], Y: [0, -2.5], Y2: [0, 3.6], P: [-0.6, 3.45], Q: [4.4, -0.3] };
+    return planeFig({ pts, quiet: Object.keys(pts), circles: [[[0, 0], 2, ACC, 2.2]], segs: [["X", "X2", FNT, 1.4], ["Y", "Y2", FNT, 1.4], ["P", "Q", GLD, 2]], cap: "The circle x² + y² = 4 and the line 3x + 4y = 12.", ok: eq(3 * -0.6 + 4 * 3.45, 12) && eq(3 * 4.4 - 4 * 0.3, 12) }, 360, 310, 16);
+  })();
 })();
