@@ -294,6 +294,7 @@ window.MATH_TOPIC_HOMES = {
   "van-aubel-cevians": "geo.tri.cevian.ceva",
   "vivianis-theorem": "geo.tri.special.equil",
   "trig-ceva": "geo.tri.cevian.ceva",
+  "trig-menelaus": "geo.tri.cevian.ceva",
   "erdos-mordell": "geo.tri.centers.lemmas",
   "ratio-lemma": "geo.tri.cevian.ceva",
   "law-of-tangents": "geo.tri.trig.other",

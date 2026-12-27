@@ -726,7 +726,7 @@ window.MATH_SECTIONS.push({
           id: "menelaus-theorem",
           name: "Menelaus' Theorem",
           latex: String.raw`\frac{AF}{FB} \cdot \frac{BD}{DC} \cdot \frac{CE}{EA} = 1 \ \text{(unsigned)}, \qquad \frac{AF}{FB} \cdot \frac{BD}{DC} \cdot \frac{CE}{EA} = -1 \ \text{(directed)}`,
-          description: String.raw`Menelaus' Theorem says that a line meeting the lines $BC$, $CA$, $AB$ of triangle $ABC$ at $D$, $E$, $F$ satisfies $\frac{AF}{FB} \cdot \frac{BD}{DC} \cdot \frac{CE}{EA} = 1$ with unsigned lengths, or $-1$ with directed ones. The converse needs the directed form: an unsigned product of $1$ proves collinearity only when one or all three of the points lie on extensions of the sides (the three midpoints give $1$ and are not collinear). It is the collinearity partner of [[cevas-theorem|Ceva's Theorem]], which has the same product for concurrent cevians.`,
+          description: String.raw`Menelaus' Theorem says that a line meeting the lines $BC$, $CA$, $AB$ of triangle $ABC$ at $D$, $E$, $F$ satisfies $\frac{AF}{FB} \cdot \frac{BD}{DC} \cdot \frac{CE}{EA} = 1$ with unsigned lengths, or $-1$ with directed ones. The converse needs the directed form: an unsigned product of $1$ proves collinearity only when one or all three of the points lie on extensions of the sides (the three midpoints give $1$ and are not collinear). It is the collinearity partner of [[cevas-theorem|Ceva's Theorem]], which has the same product for concurrent cevians. The [[trig-menelaus|trigonometric form]] uses the sines of the angles at the vertices.`,
           keywords: ["transversal", "collinear", "directed segments", "menelaus theorem", "transversal ratio product", "collinearity test"],
           importance: "medium",
           tier: "AMC",
@@ -791,6 +791,16 @@ window.MATH_SECTIONS.push({
           importance: "low",
           tier: "AIME Late",
           level: ["AIME", "Olympiad"]
+        },
+        {
+          id: "trig-menelaus",
+          name: "Trigonometric Menelaus",
+          latex: String.raw`\frac{\sin\angle BAD}{\sin\angle DAC} \cdot \frac{\sin\angle CBE}{\sin\angle EBA} \cdot \frac{\sin\angle ACF}{\sin\angle FCB} = -1 \ \text{(directed)}`,
+          description: String.raw`Trigonometric Menelaus says that points $D$, $E$, $F$ on the lines $BC$, $CA$, $AB$ of triangle $ABC$ are collinear exactly when the sine ratios of the angles that $AD$, $BE$, $CF$ make at the three vertices multiply to $-1$. It is the angle form of [[menelaus-theorem|Menelaus' Theorem]], for figures that give angles rather than lengths along the sides. Directed means that a ratio counts as negative when its point lies on an extension of the side. With ordinary sines the product is $1$, the same as in [[trig-ceva|Trigonometric Ceva]], and the number of points on extensions tells the two apart: one or three for points on a line.`,
+          keywords: ["trig menelaus", "sine form of menelaus", "collinear points from angles", "transversal angles", "sine ratios", "angle version of menelaus", "collinearity test"],
+          importance: "lower",
+          tier: "Olympiad",
+          level: ["Olympiad"]
         },
         {
           id: "erdos-mordell",

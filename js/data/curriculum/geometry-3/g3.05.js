@@ -338,6 +338,7 @@ Chapter G3.6 turns to coordinates, loci and conics, and asks how many actual con
 - [[ratio-lemma]] The ratio lemma for a cevian.
 - [[trig-ceva]] Ceva's theorem in sine form.
 - [[menelaus-theorem]] Menelaus' theorem.
+- [[trig-menelaus]] Menelaus' theorem in sine form.
 - [[equiangular-hexagon-area]] Area of an equiangular hexagon.
 - [[closing-polygon-vectors]] Closing a polygon with edge vectors.`
   },
