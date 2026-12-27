@@ -35323,7 +35323,7 @@
     ],
     "2008 Fermat Contest, Problem 19": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): in right triangle PRS the angle at R is 60, so RS = 24; QS = 32 and P is 12 sin 60 = 6 sqrt 3 above it: 96 sqrt 3."
+      "Author estimate: two triangles with 30 and 60 degrees."
     ],
     "2008 Fermat Contest, Problem 20": [
       1570,
@@ -35371,7 +35371,7 @@
     ],
     "2007 Fermat Contest, Problem 6": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the rectangle is 8 by 5, so the trapezoid with parallel sides 4 and 2 and height 5 has area 15."
+      "Author estimate: a trapezoid in a rectangle."
     ],
     "2007 Fermat Contest, Problem 7": [
       860,
@@ -35379,7 +35379,7 @@
     ],
     "2007 Fermat Contest, Problem 8": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): with Monday d the days are d, 2d, d, d/2, d; d/2 = 5 gives 10 + 20 + 10 + 5 + 10 = 55."
+      "Author estimate: five distances from one."
     ],
     "2007 Fermat Contest, Problem 9": [
       860,
@@ -35499,7 +35499,7 @@
     ],
     "2006 Fermat Contest, Problem 13": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 200c = 360(c - 0.32) gives c = 0.72, so 360 times 0.40 = 144."
+      "Author estimate: equal total costs."
     ],
     "2006 Fermat Contest, Problem 14": [
       1030,
@@ -35583,7 +35583,7 @@
     ],
     "2005 Fermat Contest, Problem 9": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): x = -2 meets the lines at (-2, 12) and (-2, -3): base 15, height 6 to (4, 0), area 45."
+      "Author estimate: a triangle with an upright side."
     ],
     "2005 Fermat Contest, Problem 10": [
       860,
@@ -35723,7 +35723,7 @@
     ],
     "2004 Fermat Contest, Problem 20": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): Marcos closes 12 m/s on 30 m (2.5 s) and Michael 5 m/s on 15 m (3 s); after 2.5 s Michael is 2.5 m short: 2.5 m."
+      "Author estimate: two runners towards a rolling ball."
     ],
     "2004 Fermat Contest, Problem 21": [
       1570,
@@ -38047,7 +38047,7 @@
     ],
     "2008 Cayley Contest, Problem 1": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 9 - 4 + 1 = 6. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: three small squares."
     ],
     "2008 Cayley Contest, Problem 2": [
       560,
@@ -38055,7 +38055,7 @@
     ],
     "2008 Cayley Contest, Problem 3": [
       560,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 0.81 is 0.19 from 1, closer than 4/3, 1.2, 1 1/3 or 7/10. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: distances from 1."
     ],
     "2008 Cayley Contest, Problem 4": [
       710,
@@ -38067,15 +38067,15 @@
     ],
     "2008 Cayley Contest, Problem 6": [
       700,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 40/x = 20: x = 2."
+      "Author estimate: an equation with x below."
     ],
     "2008 Cayley Contest, Problem 7": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): extending QR makes a rectangle: RS spans 3 by 4, so 5; perimeter 3 + 3 + 5 + 7 + 6 = 24."
+      "Author estimate: one slanted side."
     ],
     "2008 Cayley Contest, Problem 8": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): PQR isosceles with apex 40 gives angle PRQ = 70 = angle SRT, and RS = RT gives x = 55."
+      "Author estimate: two isosceles triangles that touch."
     ],
     "2008 Cayley Contest, Problem 9": [
       860,
@@ -38091,15 +38091,15 @@
     ],
     "2008 Cayley Contest, Problem 12": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the line from (0, -4) through M = (6, 0) has slope 2/3, reaching (12, 4)."
+      "Author estimate: two equal triangles at a midpoint."
     ],
     "2008 Cayley Contest, Problem 13": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): fold the net and check which faces meet at each corner: (B)."
+      "Author estimate: a net and five cubes."
     ],
     "2008 Cayley Contest, Problem 14": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 20, 10, 5, 16, 8, 4, 2, 1, 4, 2: the 10th term is 2."
+      "Author estimate: following a rule for ten terms."
     ],
     "2008 Cayley Contest, Problem 15": [
       1030,
@@ -38119,15 +38119,15 @@
     ],
     "2008 Cayley Contest, Problem 19": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 2A/3 = 3P/4 gives P = 8A/9; rotten 4A/3 of 17A/9: 12/17."
+      "Author estimate: two fractions with equal parts."
     ],
     "2008 Cayley Contest, Problem 20": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): in right triangle PRS the angle at R is 60, so RS = 24; QS = 32 and P is 12 sin 60 = 6 sqrt 3 above it: 96 sqrt 3."
+      "Author estimate: two triangles with 30 and 60 degrees."
     ],
     "2008 Cayley Contest, Problem 21": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the inner pane is one ninth of the window: R^2 = 9 times 400, R = 60, so x = 60 - 20 = 40."
+      "Author estimate: an area nine times as large."
     ],
     "2008 Cayley Contest, Problem 22": [
       1780,
@@ -38135,11 +38135,11 @@
     ],
     "2008 Cayley Contest, Problem 23": [
       1930,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): (y - 1)^(x + y) = 64 = 64^1 = 8^2 = (-8)^2 = 4^3 = 2^6 = (-2)^6: six choices, six values of x."
+      "Author estimate: all ways to write 64 as a power."
     ],
     "2008 Cayley Contest, Problem 24": [
       2050,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the dot moves on quarter circles of radii 1/2, sqrt 5/2, sqrt 5/2, 1/2 as the cube rolls four times: (1 + sqrt 5) pi/2."
+      "Author estimate: four quarter turns."
     ],
     "2008 Cayley Contest, Problem 25": [
       2140,
@@ -38147,15 +38147,15 @@
     ],
     "2007 Cayley Contest, Problem 1": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 8 + 18 = 26. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the order of operations."
     ],
     "2007 Cayley Contest, Problem 2": [
       560,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 28/56 = 1/2. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a fraction with a double below."
     ],
     "2007 Cayley Contest, Problem 3": [
       640,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 2x = 2: x = 1. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: like terms on one side."
     ],
     "2007 Cayley Contest, Problem 4": [
       690,
@@ -38163,11 +38163,11 @@
     ],
     "2007 Cayley Contest, Problem 5": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): a quarter of 100 is 25, which is 10% of 250."
+      "Author estimate: one value compared with five percents."
     ],
     "2007 Cayley Contest, Problem 6": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): with a = 2, b = 5: b - a = 3 beats 5/2, 2/5, -3, 1."
+      "Author estimate: five short computations."
     ],
     "2007 Cayley Contest, Problem 7": [
       860,
@@ -38175,11 +38175,11 @@
     ],
     "2007 Cayley Contest, Problem 8": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): equal base angles give AC = BC and CD = BC; 7 + 2BC = 19 gives BC = 6, so AB = 20 - 12 = 8."
+      "Author estimate: two isosceles triangles with a common side."
     ],
     "2007 Cayley Contest, Problem 9": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the rectangle is 8 by 5, so the trapezoid with parallel sides 4 and 2 and height 5 has area 15."
+      "Author estimate: a trapezoid in a rectangle."
     ],
     "2007 Cayley Contest, Problem 10": [
       1030,
@@ -38187,11 +38187,11 @@
     ],
     "2007 Cayley Contest, Problem 11": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): with Monday d the days are d, 2d, d, d/2, d; d/2 = 5 gives 10 + 20 + 10 + 5 + 10 = 55."
+      "Author estimate: five distances from one."
     ],
     "2007 Cayley Contest, Problem 12": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): reflecting in x = 1 gives (2, 0), then in y = 2 gives (2, 4)."
+      "Author estimate: two reflections of a point."
     ],
     "2007 Cayley Contest, Problem 13": [
       1030,
@@ -38203,11 +38203,11 @@
     ],
     "2007 Cayley Contest, Problem 15": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): in triangle BYP the angles at B and P are 55 and 45, so BYP = 80 = XYC; then CXY = 180 - 60 - 80 = 40."
+      "Author estimate: angles along a line and in two triangles."
     ],
     "2007 Cayley Contest, Problem 16": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 4000 science students include 1600 males, so arts has 3400 of the 5000 males and 2600 females of 6000: 43%."
+      "Author estimate: a small table of students."
     ],
     "2007 Cayley Contest, Problem 17": [
       1370,
@@ -38215,11 +38215,11 @@
     ],
     "2007 Cayley Contest, Problem 18": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): with T balls, green is 2(2T/7) - 8 and also T - T/3 - 2T/7 = 8T/21: T = 42, green 16."
+      "Author estimate: parts of a total and one difference."
     ],
     "2007 Cayley Contest, Problem 19": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): A(0, 1), B(1, 3), C(5, 2), D(4, 0): area 9."
+      "Author estimate: a box with four corners cut off."
     ],
     "2007 Cayley Contest, Problem 20": [
       1370,
@@ -38235,7 +38235,7 @@
     ],
     "2007 Cayley Contest, Problem 23": [
       1930,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the rotated rectangle's overlap pieces are 30-60-90 triangles; the shaded total is 2(216 - 66 sqrt 3) = 432 - 132 sqrt 3, about 203.4."
+      "Author estimate: an overlap made of two right triangles."
     ],
     "2007 Cayley Contest, Problem 24": [
       1930,
@@ -38243,31 +38243,31 @@
     ],
     "2007 Cayley Contest, Problem 25": [
       2050,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): A sees WX at a right angle, so it lies on the circle with diameter WX (radius 1, centre M); MP = 5, so AP is at most 6."
+      "Author estimate: a corner that moves on a semicircle."
     ],
     "2006 Cayley Contest, Problem 1": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 1/2 + (1/2)(1/2) = 3/4. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the order of operations with fractions."
     ],
     "2006 Cayley Contest, Problem 2": [
       560,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): (10 - 6)^2 = 16. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: two square roots."
     ],
     "2006 Cayley Contest, Problem 3": [
       560,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): four pairs each differing by 2: 8. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: pairs in an alternating sum."
     ],
     "2006 Cayley Contest, Problem 4": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): -3 times -1 = 3. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: two negative numbers."
     ],
     "2006 Cayley Contest, Problem 5": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the ratio is 20: x = 0.4 times 20 = 8."
+      "Author estimate: one factor used again."
     ],
     "2006 Cayley Contest, Problem 6": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): base BC = 20, so the height is 24."
+      "Author estimate: a height from an area."
     ],
     "2006 Cayley Contest, Problem 7": [
       860,
@@ -38275,7 +38275,7 @@
     ],
     "2006 Cayley Contest, Problem 8": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the rectangle makes WZB and XYC right triangles, so angle B = 68 and angle C = 25: A = 87."
+      "Author estimate: angles in two right triangles."
     ],
     "2006 Cayley Contest, Problem 9": [
       860,
@@ -38295,7 +38295,7 @@
     ],
     "2006 Cayley Contest, Problem 13": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 2y + 1 = y - 8 gives y = -9, x = -18: -27."
+      "Author estimate: two equations with a simple link."
     ],
     "2006 Cayley Contest, Problem 14": [
       860,
@@ -38307,23 +38307,23 @@
     ],
     "2006 Cayley Contest, Problem 16": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 200c = 360(c - 0.32) gives c = 0.72, so 360 times 0.40 = 144."
+      "Author estimate: equal total costs."
     ],
     "2006 Cayley Contest, Problem 17": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): w^2 = 9 gives w = 3: 3^5 = 243."
+      "Author estimate: a power equation with a positive integer."
     ],
     "2006 Cayley Contest, Problem 18": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): a^2 + b^2 + c^2 = 2c^2 = 1800: c = 30."
+      "Author estimate: the hypotenuse counts for both legs."
     ],
     "2006 Cayley Contest, Problem 19": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the 20 gold candies become 20% of the rest, so 100 remain: 100 black eaten."
+      "Author estimate: the gold candies stay."
     ],
     "2006 Cayley Contest, Problem 20": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): P = (12, 0) and Q = (0, 9); TOP has a third of POQ's area, so s = 3 and r = 8: 11."
+      "Author estimate: an area that gives a height."
     ],
     "2006 Cayley Contest, Problem 21": [
       1370,
@@ -38343,7 +38343,7 @@
     ],
     "2006 Cayley Contest, Problem 25": [
       2140,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the semicircle tips 30 degrees each way before touching the line 12 cm up; the contact points are 2(4 sqrt 3 - 4 pi/3) = 5.48 cm apart: 55 mm."
+      "Author estimate: rolling and turning together."
     ],
     "2005 Cayley Contest, Problem 1": [
       520,
@@ -38351,11 +38351,11 @@
     ],
     "2005 Cayley Contest, Problem 2": [
       560,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): (4/5)(5/6)(6/7)(7/8)(8/9) = 4/9. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a product that cancels."
     ],
     "2005 Cayley Contest, Problem 3": [
       560,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 70 = 4 times 17 + 2. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: one division."
     ],
     "2005 Cayley Contest, Problem 4": [
       860,
@@ -38363,11 +38363,11 @@
     ],
     "2005 Cayley Contest, Problem 5": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): (25 - 16)^3 = 9^3 = 729."
+      "Author estimate: a power of a difference."
     ],
     "2005 Cayley Contest, Problem 6": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 8 times 40 times 18 = 5760 = 12 times 32 times r: r = 15."
+      "Author estimate: the same product in two weeks."
     ],
     "2005 Cayley Contest, Problem 7": [
       860,
@@ -38375,27 +38375,27 @@
     ],
     "2005 Cayley Contest, Problem 8": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 1 hour plus 2 hours for 24 km: 8 km/h."
+      "Author estimate: the average speed over equal distances."
     ],
     "2005 Cayley Contest, Problem 9": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the rectangle is 8 by 10 and the unshaded triangle MCN has area 10: 70/80 = 87.5%."
+      "Author estimate: a rectangle minus a corner."
     ],
     "2005 Cayley Contest, Problem 10": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): angle QRT = 52, so 2x + 52 = 180 and x = 64; the quadrilateral's angles give PQR = 360 - 64 - 128 - 52 = 116."
+      "Author estimate: angles between parallel lines."
     ],
     "2005 Cayley Contest, Problem 11": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 3 times 37 - 43 = 68 shared by two kicks: 34."
+      "Author estimate: a total with two equal parts."
     ],
     "2005 Cayley Contest, Problem 12": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): x = -2 meets the lines at (-2, 12) and (-2, -3): base 15, height 6 to (4, 0), area 45."
+      "Author estimate: a triangle with an upright side."
     ],
     "2005 Cayley Contest, Problem 13": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 2520 m is 6 laps and 120 m; from the start 50 m before B, that is 70 m past B, 30 m from C."
+      "Author estimate: a long walk with full laps taken off."
     ],
     "2005 Cayley Contest, Problem 14": [
       1030,
@@ -38407,7 +38407,7 @@
     ],
     "2005 Cayley Contest, Problem 16": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 88, 24, 64, 40, 24, 16, 8, 8, 0, 8, 8, 0, ...: the first 100 terms sum to 760."
+      "Author estimate: a sequence that starts to repeat."
     ],
     "2005 Cayley Contest, Problem 17": [
       1030,
@@ -38423,7 +38423,7 @@
     ],
     "2005 Cayley Contest, Problem 20": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): A = B/2 and C = 0.8(1.5B) = 1.2B, so 2.7B = 81: B = 30."
+      "Author estimate: parts of a total."
     ],
     "2005 Cayley Contest, Problem 21": [
       1570,
@@ -38431,11 +38431,11 @@
     ],
     "2005 Cayley Contest, Problem 22": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): PO + RO = 13, so AP + RB = 20 - 13 = 7; the perimeter is the quarter arc 5 pi plus the diagonal 10 plus 7: 17 + 5 pi."
+      "Author estimate: a diagonal equal to a radius."
     ],
     "2005 Cayley Contest, Problem 23": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): Dexter catches Anna at 12:45 (4 km out), then he and Bill, 3/4 km apart, close at 9 km/h: 5 minutes, 12:50."
+      "Author estimate: a chase and a meeting."
     ],
     "2005 Cayley Contest, Problem 24": [
       1780,
@@ -38447,23 +38447,23 @@
     ],
     "2004 Cayley Contest, Problem 1": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 4 + 1 + 0 + 1 + 4 = 10. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: five small squares."
     ],
     "2004 Cayley Contest, Problem 2": [
       480,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 25% of 2004 is 501, which is 50% of 1002. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: one percent compared with five."
     ],
     "2004 Cayley Contest, Problem 3": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): C = 2B - A = (5, 7)."
+      "Author estimate: one end from the midpoint."
     ],
     "2004 Cayley Contest, Problem 4": [
       670,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): x - 2 = -2: x = 0. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a short equation with many signs."
     ],
     "2004 Cayley Contest, Problem 5": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the outer perimeters go 4, 8, 12, ...: the fifth is 20."
+      "Author estimate: a pattern of rows."
     ],
     "2004 Cayley Contest, Problem 6": [
       860,
@@ -38471,11 +38471,11 @@
     ],
     "2004 Cayley Contest, Problem 7": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 3 times 3^2 = 3^3: a = 3."
+      "Author estimate: three equal powers added."
     ],
     "2004 Cayley Contest, Problem 8": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the radii are 12 and 7: AB = 5."
+      "Author estimate: two radii from circumferences."
     ],
     "2004 Cayley Contest, Problem 9": [
       1200,
@@ -38483,23 +38483,23 @@
     ],
     "2004 Cayley Contest, Problem 10": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): fold the net: J lands opposite G."
+      "Author estimate: opposite faces in a net."
     ],
     "2004 Cayley Contest, Problem 11": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): work back from 18 = 3 times the fourth term (6), then 6 = 3 times the second (2): 2x = 3, x = 3/2."
+      "Author estimate: a rule used backwards."
     ],
     "2004 Cayley Contest, Problem 12": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the line sum is 2x + 5; the first column and second row fill two cells, and the second column gives x = -1: the sum is 3."
+      "Author estimate: a magic square with one letter."
     ],
     "2004 Cayley Contest, Problem 13": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the small square has side 18 and area 324; with the shaded 160 the large one has 484, side 22: 88."
+      "Author estimate: two squares and the area between."
     ],
     "2004 Cayley Contest, Problem 14": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): (24 + x)/3 = (y + 16)/2 gives 2x = 3y: 3 : 2."
+      "Author estimate: two averages set equal."
     ],
     "2004 Cayley Contest, Problem 15": [
       1370,
@@ -38519,27 +38519,27 @@
     ],
     "2004 Cayley Contest, Problem 19": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): each fraction 2^(k-1)/2^k is 1/2, and there are 2004 of them: 1002."
+      "Author estimate: equal terms counted."
     ],
     "2004 Cayley Contest, Problem 20": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): C + A = 15, C + B = 18, B + A = 13: B = 8, so two arrows in B score 16."
+      "Author estimate: three sums of two values."
     ],
     "2004 Cayley Contest, Problem 21": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 2k blue and 7k red; after 2k days the reds left are 7k - 6k = k = 15: 9k = 135."
+      "Author estimate: days, sheets and a ratio."
     ],
     "2004 Cayley Contest, Problem 22": [
       1930,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 20(10 + x) - 10x = 280 gives x = 8; the wall cuts off trapezoid CBAD of height 12 and half the area: 6(10 + CD) = 140, CD = 40/3."
+      "Author estimate: an area for the unknown side, then a trapezoid."
     ],
     "2004 Cayley Contest, Problem 23": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): Marcos closes 12 m/s on 30 m (2.5 s) and Michael 5 m/s on 15 m (3 s); after 2.5 s Michael is 2.5 m short: 2.5 m."
+      "Author estimate: two runners towards a rolling ball."
     ],
     "2004 Cayley Contest, Problem 24": [
       2050,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): each isosceles triangle has height^2 = 16x^2 - x^2/4 = 15x^2/4, so AX^2 = 6x^2 and AY^2 = 10x^2: the new triangle is right-angled with area sqrt(15) x^2 < 2004, x < 22.75: 22."
+      "Author estimate: three lengths that make a right triangle."
     ],
     "2004 Cayley Contest, Problem 25": [
       2050,

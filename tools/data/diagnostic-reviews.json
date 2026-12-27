@@ -57893,5 +57893,1337 @@
       "elo": 2300,
       "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
     }
+  },
+  "2004-cayley-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand: 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: five small squares."
+    }
+  },
+  "2004-cayley-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand: all five values were worked out.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 480,
+      "elo": 480,
+      "reason": "Keep 480: one percent compared with five."
+    }
+  },
+  "2004-cayley-contest-3": {
+    "subject": "geometry",
+    "verification": "By hand: the midpoint is B.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: one end from the midpoint."
+    }
+  },
+  "2004-cayley-contest-4": {
+    "subject": "algebra",
+    "verification": "By hand: both sides are -2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 670,
+      "elo": 670,
+      "reason": "Keep 670: a short equation with many signs."
+    }
+  },
+  "2004-cayley-contest-5": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a pattern of rows."
+    }
+  },
+  "2004-cayley-contest-7": {
+    "subject": "algebra",
+    "verification": "By hand: 27.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: three equal powers added."
+    }
+  },
+  "2004-cayley-contest-8": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two radii from circumferences."
+    }
+  },
+  "2004-cayley-contest-10": {
+    "subject": "geometry",
+    "verification": "By folding in thought with J as the bottom.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: opposite faces in a net."
+    }
+  },
+  "2004-cayley-contest-11": {
+    "subject": "algebra",
+    "verification": "By hand: all three rules hold.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a rule used backwards."
+    }
+  },
+  "2004-cayley-contest-12": {
+    "subject": "algebra",
+    "verification": "By hand; all eight lines were checked.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: a magic square with one letter."
+    }
+  },
+  "2004-cayley-contest-13": {
+    "subject": "geometry",
+    "verification": "By hand: 160.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two squares and the area between."
+    }
+  },
+  "2004-cayley-contest-14": {
+    "subject": "algebra",
+    "verification": "By hand with x = 3 and y = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two averages set equal."
+    }
+  },
+  "2004-cayley-contest-19": {
+    "subject": "algebra",
+    "verification": "By hand: 2004 terms.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: equal terms counted."
+    }
+  },
+  "2004-cayley-contest-20": {
+    "subject": "algebra",
+    "verification": "By hand: 15, 18, 13 come out.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: three sums of two values."
+    }
+  },
+  "2004-cayley-contest-21": {
+    "subject": "algebra",
+    "verification": "By hand: 30 : 105 = 2 : 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: days, sheets and a ratio."
+    }
+  },
+  "2004-cayley-contest-22": {
+    "subject": "geometry",
+    "verification": "By hand; the upper room has 8 * 8 + (8 + 14/3)/2 * 12 = 140 too.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: an area for the unknown side, then a trapezoid."
+    }
+  },
+  "2004-cayley-contest-23": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 2.5 m.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: two runners towards a rolling ball."
+    }
+  },
+  "2004-cayley-contest-24": {
+    "subject": "geometry",
+    "verification": "By computer: x = 22 gives 1874.5 and x = 23 gives 2048.8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: three lengths that make a right triangle."
+    }
+  },
+  "2005-cayley-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand: 4/9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: a product that cancels."
+    }
+  },
+  "2005-cayley-contest-3": {
+    "subject": "number theory",
+    "verification": "By hand: 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: one division."
+    }
+  },
+  "2005-cayley-contest-5": {
+    "subject": "algebra",
+    "verification": "By hand: 729.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a power of a difference."
+    }
+  },
+  "2005-cayley-contest-6": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: the same product in two weeks."
+    }
+  },
+  "2005-cayley-contest-8": {
+    "subject": "algebra",
+    "verification": "By hand: 3 hours.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: the average speed over equal distances."
+    }
+  },
+  "2005-cayley-contest-9": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 87.5%.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a rectangle minus a corner."
+    }
+  },
+  "2005-cayley-contest-10": {
+    "subject": "geometry",
+    "verification": "By hand: 360.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: angles between parallel lines."
+    }
+  },
+  "2005-cayley-contest-11": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 34.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a total with two equal parts."
+    }
+  },
+  "2005-cayley-contest-12": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 45.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a triangle with an upright side."
+    }
+  },
+  "2005-cayley-contest-13": {
+    "subject": "algebra",
+    "verification": "By hand: 2520 = 6 * 400 + 120.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: a long walk with full laps taken off."
+    }
+  },
+  "2005-cayley-contest-16": {
+    "subject": "algebra",
+    "verification": "By computer: 760.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: a sequence that starts to repeat."
+    }
+  },
+  "2005-cayley-contest-20": {
+    "subject": "algebra",
+    "verification": "By hand: 81.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: parts of a total."
+    }
+  },
+  "2005-cayley-contest-22": {
+    "subject": "geometry",
+    "verification": "By hand; the sides solve a + b = 13 and a^2 + b^2 = 100, which has a solution.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: a diagonal equal to a radius."
+    }
+  },
+  "2005-cayley-contest-23": {
+    "subject": "algebra",
+    "verification": "By hand: both are 2.5 km from home.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: a chase and a meeting."
+    }
+  },
+  "2006-cayley-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand: 3/4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: the order of operations with fractions."
+    }
+  },
+  "2006-cayley-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand: 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: two square roots."
+    }
+  },
+  "2006-cayley-contest-3": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: pairs in an alternating sum."
+    }
+  },
+  "2006-cayley-contest-4": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: two negative numbers."
+    }
+  },
+  "2006-cayley-contest-5": {
+    "subject": "algebra",
+    "verification": "By hand: 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: one factor used again."
+    }
+  },
+  "2006-cayley-contest-6": {
+    "subject": "geometry",
+    "verification": "By hand: 240.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a height from an area."
+    }
+  },
+  "2006-cayley-contest-8": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 87.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: angles in two right triangles."
+    }
+  },
+  "2006-cayley-contest-13": {
+    "subject": "algebra",
+    "verification": "By hand: both sides are -17.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two equations with a simple link."
+    }
+  },
+  "2006-cayley-contest-16": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 144.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: equal total costs."
+    }
+  },
+  "2006-cayley-contest-17": {
+    "subject": "algebra",
+    "verification": "By hand: 243.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a power equation with a positive integer."
+    }
+  },
+  "2006-cayley-contest-18": {
+    "subject": "geometry",
+    "verification": "By hand with 18, 24, 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: only the sum of the squares is used"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: the hypotenuse counts for both legs."
+    }
+  },
+  "2006-cayley-contest-19": {
+    "subject": "algebra",
+    "verification": "By hand: 80 of 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: the gold candies stay."
+    }
+  },
+  "2006-cayley-contest-20": {
+    "subject": "geometry",
+    "verification": "By hand: 54 = 3 * 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: an area that gives a height."
+    }
+  },
+  "2006-cayley-contest-25": {
+    "subject": "geometry",
+    "verification": "By computer: 2(8 cos 30 - 4 pi/3) = 5.479 cm.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2140,
+      "elo": 2140,
+      "reason": "Keep 2140: rolling and turning together."
+    }
+  },
+  "2007-cayley-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand: 26.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: the order of operations."
+    }
+  },
+  "2007-cayley-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 1/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: a fraction with a double below."
+    }
+  },
+  "2007-cayley-contest-3": {
+    "subject": "algebra",
+    "verification": "By hand: 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 640,
+      "elo": 640,
+      "reason": "Keep 640: like terms on one side."
+    }
+  },
+  "2007-cayley-contest-5": {
+    "subject": "algebra",
+    "verification": "By hand: five values.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: one value compared with five percents."
+    }
+  },
+  "2007-cayley-contest-6": {
+    "subject": "algebra",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: five short computations."
+    }
+  },
+  "2007-cayley-contest-8": {
+    "subject": "geometry",
+    "verification": "By hand: 19 and 20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: two isosceles triangles with a common side."
+    }
+  },
+  "2007-cayley-contest-9": {
+    "subject": "geometry",
+    "verification": "By hand: 15 + 25 = 40.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a trapezoid in a rectangle."
+    }
+  },
+  "2007-cayley-contest-11": {
+    "subject": "algebra",
+    "verification": "By hand: 55.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: five distances from one."
+    }
+  },
+  "2007-cayley-contest-12": {
+    "subject": "geometry",
+    "verification": "By hand: both midpoints lie on the lines.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: a sketch of the two lines would already show the image"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two reflections of a point."
+    }
+  },
+  "2007-cayley-contest-15": {
+    "subject": "geometry",
+    "verification": "By hand; the general answer is 65 + 75 - 100 = 40.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: angles along a line and in two triangles."
+    }
+  },
+  "2007-cayley-contest-16": {
+    "subject": "algebra",
+    "verification": "By hand: the table adds up.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: a small table of students."
+    }
+  },
+  "2007-cayley-contest-18": {
+    "subject": "algebra",
+    "verification": "By hand: 14 + 12 + 16 = 42.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: parts of a total and one difference."
+    }
+  },
+  "2007-cayley-contest-19": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: a box with four corners cut off."
+    }
+  },
+  "2007-cayley-contest-23": {
+    "subject": "geometry",
+    "verification": "By computer from the coordinates: 203.369.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: an overlap made of two right triangles."
+    }
+  },
+  "2007-cayley-contest-25": {
+    "subject": "geometry",
+    "verification": "By computer: the largest distance over the half circle is 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: a corner that moves on a semicircle."
+    }
+  },
+  "2008-cayley-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand: 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: three small squares."
+    }
+  },
+  "2008-cayley-contest-3": {
+    "subject": "algebra",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: distances from 1."
+    }
+  },
+  "2008-cayley-contest-6": {
+    "subject": "algebra",
+    "verification": "By hand: 19.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 700,
+      "elo": 700,
+      "reason": "Keep 700: an equation with x below."
+    }
+  },
+  "2008-cayley-contest-7": {
+    "subject": "geometry",
+    "verification": "By hand: 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: one slanted side."
+    }
+  },
+  "2008-cayley-contest-8": {
+    "subject": "geometry",
+    "verification": "By hand: 180.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two isosceles triangles that touch."
+    }
+  },
+  "2008-cayley-contest-12": {
+    "subject": "geometry",
+    "verification": "By hand: the midpoint of PG is M.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two equal triangles at a midpoint."
+    }
+  },
+  "2008-cayley-contest-13": {
+    "subject": "geometry",
+    "verification": "By hand; each of the other four cubes was ruled out.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a net and five cubes."
+    }
+  },
+  "2008-cayley-contest-14": {
+    "subject": "algebra",
+    "verification": "By hand: ten terms.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: following a rule for ten terms."
+    }
+  },
+  "2008-cayley-contest-19": {
+    "subject": "algebra",
+    "verification": "By hand: 12 of 17.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: two fractions with equal parts."
+    }
+  },
+  "2008-cayley-contest-20": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 96 times the root of 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: two triangles with 30 and 60 degrees."
+    }
+  },
+  "2008-cayley-contest-21": {
+    "subject": "geometry",
+    "verification": "By hand: 400 pi for each pane.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: an area nine times as large."
+    }
+  },
+  "2008-cayley-contest-23": {
+    "subject": "algebra",
+    "verification": "By computer over all bases from -100 to 100: 6 values.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: all ways to write 64 as a power."
+    }
+  },
+  "2008-cayley-contest-24": {
+    "subject": "geometry",
+    "verification": "By computer: the four arcs add up to 5.083.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: four quarter turns."
+    }
   }
 }
