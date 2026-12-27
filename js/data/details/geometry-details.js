@@ -10032,12 +10032,12 @@ None of $D$, $E$, $F$ is a vertex, and each angle is an ordinary angle between $
 [[ratio-lemma|The Ratio Lemma]] turns each ratio of sines into a ratio of lengths on a side line, and the side lengths it brings in cancel around the triangle.
 
 Step 1, one vertex at a time. The lemma at $A$, $B$, and $C$ gives
-$$\frac{BD}{DC} = \frac{AB}{AC} \cdot \frac{\sin\angle BAD}{\sin\angle DAC}, \qquad \frac{CE}{EA} = \frac{BC}{BA} \cdot \frac{\sin\angle CBE}{\sin\angle EBA}, \qquad \frac{AF}{FB} = \frac{CA}{CB} \cdot \frac{\sin\angle ACF}{\sin\angle FCB}.$$
+$$\begin{gathered}\frac{BD}{DC} = \frac{AB}{AC} \cdot \frac{\sin\angle BAD}{\sin\angle DAC}, \\[14pt] \frac{CE}{EA} = \frac{BC}{BA} \cdot \frac{\sin\angle CBE}{\sin\angle EBA}, \\[14pt] \frac{AF}{FB} = \frac{CA}{CB} \cdot \frac{\sin\angle ACF}{\sin\angle FCB}.\end{gathered}$$
 
 It also holds for a point on an extension, because triangles $ABD$ and $ADC$ still share the side $AD$ and the altitude from $A$. Both sides of each equation get the same sign, negative when the point is on an extension.
 
 Step 2, multiply. The factors $\frac{AB}{AC}$, $\frac{BC}{BA}$, $\frac{CA}{CB}$ multiply to $1$, so
-$$\frac{BD}{DC} \cdot \frac{CE}{EA} \cdot \frac{AF}{FB} = \frac{\sin\angle BAD}{\sin\angle DAC} \cdot \frac{\sin\angle CBE}{\sin\angle EBA} \cdot \frac{\sin\angle ACF}{\sin\angle FCB}.$$
+$$\begin{gathered}\frac{BD}{DC} \cdot \frac{CE}{EA} \cdot \frac{AF}{FB} \\[14pt] = \frac{\sin\angle BAD}{\sin\angle DAC} \cdot \frac{\sin\angle CBE}{\sin\angle EBA} \cdot \frac{\sin\angle ACF}{\sin\angle FCB}.\end{gathered}$$
 
 Step 3, Menelaus. The left side is $-1$ exactly when $D$, $E$, $F$ are collinear, so the right side is too. This proves the test in both directions.
 
