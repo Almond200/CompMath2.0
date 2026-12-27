@@ -153158,6 +153158,1299 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     }
   },
+  "2013-utah-state-math-contest-junior-3": {
+    "practiceCard": "percent-change",
+    "insight": "Multiply the two factors.",
+    "check": "100 to 80 to 100.",
+    "diagnostic": {
+      "question": "Which step in combining the two years needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors",
+          "task": "0.8 and 1.25.",
+          "card": "percent-change"
+        },
+        "carelessness": {
+          "label": "5%",
+          "task": "The two percents have different bases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a loss of 25% and a gain of 25%."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-junior-5": {
+    "practiceCard": "magic-squares",
+    "insight": "Find the sum from the full column.",
+    "check": "The middle is a third of the sum: 144/3 = 48.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sum",
+          "task": "144.",
+          "card": "magic-squares"
+        },
+        "concept": {
+          "label": "The corner",
+          "task": "19."
+        },
+        "recognition": {
+          "label": "The diagonal",
+          "task": "It goes through A."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Fill the whole square."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-junior-6": {
+    "insight": "The longest side is opposite the largest angle.",
+    "check": "50 + 60 + 70 = 180.",
+    "diagnostic": {
+      "question": "Which step in comparing the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The largest angle",
+          "task": "C."
+        },
+        "carelessness": {
+          "label": "AC",
+          "task": "The side opposite C doesn't touch C."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put all three sides in order."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-junior-8": {
+    "insight": "Set 2x equal to each root.",
+    "check": "x^2 - 1 has the distance 2, and 4x^2 - 1 has the distance 1.",
+    "diagnostic": {
+      "question": "Which step in finding the new roots needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The new roots",
+          "task": "Half of the old ones."
+        },
+        "concept": {
+          "label": "Or the formula",
+          "task": "root(4b^2 - 16ac)/(4a) is half of root(b^2 - 4ac)/a."
+        },
+        "carelessness": {
+          "label": "2d",
+          "task": "The graph is squeezed, not stretched."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for f(x/3)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-junior-11": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Find the overlap first.",
+    "check": "6 + 16 + 9 + 69 = 100.",
+    "diagnostic": {
+      "question": "Which step in finding the overlap needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both",
+          "task": "9%."
+        },
+        "concept": {
+          "label": "At least one",
+          "task": "31%.",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "31%",
+          "task": "Neither is asked."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if all hockey fans like baseball."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-junior-12": {
+    "practiceCard": "bezouts-identity",
+    "insight": "Clear the fractions.",
+    "check": "1843 + 97 + 57 = 1997.",
+    "diagnostic": {
+      "question": "Which step in solving the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Clear",
+          "task": "1843x + 97y + 19z = 1997."
+        },
+        "concept": {
+          "label": "Small values",
+          "task": "x and y can only be 1.",
+          "card": "bezouts-identity"
+        },
+        "carelessness": {
+          "label": "Equal values",
+          "task": "x and y may be the same."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 2075 in place of 1997."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-junior-14": {
+    "practiceCard": "independent-events",
+    "insight": "Look at 4 and 9 separately.",
+    "check": "3 of 12 pairs.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two cases",
+          "task": "Both 4 or both 9.",
+          "card": "independent-events"
+        },
+        "concept": {
+          "label": "Or Box A first",
+          "task": "Each of its tickets has exactly one partner in Box B."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with a second 9 in Box B."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-junior-15": {
+    "insight": "Find the one cell that is meant.",
+    "check": "120 - 110 = 10.",
+    "diagnostic": {
+      "question": "Which step in reading the table needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The cell",
+          "task": "Tea and 18 to 25."
+        },
+        "concept": {
+          "label": "All people",
+          "task": "Divide by 900."
+        },
+        "carelessness": {
+          "label": "10/460",
+          "task": "This would be among the younger ones only."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability for coffee or tea."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-junior-16": {
+    "practiceCard": "completing-the-square",
+    "insight": "Complete the square, then factor.",
+    "check": "400 - 140 - 4 = 256, 64 - 56 - 4 = 4, 1 + 7 - 4 = 4, 169 + 91 - 4 = 256.",
+    "diagnostic": {
+      "question": "Which step in factoring needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Complete the square",
+          "task": "Multiply by 4 first.",
+          "card": "completing-the-square"
+        },
+        "concept": {
+          "label": "Factor 65",
+          "task": "Two pairs and their negatives.",
+          "card": "difference-of-squares"
+        },
+        "carelessness": {
+          "label": "Extra numbers",
+          "task": "The set also holds -15 and 11, which don't work."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for x^2 - 5x - 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-junior-20": {
+    "practiceCard": "exponent-laws",
+    "insight": "Look for the exponent 0.",
+    "check": "5 * 0 * 9 * 11 * 13 = 0, and x^0 = 1.",
+    "diagnostic": {
+      "question": "Which step in using the exponents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The exponents",
+          "task": "They multiply, and one is 0.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "0",
+          "task": "A number to the power 0 is 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say why x = 0 is left out."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-junior-22": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Count the ways for each kind.",
+    "check": "(35 + 1 + 10)/455 = 46/455.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One kind",
+          "task": "Three of its cans.",
+          "card": "permutations-combinations"
+        },
+        "concept": {
+          "label": "All ways",
+          "task": "Three of 15 cans."
+        },
+        "carelessness": {
+          "label": "Without the bottom",
+          "task": "A number of ways is no probability."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a family of two."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-junior-23": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Begin with French.",
+    "check": "35 + 9 + S = 25 + 2 * 18 + 3 * 3 = 70 gives S = 26.",
+    "diagnostic": {
+      "question": "Which step in using the circles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "French",
+          "task": "x + y = 6.",
+          "card": "inclusion-exclusion"
+        },
+        "concept": {
+          "label": "z",
+          "task": "12."
+        },
+        "recognition": {
+          "label": "Or count all languages",
+          "task": "25 + 36 + 9 = 70."
+        },
+        "carelessness": {
+          "label": "x alone",
+          "task": "It can't be found, and it isn't needed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the smallest and the largest possible x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-junior-24": {
+    "practiceCard": "independent-events",
+    "insight": "Two orders are possible.",
+    "check": "9/16 + 6/16 + 1/16 = 1.",
+    "diagnostic": {
+      "question": "Which step in counting the orders needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One order",
+          "task": "1/4 times 3/4.",
+          "card": "independent-events"
+        },
+        "concept": {
+          "label": "Two orders",
+          "task": "Double it."
+        },
+        "carelessness": {
+          "label": "3/16",
+          "task": "This is only one order."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for three questions."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-junior-25": {
+    "insight": "Go through the line one by one.",
+    "check": "210/1320 = 7/44.",
+    "diagnostic": {
+      "question": "Which step in going through the line needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first two",
+          "task": "Good cartons."
+        },
+        "concept": {
+          "label": "The third",
+          "task": "Five bad ones of ten."
+        },
+        "carelessness": {
+          "label": "(7 choose 2)(5 choose 1)/(12 choose 3)",
+          "task": "This lets the bad carton come first or second."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the second person."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-junior-26": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Put A and B together.",
+    "check": "45/100 * 44/99 = 1/5.",
+    "diagnostic": {
+      "question": "Which step in counting the students needs practice?",
+      "choices": {
+        "starting": {
+          "label": "B or above",
+          "task": "45 students."
+        },
+        "concept": {
+          "label": "Pairs",
+          "task": "Choose two.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "11/100 * 34/99",
+          "task": "This is only one of the four events."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for both below grade C."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-junior-28": {
+    "insight": "Both squares get their size from the diameter 2.",
+    "check": "Turn the inner square by 45 degrees: it joins the midpoints of the outer one and covers half.",
+    "diagnostic": {
+      "question": "Which step in finding the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The outer square",
+          "task": "Side 2."
+        },
+        "concept": {
+          "label": "The inner square",
+          "task": "Diagonal 2."
+        },
+        "carelessness": {
+          "label": "The side",
+          "task": "The inner side is root 2, not 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a circle of radius r."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-senior-1": {
+    "practiceCard": "base-conversion",
+    "insight": "A piece may also lie beside the goods.",
+    "check": "2 = 3 - 1 and 5 = 9 - 3 - 1.",
+    "diagnostic": {
+      "question": "Which step in finding the pieces needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three places",
+          "task": "Left, right or away."
+        },
+        "concept": {
+          "label": "Powers of 3",
+          "task": "Each new piece triples the reach.",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "No other set",
+          "task": "Four pieces give at most 40 weights, so no two ways may agree."
+        },
+        "carelessness": {
+          "label": "1, 2, 4, 8",
+          "task": "These reach only 15, and their sum is not 40."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Weigh 32 pounds."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-senior-3": {
+    "practiceCard": "palindromes",
+    "insight": "The first half decides the second half.",
+    "check": "From 000000 to 999999.",
+    "diagnostic": {
+      "question": "Which step in counting the free digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Mirror",
+          "task": "Three digits are free.",
+          "card": "palindromes"
+        },
+        "concept": {
+          "label": "Ten choices",
+          "task": "For each of them."
+        },
+        "carelessness": {
+          "label": "The digit 0 at the front",
+          "task": "Here it is allowed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for seven digits."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-senior-6": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Take the factor 2 out.",
+    "check": "40 numbers with the mean 41.",
+    "diagnostic": {
+      "question": "Which step in adding the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The last one",
+          "task": "80."
+        },
+        "concept": {
+          "label": "The sum",
+          "task": "40 times 41.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "820",
+          "task": "Don't forget the factor 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the first 40 odd numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-senior-14": {
+    "practiceCard": "clock-angle",
+    "insight": "Use the difference of the speeds.",
+    "check": "Minute hand at 6 * 38.18 = 229.1 degrees, hour hand at 210 + 19.1.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The start",
+          "task": "210 degrees apart.",
+          "card": "clock-angle"
+        },
+        "concept": {
+          "label": "The gain",
+          "task": "5.5 degrees each minute."
+        },
+        "carelessness": {
+          "label": "35",
+          "task": "The hour hand moves on."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 4:00."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-senior-15": {
+    "practiceCard": "double-angle",
+    "insight": "Multiply the square out.",
+    "check": "x = 0: 0 + 1 = 1.",
+    "diagnostic": {
+      "question": "Which step in using the identities needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The square",
+          "task": "Three terms."
+        },
+        "concept": {
+          "label": "The double angle",
+          "task": "2 sin x cos x.",
+          "card": "double-angle"
+        },
+        "recognition": {
+          "label": "What is left",
+          "task": "1.",
+          "card": "pythagorean-identities"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for sin 2x - (cos x + sin x)^2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-senior-20": {
+    "practiceCard": "am-gm",
+    "insight": "Multiply the two roots.",
+    "check": "n = 24: 2 + 2 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The product",
+          "task": "Always 4.",
+          "card": "am-gm"
+        },
+        "concept": {
+          "label": "Equality",
+          "task": "Both roots are 2."
+        },
+        "carelessness": {
+          "label": "24",
+          "task": "The value is asked, not n."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 6 and 54."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-senior-23": {
+    "practiceCard": "mean-median-mode",
+    "insight": "Look for a counterexample to each statement.",
+    "check": "21 * 43.81 is about 920 = 840 + 80.",
+    "diagnostic": {
+      "question": "Which step in testing the statements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The mean",
+          "task": "A value above it pulls it up."
+        },
+        "concept": {
+          "label": "The median",
+          "task": "It may stay.",
+          "card": "mean-median-mode"
+        },
+        "recognition": {
+          "label": "Must",
+          "task": "One counterexample is enough."
+        },
+        "carelessness": {
+          "label": "Outliers",
+          "task": "The text does not say that 80 is above all others."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find 20 values for which all four statements hold."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-senior-25": {
+    "practiceCard": "conditional-probability",
+    "insight": "Split by the brand.",
+    "check": "Of 40 pairs of bag and dog, 13 are bad.",
+    "diagnostic": {
+      "question": "Which step in splitting the cases needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The bag",
+          "task": "2, 3 and 3 of 8."
+        },
+        "concept": {
+          "label": "The dog",
+          "task": "2, 2 and 1 of 5.",
+          "card": "conditional-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if the shelter sends the bags of Brand A back."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-utah-state-math-contest-senior-27": {
+    "insight": "Work out both chances.",
+    "check": "1/4 < 1/3.",
+    "diagnostic": {
+      "question": "Which step in counting the rolls needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Option I",
+          "task": "3 of 12."
+        },
+        "concept": {
+          "label": "Option II",
+          "task": "List by the first roll: 1, 2, 3, 3, 2, 1."
+        },
+        "carelessness": {
+          "label": "7/12",
+          "task": "This is the chance of a sum of at least 7 alone."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a sum of at least 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-junior-1": {
+    "insight": "Describe the shaded parts one after the other.",
+    "check": "The part of A outside B and C is white, so it is not the union of A and B.",
+    "diagnostic": {
+      "question": "Which step in reading the picture needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The large part",
+          "task": "All of B."
+        },
+        "concept": {
+          "label": "The rest",
+          "task": "A and C together."
+        },
+        "carelessness": {
+          "label": "And or or",
+          "task": "Union joins the parts."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw A and (B or C)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-junior-5": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Begin with French.",
+    "check": "33 + 10 + S = 27 + 26 + 9 = 62 gives S = 19.",
+    "diagnostic": {
+      "question": "Which step in using the circles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "French",
+          "task": "x + y = 7.",
+          "card": "inclusion-exclusion"
+        },
+        "concept": {
+          "label": "z",
+          "task": "6."
+        },
+        "recognition": {
+          "label": "Or count all languages",
+          "task": "27 + 2 * 13 + 3 * 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the smallest and the largest possible x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-junior-9": {
+    "insight": "Learn from the small example what a row means.",
+    "check": "There are 8 ones for 7 arrows, one of them with two heads.",
+    "diagnostic": {
+      "question": "Which step in reading the arrows needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The example",
+          "task": "Rows are starts."
+        },
+        "concept": {
+          "label": "Row by row",
+          "task": "List the ends of the arrows."
+        },
+        "carelessness": {
+          "label": "Two heads",
+          "task": "This arrow counts in both directions."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the graph for choice (B)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-junior-10": {
+    "insight": "Count the minus signs in each loop.",
+    "check": "Two minus signs give plus.",
+    "diagnostic": {
+      "question": "Which step in checking the loops needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The triangle",
+          "task": "An even number of minus signs."
+        },
+        "concept": {
+          "label": "The square",
+          "task": "The same test."
+        },
+        "carelessness": {
+          "label": "The big loop",
+          "task": "It is balanced when both small ones are."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Change one sign in the first picture to balance it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-junior-11": {
+    "practiceCard": "tree-basics",
+    "insight": "Take the cheapest routes first.",
+    "check": "5 + 6 + 7 = 18.",
+    "diagnostic": {
+      "question": "Which step in choosing the routes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "How many",
+          "task": "Three lines for four villages.",
+          "card": "tree-basics"
+        },
+        "concept": {
+          "label": "The cheapest",
+          "task": "All three meet in C."
+        },
+        "carelessness": {
+          "label": "A loop",
+          "task": "It would cost a line for nothing."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if C and D can't be joined."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-junior-12": {
+    "practiceCard": "simulate-the-process",
+    "insight": "Do one generation carefully.",
+    "check": "The row has its middle in the same cell.",
+    "diagnostic": {
+      "question": "Which step in doing one generation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The live cells",
+          "task": "Only the middle one stays."
+        },
+        "concept": {
+          "label": "The dead cells",
+          "task": "Two become alive.",
+          "card": "simulate-the-process"
+        },
+        "carelessness": {
+          "label": "All at once",
+          "task": "Count the neighbours before you change anything."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for four cells in a row."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-junior-13": {
+    "practiceCard": "simulate-the-process",
+    "insight": "Watch each pattern on its own.",
+    "check": "In between, the two lines come as close as two cells, but the cell between them has only two live neighbours.",
+    "diagnostic": {
+      "question": "Which step in watching the patterns needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The square",
+          "task": "It stays.",
+          "card": "simulate-the-process"
+        },
+        "concept": {
+          "label": "The lines",
+          "task": "Back after two generations.",
+          "card": "periodic-sequences"
+        },
+        "carelessness": {
+          "label": "Contact",
+          "task": "Check that the patterns don't touch."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say what you see after 7 generations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-junior-14": {
+    "insight": "Multiply 2^(-x) into the sum.",
+    "check": "x = 2: pi^2/6 * 3/4 = pi^2/8 = 1 + 1/9 + 1/25 + ...",
+    "diagnostic": {
+      "question": "Which step in multiplying out needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The product",
+          "task": "2^(-x) times 1/n^x."
+        },
+        "concept": {
+          "label": "The difference",
+          "task": "Only odd numbers stay."
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "No term changes its sign."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take the multiples of 3 away too."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-junior-16": {
+    "practiceCard": "telescoping",
+    "insight": "Split each fraction in two.",
+    "check": "1/3 + 1/8 + 1/15 + 1/24 = 0.567, and the rest adds about 0.18.",
+    "diagnostic": {
+      "question": "Which step in splitting the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "n^2 - 1 is (n - 1)(n + 1)."
+        },
+        "concept": {
+          "label": "Cancel",
+          "task": "Two terms are left at the start.",
+          "card": "telescoping"
+        },
+        "carelessness": {
+          "label": "The factor 1/2",
+          "task": "The difference has the top 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 1/(n^2 + 2n)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-junior-17": {
+    "practiceCard": "defined-operation",
+    "insight": "Write out the four factors.",
+    "check": "The last factor is a + n - 1 = 1.",
+    "diagnostic": {
+      "question": "Which step in writing the factors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Four factors",
+          "task": "From -2 to 1.",
+          "card": "defined-operation"
+        },
+        "carelessness": {
+          "label": "2",
+          "task": "The factor 0 is among them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find (-2, 2)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-junior-18": {
+    "practiceCard": "defined-operation",
+    "insight": "Take the signs out.",
+    "check": "a = 3, n = 2: (-3)(-2) = 6 = 3!/1!.",
+    "diagnostic": {
+      "question": "Which step in writing the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The factors",
+          "task": "n numbers from -a on.",
+          "card": "defined-operation"
+        },
+        "concept": {
+          "label": "Signs",
+          "task": "(-1)^n."
+        },
+        "recognition": {
+          "label": "The product",
+          "task": "A factorial with its end cut off.",
+          "card": "factor-out-factorial"
+        },
+        "carelessness": {
+          "label": "n > a",
+          "task": "The factor 0 appears."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find (-4, 4)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-junior-21": {
+    "insight": "Look at the column with the 0.",
+    "check": "Each \"and\" would give a 0 in more columns.",
+    "diagnostic": {
+      "question": "Which step in reading the table needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The 0",
+          "task": "All three are 0 there."
+        },
+        "concept": {
+          "label": "The connective",
+          "task": "\"Or\" gives 0 only then."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the table for P and (Q or S)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-junior-22": {
+    "insight": "Say in words what the table shows.",
+    "check": "P = 1, Q = 1: the values are 1, 1, 0, 0, 0.",
+    "diagnostic": {
+      "question": "Which step in reading the table needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The table",
+          "task": "It is not P."
+        },
+        "concept": {
+          "label": "Test the choices",
+          "task": "Begin with P = 1."
+        },
+        "carelessness": {
+          "label": "Q",
+          "task": "R doesn't depend on it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a shorter form of not (Q or P) or not P."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-junior-23": {
+    "practiceCard": "if-then-statements",
+    "insight": "Say in words what the table shows.",
+    "check": "The columns of (P gives Q) are 1, 1, 0, 1, and of not P 1, 1, 0, 0.",
+    "diagnostic": {
+      "question": "Which step in reading the table needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The table",
+          "task": "It is not P."
+        },
+        "concept": {
+          "label": "The implication",
+          "task": "False only for P true and Q false.",
+          "card": "if-then-statements"
+        },
+        "carelessness": {
+          "label": "P false",
+          "task": "Then the implication is true."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the table for choice (A)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-junior-28": {
+    "practiceCard": "basic-probability",
+    "insight": "Split by the size.",
+    "check": "38 of 80 pairs.",
+    "diagnostic": {
+      "question": "Which step in splitting the cases needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Large",
+          "task": "6 of 10 and 3 of 8.",
+          "card": "basic-probability"
+        },
+        "concept": {
+          "label": "Small",
+          "task": "4 of 10 and 5 of 8."
+        },
+        "carelessness": {
+          "label": "One case",
+          "task": "Both sizes count."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with two more large lids."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-senior-4": {
+    "practiceCard": "bernoulli-inequality",
+    "insight": "Put the given numbers into the inequality.",
+    "check": "b = 1, a = 2: 2 < 2.25, 4 > 3.375, and 2 > 3.375 is false.",
+    "diagnostic": {
+      "question": "Which step in using the inequality needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Statement i",
+          "task": "Put in, then take the power a.",
+          "card": "bernoulli-inequality"
+        },
+        "concept": {
+          "label": "Statement ii",
+          "task": "The same with b + 1 and a + 1."
+        },
+        "recognition": {
+          "label": "Statement iii",
+          "task": "Compare it with i.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Reciprocals",
+          "task": "They turn the sign around."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show that both sequences come close to the same number."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-senior-14": {
+    "practiceCard": "tree-basics",
+    "insight": "Take the cheapest routes first and skip loops.",
+    "check": "Each village other than C is joined to it by its cheapest route.",
+    "diagnostic": {
+      "question": "Which step in choosing the routes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "How many",
+          "task": "Four lines for five villages.",
+          "card": "tree-basics"
+        },
+        "concept": {
+          "label": "Loops",
+          "task": "A route between joined villages is skipped."
+        },
+        "carelessness": {
+          "label": "AB = 7",
+          "task": "A and B are joined already."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if C and E can't be joined."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-senior-21": {
+    "practiceCard": "generalized-binomial-series",
+    "insight": "Compare the rising factors with the falling ones.",
+    "check": "a = 1: 1 + x + x^2 + ... = 1/(1 - x).",
+    "diagnostic": {
+      "question": "Which step in matching the series needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Signs",
+          "task": "Take -a and -x.",
+          "card": "generalized-binomial-series"
+        },
+        "concept": {
+          "label": "A test",
+          "task": "a = 1 gives the geometric series."
+        },
+        "carelessness": {
+          "label": "m!",
+          "task": "The value can't depend on m."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a = 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-utah-state-math-contest-senior-28": {
+    "practiceCard": "hypergeometric",
+    "insight": "Go through the first four questions.",
+    "check": "About 0.075.",
+    "diagnostic": {
+      "question": "Which step in going through the draws needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first three",
+          "task": "90, 89 and 88 of what is left."
+        },
+        "concept": {
+          "label": "The fourth",
+          "task": "10 of 97."
+        },
+        "carelessness": {
+          "label": "Orders",
+          "task": "The order is fixed, so don't multiply by 4.",
+          "card": "hypergeometric"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for exactly one difficult question among the first four."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2026-lehigh-math-contest-1": {
     "practiceCard": "arithmetic-series",
     "insight": "The middle term of an odd number of evenly spaced numbers is their average.",

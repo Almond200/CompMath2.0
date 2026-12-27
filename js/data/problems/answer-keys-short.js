@@ -711,6 +711,8 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2013-arml-individual-8": "The answer list of this site first said 1/54. With the radius 1/3 every marble touches the bubble, and the pyramid has the base area 2/3 and the height 1/3. So the volume is 2/27.",
     "2013-arml-local-individual-6": "The answer -1/3 belongs to an obtuse angle at A. The conditions as written also fit a triangle with an acute angle at A and cosine 1/3, where D and E stand in the other order. So 1/3 is accepted too.",
     "2013-chmmc-individual-10": "The official answer 6 counts each round trip once, without its direction. If a trip and the same trip driven backward count as two ways, there are 12, and this is accepted too.",
+    "2013-utah-state-math-contest-junior-8": "The official key gives B. The roots of f(2x) are half the roots of f, so their distance is d/2, which is choice E. For example, x² − 1 has the roots ±1, and 4x² − 1 has the roots ±1/2.",
+    "2013-utah-state-math-contest-senior-3": "The key counts strings of six digits, such as 001100. Without a leading 0 there are only 9 · 10 · 10 = 900 six-digit palindromes, and 900 is not among the choices.",
     "2014-bmmt-individual-11": "The stored answer was 360. The three subcommittees have no names, and a count of all splits gives 180.",
     "2014-bmmt-individual-13": "The stored answer was 5/36. That is what you get if the step 2 (1,3,5 and 2,4,6) is forgotten. All steps 0, 1 and 2 give 42/216 = 7/36.",
     "2014-bmmt-individual-18": "The stored answer was 3/8. With the points as printed here, BD has the slope −4, so the perpendicular has the slope 1/4.",
