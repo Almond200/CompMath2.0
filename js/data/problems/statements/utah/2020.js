@@ -37,6 +37,8 @@ If he wants the total length of the shelf along the wall sides to be $17$ inches
 (a) $17$ inches  (b) $24$ inches  (c) $578$ inches  (d) $12$ inches  (e) $20$ inches`, u: "https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2020_Junior_Exam.pdf" },
 "2020-utah-state-math-contest-junior-11": { s: String.raw`Using the diagram in the previous problem (#10), what is the length of the front edge of boards $B$ and $A$ (indicated by the bold lines on each board), in that order? Round to the nearest inch.
 
+@@fig:utah/2020/junior-10.png@@
+
 (a) $8$ inches, $4$ inches  (b) $9$ inches, $5$ inches  (c) $13$ inches, $7$ inches  (d) $16$ inches, $8$ inches  (e) Not enough information to compute.`, u: "https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2020_Junior_Exam.pdf" },
 "2020-utah-state-math-contest-junior-12": { s: String.raw`A committee is to be formed consisting of $4$ women and $3$ men. There are $12$ women and $8$ men available for the committee to be formed. How many possible committees are possible?
 
