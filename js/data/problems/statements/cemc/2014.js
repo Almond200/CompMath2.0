@@ -300,9 +300,9 @@ What is the total number of dots on the other seven faces of these two cubes?
 (A) $13$  (B) $14$  (C) $18$  (D) $21$  (E) $24$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2014/2014PascalContest.html" },
 "2014-pascal-contest-12": { s: String.raw`Strips are made up of identical copies of blocks. Each block has length $\frac{2}{3}$. Which strip has length 4?
 
-(A) @@ci:cemc/2014/pascal-12-1.png@@
-(B) @@ci:cemc/2014/pascal-12-2.png@@
-(C) @@ci:cemc/2014/pascal-12-3.png@@
+(A) @@ci:cemc/2014/pascal-12-2.png@@
+(B) @@ci:cemc/2014/pascal-12-3.png@@
+(C) @@ci:cemc/2014/pascal-12-1.png@@
 (D) @@ci:cemc/2014/pascal-12-4.png@@
 (E) @@ci:cemc/2014/pascal-12-5.png@@`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2014/2014PascalContest.html" },
 "2014-pascal-contest-13": { s: String.raw`In the subtraction shown, $X$ and $Y$ are digits. What is the value of $X+Y$?
