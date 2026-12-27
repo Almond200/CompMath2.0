@@ -296,7 +296,7 @@ The volume review that follows revisits all twelve chapters with problems not us
 - [[radical-axis]] The radical axis of two circles.
 - [[power-of-a-point]] Power of a point with respect to a circle.
 - [[incenter-excenter-lemma]] The arc midpoint equidistant from the incenter and the vertices.
-- [[plane-cross-section]] Sections of solids by planes.
+- [[cross-section-method]] Slicing a solid so that one flat picture holds the lengths that matter.
 - [[point-plane-distance]] The distance from a point to a plane.
 - [[casework-method]] Splitting into cases and recovering each one.`
   },

@@ -276,7 +276,7 @@ Chapter A3.9 encodes the same equally spaced samples as roots of unity, where pr
 - [[chebyshev-polynomials]] Chebyshev polynomials.
 - [[evenly-spaced-angle-products]] Products over evenly spaced angles.
 - [[trig-telescoping-product]] Telescoping products of cosines.
-- [[trig-substitution]] Trigonometric substitution.` },
+- [[weierstrass-substitution]] Sine and cosine as fractions in $\tan\frac\theta2$.` },
   items: {
     "c-open": {
       kind: "checkpoint",

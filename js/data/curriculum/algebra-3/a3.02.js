@@ -240,7 +240,6 @@ Chapter A3.3 returns to transformations of roots and asks when two different roo
 - [[vietas-general]] Coefficients from the roots of a polynomial.
 - [[symmetric-polynomial-strategies]] Writing symmetric expressions in the elementary symmetric values.
 - [[subtract-swapped-equations]] Subtracting two equations of a cyclic system.
-- [[cubes-minus-3abc]] The factorization of $a^3+b^3+c^3-3abc$.
 - [[newtons-sums]] Power sums from the elementary symmetric values.`
   },
   items: {

@@ -302,8 +302,7 @@ Here the chapters of Number Theory I end, and the Number Theory I Review follows
 
 - [[casework-method]] Cases that cover everything and do not overlap.
 - [[if-then-statements]] A statement and its converse are different claims, and each needs its own proof.
-- [[settle-with-an-example]] One example shows that something can happen, but examples never prove that it always does.
-- [[bound-and-construct]] Necessary conditions narrow the candidates, and a check in the problem shows which one works.
+- [[proving-both-directions]] Necessary conditions narrow the candidates, and checking each one is the other direction.
 - [[digit-manipulation]] Numbers like $\overline{aabb}$, $\overline{abab}$ and $\overline{abba}$ with their fixed factors.`
   },
   items: {

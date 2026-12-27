@@ -353,7 +353,6 @@ Chapter N3.4 works prime by prime with divisor sums and multiplicative functions
 
 - [[p-adic-valuation]] Valuations and the rules for products and sums.
 - [[legendres-formula]] $v_p(n!)$ and its digit form.
-- [[trailing-zeros]] Trailing zeros of factorials and products.
 - [[kummers-theorem]] Carries and the valuation of a binomial coefficient.
 - [[lte]] The exact power of $p$ in $a^n-b^n$.
 - [[gcd-power-minus-one]] The gcd of $a^m-1$ and $a^n-1$.

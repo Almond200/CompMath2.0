@@ -297,7 +297,7 @@ Chapter A2.8 combines and reverses functions: composite and inverse functions. A
 - [[median-minimizes-abs]] A sum of distances on a line is least at the median.
 - [[floor-basics]] The floor, the ceiling and the fractional part.
 - [[name-the-floor]] Naming $\lfloor x\rfloor$ and $\{x\}$ as two unknowns.
-- [[hermite-identity]] Splitting a floor of a multiple into shifted floors, as in $\lfloor 2x\rfloor=\lfloor x\rfloor+\left\lfloor x+\tfrac12\right\rfloor$.
+- [[floor-equation]] An equation with a floor, solved one integer part at a time.
 - [[group-equal-floors]] Grouping the terms of a sum of floors by their common value.`
   },
   items: {

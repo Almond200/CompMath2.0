@@ -484,10 +484,8 @@ We compared the sizes of $\frac ap$ and $\frac aq$, and the sign of $pq$ decided
 ### Reference cards
 
 - [[transforming-equations]] Clearing denominators, and keeping only the solutions that are not forbidden.
-- [[setting-up-proportions]] Two equal fractions and their cross products.
 - [[reciprocal-power-sums]] The number $x+\frac1x$ and the sums of powers built from it.
-- [[substitute-repeated-block]] A name for a fraction that appears several times.
-- [[work-rates]] Times as fractions of a job, and rates that add.`
+- [[substitute-repeated-block]] A name for a fraction that appears several times.`
   },
   items: {
     "c-open": {

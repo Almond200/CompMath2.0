@@ -388,8 +388,7 @@ Chapter A3.4 bounds polynomial values by inequalities. Chapter A3.9 develops roo
 - [[root-transformations]] The polynomial whose roots are a function of the old roots.
 - [[lagrange-interpolation]] Rebuilding a polynomial from its values.
 - [[finite-differences]] Differences of polynomial values, constant at the last step.
-- [[factor-remainder-theorem]] Remainders read off from the divisor's roots.
-- [[palindromic-polynomials]] Polynomials equal to their reversal, through $y=x+\frac1x$.` },
+- [[factor-remainder-theorem]] Remainders read off from the divisor's roots.` },
   items: {
     "ex-recip": {
       kind: "example", 

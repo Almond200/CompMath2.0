@@ -235,8 +235,7 @@ Chapter G2.4 makes the choice of test the main skill, adds the tangent–chord a
 
 - [[cyclic-opposite-angles]] Opposite angles of a cyclic quadrilateral are supplementary.
 - [[cyclic-equal-angles]] Angles on the same chord and the same side are equal.
-- [[concyclicity-tests]] The angle conditions that prove four points lie on a circle.
-- [[cyclic-perpendicular-diagonals]] What perpendicular diagonals add to a cyclic quadrilateral.`
+- [[concyclicity-tests]] The angle conditions that prove four points lie on a circle.`
   },
   items: {
     "open-3pts": {

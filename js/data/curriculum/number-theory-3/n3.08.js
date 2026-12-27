@@ -323,9 +323,8 @@ Chapter N3.9 turns from digits to floors. A floor sum is a lattice count shorten
 
 - [[digit-sum-carries]] How each carry lowers the digit sum.
 - [[numeral-as-polynomial]] A numeral as a polynomial in its base.
-- [[base-conversion]] Converting between bases.
+- [[unknown-base]] Numerals in a base that has to be found.
 - [[repeating-decimals]] The period of a repeating decimal.
-- [[terminating-decimals]] When a fraction terminates.
 - [[divisibility-rules]] Divisibility tests read from the digits.
 - [[palindromes]] Numbers that read the same in both directions.`
   },

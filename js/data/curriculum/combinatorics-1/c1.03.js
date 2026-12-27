@@ -474,7 +474,7 @@ The numbers $\binom nk$ have appeared in every section. In Chapter C1.4 we look 
 - [[circular-permutations]] Seatings around a circle, where rotations count as the same.
 - [[stars-and-bars]] Equal objects in different boxes, with empty boxes allowed or not.
 - [[complementary-counting]] The bad outcomes counted and subtracted from all of them.
-- [[inclusion-exclusion]] Two ways to go wrong: subtract both and give back the outcomes with both faults.`
+- [[pie]] Two ways to go wrong: subtract both and give back the outcomes with both faults.`
   },
   items: {
     "c-open": {
