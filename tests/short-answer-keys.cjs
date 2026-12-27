@@ -571,7 +571,7 @@ check('2016-mbmt-upper-algebra-4', '(8,4),(5,5),(3,9),(4,6)', 'Correct');
 check('2016-mbmt-upper-algebra-4', '(4,8),(5,5),(3,9),(4,6)', 'Incorrect');
 check('2018-mbmt-upper-algebra-5', '2,(15-sqrt(105))/4', 'Correct');
 check('2018-mbmt-upper-algebra-5', '2', 'Incorrect');
-check('2019-mbmt-upper-algebra-6', '3039!/(3039*1018!*2^1000)', 'Correct');
+check('2019-mbmt-upper-algebra-6', '3019!/(3019*1018!*2^1000)', 'Correct');
 // The standalone Division A paper has a constant summand. The app grades the indexed sum.
 for (const slug of ['2019-pumac-division-a-number-theory-4', '2019-pumac-division-b-number-theory-7']) {
   assert.match(window.MATH_STATEMENTS[slug].s, /\\log_2\s*i\\rfloor/, slug);
