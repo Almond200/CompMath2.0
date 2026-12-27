@@ -10,7 +10,14 @@ const base = process.env.COMPMATH_URL || 'http://localhost:8765';
   const go = async hash => { await page.goto(base + '/' + hash); await page.locator('main').waitFor(); };
   const practice = page.locator('.contest-refs');
   const profileOdds = page.locator('.pf-odds');
-  for (const [id, count] of [['lagrange-roots-mod-p', 3], ['dirichlet-convolution', 4]]) {
+  // Tags change when problems are reviewed, so the card with exactly three contests is the first of these that has them.
+  let three;
+  for (const id of ['mixtilinear-incircle', 'cayleys-formula', 'fermat-point', 'ballot-problem', 'necklace-formula']) {
+    await go('#/f/' + id); await profileOdds.waitFor();
+    if (await profileOdds.locator('.pf-odd').count() === 3) { three = id; break; }
+  }
+  assert(three, 'no card with exactly three contests is left on the list above');
+  for (const [id, count] of [[three, 3], ['dirichlet-convolution', 4]]) {
     await go('#/f/' + id); await profileOdds.waitFor(); await practice.waitFor();
     for (const [section, row] of [[profileOdds, '.pf-odd'], [practice, '.prob-group']]) {
       const rows = section.locator(row);
