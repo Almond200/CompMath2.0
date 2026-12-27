@@ -8003,4 +8003,158 @@
     return planeFig({ pts: { A, B, C, D, P, Q, E: u(-0.45), F: u(1.4), G: w(-0.45), K: w(1.4) }, quiet: ["A", "B", "C", "D", "P", "Q", "E", "F", "G", "K"], circles: [[P, 2, FNT, 1.6], [Q, 3, FNT, 1.6]], polys: [["A B C D", ACC, ACCS]], segs: [["E", "F", DIM, 1.6], ["G", "K", DIM, 1.6], ["P", "A", FNT, 1.4, "4 3"], ["Q", "B", FNT, 1.4, "4 3"]],
       more: at => [...[A, B, C, D, P, Q].map(p => dot(at(p), DIM, 3)), txt(add(at(mid(P, A)), [11, 0]), "2", DIM, 12), txt(add(at(mid(Q, B)), [10, 4]), "3", DIM, 12)], cap: "The four points of tangency are the corners of the quadrilateral.", ok: eq(v3.dot([...sub(B, A), 0], [...n, 0]), 0) && eq(dist(P, Q), 5) }, 420, 290, 12);
   })();
+
+  // ---- SMT 2011 to 2020 ------------------------------------------------------------------------
+  PROB["2011-smt-geometry-2"] = PROB["2011-smt-general-18"] = (() => {
+    const t = Math.atan(Math.sqrt(3) / 5) * 180 / Math.PI, a = 2 * t, b = 120 - a, O = [0, 0], q = [0, a, 120, 240, 240 + a].map(x => onC(O, 1, x + 200)), [A, B, C, D, E] = q;
+    return planeFig({ pts: { A, B, C, D, E }, circles: [[O, 1, FNT, 1.6]], polys: [["A B C D E", DIM, ACCS]], segs: [["A", "C", ACC, 1.8], ["A", "D", ACC, 1.8]], arcs: [["A", "C", "D", 26, "60°"]],
+      cap: "The angles at E, A and B are equal, and BC = 2 DE.", ok: eq(dist(B, C), 2 * dist(D, E)) && eq(dist(C, D), Math.sqrt(3)) && eq(dist(A, C), Math.sqrt(3)) }, 420, 290, 24);
+  })();
+
+  PROB["2011-smt-geometry-3"] = (() => {
+    const A = [0, 0], E = [10, 0], F = [5 * Math.sqrt(3), 5], B = foot(E, A, F), D = foot(A, F, E);
+    return planeFig({ pts: { A, E, F, B, D }, circles: [[[5, 0], 5, FNT, 1.6]], polys: [["A B D E", ACC, ACCS]], segs: [["A", "F", DIM, 1.8], ["E", "F", DIM, 1.8]], arcs: [["A", "E", "F", 34, "30°"]], place: { A: [-13, 5], E: [13, 5] },
+      cap: "AE is a diameter with the length 10, and FA = 10.", ok: eq(dist(A, F), 10) && eq(dist(B, [5, 0]), 5) && eq(dist(D, [5, 0]), 5) }, 420, 290, 18);
+  })();
+
+  PROB["2011-smt-geometry-6"] = (() => {
+    const pts = { X: [-0.5, 1.7], Y: [6.9, 1.7], Z: [-0.5, 0], W: [6.9, 0], A1: [0, 1.7], A2: [2, 1.7], A3: [4, 1.7], A4: [6, 1.7], B1: [0, 0], B2: [1, 0], B3: [2, 0], B4: [3, 0] };
+    return planeFig({ pts, quiet: ["X", "Y", "Z", "W"], names: { A1: "A₁", A2: "A₂", A3: "A₃", A4: "A₄", B1: "B₁", B2: "B₂", B3: "B₃", B4: "B₄" }, segs: [["X", "Y", FNT, 1.8], ["Z", "W", FNT, 1.8], ["A1", "B1", DIM, 1.6], ["B1", "A2", DIM, 1.6], ["B2", "A2", ACC, 1.6], ["B2", "A3", ACC, 1.6], ["B3", "A3", GRN, 1.6], ["B3", "A4", GRN, 1.6]],
+      arcs: [["B1", "A1", "A2", 20, ""], ["B2", "A2", "A3", 20, ""], ["B3", "A3", "A4", 20, ""]], right: [["B1", "A1", "B2"]].slice(1), place: { A1: [0, -10], A2: [0, -10], A3: [0, -10], A4: [0, -10], B1: [0, 19], B2: [0, 19], B3: [0, 19], B4: [0, 19] },
+      more: at => [txt(add(at([-0.5, 1.7]), [4, -8]), "l₁", DIM, 13), txt(add(at([-0.5, 0]), [4, 18]), "l₂", DIM, 13), txt(add(at([0, 0.85]), [-9, 4]), "d", DIM, 13)], cap: "The first three angles of the sum.", ok: eq(dist(pts.A1, pts.A2), 2) && eq(dist(pts.B1, pts.B2), 1) }, 420, 190, 26);
+  })();
+
+  PROB["2011-smt-geometry-9"] = (() => {
+    const O = [0, 0], R = 10, r = 1.6, th = [35, 118, 205, 300], P = th.map(t => onC(O, R - r, t)), pts = {}, segs = [], cols = [ACC, GRN, GLD, PUR];
+    P.forEach((p, i) => { const q = P[(i + 1) % 4], u = norm(sub(q, p)), m = mid(p, q), n = norm(sub(O, m)), a = add(p, mul(n, r)), H = foot(O, a, add(a, u)), h = Math.sqrt(R * R - dist(O, H) ** 2); pts["A" + (i + 1)] = sub(H, mul(u, h)); pts["B" + ((i + 1) % 4 + 1)] = add(H, mul(u, h)); segs.push(["A" + (i + 1), "B" + ((i + 1) % 4 + 1), cols[i], 1.7]); });
+    const sb = "₁₂₃₄", names = Object.fromEntries(Object.keys(pts).map(k => [k, k[0] + sb[k[1] - 1]])), place = Object.fromEntries(Object.entries(pts).map(([k, p]) => [k, add(mul([p[0], -p[1]], 1.5), [0, 4])]));
+    return planeFig({ pts, names, place, segs, circles: [[O, R, FNT, 1.8], ...P.map(p => [p, r, DIM, 1.6, ACCS])], more: at => P.map((p, i) => txt(add(at(p), [0, 4]), "O" + sb[i], DIM, 11)),
+      cap: "The four small circles and the four tangents, not to scale.", ok: Object.values(pts).every(p => eq(dist(p, O), R)) }, 420, 330, 24);
+  })();
+
+  PROB["2011-smt-general-17"] = (() => {
+    const g = (1 + Math.sqrt(5)) / 2, V = {}, L = [], c = Math.cos(0.25), s = Math.sin(0.25);
+    for (const a of [-1, 1]) for (const b of [-g, g]) for (const p of [[0, a, b], [a, b, 0], [b, 0, a]]) L.push(p);
+    L.forEach((p, i) => { V["v" + i] = [c * p[0] - s * p[1], s * p[0] + c * p[1], p[2]]; });
+    const d = (i, j) => Math.hypot(...v3.sub(L[i], L[j])), faces = []; let E = 0;
+    for (let i = 0; i < 12; i++) for (let j = i + 1; j < 12; j++) { if (!eq(d(i, j), 2)) continue; E++; for (let k = j + 1; k < 12; k++) if (eq(d(i, k), 2) && eq(d(j, k), 2)) faces.push(["v" + i, "v" + j, "v" + k]); }
+    const { Pj, view } = projector([210, 126], 58, [0.94, 0.16], [0.34, -0.28]);
+    return wrap(420, 280, [...solidEdges(V, faces, view, Pj), ...Object.values(V).map(p => dot(Pj(p), DIM, 2.6)), cap(420, 280, "An icosahedron. Five edges meet at every vertex." + MM(faces.length === 20 && E === 30))]);
+  })();
+
+  PROB["2011-smt-general-21"] = (() => {
+    const arc = (c, r, a, b) => Array.from({ length: 41 }, (_, i) => onC(c, r, a + (b - a) * i / 40)), O = [0, 0], q = Math.atan(4 / 3) * 180 / Math.PI, big = arc(O, 6, 90, 360), a = arc([1, 0], 5, 0, q), b = arc([0, 1], 5, 90 - q, 90), path = [...big, ...a, ...b], pts = Object.fromEntries(path.map((p, i) => ["p" + i, p]));
+    Object.assign(pts, { K: O, L: [1, 0], M: [1, 1], N: [0, 1], S: onC(O, 6, 215) });
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [[path.map((_, i) => "p" + i).join(" "), ACC, ACCS, 1.8], ["K L M N", DIM, FNT]], segs: [["K", "S", GLD, 2]], more: at => [dot(at(O), GLD, 4), txt(add(at(mid(O, pts.S)), [-4, -9]), "6", GLD, 13), txt(add(at([0.5, 0]), [0, 15]), "1", DIM, 12)],
+      cap: "The brick seen from above, the leash and the region that the ant can reach.", ok: eq(dist(a[40], b[0]), 0) }, 420, 320, 14);
+  })();
+
+  PROB["2012-smt-geometry-2"] = PROB["2012-smt-general-21"] = (() => {
+    const [T, , U] = triABC(15, 14, 13), A = [0, 0], D = [30, 0], B = T, C = add(T, U);
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C D", DIM, ACCS]], lens: [["A", "B", "13", -1, 13], ["B", "C", "15", -1, 11], ["C", "D", "14", -1, 13], ["A", "D", "30", 1, 15]], cap: "BC is parallel to AD.", ok: eq(dist(A, B), 13) && eq(dist(C, D), 14) }, 420, 220, 30);
+  })();
+
+  PROB["2012-smt-geometry-3"] = (() => {
+    const h = Math.sqrt(3) / 2, A = [0.5, h], B = [0, 0], C = [1, 0], Ma = mid(B, C), Mb = mid(A, C), Mc = mid(A, B);
+    return planeFig({ pts: { A, B, C }, polys: [["A B C", DIM, ACCS]], circles: [[Ma, 0.5, ACC, 1.8], [Mb, 0.5, GRN, 1.8], [Mc, 0.5, GLD, 1.8]], more: at => [txt(add(at(Ma), [0, 40]), "Oa", ACC, 13), txt(add(at(Mb), [44, -8]), "Ob", GRN, 13), txt(add(at(Mc), [-44, -8]), "Oc", GLD, 13)],
+      cap: "The three circles with the sides as diameters. The side is 1.", ok: eq(dist(Ma, A), h) && eq(dist(mid(A, B), foot(C, A, B)), 0) }, 420, 320, 12);
+  })();
+
+  PROB["2012-smt-geometry-4"] = (() => {
+    const w = 3, h = 1.7, A = [0, h], B = [w, h], C = [w, 0], D = [0, 0], E = [w / 3, h], F = [2 * w / 3, 0], X = lineInt(D, E, A, C), Y = lineInt(E, F, A, C);
+    return planeFig({ pts: { A, B, C, D, E, F, X, Y }, polys: [["A B C D", DIM], ["E X Y", ACC, ACCS]], segs: [["D", "E", DIM, 1.8], ["E", "F", DIM, 1.8], ["F", "B", DIM, 1.8], ["A", "C", ACC, 1.6]], place: { X: [-13, 10], Y: [13, -4] },
+      cap: "DE = EF = FB. The area of the rectangle is 2012.", ok: eq(dist(D, E), dist(E, F)) && eq(dist(F, B), dist(E, F)) }, 420, 270, 26);
+  })();
+
+  PROB["2012-smt-geometry-5"] = (() => {
+    const t = Math.SQRT1_2, c = Math.cos(1.0), s = Math.sin(1.0), V = { a: [c * t, s * t, 0], b: [-s * t, c * t, 0], c: [-c * t, -s * t, 0], d: [s * t, -c * t, 0], u: [0, 0, t], w: [0, 0, -t] }, faces = [];
+    for (const p of ["u", "w"]) [["a", "b"], ["b", "c"], ["c", "d"], ["d", "a"]].forEach(([x, y]) => faces.push([p, x, y]));
+    const { Pj, view } = projector([210, 128], 150, [0.95, 0.14], [0.34, -0.3]);
+    return wrap(420, 280, [poly(sphereOutline(Pj, [0, 0, 0], 1 / Math.sqrt(6)), GLD, 1.6, GLDS), ...solidEdges(V, faces, view, Pj), dot(Pj([0, 0, 0]), GLD, 3), txt(add(mid(Pj(V.u), Pj(V.d)), [12, -4]), "1", DIM, 13), cap(420, 280, "The octahedron with the largest sphere inside." + MM(eq(Math.hypot(...v3.sub(V.a, V.b)), 1)))]);
+  })();
+
+  PROB["2012-smt-geometry-6"] = (() => {
+    const { Pj } = projector([210, 38], 112, [0.86, 0.34], [-0.86, 0.34]), P = (x, y, z) => Pj([x, y, z]), Q = { A: P(0, 0, 0), B: P(1, 0, 0), C: P(1, 1, 0), D: P(0, 1, 0), F: P(1, 0, -1), G: P(1, 1, -1), H: P(0, 1, -1) };
+    return wrap(420, 300, [poly([Q.A, Q.B, Q.C, Q.D], DIM, 1.6, ACCS), poly([Q.B, Q.F, Q.G, Q.C], DIM, 2), poly([Q.C, Q.G, Q.H, Q.D], DIM, 2),
+      seg(Q.A, P(0.9, 0.35, 0), GLD, 2), dot(Q.A, GLD, 4.5), ...["B", "C", "D", "F", "G", "H"].map(n => dot(Q[n], DIM, 3)), txt(add(Q.A, [0, -10]), "A", GLD, 13), txt(add(Q.B, [13, 0]), "B", DIM, 13), txt(add(Q.C, [0, -9]), "C", DIM, 13), txt(add(Q.D, [-13, 0]), "D", DIM, 13), txt(add(Q.F, [13, 6]), "F", DIM, 13), txt(add(Q.G, [0, 18]), "G", DIM, 13), txt(add(Q.H, [-13, 6]), "H", DIM, 13),
+      cap(420, 300, "The three visible faces. The string is fastened at A, where the two walls meet." + MM(eq(Q.C[0], Q.A[0])))]);
+  })();
+
+  PROB["2012-smt-geometry-8"] = (() => {
+    const [A, B, C] = triABC(7, 6, 5), H = orthocenterOf(A, B, C), O = circumcenterOf(A, B, C), R = dist(O, A), Oa = circumcenterOf(H, B, C), Ob = circumcenterOf(H, A, C), Oc = circumcenterOf(H, A, B);
+    return planeFig({ pts: { A, B, C, X: H, Oa, Ob, Oc }, names: { X: "X", Oa: "Oa", Ob: "Ob", Oc: "Oc" }, mark: ["X"], polys: [["A B C", DIM, ACCS]], circles: [[Oa, R, ACC, 1.5], [Ob, R, GRN, 1.5], [Oc, R, GLD, 1.5]], lens: [["B", "C", "7", -1, 12], ["A", "C", "6", 1, 11], ["A", "B", "5", -1, 11]], place: { A: [0, -12], B: [-13, 12], C: [13, 12], X: [12, 4], Oa: [0, 18], Ob: [14, -6], Oc: [-14, -6] },
+      cap: "Three equal circles through X and through two corners each.", ok: eq(dist(Oa, H), R) && eq(dist(Ob, H), R) && eq(dist(Oc, A), R) }, 420, 340, 12);
+  })();
+
+  PROB["2012-smt-geometry-9"] = (() => {
+    const b = 0.5, f = Math.asin(8 * Math.sin(b) / 5), g = f - b, BD = 8 * Math.sin(f + b) / Math.sin(f), B = [0, 0], D = [BD, 0], A = mul([Math.cos(b), Math.sin(b)], 8), BC = 39 / 5, C = mul([Math.cos(Math.PI - b - g), -Math.sin(Math.PI - b - g)], BC);
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C D", DIM, ACCS]], segs: [["B", "D", DIM, 1.8]], arcs: [["B", "D", "A", 30, "β"], ["C", "B", "D", 30, "β"], ["D", "B", "C", 34, "γ"], ["D", "A", "B", 20, ""]], lens: [["A", "B", "8", -1, 12], ["A", "D", "5", 1, 12]], place: { D: [14, 4] },
+      cap: "The angles marked β are equal, and the angle ADB is β + γ.", ok: eq(dist(A, D), 5) && eq(Math.atan2(-C[1], BD - C[0]), g) }, 420, 330, 24);
+  })();
+
+  PROB["2012-smt-geometry-10"] = (() => {
+    const s3 = Math.sqrt(3), z = Math.sqrt(2 / 3), V = { A: [-0.5, s3 / 2, 0], B: [0.5, s3 / 2, 0], C: [1, 0, 0], D: [-1, 0, 0], E: [-1, 1 / s3, z], F: [1, 1 / s3, z], G: [0, -1 / s3, 2 * z] }, faces = [["A", "B", "C", "D"], ["E", "F", "G"], ["A", "D", "E"], ["B", "C", "F"], ["C", "D", "G"], ["A", "B", "F", "E"], ["D", "E", "G"], ["C", "F", "G"]];
+    const { Pj, view } = projector([205, 196], 74, [0.93, 0.18], [0.5, -0.34]), d = (p, q) => Math.hypot(...v3.sub(V[p], V[q])), S = Pj([0, 0, Math.sqrt(6)]), P = n => Pj(V[n]);
+    const ok = eq(d("E", "A"), 1) && eq(d("E", "D"), 1) && eq(d("G", "C"), 2) && eq(d("E", "G"), s3) && eq(d("E", "F"), 2) && eq(d("F", "C"), 1), off = { A: [-4, -9], B: [12, -5], C: [12, 8], D: [-12, 8], E: [-12, -2], F: [13, 0], G: [-14, 0] };
+    return wrap(420, 300, [...solidEdges(V, faces, view, Pj), seg(S, Pj([0, 0, 0]), GLD, 1.3, "3 4"), dot(S, GLD, 5), txt(add(S, [34, 4]), "light", GLD, 13), ...Object.keys(V).flatMap(n => [dot(P(n), DIM, 3), txt(add(P(n), add(off[n], [0, 4])), n, DIM, 13)]), cap(420, 300, "The object on the glass, with the light above the middle of CD." + MM(ok))]);
+  })();
+
+  PROB["2012-smt-general-15"] = (() => {
+    const B = [0, 0], C = [12, 0], A = onC(B, 12, 120), D = add(A, C);
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C D", DIM, ACCS]], arcs: [["B", "C", "A", 22, "120°"]], lens: [["A", "B", "12", -1, 13], ["B", "C", "12", -1, 15]], cap: "AB = BC = 12.", ok: eq(dist(C, D), 12) }, 420, 230, 28);
+  })();
+
+  PROB["2019-smt-geometry-1"] = (() => {
+    const A = [0, 1], B = [1, 1], C = [1, 0], D = [0, 0], E = [0.5, 1.5], half = Array.from({ length: 31 }, (_, i) => onC([0.5, 1], 0.5, 6 * i)), pts = { A, B, C, D, E, ...Object.fromEntries(half.map((p, i) => ["h" + i, p])) };
+    return planeFig({ pts, quiet: half.map((_, i) => "h" + i), polys: [["C D E", ACC, ACCS]], segs: [["A", "B"], ["B", "C"], ["D", "A"], ...half.slice(1).map((_, i) => ["h" + i, "h" + (i + 1), DIM, 2])], place: { E: [0, -9], A: [-12, 4], B: [12, 4] }, cap: "The unit square and the semicircle on AB.", ok: eq(dist(E, [0.5, 1]), 0.5) }, 420, 290, 22);
+  })();
+
+  PROB["2019-smt-geometry-2"] = (() => {
+    const pts = { P: [-1, 0], Q: [-1, 2], T: [0, 3], R: [1, 2], S: [1, 0], O: [0, 0] };
+    return planeFig({ pts, quiet: ["P", "Q", "R", "S"], names: { T: "cat (0, 3)", O: "mouse (0, 0)" }, polys: [["P Q T R S", DIM, ACCS]], place: { T: [0, -10], O: [0, 19] }, more: at => [["P", "(−1, 0)", -28, 8], ["Q", "(−1, 2)", -28, 0], ["R", "(1, 2)", 25, 0], ["S", "(1, 0)", 25, 8]].flatMap(([n, s, x, y]) => [dot(at(pts[n]), DIM, 3), txt(add(at(pts[n]), [x, y]), s, DIM, 12)]),
+      cap: "The house. Both run clockwise.", ok: eq(dist(pts.Q, pts.T), Math.SQRT2) }, 420, 300, 34);
+  })();
+
+  PROB["2019-smt-geometry-3"] = (() => {
+    const A = [0, 0], B = onC(A, 10, 30), C = [20, 0], D = lerp(B, C, 1 / 3);
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C", DIM, ACCS]], segs: [["A", "D", ACC, 2]], arcs: [["A", "D", "B", 52, ""], ["A", "C", "D", 60, ""]], lens: [["A", "B", "10", -1, 12]], cap: "AD bisects the angle at A, and CD = 2 BD.", ok: eq(dist(foot(D, A, B), D), dist(foot(D, A, C), D)) && eq(dist(C, D), 2 * dist(B, D)) }, 420, 200, 28);
+  })();
+
+  PROB["2019-smt-geometry-8"] = (() => {
+    const m = (3 + Math.sqrt(13)) / 2, b = 2 / Math.sqrt(1 + m * m), B = [b, 0], D = [0, m * b], C = [m * m * b, 0], A = foot(B, C, D), far = [0.75, 1.125];
+    return planeFig({ pts: { A, B, C, D, O: [0, 0], X: [6.8, 0], Y: [0, 2.4], Z: [1.5, 2.25], U: add(A, mul(norm(sub(A, B)), 0.5)) }, quiet: ["O", "X", "Y", "Z", "U"], segs: [["O", "X", FNT, 1.4], ["O", "Y", FNT, 1.4], ["O", "Z", GRN, 1.6], ["D", "C", ACC, 2], ["B", "U", ACC, 2], ["B", "D", DIM, 2]], right: [["A", "B", "C"]], more: at => [txt(add(at([1.5, 2.25]), [30, 2]), "y = 3x/2", GRN, 12), txt(add(at(lerp(A, C, 0.45)), [6, -8]), "l₂", ACC, 13), txt(add(at(mid(A, B)), [14, 4]), "l₁", ACC, 13), txt(add(at(mid(B, D)), [-9, 6]), "2", DIM, 12)], place: { B: [0, 18], C: [0, 18], D: [-12, 4], A: [14, -8] },
+      cap: "The lines l₁ and l₂ are perpendicular, and BD = 2.", ok: eq(A[1] / A[0], 1.5) && eq(dist(B, D), 2) }, 420, 240, 26);
+  })();
+
+  PROB["2019-smt-general-10"] = (() => {
+    const A = [0, 0], B = [21, 0], C = [21, 20], D = [0, 20], w = 1.45;
+    const pts = { A, B: [B[0] * w, 0], C: [C[0] * w, C[1]], D };
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["A B C D", DIM, ACCS]], segs: [["A", "C", ACC, 2]], more: at => [txt(add(at(mid(pts.A, pts.C)), [-8, -8]), "29", ACC, 13), txt(at([22, 5]), "area 420", DIM, 13)], cap: "The field with its diagonal, not to scale.", ok: true }, 420, 240, 24);
+  })();
+
+  PROB["2019-smt-general-16"] = (() => {
+    const s = Math.sqrt(24), V = [0, 1, 2, 3, 4, 5].map(i => onC([0, 0], s, 60 * i)), r = Math.sqrt(36 * Math.sqrt(3) / Math.PI), pts = Object.fromEntries(V.map((v, i) => ["V" + i, v]));
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["V0 V1 V2 V3 V4 V5", DIM, ACCS]], circles: [[[0, 0], r, GLD, 2]], more: at => [dot(at([0, 0]), DIM, 3), txt(add(at(mid(V[4], V[5])), [0, 16]), "side √24", DIM, 12)], cap: "The circle and the hexagon with the same center.", ok: eq(dist(V[0], V[1]), s) }, 420, 300, 30);
+  })();
+
+  PROB["2020-smt-geometry-3"] = PROB["2020-smt-general-20"] = (() => {
+    const A = [0, 0], B = [4, 0], C = [4, 4], D = [0, 4], P = [4, 1], Q = [1, 4], X = lineInt(A, Q, D, P);
+    return planeFig({ pts: { A, B, C, D, P, Q, X }, polys: [["A B C D", DIM], ["P Q X", ACC, ACCS]], segs: [["A", "Q", DIM, 1.8], ["D", "P", DIM, 1.8]], lens: [["B", "P", "1", 1, 10], ["D", "Q", "1", -1, 9], ["A", "B", "4", -1, 15]], place: { X: [-6, 18] }, cap: "BP = DQ = 1.", ok: eq(dist(B, P), 1) && eq(dist(D, Q), 1) }, 420, 290, 24);
+  })();
+
+  PROB["2020-smt-geometry-6"] = PROB["2020-smt-general-16"] = (() => {
+    const A = [2, 3], C = [96 / 13, 207 / 13], B = [15, 3];
+    return planeFig({ pts: { A, B, C, O: [0, 0], X: [17, 0], Y: [0, 17] }, quiet: ["O", "X", "Y"], polys: [["A B C", DIM, ACCS]], segs: [["O", "X", FNT, 1.4], ["O", "Y", FNT, 1.4]], lens: [["A", "B", "13", -1, 14], ["B", "C", "15", 1, 13]], names: { A: "A (2, 3)" }, place: { A: [-4, 18] }, cap: "The triangle with the lower of the two possible points B.", ok: eq(dist(B, C), 15) && eq(dist(A, B), 13) }, 420, 300, 14);
+  })();
+
+  PROB["2020-smt-geometry-8"] = (() => {
+    const [A, B, C] = triABC(9, 8, 7), H = orthocenterOf(A, B, C), R = dist(circumcenterOf(A, B, C), A), P = circumcenterOf(H, B, C), Q = circumcenterOf(H, A, C), S = circumcenterOf(H, A, B);
+    return planeFig({ pts: { A, B, C, H }, mark: ["H"], polys: [["A B C", DIM, GLDS]], circles: [[P, R, ACC, 1.6, ACCS], [Q, R, ACC, 1.6, ACCS], [S, R, ACC, 1.6, ACCS]], lens: [["B", "C", "9", -1, 12], ["A", "C", "8", 1, 11], ["A", "B", "7", -1, 11]], place: { A: [0, -12], B: [-13, 12], C: [13, 12], H: [12, 4] },
+      cap: "The three circles through H. Their union is shaded.", ok: eq(dist(P, H), R) && eq(dist(Q, H), R) && eq(dist(S, H), R) }, 420, 340, 12);
+  })();
+
+  PROB["2020-smt-general-13"] = (() => {
+    const r = 2 * Math.sqrt(3) - 3, d = 1 - r, P = [90, 210, 330].map(t => onC([0, 0], d, t)), pts = { P: P[0], Q: P[1], R: P[2] };
+    return planeFig({ pts, quiet: ["P", "Q", "R"], circles: [[[0, 0], 1, FNT, 1.8], ...P.map(p => [p, r, DIM, 1.8, ACCS])], segs: [["P", "Q", ACC, 2], ["Q", "R", ACC, 2], ["R", "P", ACC, 2]], more: at => P.map(p => dot(at(p), ACC, 3)), cap: "Three equal circles in a circle of radius 1, with the triangle of their centers.", ok: eq(dist(P[0], P[1]), 2 * r) }, 420, 300, 14);
+  })();
 })();
