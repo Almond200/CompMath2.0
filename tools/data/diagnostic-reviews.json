@@ -11627,19 +11627,39 @@
   },
   "2016-utah-state-math-contest-junior-12": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The seven one-sided shapes give 10 pieces when the two colorings are told apart.",
-    "sources": []
+    "verification": "By computer: 10 colored pieces up to turns, 7 without colors.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1540,
+      "elo": 1540,
+      "reason": "Keep 1540: shapes with two colorings."
+    }
   },
   "2016-utah-state-math-contest-junior-13": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Removing a value below the mean raises it, and adding a value above the mean raises it; with ties a mean can stay the same.",
-    "sources": []
+    "verification": "By hand with 5A = 10, 8, 6 and 4A = 4, 2: the averages 8 and 3 become 9 and 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1130,
+      "elo": 1130,
+      "reason": "Keep 1130: one school that is small here and large there."
+    }
   },
   "2019-utah-state-math-contest-junior-27": {
     "subject": "combinatorics",
@@ -12479,15 +12499,20 @@
   },
   "2015-utah-state-math-contest-junior-40": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "3 · (1/2)² = 3/4 (b).",
-    "sources": [],
+    "verification": "By hand and by a computer simulation: 0.75.",
     "ratingReview": {
-      "previous": 1600,
+      "previous": 1850,
       "elo": 1850,
-      "reason": "1600 to 1850. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+      "reason": "Keep 1850: four equal chances out of eight signs."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
     }
   },
   "2011-utah-state-math-contest-senior-34": {
@@ -88833,5 +88858,941 @@
     "sources": [
       "https://www.lehigh.edu/~dmd1/hstest20.pdf"
     ]
+  },
+  "2015-utah-state-math-contest-junior-1": {
+    "subject": "geometry",
+    "verification": "By hand: 7/3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: only the two differences count"
+    },
+    "ratingReview": {
+      "previous": 700,
+      "elo": 700,
+      "reason": "Keep 700: one slope."
+    }
+  },
+  "2015-utah-state-math-contest-junior-2": {
+    "subject": "geometry",
+    "verification": "By hand: 10 twice.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: only four distances"
+    },
+    "ratingReview": {
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Keep 1010: distances that add up to the side."
+    }
+  },
+  "2015-utah-state-math-contest-junior-3": {
+    "subject": "algebra",
+    "verification": "By hand: 6045.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 800,
+      "elo": 800,
+      "reason": "Keep 800: the order of operations."
+    }
+  },
+  "2015-utah-state-math-contest-junior-4": {
+    "subject": "geometry",
+    "verification": "By hand: 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 900,
+      "elo": 900,
+      "reason": "Keep 900: the angle sum of a triangle."
+    }
+  },
+  "2015-utah-state-math-contest-junior-6": {
+    "subject": "geometry",
+    "verification": "By hand: 89.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1130,
+      "elo": 1130,
+      "reason": "Keep 1130: one formula."
+    }
+  },
+  "2015-utah-state-math-contest-junior-7": {
+    "subject": "geometry",
+    "verification": "By hand: 12 pi.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: a cone without a cone."
+    }
+  },
+  "2015-utah-state-math-contest-junior-8": {
+    "subject": "geometry",
+    "verification": "By hand with coordinates: the corners lie on both sides.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1540,
+      "elo": 1540,
+      "reason": "Keep 1540: a small triangle on top of a square."
+    }
+  },
+  "2015-utah-state-math-contest-junior-14": {
+    "subject": "combinatorics",
+    "verification": "By computer: 9 of 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: a count of nine."
+    }
+  },
+  "2015-utah-state-math-contest-junior-18": {
+    "subject": "algebra",
+    "verification": "By hand with x = 0, 7 and -3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: absolute values squared."
+    }
+  },
+  "2015-utah-state-math-contest-junior-20": {
+    "subject": "algebra",
+    "verification": "By hand: 40 + 10 = 50.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: one hour alone, then together."
+    }
+  },
+  "2015-utah-state-math-contest-junior-21": {
+    "subject": "algebra",
+    "verification": "By hand with a = 1 and b = -1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: an exponent 0."
+    }
+  },
+  "2015-utah-state-math-contest-junior-22": {
+    "subject": "algebra",
+    "verification": "By computer: 54 digits.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: pairs of 2 and 5."
+    }
+  },
+  "2015-utah-state-math-contest-junior-24": {
+    "subject": "geometry",
+    "verification": "By hand: 2 and 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: only four lengths"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: the longest side against the rest."
+    }
+  },
+  "2015-utah-state-math-contest-junior-25": {
+    "subject": "geometry",
+    "verification": "By hand: the turn and the case with parallel sides.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: a quarter under a turned square."
+    }
+  },
+  "2015-utah-state-math-contest-junior-28": {
+    "subject": "combinatorics",
+    "verification": "By hand in two ways: 4 over 55440.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1540,
+      "elo": 1540,
+      "reason": "Keep 1540: letters that repeat."
+    }
+  },
+  "2015-utah-state-math-contest-junior-32": {
+    "subject": "algebra",
+    "verification": "By hand: 16 = 4 * 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 900,
+      "elo": 900,
+      "reason": "Keep 900: two times for one pair."
+    }
+  },
+  "2015-utah-state-math-contest-junior-33": {
+    "subject": "algebra",
+    "verification": "By hand: 434.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Keep 1010: two rules in order."
+    }
+  },
+  "2015-utah-state-math-contest-junior-34": {
+    "subject": "algebra",
+    "verification": "By hand: 15 + 45 = 60.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: a mixture of two mixtures."
+    }
+  },
+  "2015-utah-state-math-contest-junior-35": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Keep 1450: similar triangles."
+    }
+  },
+  "2015-utah-state-math-contest-junior-36": {
+    "subject": "algebra",
+    "verification": "By hand: 516/6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Keep 1010: two totals."
+    }
+  },
+  "2015-utah-state-math-contest-junior-38": {
+    "subject": "geometry",
+    "verification": "By hand: 36 + 64 = 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1130,
+      "elo": 1130,
+      "reason": "Keep 1130: a diameter and a right angle."
+    }
+  },
+  "2015-utah-state-math-contest-junior-39": {
+    "subject": "geometry",
+    "verification": "By computer: 108.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: a count by the top point."
+    }
+  },
+  "2015-utah-state-math-contest-senior-1": {
+    "subject": "algebra",
+    "verification": "By hand: 3 fits.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: a quadratic in 2^x."
+    }
+  },
+  "2015-utah-state-math-contest-senior-3": {
+    "subject": "algebra",
+    "verification": "By hand: x = 2 and x = 1 both give solutions.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: the same plane twice."
+    }
+  },
+  "2015-utah-state-math-contest-senior-10": {
+    "subject": "geometry",
+    "verification": "By hand with the diagonal slopes 10 and -1/10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: only the slopes of the diagonals count"
+    },
+    "ratingReview": {
+      "previous": 1610,
+      "elo": 1610,
+      "reason": "Keep 1610: perpendicular diagonals."
+    }
+  },
+  "2015-utah-state-math-contest-senior-35": {
+    "subject": "geometry",
+    "verification": "By computer: 14.5 seconds.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1540,
+      "elo": 1540,
+      "reason": "Keep 1540: two broken lines."
+    }
+  },
+  "2015-utah-state-math-contest-senior-36": {
+    "subject": "algebra",
+    "verification": "By computer: 666716.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1770,
+      "elo": 1770,
+      "reason": "Keep 1770: an area under a curve."
+    }
+  },
+  "2016-utah-state-math-contest-junior-1": {
+    "subject": "geometry",
+    "verification": "By hand and by turning the die in coordinates: 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Keep 1010: faces around the 1."
+    }
+  },
+  "2016-utah-state-math-contest-junior-2": {
+    "subject": "algebra",
+    "verification": "By hand: 10 + 20 = 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: a rest that one rider covers alone."
+    }
+  },
+  "2016-utah-state-math-contest-junior-3": {
+    "subject": "geometry",
+    "verification": "By computer: three guards see a fine grid of points, and no pair sees the three points.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: three points that no guard sees together."
+    }
+  },
+  "2016-utah-state-math-contest-junior-6": {
+    "subject": "algebra",
+    "verification": "By hand: 204 + 400 + 280 = 884.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1130,
+      "elo": 1130,
+      "reason": "Keep 1130: everything in adult tickets."
+    }
+  },
+  "2016-utah-state-math-contest-junior-8": {
+    "subject": "geometry",
+    "verification": "By hand: 3/5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: two triangles with one height."
+    }
+  },
+  "2016-utah-state-math-contest-junior-10": {
+    "subject": "algebra",
+    "verification": "By hand: 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1130,
+      "elo": 1130,
+      "reason": "Keep 1130: one value of a polynomial."
+    }
+  },
+  "2016-utah-state-math-contest-junior-14": {
+    "subject": "combinatorics",
+    "verification": "By computer: 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1130,
+      "elo": 1130,
+      "reason": "Keep 1130: a list by the largest part."
+    }
+  },
+  "2016-utah-state-math-contest-junior-16": {
+    "subject": "geometry",
+    "verification": "By hand: 7 with three cuts.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: one known count"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: what one cut can add."
+    }
+  },
+  "2016-utah-state-math-contest-junior-20": {
+    "subject": "algebra",
+    "verification": "By computer: 31/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1540,
+      "elo": 1540,
+      "reason": "Keep 1540: fractions in pairs."
+    }
+  },
+  "2016-utah-state-math-contest-junior-23": {
+    "subject": "geometry",
+    "verification": "By hand: all four.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: four sets of lengths"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: four triples to test."
+    }
+  },
+  "2016-utah-state-math-contest-junior-25": {
+    "subject": "algebra",
+    "verification": "By hand with r = 1/2: 4/3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: a geometric series of squares."
+    }
+  },
+  "2016-utah-state-math-contest-junior-26": {
+    "subject": "algebra",
+    "verification": "By hand: purple.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: equal colors cancel."
+    }
+  },
+  "2016-utah-state-math-contest-junior-27": {
+    "subject": "combinatorics",
+    "verification": "By hand: a bound and an example.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: bikes in eight groups."
+    }
+  },
+  "2016-utah-state-math-contest-junior-28": {
+    "subject": "geometry",
+    "verification": "By hand with decimals: 0.6495.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Keep 1450: two radii from one area."
+    }
+  },
+  "2016-utah-state-math-contest-junior-30": {
+    "subject": "algebra",
+    "verification": "By hand: 3, 15, 63, 255, 1023.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Keep 1450: segments that become four."
+    }
+  },
+  "2016-utah-state-math-contest-junior-32": {
+    "subject": "combinatorics",
+    "verification": "By computer: 271 and 3439.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Keep 1450: the numbers without a 4."
+    }
+  },
+  "2016-utah-state-math-contest-junior-33": {
+    "subject": "geometry",
+    "verification": "By hand with decimals: 2.154.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1610,
+      "elo": 1610,
+      "reason": "Keep 1610: three centers in a triangle."
+    }
+  },
+  "2016-utah-state-math-contest-junior-35": {
+    "subject": "algebra",
+    "verification": "By hand: both equations hold.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Keep 1450: two equations with whole numbers."
+    }
+  },
+  "2016-utah-state-math-contest-junior-36": {
+    "subject": "geometry",
+    "verification": "By computer with coordinates: 10.928.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the corners are found while solving"
+    },
+    "ratingReview": {
+      "previous": 1540,
+      "elo": 1540,
+      "reason": "Keep 1540: eight corners from one."
+    }
+  },
+  "2016-utah-state-math-contest-junior-37": {
+    "subject": "geometry",
+    "verification": "By hand: a bound and an example.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the cut into four squares is the solution"
+    },
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: four small squares for five points."
+    }
+  },
+  "2016-utah-state-math-contest-senior-4": {
+    "subject": "geometry",
+    "verification": "By hand: 18 sin B = 4 pi.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1540,
+      "elo": 1540,
+      "reason": "Keep 1540: a disk without a triangle."
+    }
+  },
+  "2016-utah-state-math-contest-senior-7": {
+    "subject": "algebra",
+    "verification": "By hand and with decimals: 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1130,
+      "elo": 1130,
+      "reason": "Keep 1130: a chain of two logarithms."
+    }
+  },
+  "2016-utah-state-math-contest-senior-12": {
+    "subject": "algebra",
+    "verification": "By hand: the times add up to 2 hours.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1540,
+      "elo": 1540,
+      "reason": "Keep 1540: a mean speed uphill and downhill."
+    }
+  },
+  "2016-utah-state-math-contest-senior-19": {
+    "subject": "algebra",
+    "verification": "By computer: 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: a cycle with the sum 0."
+    }
+  },
+  "2016-utah-state-math-contest-senior-29": {
+    "subject": "algebra",
+    "verification": "By hand: 4.214.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Keep 1450: a factor for each step."
+    }
   }
 }

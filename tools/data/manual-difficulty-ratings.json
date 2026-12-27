@@ -21051,19 +21051,19 @@
     ],
     "2015 Utah State Math Contest Junior, Problem 1": [
       700,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): rise over run between the two points."
+      "Author estimate: one slope."
     ],
     "2015 Utah State Math Contest Junior, Problem 2": [
       1010,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): opposite distances sum to the side: 1 + 9 = 3 + 7."
+      "Author estimate: distances that add up to the side."
     ],
     "2015 Utah State Math Contest Junior, Problem 3": [
       800,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): follow the order of operations with the absolute value."
+      "Author estimate: the order of operations."
     ],
     "2015 Utah State Math Contest Junior, Problem 4": [
       900,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the three angles make a straight-line sum of 180."
+      "Author estimate: the angle sum of a triangle."
     ],
     "2015 Utah State Math Contest Junior, Problem 5": [
       1130,
@@ -21071,15 +21071,15 @@
     ],
     "2015 Utah State Math Contest Junior, Problem 6": [
       1130,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the space diagonal of a 3 x 4 x 8 box."
+      "Author estimate: one formula."
     ],
     "2015 Utah State Math Contest Junior, Problem 7": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the solid is a cone less an inner cone."
+      "Author estimate: a cone without a cone."
     ],
     "2015 Utah State Math Contest Junior, Problem 8": [
       1540,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the triangle above the square is similar to the whole."
+      "Author estimate: a small triangle on top of a square."
     ],
     "2015 Utah State Math Contest Junior, Problem 9": [
       900,
@@ -21103,7 +21103,7 @@
     ],
     "2015 Utah State Math Contest Junior, Problem 14": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): count the arrangements with the required matches."
+      "Author estimate: a count of nine."
     ],
     "2015 Utah State Math Contest Junior, Problem 15": [
       1260,
@@ -21119,7 +21119,7 @@
     ],
     "2015 Utah State Math Contest Junior, Problem 18": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): square both sides and solve the quadratic inequality."
+      "Author estimate: absolute values squared."
     ],
     "2015 Utah State Math Contest Junior, Problem 19": [
       1260,
@@ -21127,15 +21127,15 @@
     ],
     "2015 Utah State Math Contest Junior, Problem 20": [
       1260,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the trains close the gap at their combined speed."
+      "Author estimate: one hour alone, then together."
     ],
     "2015 Utah State Math Contest Junior, Problem 21": [
       1260,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): x^(a + b) = 1 with x > 1 forces b = -a."
+      "Author estimate: an exponent 0."
     ],
     "2015 Utah State Math Contest Junior, Problem 22": [
       1260,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): pair 5s with 2s: a power of 10 times a small factor."
+      "Author estimate: pairs of 2 and 5."
     ],
     "2015 Utah State Math Contest Junior, Problem 23": [
       1260,
@@ -21143,11 +21143,11 @@
     ],
     "2015 Utah State Math Contest Junior, Problem 24": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): each side must be shorter than the sum of the other three."
+      "Author estimate: the longest side against the rest."
     ],
     "2015 Utah State Math Contest Junior, Problem 25": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the overlap is always a quarter of a square."
+      "Author estimate: a quarter under a turned square."
     ],
     "2015 Utah State Math Contest Junior, Problem 26": [
       1540,
@@ -21159,7 +21159,7 @@
     ],
     "2015 Utah State Math Contest Junior, Problem 28": [
       1540,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): count arrangements of the letters with repeats."
+      "Author estimate: letters that repeat."
     ],
     "2015 Utah State Math Contest Junior, Problem 29": [
       1450,
@@ -21175,23 +21175,23 @@
     ],
     "2015 Utah State Math Contest Junior, Problem 32": [
       900,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): two linear equations in the ages."
+      "Author estimate: two times for one pair."
     ],
     "2015 Utah State Math Contest Junior, Problem 33": [
       1010,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): evaluate inside out."
+      "Author estimate: two rules in order."
     ],
     "2015 Utah State Math Contest Junior, Problem 34": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): track liquid a in each solution."
+      "Author estimate: a mixture of two mixtures."
     ],
     "2015 Utah State Math Contest Junior, Problem 35": [
       1450,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the equal segments fix the ratios of sides around A."
+      "Author estimate: similar triangles."
     ],
     "2015 Utah State Math Contest Junior, Problem 36": [
       1010,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): turn averages into totals."
+      "Author estimate: two totals."
     ],
     "2015 Utah State Math Contest Junior, Problem 37": [
       1130,
@@ -21199,19 +21199,19 @@
     ],
     "2015 Utah State Math Contest Junior, Problem 38": [
       1130,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): AC is a diameter of 10, so ABC is right."
+      "Author estimate: a diameter and a right angle."
     ],
     "2015 Utah State Math Contest Junior, Problem 39": [
       1680,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): count isosceles triangles by the apex and equal sides."
+      "Author estimate: a count by the top point."
     ],
     "2015 Utah State Math Contest Junior, Problem 40": [
       1850,
-      "Solved again on 2026-12-24 and rated against AMC problems. Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): all three lie in a semicircle with chance 3/4."
+      "Author estimate: four equal chances out of eight signs."
     ],
     "2015 Utah State Math Contest Senior, Problem 1": [
       1260,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): with u = 2^x the equation is u^2 - u - 6 = 0."
+      "Author estimate: a quadratic in 2^x."
     ],
     "2015 Utah State Math Contest Senior, Problem 2": [
       1260,
@@ -21219,7 +21219,7 @@
     ],
     "2015 Utah State Math Contest Senior, Problem 3": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the third equation is twice the first: a line of solutions or none."
+      "Author estimate: the same plane twice."
     ],
     "2015 Utah State Math Contest Senior, Problem 4": [
       1130,
@@ -21247,11 +21247,11 @@
     ],
     "2015 Utah State Math Contest Senior, Problem 10": [
       1610,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): a rhombus's diagonals are perpendicular: the slopes multiply to -1."
+      "Author estimate: perpendicular diagonals."
     ],
     "2015 Utah State Math Contest Senior, Problem 11": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): count the arrangements with the required matches."
+      "Author estimate: a count of nine."
     ],
     "2015 Utah State Math Contest Senior, Problem 12": [
       1260,
@@ -21271,7 +21271,7 @@
     ],
     "2015 Utah State Math Contest Senior, Problem 16": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): square both sides and solve the quadratic inequality."
+      "Author estimate: absolute values squared."
     ],
     "2015 Utah State Math Contest Senior, Problem 17": [
       1260,
@@ -21279,15 +21279,15 @@
     ],
     "2015 Utah State Math Contest Senior, Problem 18": [
       1260,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the trains close the gap at their combined speed."
+      "Author estimate: one hour alone, then together."
     ],
     "2015 Utah State Math Contest Senior, Problem 19": [
       1260,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): x^(a + b) = 1 with x > 1 forces b = -a."
+      "Author estimate: an exponent 0."
     ],
     "2015 Utah State Math Contest Senior, Problem 20": [
       1260,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): pair 5s with 2s: a power of 10 times a small factor."
+      "Author estimate: pairs of 2 and 5."
     ],
     "2015 Utah State Math Contest Senior, Problem 21": [
       1260,
@@ -21295,11 +21295,11 @@
     ],
     "2015 Utah State Math Contest Senior, Problem 22": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): each side must be shorter than the sum of the other three."
+      "Author estimate: the longest side against the rest."
     ],
     "2015 Utah State Math Contest Senior, Problem 23": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the overlap is always a quarter of a square."
+      "Author estimate: a quarter under a turned square."
     ],
     "2015 Utah State Math Contest Senior, Problem 24": [
       1540,
@@ -21311,7 +21311,7 @@
     ],
     "2015 Utah State Math Contest Senior, Problem 26": [
       1540,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): count arrangements of the letters with repeats."
+      "Author estimate: letters that repeat."
     ],
     "2015 Utah State Math Contest Senior, Problem 27": [
       1540,
@@ -21323,19 +21323,19 @@
     ],
     "2015 Utah State Math Contest Senior, Problem 29": [
       900,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): two linear equations in the ages."
+      "Author estimate: two times for one pair."
     ],
     "2015 Utah State Math Contest Senior, Problem 30": [
       1010,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): evaluate inside out."
+      "Author estimate: two rules in order."
     ],
     "2015 Utah State Math Contest Senior, Problem 31": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): track liquid a in each solution."
+      "Author estimate: a mixture of two mixtures."
     ],
     "2015 Utah State Math Contest Senior, Problem 32": [
       1010,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): turn averages into totals."
+      "Author estimate: two totals."
     ],
     "2015 Utah State Math Contest Senior, Problem 33": [
       1130,
@@ -21343,15 +21343,15 @@
     ],
     "2015 Utah State Math Contest Senior, Problem 34": [
       1130,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): AC is a diameter of 10, so ABC is right."
+      "Author estimate: a diameter and a right angle."
     ],
     "2015 Utah State Math Contest Senior, Problem 35": [
       1540,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the given distances fix the rectangles' sides."
+      "Author estimate: two broken lines."
     ],
     "2015 Utah State Math Contest Senior, Problem 36": [
       1770,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): bound each root between differences of k^(3/2) and add."
+      "Author estimate: an area under a curve."
     ],
     "2015 Utah State Math Contest Senior, Problem 37": [
       1610,
@@ -21359,11 +21359,11 @@
     ],
     "2015 Utah State Math Contest Senior, Problem 38": [
       1850,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): all three lie in a semicircle with chance 3/4. The same question is 2015 Utah State Math Contest Junior, Problem 40; both now use one rating (this copy was 1770)."
+      "Author estimate: four equal chances out of eight signs."
     ],
     "2015 Utah State Math Contest Senior, Problem 39": [
       1680,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): count isosceles triangles by the apex and equal sides."
+      "Author estimate: a count by the top point."
     ],
     "2015 Utah State Math Contest Senior, Problem 40": [
       1610,
@@ -21371,15 +21371,15 @@
     ],
     "2016 Utah State Math Contest Junior, Problem 1": [
       1010,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): use the two views to place the faces around the die."
+      "Author estimate: faces around the 1."
     ],
     "2016 Utah State Math Contest Junior, Problem 2": [
       1260,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the gap closes at the combined speed."
+      "Author estimate: a rest that one rider covers alone."
     ],
     "2016 Utah State Math Contest Junior, Problem 3": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): cover every corridor of the floor plan with the fewest guards."
+      "Author estimate: three points that no guard sees together."
     ],
     "2016 Utah State Math Contest Junior, Problem 4": [
       1130,
@@ -21391,7 +21391,7 @@
     ],
     "2016 Utah State Math Contest Junior, Problem 6": [
       1130,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): apply each discount to the ticket counts."
+      "Author estimate: everything in adult tickets."
     ],
     "2016 Utah State Math Contest Junior, Problem 7": [
       1010,
@@ -21399,7 +21399,7 @@
     ],
     "2016 Utah State Math Contest Junior, Problem 8": [
       1260,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): triangles with a common height have areas in the ratio of their bases."
+      "Author estimate: two triangles with one height."
     ],
     "2016 Utah State Math Contest Junior, Problem 9": [
       1540,
@@ -21407,7 +21407,7 @@
     ],
     "2016 Utah State Math Contest Junior, Problem 10": [
       1130,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): evaluate at x = -1."
+      "Author estimate: one value of a polynomial."
     ],
     "2016 Utah State Math Contest Junior, Problem 11": [
       1450,
@@ -21415,15 +21415,15 @@
     ],
     "2016 Utah State Math Contest Junior, Problem 12": [
       1540,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the tetrominoes up to rotation and translation."
+      "Author estimate: shapes with two colorings."
     ],
     "2016 Utah State Math Contest Junior, Problem 13": [
       1130,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): read the classification counts from the rule."
+      "Author estimate: one school that is small here and large there."
     ],
     "2016 Utah State Math Contest Junior, Problem 14": [
       1130,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): list the partitions of 5."
+      "Author estimate: a list by the largest part."
     ],
     "2016 Utah State Math Contest Junior, Problem 15": [
       1260,
@@ -21431,7 +21431,7 @@
     ],
     "2016 Utah State Math Contest Junior, Problem 16": [
       1260,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): three cuts give at most 7 pieces."
+      "Author estimate: what one cut can add."
     ],
     "2016 Utah State Math Contest Junior, Problem 17": [
       1450,
@@ -21447,7 +21447,7 @@
     ],
     "2016 Utah State Math Contest Junior, Problem 20": [
       1540,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): fractions pair as k/n and (n - k)/n, so each denominator contributes phi(n)/2."
+      "Author estimate: fractions in pairs."
     ],
     "2016 Utah State Math Contest Junior, Problem 21": [
       1130,
@@ -21459,7 +21459,7 @@
     ],
     "2016 Utah State Math Contest Junior, Problem 23": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): valid triangles with c^2 > a^2 + b^2."
+      "Author estimate: four triples to test."
     ],
     "2016 Utah State Math Contest Junior, Problem 24": [
       1260,
@@ -21467,19 +21467,19 @@
     ],
     "2016 Utah State Math Contest Junior, Problem 25": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the squares form a geometric series with ratio r^2."
+      "Author estimate: a geometric series of squares."
     ],
     "2016 Utah State Math Contest Junior, Problem 26": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): use the operation's table rules."
+      "Author estimate: equal colors cancel."
     ],
     "2016 Utah State Math Contest Junior, Problem 27": [
       1260,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): each option is in or out: 2^3 choices."
+      "Author estimate: bikes in eight groups."
     ],
     "2016 Utah State Math Contest Junior, Problem 28": [
       1450,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): equal areas fix the sides; compare the circumradii squared."
+      "Author estimate: two radii from one area."
     ],
     "2016 Utah State Math Contest Junior, Problem 29": [
       1130,
@@ -21487,7 +21487,7 @@
     ],
     "2016 Utah State Math Contest Junior, Problem 30": [
       1450,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): each stage multiplies the length by 4/3."
+      "Author estimate: segments that become four."
     ],
     "2016 Utah State Math Contest Junior, Problem 31": [
       1540,
@@ -21495,11 +21495,11 @@
     ],
     "2016 Utah State Math Contest Junior, Problem 32": [
       1450,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): count numbers without the digit 4."
+      "Author estimate: the numbers without a 4."
     ],
     "2016 Utah State Math Contest Junior, Problem 33": [
       1610,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the small centres form an equilateral triangle; R = r(1 + 2/sqrt 3)."
+      "Author estimate: three centers in a triangle."
     ],
     "2016 Utah State Math Contest Junior, Problem 34": [
       1370,
@@ -21507,15 +21507,15 @@
     ],
     "2016 Utah State Math Contest Junior, Problem 35": [
       1450,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the trade values give linear equations."
+      "Author estimate: two equations with whole numbers."
     ],
     "2016 Utah State Math Contest Junior, Problem 36": [
       1540,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): reflections in the axes and y = x generate the other vertices."
+      "Author estimate: eight corners from one."
     ],
     "2016 Utah State Math Contest Junior, Problem 37": [
       1680,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): five points in a unit square: split into four quarters."
+      "Author estimate: four small squares for five points."
     ],
     "2016 Utah State Math Contest Junior, Problem 38": [
       1540,
@@ -21531,11 +21531,11 @@
     ],
     "2016 Utah State Math Contest Senior, Problem 1": [
       1010,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): use the two views to place the faces around the die."
+      "Author estimate: faces around the 1."
     ],
     "2016 Utah State Math Contest Senior, Problem 2": [
       1260,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the gap closes at the combined speed."
+      "Author estimate: a rest that one rider covers alone."
     ],
     "2016 Utah State Math Contest Senior, Problem 3": [
       1130,
@@ -21543,19 +21543,19 @@
     ],
     "2016 Utah State Math Contest Senior, Problem 4": [
       1540,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the shaded sector's area fixes its angle."
+      "Author estimate: a disk without a triangle."
     ],
     "2016 Utah State Math Contest Senior, Problem 5": [
       1130,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): apply each discount to the ticket counts."
+      "Author estimate: everything in adult tickets."
     ],
     "2016 Utah State Math Contest Senior, Problem 6": [
       1260,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): triangles with a common height have areas in the ratio of their bases."
+      "Author estimate: two triangles with one height."
     ],
     "2016 Utah State Math Contest Senior, Problem 7": [
       1130,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the change of base cancels: log_5 125 = 3."
+      "Author estimate: a chain of two logarithms."
     ],
     "2016 Utah State Math Contest Senior, Problem 8": [
       1540,
@@ -21563,7 +21563,7 @@
     ],
     "2016 Utah State Math Contest Senior, Problem 9": [
       1130,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): evaluate at x = -1."
+      "Author estimate: one value of a polynomial."
     ],
     "2016 Utah State Math Contest Senior, Problem 10": [
       1450,
@@ -21571,15 +21571,15 @@
     ],
     "2016 Utah State Math Contest Senior, Problem 11": [
       1540,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the tetrominoes up to rotation and translation."
+      "Author estimate: shapes with two colorings."
     ],
     "2016 Utah State Math Contest Senior, Problem 12": [
       1540,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): level, uphill and downhill legs with their speeds."
+      "Author estimate: a mean speed uphill and downhill."
     ],
     "2016 Utah State Math Contest Senior, Problem 13": [
       1130,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): list the partitions of 5."
+      "Author estimate: a list by the largest part."
     ],
     "2016 Utah State Math Contest Senior, Problem 14": [
       1260,
@@ -21587,7 +21587,7 @@
     ],
     "2016 Utah State Math Contest Senior, Problem 15": [
       1260,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): three cuts give at most 7 pieces."
+      "Author estimate: what one cut can add."
     ],
     "2016 Utah State Math Contest Senior, Problem 16": [
       1450,
@@ -21599,11 +21599,11 @@
     ],
     "2016 Utah State Math Contest Senior, Problem 18": [
       1540,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): fractions pair as k/n and (n - k)/n, so each denominator contributes phi(n)/2."
+      "Author estimate: fractions in pairs."
     ],
     "2016 Utah State Math Contest Senior, Problem 19": [
       1260,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): powers of i cycle in fours; 101 terms leave the first."
+      "Author estimate: a cycle with the sum 0."
     ],
     "2016 Utah State Math Contest Senior, Problem 20": [
       1370,
@@ -21615,7 +21615,7 @@
     ],
     "2016 Utah State Math Contest Senior, Problem 22": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): valid triangles with c^2 > a^2 + b^2."
+      "Author estimate: four triples to test."
     ],
     "2016 Utah State Math Contest Senior, Problem 23": [
       1260,
@@ -21623,11 +21623,11 @@
     ],
     "2016 Utah State Math Contest Senior, Problem 24": [
       1370,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the squares form a geometric series with ratio r^2."
+      "Author estimate: a geometric series of squares."
     ],
     "2016 Utah State Math Contest Senior, Problem 25": [
       1260,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): each option is in or out: 2^3 choices."
+      "Author estimate: bikes in eight groups."
     ],
     "2016 Utah State Math Contest Senior, Problem 26": [
       1540,
@@ -21635,7 +21635,7 @@
     ],
     "2016 Utah State Math Contest Senior, Problem 27": [
       1450,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): equal areas fix the sides; compare the circumradii squared."
+      "Author estimate: two radii from one area."
     ],
     "2016 Utah State Math Contest Senior, Problem 28": [
       1130,
@@ -21643,7 +21643,7 @@
     ],
     "2016 Utah State Math Contest Senior, Problem 29": [
       1450,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): each stage multiplies the length by 4/3."
+      "Author estimate: a factor for each step."
     ],
     "2016 Utah State Math Contest Senior, Problem 30": [
       1540,
@@ -21651,11 +21651,11 @@
     ],
     "2016 Utah State Math Contest Senior, Problem 31": [
       1450,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): count numbers without the digit 4."
+      "Author estimate: the numbers without a 4."
     ],
     "2016 Utah State Math Contest Senior, Problem 32": [
       1610,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the small centres form an equilateral triangle; R = r(1 + 2/sqrt 3)."
+      "Author estimate: three centers in a triangle."
     ],
     "2016 Utah State Math Contest Senior, Problem 33": [
       1770,
@@ -21663,11 +21663,11 @@
     ],
     "2016 Utah State Math Contest Senior, Problem 34": [
       1450,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the trade values give linear equations."
+      "Author estimate: two equations with whole numbers."
     ],
     "2016 Utah State Math Contest Senior, Problem 35": [
       1540,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): reflections in the axes and y = x generate the other vertices."
+      "Author estimate: eight corners from one."
     ],
     "2016 Utah State Math Contest Senior, Problem 36": [
       1540,
