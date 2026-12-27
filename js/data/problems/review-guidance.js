@@ -121404,5 +121404,1279 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2020-cayley-contest-1": {
+    "insight": "Zero divided by any other number is 0.",
+    "check": "0 * 40 = 0.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The top",
+          "task": "20 - 20 is 0."
+        },
+        "carelessness": {
+          "label": "Not undefined",
+          "task": "Only a 0 at the bottom would be a problem."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say what happens if the fraction is turned over."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cayley-contest-2": {
+    "insight": "Put both numbers in and multiply first.",
+    "check": "x(y - 1) = 3 * 3 = 9.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Put in",
+          "task": "xy is 3 times 4."
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "x is 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with x = 4 and y = 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cayley-contest-3": {
+    "insight": "Take one coordinate from each neighbour.",
+    "check": "OP and RQ are both 3 long.",
+    "diagnostic": {
+      "question": "Which step in reading the corner needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Across",
+          "task": "x is the same as for R."
+        },
+        "concept": {
+          "label": "Up",
+          "task": "y is the same as for P."
+        },
+        "carelessness": {
+          "label": "The order",
+          "task": "x comes first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the middle of the rectangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cayley-contest-4": {
+    "insight": "Write all numbers as decimals or as fractions with the top 1.",
+    "check": "1/20 = 0.05 and 1/25 = 0.04.",
+    "diagnostic": {
+      "question": "Which step in comparing the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fractions",
+          "task": "Look for a bottom above 20."
+        },
+        "concept": {
+          "label": "Decimals",
+          "task": "0.5 and 0.055 are greater than 0.05."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a number between 1/25 and 1/20."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cayley-contest-5": {
+    "practiceCard": "angle-chasing",
+    "insight": "Find the angle at Q inside the triangle.",
+    "check": "The angles are 30, 130 and 20, and they add up to 180.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "At Q",
+          "task": "Use the straight line PR."
+        },
+        "concept": {
+          "label": "At S",
+          "task": "Use the outer angle.",
+          "card": "angle-chasing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find x if 150 were 140."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cayley-contest-7": {
+    "insight": "Make the other number as small as possible.",
+    "check": "(1 + 9)/2 = 5.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sum",
+          "task": "Two times 5."
+        },
+        "recognition": {
+          "label": "The other number",
+          "task": "At least 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for three positive integers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cayley-contest-8": {
+    "insight": "The 15% are of what remains.",
+    "check": "7.5% of 140 is 10.50.",
+    "diagnostic": {
+      "question": "Which step in finding Dale's part needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Jackie's part",
+          "task": "Subtract it."
+        },
+        "concept": {
+          "label": "The next percent",
+          "task": "Take it of 140."
+        },
+        "carelessness": {
+          "label": "Half",
+          "task": "Dale and Natalia share the 21 dollars."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how much Roman keeps."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cayley-contest-9": {
+    "insight": "Count the shaded squares in the first rows: 0, 1, 2, 3.",
+    "check": "2020 + 2019 = 4039 = 2 * 2020 - 1.",
+    "diagnostic": {
+      "question": "Which step in finding the pattern needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First rows",
+          "task": "0, 1, 2, 3."
+        },
+        "recognition": {
+          "label": "Why",
+          "task": "One more unshaded square in each row."
+        },
+        "carelessness": {
+          "label": "2020",
+          "task": "This is the number of unshaded ones."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the shaded squares in the first 20 rows together."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cayley-contest-10": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Cut the pentagon into a rectangle and a triangle.",
+    "check": "13 + 18 + 8 + 30 + 13 = 82.",
+    "diagnostic": {
+      "question": "Which step in finding the missing sides needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The cut",
+          "task": "A level line through Q."
+        },
+        "starting": {
+          "label": "The triangle",
+          "task": "5, 12, 13.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "The perimeter",
+          "task": "It gives RS."
+        },
+        "timing": {
+          "label": "The area",
+          "task": "Add both parts."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the length of PS."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cayley-contest-11": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Take out 5.",
+    "check": "9 numbers with the middle 25 give 225.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The common factor",
+          "task": "Each term is a multiple of 5."
+        },
+        "concept": {
+          "label": "Or the mean",
+          "task": "9 times 25.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the sum of the first 9 multiples of 7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cayley-contest-14": {
+    "insight": "Two negative numbers give a positive product.",
+    "check": "24 * 7 = 168.",
+    "diagnostic": {
+      "question": "Which step in comparing the cases needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The signs",
+          "task": "An even number of negative factors."
+        },
+        "concept": {
+          "label": "Both cases",
+          "task": "Take the largest sizes."
+        },
+        "carelessness": {
+          "label": "210",
+          "task": "6 * 5 * 7 would need a positive 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the least possible value."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cayley-contest-15": {
+    "insight": "Not red means green or yellow.",
+    "check": "27 + 36 + 18 with 27 + 36 = 63.",
+    "diagnostic": {
+      "question": "Which step in finding one part needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Not red",
+          "task": "7 parts."
+        },
+        "concept": {
+          "label": "Red",
+          "task": "2 parts."
+        },
+        "carelessness": {
+          "label": "63 over 9 parts",
+          "task": "63 is not the whole bag."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how many green marbles must be added for equally many green and yellow ones."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cayley-contest-16": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The diagonal of the square is the radius.",
+    "check": "The side is 6 and the diagonal is 6 root 2, whose square is 72.",
+    "diagnostic": {
+      "question": "Which step in finding the side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The radius",
+          "task": "Its square is 72."
+        },
+        "recognition": {
+          "label": "The diagonal",
+          "task": "O and Q are its ends."
+        },
+        "concept": {
+          "label": "The square",
+          "task": "Use the Pythagorean theorem.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the part of the circle that the square covers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cayley-contest-18": {
+    "practiceCard": "time-per-leg",
+    "insight": "Find the distance first.",
+    "check": "At 60 km/h he needs 4 hours, 1 hour less than 5.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two times",
+          "task": "They differ by 2 hours.",
+          "card": "time-per-leg"
+        },
+        "concept": {
+          "label": "The right time",
+          "task": "One hour less than 6."
+        },
+        "carelessness": {
+          "label": "50",
+          "task": "The speeds can't just be averaged."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the speed for arriving 2 hours early."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cayley-contest-21": {
+    "insight": "The limits for y are the stronger ones.",
+    "check": "x = 30 gives 123, x = 29 gives 119, x = 61 gives 247 and x = 62 gives 251.",
+    "diagnostic": {
+      "question": "Which step in finding the range of x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Limits for y",
+          "task": "Change them to limits for x."
+        },
+        "concept": {
+          "label": "Both ranges",
+          "task": "Take what fits both."
+        },
+        "carelessness": {
+          "label": "Counting",
+          "task": "Add 1 to the difference."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the line y = 2x + 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cayley-contest-1": {
+    "insight": "Work out the top and the bottom first.",
+    "check": "2 + 4 is twice 1 + 2.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Top and bottom",
+          "task": "6 and 3."
+        },
+        "carelessness": {
+          "label": "Cancelling",
+          "task": "Not within a sum, unless every term has the factor."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with (3 + 6)/(1 + 2)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cayley-contest-2": {
+    "insight": "You don't need the whole product.",
+    "check": "542 * 3 = 1626.",
+    "diagnostic": {
+      "question": "Which step in finding the digit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The last digits",
+          "task": "Multiply 2 by 3."
+        },
+        "recognition": {
+          "label": "Why",
+          "task": "540 * 3 ends in 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the last digit of 542 times 543."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cayley-contest-3": {
+    "practiceCard": "joined-shapes-perimeter",
+    "insight": "Sides between shaded squares don't count.",
+    "check": "Around the outside: 3 on the right, 1 above, 1 below and 5 on the left.",
+    "diagnostic": {
+      "question": "Which step in counting the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All sides",
+          "task": "4 for each square."
+        },
+        "concept": {
+          "label": "Glued sides",
+          "task": "Three pairs.",
+          "card": "joined-shapes-perimeter"
+        },
+        "carelessness": {
+          "label": "The grid",
+          "task": "The outer square has the perimeter 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Shade one more square so that the perimeter stays 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cayley-contest-6": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Turn the average into a total.",
+    "check": "27 + 30 + 45 = 102.",
+    "diagnostic": {
+      "question": "Which step in finding the missing time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The total",
+          "task": "3 times 34.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "30 and 45."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the time for an average of 40."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cayley-contest-7": {
+    "insight": "Multiplying by a number below 1 makes a positive number smaller.",
+    "check": "27/64 is less than 9/16 = 36/64.",
+    "diagnostic": {
+      "question": "Which step in comparing the powers needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "One factor more",
+          "task": "x^3 is x^2 times x."
+        },
+        "starting": {
+          "label": "The choices",
+          "task": "Look for a number below 1."
+        },
+        "carelessness": {
+          "label": "x = 1",
+          "task": "Both powers are equal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find all numbers with x^3 less than x^2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cayley-contest-8": {
+    "practiceCard": "rotation-90",
+    "insight": "Folding and unfolding cancel each other.",
+    "check": "Step by step: the dot goes to the bottom left, then to the top left, and unfolding takes it to the bottom right.",
+    "diagnostic": {
+      "question": "Which step in following the dot needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The fold",
+          "task": "The dot goes across the diagonal."
+        },
+        "concept": {
+          "label": "The turn",
+          "task": "Bottom left goes to top left.",
+          "card": "rotation-90"
+        },
+        "timing": {
+          "label": "The unfolding",
+          "task": "The dot goes across the turned diagonal."
+        },
+        "carelessness": {
+          "label": "The last step",
+          "task": "The top left is not the end."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a turn by 180 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cayley-contest-10": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Look at triangle TPS.",
+    "check": "With coordinates half of the angle has the tangent 0.5/1.866 = 0.268, which belongs to 15 degrees.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Equal sides",
+          "task": "TP is as long as PS."
+        },
+        "starting": {
+          "label": "The thin triangles",
+          "task": "Their small angles are 15 degrees.",
+          "card": "isosceles-triangle"
+        },
+        "concept": {
+          "label": "At T",
+          "task": "Subtract both from 60."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if the triangle is drawn inside the square."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cayley-contest-11": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Count the steps across and up from P.",
+    "check": "A, B, C and E are 3 and 1 steps away, D is 2 and 2.",
+    "diagnostic": {
+      "question": "Which step in comparing the distances needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Steps",
+          "task": "Across and up for each point."
+        },
+        "concept": {
+          "label": "Distances",
+          "task": "Add the squares.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Adding the steps",
+          "task": "3 + 1 and 2 + 2 are equal, but the distances are not."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find all grid points at the same distance as A."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cayley-contest-12": {
+    "insight": "Find y first.",
+    "check": "The square of -1 is 1.",
+    "diagnostic": {
+      "question": "Which step in finding z needs practice?",
+      "choices": {
+        "starting": {
+          "label": "y",
+          "task": "Put in x = 2."
+        },
+        "concept": {
+          "label": "z",
+          "task": "Put in y = -1."
+        },
+        "carelessness": {
+          "label": "The square",
+          "task": "It is not -1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Go on one more step with w = z^2 - 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cayley-contest-13": {
+    "insight": "Compare 3x + 2y with 2x + 2y.",
+    "check": "y = 48, and 3 * 28 + 2 * 48 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The line",
+          "task": "Three angles x and two angles y."
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "Twice the given sum."
+        },
+        "carelessness": {
+          "label": "y",
+          "task": "48 is not asked for."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find x if x + y were 80."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cayley-contest-15": {
+    "insight": "Count the groups of 3 and the groups of 5.",
+    "check": "750 avocados: 500 dollars paid and 600 earned.",
+    "diagnostic": {
+      "question": "Which step in finding the profit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cost",
+          "task": "5n groups for 2 dollars."
+        },
+        "concept": {
+          "label": "Income",
+          "task": "3n groups for 4 dollars."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the profit on one avocado."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cayley-contest-18": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Find the distance between them at 3:12.",
+    "check": "2.4, 1, 2.6 is 5, 12, 13 divided by 5.",
+    "diagnostic": {
+      "question": "Which step in finding the meeting time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "At 3 hours 12",
+          "task": "Find both distances."
+        },
+        "concept": {
+          "label": "Between them",
+          "task": "Use the right angle.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Towards each other",
+          "task": "Add the speeds."
+        },
+        "carelessness": {
+          "label": "9 minutes",
+          "task": "They start after the first 12 minutes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how far each one walks or runs on the way back."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cayley-contest-19": {
+    "practiceCard": "circle-basics",
+    "insight": "Find one space with a square of centres.",
+    "check": "3 * 0.858 + 12.566 = 15.14.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One space",
+          "task": "A square minus one whole circle."
+        },
+        "concept": {
+          "label": "Add",
+          "task": "Three spaces and four circles.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "The corners",
+          "task": "The spaces at the edge of the rectangle are not shaded."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the part of the rectangle that is not in any circle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cayley-contest-21": {
+    "insight": "List all sums that stay in the list.",
+    "check": "15 + 12 = 27, 12 + 27 = 39 and 27 + 4 = 31.",
+    "diagnostic": {
+      "question": "Which step in finding the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sums",
+          "task": "Only three fit."
+        },
+        "recognition": {
+          "label": "The letter c",
+          "task": "It occurs in all three equations."
+        },
+        "concept": {
+          "label": "The others",
+          "task": "Try b = 12 and b = 15."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a + d + f."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cayley-contest-22": {
+    "practiceCard": "magic-squares",
+    "insight": "The sum is three times the middle number.",
+    "check": "The square is 64, 10, 82; 70, 52, 34; 22, 94, 40, and all sums are 156.",
+    "diagnostic": {
+      "question": "Which step in finding the middle number needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The middle",
+          "task": "The sum is 3m.",
+          "card": "magic-squares"
+        },
+        "starting": {
+          "label": "Two corners",
+          "task": "Write them with m."
+        },
+        "concept": {
+          "label": "The diagonal",
+          "task": "It gives m."
+        },
+        "timing": {
+          "label": "x",
+          "task": "Use the middle column."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a magic square with 10, 64 and 70 in the first row."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cayley-contest-24": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Subtract the two given squares, so that r cancels.",
+    "check": "1584 + 1089 = 2673.",
+    "diagnostic": {
+      "question": "Which step in writing the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two right triangles",
+          "task": "Use the distance r root 2 in the base.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "r cancels."
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "1073 is 29 times 37."
+        },
+        "timing": {
+          "label": "QT",
+          "task": "Its level part is the diameter."
+        },
+        "carelessness": {
+          "label": "n = 1",
+          "task": "This is ruled out."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the volume of the cylinder."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cayley-contest-25": {
+    "practiceCard": "point-line-distance",
+    "insight": "Points with a small area lie in a strip around the line JK.",
+    "check": "J: 8 + 21 = 29. K: 20 + 9 = 29.",
+    "diagnostic": {
+      "question": "Which step in finding the region needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The base JK",
+          "task": "Its length gives the largest height."
+        },
+        "recognition": {
+          "label": "The strip",
+          "task": "Use the distance from a line.",
+          "card": "point-line-distance"
+        },
+        "concept": {
+          "label": "Two corners",
+          "task": "Subtract both triangles."
+        },
+        "timing": {
+          "label": "The fraction",
+          "task": "313/4 is in lowest terms."
+        },
+        "carelessness": {
+          "label": "The line itself",
+          "task": "It has the area 0 and changes nothing."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for an area of at most 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cayley-contest-1": {
+    "insight": "Zero times any number is 0.",
+    "check": "2 + 0 = 2.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The bracket",
+          "task": "0 times 4."
+        },
+        "carelessness": {
+          "label": "The order",
+          "task": "Don't add 2 and 0 first and then multiply."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Move the brackets so that the value is 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cayley-contest-3": {
+    "insight": "Compare all of them with one half first.",
+    "check": "4/7 is about 0.571 and 2/3 about 0.667.",
+    "diagnostic": {
+      "question": "Which step in comparing the fractions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One half",
+          "task": "Rule out three choices."
+        },
+        "concept": {
+          "label": "The last two",
+          "task": "Use the denominator 21."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put 5/8 in the list."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cayley-contest-4": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Divide by the length of the pattern.",
+    "check": "The 20th shape is the last one of a pattern, so the 21st is the first and the 22nd the second.",
+    "diagnostic": {
+      "question": "Which step in finding the shape needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The remainder",
+          "task": "22 divided by 5 leaves 2.",
+          "card": "periodic-sequences"
+        },
+        "carelessness": {
+          "label": "Remainder 0",
+          "task": "This would be the last shape."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how many circles there are among the first 100 shapes."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cayley-contest-5": {
+    "insight": "All five brackets are equal.",
+    "check": "25 + 25 + 25 + 25 + 25 = 125.",
+    "diagnostic": {
+      "question": "Which step in computing the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One bracket",
+          "task": "25."
+        },
+        "concept": {
+          "label": "Five of them",
+          "task": "Multiply by 5."
+        },
+        "carelessness": {
+          "label": "625",
+          "task": "This is one factor 5 too many."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write 625 as such a sum."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cayley-contest-7": {
+    "insight": "Find the angle between neighbours.",
+    "check": "A, C and E form an equilateral triangle, and 3 * 120 = 360.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One part",
+          "task": "360 over 6."
+        },
+        "concept": {
+          "label": "From A to C",
+          "task": "Two parts, over B."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with nine points."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cayley-contest-12": {
+    "practiceCard": "reflect-across-the-line",
+    "insight": "In each flip only one corner moves.",
+    "check": "With Q = (0, 1), R = (0, -1) and P = (-1.73, 0) after the first flip, Q goes to (-1.73, -2).",
+    "diagnostic": {
+      "question": "Which step in following the corners needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First flip",
+          "task": "Only P moves.",
+          "card": "reflect-across-the-line"
+        },
+        "concept": {
+          "label": "Second flip",
+          "task": "Only Q moves."
+        },
+        "recognition": {
+          "label": "The position",
+          "task": "See which side is upright."
+        },
+        "carelessness": {
+          "label": "Choice (C)",
+          "task": "P and Q are swapped there."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Flip a third time over PQ."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cayley-contest-13": {
+    "insight": "Go from the volume to the side.",
+    "check": "4 * 4 * 4 = 64.",
+    "diagnostic": {
+      "question": "Which step in finding the side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The small side",
+          "task": "2 * 2 * 2 is 8."
+        },
+        "concept": {
+          "label": "The large cube",
+          "task": "Take the third power of 4."
+        },
+        "carelessness": {
+          "label": "16",
+          "task": "Adding the volumes is wrong."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with three small cubes on top of each other."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cayley-contest-16": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Complete the figure to a square.",
+    "check": "10 + 5.66 + 5.66 + 10 + 15.66 + 15.66 = 62.64.",
+    "diagnostic": {
+      "question": "Which step in finding the sides needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The large square",
+          "task": "Extend two sides."
+        },
+        "starting": {
+          "label": "The small square",
+          "task": "Its diagonal is 8.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "The perimeter",
+          "task": "Cutting out the corner does not change it."
+        },
+        "carelessness": {
+          "label": "QS",
+          "task": "It is not a side of the hexagon."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of the hexagon."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cayley-contest-18": {
+    "practiceCard": "geometric-series",
+    "insight": "Look at the gold balls first.",
+    "check": "After one day: 2 gold and 3 black, together 5.",
+    "diagnostic": {
+      "question": "Which step in counting the balls needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Gold",
+          "task": "They double."
+        },
+        "recognition": {
+          "label": "Black",
+          "task": "Two for each new gold ball."
+        },
+        "concept": {
+          "label": "Day 7",
+          "task": "Add both.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "The start",
+          "task": "One black ball was there from the beginning."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a formula for the end of day n."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cayley-contest-19": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "Both triangles have the corner (3, 0).",
+    "check": "At d = 9 the height is 12, and 1/2 * 6 * 12 = 36.",
+    "diagnostic": {
+      "question": "Which step in finding the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first triangle",
+          "task": "Find where the line meets the axes.",
+          "card": "triangle-area-standard"
+        },
+        "concept": {
+          "label": "The second triangle",
+          "task": "Write its area with d."
+        },
+        "recognition": {
+          "label": "Similar triangles",
+          "task": "Four times the area means twice the sides."
+        },
+        "carelessness": {
+          "label": "d = -3",
+          "task": "It is ruled out."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for one ninth in place of one quarter."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cayley-contest-23": {
+    "practiceCard": "complementary-counting",
+    "insight": "Even and odd sums are almost equally many.",
+    "check": "For two people: 5 * 5 + 4 * 4 = 41 = (81 + 1)/2.",
+    "diagnostic": {
+      "question": "Which step in counting the even sums needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Pairs",
+          "task": "Change one number by 1."
+        },
+        "starting": {
+          "label": "Or cases",
+          "task": "0, 2 or 4 odd numbers."
+        },
+        "concept": {
+          "label": "N",
+          "task": "Half of 6562.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "The question",
+          "task": "It asks for the squares of the digits."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for five people."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cayley-contest-25": {
+    "insight": "Wait until the number of tokens is a power of 2.",
+    "check": "T = 5 = 4 + 1: remove 1, 3, 5, then 4, and 2 is left.",
+    "diagnostic": {
+      "question": "Which step in finding the last token needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small cases",
+          "task": "Try T = 2, 4, 8 and T = 5, 6, 7."
+        },
+        "recognition": {
+          "label": "Powers of 2",
+          "task": "The last token of the row stays."
+        },
+        "concept": {
+          "label": "Other T",
+          "task": "Remove r tokens first."
+        },
+        "carelessness": {
+          "label": "145",
+          "task": "64 + 81 is not allowed, because 81 is more than 64."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find all T up to 1000 with the same last token."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
