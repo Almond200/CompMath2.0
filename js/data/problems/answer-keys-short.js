@@ -698,6 +698,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
   notes: {
     "2001-hmmt-february-geometry-1": "The published solution writes the area of the circle as 9π². A circle of radius 3 has area 9π, so the difference is 9π − 4.",
     "2001-hmmt-february-geometry-7": "The answer here used to have √3 in the numerator, a copying mistake. The published answer is 3/(4(√3+1)), which is the same as 3(√3−1)/8.",
+    "2006-lehigh-math-contest-34": "The stored answer was 4/5, which can't be the length of BC in a figure with the sides 4 and 5. The computation gives 4 times the root of 5.",
     "2010-chmmc-fall-individual-9": "The official answer reads (√2 + 1)/(√2 − 1). That is the ratio of two neighboring radii. The ratio r0/r100 is the 100th power of this number, so its 200th root is only the square root of it, which is √2 + 1.",
     "2011-hmmt-february-algebra-and-combinatorics-14": "The published answer is 504510. It counts the case in which the first pair and the last pair are each used only in the final step. That can't happen: the 1003 pairs between them need 1002 steps to become one pair, and one pair would still be left in the middle. So one case is too many, and the answer is 504509.",
     "2011-hmmt-february-algebra-and-combinatorics-17": "The published answer has the factor 2011^2009. The solution divides the product of 2010 factors 2011 by the product of all (x - 1)^2, which is 2011^2. So the exponent is 2010 - 2 = 2008. The same problem with 5 in place of 2011 has the product 775 = 5^2 (2^5 - 1), which has the exponent 5 - 3.",
@@ -1606,7 +1607,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2006-lehigh-math-contest-31": {"answers": ["981"]},
     "2006-lehigh-math-contest-32": {"answers": ["990"]},
     "2006-lehigh-math-contest-33": {"format": "set", "answers": ["5,10"]},
-    "2006-lehigh-math-contest-34": {"answers": ["4/5"]},
+    "2006-lehigh-math-contest-34": {"answers": ["4sqrt(5)", "sqrt(80)"]},
     "2006-lehigh-math-contest-35": {"format": "set", "answers": ["28,35"]},
     "2006-lehigh-math-contest-36": {"answers": ["208"]},
     "2006-lehigh-math-contest-37": {"answers": ["8"]},

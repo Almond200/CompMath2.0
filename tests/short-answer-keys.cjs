@@ -593,6 +593,8 @@ check(alternativesProblem, '2,3', 'Correct');
 check(alternativesProblem, '2, 4', 'Incorrect');
 check('2006-lehigh-math-contest-21', '2(135-B)', 'Correct');
 check('2006-lehigh-math-contest-30', 'n(n+5)-3', 'Correct');
+check('2006-lehigh-math-contest-34', '4sqrt(5)', 'Correct');
+check('2006-lehigh-math-contest-34', '4/5', 'Incorrect');
 check('2006-lehigh-math-contest-30', 'n^2+5n-3.0000000001', 'Incorrect');
 check('2021-smt-algebra-1', '63(x-1)+1', 'Correct');
 check('2008-pumac-division-a-algebra-8', 'x(x^5+x^3+34x+36)', 'Correct');
