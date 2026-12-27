@@ -8565,10 +8565,16 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "A computer count over all pairs of disjoint subsets gives 321.",
+    "verification": "Counted by computer: 321, with the parts 1, 32, 179, 101, 8.",
     "sources": [
-      "https://dukemathmeet.org/2014/indiv_sol.pdf"
-    ]
+      "https://dukemathmeet.org/2014/indiv_sol.pdf",
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2014_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300. Solved again, and the level fits the route."
+    }
   },
   "2014-pumac-division-a-combinatorics-5": {
     "subject": "combinatorics",
@@ -8661,10 +8667,16 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "(0.64 + 0.25)/(0.8 + 0.5) = 0.89/1.3 = 89/130 for independent balls.",
+    "verification": "(0.64 + 0.25)/(0.8 + 0.5) = 89/130 under independence.",
     "sources": [
-      "https://dukemathmeet.org/2015/indiv_sol.pdf"
-    ]
+      "https://dukemathmeet.org/2015/indiv_sol.pdf",
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2015_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Keep 1600. Solved again, and the level fits the route."
+    }
   },
   "2015-mbmt-lower-counting-6": {
     "subject": "combinatorics",
@@ -9137,10 +9149,15 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "A count over all 6^4 walks gives 90 returns and 90 walks to the edge, so 180/1296 = 5/36.",
+    "verification": "Counted by computer: 90 walks end at the center and 90 on the edge, out of 1296.",
     "sources": [
       "https://math.duke.edu/sites/math.duke.edu/files/documents/DMM_2020_Problems_And_Solutions.pdf"
-    ]
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200. Solved again, and the level fits the route."
+    }
   },
   "2021-bmt-algebra-3": {
     "subject": "algebra",
@@ -9372,10 +9389,16 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "The answer depends on the unspecified choice of shots, so the problem uses self-check.",
+    "verification": "Both values were computed with exact fractions; the problem itself leaves the assumption open.",
     "sources": [
-      "https://sites.math.duke.edu/dumu/mathmeet/prob/DMM_2019_Solutions.pdf"
-    ]
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/DMM_2019_Solutions.pdf",
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/DMM_2019_Individual_Round.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300. Solved again, and the level fits the route."
+    }
   },
   "2019-hmmt-february-geometry-7": {
     "subject": "geometry",
@@ -27846,5 +27869,896 @@
     "cardsReviewed": true,
     "followUpsReviewed": true,
     "verification": "34 - 30 = 4 and 30/8 = 3.75."
+  },
+  "2022-duke-math-meet-individual-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: 4 + (4 - pi)/2 = 6 - pi/2, read from the figure.",
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Keep 1500. Solved again, and the level fits the route."
+    }
+  },
+  "2022-duke-math-meet-individual-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "8/330 = 4/165, and the count of whole arrangements gives the same.",
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/Individual%20Round.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Keep 1400. Solved again, and the level fits the route."
+    }
+  },
+  "2022-duke-math-meet-individual-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The product was computed exactly: 5^6/(2^2 * 3^18).",
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/Individual%20Round.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800. Solved again, and the level fits the route."
+    }
+  },
+  "2022-duke-math-meet-individual-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A step-by-step computation over all 1001 numbers gives the maximum 455.",
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/Individual%20Round.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Keep 2600. Solved again, and the level fits the route."
+    }
+  },
+  "2022-duke-math-meet-individual-7": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A search over a, b below 20 finds only (11, 5).",
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/Individual%20Round.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000. Solved again, and the level fits the route."
+    }
+  },
+  "2022-duke-math-meet-individual-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 15504 choices of 5 plots were tested by computer: 178 stop the fire.",
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/Individual%20Round.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400. Solved again, and the level fits the route."
+    }
+  },
+  "2022-duke-math-meet-individual-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The equations for the five positions were solved by computer: 20.",
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/Individual%20Round.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Keep 2600. Solved again, and the level fits the route."
+    }
+  },
+  "2021-duke-math-meet-individual-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The ray was followed step by step: 10 bounces.",
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Keep 1700. Solved again, and the level fits the route."
+    }
+  },
+  "2021-duke-math-meet-individual-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The sum of -44 to 45 is 45, and k must divide 90.",
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/DMM_2021_Individual_Round.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Keep 1500. Solved again, and the level fits the route."
+    }
+  },
+  "2021-duke-math-meet-individual-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Counted by computer over all 17550 choices: 189/325.",
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/DMM_2021_Individual_Round.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300. Solved again, and the level fits the route."
+    }
+  },
+  "2021-duke-math-meet-individual-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Counting points on a fine grid gives 13.42.",
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Keep 1600. Solved again, and the level fits the route."
+    }
+  },
+  "2021-duke-math-meet-individual-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "10^(-1/2) * 12^(-1) * 90^(5/2) = 2025 numerically.",
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/DMM_2021_Individual_Round.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Keep 1700. Solved again, and the level fits the route."
+    }
+  },
+  "2021-duke-math-meet-individual-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Counted by computer for sizes 3, 4, 5: 12, 144, 2880, as the formula says.",
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/DMM_2021_Individual_Round.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Keep 2600. Solved again, and the level fits the route."
+    }
+  },
+  "2020-duke-math-meet-individual-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The differences are 1, 2, 3, with the times 10, 5, 10/3.",
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/DMM_2020_Problems_And_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800. Solved again, and the level fits the route."
+    }
+  },
+  "2020-duke-math-meet-individual-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The midpoint triangle has a quarter of the area.",
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/DMM_2020_Problems_And_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1000,
+      "elo": 1000,
+      "reason": "Keep 1000. Solved again, and the level fits the route."
+    }
+  },
+  "2020-duke-math-meet-individual-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates with BC^2 = 250: D and E have the same distance from AC.",
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/DMM_2020_Problems_And_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Keep 2600. Solved again, and the level fits the route."
+    }
+  },
+  "2020-duke-math-meet-individual-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 90 splittings were listed by computer: 62 are good.",
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/DMM_2020_Problems_And_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300. Solved again, and the level fits the route."
+    }
+  },
+  "2020-duke-math-meet-individual-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Counted with 40-digit logarithms for all n from 1 to 21999: 2132.",
+    "ratingReview": {
+      "previous": 2700,
+      "elo": 2700,
+      "reason": "Keep 2700. Solved again, and the level fits the route."
+    }
+  },
+  "2019-duke-math-meet-individual-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Counted by computer: 27.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/DMM_2019_Individual_Round.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Keep 1500. Solved again, and the level fits the route."
+    }
+  },
+  "2019-duke-math-meet-individual-3": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked by computer for b up to 100000.",
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300. Solved again, and the level fits the route."
+    }
+  },
+  "2019-duke-math-meet-individual-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computed directly: 25.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/DMM_2019_Individual_Round.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200. Solved again, and the level fits the route."
+    }
+  },
+  "2019-duke-math-meet-individual-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically 1.077350 = 1/2 + sqrt(3)/3.",
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Keep 1700. Solved again, and the level fits the route."
+    }
+  },
+  "2019-duke-math-meet-individual-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computed with exact fractions: 1010.",
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Keep 1600. Solved again, and the level fits the route."
+    }
+  },
+  "2019-duke-math-meet-individual-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Counted by computer for 2 to 7 elements: 0, 1, 4, 10, 20, 35.",
+    "ratingReview": {
+      "previous": 2800,
+      "elo": 2800,
+      "reason": "Keep 2800. Solved again, and the level fits the route."
+    }
+  },
+  "2018-duke-math-meet-individual-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Counted by computer: 144.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2018_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300. Solved again, and the level fits the route."
+    }
+  },
+  "2018-duke-math-meet-individual-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Counted by computer on a fine grid: 31.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2018_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100. Solved again, and the level fits the route."
+    }
+  },
+  "2018-duke-math-meet-individual-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A computer search over all legs up to 400 gives 2340 and 210.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2018_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200. Solved again, and the level fits the route."
+    }
+  },
+  "2017-duke-math-meet-individual-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The projection was computed with coordinates: a regular decagon.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2017_Indiv.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000. Solved again, and the level fits the route."
+    }
+  },
+  "2017-duke-math-meet-individual-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically 0.215390 = 21 - 12 sqrt(3).",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2017_Indiv.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Keep 1600. Solved again, and the level fits the route."
+    }
+  },
+  "2017-duke-math-meet-individual-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Counted by computer: 4320.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2017_Indiv.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200. Solved again, and the level fits the route."
+    }
+  },
+  "2017-duke-math-meet-individual-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The list of liars was made by computer: the 61st is 115.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2017_Indiv.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Keep 2600. Solved again, and the level fits the route."
+    }
+  },
+  "2016-duke-math-meet-individual-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(180 + 50 + 70)/5 = 60.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2016_indiv.pdf"
+    ],
+    "ratingReview": {
+      "previous": 800,
+      "elo": 800,
+      "reason": "Keep 800. Solved again, and the level fits the route."
+    }
+  },
+  "2016-duke-math-meet-individual-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Counted by computer: 416.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2016_indiv.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100. Solved again, and the level fits the route."
+    }
+  },
+  "2016-duke-math-meet-individual-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically the roots are 2.4142, 1.6180, -0.6180, -0.4142.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2016_indiv.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200. Solved again, and the level fits the route."
+    }
+  },
+  "2016-duke-math-meet-individual-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "84/28 = 3; a sum over all pairs by computer agrees.",
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000. Solved again, and the level fits the route."
+    }
+  },
+  "2015-duke-math-meet-individual-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both examples were checked by hand: each observer sees exactly one walk and no moment is unwatched.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2015_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400. Solved again, and the level fits the route."
+    }
+  },
+  "2014-duke-math-meet-individual-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "6 + 3 + 12 = 21.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2014_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900. Solved again, and the level fits the route."
+    }
+  },
+  "2014-duke-math-meet-individual-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The decomposition was found and checked by computer.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2014_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200. Solved again, and the level fits the route."
+    }
+  },
+  "2014-duke-math-meet-individual-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A computer search over all ratios finds the length 7.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2014_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100. Solved again, and the level fits the route."
+    }
+  },
+  "2014-duke-math-meet-individual-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computed by recursion on the number of floors: 14 drops.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2014_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900. Solved again, and the level fits the route."
+    }
+  },
+  "2014-duke-math-meet-individual-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The seven groups were checked by computer: any two share exactly two students.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2014_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2700,
+      "elo": 2700,
+      "reason": "Keep 2700. Solved again, and the level fits the route."
+    }
+  },
+  "2013-duke-math-meet-individual-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "62 * 63/2 = 1953 and 63 * 64/2 = 2016.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2013_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Keep 1100. Solved again, and the level fits the route."
+    }
+  },
+  "2013-duke-math-meet-individual-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Added step by step by computer: 667 + 4 = 671.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2013_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300. Solved again, and the level fits the route."
+    }
+  },
+  "2013-duke-math-meet-individual-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically 0.704771; a count of grid points agrees.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2013_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Keep 1700. Solved again, and the level fits the route."
+    }
+  },
+  "2013-duke-math-meet-individual-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A computer search over all triples finds only 16, 64, 64.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2013_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400. Solved again, and the level fits the route."
+    }
+  },
+  "2012-duke-math-meet-individual-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2 of 6 orders.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2012_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 900,
+      "reason": "Keep 900. Solved again, and the level fits the route."
+    }
+  },
+  "2012-duke-math-meet-individual-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "24 * 0.5 = 12 and 2 * 6 - 1 = 11.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2012_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Keep 1500. Solved again, and the level fits the route."
+    }
+  },
+  "2012-duke-math-meet-individual-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The 6th power of the cube's matrix gives 183/729 = 61/243.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2012_Individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100. Solved again, and the level fits the route."
+    }
+  },
+  "2009-duke-math-meet-individual-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked for n = 3 and n = 4 by listing.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2009_individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200. Solved again, and the level fits the route."
+    }
+  },
+  "2009-duke-math-meet-individual-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Counted by computer over all placements: 26.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2009_individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200. Solved again, and the level fits the route."
+    }
+  },
+  "2009-duke-math-meet-individual-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The corner (0, 0) lies well inside: 100/10 + 961/31 = 41 < 2009, so the rectangle is inside the ellipse.",
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900. Solved again, and the level fits the route."
+    }
+  },
+  "2009-duke-math-meet-individual-9": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The example was checked: the sums without one element are all divisible by 8.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2009_individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400. Solved again, and the level fits the route."
+    }
+  },
+  "2008-duke-math-meet-individual-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "250000 * 1.1 * 1.05 * 0.95 * 0.85 * 0.8 = 186532.5 in any order.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2008_individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1000,
+      "elo": 1000,
+      "reason": "Keep 1000. Solved again, and the level fits the route."
+    }
+  },
+  "2008-duke-math-meet-individual-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically 1.033641.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2008_individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000. Solved again, and the level fits the route."
+    }
+  },
+  "2008-duke-math-meet-individual-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "4 pi * 400 * 3/50 = 96 pi. The large center is at most 7.08 from the middle, and 7.08 + 5 < 20.",
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Keep 1700. Solved again, and the level fits the route."
+    }
+  },
+  "2008-duke-math-meet-individual-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computed with coordinates: 0.877058.",
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900. Solved again, and the level fits the route."
+    }
+  },
+  "2008-duke-math-meet-individual-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "3/5 = 1/4 + (1/4)(3/5) + (1/2)(2/5).",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2008_individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200. Solved again, and the level fits the route."
+    }
+  },
+  "2007-duke-math-meet-individual-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "18 * 17 * 16/(32 * 31 * 30) = 51/310.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2007_individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Keep 1100. Solved again, and the level fits the route."
+    }
+  },
+  "2007-duke-math-meet-individual-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2 * 5/pi^2 = 1.013212.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2007_individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200. Solved again, and the level fits the route."
+    }
+  },
+  "2007-duke-math-meet-individual-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "p = 0.09 + 0.42 p gives p = 9/58.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2007_individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800. Solved again, and the level fits the route."
+    }
+  },
+  "2007-duke-math-meet-individual-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All four values were put into the equation numerically.",
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800. Solved again, and the level fits the route."
+    }
+  },
+  "2007-duke-math-meet-individual-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates for BC = 36 and BC = 6 both give 18.103448.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2007_individual.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200. Solved again, and the level fits the route."
+    }
   }
 }
