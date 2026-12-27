@@ -40,7 +40,7 @@ No rating changes: ratings that look odd are only listed for the owner. Other ch
 What is next, in the owner's order:
 1. *The missing steps of the 1,253 HMMT, BMT, AHSME and Duke problems* (`claude/solutions-a`). Done. Every problem has its `steps` in the register, and every geometry problem has a figure or a reason why it needs none. The rating step of those with an author estimate says `not done`, since the ratings wait for the owner.
 2. *SMT 2011 to 2025* (176 problems). PUMaC is complete.
-3. *New contests* (`claude/solutions-a`): CMIMC (done), CHMMC (done), MMATHS (done), Girls in Math at Yale (done), ARML and ARML Local (done), BmMT (done), MBMT (done), Calgary Junior (done), then the school contests (Pascal, Cayley, Fermat, Utah, Columbus, Lehigh, UMD and others).
+3. *New contests* (`claude/solutions-a`): CMIMC (done), CHMMC (done), MMATHS (done), Girls in Math at Yale (done), ARML and ARML Local (done), BmMT (done), MBMT (done), Calgary Junior (done), then the school contests (Pascal, Cayley, Fermat, Utah, Columbus, Lehigh (done), UMD and others).
 
 Ratings that look way off are listed in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md), for the owner; none is changed.
 
@@ -53,7 +53,7 @@ Notes and drafts that are not in the repository are in the files of the owner's 
 - BmMT: all 159 problems without one (2012 to 2025). Six corrected answers (2012 Problem 7; 2014 Problems 11, 13, 18; 2017 Problems 2, 19) should still be compared with the official papers.
 - MBMT: all 197 problems without one, 2016 to 2026 (254 with their copies in the other division). 2019 Upper Algebra 6 (answer), 2024 Upper Geometry 5 (answer) and 7 (statement) should still be compared with the official papers.
 - Calgary Junior: all 126 problems without one (2004 to 2025), 2026-12-27.
-- Lehigh: 2004 to 2026 (388 problems), 2026-12-27; 1999 to 2003 are next. 2006 Problem 34 and 2018 Problem 20 (answers) and 2019 Problem 31 (statement) should still be compared with the official papers.
+- Lehigh: all 503 problems (1999 to 2026), 2026-12-27. 2006 Problem 34 and 2018 Problem 20 (answers) and 2019 Problem 31 (statement) should still be compared with the official papers.
 - AHSME 1993 to 1999: 60 problems.
 - PUMaC: 366 of 366 problems (2008 to 2025), finished by the table.
 - Columbus State: 2002 to 2007 (166 problems), 2026-12-27.

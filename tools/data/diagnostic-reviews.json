@@ -100885,5 +100885,2190 @@
       "elo": 1690,
       "reason": "Keep 1690: one letter for one logarithm."
     }
+  },
+  "2003-lehigh-math-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test03.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 500,
+      "elo": 500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test03.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-3": {
+    "subject": "geometry",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: only the inequality counts"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test03.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 800,
+      "elo": 800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand by cross multiplying.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test03.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand: both pairs fit.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test03.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-8": {
+    "subject": "geometry",
+    "verification": "Checked by hand in two ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the shape of the dead region is the problem"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test03.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-11": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test03.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1000,
+      "elo": 1000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-13": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 5/15 + 10/15 = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test03.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-16": {
+    "subject": "algebra",
+    "verification": "Checked by hand at both ends.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test03.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-17": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 4 + 6 = 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test03.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-22": {
+    "subject": "geometry",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test03.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-23": {
+    "subject": "algebra",
+    "verification": "Checked by hand with decimals.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-25": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 5/12 times 5/36.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test03.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-26": {
+    "subject": "geometry",
+    "verification": "A computer counted the lines that each circle meets: 841 in all.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the points are counted kind by kind"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-27": {
+    "subject": "algebra",
+    "verification": "A computer added the fractions exactly: 100/201.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test03.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-31": {
+    "subject": "geometry",
+    "verification": "Checked by hand for n = 5 and for the star of David, n = 6: 360.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-32": {
+    "subject": "geometry",
+    "verification": "Checked by hand with 3-4-5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: only the side lengths count"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test03.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-33": {
+    "subject": "geometry",
+    "verification": "Checked by hand: cos(A) = 11/16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test03.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-36": {
+    "subject": "geometry",
+    "verification": "A computer turned the triangle through 6000 directions: the smallest side is 4.928.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test03.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2003-lehigh-math-contest-39": {
+    "subject": "algebra",
+    "verification": "Checked by hand at k = 0, 1 and 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test03.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2002-lehigh-math-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand with decimals.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-2": {
+    "subject": "geometry",
+    "verification": "Checked by hand in two ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: one right triangle"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand for both signs.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-4": {
+    "subject": "geometry",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-7": {
+    "subject": "number theory",
+    "verification": "A computer took the gcd for n = 2 to 59: 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-9": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-10": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 1 and y = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-11": {
+    "subject": "geometry",
+    "verification": "Checked by hand with determinants.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-13": {
+    "subject": "number theory",
+    "verification": "A computer tested all sides below 60: areas 16 and 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-14": {
+    "subject": "algebra",
+    "verification": "A computer added the terms for n up to 29.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-17": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 9/16 + 1 = 25/16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-18": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 2 : 14 : 48.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-20": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 110.8 degrees on both sides, and 65.5 degrees.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-21": {
+    "subject": "number theory",
+    "verification": "A computer counted: 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-22": {
+    "subject": "algebra",
+    "verification": "Checked by hand in a second way: the roots -4/s and -4/r have the sum 8/5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-23": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 80 and 72 meters.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-25": {
+    "subject": "geometry",
+    "verification": "Checked by hand: sin 30 degrees = 1/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the number of sides is the answer"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-27": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 0.866 - 0.524.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-29": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand with the ratio 6 : 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-30": {
+    "subject": "algebra",
+    "verification": "Checked by hand with 2 and 4 numbers: -1 and -2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-32": {
+    "subject": "geometry",
+    "verification": "Checked by hand; that five points can't be joined without a crossing is a known theorem.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the number of circles is the answer"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-34": {
+    "subject": "algebra",
+    "verification": "Checked by hand with p = -3, q = 3: the sums are 5 and 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-35": {
+    "subject": "geometry",
+    "verification": "Checked by hand with A = (0,0), B = (2,0), C = (0,1), E = (2/3, 2/3).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-37": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 10 = 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-38": {
+    "subject": "algebra",
+    "verification": "A computer took the differences of the values: n = 19.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2002-lehigh-math-contest-40": {
+    "subject": "algebra",
+    "verification": "Checked by hand: x = (root 6 + root 18)/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test02.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand with an example.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-4": {
+    "subject": "geometry",
+    "verification": "Checked by hand with radius 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the diagonal of the square is the diameter"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-5": {
+    "subject": "number theory",
+    "verification": "A computer tested the scores up to 59: 1, 2, 4, 5, 8, 11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-11": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-12": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: 27 + 28 = 55.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-15": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand for all seven days.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-17": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 0, 1, 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-19": {
+    "subject": "algebra",
+    "verification": "A computer computed the fraction exactly: 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-20": {
+    "subject": "geometry",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2001-lehigh-math-contest-21": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-22": {
+    "subject": "geometry",
+    "verification": "Checked by hand: h^2 = 40 fits both circles.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-25": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the leg is 2 - root 2, and its square half is 3 - 2 root 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-26": {
+    "subject": "algebra",
+    "verification": "A computer compared the numbers.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-27": {
+    "subject": "number theory",
+    "verification": "A computer wrote out the numbers: 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-28": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 5/2 : 5/8 = 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-30": {
+    "subject": "geometry",
+    "verification": "Checked by hand: all three points have the squared distance 18 from the center.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the distances decide everything"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-32": {
+    "subject": "number theory",
+    "verification": "A computer sorted the numbers: 981.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-33": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the product of the four roots.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-34": {
+    "subject": "geometry",
+    "verification": "Checked by hand: trapezoid (1 + 1.732)/2 times 0.634 = 0.866, a third of 2.598.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-35": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 6 + 36.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2001-lehigh-math-contest-36": {
+    "subject": "geometry",
+    "verification": "Checked by hand: distance 8 from the corner and 9 from A.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the diagram is printed with Problem 35"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-37": {
+    "subject": "number theory",
+    "verification": "A computer tested n below 2000: only 56.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-38": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 16 - 9 = 7 and 64 - 54 = 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2001-lehigh-math-contest-40": {
+    "subject": "algebra",
+    "verification": "Checked by hand with decimals.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/test97.pdf"
+    ]
+  },
+  "2000-lehigh-math-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand with decimals.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/2000mathcontestexam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 500,
+      "elo": 500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/2000mathcontestexam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 500,
+      "elo": 500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/2000mathcontestexam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-4": {
+    "subject": "geometry",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-5": {
+    "subject": "geometry",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: only the inequality counts"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/2000mathcontestexam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: only slope and point count"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/2000mathcontestexam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 600,
+      "elo": 600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand with n = 1 and n = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/2000mathcontestexam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 800,
+      "elo": 800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-10": {
+    "subject": "geometry",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the best shape is the answer"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/2000mathcontestexam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1000,
+      "elo": 1000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-11": {
+    "subject": "geometry",
+    "verification": "A computer tested n from 3 to 400: 13.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: only the angles count"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/2000mathcontestexam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-12": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand with 4 and 8 teams.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/2000mathcontestexam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-14": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: every case ends after three weighings.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-16": {
+    "subject": "number theory",
+    "verification": "Checked by hand by multiplying.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/2000mathcontestexam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-17": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/2000mathcontestexam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-18": {
+    "subject": "geometry",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1000,
+      "elo": 1000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-21": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the choices of chairs: 3, so 12960 in all.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/2000mathcontestexam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-23": {
+    "subject": "geometry",
+    "verification": "Checked by hand with A = C = 45 degrees.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-25": {
+    "subject": "geometry",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/2000mathcontestexam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-27": {
+    "subject": "geometry",
+    "verification": "Checked by hand with two lines.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the common point is the answer"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/2000mathcontestexam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-28": {
+    "subject": "geometry",
+    "verification": "Checked by hand in a second way with the center.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-29": {
+    "subject": "geometry",
+    "verification": "Checked by hand by multiplying out.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: finding the lines is the problem"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/2000mathcontestexam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-30": {
+    "subject": "geometry",
+    "verification": "Checked by hand: all three sides are root 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/2000mathcontestexam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-31": {
+    "subject": "number theory",
+    "verification": "A computer computed all three values.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/2000mathcontestexam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-33": {
+    "subject": "geometry",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: only the surface formulas count"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/2000mathcontestexam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-37": {
+    "subject": "geometry",
+    "verification": "A computer followed the path in small steps: 14.4248 = 3 pi + 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2000-lehigh-math-contest-38": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: 16 times 1/16 = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-2": {
+    "subject": "geometry",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: one right triangle 3-4-5"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/1999exam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/1999exam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-5": {
+    "subject": "geometry",
+    "verification": "Checked by hand: tan 15 = 0.5/(1 + 0.866).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/1999exam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1000,
+      "elo": 1000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/1999exam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/1999exam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-10": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 128, 96, 72, 54.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/1999exam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-12": {
+    "subject": "number theory",
+    "verification": "A computer counted: 86.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/1999exam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-13": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/1999exam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1000,
+      "elo": 1000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-15": {
+    "subject": "number theory",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/1999exam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-17": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/1999exam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-19": {
+    "subject": "geometry",
+    "verification": "Checked by hand in two ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/1999exam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-22": {
+    "subject": "algebra",
+    "verification": "Checked by hand with four terms.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/1999exam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-24": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the average.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/1999exam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-26": {
+    "subject": "algebra",
+    "verification": "Checked by hand by multiplying.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/1999exam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-30": {
+    "subject": "geometry",
+    "verification": "A computer followed the two rules: 180.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-34": {
+    "subject": "number theory",
+    "verification": "A computer computed the powers: 35.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/1999exam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-35": {
+    "subject": "geometry",
+    "verification": "Checked by hand in two ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/1999exam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-37": {
+    "subject": "combinatorics",
+    "verification": "A computer followed the game: 0.42308 = 11/26.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/1999exam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "1999-lehigh-math-contest-38": {
+    "subject": "geometry",
+    "verification": "Checked by hand for all four circles.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the figure in the plane is the known 3-4-5 triangle with its incircle"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/1999exam.html"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   }
 }

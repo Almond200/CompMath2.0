@@ -8799,6 +8799,90 @@
     return planeFig({ pts: { O: [0, 0], P: [8, 0], Q, l: [-2, 0] }, quiet: ["l"], circles: [[[0, 0], 2, DIM, 1.8, ACCS]], segs: [["O", "P"], ["O", "Q", GLD, 1.8], ["P", "Q", ACC, 2]], right: [["Q", "O", "P"]], lens: [["O", "Q", "2", -1, 11], ["O", "P", "8", 1, 13]], place: { O: [-9, 13], P: [11, 5], Q: [3, -12] }, cap: "", ok: eq(dist(Q, [8, 0]) ** 2, 60) }, 470, 270);
   })();
 
+  // ---- Lehigh 1999 to 2003 -------------------------------------------------------------------------
+
+  PROB["2003-lehigh-math-contest-22"] = (() => {
+    const p = 1.4, q = Math.sqrt(4 - p * p), r = Math.sqrt(9 - q * q), s = Math.sqrt(16 - r * r);
+    return planeFig({ pts: { a: [-p, 0], b: [0, q], c: [r, 0], d: [0, -s], o: [0, 0] }, quiet: ["a", "b", "c", "d", "o"], polys: [["a b c d", DIM, ACCS]], segs: [["a", "c", GLD, 1.8], ["b", "d", GLD, 1.8]], right: [["o", "c", "b"]], lens: [["a", "o", "p", 1, 11], ["b", "o", "q", 1, 11], ["o", "c", "r", 1, 11], ["o", "d", "s", 1, 11]], cap: "The diagonals cut each other into p, q, r and s.", ok: eq(Math.hypot(p, q), 2) && eq(Math.hypot(r, s), 4) }, 380, 390);
+  })();
+
+  PROB["2003-lehigh-math-contest-33"] = (() => {
+    const A = [0, 0], B = [8, 0], t = Math.acos(11 / 16), C = [4 * Math.cos(t), 4 * Math.sin(t)];
+    return planeFig({ pts: { A, B, C }, circles: [[A, 3, DIM, 1.7], [B, 5, DIM, 1.7], [C, 1, DIM, 1.7]], polys: [["A B C", ACC, ACCS]], place: { A: [-8, 14], B: [10, 13], C: [-2, -11] }, cap: "The radii at A and B are 3 and 5.", ok: eq(dist(B, C), 6) }, 480, 370);
+  })();
+
+  PROB["2003-lehigh-math-contest-36"] = (() => {
+    const h = Math.sqrt(3), O = [0, h / 3], t = 2 * Math.PI / 3, rot = (p, k) => { const x = p[0], y = p[1] - O[1], c = Math.cos(k * t), s = Math.sin(k * t); return [x * c - y * s, O[1] + x * s + y * c]; }, q = [[-1, 0], [1, 0], [1, 2], [-1, 2]], S = [0, 1, 2].map(k => q.map(p => rot(p, k))), a = 2 * h - 1;
+    return planeFig({ pts: { a: [-a, 2], b: [a, 2], c: [0, 2 - a * h] }, quiet: ["a", "b", "c"], polys: [["a b c", GLD]], more: at => [...S.map(s => poly(s.map(at), DIM, 1.6, "none")), poly([[-1, 0], [1, 0], [0, h]].map(at), ACC, 1.9, ACCS)], cap: "Blue: the given triangle. Gold: the triangle asked for.", ok: eq(O[1] - (2 - a * h), 2 * (2 - O[1])) }, 420, 400);
+  })();
+
+  PROB["2002-lehigh-math-contest-4"] = (() => planeFig({ pts: { a: [0, 0], b: [4, 0], c: [4, 4], d: [0, 4], m: [2, 0], n: [2, 4], p: [0, 2], q: [4, 2] }, quiet: ["a", "b", "c", "d", "m", "n", "p", "q"], polys: [["a b c d", DIM]], circles: [[[2, 2], Math.SQRT2, ACC, 1.8, ACCS]], segs: [["m", "n"], ["p", "q"]], more: at => [[1, 1], [3, 1], [3, 3], [1, 3]].map(p => dot(at(p))), cap: "The area of the large square is 16.", ok: eq(Math.hypot(1, 1), Math.SQRT2) }, 340, 360))();
+
+  PROB["2002-lehigh-math-contest-11"] = (() => {
+    const x = 8 / 3, A = [0, 3], B = [4, 0], C = [x, 5], D = [-x, 5];
+    return planeFig({ pts: { A, B, C, D, o: [0, 0], u: [0, 6], v: [5, 0], w: [-3.2, 0] }, quiet: ["o", "u", "v", "w"], segs: [["w", "v", FNT, 1.4], ["o", "u", FNT, 1.4], ["D", "B", GLD, 1.6, "5 4"], ["D", "C", GLD, 1.6, "5 4"]], polys: [["A B C", ACC, ACCS]], place: { A: [-13, 6], B: [4, 17], C: [8, -9], D: [-6, -9] }, cap: "A = (0, 3), B = (4, 0), and C has the height 5.", ok: eq(Math.abs(4 * 2 + 3 * x) / 2, 8) }, 460, 370);
+  })();
+
+  PROB["2002-lehigh-math-contest-17"] = (() => {
+    const O = [1, 0.75];
+    return planeFig({ pts: { a: [0, 0], b: [2, 0], c: [2, 2], d: [0, 2], o: O, m: [1, 0], t: [1, 2] }, quiet: ["a", "b", "c", "d", "o", "m", "t"], circles: [[O, 1.25, DIM, 1.8]], polys: [["a b c d", ACC, ACCS]], segs: [["o", "a", GLD, 1.8], ["o", "t", GLD, 1.8], ["o", "m", GLD, 1.4, "5 4"]], right: [["m", "a", "o"]], lens: [["o", "a", "r", -1, 11], ["o", "t", "r", 1, 11]], more: at => [dot(at(O))], cap: "The square has side 2.", ok: eq(dist(O, [0, 0]), 1.25) }, 380, 400);
+  })();
+
+  PROB["2002-lehigh-math-contest-27"] = (() => {
+    const h = Math.sqrt(3), A = [0, 0], B = [2, 0], C = [1, h], M = [1, 0], P = onC(A, 1, -60), arc = Array.from({ length: 31 }, (_, i) => onC(A, 1, -60 + 2 * i));
+    return planeFig({ pts: { A, B, C, M, P }, circles: [[A, 1, DIM, 1.7]], polys: [["A B C", DIM]], segs: [["A", "P", GLD, 1.7], ["B", "P", ACC, 1.8]], right: [["P", "A", "B"]], more: at => [poly([...arc, B].map(at), ACC, 1.8, ACCS)], place: { A: [-11, -4], B: [13, 4], C: [0, -12], M: [9, -9], P: [2, 17] }, cap: "The area of the blue region is asked for.", ok: eq(dist(B, P), h) }, 400, 400);
+  })();
+
+  PROB["2002-lehigh-math-contest-35"] = (() => {
+    const A = [0, 0], B = [6, 0], C = [1.3, 4.6], D = [3, 0], F = add(mul(B, 2 / 3), mul(C, 1 / 3)), E = add(mul(B, 1 / 3), mul(C, 2 / 3)), G = lineInt(A, E, C, D);
+    return planeFig({ pts: { A, B, C, D, E, F, G }, polys: [["A B C", DIM, ACCS]], segs: [["A", "E", ACC, 1.8], ["C", "D", ACC, 1.8], ["D", "F", GLD, 1.8]], place: { A: [-10, 14], B: [10, 14], C: [0, -12], D: [0, 18], E: [12, -6], F: [12, -6], G: [-13, 0] }, cap: "F is the midpoint of BE. Not drawn to scale.", ok: eq(dist(G, C), dist(G, D)) }, 440, 370);
+  })();
+
+  PROB["2001-lehigh-math-contest-22"] = (() => {
+    const h = Math.sqrt(40);
+    return planeFig({ pts: { a: [-9, h], b: [9, h], c: [-3, h], d: [3, h], o: [0, 0], m: [0, h] }, quiet: ["a", "b", "c", "d", "o", "m"], circles: [[[0, 0], 11, DIM, 1.8], [[0, 0], 7, DIM, 1.8]], segs: [["a", "b", ACC, 2.1], ["o", "m", GLD, 1.6], ["o", "d", GLD, 1.7], ["o", "b", GLD, 1.7]], right: [["m", "o", "b"]], more: at => [dot(at([-3, h])), dot(at([3, h])), dot(at([0, 0]))], lens: [["o", "b", "11", 1, 12], ["o", "m", "h", -1, 11], ["c", "m", "k", -1, 11], ["m", "d", "k", -1, 11], ["d", "b", "2k", -1, 11], ["a", "c", "2k", -1, 11]], cap: "The radii are 7 and 11.", ok: eq(Math.hypot(9, h), 11) && eq(Math.hypot(3, h), 7) }, 400, 420);
+  })();
+
+  PROB["2001-lehigh-math-contest-25"] = (() => {
+    const l = 2 - Math.SQRT2, s = Math.SQRT1_2;
+    return planeFig({ pts: { a: [-1, -1], b: [1, -1], c: [1, 1], d: [-1, 1], p: [1 - l, 1], q: [1, 1 - l], o: [0, 0] }, quiet: ["a", "b", "c", "d", "p", "q", "o"], polys: [["a b c d", DIM], ["p c q", ACC, ACCS]], circles: [[[0, 0], 1, DIM, 1.8]], segs: [["o", "c", GLD, 1.6, "5 4"]], more: at => [dot(at([0, 0])), dot(at([s, s]))], cap: "", ok: eq(dist([1 - l, 1], [1, 1 - l]) / 2, Math.SQRT2 - 1) }, 340, 340);
+  })();
+
+  PROB["2001-lehigh-math-contest-34"] = (() => {
+    const v = i => onC([0, 0], 1, 60 * i), h = Math.sqrt(3) / 2, y = Math.sqrt(3) - 1.5, T = [0, Math.sqrt(3)], w = Math.sqrt(3) / 2;
+    return planeFig({ pts: { a: v(0), b: v(1), c: v(2), d: v(3), e: v(4), f: v(5), t: T, p: [-w, T[1] - 1.5], q: [w, T[1] - 1.5] }, quiet: ["a", "b", "c", "d", "e", "f", "t", "p", "q"], polys: [["b c p q", "none", ACCS], ["a b c d e f", DIM]], segs: [["p", "q", ACC, 2.1], ["b", "t", GLD, 1.6, "5 4"], ["c", "t", GLD, 1.6, "5 4"]], lens: [["p", "q", "s", 1, 13], ["b", "c", "1", 1, 12]], cap: "", ok: eq(y, T[1] - 1.5) && eq(w * w * 4 - 1, 2) }, 400, 440);
+  })();
+
+  PROB["2000-lehigh-math-contest-25"] = (() => {
+    const R = Math.sqrt(18), T = [0, 3], P = [3, 3];
+    return planeFig({ pts: { O: [0, 0], T, P }, circles: [[[0, 0], R, DIM, 1.8], [[0, 0], 3, DIM, 1.8, ACCS]], segs: [["O", "T", GLD, 1.8], ["O", "P", GLD, 1.8], ["T", "P", ACC, 2.1]], right: [["T", "O", "P"]], place: { O: [-10, 12], T: [-5, -11], P: [12, -7] }, lens: [["O", "T", "3", -1, 11]], cap: "", ok: eq(dist([0, 0], P), R) }, 380, 390);
+  })();
+
+  PROB["2000-lehigh-math-contest-30"] = (() => {
+    const h = Math.sqrt(3), A = [4 * h, 0], B = [0, 0], C = [0, 4], P = [h, 0], Q = [0, 2], R = [1.5 * h, 2.5];
+    return planeFig({ pts: { A, B, C, P, Q, R }, polys: [["A B C", DIM], ["P Q R", ACC, ACCS]], right: [["B", "A", "C"]], arcs: [["A", "C", "B", 34, "30°"]], lens: [["B", "Q", "2", 1, 11], ["Q", "C", "2", 1, 11]], place: { A: [10, 13], B: [-10, 14], C: [-6, -10], P: [0, 18], Q: [-12, 4], R: [8, -10] }, cap: "", ok: eq(dist(P, R), dist(P, Q)) && eq(dist(Q, R), dist(P, Q)) }, 480, 330);
+  })();
+
+  PROB["2000-lehigh-math-contest-37"] = (() => {
+    const arc = (c, p) => { const r = dist(c, p), a = Math.atan2(p[1] - c[1], p[0] - c[0]) * 180 / Math.PI; return Array.from({ length: 46 }, (_, i) => onC(c, r, a - 2 * i)); }, a1 = arc([2, 0], [1, 1]), a2 = arc([5, 0], [3, 1]), a3 = arc([7, 0], [6, 2]), path = [...a1, ...a2, ...a3];
+    return planeFig({ pts: { a: [0, 0], b: [2, 0], c: [2, 3], d: [0, 3], x: [-0.4, 0], y: [10, 0], p: [1, 1], u: [1, 0], q: [3, 1], r: [6, 2], s: [9, 1], v: [9, 0], e: [5, 0], f: [7, 0] }, quiet: ["a", "b", "c", "d", "x", "y", "p", "u", "q", "r", "s", "v", "e", "f"], polys: [["a b c d", DIM]], more: at => [poly([[1, 0], ...path, [9, 0]].map(at), "none", 0, ACCS), pline(path.map(at), ACC, 2.1), ...[[1, 1], [3, 1], [6, 2], [9, 1]].map(p => dot(at(p), ACC))], segs: [["x", "y"], ["p", "u", GLD, 1.4], ["p", "b", GLD, 1.4], ["b", "q", GLD, 1.4], ["q", "e", GLD, 1.4], ["e", "r", GLD, 1.4], ["r", "f", GLD, 1.4], ["f", "s", GLD, 1.4], ["s", "v", GLD, 1.4]], cap: "The path of the point (1, 1), and the rectangle at the start.", ok: eq(a1[45][0], 3) && eq(a2[45][1], 2) && eq(a3[45][0], 9) }, 520, 260);
+  })();
+
+  PROB["1999-lehigh-math-contest-5"] = (() => {
+    const D = [0, 0], C = [1, 0], B = [1, 1], A = [0, 1], E = [0.5, 1 + Math.sqrt(3) / 2];
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C D", DIM], ["A B E", ACC, ACCS]], segs: [["E", "C", GLD, 1.9], ["E", "D", GLD, 1.9]], place: { A: [-13, 2], B: [13, 2], C: [9, 14], D: [-9, 14], E: [0, -12] }, cap: "", ok: eq(dist(A, E), 1) && eq(dist(B, E), 1) }, 300, 440);
+  })();
+
+  PROB["1999-lehigh-math-contest-19"] = (() => {
+    const v = [onC([0, 0], 1, 30), onC([0, 0], 1, 150), [0, -1]], arc = Array.from({ length: 61 }, (_, i) => onC([0, 0], 1, 30 + 2 * i));
+    return planeFig({ pts: { a: v[0], b: v[1], c: v[2], o: [0, 0] }, quiet: ["a", "b", "c", "o"], circles: [[[0, 0], 1, DIM, 1.8]], polys: [["a b c", DIM]], more: at => [poly(arc.map(at), ACC, 1.8, ACCS), dot(at([0, 0]))], segs: [["o", "a", GLD, 1.7], ["o", "b", GLD, 1.7]], lens: [["o", "a", "1", 1, 11], ["o", "b", "1", -1, 11]], arcs: [["o", "a", "b", 20, ""]], cap: "", ok: eq(dist(v[0], v[1]), Math.sqrt(3)) }, 360, 380);
+  })();
+
+  PROB["1999-lehigh-math-contest-35"] = (() => {
+    const q = 2, r = 0.5;
+    return planeFig({ pts: { O: [0, 0], Q: [q, 1], R: [r, -1], a: [-1.8, 1], b: [3, 1], c: [-1.8, -1], d: [3, -1] }, quiet: ["a", "b", "c", "d"], circles: [[[0, 0], 1, DIM, 1.8, ACCS]], segs: [["a", "b"], ["c", "d"], ["Q", "R", ACC, 2.1], ["O", "Q", GLD, 1.7], ["O", "R", GLD, 1.7]], place: { O: [-11, 4], Q: [2, -12], R: [2, 18] }, cap: "Q = (x₂, 1) and R = (x₁, −1)", ok: eq((q + r) / Math.hypot(q - r, 2), 1) }, 470, 300);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
