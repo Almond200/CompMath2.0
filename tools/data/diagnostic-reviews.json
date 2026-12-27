@@ -11624,15 +11624,20 @@
   },
   "2012-fermat-contest-15": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "5·7 + 4·6 + 3·5 + 2·4 + 1·3 = 85 (D).",
-    "sources": [],
+    "verification": "By hand: 35 + 24 + 15 + 8 + 3 = 85.",
     "ratingReview": {
-      "previous": 500,
+      "previous": 1100,
       "elo": 1100,
-      "reason": "500 to 1100. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+      "reason": "Keep 1100: layers that get smaller."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
     }
   },
   "2005-fermat-contest-18": {
@@ -71535,6 +71540,1122 @@
       "previous": 1920,
       "elo": 1920,
       "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2009-fermat-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand: 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: one power and a sum."
+    }
+  },
+  "2009-fermat-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand: 14.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 620,
+      "elo": 620,
+      "reason": "Keep 620: a small equation."
+    }
+  },
+  "2009-fermat-contest-4": {
+    "subject": "algebra",
+    "verification": "By hand with decimals.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: roots of fractions of squares."
+    }
+  },
+  "2009-fermat-contest-6": {
+    "subject": "geometry",
+    "verification": "By hand in two ways from the printed picture: 46.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: the missing cubes column by column."
+    }
+  },
+  "2009-fermat-contest-9": {
+    "subject": "combinatorics",
+    "verification": "By hand from the printed grid.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: a bound and an example."
+    }
+  },
+  "2009-fermat-contest-10": {
+    "subject": "geometry",
+    "verification": "By hand: both triangles fit.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two right triangles with one ladder."
+    }
+  },
+  "2009-fermat-contest-15": {
+    "subject": "algebra",
+    "verification": "By hand: 82 + 18 = 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: percents of two groups."
+    }
+  },
+  "2009-fermat-contest-17": {
+    "subject": "geometry",
+    "verification": "By hand: 23.77.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: a radius from a perimeter."
+    }
+  },
+  "2009-fermat-contest-20": {
+    "subject": "geometry",
+    "verification": "By hand: 0.927.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: a chord at half the side."
+    }
+  },
+  "2009-fermat-contest-25": {
+    "subject": "geometry",
+    "verification": "By computer: the three circles meet in pairs at the distance 7.303 from the axis.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2220,
+      "elo": 2220,
+      "reason": "Keep 2220: coordinates and one symmetry."
+    }
+  },
+  "2010-fermat-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: two whole numbers from fractions."
+    }
+  },
+  "2010-fermat-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: what percent means."
+    }
+  },
+  "2010-fermat-contest-3": {
+    "subject": "algebra",
+    "verification": "By hand: 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 700,
+      "elo": 700,
+      "reason": "Keep 700: three lengths in a row."
+    }
+  },
+  "2010-fermat-contest-4": {
+    "subject": "algebra",
+    "verification": "By hand: 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: putting in a negative number."
+    }
+  },
+  "2010-fermat-contest-8": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 7/12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: parts of two halves."
+    }
+  },
+  "2010-fermat-contest-9": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 32.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a rule used twice."
+    }
+  },
+  "2010-fermat-contest-13": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 60.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a total without a part."
+    }
+  },
+  "2010-fermat-contest-18": {
+    "subject": "geometry",
+    "verification": "By hand with the widths 0.5 and 1 and the heights 0.5 and 2: 2, 3, 5 and 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: opposite rectangles."
+    }
+  },
+  "2010-fermat-contest-20": {
+    "subject": "geometry",
+    "verification": "By hand: the eight points are listed.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the possible places are the question"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: distances in pairs."
+    }
+  },
+  "2010-fermat-contest-22": {
+    "subject": "geometry",
+    "verification": "By computer with coordinates: 18.358.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: three perpendicular steps."
+    }
+  },
+  "2011-fermat-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: the order of operations."
+    }
+  },
+  "2011-fermat-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: cancelling y."
+    }
+  },
+  "2011-fermat-contest-3": {
+    "subject": "geometry",
+    "verification": "By hand: 64.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a side from an area."
+    }
+  },
+  "2011-fermat-contest-5": {
+    "subject": "geometry",
+    "verification": "By hand: 180.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: three angles on a line."
+    }
+  },
+  "2011-fermat-contest-6": {
+    "subject": "algebra",
+    "verification": "By hand: 720.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: the middle of three integers."
+    }
+  },
+  "2011-fermat-contest-10": {
+    "subject": "geometry",
+    "verification": "By hand: the areas add up to 121.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: sides by subtracting."
+    }
+  },
+  "2011-fermat-contest-13": {
+    "subject": "algebra",
+    "verification": "By hand: 50.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: a ratio, then a difference."
+    }
+  },
+  "2011-fermat-contest-15": {
+    "subject": "algebra",
+    "verification": "By hand: both neighbours were tested.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a difference of neighbouring squares."
+    }
+  },
+  "2011-fermat-contest-16": {
+    "subject": "geometry",
+    "verification": "By hand with 3 and 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: the slope of one line."
+    }
+  },
+  "2011-fermat-contest-18": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: right triangles cut in half."
+    }
+  },
+  "2011-fermat-contest-19": {
+    "subject": "geometry",
+    "verification": "By hand: 42.25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: a chord and the part beyond it."
+    }
+  },
+  "2011-fermat-contest-21": {
+    "subject": "algebra",
+    "verification": "By hand: 10990.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: the row of a number."
+    }
+  },
+  "2011-fermat-contest-22": {
+    "subject": "algebra",
+    "verification": "By computer over all pairs: 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: a fraction that simplifies."
+    }
+  },
+  "2011-fermat-contest-24": {
+    "subject": "algebra",
+    "verification": "By hand: both sets of sums were checked.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: the order of six sums."
+    }
+  },
+  "2011-fermat-contest-25": {
+    "subject": "geometry",
+    "verification": "By computer over all points of the circle: 22.07.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2220,
+      "elo": 2220,
+      "reason": "Keep 2220: the tightest point of a circle."
+    }
+  },
+  "2012-fermat-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand: 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 670,
+      "elo": 670,
+      "reason": "Keep 670: a small equation."
+    }
+  },
+  "2012-fermat-contest-3": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 40.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a line and an isosceles triangle."
+    }
+  },
+  "2012-fermat-contest-4": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 5/3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 620,
+      "elo": 620,
+      "reason": "Keep 620: two sums multiplied."
+    }
+  },
+  "2012-fermat-contest-5": {
+    "subject": "geometry",
+    "verification": "By hand with the side 20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a quarter of a square."
+    }
+  },
+  "2012-fermat-contest-6": {
+    "subject": "algebra",
+    "verification": "By hand: 120.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: four numbers around their mean."
+    }
+  },
+  "2012-fermat-contest-7": {
+    "subject": "geometry",
+    "verification": "By hand: 48.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a perimeter in squares."
+    }
+  },
+  "2012-fermat-contest-8": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: terms that cancel."
+    }
+  },
+  "2012-fermat-contest-9": {
+    "subject": "algebra",
+    "verification": "By hand: 165.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: back to the first height."
+    }
+  },
+  "2012-fermat-contest-10": {
+    "subject": "algebra",
+    "verification": "By hand: 64.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a sum of exponents."
+    }
+  },
+  "2012-fermat-contest-12": {
+    "subject": "geometry",
+    "verification": "By hand: 360.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: angles around one point."
+    }
+  },
+  "2012-fermat-contest-16": {
+    "subject": "algebra",
+    "verification": "By hand: 40%.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: the number of men stays."
+    }
+  },
+  "2012-fermat-contest-19": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: an area from coordinates."
+    }
+  },
+  "2012-fermat-contest-20": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 0.25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: the ratio of two speeds."
+    }
+  },
+  "2012-fermat-contest-24": {
+    "subject": "geometry",
+    "verification": "By computer: the largest distance from all four sides is 1.098.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2140,
+      "elo": 2140,
+      "reason": "Keep 2140: which sides stop the circle."
+    }
+  },
+  "2012-fermat-contest-25": {
+    "subject": "number theory",
+    "verification": "By computer: the product of the two numbers has 408 digits.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2320,
+      "elo": 2320,
+      "reason": "Keep 2320: carries, then two counts of digits."
+    }
+  },
+  "2013-fermat-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 68.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: two squares and a half."
+    }
+  },
+  "2013-fermat-contest-3": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 105.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two known angles."
+    }
+  },
+  "2013-fermat-contest-5": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 35.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: two lengths that overlap."
+    }
+  },
+  "2013-fermat-contest-6": {
+    "subject": "algebra",
+    "verification": "By hand: 40.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: putting in two numbers."
+    }
+  },
+  "2013-fermat-contest-9": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two savings and one total."
+    }
+  },
+  "2013-fermat-contest-10": {
+    "subject": "geometry",
+    "verification": "By hand: 36.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: half of a square."
+    }
+  },
+  "2013-fermat-contest-11": {
+    "subject": "algebra",
+    "verification": "By hand: 124.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a fraction of the rest."
+    }
+  },
+  "2013-fermat-contest-12": {
+    "subject": "combinatorics",
+    "verification": "By hand for all ten.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: powers and signs."
+    }
+  },
+  "2013-fermat-contest-14": {
+    "subject": "algebra",
+    "verification": "By hand: 25 + 30 + 45 = 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: a ratio of parts."
+    }
+  },
+  "2013-fermat-contest-16": {
+    "subject": "geometry",
+    "verification": "By hand: 18.38.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: a diagonal measured in squares."
+    }
+  },
+  "2013-fermat-contest-17": {
+    "subject": "algebra",
+    "verification": "By hand: 28 to 32.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: five integers around their middle."
+    }
+  },
+  "2013-fermat-contest-21": {
+    "subject": "geometry",
+    "verification": "By hand: 360.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: areas that give the lengths."
     }
   }
 }

@@ -9075,4 +9075,10 @@
     const pts = { A: [5, 3], B: [1, -1], G: [-1.4, 0], H: [6.6, 0], J: [0, -2.2], K: [0, 4.6] };
     return planeFig({ pts, quiet: ["G", "H", "J", "K"], names: { A: "(5, 3)", B: "(1, -1)" }, segs: [["G", "H", FNT, 1.6], ["J", "K", FNT, 1.6]], mark: ["A", "B"], place: { A: [0, -12], B: [22, 16] }, cap: "The two points on the graph paper.", ok: eq(dist(pts.A, pts.B), 4 * Math.SQRT2) }, 340, 300, 20);
   })();
+
+  // ---- Fermat 2009 to 2013 ----------------------------------------------------------------------
+  PROB["2013-fermat-contest-10"] = (() => {
+    const pts = { P: [0, 4], Q: [4, 4], R: [4, 0], S: [0, 0], M: [2, 4], N: [2, 0] };
+    return planeFig({ pts, polys: [["P Q R S", ACC, "none", 2]], segs: [["M", "N", ACC, 2]], cap: "Square PQRS with the midpoints M and N.", ok: eq(dist(pts.P, pts.M), dist(pts.M, pts.Q)) && eq(dist(pts.S, pts.N), dist(pts.N, pts.R)) }, 300, 290, 34);
+  })();
 })();
