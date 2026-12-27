@@ -388,6 +388,10 @@ for (const slug of ['2010-pumac-division-a-geometry-2', '2010-pumac-division-b-g
 check('2010-pumac-division-a-geometry-8', '1', 'Correct');
 check('2010-pumac-division-a-geometry-8', '4', 'Correct');
 check('2011-smt-algebra-4', 'exp(402.2pi)', 'Correct');
+check('2021-smt-combinatorics-7', '1/2021', 'Correct');
+check('2021-smt-combinatorics-7', '2021', 'Correct');
+check('2021-smt-general-13', '90', 'Correct');
+check('2021-smt-general-13', '30', 'Incorrect');
 check('2011-smt-algebra-10', '16', 'Correct');
 check('2012-smt-geometry-3', 'sqrt(3)/2', 'Correct');
 check('2012-smt-geometry-3', '3/2', 'Incorrect');
