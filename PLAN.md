@@ -57,7 +57,7 @@ Notes and drafts that are not in the repository are in the files of the owner's 
 - UMD Part I: 2018 to 2026 (70 problems), 2026-12-27; 1998 to 2017 are next.
 - AHSME 1993 to 1999: 60 problems.
 - PUMaC: 366 of 366 problems (2008 to 2025), finished by the table.
-- Columbus State: 2002 to 2007 (166 problems), 2026-12-27.
+- Columbus State: 2002 to 2013 (317 problems), 2026-12-27.
 - Utah State: all of it, 2009 to 2020 (419 problems), 2026-12-27.
 - Fermat: all of it, 1998 to 2026 (360 problems, the shared ones came with Pascal and Cayley), 2026-12-27.
 - Cayley: all of it, 1998 to 2026 (437 problems), 2026-12-27.

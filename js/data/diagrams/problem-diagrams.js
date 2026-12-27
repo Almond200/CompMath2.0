@@ -10131,4 +10131,41 @@
     pts.L1 = [-6, -2.4]; pts.L2 = [6, 2.4]; segs.push(["L1", "L2", GLD, 1.8, "6 4"]);
     return planeFig({ pts, quiet: Object.keys(pts), segs, place: {}, cap: "The graph of 9x² − 4y² = 36 with one line y = mx that meets it.", ok: eq(9 * 4, 36) }, 330, 360, 20);
   })();
+
+  // ---- Columbus State 2008 to 2010 --------------------------------------------------------------
+  PROB["2008-columbus-state-tournament-10"] = (() => {
+    const pts = { A: [0, 0], B: [26, 0], C: [0, 16], D: [26, 24], P: [26 * 2 / 5, 9.6] };
+    return planeFig({ pts, quiet: Object.keys(pts), segs: [["A", "B", FNT, 1.8], ["A", "C", ACC, 3], ["B", "D", ACC, 3], ["A", "D", GLD, 1.8], ["B", "C", GLD, 1.8]], mark: ["P"], lens: [["A", "C", "16 ft", -1, 26], ["B", "D", "24 ft", 1, 26], ["A", "B", "13 ft", 1, 16]], cap: "The two poles and the wires (not to scale).", ok: eq(24 * 0.4, 9.6) }, 380, 290, 48);
+  })();
+  PROB["2008-columbus-state-tournament-39"] = (() => {
+    const s = 27.98, pts = { A: [0, 0], B: [s, 0], C: [s, s], D: [0, s], X: [8.6, 5.05] };
+    return planeFig({ pts, polys: [["A B C D", ACC, "none", 2.2]], segs: [["X", "A", FNT, 1.7], ["X", "B", FNT, 1.7], ["X", "C", FNT, 1.7], ["X", "D", GLD, 1.8, "5 4"]], place: { A: [-12, 12], B: [12, 12], C: [12, -8], D: [-12, -8], X: [16, 2] }, lens: [["X", "B", "20", 1, 11], ["X", "C", "30", 1, 13], ["A", "X", "10", 1, 11]], cap: "The square with the point X inside.", ok: Math.abs(Math.hypot(8.6, 5.05) - 10) < 0.05 }, 310, 310, 32);
+  })();
+  PROB["2009-columbus-state-tournament-24"] = (() => {
+    const r = d => d * Math.PI / 180, pts = { O: [0, 0], A: [4 * Math.cos(r(60)), 4 * Math.sin(r(60))], B: [4.2 * Math.cos(r(20)), -4.2 * Math.sin(r(20))], N: [0, 2.6], E: [3, 0] };
+    return planeFig({ pts, quiet: Object.keys(pts), names: { N: "N", E: "E" }, segs: [["O", "N", FNT, 1.4, "4 4"], ["O", "E", FNT, 1.4, "4 4"], ["O", "A", ACC, 2.2], ["O", "B", ACC, 2.2], ["A", "B", GLD, 1.8, "6 4"]], arcs: [["O", "N", "A", 40, "30°"], ["O", "E", "B", 52, "20°"]], cap: "The two courses from the airport. The dashed lines point north and east.", ok: eq(Math.hypot(...pts.A), 4) }, 340, 330, 30);
+  })();
+  PROB["2009-columbus-state-tournament-26"] = (() => {
+    const c = [100, 205, 330].map(d => [Math.cos(d * Math.PI / 180), Math.sin(d * Math.PI / 180)]), sum = (p, q) => [p[0] + q[0], p[1] + q[1]];
+    const pts = { O: [0, 0], A: sum(c[0], c[1]), B: sum(c[1], c[2]), C: sum(c[2], c[0]) };
+    return planeFig({ pts, circles: c.map(p => [p, 1, ACC, 2]), place: { A: [-14, -8], B: [0, 20], C: [14, -8], O: [-13, 14] }, cap: "Three circles of radius 2 through the point O.", ok: eq(Math.hypot(pts.A[0] - c[0][0], pts.A[1] - c[0][1]), 1) }, 330, 320, 24);
+  })();
+  PROB["2009-columbus-state-tournament-28"] = (() => {
+    const pts = { X: [-4, 0], X2: [16, 0], Y: [0, -8], Y2: [0, 12], M: [6, 2] };
+    return planeFig({ pts, quiet: ["X", "X2", "Y", "Y2", "M"], circles: [[[6, 2], 8, ACC, 2.2]], segs: [["X", "X2", FNT, 1.5], ["Y", "Y2", FNT, 1.5]], cap: "The circle and the four quadrants.", ok: 40 < 64 }, 330, 330, 16);
+  })();
+  PROB["2010-columbus-state-tournament-5"] = (() => {
+    const pts = { A: [-1, -1], B: [1, -1], C: [1, 1], D: [-1, 1] };
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["A B C D", ACC, "none", 2.2]], circles: [[[0, 0], Math.SQRT2, FNT, 2]], lens: [["A", "B", "π", -1, 14]], cap: "The square inscribed in the circle.", ok: eq(Math.hypot(1, 1), Math.SQRT2) }, 280, 290, 20);
+  })();
+
+  // ---- Columbus State 2011 to 2013 --------------------------------------------------------------
+  PROB["2011-columbus-state-tournament-35"] = (() => {
+    const pts = { B: [0, 0], C: [26, 0], M: [13, 0], A: [100 / 26, 240 / 26] };
+    return planeFig({ pts, names: { M: "" }, polys: [["A B C", ACC, "none", 2.2]], segs: [["A", "M", GLD, 2]], quiet: ["M"], place: { A: [0, -12], B: [-12, 8], C: [12, 8] }, lens: [["A", "B", "10", 1, 14], ["A", "C", "24", -1, 14], ["B", "C", "26", 1, 16]], cap: "Triangle ABC with the median to BC.", ok: eq(Math.hypot(100 / 26, 240 / 26), 10) && eq(Math.hypot(26 - 100 / 26, 240 / 26), 24) }, 380, 210, 32);
+  })();
+  PROB["2012-columbus-state-tournament-39"] = (() => {
+    const pts = { X: [-2.6, 0], X2: [4.6, 0], Y: [0, -2.5], Y2: [0, 3.6], P: [-0.6, 3.45], Q: [4.4, -0.3] };
+    return planeFig({ pts, quiet: Object.keys(pts), circles: [[[0, 0], 2, ACC, 2.2]], segs: [["X", "X2", FNT, 1.4], ["Y", "Y2", FNT, 1.4], ["P", "Q", GLD, 2]], cap: "The circle x² + y² = 4 and the line 3x + 4y = 12.", ok: eq(3 * -0.6 + 4 * 3.45, 12) && eq(3 * 4.4 - 4 * 0.3, 12) }, 360, 310, 16);
+  })();
 })();
