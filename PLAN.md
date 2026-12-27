@@ -48,7 +48,7 @@ Notes and drafts that are not in the repository are in the files of the owner's 
 - CMIMC: all 140 problems.
 - AHSME 1993 to 1999: 60 problems.
 - PUMaC: 366 of 366 problems (2008 to 2025), finished by the table.
-- Pascal: 221 of 527 problems (1998 to 2009), 2026-12-27.
+- Pascal: 329 of 527 problems (1998 to 2015), 2026-12-27.
 - SMT: all 176 problems, 2026-12-27.
 - HMMT: all 525 problems (February 1998 to 2026 and November 2011 to 2025).
 - BMT: 83 of 83 problems (2013 to 2025).

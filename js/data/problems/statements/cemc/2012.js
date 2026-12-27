@@ -255,7 +255,7 @@ How many students chose Greek food?
 "2012-pascal-contest-5": { s: String.raw`The expression $8\times 10^5 + 4\times 10^3 + 9 \times 10 + 5$ is equal to
 
 (A) $804\,095$  (B) $804\,905$  (C) $804\,950$  (D) $840\,095$  (E) $840\,950$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2012/2012PascalContest.html" },
-"2012-pascal-contest-6": { s: String.raw`What is the difference between the largest and smallest of the numbers in the list 0.302, 0.203, 0.320, 0.032?
+"2012-pascal-contest-6": { s: String.raw`What is the difference between the largest and smallest of the numbers in the list 0.023, 0.302, 0.203, 0.320, 0.032?
 
 (A) $0.090$  (B) $0.270$  (C) $0.343$  (D) $0.288$  (E) $0.297$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2012/2012PascalContest.html" },
 "2012-pascal-contest-7": { s: String.raw`Anna walked at a constant rate. The graph shows that she walked 600 metres in 4 minutes.
@@ -269,7 +269,7 @@ If she continued walking at the same rate, how far did she walk in 6 minutes?
 
 @@fig:cemc/2012/pascal-8.png@@
 
-(A) $2.25$  (B) $2.5$  (C) $2.0$  (D) $1.5$  (E) $1.7$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2012/2012PascalContest.html" },
+(A) $2.25$  (B) $2.5$  (C) $2.0$  (D) $1.5$  (E) $1.75$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2012/2012PascalContest.html" },
 "2012-pascal-contest-9": { s: String.raw`If $y=1$ and $4x-2y+3=3x+3y$, what is the value of $x$?
 
 (A) $-2$  (B) $0$  (C) $2$  (D) $4$  (E) $8$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2012/2012PascalContest.html" },
