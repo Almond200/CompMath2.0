@@ -8197,234 +8197,465 @@
   },
   "2026-fermat-contest-1": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "2*30 = 60.",
+    "verification": "By hand: one costs 15 dollars.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: twice as many."
+    }
   },
   "2026-fermat-contest-2": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "10100/100 = 101.",
+    "verification": "By hand: 10100/100 = 101.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a common factor."
+    }
   },
   "2026-fermat-contest-3": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "1.5*24 = 36.",
+    "verification": "By hand: 1.5 * 24 = 36.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 780,
+      "elo": 780,
+      "reason": "Keep 780: one half more."
+    }
   },
   "2026-fermat-contest-4": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "3 + 5 + 16 = 24, and the pattern has period 3.",
+    "verification": "By hand: 3, 5, 16, 3, 5, 16, 3.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: numbers three places apart."
+    }
   },
   "2026-fermat-contest-5": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "16*4 = 64.",
+    "verification": "By hand: 64/4 = 16.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a power as a sum."
+    }
   },
   "2026-fermat-contest-6": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "8*1 + 4*2 = 16.",
+    "verification": "By hand: 8 * 1 + 4 * 2 = 16.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 940,
+      "elo": 940,
+      "reason": "Keep 940: bananas counted as apples."
+    }
   },
   "2026-fermat-contest-7": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "6 + 3 + 1 = 10 steps, 30/10 = 3, 6*3 = 18.",
+    "verification": "By hand from the printed graph: 18 + 9 + 3 = 30.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: bars without numbers."
+    }
   },
   "2026-fermat-contest-8": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "(2a + 3) - (2a + 3) = 0.",
+    "verification": "By hand with 1, 2, 3, 4: 5 - 5.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: four numbers around their middle."
+    }
   },
   "2026-fermat-contest-9": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "90/10 = 9 = 3^2; 6, 7, 8 and 10 are not squares.",
+    "verification": "By hand: 90 = 10 * 9 with k = 3.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: two plain squares"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: an area times a square."
+    }
   },
   "2026-fermat-contest-10": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "6/48 = 1/8.",
+    "verification": "By hand: 6 of 48 pairs.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1120,
+      "elo": 1120,
+      "reason": "Keep 1120: equal numbers on two dice."
+    }
   },
   "2026-fermat-contest-11": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "62.5*4 = 250, 1500/250 = 6.",
+    "verification": "By hand: 62.5 * 4 = 250 km/h and 1500/250 = 6.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1120,
+      "elo": 1120,
+      "reason": "Keep 1120: times from two ratios."
+    }
   },
   "2026-fermat-contest-12": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Multiples of 3 from 6 to 99: 32.",
+    "verification": "By hand: 6 = 1 + 2 + 3 up to 99 = 32 + 33 + 34.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: multiples of 3 from 6 on."
+    }
   },
   "2026-fermat-contest-13": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "8*(8 + 6 + 8) = 176.",
+    "verification": "By hand: 8 + 6 + 8 = 22.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: a slanted line between parallels."
+    }
   },
   "2026-fermat-contest-14": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Only the start 2 fits, since 2 + 28 = 30 and 4 + 28 > 31.",
+    "verification": "By hand: 2, 16 and 30 are even.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Sundays with even numbers."
+    }
   },
   "2026-fermat-contest-15": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "36 has 9 divisors.",
+    "verification": "By hand: 1, 2, 3, 4, 6, 9, 12, 18, 36.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1280,
+      "elo": 1280,
+      "reason": "Keep 1280: pairs with a fixed product."
+    }
   },
   "2026-fermat-contest-16": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "360 - 60 - 75 - 75 = 150.",
+    "verification": "By hand: 60 + 75 + 75 + 150 = 360.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1280,
+      "elo": 1280,
+      "reason": "Keep 1280: two thin isosceles triangles."
+    }
   },
   "2026-fermat-contest-17": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Folding gives 3 opposite 3, 2 opposite 8, and 1 opposite 3 for either 1: 14.",
+    "verification": "By computer: the three nets were folded and the opposite faces read off.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: opposite faces in a net."
+    }
   },
   "2026-fermat-contest-18": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The minimum is -21 and the maximum 2.",
+    "verification": "By hand: both ends occur.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: the ends of a difference."
+    }
   },
   "2026-fermat-contest-19": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "2*(3/27)*(6/26) = 2/39.",
+    "verification": "By computer over all ordered draws: 2/39.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: two balls that fit the first."
+    }
   },
   "2026-fermat-contest-20": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "S = 0 gives 4 - 6 + c + (-3 - d) = 0, so c - d = 5.",
+    "verification": "By hand with w = 0: c = 2, d = -3, and the other cells can be filled in.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1990,
+      "reason": "Keep 1990: the same total by rows and by columns."
+    }
   },
   "2026-fermat-contest-21": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "-3*9 + 12 + 27 = 12 and -3*9 - 12 + 27 = -12.",
+    "verification": "By hand: (3, 12) and (-3, -12) are on the parabola.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the two points are found with equations"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: two points opposite the origin."
+    }
   },
   "2026-fermat-contest-22": {
     "subject": "geometry",
@@ -8439,25 +8670,47 @@
   },
   "2026-fermat-contest-24": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The sum of 2t + 1 for t = 15 to 42 is 1624.",
+    "verification": "By computer over all k and m: 1624 pairs.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: an overlap that cancels."
+    }
   },
   "2026-fermat-contest-25": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "A recursion over subsets gives N = 8154.",
+    "verification": "By computer: 8154.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2220,
+      "elo": 2220,
+      "reason": "Keep 2220: cases by the last number."
+    }
   },
   "2016-utah-state-math-contest-junior-29": {
     "subject": "geometry",
@@ -76541,6 +76794,591 @@
       "previous": 1760,
       "elo": 1760,
       "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-fermat-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand: 0.33.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: two decimals added."
+    }
+  },
+  "2023-fermat-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: two small equations."
+    }
+  },
+  "2023-fermat-contest-3": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: adding like terms."
+    }
+  },
+  "2023-fermat-contest-4": {
+    "subject": "algebra",
+    "verification": "By hand: 10080.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: three factors."
+    }
+  },
+  "2023-fermat-contest-8": {
+    "subject": "algebra",
+    "verification": "By hand: 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two times over one distance."
+    }
+  },
+  "2023-fermat-contest-9": {
+    "subject": "algebra",
+    "verification": "By hand: 3000 in each.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: an equal share."
+    }
+  },
+  "2023-fermat-contest-12": {
+    "subject": "geometry",
+    "verification": "By hand: 8 pi.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: two plain shapes"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two equal areas."
+    }
+  },
+  "2023-fermat-contest-15": {
+    "subject": "algebra",
+    "verification": "By computer: the 101st term is 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: a sequence that stops changing."
+    }
+  },
+  "2023-fermat-contest-16": {
+    "subject": "combinatorics",
+    "verification": "By computer over all choices of the five special cards: 9:16 never occurs, the four others do.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: what one flip can change."
+    }
+  },
+  "2023-fermat-contest-25": {
+    "subject": "geometry",
+    "verification": "By computer: 100A is 6181.2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2023/2023FermatContest.html"
+    ],
+    "ratingReview": {
+      "previous": 2220,
+      "elo": 2220,
+      "reason": "Keep 2220: a circle on an unfolded cube."
+    }
+  },
+  "2024-fermat-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a difference of fractions."
+    }
+  },
+  "2024-fermat-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: like terms."
+    }
+  },
+  "2024-fermat-contest-3": {
+    "subject": "geometry",
+    "verification": "By hand: 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: a plain cube"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: cubes in two layers."
+    }
+  },
+  "2024-fermat-contest-5": {
+    "subject": "geometry",
+    "verification": "By hand from the printed figure.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: whole and half squares."
+    }
+  },
+  "2024-fermat-contest-7": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: only one point is reflected"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: one point in a mirror."
+    }
+  },
+  "2024-fermat-contest-8": {
+    "subject": "algebra",
+    "verification": "By hand: 60.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a power of a power."
+    }
+  },
+  "2024-fermat-contest-12": {
+    "subject": "algebra",
+    "verification": "By computer over all 120 orders: always 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: the middle number counted twice."
+    }
+  },
+  "2024-fermat-contest-14": {
+    "subject": "geometry",
+    "verification": "By hand with coordinates: AE = 2 root 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: three special triangles."
+    }
+  },
+  "2024-fermat-contest-15": {
+    "subject": "algebra",
+    "verification": "By hand: 5 hours and 5 minutes.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: full days taken out."
+    }
+  },
+  "2024-fermat-contest-19": {
+    "subject": "combinatorics",
+    "verification": "By computer: 206 of 216.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: the few small sums."
+    }
+  },
+  "2024-fermat-contest-22": {
+    "subject": "algebra",
+    "verification": "By computer over all choices: 64.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2024/2024FermatContest.html"
+    ],
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: an expression that factors."
+    }
+  },
+  "2024-fermat-contest-25": {
+    "subject": "combinatorics",
+    "verification": "By computer over all 1024 ways: 120.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2024/2024FermatContest.html"
+    ],
+    "ratingReview": {
+      "previous": 2220,
+      "elo": 2220,
+      "reason": "Keep 2220: steps of 4 up or down."
+    }
+  },
+  "2025-fermat-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand: 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: the order of operations."
+    }
+  },
+  "2025-fermat-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand: the bars add up to 100%.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a percent from a graph."
+    }
+  },
+  "2025-fermat-contest-5": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: diagonals of unit squares."
+    }
+  },
+  "2025-fermat-contest-8": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 21.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a total without a part."
+    }
+  },
+  "2025-fermat-contest-9": {
+    "subject": "algebra",
+    "verification": "By hand with 9 and -3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a difference of squares."
+    }
+  },
+  "2025-fermat-contest-10": {
+    "subject": "algebra",
+    "verification": "By hand: 186.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: two kinds of groups."
+    }
+  },
+  "2025-fermat-contest-16": {
+    "subject": "geometry",
+    "verification": "By hand: 70.06.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: a radius from an area."
+    }
+  },
+  "2025-fermat-contest-18": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: distances in the same time."
+    }
+  },
+  "2025-fermat-contest-19": {
+    "subject": "geometry",
+    "verification": "By hand: 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: a trapezoid beside the y-axis."
+    }
+  },
+  "2025-fermat-contest-20": {
+    "subject": "combinatorics",
+    "verification": "By computer over all m: 127.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2140,
+      "elo": 2140,
+      "reason": "Keep 2140: digits with a given product."
     }
   }
 }

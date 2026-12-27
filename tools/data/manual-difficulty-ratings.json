@@ -33551,15 +33551,15 @@
     ],
     "2024 Fermat Contest, Problem 1": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 3 times (5/3 - 1/3) = 3 times 4/3 = 4."
+      "Author estimate: a difference of fractions."
     ],
     "2024 Fermat Contest, Problem 2": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 4x^2 - 3x^2 = x^2 = 4."
+      "Author estimate: like terms."
     ],
     "2024 Fermat Contest, Problem 3": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): a 2 by 2 by 2 cube holds 2^3 = 8 unit cubes."
+      "Author estimate: cubes in two layers."
     ],
     "2024 Fermat Contest, Problem 4": [
       950,
@@ -33567,7 +33567,7 @@
     ],
     "2024 Fermat Contest, Problem 5": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): count the shaded small squares: 6 of 16, that is 3/8."
+      "Author estimate: whole and half squares."
     ],
     "2024 Fermat Contest, Problem 6": [
       1030,
@@ -33575,11 +33575,11 @@
     ],
     "2024 Fermat Contest, Problem 7": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): reflecting in the y-axis gives y = -3x + 6, which meets the x-axis at 2."
+      "Author estimate: one point in a mirror."
     ],
     "2024 Fermat Contest, Problem 8": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 10^n = (10^3)^20 = 10^60: n = 60."
+      "Author estimate: a power of a power."
     ],
     "2024 Fermat Contest, Problem 9": [
       1200,
@@ -33595,7 +33595,7 @@
     ],
     "2024 Fermat Contest, Problem 12": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the first two and the last two each sum to (59 - m)/2; only m = 5 splits the rest as 6 + 21 = 10 + 17."
+      "Author estimate: the middle number counted twice."
     ],
     "2024 Fermat Contest, Problem 13": [
       1370,
@@ -33603,11 +33603,11 @@
     ],
     "2024 Fermat Contest, Problem 14": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): BC = 1 and AC = 2; ACE is an isosceles right triangle, so CE = 2, AE = 2 sqrt 2, and in CDE (30 degrees at C) DE = 1, CD = sqrt 3: 2 + 2 sqrt 2 + 2 sqrt 3."
+      "Author estimate: three special triangles."
     ],
     "2024 Fermat Contest, Problem 15": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 197 hours is 8 days and 5 hours, so it is 5 hours 5 minutes after waking: yoga."
+      "Author estimate: full days taken out."
     ],
     "2024 Fermat Contest, Problem 16": [
       1780,
@@ -33623,7 +33623,7 @@
     ],
     "2024 Fermat Contest, Problem 19": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): sums 3, 4, 5 come in 1 + 3 + 6 = 10 of 216 ways: 1 - 10/216 = 0.954."
+      "Author estimate: the few small sums."
     ],
     "2024 Fermat Contest, Problem 20": [
       2050,
@@ -33635,7 +33635,7 @@
     ],
     "2024 Fermat Contest, Problem 22": [
       1930,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): ac + bd - ad - bc = (a - b)(c - d); 10 - 2 and 9 - 1 give 64, more than 9 times 7."
+      "Author estimate: an expression that factors."
     ],
     "2024 Fermat Contest, Problem 23": [
       2050,
@@ -33647,15 +33647,15 @@
     ],
     "2024 Fermat Contest, Problem 25": [
       2220,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): each ratio sqrt(a_n/a_(n - 1)) is 2 or 1/2, so each step multiplies by 4 or 1/4; from 4 to 4^5 in 10 steps needs 7 up and 3 down: C(10, 3) = 120, so 20."
+      "Author estimate: steps of 4 up or down."
     ],
     "2025 Fermat Contest, Problem 1": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 2 - 0 + 10 = 12. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the order of operations."
     ],
     "2025 Fermat Contest, Problem 2": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): Friday's bar is 20%: 0.2 times 3000 = 600."
+      "Author estimate: a percent from a graph."
     ],
     "2025 Fermat Contest, Problem 3": [
       860,
@@ -33667,7 +33667,7 @@
     ],
     "2025 Fermat Contest, Problem 5": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the sides of the tilted rectangle are sqrt 2 and 2 sqrt 2 long: area 4."
+      "Author estimate: diagonals of unit squares."
     ],
     "2025 Fermat Contest, Problem 6": [
       1030,
@@ -33679,15 +33679,15 @@
     ],
     "2025 Fermat Contest, Problem 8": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 15 times 18 - 5 times 12 = 210 over 10: 21."
+      "Author estimate: a total without a part."
     ],
     "2025 Fermat Contest, Problem 9": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 72 = (x - y)(x + y) = 12(x + y): 6."
+      "Author estimate: a difference of squares."
     ],
     "2025 Fermat Contest, Problem 10": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): m + n = 50 and 3m + 4n = 186 give n = 36, m = 14: -22."
+      "Author estimate: two kinds of groups."
     ],
     "2025 Fermat Contest, Problem 11": [
       1570,
@@ -33711,7 +33711,7 @@
     ],
     "2025 Fermat Contest, Problem 16": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the width is the height h plus 2, and h(h + 2) = 224 gives h = 14; 224 - 49 pi is about 70."
+      "Author estimate: a radius from an area."
     ],
     "2025 Fermat Contest, Problem 17": [
       1370,
@@ -33719,15 +33719,15 @@
     ],
     "2025 Fermat Contest, Problem 18": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): in the same time Morgan runs 1800 and Henri 1710; when Morgan runs 2000 Henri runs 1900: 100 m."
+      "Author estimate: distances in the same time."
     ],
     "2025 Fermat Contest, Problem 19": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the line meets y = 0 at -7/m and y = 2 at -5/m, so the area is 12/m = 3: m = 4."
+      "Author estimate: a trapezoid beside the y-axis."
     ],
     "2025 Fermat Contest, Problem 20": [
       2140,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the digits are two 5s, then 8, or 2 and 4, or three 2s, padded with 1s to at most five digits; arranging each multiset gives 127 in all: 27."
+      "Author estimate: digits with a given product."
     ],
     "2025 Fermat Contest, Problem 21": [
       1570,
@@ -33751,19 +33751,19 @@
     ],
     "2023 Fermat Contest, Problem 1": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 0.3 + 0.03 = 0.33. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: two decimals added."
     ],
     "2023 Fermat Contest, Problem 2": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): x = 2 and y = 8: 10."
+      "Author estimate: two small equations."
     ],
     "2023 Fermat Contest, Problem 3": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 5x^2 = 20."
+      "Author estimate: adding like terms."
     ],
     "2023 Fermat Contest, Problem 4": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 7 times 24 times 60 = 10080."
+      "Author estimate: three factors."
     ],
     "2023 Fermat Contest, Problem 5": [
       860,
@@ -33779,11 +33779,11 @@
     ],
     "2023 Fermat Contest, Problem 8": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): Ari takes 1.5 hours and Bri 2: 30 minutes."
+      "Author estimate: two times over one distance."
     ],
     "2023 Fermat Contest, Problem 9": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 9000 litres make 3000 a tank: 600 from A."
+      "Author estimate: an equal share."
     ],
     "2023 Fermat Contest, Problem 10": [
       1200,
@@ -33795,7 +33795,7 @@
     ],
     "2023 Fermat Contest, Problem 12": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): pi r^2/2 = 8 pi: r = 4."
+      "Author estimate: two equal areas."
     ],
     "2023 Fermat Contest, Problem 13": [
       1030,
@@ -33807,11 +33807,11 @@
     ],
     "2023 Fermat Contest, Problem 15": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 16, 9, 5, 3, 2, 2, ...: 2 is fixed, so the 101st term is 2."
+      "Author estimate: a sequence that stops changing."
     ],
     "2023 Fermat Contest, Problem 16": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the grid shows 11 ones; 9 : 16 needs five more, so every card in the chosen line would have to show 0 and flip, but every row and column shows a 1."
+      "Author estimate: what one flip can change."
     ],
     "2023 Fermat Contest, Problem 17": [
       1370,
@@ -33847,7 +33847,7 @@
     ],
     "2023 Fermat Contest, Problem 25": [
       2220,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the top face lies within 2 sqrt 2 of the centre; unfolding a side face, a point at offset u and depth v is reached when u^2 + (2 + v)^2 <= 25, and the four side regions with the top give A = 61.81: 6181, so 81."
+      "Author estimate: a circle on an unfolded cube."
     ],
     "2022 Fermat Contest, Problem 1": [
       590,
@@ -52515,87 +52515,87 @@
     ],
     "2026 Fermat Contest, Problem 1": [
       520,
-      "Author estimate: twice as many cost twice as much."
+      "Author estimate: twice as many."
     ],
     "2026 Fermat Contest, Problem 2": [
       860,
-      "Author estimate: take out a common factor."
+      "Author estimate: a common factor."
     ],
     "2026 Fermat Contest, Problem 3": [
       780,
-      "Author estimate: a 50 percent increase."
+      "Author estimate: one half more."
     ],
     "2026 Fermat Contest, Problem 4": [
       860,
-      "Author estimate: equal sums make the squares repeat."
+      "Author estimate: numbers three places apart."
     ],
     "2026 Fermat Contest, Problem 5": [
       860,
-      "Author estimate: a power as repeated addition."
+      "Author estimate: a power as a sum."
     ],
     "2026 Fermat Contest, Problem 6": [
       940,
-      "Author estimate: replace bananas by apples."
+      "Author estimate: bananas counted as apples."
     ],
     "2026 Fermat Contest, Problem 7": [
       1030,
-      "Author estimate: read a graph with an unknown scale."
+      "Author estimate: bars without numbers."
     ],
     "2026 Fermat Contest, Problem 8": [
       860,
-      "Author estimate: write four consecutive integers with one letter."
+      "Author estimate: four numbers around their middle."
     ],
     "2026 Fermat Contest, Problem 9": [
       1030,
-      "Author estimate: the area is multiplied by a perfect square."
+      "Author estimate: an area times a square."
     ],
     "2026 Fermat Contest, Problem 10": [
       1120,
-      "Author estimate: whatever the first die shows, one of eight results matches."
+      "Author estimate: equal numbers on two dice."
     ],
     "2026 Fermat Contest, Problem 11": [
       1120,
-      "Author estimate: compare distance and speed."
+      "Author estimate: times from two ratios."
     ],
     "2026 Fermat Contest, Problem 12": [
       1200,
-      "Author estimate: the sums are the multiples of 3 from 6 on."
+      "Author estimate: multiples of 3 from 6 on."
     ],
     "2026 Fermat Contest, Problem 13": [
       1200,
-      "Author estimate: one right triangle across the rectangle."
+      "Author estimate: a slanted line between parallels."
     ],
     "2026 Fermat Contest, Problem 14": [
       1200,
-      "Author estimate: Sundays alternate between odd and even dates."
+      "Author estimate: Sundays with even numbers."
     ],
     "2026 Fermat Contest, Problem 15": [
       1280,
-      "Author estimate: the product is fixed."
+      "Author estimate: pairs with a fixed product."
     ],
     "2026 Fermat Contest, Problem 16": [
       1280,
-      "Author estimate: two isosceles triangles beside an equilateral one."
+      "Author estimate: two thin isosceles triangles."
     ],
     "2026 Fermat Contest, Problem 17": [
       1370,
-      "Author estimate: opposite faces in three nets."
+      "Author estimate: opposite faces in a net."
     ],
     "2026 Fermat Contest, Problem 18": [
       1370,
-      "Author estimate: combine the extreme values of two variables."
+      "Author estimate: the ends of a difference."
     ],
     "2026 Fermat Contest, Problem 19": [
       1780,
-      "Author estimate: fix the first ball and count two orders."
+      "Author estimate: two balls that fit the first."
     ],
     "2026 Fermat Contest, Problem 20": [
       1990,
-      "Author estimate: the total by rows and by columns forces every sum to be 0."
+      "Author estimate: the same total by rows and by columns."
     ],
     "2026 Fermat Contest, Problem 21": [
       1780,
-      "Author estimate: opposite points on a parabola."
+      "Author estimate: two points opposite the origin."
     ],
     "2026 Fermat Contest, Problem 22": [
       1860,
@@ -52607,11 +52607,11 @@
     ],
     "2026 Fermat Contest, Problem 24": [
       2100,
-      "Author estimate: the overlap cancels, then count pairs."
+      "Author estimate: an overlap that cancels."
     ],
     "2026 Fermat Contest, Problem 25": [
       2220,
-      "Author estimate: place the numbers in an order that keeps the conditions simple."
+      "Author estimate: cases by the last number."
     ],
     "2026 Duke Math Meet Individual, Problem 1": [
       900,
