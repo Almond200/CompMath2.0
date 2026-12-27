@@ -98,5 +98,7 @@ window.NEW_CARD_BATCHES = [
   { label: "Fibonacci doubling and matrix series", date: "2026-11-26",
     ids: ["fibonacci-doubling", "matrix-geometric-series"] },
   { label: "Landau's Theorem", date: "2026-12-26",
-    ids: ["landaus-theorem"] }
+    ids: ["landaus-theorem"] },
+  { label: "Owner request: Trigonometric Menelaus (P89)", date: "2026-12-27",
+    ids: ["trig-menelaus"] }
 ];

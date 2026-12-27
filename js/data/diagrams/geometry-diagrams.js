@@ -2409,6 +2409,90 @@ DIAGRAMS["trig-ceva"] = [(() => {
     ]);
   })()];
 
+  // Points D, E, F on the side lines of ABC and on one line, with the two angles that each of AD, BE, CF makes at its vertex.
+  DIAGRAMS["trig-menelaus"] = [(() => {
+    const A = [196, 44], B = [52, 262], C = [306, 262], F = lerp(A, B, 0.36), E = lerp(A, C, 0.6);
+    const D = lineInt(F, E, B, C);
+    const sine = (P, Q, R) => Math.abs((Q[0] - P[0]) * (R[1] - P[1]) - (Q[1] - P[1]) * (R[0] - P[0])) / dist(P, Q) / dist(P, R);
+    const product = sine(A, B, D) / sine(A, D, C) * sine(B, C, E) / sine(B, E, A) * sine(C, A, F) / sine(C, F, B);
+    const ok = Math.abs(product - 1) < 1e-9 && D[0] > C[0];
+    return wrap(480, 300, [
+      seg(C, D, FNT, 1.5, "5 4"), poly([A, B, C], DIM, 2),
+      seg(A, D, ACC, 1.7), seg(B, E, ACC, 1.7), seg(C, F, ACC, 1.7), seg(F, D, GLD, 2.2),
+      angleArc(A, B, D, 24, GRN), angleArc(A, D, C, 34, PNK),
+      angleArc(B, C, E, 32, GRN), angleArc(B, E, A, 24, PNK),
+      angleArc(C, A, F, 24, GRN), angleArc(C, F, B, 32, PNK),
+      dot(D, GLD, 4), dot(E, GLD, 4), dot(F, GLD, 4),
+      txt(add(A, [0, -10]), "A"), txt(add(B, [-12, 8]), "B"), txt(add(C, [0, 20]), "C"),
+      txt(add(D, [4, 20]), "D", GLD), txt(add(E, [13, -7]), "E", GLD), txt(add(F, [-14, -2]), "F", GLD),
+      cap(480, 300, "D, E, F are on one line ⟺ the three ratios, sine of the green angle over sine of the pink angle, multiply to −1. The ratio at A is negative, because D is on the extension of BC." + (ok ? "" : " MISMATCH"))
+    ]);
+  })()];
+
+  BODY["trig-menelaus"] = {
+    // A line cuts the side lines with one point outside the sides (left) or three (right).
+    transversal: (() => {
+      const panel = (A, B, C, f, e) => {
+        const F = lerp(A, B, f), E = lerp(A, C, e), D = lineInt(F, E, B, C), T = [A, B, C], G = centroidOf(A, B, C);
+        const along = (P, Q, X) => ((X[0] - P[0]) * (Q[0] - P[0]) + (X[1] - P[1]) * (Q[1] - P[1])) / dist(P, Q) ** 2;
+        const outside = [along(B, C, D), along(C, A, E), along(A, B, F)].filter(t => t < 0 || t > 1).length;
+        const svg = seg(C, D, FNT, 1.4, "5 4") + (e > 1 ? seg(C, E, FNT, 1.4, "5 4") + seg(B, F, FNT, 1.4, "5 4") : "") + poly(T, DIM, 2) + seg(F, D, GLD, 2)
+          + dot(D, GLD, 4) + dot(E, GLD, 4) + dot(F, GLD, 4)
+          + txt(add(A, [0, -10]), "A") + txt(add(D, [2, e > 1 ? -10 : 20]), "D", GLD);
+        return { svg, outside, B, C, E, F };
+      };
+      const one = panel([100, 40], [36, 170], [150, 170], 0.4, 0.62), three = panel([335, 40], [285, 125], [380, 125], 1.9, 1.25);
+      const ok = one.outside === 1 && three.outside === 3;
+      return wrap(480, 230, [
+        one.svg, txt(add(one.B, [-10, 14]), "B"), txt(add(one.C, [0, 20]), "C"), txt(add(one.E, [12, -6]), "E", GLD), txt(add(one.F, [-13, 0]), "F", GLD),
+        three.svg, txt(add(three.B, [-13, 4]), "B"), txt(add(three.C, [9, -8]), "C"), txt(add(three.E, [8, 18]), "E", GLD), txt(add(three.F, [-14, 4]), "F", GLD),
+        cap(480, 230, "A line through no vertex has one of D, E, F on an extension (left) or all three (right), so one or three of the ratios are negative and their product is −1." + (ok ? "" : " MISMATCH"))
+      ]);
+    })(),
+    // Reflecting AD, BE, CF in the bisectors at A, B, C takes the gold line's points to three points of the green line.
+    reflected: (() => {
+      const A = [215, 40], B = [100, 262], C = [352, 262], E = lerp(A, C, 0.68), F = lerp(A, B, 0.36), D = lineInt(F, E, B, C);
+      const image = (P, Q, R, X) => {               // the mirror image of line PX in the bisector of angle QPR, cut with QR
+        const u = norm(sub(Q, P)), v = norm(sub(R, P)), b = norm(add(u, v)), x = sub(X, P), k = 2 * (x[0] * b[0] + x[1] * b[1]);
+        return lineInt(P, add(P, sub(mul(b, k), x)), Q, R);
+      };
+      const D1 = image(A, B, C, D), E1 = image(B, C, A, E), F1 = image(C, A, B, F);
+      const area = (P, Q, R) => (Q[0] - P[0]) * (R[1] - P[1]) - (Q[1] - P[1]) * (R[0] - P[0]);
+      const ok = Math.abs(area(D, E, F)) < 1e-6 && Math.abs(area(D1, E1, F1)) < 1e-6;
+      return wrap(480, 300, [
+        seg(D1, D, FNT, 1.4, "5 4"), poly([A, B, C], DIM, 2),
+        seg(A, D, ACC, 1.5), seg(A, D1, ACC, 1.5),
+        seg(F, D, GLD, 2.2), seg(E1, D1, GRN, 2.2),
+        angleArc(A, C, D, 34, PNK), angleArc(A, B, D1, 34, PNK),
+        dot(D, GLD, 4), dot(E, GLD, 4), dot(F, GLD, 4), dot(D1, GRN, 4), dot(E1, GRN, 4), dot(F1, GRN, 4),
+        txt(add(A, [0, -10]), "A"), txt(add(B, [4, 20]), "B"), txt(add(C, [0, 20]), "C"),
+        txt(add(D, [2, 20]), "D", GLD), txt(add(E, [6, 20]), "E", GLD), txt(add(F, [4, -10]), "F", GLD),
+        txt(add(D1, [0, 20]), "D′", GRN), txt(add(E1, [-19, 0]), "E′", GRN), txt(add(F1, [-4, 20]), "F′", GRN),
+        cap(480, 300, "AD and AD′ are mirror images in the bisector of angle A, so the pink angles are equal; the same is done at B and C. D, E, F are on one line, and so are D′, E′, F′." + (ok ? "" : " MISMATCH"))
+      ]);
+    })()
+  };
+
+  // The example: angles 60°, 45°, 75°, with angle CAD = 45° and angle CBE = 15°.
+  EXAMPLE["trig-menelaus"] = {
+    q: (() => {
+      const L = 178, s = d => Math.sin(rad(d)), B = [46, 212], C = [46 + L, 212], AB = L * s(75) / s(60), A = [B[0] + AB * Math.cos(rad(45)), B[1] - AB * s(45)];
+      const D = [B[0] + AB * s(105) / s(30), 212], E = lineInt(B, [B[0] + Math.cos(rad(15)), B[1] - s(15)], C, A), F = lineInt(D, E, A, B);
+      const angle = (P, Q, R) => Math.acos(((Q[0] - P[0]) * (R[0] - P[0]) + (Q[1] - P[1]) * (R[1] - P[1])) / dist(P, Q) / dist(P, R)) * 180 / Math.PI;
+      const ok = Math.abs(angle(A, C, D) - 45) < 1e-6 && Math.abs(angle(C, A, F) - 45) < 1e-6;
+      return wrap(480, 250, [
+        seg(C, D, FNT, 1.5, "5 4"), poly([A, B, C], DIM, 2),
+        seg(A, D, ACC, 1.7), seg(B, E, ACC, 1.7), seg(C, F, ACC, 1.7), seg(F, D, GLD, 2),
+        angleArc(A, C, D, 26, PNK), txt(add(A, [27, 37]), "45°", PNK, 11.5),
+        angleArc(B, C, E, 62, GRN), txt(add(B, [84, -8]), "15°", GRN, 11.5),
+        dot(D, GLD, 4), dot(E, GLD, 4), dot(F, GLD, 4),
+        txt(add(A, [0, -10]), "A"), txt(add(B, [-12, 8]), "B"), txt(add(C, [0, 20]), "C"),
+        txt(add(D, [0, 20]), "D", GLD), txt(add(E, [13, -7]), "E", GLD), txt(add(F, [-12, -4]), "F", GLD),
+        cap(480, 250, "The given angles at A and B, with F where line DE crosses AB. Angle ACF is wanted." + (ok ? "" : " MISMATCH"))
+      ]);
+    })()
+  };
+
   DIAGRAMS["erdos-mordell"] = [(() => {
     const P = add(add(mul(A, 0.35), mul(B, 0.33)), mul(C, 0.32));
     const f1 = foot(P, B, C), f2 = foot(P, C, A), f3 = foot(P, A, B);

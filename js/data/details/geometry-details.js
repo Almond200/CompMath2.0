@@ -3017,6 +3017,7 @@ Each side ratio in Ceva's Theorem converts into a ratio of sines by [[ratio-lemm
 - Isogonal cevians, the reflections over the angle bisectors, swap the numerators and denominators of the sine ratios, which is why trig Ceva proves that the [[symmedian-lemoine|symmedians]] meet and that the [[isogonal-conjugate|isogonal conjugate]] of a point exists.
 - Altitudes, bisectors, and symmedians concur by this one calculation.
 - With the sine addition formulas, it handles most "find the angle" concurrency problems.
+- For three points on the side lines that are collinear, instead of three lines through a point, the same product with signs is $-1$: that is [[trig-menelaus|Trigonometric Menelaus]].
 - For obtuse configurations [[directed-angles|directed angles]] keep the signs straight; with every cevian inside the triangle no signs are needed.
 
 ## Applications
@@ -3490,7 +3491,7 @@ $$\frac{BD}{DC} = \frac{AB}{AC} \cdot \frac{AB}{AC} = \left(\frac{AB}{AC}\right)
 ## Useful observations
 - It is the all-purpose converter between side data and angle data for a cevian.
 - For the altitude the sine ratio is $\frac{\cos B}{\cos C}$, and for the symmedian it makes $\frac{BD}{DC} = \left(\frac{AB}{AC}\right)^2$.
-- Multiplying the three instances around a triangle gives [[trig-ceva|trigonometric Ceva]].
+- Multiplying the three instances around a triangle gives [[trig-ceva|Trigonometric Ceva]] for lines through one point, and [[trig-menelaus|Trigonometric Menelaus]] for points on one line.
 - It replaces a page of Law of Sines bookkeeping in problems that give one cevian angle and ask for a length split.
 
 ## Applications
@@ -10015,5 +10016,53 @@ Heights of pillars under a flat roof, elevations of corners on tilted polygons a
 
 ## Contest profile
 An AMC solid geometry tool when a tilted plane is given through the heights of a few points and the footprint supplies parallel segments or a useful diagonal.
+`
+});
+Object.assign(window.MATH_DETAILS, {
+"trig-menelaus": String.raw`
+## Key forms
+- $\frac{\sin\angle BAD}{\sin\angle DAC} \cdot \frac{\sin\angle CBE}{\sin\angle EBA} \cdot \frac{\sin\angle ACF}{\sin\angle FCB} = -1$ — exactly when $D$, $E$, $F$ are collinear, with a ratio negative when its point is on an extension of the side
+- with ordinary sines the product is $1$, which proves $D$, $E$, $F$ collinear only when one or all three of them are on extensions
+- $\frac{\sin\angle BAD}{\sin\angle DAC} \to \frac{\sin\angle DAC}{\sin\angle BAD}$ — reflecting $AD$, $BE$, $CF$ in the angle bisectors at $A$, $B$, $C$ turns every ratio over, so three collinear points give three collinear points
+
+## Conditions
+None of $D$, $E$, $F$ is a vertex, and each angle is an ordinary angle between $0^\circ$ and $180^\circ$ at its own vertex. The three ratios are taken in the same direction around the triangle. If $AD$ is parallel to $BC$, then $D$ is at infinity, its ratio is $-\frac{\sin B}{\sin C}$, and the product is $-1$ exactly when $EF$ is parallel to $BC$ too.
+
+## Why it works
+[[ratio-lemma|The Ratio Lemma]] turns each ratio of sines into a ratio of lengths on a side line, and the side lengths it brings in cancel around the triangle.
+
+Step 1, one vertex at a time. The lemma at $A$, $B$, and $C$ gives
+$$\begin{gathered}\frac{BD}{DC} = \frac{AB}{AC} \cdot \frac{\sin\angle BAD}{\sin\angle DAC}, \\[14pt] \frac{CE}{EA} = \frac{BC}{BA} \cdot \frac{\sin\angle CBE}{\sin\angle EBA}, \\[14pt] \frac{AF}{FB} = \frac{CA}{CB} \cdot \frac{\sin\angle ACF}{\sin\angle FCB}.\end{gathered}$$
+
+It also holds for a point on an extension, because triangles $ABD$ and $ADC$ still share the side $AD$ and the altitude from $A$. Both sides of each equation get the same sign, negative when the point is on an extension.
+
+Step 2, multiply. The factors $\frac{AB}{AC}$, $\frac{BC}{BA}$, $\frac{CA}{CB}$ multiply to $1$, so
+$$\begin{gathered}\frac{BD}{DC} \cdot \frac{CE}{EA} \cdot \frac{AF}{FB} \\[14pt] = \frac{\sin\angle BAD}{\sin\angle DAC} \cdot \frac{\sin\angle CBE}{\sin\angle EBA} \cdot \frac{\sin\angle ACF}{\sin\angle FCB}.\end{gathered}$$
+
+Step 3, Menelaus. The left side is $-1$ exactly when $D$, $E$, $F$ are collinear, so the right side is too. This proves the test in both directions.
+
+{{figure:transversal}}
+
+With ordinary sines only the size of the product is left, which is $1$. The product $-1$ then means that an odd number of the ratios are negative, so one or all three points are on extensions.
+
+For the parallel case, $\angle BAD$ and $\angle DAC$ have the same sines as $B$ and $C$, so the first ratio is $-\frac{\sin B}{\sin C} = -\frac{AC}{AB}$. The product is $-1$ exactly when $\frac{CE}{EA} \cdot \frac{AF}{FB} = 1$, that is $\frac{AF}{FB} = \frac{AE}{EC}$, which says that $EF$ is parallel to $BC$.
+
+For the reflections, let the mirror image of line $AD$ in the bisector of angle $A$ meet $BC$ at $D'$. The two angles at $A$ change places, so the ratio becomes its reciprocal. The bisector's reflection takes the inside of angle $A$ to itself, so $D'$ is on side $BC$ exactly when $D$ is, and the sign stays.
+
+The same happens at $B$ and $C$. The product for $D'$, $E'$, $F'$ is the reciprocal of the product for $D$, $E$, $F$, and the reciprocal of $-1$ is $-1$.
+
+{{figure:reflected}}
+
+## Useful observations
+- The same product decides both questions about the lines $AD$, $BE$, $CF$: with signs, $-1$ means that $D$, $E$, $F$ are collinear, and $1$ means that the three lines meet in one point or are parallel.
+- A product of $1$ with ordinary sines is not enough. The altitudes of an acute triangle give $1$ too, but their feet are all on the sides, so the altitudes concur and the feet are not collinear.
+- When two of the three ratios are known, the third is $\frac{\sin x}{\sin(C - x)}$ for a point $F$ on side $AB$, with $x = \angle ACF$. It increases with $x$, so it fixes one angle.
+- Lines at the vertices that come from the circumcircle, such as its tangents, have their angles given by inscribed angles, so the sines are those of $A$, $B$, $C$ and cancel.
+
+## Applications
+Proving that three points on the side lines of a triangle are collinear when the figure gives angles at the vertices, and finding the angle at one vertex that puts the third point on the line through the other two.
+
+## Contest profile
+An olympiad tool for collinearity of points on the three side lines when only angles are known: tangents at the vertices, exterior bisectors, and lines reflected in the bisectors. Early rounds rarely need it, since a line that cuts the sides at known lengths is a case for the ordinary form.
 `
 });

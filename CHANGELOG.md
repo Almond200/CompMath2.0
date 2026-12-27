@@ -2,6 +2,12 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**A card for Trigonometric Menelaus (Claude, 2026-12-27; asked for by the owner).** The angle form of Menelaus' Theorem had no card; only a sentence in Geometry III, G3.5.3, mentioned it. The new formula card, in Advanced Triangle Theorems, says when three points on the side lines of a triangle are collinear from the angles at the vertices.
+- *On the card:* the product with signs and with ordinary sines, a full proof from the Ratio Lemma and Menelaus' Theorem, the case of a line parallel to a side, what happens when the lines are reflected in the angle bisectors, and how to tell it from Trigonometric Ceva, which has the same product. It has four figures, a worked example and two exercises. Every number was checked by computation.
+- *Level:* Olympiad, importance Lower. No problem in the archive was found whose route needs it, so it has exercises and no tagged contest problems.
+- *Around it:* Menelaus' Theorem, Trigonometric Ceva and the Ratio Lemma link to it, G3.5.3 lists it, and it is in Olympiad Geometry, Deeper Configurations and the Trigonometry Sheet.
+- *Search:* the model that builds the search index can't be downloaded in this session. The card's entry was computed from the word vectors already in the index, by the same steps; the entries of the other cards come out the same that way.
+
 **Brief solutions for the AHSME, 1966 to 1979 (Claude, 2026-12-27; asked for by the owner).** 139 problems that had no solution on their page or in a lesson now have a brief solution and a Mark your mistake follow-up. Each was solved again and its key checked, most of them by computation; no key was wrong. 33 of them got more fitting cards and one a more fitting topic. The browser check check-contest-expansion no longer depends on one fixed card (lagrange-roots-mod-p), because correcting that card's tag on a 2020 HMMT problem had turned it red; it now picks a card that has exactly three contests.
 
 **Brief solutions for the AHSME from 1980 to 1992 (Claude, 2026-12-27; asked for by the owner).** The 115 AHSME problems of these years that had a solution neither on their page nor in a lesson now have a brief one, with a Mark your mistake follow-up. Every answer was solved again and checked; no key changed. Cards were changed where the solution uses others.

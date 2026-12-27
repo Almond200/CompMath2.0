@@ -26,6 +26,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | A card for Trigonometric Menelaus (P89) | CHANGELOG | 2026-12-27 |
 | Claude | A clear edge instead of a fade in the quiz and flashcard popups | 889 | 2026-12-26 |
 | Claude | Vercel publishes only main; Quizzes and Flashcards marked final | CHANGELOG | 2026-12-26 |
 | Claude | The app's name for Google's search results, in place of "Vercel" | CHANGELOG | 2026-12-26 |

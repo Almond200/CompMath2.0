@@ -10,4 +10,4 @@ Settled questions are in [docs/history/QUESTIONS-SETTLED.md](docs/history/QUESTI
 
 **None (2026-12-26).**
 
-A new question goes here, under this heading, newest first. The next free number for a new card is **P89**, and for a new topic-tree node **TQ22**. When the owner has decided, move the row to the tables of "Settled, November and December 2026" in the file of settled questions, and raise the number here.
+A new question goes here, under this heading, newest first. The next free number for a new card is **P90**, and for a new topic-tree node **TQ22**. When the owner has decided, move the row to the tables of "Settled, November and December 2026" in the file of settled questions, and raise the number here.

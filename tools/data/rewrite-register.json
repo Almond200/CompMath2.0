@@ -1876,7 +1876,8 @@
     "trigonometric-sums-products": "pattern",
     "fibonacci-doubling": "formula",
     "matrix-geometric-series": "formula",
-    "landaus-theorem": "formula"
+    "landaus-theorem": "formula",
+    "trig-menelaus": "formula"
   },
   "placeholders": {},
   "ledger": {
@@ -9203,6 +9204,12 @@
       ]
     ],
     "landaus-theorem": [
+      [
+        "(new card)",
+        "written directly in the formula template"
+      ]
+    ],
+    "trig-menelaus": [
       [
         "(new card)",
         "written directly in the formula template"

@@ -2657,6 +2657,9 @@
   "trig-ceva": [
    "Trigonometric Ceva"
   ],
+  "trig-menelaus": [
+   "Trigonometric Menelaus"
+  ],
   "trig-power-reduction": [
    "Trigonometric Power-Reduction Formulas"
   ],
