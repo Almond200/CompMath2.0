@@ -4,6 +4,10 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 
 **Solutions for the MBMT problems of 2016 to 2019 (Claude, 2026-12-27; asked for by the owner).** The 94 MBMT problems of 2016 to 2019 that had no solution (119 with their copies in the other division) now have a brief one, with a Mark your mistake follow-up and a review register entry. 2019 Upper Algebra 6 now grades 3018!/(1018! · 2^1000); the stored answer had 3038!. The official paper could not be opened from here, so it is still to be compared with it. 15 new figures. No rating was changed.
 
+**Brief solutions for Utah State 2011 and 2012 (Claude, 2026-12-27; asked for by the owner).** 75 Utah State problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, with the copies on the other paper. Every answer key holds, and five problems got the figure they were missing. No rating changed.
+
+**Brief solutions for Utah State 2009 and 2010 (Claude, 2026-12-27; asked for by the owner).** 81 Utah State problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, with the copies on the other paper. Every answer key holds, and four problems got the figure they were missing. No rating changed.
+
 **Solutions for the MBMT problems of 2022 to 2026 (Claude, 2026-12-27; asked for by the owner).** The 103 MBMT problems of 2022 to 2026 that had no solution (135 with their copies in the other division) now have a brief one, with a Mark your mistake follow-up and a review register entry. 2024 Upper Geometry 5 now grades 4π/3 + √3/2 (the stored answer had a minus sign). The statement of 2024 Upper Geometry 7 said AB where only PA fits the answer 500, so it was changed. The official paper could not be opened from here, so both are still to be compared with it. 30 new figures. No rating was changed.
 
 **Brief solutions for Fermat 2023 to 2026 (Claude, 2026-12-27; asked for by the owner).** The last 55 Fermat problems with no solution anywhere have one now, each finished by the table in CONVENTIONS §11. Every answer key holds, and two problems got the figure they were missing. No rating changed.

@@ -54,6 +54,7 @@ Notes and drafts that are not in the repository are in the files of the owner's 
 - MBMT: all 197 problems without one, 2016 to 2026 (254 with their copies in the other division). 2019 Upper Algebra 6 (answer), 2024 Upper Geometry 5 (answer) and 7 (statement) should still be compared with the official papers.
 - AHSME 1993 to 1999: 60 problems.
 - PUMaC: 366 of 366 problems (2008 to 2025), finished by the table.
+- Utah State: 2009 to 2012 (156 problems), 2026-12-27.
 - Fermat: all of it, 1998 to 2026 (360 problems, the shared ones came with Pascal and Cayley), 2026-12-27.
 - Cayley: all of it, 1998 to 2026 (437 problems), 2026-12-27.
 - Pascal: all 527 problems (1998 to 2026), done 2026-12-27.
