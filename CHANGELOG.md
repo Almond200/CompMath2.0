@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Solutions for Lehigh 2020 to 2026 (Claude, 2026-12-27; asked for by the owner).** 74 Lehigh problems that had no solution anywhere now have a brief one, a Mark your mistake follow-up and a review entry. All stored answers were solved again and agree. 18 figures were drawn. No rating was changed.
+
 **Brief solutions for Utah State 2013 and 2014 (Claude, 2026-12-27; asked for by the owner).** 46 Utah State problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, with the copies on the other paper. The official key of 2013 Junior 8 was wrong (the roots of f(2x) are half as far apart, choice E), and 2013 Senior 14 shows no right answer, so Practice doesn't count it any more. Nine copies whose choices stand in another order named the letter of the other paper in their new solutions; the shared solutions name no letter now. No rating changed.
 
 **No stray asterisks in brief solutions (Claude, 2026-12-27; asked for by the owner).** Brief solutions written today marked step names with asterisks (*Step.*), which the pages show as plain asterisks. All 622 of these marks are gone, and tools/add-problems.py now refuses them.

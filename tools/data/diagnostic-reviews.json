@@ -87682,5 +87682,1156 @@
       "elo": 1540,
       "reason": "Keep 1540: four draws in a row."
     }
+  },
+  "2026-lehigh-math-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand with 4, 5, 6, 7, 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hscontest26-2.pdf"
+    ]
+  },
+  "2026-lehigh-math-contest-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand: (n+1)^2 - (n-1)^2 = 4n.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hscontest26-2.pdf"
+    ]
+  },
+  "2026-lehigh-math-contest-7": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the polynomial of the reciprocals.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hscontest26-2.pdf"
+    ]
+  },
+  "2026-lehigh-math-contest-9": {
+    "subject": "number theory",
+    "verification": "A computer tested all sides below 99: 3 by 6 and 4 by 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hscontest26-2.pdf"
+    ]
+  },
+  "2026-lehigh-math-contest-10": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 0.4571 + 0.3131 = 0.7702.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hscontest26-2.pdf"
+    ]
+  },
+  "2026-lehigh-math-contest-11": {
+    "subject": "number theory",
+    "verification": "A computer tested the numbers from 401 on: 509.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hscontest26-2.pdf"
+    ]
+  },
+  "2026-lehigh-math-contest-12": {
+    "subject": "combinatorics",
+    "verification": "A computer counted: 8 of 20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hscontest26-2.pdf"
+    ]
+  },
+  "2026-lehigh-math-contest-15": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the cross product: half of 45/19.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hscontest26-2.pdf"
+    ]
+  },
+  "2026-lehigh-math-contest-16": {
+    "subject": "geometry",
+    "verification": "A computer tested x from -100 to 100 in steps of 0.001: the maximum is at -4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the point on the line is the answer"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hscontest26-2.pdf"
+    ]
+  },
+  "2026-lehigh-math-contest-24": {
+    "subject": "algebra",
+    "verification": "A computer built the first eleven strings: the numbers of 01 agree.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hscontest26-2.pdf"
+    ]
+  },
+  "2026-lehigh-math-contest-25": {
+    "subject": "combinatorics",
+    "verification": "A computer found all results for 4 to 8 pairs, and the formula agrees.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2025-lehigh-math-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 48 = 48.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest25.pdf"
+    ]
+  },
+  "2025-lehigh-math-contest-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand with 2 and -2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest25.pdf"
+    ]
+  },
+  "2025-lehigh-math-contest-3": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the formula for a segment.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest25.pdf"
+    ]
+  },
+  "2025-lehigh-math-contest-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand by counting the triples in every case.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the cases are described in words"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest25.pdf"
+    ]
+  },
+  "2025-lehigh-math-contest-10": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the figure: 12 - 4 halves = 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2025-lehigh-math-contest-13": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 4 + 4 times 1.8264 = 11.306.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest25.pdf"
+    ]
+  },
+  "2025-lehigh-math-contest-15": {
+    "subject": "combinatorics",
+    "verification": "A computer added the terms exactly: 5/168.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest25.pdf"
+    ]
+  },
+  "2025-lehigh-math-contest-16": {
+    "subject": "geometry",
+    "verification": "A computer tested c up to 4: only (36, 9, 4).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest25.pdf"
+    ]
+  },
+  "2025-lehigh-math-contest-17": {
+    "subject": "algebra",
+    "verification": "Checked by hand by completing squares.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2025-lehigh-math-contest-18": {
+    "subject": "number theory",
+    "verification": "A computer tested all n below 3000: 5, 8, 10, 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest25.pdf"
+    ]
+  },
+  "2025-lehigh-math-contest-22": {
+    "subject": "combinatorics",
+    "verification": "A computer followed 500 steps: 0.21898 = 30/137.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2025-lehigh-math-contest-23": {
+    "subject": "geometry",
+    "verification": "Checked by hand: u = 1 solves 3 - 13 + 10 = 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest25.pdf"
+    ]
+  },
+  "2025-lehigh-math-contest-24": {
+    "subject": "combinatorics",
+    "verification": "A computer tried 200000 random sets of points: about 0.417.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest25.pdf"
+    ]
+  },
+  "2025-lehigh-math-contest-25": {
+    "subject": "geometry",
+    "verification": "A computer tested all n below 60: the same eleven numbers.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: only the angle sum counts"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest25.pdf"
+    ]
+  },
+  "2024-lehigh-math-contest-1": {
+    "subject": "number theory",
+    "verification": "A computer counted: 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest24.pdf"
+    ]
+  },
+  "2024-lehigh-math-contest-3": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 1 + 1 = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest24.pdf"
+    ]
+  },
+  "2024-lehigh-math-contest-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand in both equations.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2024-lehigh-math-contest-9": {
+    "subject": "algebra",
+    "verification": "Checked by hand at the border t = 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest24.pdf"
+    ]
+  },
+  "2024-lehigh-math-contest-10": {
+    "subject": "algebra",
+    "verification": "Checked by hand: twice the sum is 99.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest24.pdf"
+    ]
+  },
+  "2024-lehigh-math-contest-12": {
+    "subject": "algebra",
+    "verification": "Checked by hand at both ends of the interval.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2024-lehigh-math-contest-15": {
+    "subject": "algebra",
+    "verification": "Checked by hand with c = 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest24.pdf"
+    ]
+  },
+  "2024-lehigh-math-contest-18": {
+    "subject": "algebra",
+    "verification": "Checked by hand with both equations.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2024-lehigh-math-contest-19": {
+    "subject": "number theory",
+    "verification": "A computer tested all n below 100000: 24 and 42.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest24.pdf"
+    ]
+  },
+  "2024-lehigh-math-contest-20": {
+    "subject": "algebra",
+    "verification": "A computer solved for x_400: half of it is 629.103.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest24.pdf"
+    ]
+  },
+  "2024-lehigh-math-contest-23": {
+    "subject": "algebra",
+    "verification": "Checked by hand: (2,1)/root 5 times 2 lies in the upper half.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2024-lehigh-math-contest-24": {
+    "subject": "number theory",
+    "verification": "A computer counted: 99.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest24.pdf"
+    ]
+  },
+  "2024-lehigh-math-contest-25": {
+    "subject": "geometry",
+    "verification": "Checked by hand with R(tan B + tan C), R = 8/root 7: 80/3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest24.pdf"
+    ]
+  },
+  "2024-lehigh-math-contest-27": {
+    "subject": "algebra",
+    "verification": "A computer checked the bound for both cases: 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest24.pdf"
+    ]
+  },
+  "2024-lehigh-math-contest-29": {
+    "subject": "number theory",
+    "verification": "A computer tested all 5-digit numbers: the same three.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest24.pdf"
+    ]
+  },
+  "2024-lehigh-math-contest-30": {
+    "subject": "combinatorics",
+    "verification": "A computer searched all arrangements for 4, 6 and 8 cards: 4, 6 and 9, as the formula says.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest24.pdf"
+    ]
+  },
+  "2022-lehigh-math-contest-6": {
+    "subject": "geometry",
+    "verification": "Checked by hand with decimals.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest22.pdf"
+    ]
+  },
+  "2022-lehigh-math-contest-9": {
+    "subject": "algebra",
+    "verification": "A computer calculated the 1000 steps: 1111.11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest22.pdf"
+    ]
+  },
+  "2022-lehigh-math-contest-11": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the law of cosines.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest22.pdf"
+    ]
+  },
+  "2022-lehigh-math-contest-12": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all numbers: 217 only.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest22.pdf"
+    ]
+  },
+  "2022-lehigh-math-contest-13": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 2^16 < 2^66 < 2^65536.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest22.pdf"
+    ]
+  },
+  "2022-lehigh-math-contest-14": {
+    "subject": "algebra",
+    "verification": "Checked by hand: both fourth differences are 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2022-lehigh-math-contest-19": {
+    "subject": "geometry",
+    "verification": "Checked by hand: |p|^2 = |q|^2 = 9/16 and p times q = 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest22.pdf"
+    ]
+  },
+  "2022-lehigh-math-contest-20": {
+    "subject": "number theory",
+    "verification": "A computer tested n up to 9998: the largest is 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest22.pdf"
+    ]
+  },
+  "2022-lehigh-math-contest-23": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand in a second way: 5 times 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest22.pdf"
+    ]
+  },
+  "2022-lehigh-math-contest-24": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the three points have the sum 0 and equal distances.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the best triangle is the answer, and it is given by coordinates"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest22.pdf"
+    ]
+  },
+  "2022-lehigh-math-contest-25": {
+    "subject": "combinatorics",
+    "verification": "A computer repeated the step many times: 0.5858.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest22.pdf"
+    ]
+  },
+  "2022-lehigh-math-contest-26": {
+    "subject": "geometry",
+    "verification": "A computer searched all paths for the small versions with 3 and 7 left turns (8 and 16 right turns): 4 root 2 and 8 root 2, as expected.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the path is described in words"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest22.pdf"
+    ]
+  },
+  "2022-lehigh-math-contest-30": {
+    "subject": "combinatorics",
+    "verification": "A computer found the example and counted the wins: 44, 45, 45, 44, 44, 46, 44, 44.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest22.pdf"
+    ]
+  },
+  "2021-lehigh-math-contest-11": {
+    "subject": "algebra",
+    "verification": "Checked by hand by multiplying the two factors.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2021-lehigh-math-contest-12": {
+    "subject": "algebra",
+    "verification": "A computer tested all a, b, c up to 40: the smallest value is 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest21.pdf"
+    ]
+  },
+  "2021-lehigh-math-contest-17": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 9 = 8 - 8 cos A.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest21.pdf"
+    ]
+  },
+  "2021-lehigh-math-contest-27": {
+    "subject": "geometry",
+    "verification": "Checked by hand with vectors: 4PQ^2 = 16 + 4 + AC^2 + BD^2 - 1 - 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest21.pdf"
+    ]
+  },
+  "2021-lehigh-math-contest-29": {
+    "subject": "combinatorics",
+    "verification": "A computer searched all arrangements for 4, 6 and 8 numbers: 4, 6 and 9, as the formula says.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest21.pdf"
+    ]
+  },
+  "2021-lehigh-math-contest-30": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the identity sin^2 + sin^2 + sin^2 + 2 sin sin sin = 1 for half angles holds: 22/33 + 6/33 + 1/33 + 4/33 = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest21.pdf"
+    ]
+  },
+  "2020-lehigh-math-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest20.pdf"
+    ]
+  },
+  "2020-lehigh-math-contest-2": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 1156 = 34^2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: a right triangle with its two legs"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest20.pdf"
+    ]
+  },
+  "2020-lehigh-math-contest-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 3.6/12 = 0.3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest20.pdf"
+    ]
+  },
+  "2020-lehigh-math-contest-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand with 8/32 and 6/30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest20.pdf"
+    ]
+  },
+  "2020-lehigh-math-contest-8": {
+    "subject": "geometry",
+    "verification": "Checked by hand in a second way: 81 + 1600 = 1681.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest20.pdf"
+    ]
+  },
+  "2020-lehigh-math-contest-12": {
+    "subject": "algebra",
+    "verification": "Checked by hand with 100 students: 26/122.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest20.pdf"
+    ]
+  },
+  "2020-lehigh-math-contest-15": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the four parts add up to 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest20.pdf"
+    ]
+  },
+  "2020-lehigh-math-contest-17": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all colorings: 732.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2020-lehigh-math-contest-25": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the patterns: 9 of 126.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest20.pdf"
+    ]
+  },
+  "2020-lehigh-math-contest-26": {
+    "subject": "geometry",
+    "verification": "Checked by hand with B = (0, 0) and P = (x, y): the three distances give side^2 = 29 or 5, and only 29 has P inside.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest20.pdf"
+    ]
+  },
+  "2020-lehigh-math-contest-28": {
+    "subject": "number theory",
+    "verification": "A computer tested all numbers with different odd digits: 7531.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest20.pdf"
+    ]
+  },
+  "2020-lehigh-math-contest-31": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the three products agree.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: only the distances of the three points of contact count"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest20.pdf"
+    ]
+  },
+  "2020-lehigh-math-contest-37": {
+    "subject": "number theory",
+    "verification": "A computer tested all a and b below 400: 27, 23 and 11 are the largest.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest20.pdf"
+    ]
+  },
+  "2020-lehigh-math-contest-40": {
+    "subject": "geometry",
+    "verification": "Checked by hand: x^2 = 7/4 = (7/2)(7/2 - 3), the known formula for equal inradii.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest20.pdf"
+    ]
   }
 }
