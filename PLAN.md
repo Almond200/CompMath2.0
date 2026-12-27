@@ -54,6 +54,7 @@ Notes and drafts that are not in the repository are in the files of the owner's 
 - MBMT: all 197 problems without one, 2016 to 2026 (254 with their copies in the other division). 2019 Upper Algebra 6 (answer), 2024 Upper Geometry 5 (answer) and 7 (statement) should still be compared with the official papers.
 - Calgary Junior: all 126 problems without one (2004 to 2025), 2026-12-27.
 - Lehigh: all 503 problems (1999 to 2026), 2026-12-27. 2006 Problem 34 and 2018 Problem 20 (answers) and 2019 Problem 31 (statement) should still be compared with the official papers.
+- UMD Part I: 2018 to 2026 (70 problems), 2026-12-27; 1998 to 2017 are next.
 - AHSME 1993 to 1999: 60 problems.
 - PUMaC: 366 of 366 problems (2008 to 2025), finished by the table.
 - Columbus State: 2002 to 2007 (166 problems), 2026-12-27.
