@@ -23993,5 +23993,981 @@
     "cardsReviewed": true,
     "followUpsReviewed": true,
     "verification": "Coordinates B = (0,0), C = (3,0), A = (0,4): F = (0.75, 1), areas 0.5 and 2.5."
+  },
+  "1979-ahsme-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "6 * 3 = 18 for a 12 by 6 rectangle."
+  },
+  "1979-ahsme-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates: A = (0,0), D = (-1,0), E = (cos 30, -1/2): the angle at E is 15 degrees."
+  },
+  "1979-ahsme-7": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with x = 4 and x = 9."
+  },
+  "1979-ahsme-12": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With y = 15 degrees the angles 15, 30 and 45 fit in all three triangles."
+  },
+  "1979-ahsme-16": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "3pi, 6pi, 9pi is an arithmetic progression."
+  },
+  "1979-ahsme-17": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with the sides 3, 4, 5."
+  },
+  "1979-ahsme-18": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1/0.69897 = 1.43068."
+  },
+  "1979-ahsme-19": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "8 * 32 = 256."
+  },
+  "1979-ahsme-24": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates B = (0,0), C = (5,0), A = (-2.4, 3.2), D = (21, 12): AD = 25."
+  },
+  "1979-ahsme-30": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically 0.150384 + 0.066123 = 0.216506 = sqrt(3)/8."
+  },
+  "1978-ahsme-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: 4 = (2 pi r)(2r) = 4 pi r^2."
+  },
+  "1978-ahsme-11": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with the point (1, 1)."
+  },
+  "1978-ahsme-20": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with (1, 1, -2) and (1, 1, 1)."
+  },
+  "1978-ahsme-21": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For x = 2: 1.58496 + 2 + 2.32193 = 5.90689 = log_2(60)."
+  },
+  "1978-ahsme-24": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The sum was expanded by hand and is 0."
+  },
+  "1978-ahsme-25": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The six vertices were checked against all five conditions for a = 2."
+  },
+  "1978-ahsme-26": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "CQ = 4.8 * 0.6 = 2.88 and CR = 3.84, and their hypotenuse is 4.8."
+  },
+  "1978-ahsme-28": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The points up to A_45 were computed in coordinates: the angle is 120.000 degrees."
+  },
+  "1977-ahsme-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with x = 1."
+  },
+  "1977-ahsme-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked by the example with sides 1 and 2."
+  },
+  "1977-ahsme-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Argument checked by hand for points on and off the line."
+  },
+  "1977-ahsme-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with x = 1, y = 2."
+  },
+  "1977-ahsme-15": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The altitude is 3 + 3 sqrt(3) + 6 = 9 + 3 sqrt(3), and 2/sqrt(3) times it is 6 + 6 sqrt(3)."
+  },
+  "1977-ahsme-18": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The product was computed numerically: 5.000."
+  },
+  "1977-ahsme-19": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The centers were computed for a random convex quadrilateral: P + R = Q + S."
+  },
+  "1977-ahsme-26": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with a rhombus and with random convex quadrilaterals: the area never exceeds the product."
+  },
+  "1977-ahsme-27": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both roots 5 and 15 were put back into the distance equation."
+  },
+  "1977-ahsme-28": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The polynomial division was carried out by computer: remainder 6."
+  },
+  "1977-ahsme-30": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically for R = 1: 0.68404 + 1.28558 = 1.96962."
+  },
+  "1976-ahsme-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Midpoints (1,0), (0,1), (2,1), (1,2): 1 + 1 + sqrt(5) + sqrt(5)."
+  },
+  "1976-ahsme-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Counted by computer: 13 of 81."
+  },
+  "1976-ahsme-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With m, n, p, q = 2, 1, 3, 2: both compositions are 6x + 5, and 1(-2) - 2(-1) = 0."
+  },
+  "1976-ahsme-16": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with 5, 5, 6 and 5, 5, 8: areas 12 and 12, angles 73.74 and 106.26 degrees."
+  },
+  "1976-ahsme-20": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both cases were checked with x = 2: (a, b) = (4, 2) and (4, 8).",
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1976"
+    ]
+  },
+  "1976-ahsme-24": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With R = 4, M = (2.828, 1): distances 3 to K's center and 3 to L's center."
+  },
+  "1976-ahsme-28": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: 4950 - 300 - 299 = 4351."
+  },
+  "1975-ahsme-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(sqrt 2)^2 / 1 = 2."
+  },
+  "1975-ahsme-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "6480 - 6400 = 80."
+  },
+  "1975-ahsme-14": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With so = is = 2: the product is 4, and among the choices only so and so has the value 4 (the first has 8)."
+  },
+  "1975-ahsme-18": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Three of 900 numbers."
+  },
+  "1975-ahsme-24": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computed in coordinates for theta = 20, 30, 45, 50 and 55 degrees: EC = AB in all cases."
+  },
+  "1974-ahsme-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "11% of 11200 is 1232 = 1200 + 32."
+  },
+  "1974-ahsme-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The table was filled by computer: 1000 is in column 2."
+  },
+  "1974-ahsme-18": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically 3pq/(1 + 3pq) = 0.69897."
+  },
+  "1974-ahsme-19": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1 - x - (1-x)^2/2 with x = 0.267949 gives 0.464102."
+  },
+  "1974-ahsme-29": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The double sum was computed: 80200."
+  },
+  "1974-ahsme-30": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically the expression is 2.0000."
+  },
+  "1973-ahsme-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The sum was computed directly: 5880."
+  },
+  "1973-ahsme-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "540/36 = 15."
+  },
+  "1973-ahsme-11": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The inequalities were tested at (1, 0) and (1, 1): 1 < 1.414 < 2 and 2 = 2 = 2."
+  },
+  "1973-ahsme-16": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "13 * 180 = 2340 = 2190 + 150."
+  },
+  "1973-ahsme-18": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked by computer for all primes from 5 to 10000."
+  },
+  "1973-ahsme-25": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically 78.6593, and integrating the path's width gives the same."
+  },
+  "1973-ahsme-28": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with 2, 4, 8 and n = 2, which rules out the other choices."
+  },
+  "1973-ahsme-29": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Simulated with exact fractions: the meetings are at the times k/14, k = 1, ..., 13 before the finish."
+  },
+  "1973-ahsme-30": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Each statement was checked with t = 2.5 and t = 3."
+  },
+  "1973-ahsme-34": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1/84 + 1/12 = 8/84 = 2/21, so both answers fit."
+  },
+  "1973-ahsme-35": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically s = 0.618034, d = 1.618034."
+  },
+  "1972-ahsme-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "8^2 + 15^2 = 17^2 and 7^2 + 9^2 = 130."
+  },
+  "1972-ahsme-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "92 * 1.25 = 115."
+  },
+  "1972-ahsme-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with (0, 10) and (3, 1)."
+  },
+  "1972-ahsme-12": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "6 * 144 = 864."
+  },
+  "1972-ahsme-13": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With A = (0,0), E = (5,12): the bisector has slope -5/12, and PM : MQ = 2.5 : 9.5."
+  },
+  "1972-ahsme-18": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "11/3 + 22/3 = 11."
+  },
+  "1972-ahsme-26": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Points on a circle: with arcs CA = 40 and AB = 160 degrees, CA + AP = PB to 6 digits."
+  },
+  "1972-ahsme-27": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "72 * 8/9 = 64."
+  },
+  "1972-ahsme-28": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Counted by computer: 32."
+  },
+  "1972-ahsme-31": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computed directly: 2^1000 mod 13 = 3."
+  },
+  "1972-ahsme-35": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The rolling was simulated turn by turn: 1200 degrees of arc for P in 24 turns."
+  },
+  "1971-ahsme-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computed: 1600000000 has 10 digits."
+  },
+  "1971-ahsme-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With b = 2, c = 3, f = 12: one man lays 2 a day, 3 men lay 6 a day, and 2 bricks take 1/3 day = 4/12."
+  },
+  "1971-ahsme-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "255.31/121 = 2.11."
+  },
+  "1971-ahsme-15": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: 0.5 * 8 * 0.75 * 10 = 30, and 30/10 = 3."
+  },
+  "1971-ahsme-17": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Counted by computer for n = 1 to 6 with random lines: at most n radii are crossed."
+  },
+  "1971-ahsme-21": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All three values were put back into the equations."
+  },
+  "1971-ahsme-29": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "10 * 11 / 22 = 5 and 11 * 12 / 22 = 6."
+  },
+  "1971-ahsme-31": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Ptolemy: AC^2 = 16 - 49/4 = 15/4, and sqrt(15) * sqrt(15)/2 = 7.5 = 4 * 1 + 1 * 3.5."
+  },
+  "1971-ahsme-33": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with 1, 2, 4 and with 2, 6, 18, 54."
+  },
+  "1971-ahsme-35": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically (1 - q)/q = 32.9706 = 16 + 12 sqrt(2)."
+  },
+  "1970-ahsme-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For P = 4 pi: the areas are 4 pi and pi^2, with ratio 4/pi."
+  },
+  "1970-ahsme-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates A = (0,0), B = (1,0): X = (1/2, 0.8660), and 1 - 0.8660 = 0.1340."
+  },
+  "1970-ahsme-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically a/b = 0.6667."
+  },
+  "1970-ahsme-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "28 : 42 = 2 : 3 and 30 : 40 = 3 : 4."
+  },
+  "1970-ahsme-12": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With r = 1: O = (1,1), M = (2,1), OM = 1, rectangle 4 by 2."
+  },
+  "1970-ahsme-29": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "306 - 126 = 180."
+  },
+  "1970-ahsme-30": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With B = 45, D = 90: AD = a is the height, and AB = b + a."
+  },
+  "1970-ahsme-32": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "140 : 100 = 420 : 300 and 420 = 480 - 60."
+  },
+  "1970-ahsme-33": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computed directly: 180001."
+  },
+  "1970-ahsme-35": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with n = 9, a = 7, b = 16."
+  },
+  "1969-ahsme-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(6, 0) * (3, 2) = (3, 2)."
+  },
+  "1969-ahsme-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with y = x^2 - 3x."
+  },
+  "1969-ahsme-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The mean was computed: 27.5."
+  },
+  "1969-ahsme-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The equation ||x| - 1| = 1 has the solutions 0, 2, -2."
+  },
+  "1969-ahsme-13": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with R = 2, r = 1."
+  },
+  "1969-ahsme-15": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With r = 1 in coordinates the area is 0.054127 = sqrt(3)/32."
+  },
+  "1969-ahsme-17": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically x = 2.58496 satisfies the equation."
+  },
+  "1969-ahsme-21": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The discriminant of 2x^2 - 2 sqrt(2m) x + m is 8m - 8m = 0."
+  },
+  "1969-ahsme-22": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "12.5 + (64 - 25) - 15 = 36.5 with the integral of 2x - 5."
+  },
+  "1969-ahsme-27": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "n = 2 gives 2 hours, and the speed in the third mile is half as large, which gives 4."
+  },
+  "1969-ahsme-31": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The images of points on all four sides were computed and compared with the figures."
+  },
+  "1968-ahsme-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "pi(d + pi) - pi d = pi^2."
+  },
+  "1968-ahsme-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with r = 2 and r = 3."
+  },
+  "1968-ahsme-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Argument checked by hand; both sums equal 180 minus angle E."
+  },
+  "1968-ahsme-11": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Radii 3 and 4: arcs pi and pi."
+  },
+  "1968-ahsme-17": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computed for n = 1 to 6."
+  },
+  "1968-ahsme-18": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates with angle B = 40 degrees: the line AE bisects angle FEC, and CE = 13.3333."
+  },
+  "1968-ahsme-20": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "120 + 125 + ... + 160 = 1260 = 7 * 180."
+  },
+  "1968-ahsme-22": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The example 0.05, 0.05, 0.45, 0.45 is a rectangle with sides 0.05 and 0.45, so the bound 1/8 is not needed."
+  },
+  "1968-ahsme-25": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with x = 2, y = 10 and x = 3, y = 10."
+  },
+  "1968-ahsme-26": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "999 * 1000 = 999000 and 1000 * 1001 = 1001000."
+  },
+  "1968-ahsme-27": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computed: 9, 17, -25."
+  },
+  "1968-ahsme-30": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Examples: 6 points for two triangles, and 8 for two squares turned by 45 degrees."
+  },
+  "1968-ahsme-31": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: AD = 22.627, 1/8 of it is 2.828, new side 2.828."
+  },
+  "1968-ahsme-32": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2 * 100 = 500 - 300 and 10 * 100 = 1500 - 500."
+  },
+  "1968-ahsme-35": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For a = 1, t = 10^-6 the ratio is 1.207107."
+  },
+  "1967-ahsme-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For s = 6: r = sqrt(3), area 6 = 36/6."
+  },
+  "1967-ahsme-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with x = 10, p = 1, q = 3, r = 2: y = 3."
+  },
+  "1967-ahsme-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with x = 1."
+  },
+  "1967-ahsme-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All three examples were checked."
+  },
+  "1967-ahsme-19": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "7.5 * 8/3 = 10 * 2 = 5 * 4 = 20."
+  },
+  "1967-ahsme-21": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Directly: RP_1 = 2 * 3/8 = 3/4 and PP_1 = sqrt(9/4 + 9/16) = 1.677 = 3 sqrt(5)/4."
+  },
+  "1967-ahsme-23": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For x = 10^6 the value is 0.999999."
+  },
+  "1967-ahsme-26": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "0.3 < 0.30103 < 0.307692, and 4/12 and 4/11 are larger."
+  },
+  "1967-ahsme-27": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1 - 0.8 = 0.2 and 1 - 0.6 = 0.4."
+  },
+  "1967-ahsme-32": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stewart: 36 * 6 + 166 * 4 = 880 = 10 * (64 + 24)."
+  },
+  "1967-ahsme-33": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For p = 2, q = 1: 2 pi and 8 pi."
+  },
+  "1967-ahsme-36": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A computer search over all integer progressions below 100 with sum 211 finds only this one."
+  },
+  "1967-ahsme-39": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computed: the sum of 211 to 231 is 4641."
+  },
+  "1966-ahsme-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Put back: 3/27 = 1/9."
+  },
+  "1966-ahsme-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "49.5/50 = 0.99."
+  },
+  "1966-ahsme-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2 pi / pi = 2."
+  },
+  "1966-ahsme-20": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With a = 0 the product is always 0: the proposition is true and (C) is false."
+  },
+  "1966-ahsme-21": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "n = 6: two triangles have the angle sum 360 = 180 * 2."
+  },
+  "1966-ahsme-22": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Each example was put into its equation."
+  },
+  "1966-ahsme-24": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with M = 2, N = 1/2."
+  },
+  "1966-ahsme-28": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with 1, 2, 3, 6."
+  },
+  "1966-ahsme-34": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "0.75 - 0.5 = 0.25."
+  },
+  "1966-ahsme-37": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Rates 0.15, 0.6, 0.75 add to 1.5 = 1/(2/3)."
+  },
+  "1966-ahsme-40": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Slope 1/2, a = 1: D = (1.6, 0.8), E = (0.4, 0.2), and 0.064/1.6 = 0.04."
   }
 }
