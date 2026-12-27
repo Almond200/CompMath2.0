@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Brief solutions for PUMaC, 2016 to 2021 (Claude, 2026-12-27; asked for by the owner).** 111 problems have a brief solution, checked cards and a Mark your mistake follow-up. Two answers are corrected (2021 Combinatorics A #8 is 350976, 2019 Combinatorics A #8 is 396). Two statements now fit their answers (2021 Algebra A #8, 2020 Number Theory A #8). 2020 Algebra A #6 (B #8) and 2019 Number Theory B #6 use self-check, because the printed conditions don't determine the answer. 2019 Combinatorics A #6 (B #8) accepts the probability as well as the official integer.
+
 **Brief solutions for the AHSME, 1966 to 1979 (Claude, 2026-12-27; asked for by the owner).** 139 problems that had no solution on their page or in a lesson now have a brief solution and a Mark your mistake follow-up. Each was solved again and its key checked, most of them by computation; no key was wrong. 33 of them got more fitting cards and one a more fitting topic. The browser check check-contest-expansion no longer depends on one fixed card (lagrange-roots-mod-p), because correcting that card's tag on a 2020 HMMT problem had turned it red; it now picks a card that has exactly three contests.
 
 **Brief solutions for the AHSME from 1980 to 1992 (Claude, 2026-12-27; asked for by the owner).** The 115 AHSME problems of these years that had a solution neither on their page nor in a lesson now have a brief one, with a Mark your mistake follow-up. Every answer was solved again and checked; no key changed. Cards were changed where the solution uses others.
