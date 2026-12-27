@@ -10,7 +10,7 @@ Object.assign(window.MATH_STATEMENTS = window.MATH_STATEMENTS || {}, {
 "2004-columbus-state-tournament-3": { s: String.raw`Each edge of a cube is increased by $2$ inches so that the new cube's total surface area is $486$ square inches. What was the length of the edge of the original cube?
 
 (A) $11$  (B) $9$  (C) $7$  (D) $5$  (E) $3$`, u: "https://www.columbusstate.edu/math/_docs/tournament/04Writtenfd.pdf" },
-"2004-columbus-state-tournament-4": { s: String.raw`What is the value of $\left(\sqrt3^{\sqrt3^{\sqrt3}}\right)^{\sqrt3}$ ?
+"2004-columbus-state-tournament-4": { s: String.raw`What is the value of $\left(\sqrt3^{\sqrt3}\right)^{\sqrt3}$ ?
 
 (A) $3$  (B) $\sqrt3$  (C) $9\sqrt3$  (D) $3\sqrt3$  (E) $27\sqrt3$`, u: "https://www.columbusstate.edu/math/_docs/tournament/04Writtenfd.pdf" },
 "2004-columbus-state-tournament-5": { s: String.raw`A rectangular pool has a leak that causes the pool to drain at a rate of $0.3$ cubic feet per minute. If the pool measures $12$ feet wide by $18$ feet long and $5$ feet deep, how many hours will it take the water level in the pool to drop $1$ foot?

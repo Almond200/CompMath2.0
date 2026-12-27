@@ -9850,4 +9850,22 @@
     const w = Math.sqrt(3), pts = { S: [0, 0], M: [0, 1], A: [-w, 1], B: [w, 1] };
     return planeFig({ pts, quiet: Object.keys(pts), segs: [["A", "B", ACC, 3], ["S", "A", FNT, 1.7], ["S", "B", FNT, 1.7], ["S", "M", GLD, 1.8, "5 4"]], mark: ["S"], lens: [["S", "M", "9130 m", 1, 26]], cap: "The ship (point) and the width of the island (thick), seen from above.", ok: eq(2 * Math.atan(w) * 180 / Math.PI, 120) }, 380, 180, 26);
   })();
+
+  // ---- Columbus State 2002 to 2004 --------------------------------------------------------------
+  PROB["2002-columbus-state-tournament-38"] = (() => {
+    const pts = { P: [-0.6, 0.8], O: [0, 0], X: [-1.9, 0], X2: [1.5, 0], Y: [0, -1.25], Y2: [0, 1.7], U: [-1.8, -0.1], V: [0.5, 1.625] };
+    return planeFig({ pts, quiet: ["O", "X", "X2", "Y", "Y2", "U", "V"], names: { P: "(-3/5, 4/5)" }, place: { P: [-44, -6] }, circles: [[[0, 0], 1, ACC, 2.2]], segs: [["X", "X2", FNT, 1.4], ["Y", "Y2", FNT, 1.4], ["U", "V", GLD, 2]], mark: ["P"], cap: "The unit circle with its tangent at the given point.", ok: eq((1.625 + 0.1) / 2.3, 0.75) }, 360, 320, 20);
+  })();
+  PROB["2003-columbus-state-tournament-28"] = (() => {
+    const w = 7, pts = { A: [0, 0], B: [72, 0], C: [72, 65], D: [0, 65], E: [w, w], F: [72 - w, w], G: [72 - w, 65 - w], H: [w, 65 - w], K: [0, 40], L: [w, 40] };
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["A B C D", ACC, "none", 2.2], ["E F G H", FNT, "none", 1.8]], segs: [["K", "L", GLD, 2]], lens: [["A", "B", "72 ft", 1, 14], ["B", "C", "65 ft", 1, 22], ["K", "L", "w", -1, 10]], cap: "The lawn with a strip of width w around the outside (not to scale).", ok: true }, 350, 310, 42);
+  })();
+  PROB["2003-columbus-state-tournament-31"] = (() => {
+    const s = Math.sqrt(3), pts = { A: [0, s], B: [-1, 0], C: [1, 0], M: [0, 0], H: [0.5, s / 2], P: [0, s / 3] };
+    return planeFig({ pts, names: { M: "", H: "" }, quiet: ["M", "H"], polys: [["A B C", ACC, "none", 2.2]], segs: [["A", "M", FNT, 1.8], ["B", "H", GLD, 1.8]], right: [["H", "B", "A"]], place: { A: [0, -12], B: [-12, 10], C: [12, 10], P: [12, 16] }, lens: [["A", "B", "2", 1, 14], ["A", "C", "2", -1, 14]], cap: "The bisector of angle A and the altitude from B cross in P.", ok: eq(Math.hypot(1, s), 2) }, 310, 290, 34);
+  })();
+  PROB["2003-columbus-state-tournament-38"] = (() => {
+    const b = 1.5 * Math.SQRT2, pts = { B: [0, 0], A: [b, b], C: [b + Math.sqrt(6) / 2, 0] };
+    return planeFig({ pts, polys: [["A B C", ACC, "none", 2.2]], arcs: [["B", "A", "C", 26, "45°"]], place: { A: [0, -12], B: [-12, 8], C: [12, 8] }, lens: [["A", "B", "3", 1, 14], ["A", "C", "√6", -1, 16]], cap: "Triangle ABC.", ok: eq(Math.hypot(Math.sqrt(6) / 2, b), Math.sqrt(6)) }, 340, 260, 34);
+  })();
 })();

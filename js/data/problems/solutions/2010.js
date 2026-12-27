@@ -3524,6 +3524,7 @@ Object.assign(window.MATH_PROBLEM_SOLUTIONS ||= {}, {
 "2019-columbus-state-tournament-12": ["","",[],"","A2.10.7#p-col12"],
 "2019-columbus-state-tournament-13": ["","",[],"","A1.5.1#p-19c"],
 "2019-columbus-state-tournament-15": ["","",[],"","A1.10.7#r-19c"],
+"2019-columbus-state-tournament-16": ["Let $u=\\log_3x$. Then $\\log_9x=\\tfrac u2$ and $\\log_{x^2}3=\\tfrac1{2u}$. So $\\dfrac u2+\\dfrac1{2u}=1$, $u^2-2u+1=0$ and $u=1$. So $x=3$, choice (D).","",[]],
 "2019-columbus-state-tournament-17": ["There are $4!=24$ numbers, and each of the four digits stands in each place in $3!=6$ of them. The digits in any one place therefore add up to $6(1+2+3+4)=60$, and the sum of all the numbers is $60\\cdot1111=66660$.","",[],"","C1.2.1#a-03cs"],
 "2019-columbus-state-tournament-18": ["","",[],"","A1.10.2#f-04c"],
 "2019-columbus-state-tournament-19": ["","",[],"","G1.9.2#ex-six"],
