@@ -8800,8 +8800,8 @@
     ],
     "ratingReview": {
       "previous": 2750,
-      "elo": 2300,
-      "reason": "2750 to 2300: For two fixed values the chance is a geometric series, and adding over all pairs gives the answer. Linearity and the choice of what to fix are two linked steps, at the 2400 level like 2021 BMT Discrete 7 (2300)."
+      "elo": 2750,
+      "reason": "Open: 2750 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2016-pumac-division-a-combinatorics-7": {
@@ -8816,8 +8816,8 @@
     ],
     "ratingReview": {
       "previous": 3270,
-      "elo": 2450,
-      "reason": "3270 to 2450: An hour without a train changes the distribution of the arrival time, and two averages over it are needed. Linked conditional averages, at the 2400 level, above 2023 BMT Discrete 7 (2150), which conditions only once."
+      "elo": 3270,
+      "reason": "Open: 3270 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2016-pumac-division-a-number-theory-3": {
@@ -8892,7 +8892,7 @@
     "ratingReview": {
       "previous": 1460,
       "elo": 1460,
-      "reason": "Keep 1460: Bayes' theorem with two sums of binomials, where the way the first ball was seen matters. This is the 1600 level."
+      "reason": "Open: 1460 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2017-pumac-division-a-geometry-8": {
@@ -8907,7 +8907,7 @@
     "ratingReview": {
       "previous": 2830,
       "elo": 2830,
-      "reason": "Keep 2830: The third tangent, the given fact on the inverse point and a sum of vectors have to be combined. Hidden structure, though the text gives one key fact, at the 2800 level."
+      "reason": "Open: 2830 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2017-pumac-division-a-number-theory-2": {
@@ -8923,8 +8923,8 @@
     ],
     "ratingReview": {
       "previous": 2050,
-      "elo": 1650,
-      "reason": "2050 to 1650: The condition means that the second term needs two different primes, and the four smallest such numbers are listed. One translation and a direct finish, at the 1600 level like 2019 SMT Discrete 4 (1650)."
+      "elo": 2050,
+      "reason": "Open: 2050 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2017-pumac-division-a-number-theory-6": {
@@ -8940,8 +8940,8 @@
     ],
     "ratingReview": {
       "previous": 3650,
-      "elo": 3150,
-      "reason": "3650 to 3150: Four small primes have to cover all other classes modulo 12, and the best assignment gives 556. A complete proof that nothing smaller works is out of reach by hand. It is just above the 2800 level, next to 2021 BMT Geometry 2 (3150)."
+      "elo": 3650,
+      "reason": "Open: 3650 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2017-pumac-division-a-number-theory-7": {
@@ -8967,7 +8967,7 @@
     "ratingReview": {
       "previous": 990,
       "elo": 990,
-      "reason": "Keep 990: Exponents are compared twice after one rule for powers, with x = 1 as a second case. This is between the 800 and 1200 levels."
+      "reason": "Open: 990 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2018-bmt-discrete-math-1": {
@@ -9016,7 +9016,7 @@
     "ratingReview": {
       "previous": 2200,
       "elo": 2200,
-      "reason": "Keep 2200: A longest walk uses only two neighboring directions, and walks in one direction are counted twice. One hidden structure, at the top of the 2000 level."
+      "reason": "Open: 2200 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2018-pumac-division-b-geometry-5": {
@@ -9032,7 +9032,7 @@
     "ratingReview": {
       "previous": 1950,
       "elo": 1950,
-      "reason": "Keep 1950: The radical axis is perpendicular to the line of centers, and a distance condition gives two tangents. One observation and a short calculation, at the 2000 level."
+      "reason": "Open: 1950 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2019-bmt-algebra-9": {
@@ -19651,7 +19651,7 @@
     "ratingReview": {
       "previous": 1850,
       "elo": 1850,
-      "reason": "Keep 1850: One discovery makes it routine: every number is a power of one common multiple under the operation. The sum of inverse squares then splits into three geometric series. This is the 2000 level."
+      "reason": "Open: 1850 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2025-pumac-division-a-algebra-6": {
@@ -19663,7 +19663,7 @@
     "ratingReview": {
       "previous": 2100,
       "elo": 2100,
-      "reason": "Keep 2100: The substitution puts every value of m on the real axis or the unit circle, and the rest is counting intersections and preimages with one check that all are reached. This is the upper part of the 2000 level."
+      "reason": "Open: 2100 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2025-pumac-division-a-algebra-8": {
@@ -19675,7 +19675,7 @@
     "ratingReview": {
       "previous": 2050,
       "elo": 2050,
-      "reason": "Keep 2050: Two rewritings with the first condition turn the second one into a sum of two squares, and few cases are left. This is one hidden structure, at the 2000 level."
+      "reason": "Open: 2050 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2025-pumac-division-a-combinatorics-2": {
@@ -19687,7 +19687,7 @@
     "ratingReview": {
       "previous": 1850,
       "elo": 1850,
-      "reason": "Keep 1850: Coordinates show where a meeting is possible, and a careful case split over one's own steps finishes. The representation is the whole discovery, at the lower end of the 2000 level."
+      "reason": "Open: 1850 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2025-pumac-division-a-combinatorics-7": {
@@ -19699,7 +19699,7 @@
     "ratingReview": {
       "previous": 2520,
       "elo": 2520,
-      "reason": "Keep 2520: A recurrence for the connection of the last rung has to be linked with a second one for the number of components, and the closed form has to be rounded safely. This is the 2400 level."
+      "reason": "Open: 2520 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2025-pumac-division-a-combinatorics-8": {
@@ -19711,7 +19711,7 @@
     "ratingReview": {
       "previous": 2900,
       "elo": 2900,
-      "reason": "Keep 2900: Writing the area as a signed sum over pairs of steps, finding the correlation 1/3 of two signs and using that all steps add to zero are separate discoveries. This is the 2800 level."
+      "reason": "Open: 2900 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2025-pumac-division-a-geometry-4": {
@@ -19726,7 +19726,7 @@
     "ratingReview": {
       "previous": 1750,
       "elo": 1750,
-      "reason": "Keep 1750: Coordinates turn every condition into a line equation. The work is long but each step is standard, at the 1600 level."
+      "reason": "Open: 1750 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2025-pumac-division-a-geometry-5": {
@@ -19740,8 +19740,8 @@
     ],
     "ratingReview": {
       "previous": 2050,
-      "elo": 2250,
-      "reason": "2050 to 2250: The tangents give two similar triangles, their 120° angles give a second similarity at N, and the ratio is read from the orthocenter. These are linked deductions, at the 2400 level like 2023 PUMaC A Geometry 4 (2250), which also combines two circle relations."
+      "elo": 2050,
+      "reason": "Open: 2050 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2025-pumac-division-a-geometry-6": {
@@ -19753,7 +19753,7 @@
     "ratingReview": {
       "previous": 1920,
       "elo": 1920,
-      "reason": "Keep 1920: The power of the midpoint gives both second intersections, and parallel chords share a middle line. This is one hidden relation with a short finish, at the 2000 level."
+      "reason": "Open: 1920 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2025-pumac-division-a-geometry-7": {
@@ -19768,7 +19768,7 @@
     "ratingReview": {
       "previous": 2450,
       "elo": 2450,
-      "reason": "Keep 2450: The choice of axes at the incenter, two reflected points and two circle equations have to be carried through exactly. This is the 2400 level."
+      "reason": "Open: 2450 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2025-pumac-division-a-geometry-8": {
@@ -19779,8 +19779,8 @@
     "verification": "For 200000 random triangles in the disc, rho^2 + 2h^2 never passed 1 and came up to 0.995.",
     "ratingReview": {
       "previous": 3180,
-      "elo": 3000,
-      "reason": "3180 to 3000: One weighted sum of the three edge conditions gives the bound, and reaching it needs a triangle in the circle with a given orthocenter. This is a hidden relation with a proof, at the 2800 level, above 2023 PUMaC A Geometry 7 (2800) because of the space figure and the attainment."
+      "elo": 3180,
+      "reason": "Open: 3180 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2025-pumac-division-b-algebra-2": {
@@ -19795,7 +19795,7 @@
     "ratingReview": {
       "previous": 1330,
       "elo": 1330,
-      "reason": "Keep 1330: Working backwards is a familiar rule, with the odd branch and the loop at 1 to watch. This is the upper part of the 1200 level."
+      "reason": "Open: 1330 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2025-pumac-division-b-combinatorics-1": {
@@ -19807,7 +19807,7 @@
     "ratingReview": {
       "previous": 1270,
       "elo": 1270,
-      "reason": "Keep 1270: The least common multiple of the periods decides which shapes are allowed, and inclusion and exclusion finishes. A familiar rule with conditions, at the 1200 level."
+      "reason": "Open: 1270 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2025-pumac-division-b-geometry-1": {
@@ -19822,7 +19822,7 @@
     "ratingReview": {
       "previous": 1180,
       "elo": 1180,
-      "reason": "Keep 1180: One pair of similar triangles and a linear equation. A familiar rule, at the 1200 level."
+      "reason": "Open: 1180 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2025-pumac-division-b-geometry-2": {
@@ -19837,7 +19837,7 @@
     "ratingReview": {
       "previous": 1380,
       "elo": 1380,
-      "reason": "Keep 1380: Three corner areas and a quadratic equation. This is between the 1200 and 1600 levels: the split into corners is standard, and the area ratios need care."
+      "reason": "Open: 1380 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2025-pumac-division-b-number-theory-2": {
@@ -19852,7 +19852,7 @@
     "ratingReview": {
       "previous": 1330,
       "elo": 1330,
-      "reason": "Keep 1330: A difference of squares and Fermat's little theorem in a row, after reading the notation. This is the upper part of the 1200 level."
+      "reason": "Open: 1330 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2023-pumac-division-a-algebra-4": {
@@ -19867,7 +19867,7 @@
     "ratingReview": {
       "previous": 1680,
       "elo": 1680,
-      "reason": "Keep 1680: The factorization of the quartic with a parameter is the one step to find, and two discriminants finish. This is the 1600 level."
+      "reason": "Open: 1680 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2023-pumac-division-a-algebra-8": {
@@ -19879,7 +19879,7 @@
     "ratingReview": {
       "previous": 2900,
       "elo": 2900,
-      "reason": "Keep 2900: The roots have to be seen as ends of chords through one point, which also is the point of least total distance. This is a hidden relation, at the 2800 level."
+      "reason": "Open: 2900 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2023-pumac-division-a-combinatorics-1": {
@@ -19894,7 +19894,7 @@
     "ratingReview": {
       "previous": 1650,
       "elo": 1650,
-      "reason": "Keep 1650: Only an immediate return is dangerous, and the special fifth step makes two short cases. This is the 1600 level."
+      "reason": "Open: 1650 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2023-pumac-division-a-geometry-1": {
@@ -19909,7 +19909,7 @@
     "ratingReview": {
       "previous": 1410,
       "elo": 1410,
-      "reason": "Keep 1410: The condition on a chord turns into three distances between centers, and a right triangle appears. A standard representation with a direct finish, at the lower end of the 1600 level."
+      "reason": "Open: 1410 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2023-pumac-division-a-geometry-2": {
@@ -19924,7 +19924,7 @@
     "ratingReview": {
       "previous": 1820,
       "elo": 1820,
-      "reason": "Keep 1820: The common region has to be seen as a hexagon around a circle, and two tangents finish. This is one hidden structure, at the lower end of the 2000 level."
+      "reason": "Open: 1820 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2023-pumac-division-a-geometry-8": {
@@ -19938,8 +19938,8 @@
     ],
     "ratingReview": {
       "previous": 3270,
-      "elo": 2900,
-      "reason": "3270 to 2900: After an enlargement the point T on both circles has to be recognized, and two powers of P combine. It needs one special fact and linked ratios, at the 2800 level, a little above 2015 PUMaC A Geometry 7 (2750) because of the longer set-up."
+      "elo": 3270,
+      "reason": "Open: 3270 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2023-pumac-division-a-number-theory-3": {
@@ -19954,7 +19954,7 @@
     "ratingReview": {
       "previous": 2600,
       "elo": 2600,
-      "reason": "Keep 2600: Comparing two sets shows that neighbors are congruent, the least common multiple gives the bound, and even n needs its own construction. Linked deductions, at the top of the 2400 level."
+      "reason": "Open: 2600 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2023-pumac-division-a-number-theory-5": {
@@ -19969,7 +19969,7 @@
     "ratingReview": {
       "previous": 2750,
       "elo": 2750,
-      "reason": "Keep 2750: The game has to be described by sets of primes that can only shrink, and the best chain of sets is chosen by counting. A constructed representation, at the 2800 level."
+      "reason": "Open: 2750 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2023-pumac-division-a-number-theory-7": {
@@ -19983,8 +19983,8 @@
     ],
     "ratingReview": {
       "previous": 3270,
-      "elo": 2900,
-      "reason": "3270 to 2900: A formula for f has to be found and proved with its exceptions, and then the smallest prime power part of b controls the count. This is the 2800 level, with more special cases than 2019 PUMaC A Number Theory 6 (2820)."
+      "elo": 3270,
+      "reason": "Open: 3270 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2022-pumac-division-a-algebra-2": {
@@ -19996,7 +19996,7 @@
     "ratingReview": {
       "previous": 2100,
       "elo": 2100,
-      "reason": "Keep 2100: Four families of points lie on four parallel lines, which fixes the polynomial. One hidden structure and an expansion, at the 2000 level."
+      "reason": "Open: 2100 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2022-pumac-division-a-algebra-7": {
@@ -20011,7 +20011,7 @@
     "ratingReview": {
       "previous": 2450,
       "elo": 2450,
-      "reason": "Keep 2450: The number of integers for each value depends on k modulo 4 through the rounding, and this small correction is the whole answer. Linked exact counts, at the 2400 level."
+      "reason": "Open: 2450 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2022-pumac-division-a-combinatorics-4": {
@@ -20023,7 +20023,7 @@
     "ratingReview": {
       "previous": 2600,
       "elo": 2600,
-      "reason": "Keep 2600: Parity and the triangle inequality leave squared distances 4 and 9, one face gives the lower bound, and an example is needed. Linked deductions, at the upper end of the 2400 level."
+      "reason": "Open: 2600 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2022-pumac-division-a-combinatorics-8": {
@@ -20034,8 +20034,8 @@
     "verification": "The series was expanded by computer: the coefficients of the fourth power are 4, 8, 12, ..., 36 for n = 1 to 9.",
     "ratingReview": {
       "previous": 3180,
-      "elo": 2700,
-      "reason": "3180 to 2700: Odd order means odd cycles, an exponential generating function has a closed form, and its fourth power is rational. The prerequisites are deep but the steps are short. This is the 2800 level, below 2018 PUMaC A Algebra 7 (3060), which adds a valuation."
+      "elo": 3180,
+      "reason": "Open: 3180 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2022-pumac-division-a-geometry-8": {
@@ -20049,8 +20049,8 @@
     ],
     "ratingReview": {
       "previous": 3450,
-      "elo": 3000,
-      "reason": "3450 to 3000: Casey's theorem with points as circles has to be set up six times, first for the vertices and then for pairs of circles. This is the 2800 level, above 2023 PUMaC A Geometry 7 (2800) in prerequisites and in the length of the chain."
+      "elo": 3450,
+      "reason": "Open: 3450 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2022-pumac-division-b-algebra-1": {
@@ -20065,7 +20065,7 @@
     "ratingReview": {
       "previous": 1570,
       "elo": 1570,
-      "reason": "Keep 1570: Sorting the 24 terms by the place of the 1 is a standard case split, and a bound removes the rest. This is the 1600 level."
+      "reason": "Open: 1570 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2022-pumac-division-b-algebra-2": {
@@ -20080,7 +20080,7 @@
     "ratingReview": {
       "previous": 1720,
       "elo": 1720,
-      "reason": "Keep 1720: Seeing that g divides the constant term gives the whole family, and one excluded root is left. This is the 1600 level."
+      "reason": "Open: 1720 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2020-hmmt-november-general-2": {
@@ -24237,7 +24237,7 @@
     "ratingReview": {
       "previous": 3080,
       "elo": 3080,
-      "reason": "Keep 3080: Both sequences have to be recognized as Fibonacci numbers and proved by the doubling rules, and a telescoping identity for the sum has to be found. This is the top of the 2800 level."
+      "reason": "Open: 3080 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2021-pumac-division-b-algebra-2": {
@@ -24252,7 +24252,7 @@
     "ratingReview": {
       "previous": 1570,
       "elo": 1570,
-      "reason": "Keep 1570: Taking logarithms turns the mistake into one equation, and a few values with a monotonicity argument finish. This is the 1600 level."
+      "reason": "Open: 1570 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2021-pumac-division-a-combinatorics-7": {
@@ -24263,8 +24263,8 @@
     "verification": "The recurrence gives 2, 10, 42, ... for even n and 2730 for n = 12, which is the position of 1...1 in the reflected Gray code (binary 101010101010).",
     "ratingReview": {
       "previous": 2990,
-      "elo": 2550,
-      "reason": "2990 to 2550: The state needed before the last bit can change gives two recurrences that depend on each other, and moves can be reversed. These are linked deductions, at the 2400 level, close to 2013 SMT Advanced 8 (2500)."
+      "elo": 2990,
+      "reason": "Open: 2990 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2021-pumac-division-a-combinatorics-8": {
@@ -24275,8 +24275,8 @@
     "verification": "The graph on 64 atoms was built by computer and all 635376 quadruplets were tested: 350976 are odd, the same as the recursion. The stored key 354476 was wrong.",
     "ratingReview": {
       "previous": 3360,
-      "elo": 3050,
-      "reason": "3360 to 3050: Replacing the count by a sum of signs makes most types cancel, and the cancellations have to be checked type by type. This is the 2800 level, above 2021 PUMaC A Combinatorics 4 (2900), because the signed sum has to be invented."
+      "elo": 3360,
+      "reason": "Open: 3360 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2021-pumac-division-a-number-theory-7": {
@@ -24290,8 +24290,8 @@
     ],
     "ratingReview": {
       "previous": 3550,
-      "elo": 3000,
-      "reason": "3550 to 3000: It needs the rule that decides which integer combinations of binomials respect congruences, and then the fractional parts leave three polynomials. The prerequisite is rare, at the upper part of the 2800 level, above 2023 PUMaC A Algebra 7 (2900)."
+      "elo": 3550,
+      "reason": "Open: 3550 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2020-pumac-division-a-algebra-6": {
@@ -24305,8 +24305,8 @@
     ],
     "ratingReview": {
       "previous": 3360,
-      "elo": 2850,
-      "reason": "3360 to 2850: Putting y = 1 and dividing gives a multiplicative function whose values are roots of one polynomial. The abstract set-up is hard to read, and the printed text allows more than intended. This is the 2800 level, near 2023 PUMaC A Algebra 7 (2900)."
+      "elo": 3360,
+      "reason": "Open: 3360 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2020-pumac-division-a-algebra-7": {
@@ -24320,8 +24320,8 @@
     ],
     "ratingReview": {
       "previous": 3270,
-      "elo": 2750,
-      "reason": "3270 to 2750: The conjugates of the sine give all roots, so p(1) is a product of two known products. Linked algebraic facts, at the 2800 level, like 2024 BMT Algebra 10 (2750)."
+      "elo": 3270,
+      "reason": "Open: 3270 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2020-pumac-division-a-algebra-8": {
@@ -24335,8 +24335,8 @@
     ],
     "ratingReview": {
       "previous": 3500,
-      "elo": 2900,
-      "reason": "3500 to 2900: The three maps have to be recognized as a group of four elements, the orbits give a recurrence, and several counts are taken away. This is the 2800 level, near 2023 PUMaC A Combinatorics 7 (2900)."
+      "elo": 3500,
+      "reason": "Open: 3500 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2020-pumac-division-a-combinatorics-4": {
@@ -24351,7 +24351,7 @@
     "ratingReview": {
       "previous": 2450,
       "elo": 2450,
-      "reason": "Keep 2450: The pairs covered zero, one or two times by the chosen triples decide everything, with a second case for the full set. Linked counts, at the 2400 level."
+      "reason": "Open: 2450 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2020-pumac-division-a-combinatorics-6": {
@@ -24365,8 +24365,8 @@
     ],
     "ratingReview": {
       "previous": 3500,
-      "elo": 3050,
-      "reason": "3500 to 3050: The final picture is symmetric, and an argument about the last move on each road shows that at most one city in the ball is empty. This is the 2800 level, above 2021 PUMaC A Combinatorics 4 (2900), because nothing in the text suggests the argument."
+      "elo": 3500,
+      "reason": "Open: 3500 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2020-pumac-division-a-combinatorics-7": {
@@ -24377,8 +24377,8 @@
     "verification": "The exact binomial probability gives 17.93393.",
     "ratingReview": {
       "previous": 3180,
-      "elo": 2600,
-      "reason": "3180 to 2600: The recurrence has to be read as people climbing steps, and then a binomial probability is estimated closely enough to round. Two linked steps, at the upper end of the 2400 level, near 2017 PUMaC A Combinatorics 8 (2600)."
+      "elo": 3180,
+      "reason": "Open: 3180 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2020-pumac-division-a-combinatorics-8": {
@@ -24392,8 +24392,8 @@
     ],
     "ratingReview": {
       "previous": 3500,
-      "elo": 3050,
-      "reason": "3500 to 3050: The generating functions cancel for three neighboring divisors, and a congruence still has to be worked out for 18 values. This is the 2800 level, longer than 2023 PUMaC A Algebra 7 (2900)."
+      "elo": 3500,
+      "reason": "Open: 3500 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2020-pumac-division-b-combinatorics-1": {
@@ -24408,7 +24408,7 @@
     "ratingReview": {
       "previous": 1070,
       "elo": 1070,
-      "reason": "Keep 1070: The multiplication rule with ten choices for each place, added over five lengths. A familiar rule with one adjustment, at the lower end of the 1200 level."
+      "reason": "Open: 1070 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2020-pumac-division-a-geometry-8": {
@@ -24422,8 +24422,8 @@
     ],
     "ratingReview": {
       "previous": 3450,
-      "elo": 2900,
-      "reason": "3450 to 2900: An enlargement at each point of tangency shows that the four points are arc midpoints, so two diameters remain, and the angle comes from the four sides. This is the 2800 level, a little above 2023 PUMaC A Geometry 7 (2800)."
+      "elo": 3450,
+      "reason": "Open: 3450 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2020-pumac-division-b-geometry-1": {
@@ -24438,7 +24438,7 @@
     "ratingReview": {
       "previous": 1240,
       "elo": 1240,
-      "reason": "Keep 1240: The difference of two arc lengths is compared with two crossings. A familiar formula after reading the situation, at the 1200 level."
+      "reason": "Open: 1240 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2020-pumac-division-b-geometry-2": {
@@ -24453,7 +24453,7 @@
     "ratingReview": {
       "previous": 1520,
       "elo": 1520,
-      "reason": "Keep 1520: The hexagon with its center is the natural example, and seven rays give a short proof. This is the 1600 level."
+      "reason": "Open: 1520 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2020-pumac-division-a-number-theory-8": {
@@ -24467,8 +24467,8 @@
     ],
     "ratingReview": {
       "previous": 3500,
-      "elo": 3200,
-      "reason": "3500 to 3200: Small starting values are excluded one by one, and a chain of numbers with special remainders has to be built for every length. It is above the 2800 level and above 2021 BMT Algebra 9 (3100), since both parts have to be invented."
+      "elo": 3500,
+      "reason": "Open: 3500 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2019-pumac-division-a-algebra-8": {
@@ -24482,8 +24482,8 @@
     ],
     "ratingReview": {
       "previous": 3270,
-      "elo": 2950,
-      "reason": "3270 to 2950: Going backwards leaves only a few choices of sign, coincidences among four values give two circles, and the largest sum is read from one. This is the 2800 level, near 2014 SMT Algebra 10 (2900)."
+      "elo": 3270,
+      "reason": "Open: 3270 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2019-pumac-division-a-combinatorics-2": {
@@ -24498,7 +24498,7 @@
     "ratingReview": {
       "previous": 1570,
       "elo": 1570,
-      "reason": "Keep 1570: Binary numbers make the total uniform, and one count finishes. This is the 1600 level."
+      "reason": "Open: 1570 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2019-pumac-division-a-combinatorics-6": {
@@ -24513,7 +24513,7 @@
     "ratingReview": {
       "previous": 2680,
       "elo": 2680,
-      "reason": "Keep 2680: The rounding becomes a difference of two ceilings whose sum is exact over blocks of 2000 teams, and two single teams are left. It is between the 2400 and 2800 levels: the exact block sum has to be discovered."
+      "reason": "Open: 2680 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2019-pumac-division-a-combinatorics-7": {
@@ -24528,7 +24528,7 @@
     "ratingReview": {
       "previous": 2820,
       "elo": 2820,
-      "reason": "Keep 2820: Two labels for each city have to be invented, and an example shows that the bound is sharp. This is a constructed relation with a proof, at the 2800 level."
+      "reason": "Open: 2820 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2019-pumac-division-a-combinatorics-8": {
@@ -24539,8 +24539,8 @@
     "verification": "All 32768 graphs for n = 3 were tested against the three conditions: 18368, as the product says. The digits were computed for n up to 499; the 100th is 396, not 399.",
     "ratingReview": {
       "previous": 3450,
-      "elo": 3050,
-      "reason": "3450 to 3050: The path condition has to be translated so that rows become independent, then a recurrence and the period of a product modulo 5 follow. This is the 2800 level, longer than 2023 PUMaC A Combinatorics 7 (2900)."
+      "elo": 3450,
+      "reason": "Open: 3450 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2019-pumac-division-a-geometry-1": {
@@ -24555,7 +24555,7 @@
     "ratingReview": {
       "previous": 1410,
       "elo": 1410,
-      "reason": "Keep 1410: The middle of the diameter gives the height, and two distances in space finish. A standard representation, at the lower end of the 1600 level."
+      "reason": "Open: 1410 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2019-pumac-division-a-geometry-8": {
@@ -24569,8 +24569,8 @@
     ],
     "ratingReview": {
       "previous": 3600,
-      "elo": 2950,
-      "reason": "3600 to 2950: A harmonic quadrilateral, an enlargement at the point of tangency, two angle bisectors and a power of a point follow one another. This is the 2800 level, above 2015 PUMaC A Geometry 7 (2750), which needs fewer special facts."
+      "elo": 3600,
+      "reason": "Open: 3600 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2019-pumac-division-a-number-theory-7": {
@@ -24581,8 +24581,8 @@
     "verification": "g was computed for all needed arguments by computer: the sum is 2557.",
     "ratingReview": {
       "previous": 3500,
-      "elo": 3150,
-      "reason": "3500 to 3150: The divisor sum, pairs of opposite remainders and their orders make a long sum collapse, with separate care for the remainder 1. It is just above the 2800 level and above 2019 PUMaC A Number Theory 6 (2820), because every special case matters."
+      "elo": 3500,
+      "reason": "Open: 3500 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2019-pumac-division-a-number-theory-8": {
@@ -24596,8 +24596,8 @@
     ],
     "ratingReview": {
       "previous": 3450,
-      "elo": 3000,
-      "reason": "3450 to 3000: A discriminant, a sum of Legendre symbols and lifting modulo a prime square are combined, with one exceptional case. The prerequisites are deep, at the upper part of the 2800 level, above 2019 PUMaC A Number Theory 6 (2820)."
+      "elo": 3450,
+      "reason": "Open: 3450 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2019-pumac-division-b-number-theory-6": {
@@ -24608,8 +24608,8 @@
     "verification": "Both polynomials were tested by computer: each satisfies (b), and f(101) is 203 for one and 1 for the other.",
     "ratingReview": {
       "previous": 3500,
-      "elo": 2600,
-      "reason": "3500 to 2600: The odd part of the polynomial and pairs k, 101-k modulo a square are two linked deductions, at the upper end of the 2400 level like 2020 BMT Discrete 7 (2500). The rating is for the intended reading, since the printed one does not fix the remainder."
+      "elo": 3500,
+      "reason": "Open: 3500 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2018-pumac-division-a-algebra-2": {
@@ -24621,7 +24621,7 @@
     "ratingReview": {
       "previous": 1680,
       "elo": 1680,
-      "reason": "Keep 1680: Multiplying by the square and subtracting neighboring equations gives the terms, and a quadratic inequality finishes. This is the 1600 level."
+      "reason": "Open: 1680 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2018-pumac-division-a-algebra-7": {
@@ -24633,7 +24633,7 @@
     "ratingReview": {
       "previous": 3060,
       "elo": 3060,
-      "reason": "Keep 3060: The convolution gives the square of a generating function, whose square root has a known series, and the power of 2 is found with Legendre's formula. Hidden structure with deep prerequisites, at the upper part of the 2800 level."
+      "reason": "Open: 3060 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2018-pumac-division-a-algebra-8": {
@@ -24644,8 +24644,8 @@
     "verification": "Numerical sum 0.010416666666667 = 1/96.",
     "ratingReview": {
       "previous": 3500,
-      "elo": 3250,
-      "reason": "3500 to 3250: The fraction has to be recognized as a combination of two geometric cosine series, and then a double sum cancels by exchanging its two indices. It is above the 2800 level: neither step is suggested by the text, which makes it harder than 2021 BMT Algebra 9 (3100)."
+      "elo": 3500,
+      "reason": "Open: 3500 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2018-pumac-division-a-combinatorics-4": {
@@ -24659,8 +24659,8 @@
     ],
     "ratingReview": {
       "previous": 2400,
-      "elo": 2050,
-      "reason": "2400 to 2050: Each of the nine lower digits is a fair coin whatever the carry is, and the last digit is one direct count. This is one hidden observation, at the 2000 level, like 2021 BMT Discrete 8 (2000)."
+      "elo": 2400,
+      "reason": "Open: 2400 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2018-pumac-division-a-combinatorics-6": {
@@ -24674,8 +24674,8 @@
     ],
     "ratingReview": {
       "previous": 3360,
-      "elo": 3050,
-      "reason": "3360 to 3050: Six disjoint paths force one block on each, the conditions between neighboring blocks have to be found, and they are counted by Catalan numbers. This is the 2800 level, above 2023 PUMaC A Combinatorics 7 (2900), since the structure is not suggested at all."
+      "elo": 3360,
+      "reason": "Open: 3360 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2018-pumac-division-a-combinatorics-7": {
@@ -24687,7 +24687,7 @@
     "ratingReview": {
       "previous": 3080,
       "elo": 3080,
-      "reason": "Keep 3080: The hops are split into layers for the powers of 3, each layer is a short cycle, and the size of N modulo 4 is followed over the whole list of exponents. This is the top of the 2800 level."
+      "reason": "Open: 3080 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2018-pumac-division-a-combinatorics-8": {
@@ -24699,7 +24699,7 @@
     "ratingReview": {
       "previous": 3370,
       "elo": 3370,
-      "reason": "Keep 3370: The faces have to be described by linear functions and turned into ordered groups, in a figure of dimension four that cannot be drawn. It is above the 2800 level and above 2021 BMT Geometry 2 (3150) because of its abstract prerequisites."
+      "reason": "Open: 3370 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2018-pumac-division-a-geometry-1": {
@@ -24714,7 +24714,7 @@
     "ratingReview": {
       "previous": 1410,
       "elo": 1410,
-      "reason": "Keep 1410: A quarter turn makes two strips cancel, or a direct sum of areas works. A standard decomposition, at the lower end of the 1600 level."
+      "reason": "Open: 1410 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2018-pumac-division-a-geometry-6": {
@@ -24729,7 +24729,7 @@
     "ratingReview": {
       "previous": 3080,
       "elo": 3080,
-      "reason": "Keep 3080: A special line through the point of tangency, the incenter and an arc midpoint is needed, and then the distance from the arc midpoint to the incenter gives the radius. The prerequisite is rare, at the top of the 2800 level."
+      "reason": "Open: 3080 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2018-pumac-division-a-geometry-8": {
@@ -24743,8 +24743,8 @@
     ],
     "ratingReview": {
       "previous": 3450,
-      "elo": 3000,
-      "reason": "3450 to 3000: A new point on the bisector has to be constructed that gives two similar triangles and a circle through four points, and then two radii are compared. This is the 2800 level, above 2015 PUMaC A Geometry 7 (2750), because the point is not in the text."
+      "elo": 3450,
+      "reason": "Open: 3450 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2018-pumac-division-a-number-theory-3": {
@@ -24759,7 +24759,7 @@
     "ratingReview": {
       "previous": 2200,
       "elo": 2200,
-      "reason": "Keep 2200: Comparing bases 4 and 2 digit by digit forces the digits 0 and 1, and the largest candidate has to be checked in every base. One hidden comparison, at the top of the 2000 level."
+      "reason": "Open: 2200 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2018-pumac-division-a-number-theory-7": {
@@ -24770,8 +24770,8 @@
     "verification": "1/660 + 1/60 = 1/55, 1/660 + 1/165 = 1/132, 1/60 + 1/165 = 1/44; gcds 60, 165, 15 add up to 240 = 16 * 15.",
     "ratingReview": {
       "previous": 3270,
-      "elo": 2800,
-      "reason": "3270 to 2800: The equal least common multiples give a form with three coprime numbers, the divisibility conditions separate, and parity and size give the minimum. This is the 2800 level, near 2019 PUMaC A Number Theory 6 (2820)."
+      "elo": 3270,
+      "reason": "Open: 3270 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2017-pumac-division-a-combinatorics-2": {
@@ -24786,7 +24786,7 @@
     "ratingReview": {
       "previous": 1290,
       "elo": 1290,
-      "reason": "Keep 1290: The digits are added place by place, with the first place treated separately. A familiar count with a condition, at the 1200 level."
+      "reason": "Open: 1290 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2017-pumac-division-a-combinatorics-4": {
@@ -24801,7 +24801,7 @@
     "ratingReview": {
       "previous": 1730,
       "elo": 1730,
-      "reason": "Keep 1730: One equation for the probability of dying out, with the choice of the right root to justify. This is the 1600 level."
+      "reason": "Open: 1730 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2017-pumac-division-a-combinatorics-5": {
@@ -24816,7 +24816,7 @@
     "ratingReview": {
       "previous": 1660,
       "elo": 1660,
-      "reason": "Keep 1660: The least number of swaps is the number of inversions, and inserting the letters gives a product. A standard representation, at the 1600 level."
+      "reason": "Open: 1660 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2017-pumac-division-b-combinatorics-2": {
@@ -24830,8 +24830,8 @@
     ],
     "ratingReview": {
       "previous": 1250,
-      "elo": 1450,
-      "reason": "1250 to 1450: Only three rotations are left, and Burnside's lemma or a careful count of orbits finishes. The choice of this representation is the 1600 level, near 2014 SMT General 14 and General 21 (1300 and 1500)."
+      "elo": 1250,
+      "reason": "Open: 1250 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2017-pumac-division-a-geometry-1": {
@@ -24846,7 +24846,7 @@
     "ratingReview": {
       "previous": 1030,
       "elo": 1030,
-      "reason": "Keep 1030: A right angle over the diameter and the height of an isosceles triangle. Two familiar facts, between the 800 and 1200 levels."
+      "reason": "Open: 1030 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2017-pumac-division-a-geometry-2": {
@@ -24861,7 +24861,7 @@
     "ratingReview": {
       "previous": 1420,
       "elo": 1420,
-      "reason": "Keep 1420: The right angle turns the area into a product with a square factor, and four values are tested. This is the lower end of the 1600 level."
+      "reason": "Open: 1420 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2017-pumac-division-a-geometry-4": {
@@ -24876,7 +24876,7 @@
     "ratingReview": {
       "previous": 1510,
       "elo": 1510,
-      "reason": "Keep 1510: The angle of 120° shows that both circles have the same radius and are mirror images. A standard angle fact with a direct finish, at the 1600 level."
+      "reason": "Open: 1510 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2017-pumac-division-a-geometry-6": {
@@ -24891,7 +24891,7 @@
     "ratingReview": {
       "previous": 1880,
       "elo": 1880,
-      "reason": "Keep 1880: Angles in two circles show that ZK is a diameter perpendicular to CE. Coordinates also work. One hidden relation, at the 2000 level."
+      "reason": "Open: 1880 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2017-pumac-division-b-geometry-1": {
@@ -24906,7 +24906,7 @@
     "ratingReview": {
       "previous": 900,
       "elo": 900,
-      "reason": "Keep 900: Two midsegments and the area of a trapezoid. A direct procedure, at the 800 level."
+      "reason": "Open: 900 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2017-pumac-division-b-geometry-2": {
@@ -24921,7 +24921,7 @@
     "ratingReview": {
       "previous": 1210,
       "elo": 1210,
-      "reason": "Keep 1210: The axis is a diameter, and the other diagonal shrinks as OP grows. A familiar chord length with one condition, at the 1200 level."
+      "reason": "Open: 1210 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2017-pumac-division-a-number-theory-8": {
@@ -24936,7 +24936,7 @@
     "ratingReview": {
       "previous": 2630,
       "elo": 2630,
-      "reason": "Keep 2630: The sum over totients gives a lower bound from floors, and one window has to reach all of them together. Linked deductions, at the top of the 2400 level."
+      "reason": "Open: 2630 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2017-pumac-division-b-number-theory-2": {
@@ -24951,7 +24951,7 @@
     "ratingReview": {
       "previous": 1310,
       "elo": 1310,
-      "reason": "Keep 1310: Divisible indices give all pairs, and the greatest common divisor of two repunits excludes the others. The list is short, at the upper part of the 1200 level."
+      "reason": "Open: 1310 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2016-pumac-division-a-algebra-1": {
@@ -24966,7 +24966,7 @@
     "ratingReview": {
       "previous": 1040,
       "elo": 1040,
-      "reason": "Keep 1040: The cubes of three terms in a row have a known sum, so ten terms are grouped. This is between the 800 and 1200 levels."
+      "reason": "Open: 1040 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2016-pumac-division-a-algebra-2": {
@@ -24981,7 +24981,7 @@
     "ratingReview": {
       "previous": 1060,
       "elo": 1060,
-      "reason": "Keep 1060: The fixed point of a linear function, or a direct solution of a linear equation. A familiar rule, at the lower end of the 1200 level."
+      "reason": "Open: 1060 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2016-pumac-division-a-algebra-3": {
@@ -24993,7 +24993,7 @@
     "ratingReview": {
       "previous": 1470,
       "elo": 1470,
-      "reason": "Keep 1470: A logarithm turns the equation into a cubic with small roots. A standard representation, at the 1600 level."
+      "reason": "Open: 1470 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2016-pumac-division-a-algebra-5": {
@@ -25008,7 +25008,7 @@
     "ratingReview": {
       "previous": 1590,
       "elo": 1590,
-      "reason": "Keep 1590: A few terms show numbers one below a power of 2, and the length of each block of halvings is added. This is the 1600 level."
+      "reason": "Open: 1590 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2016-pumac-division-a-combinatorics-1": {
@@ -25023,7 +25023,7 @@
     "ratingReview": {
       "previous": 1220,
       "elo": 1220,
-      "reason": "Keep 1220: Each vertex sees one face of every opposite pair, so two pairs are fixed. A short check, at the 1200 level."
+      "reason": "Open: 1220 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2016-pumac-division-a-combinatorics-3": {
@@ -25038,7 +25038,7 @@
     "ratingReview": {
       "previous": 1720,
       "elo": 1720,
-      "reason": "Keep 1720: Different answers force everybody to look the same way, and four sums then fix the dice in two cases. This is the 1600 level."
+      "reason": "Open: 1720 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2016-pumac-division-a-combinatorics-6": {
@@ -25053,7 +25053,7 @@
     "ratingReview": {
       "previous": 1600,
       "elo": 1600,
-      "reason": "Keep 1600: A walk between two ends, with a known quadratic for the expected time. This is the 1600 level."
+      "reason": "Open: 1600 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2016-pumac-division-a-combinatorics-8": {
@@ -25065,7 +25065,7 @@
     "ratingReview": {
       "previous": 2890,
       "elo": 2890,
-      "reason": "Keep 2890: The inequality for all weights has to be turned into three partial sums, and pairs of paths are counted by a determinant or careful cases. A constructed representation, at the 2800 level."
+      "reason": "Open: 2890 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2016-pumac-division-b-combinatorics-1": {
@@ -25080,7 +25080,7 @@
     "ratingReview": {
       "previous": 880,
       "elo": 880,
-      "reason": "Keep 880: Six of the 36 rolls are listed. A direct procedure, at the 800 level."
+      "reason": "Open: 880 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2016-pumac-division-a-geometry-1": {
@@ -25095,7 +25095,7 @@
     "ratingReview": {
       "previous": 1350,
       "elo": 1350,
-      "reason": "Keep 1350: Everything lies on one bisector, and the diameter of the small circle is compared with one distance. A familiar rule with one recognition, at the top of the 1200 level."
+      "reason": "Open: 1350 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2016-pumac-division-a-geometry-6": {
@@ -25110,7 +25110,7 @@
     "ratingReview": {
       "previous": 2070,
       "elo": 2070,
-      "reason": "Keep 2070: Two angles of 90° and 135° at P give the third, and two uses of the law of cosines finish. One hidden angle, at the 2000 level."
+      "reason": "Open: 2070 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2016-pumac-division-a-geometry-7": {
@@ -25125,7 +25125,7 @@
     "ratingReview": {
       "previous": 2030,
       "elo": 2030,
-      "reason": "Keep 2030: Parallel chords give an equal side, and a similarity makes one length unnecessary. This is the 2000 level."
+      "reason": "Open: 2030 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2016-pumac-division-a-geometry-8": {
@@ -25140,7 +25140,7 @@
     "ratingReview": {
       "previous": 2370,
       "elo": 2370,
-      "reason": "Keep 2370: The point P lies on the line through the midpoint and the orthocenter, and two lines are followed to the base. A special fact and a longer calculation, at the 2400 level."
+      "reason": "Open: 2370 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2016-pumac-division-b-geometry-1": {
@@ -25152,7 +25152,7 @@
     "ratingReview": {
       "previous": 1140,
       "elo": 1140,
-      "reason": "Keep 1140: The centers form a square, and the diagonal gives both radii. A familiar figure, at the 1200 level."
+      "reason": "Open: 1140 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2016-pumac-division-b-geometry-5": {
@@ -25167,7 +25167,7 @@
     "ratingReview": {
       "previous": 1870,
       "elo": 1870,
-      "reason": "Keep 1870: Three rhombi show that the diagonals are perpendicular, and three equations finish. One hidden structure, at the lower end of the 2000 level."
+      "reason": "Open: 1870 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "2016-pumac-division-a-number-theory-2": {
@@ -25182,7 +25182,7 @@
     "ratingReview": {
       "previous": 1120,
       "elo": 1120,
-      "reason": "Keep 1120: The second and third rows are found one after another by differences. A familiar rule, at the 1200 level."
+      "reason": "Open: 1120 stays until the reference problems of the scale are settled. The rating is judged after that."
     }
   },
   "1957-ahsme-5": {
