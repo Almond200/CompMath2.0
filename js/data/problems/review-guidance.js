@@ -145287,5 +145287,1940 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2011-utah-state-math-contest-junior-2": {
+    "practiceCard": "percent-change",
+    "insight": "200% more means three times as much.",
+    "check": "Radius 1 to 3: pi to 9 pi.",
+    "diagnostic": {
+      "question": "Which step in finding the new area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The radius",
+          "task": "Times 3.",
+          "card": "percent-change"
+        },
+        "concept": {
+          "label": "The area",
+          "task": "Times 9.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "900%",
+          "task": "This is the new area, not the increase."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for an increase by 50%."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-5": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Go corner by corner.",
+    "check": "1 + 3 + 3 = 7.",
+    "diagnostic": {
+      "question": "Which step in counting the lines needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The top",
+          "task": "All three fall together.",
+          "card": "isosceles-triangle"
+        },
+        "concept": {
+          "label": "The other corners",
+          "task": "Three lines each."
+        },
+        "carelessness": {
+          "label": "5",
+          "task": "Lines from different corners are never the same."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for equilateral and for scalene triangles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-6": {
+    "practiceCard": "work-rates",
+    "insight": "Find what one animal eats in one day.",
+    "check": "50 for the ducks and 33.3 for the geese.",
+    "diagnostic": {
+      "question": "Which step in finding the rates needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One animal",
+          "task": "1/8 and 1/12 a day.",
+          "card": "work-rates"
+        },
+        "concept": {
+          "label": "Scale up",
+          "task": "20 animals and 20 days.",
+          "card": "proportion-properties"
+        },
+        "carelessness": {
+          "label": "40",
+          "task": "A duck doesn't eat one bushel a day."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 10 days."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-7": {
+    "practiceCard": "percent-change",
+    "insight": "Look at what remains.",
+    "check": "60, 48, 38.40, 30.72.",
+    "diagnostic": {
+      "question": "Which step in going back needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One day",
+          "task": "Factor 0.8.",
+          "card": "percent-change"
+        },
+        "concept": {
+          "label": "Three days",
+          "task": "0.512."
+        },
+        "carelessness": {
+          "label": "60% off",
+          "task": "The 20% are taken from less each day."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 25% a day."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-10": {
+    "practiceCard": "percent-change",
+    "insight": "Compare the price that is left.",
+    "check": "All five discounts add up to 30%.",
+    "diagnostic": {
+      "question": "Which step in comparing the prices needs practice?",
+      "choices": {
+        "starting": {
+          "label": "What is left",
+          "task": "One factor for each discount.",
+          "card": "percent-change"
+        },
+        "concept": {
+          "label": "Why (e) wins",
+          "task": "Later discounts are taken from a smaller price."
+        },
+        "carelessness": {
+          "label": "All equal",
+          "task": "Percents can't simply be added."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 20% in one, two and four steps."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-11": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Look at the exterior angles.",
+    "check": "Three angles of 80: exterior angles 300, and 60 for the other seven.",
+    "diagnostic": {
+      "question": "Which step in using the exterior angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exterior angles",
+          "task": "Their sum is 360.",
+          "card": "polygon-angle-sums"
+        },
+        "concept": {
+          "label": "Acute angles",
+          "task": "Exterior angles above 90."
+        },
+        "recognition": {
+          "label": "Three",
+          "task": "Show that it happens."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for obtuse angles: how many must there be?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-12": {
+    "practiceCard": "linear-elimination",
+    "insight": "Use the kittens after the first adoption.",
+    "check": "27 : 9 = 3 : 1 and 3 : 9 = 1 : 3.",
+    "diagnostic": {
+      "question": "Which step in setting up the equations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first ratio",
+          "task": "3m and m."
+        },
+        "concept": {
+          "label": "The second",
+          "task": "Only the puppies change.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "36",
+          "task": "Add the 15 kittens again."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 16 adopted puppies."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-13": {
+    "practiceCard": "perpendicular-bisector-locus",
+    "insight": "First satisfy both lines.",
+    "check": "Distances from the center: 0, 2r and 2r.",
+    "diagnostic": {
+      "question": "Which step in finding the points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both lines",
+          "task": "The middle line.",
+          "card": "perpendicular-bisector-locus"
+        },
+        "concept": {
+          "label": "The circle",
+          "task": "Distance r from it, inside or outside."
+        },
+        "recognition": {
+          "label": "The distance",
+          "task": "The lines are 2r apart.",
+          "card": "tangent-facts"
+        },
+        "carelessness": {
+          "label": "The center",
+          "task": "It counts too."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if the lines are 3r apart and the circle touches one of them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-14": {
+    "insight": "Subtract the right side.",
+    "check": "a = 2, b = 1 rules out (i) and (ii), a = 1, b = 2 rules out (iv).",
+    "diagnostic": {
+      "question": "Which step in testing the statements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract",
+          "task": "Factor what you get."
+        },
+        "concept": {
+          "label": "Squares",
+          "task": "A square of a number other than 0 is positive."
+        },
+        "carelessness": {
+          "label": "Positive numbers only",
+          "task": "a and b can be negative."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say when (iv) is true."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-17": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The ladder keeps its length.",
+    "check": "7, 24, 25 and 15, 20, 25.",
+    "diagnostic": {
+      "question": "Which step in finding the distances needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Before",
+          "task": "Height 24.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "After",
+          "task": "Height 20, base 15."
+        },
+        "carelessness": {
+          "label": "4",
+          "task": "Top and base don't move equally far."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Slide the top 4 feet more."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-23": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "Multiply the three areas.",
+    "check": "19^2 = 361.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "Each edge comes twice.",
+          "card": "prism-pyramid-volumes"
+        },
+        "concept": {
+          "label": "The root",
+          "task": "Close to 19."
+        },
+        "carelessness": {
+          "label": "360",
+          "task": "This is the square of the volume."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the three edges."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-25": {
+    "practiceCard": "denesting-radicals",
+    "insight": "Look for two numbers with the sum 5 and the product 6.",
+    "check": "3.146 - 0.318 = 2.828.",
+    "diagnostic": {
+      "question": "Which step in undoing the roots needs practice?",
+      "choices": {
+        "starting": {
+          "label": "5 and 6",
+          "task": "3 + 2 and 3 * 2.",
+          "card": "denesting-radicals"
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "root 3 cancels."
+        },
+        "recognition": {
+          "label": "Or square",
+          "task": "10 - 2 = 8."
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "The second root is root 3 minus root 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 7 and 4 root 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-26": {
+    "practiceCard": "relative-motion",
+    "insight": "The Zephyr is first before and then past the station.",
+    "check": "After 20 minutes: 10 and 10 miles. After 100 minutes: 50 and 50 miles.",
+    "diagnostic": {
+      "question": "Which step in setting up the equations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first moment",
+          "task": "25 - z = r.",
+          "card": "relative-motion"
+        },
+        "concept": {
+          "label": "The second",
+          "task": "5z - 25 = 5r."
+        },
+        "carelessness": {
+          "label": "80 minutes",
+          "task": "The second moment is 100 minutes after the start."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find both speeds in miles per hour."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-29": {
+    "insight": "Try to draw a crooked example.",
+    "check": "The sides squared are 5, 26, 34 and 13.",
+    "diagnostic": {
+      "question": "Which step in looking for a counterexample needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The axes",
+          "task": "Put the diagonals on them."
+        },
+        "concept": {
+          "label": "The lengths",
+          "task": "Choose all four differently."
+        },
+        "carelessness": {
+          "label": "Rhombus",
+          "task": "Its diagonals also halve each other."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say what must hold in addition for a rhombus."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-30": {
+    "practiceCard": "proportion-properties",
+    "insight": "Count the seams in t seconds at v mph.",
+    "check": "At 60 mph 88 feet a second: 1.1 thumps a second, and 60 of them in 54.5 seconds.",
+    "diagnostic": {
+      "question": "Which step in changing the units needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Feet a second",
+          "task": "22/15 of the mph."
+        },
+        "concept": {
+          "label": "The seams",
+          "task": "Every 80 feet.",
+          "card": "proportion-properties"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for sections of 60 feet."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-32": {
+    "practiceCard": "linear-elimination",
+    "insight": "Use one factor k for all three.",
+    "check": "10.5 and 6: 4.5, 16.5 and 63 are 1.5 times 3, 11 and 42.",
+    "diagnostic": {
+      "question": "Which step in setting up the equations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One factor",
+          "task": "3k, 11k and 42k."
+        },
+        "concept": {
+          "label": "Sum and difference",
+          "task": "They give x and y.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "k = 0",
+          "task": "Both numbers would be 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 1 : 5 : 12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-34": {
+    "practiceCard": "linear-elimination",
+    "insight": "Find the price of one of each.",
+    "check": "15 of each cost 10 + 12 = 22, and 30 at 11/15 give 22.",
+    "diagnostic": {
+      "question": "Which step in finding the unit prices needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One piece",
+          "task": "2/3 and 4/5."
+        },
+        "concept": {
+          "label": "The mean",
+          "task": "Equal numbers of both."
+        },
+        "carelessness": {
+          "label": "Rate (b)",
+          "task": "This comes from adding 3 and 5, but then the numbers are not equal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with twice as many hamburgers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-36": {
+    "practiceCard": "quadratic-formula",
+    "insight": "Put y from the line into the parabola.",
+    "check": "4 + 12 = 16 and 2 + 6 = 8.",
+    "diagnostic": {
+      "question": "Which step in finding the points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Replace",
+          "task": "y = 8 - x.",
+          "card": "quadratic-formula"
+        },
+        "concept": {
+          "label": "The distance",
+          "task": "Differences 2 and 2.",
+          "card": "distance-midpoint"
+        },
+        "carelessness": {
+          "label": "x = 0",
+          "task": "Don't divide it away."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for x + y = 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-37": {
+    "practiceCard": "bounding-diophantine",
+    "insight": "Find the least number of green cubes.",
+    "check": "22 + 12 = 34, 12 is at least 11 and at most 12.",
+    "diagnostic": {
+      "question": "Which step in finding the bounds needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Blue",
+          "task": "At most twice green."
+        },
+        "concept": {
+          "label": "Green",
+          "task": "At least 12.",
+          "card": "bounding-diophantine"
+        },
+        "recognition": {
+          "label": "Yellow",
+          "task": "At least three times green."
+        },
+        "carelessness": {
+          "label": "34",
+          "task": "Rounding only at the end is wrong."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 40 in place of 34."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-38": {
+    "practiceCard": "tangent-circles",
+    "insight": "Move the small circle from the center outward.",
+    "check": "Radii 3 and 1: distances 2, 1, 4 and 3.",
+    "diagnostic": {
+      "question": "Which step in going through the positions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Touching",
+          "task": "m - n or m + n.",
+          "card": "tangent-circles"
+        },
+        "concept": {
+          "label": "Inside",
+          "task": "Below m - n."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say how many points the circles share in each case."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-39": {
+    "practiceCard": "vertex-form",
+    "insight": "Move the parabola down by 4.",
+    "check": "1 - 6 + 9 = 4 and 25 - 30 + 9 = 4.",
+    "diagnostic": {
+      "question": "Which step in using the two points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal heights",
+          "task": "1 and 5 are zeros of y - 4."
+        },
+        "concept": {
+          "label": "Or the vertex",
+          "task": "It lies at x = 3.",
+          "card": "vertex-form"
+        },
+        "carelessness": {
+          "label": "5",
+          "task": "Add the 4 again."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the points (2, 7) and (6, 7)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-40": {
+    "practiceCard": "proportion-properties",
+    "insight": "Cut each half into 9 parts.",
+    "check": "20000 + 16000 = 32000 + 4000.",
+    "diagnostic": {
+      "question": "Which step in finding the parts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first half",
+          "task": "5 and 4 parts.",
+          "card": "proportion-properties"
+        },
+        "concept": {
+          "label": "The second half",
+          "task": "8 and 1 parts."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the ratio 4 to 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-junior-3": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Throw the dice one after another.",
+    "check": "120 of 216.",
+    "diagnostic": {
+      "question": "Which step in counting the throws needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The second die",
+          "task": "5 of 6."
+        },
+        "concept": {
+          "label": "The third",
+          "task": "4 of 6.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for four dice."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-junior-5": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "See that the triangle has a right angle.",
+    "check": "15 * 20 = 25 * 12.",
+    "diagnostic": {
+      "question": "Which step in finding the altitudes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The right angle",
+          "task": "225 + 400 = 625."
+        },
+        "concept": {
+          "label": "The third altitude",
+          "task": "From the area.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 5, 12, 13."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-junior-6": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Factor the difference.",
+    "check": "625 - 529 = 96.",
+    "diagnostic": {
+      "question": "Which step in factoring needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Two even factors.",
+          "card": "difference-of-squares"
+        },
+        "concept": {
+          "label": "x",
+          "task": "Half of the sum."
+        },
+        "carelessness": {
+          "label": "(1, 96)",
+          "task": "One factor would be odd."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 120."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-junior-7": {
+    "practiceCard": "crt",
+    "insight": "Look at n - 1.",
+    "check": "61, 121, 181 and 241 leave 5, 2, 6 and 3 by 7.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One less",
+          "task": "n - 1 is a multiple of 60.",
+          "card": "crt"
+        },
+        "concept": {
+          "label": "Seven",
+          "task": "Test 61, 121, and so on."
+        },
+        "recognition": {
+          "label": "The statements",
+          "task": "Put in 301."
+        },
+        "carelessness": {
+          "label": "Choice (C)",
+          "task": "3 < 3 is false."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the next possible number."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-junior-9": {
+    "practiceCard": "tangent-circles",
+    "insight": "Join the centers.",
+    "check": "4 - 3.14 = 0.86.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The square",
+          "task": "Side 2.",
+          "card": "tangent-circles"
+        },
+        "concept": {
+          "label": "Four quarters",
+          "task": "One whole circle.",
+          "card": "area-by-pieces"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for three circles that touch each other."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-junior-15": {
+    "practiceCard": "linear-recurrence",
+    "insight": "Solve the rule for the newest term.",
+    "check": "y_k = 10 * (-1)^k - 2^k: 10 - 64 = -54.",
+    "diagnostic": {
+      "question": "Which step in computing the terms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The rule",
+          "task": "The last term and twice the one before.",
+          "card": "linear-recurrence"
+        },
+        "concept": {
+          "label": "Signs",
+          "task": "-12 + 18 = 6."
+        },
+        "carelessness": {
+          "label": "Which index",
+          "task": "The first term is y_0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find y_10 with the formula."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-junior-16": {
+    "practiceCard": "roots-of-unity",
+    "insight": "Write the first four powers.",
+    "check": "With the 184th term, 1, the sum would be 0.",
+    "diagnostic": {
+      "question": "Which step in adding the powers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The cycle",
+          "task": "-i, -1, i, 1.",
+          "card": "roots-of-unity"
+        },
+        "concept": {
+          "label": "The rest",
+          "task": "Three terms."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 185 terms."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-junior-19": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Only the upward part carries the weight.",
+    "check": "260 * 5/13 = 100.",
+    "diagnostic": {
+      "question": "Which step in finding the force needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The triangle",
+          "task": "5, 12, 13.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Two halves",
+          "task": "Each carries 100 pounds."
+        },
+        "carelessness": {
+          "label": "100",
+          "task": "This is only the upward part."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a cable that hangs 12 feet down."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-junior-20": {
+    "practiceCard": "circle-equation",
+    "insight": "Set the squared distances equal.",
+    "check": "The differences to (3, -2) are 5 and 12 for all three points, in some order.",
+    "diagnostic": {
+      "question": "Which step in finding the center needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal distances",
+          "task": "The squares of h and k cancel.",
+          "card": "circle-equation"
+        },
+        "concept": {
+          "label": "Two lines",
+          "task": "They meet in the center.",
+          "card": "perpendicular-bisector-locus"
+        },
+        "recognition": {
+          "label": "The radius",
+          "task": "5, 12, 13."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether (15, 3) lies on the circle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-junior-21": {
+    "practiceCard": "hypergeometric",
+    "insight": "Count both groups separately.",
+    "check": "1050/3003 = 50/143.",
+    "diagnostic": {
+      "question": "Which step in counting the choices needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The top five",
+          "task": "4 of them.",
+          "card": "hypergeometric"
+        },
+        "concept": {
+          "label": "The others",
+          "task": "6 of 10."
+        },
+        "carelessness": {
+          "label": "Exactly 4",
+          "task": "All five is another case."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for all 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-junior-26": {
+    "practiceCard": "tangent-facts",
+    "insight": "Two right angles at P and B.",
+    "check": "AB = 1.8, and AB * AC = 9 = AP^2.",
+    "diagnostic": {
+      "question": "Which step in using the right angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The tangent",
+          "task": "Right angle at P.",
+          "card": "tangent-facts"
+        },
+        "concept": {
+          "label": "The diameter",
+          "task": "Right angle at B."
+        },
+        "recognition": {
+          "label": "The length AC",
+          "task": "3, 4, 5.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "The radius",
+          "task": "CP is 4, not 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find BP."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-junior-29": {
+    "practiceCard": "eulers-polyhedron-formula",
+    "insight": "Use Euler's formula.",
+    "check": "7 - 17 + 12 = 2.",
+    "diagnostic": {
+      "question": "Which step in using the formula needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Euler",
+          "task": "V - E + F = 2.",
+          "card": "eulers-polyhedron-formula"
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "Only the edges are subtracted."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the formula with a cube."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-2": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Find the angles at D.",
+    "check": "Triangle BDE has two angles of 30 degrees, so DE = EB.",
+    "diagnostic": {
+      "question": "Which step in finding the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangle ADE",
+          "task": "AD is the longer leg.",
+          "card": "special-right-triangles"
+        },
+        "concept": {
+          "label": "Triangle ADB",
+          "task": "AD is the shorter leg."
+        },
+        "recognition": {
+          "label": "EB",
+          "task": "The difference AB - AE."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of triangle BDE."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-3": {
+    "practiceCard": "exponent-laws",
+    "insight": "Divide by P first.",
+    "check": "e^(ln 5) = 5.",
+    "diagnostic": {
+      "question": "Which step in solving for t needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "P cancels.",
+          "card": "exponent-laws"
+        },
+        "concept": {
+          "label": "The logarithm",
+          "task": "rt = ln 5.",
+          "card": "log-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the time for doubling."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-4": {
+    "practiceCard": "percent-change",
+    "insight": "Price times sales stays the same.",
+    "check": "p = 0.25: a decrease of 0.2, and 1.25 * 0.8 = 1.",
+    "diagnostic": {
+      "question": "Which step in comparing the factors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The income",
+          "task": "Two factors with the product 1.",
+          "card": "percent-change"
+        },
+        "concept": {
+          "label": "The decrease",
+          "task": "Subtract from 1."
+        },
+        "carelessness": {
+          "label": "p itself",
+          "task": "p more and p less don't cancel."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a price that falls."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-8": {
+    "practiceCard": "line-forms",
+    "insight": "Write both intercepts with one slope.",
+    "check": "8 - 18 = -10 and 8 + 2 = 10.",
+    "diagnostic": {
+      "question": "Which step in setting up the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two slopes",
+          "task": "m and -1/m.",
+          "card": "line-forms"
+        },
+        "concept": {
+          "label": "The intercepts",
+          "task": "8 minus 6 times the slope."
+        },
+        "carelessness": {
+          "label": "3",
+          "task": "The negative slope is asked."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the point (3, 4)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-9": {
+    "practiceCard": "triangular-numbers",
+    "insight": "Count the numbers before the 15th set.",
+    "check": "S_2 = 3 and S_3 = 12.",
+    "diagnostic": {
+      "question": "Which step in finding the first element needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Before",
+          "task": "105 numbers.",
+          "card": "triangular-numbers"
+        },
+        "concept": {
+          "label": "The sum",
+          "task": "15 times the middle.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "106",
+          "task": "The first number is 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a formula for S_n."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-10": {
+    "practiceCard": "weighted-average",
+    "insight": "Add the totals, not the averages.",
+    "check": "24 is nearer to 20, where there are more figures.",
+    "diagnostic": {
+      "question": "Which step in finding the totals needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Totals",
+          "task": "600 each.",
+          "card": "weighted-average"
+        },
+        "carelessness": {
+          "label": "25",
+          "task": "The groups are not equally large."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 40 and 10 figures."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-11": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Write the side with the radius.",
+    "check": "r = 1.654: perimeter 8.594 and area 8.594.",
+    "diagnostic": {
+      "question": "Which step in finding the side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The side",
+          "task": "r times root 3.",
+          "card": "equilateral-triangle-facts"
+        },
+        "concept": {
+          "label": "The equation",
+          "task": "Divide by r.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "The height",
+          "task": "It is 3r/2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a square."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-14": {
+    "practiceCard": "odd-even-functions",
+    "insight": "Put -x in.",
+    "check": "(a) at 1 and -1: 1/root 5 and -1/root 5.",
+    "diagnostic": {
+      "question": "Which step in testing the functions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The test",
+          "task": "f(-x) = -f(x).",
+          "card": "odd-even-functions"
+        },
+        "concept": {
+          "label": "At 0",
+          "task": "An odd function that is defined there gives 0."
+        },
+        "carelessness": {
+          "label": "Odd powers",
+          "task": "In (b) the 9 spoils it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Change (b) so that it is odd."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-15": {
+    "practiceCard": "average-speed",
+    "insight": "Find both times.",
+    "check": "2 * 7 * 4/11 = 5.09.",
+    "diagnostic": {
+      "question": "Which step in finding the times needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Times",
+          "task": "40 and 70 hours."
+        },
+        "concept": {
+          "label": "The average",
+          "task": "All miles over all hours.",
+          "card": "average-speed"
+        },
+        "carelessness": {
+          "label": "5.5",
+          "task": "This is the mean of the speeds."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 8 and 4 mph."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-18": {
+    "practiceCard": "linear-elimination",
+    "insight": "In a geometric sequence the middle squared is the product of the ends.",
+    "check": "24/16 = 36/24.",
+    "diagnostic": {
+      "question": "Which step in setting up the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The middle",
+          "task": "Squared.",
+          "card": "linear-elimination"
+        },
+        "concept": {
+          "label": "Or differences",
+          "task": "8 and 12 have the same ratio as the terms."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 3, 7, 13."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-19": {
+    "practiceCard": "roots-of-unity",
+    "insight": "The powers of i repeat after four.",
+    "check": "1/i = -i.",
+    "diagnostic": {
+      "question": "Which step in going through the cases needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Four cases",
+          "task": "n = 0, 1, 2, 3.",
+          "card": "roots-of-unity"
+        },
+        "concept": {
+          "label": "1/i",
+          "task": "It is -i."
+        },
+        "carelessness": {
+          "label": "4",
+          "task": "0 comes twice."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for i^n - i^(-n)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-21": {
+    "practiceCard": "inverse-function-properties",
+    "insight": "Find the inverse first.",
+    "check": "f(1/2) = 1, and -f(-1) = 1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the inverse needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Solve for x",
+          "task": "Collect the terms with x.",
+          "card": "inverse-function-properties"
+        },
+        "concept": {
+          "label": "Compare",
+          "task": "Work out f(-x)."
+        },
+        "carelessness": {
+          "label": "Two signs",
+          "task": "One inside and one in front."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find f(f(x))."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-23": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Drop a perpendicular from M.",
+    "check": "The law of cosines gives 9 + 36 + 18 = 63.",
+    "diagnostic": {
+      "question": "Which step in finding DM needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The angle at C",
+          "task": "120 degrees.",
+          "card": "equilateral-triangle-facts"
+        },
+        "concept": {
+          "label": "The perpendicular",
+          "task": "Half the height of the triangle."
+        },
+        "carelessness": {
+          "label": "The foot",
+          "task": "It lies left of C, so 6 + 1.5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find BM."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-33": {
+    "practiceCard": "exponent-laws",
+    "insight": "Bring n to one place.",
+    "check": "A = B = Z = 1: 1/2, 2/3, 3/4.",
+    "diagnostic": {
+      "question": "Which step in seeing the change needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide by n",
+          "task": "Only B/n changes."
+        },
+        "concept": {
+          "label": "A smaller bottom",
+          "task": "The fraction grows."
+        },
+        "carelessness": {
+          "label": "No limit",
+          "task": "C stays below A/Z."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the value that C comes close to."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-36": {
+    "practiceCard": "square-of-sum",
+    "insight": "8 and 9 stand crosswise, so squares help.",
+    "check": "64 + 81 = 145 = 144 + 1.",
+    "diagnostic": {
+      "question": "Which step in joining the equations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Move p",
+          "task": "To the right side."
+        },
+        "concept": {
+          "label": "Square and add",
+          "task": "The mixed terms cancel.",
+          "card": "square-of-sum"
+        },
+        "carelessness": {
+          "label": "Solving",
+          "task": "There are three unknowns and only two equations.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find m and n for p = 0."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-37": {
+    "practiceCard": "log-rules",
+    "insight": "The two logarithms are reciprocals.",
+    "check": "A = 2, B = 1/2: both are -1.",
+    "diagnostic": {
+      "question": "Which step in comparing the logarithms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reciprocals",
+          "task": "t and 1/t.",
+          "card": "log-rules"
+        },
+        "concept": {
+          "label": "Two values",
+          "task": "1 and -1."
+        },
+        "carelessness": {
+          "label": "t = 1",
+          "task": "A is larger than B."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for log_A B = 4 log_B A."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-39": {
+    "practiceCard": "digit-count",
+    "insight": "Write each number with a power of ten.",
+    "check": "6.5 + 6.79 + 6.85 = 20.14.",
+    "diagnostic": {
+      "question": "Which step in estimating the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Each number",
+          "task": "Seven digits, so between 6 and 7.",
+          "card": "digit-count"
+        },
+        "concept": {
+          "label": "Add the logs",
+          "task": "Their sum is the log of the product.",
+          "card": "log-rules"
+        },
+        "carelessness": {
+          "label": "21",
+          "task": "Seven digits don't mean the log 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the number of digits of P."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-40": {
+    "practiceCard": "tangent-circles",
+    "insight": "Find the angle at the top from two circles.",
+    "check": "The circles with 2 and 4: a difference of 2 over 6, also 1/3.",
+    "diagnostic": {
+      "question": "Which step in finding the triangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two circles",
+          "task": "Sine 1/3.",
+          "card": "tangent-circles"
+        },
+        "concept": {
+          "label": "The height",
+          "task": "12 and 4 more."
+        },
+        "recognition": {
+          "label": "The base",
+          "task": "From the tangent of the angle.",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "14",
+          "task": "The three diameters are not the whole height."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the radii 1, 3 and 9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-senior-2": {
+    "practiceCard": "eulers-polyhedron-formula",
+    "insight": "Use Euler's formula.",
+    "check": "8 - 19 + 13 = 2.",
+    "diagnostic": {
+      "question": "Which step in using the formula needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Euler",
+          "task": "V - E + F = 2.",
+          "card": "eulers-polyhedron-formula"
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "Only the edges are subtracted."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the formula with a pyramid."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-senior-3": {
+    "practiceCard": "space-diagonal",
+    "insight": "Write both with the edge.",
+    "check": "a = 1.316: 2.280 and 2.280.",
+    "diagnostic": {
+      "question": "Which step in setting up the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The diagonal",
+          "task": "a times root 3.",
+          "card": "space-diagonal"
+        },
+        "concept": {
+          "label": "The volume",
+          "task": "a^3.",
+          "card": "cube"
+        },
+        "carelessness": {
+          "label": "A face diagonal",
+          "task": "It has root 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the surface in place of the volume."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-senior-5": {
+    "insight": "Go one step at a time.",
+    "check": "x = 1: 2/3, 4/7, 8/15.",
+    "diagnostic": {
+      "question": "Which step in composing the function needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The second step",
+          "task": "Clear the small fractions."
+        },
+        "concept": {
+          "label": "The third step",
+          "task": "The same again."
+        },
+        "recognition": {
+          "label": "Or reciprocals",
+          "task": "1/f(x) = 1 + 1/(2x)."
+        },
+        "carelessness": {
+          "label": "Cubes",
+          "task": "Composing is not a power."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Guess f applied four times."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-senior-7": {
+    "practiceCard": "circular-segment",
+    "insight": "Find the angle first.",
+    "check": "1.273 - 0.811 = 0.463.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The angle",
+          "task": "Arc over radius."
+        },
+        "concept": {
+          "label": "Sector minus triangle",
+          "task": "The part beyond the chord.",
+          "card": "circular-segment"
+        },
+        "carelessness": {
+          "label": "4/pi",
+          "task": "This is the whole sector."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for an arc of length 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-senior-9": {
+    "practiceCard": "inverse-function-properties",
+    "insight": "Read the equation from right to left.",
+    "check": "f(e^4) = 2 and e^(2^2) = e^4.",
+    "diagnostic": {
+      "question": "Which step in finding the inverse needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Backwards",
+          "task": "Root x goes to e^x.",
+          "card": "inverse-function-properties"
+        },
+        "concept": {
+          "label": "A new letter",
+          "task": "u for root x."
+        },
+        "recognition": {
+          "label": "Or f itself",
+          "task": "f(x) is the root of ln x.",
+          "card": "log-rules"
+        },
+        "carelessness": {
+          "label": "Choice (D)",
+          "task": "This is f."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for f(e^x) = x + 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-senior-11": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Factor the difference.",
+    "check": "1369 - 1225 = 144.",
+    "diagnostic": {
+      "question": "Which step in factoring needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Two even factors.",
+          "card": "difference-of-squares"
+        },
+        "concept": {
+          "label": "x",
+          "task": "Half of the sum."
+        },
+        "carelessness": {
+          "label": "(12, 12)",
+          "task": "It gives y = 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 168."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-senior-14": {
+    "practiceCard": "handshakes-diagonals",
+    "insight": "Count the rounds and the pauses.",
+    "check": "45 * 3 = 135.",
+    "diagnostic": {
+      "question": "Which step in counting the rounds needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Handshakes",
+          "task": "276.",
+          "card": "handshakes-diagonals"
+        },
+        "concept": {
+          "label": "Rounds",
+          "task": "23 with 12 pairs each."
+        },
+        "carelessness": {
+          "label": "Pauses",
+          "task": "One fewer than rounds."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 30 people and 15 pairs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-senior-15": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Only the upward part carries the weight.",
+    "check": "650 * 5/13 = 250.",
+    "diagnostic": {
+      "question": "Which step in finding the force needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The triangle",
+          "task": "5, 12, 13.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Two halves",
+          "task": "Each carries 250 pounds."
+        },
+        "carelessness": {
+          "label": "250",
+          "task": "This is only the upward part."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a cable that hangs 12 feet down."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-senior-21": {
+    "practiceCard": "functional-substitution",
+    "insight": "Get a second equation with 1 - x.",
+    "check": "x = 0 and 1: f(0) = -1/3, f(1) = 2/3, and 2f(0) + f(1) = 0.",
+    "diagnostic": {
+      "question": "Which step in getting a second equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exchange",
+          "task": "x and 1 - x.",
+          "card": "functional-substitution"
+        },
+        "concept": {
+          "label": "Eliminate",
+          "task": "f(1 - x) goes out."
+        },
+        "carelessness": {
+          "label": "The square",
+          "task": "(1 - x)^2 has three terms."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the right side x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-senior-22": {
+    "practiceCard": "exponent-laws",
+    "insight": "Replace 15 by 2^x.",
+    "check": "3.907 * 1.280 = 5.",
+    "diagnostic": {
+      "question": "Which step in joining the equations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Replace",
+          "task": "15 is 2^x.",
+          "card": "exponent-laws"
+        },
+        "concept": {
+          "label": "Compare",
+          "task": "32 is 2^5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 15^y = 128."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-senior-26": {
+    "practiceCard": "geometric-series",
+    "insight": "Find the ratio of neighbouring terms.",
+    "check": "0.444 + 0.296 + 0.198 + 0.132 = 1.07, and it goes on to 1.33.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The ratio",
+          "task": "2/3."
+        },
+        "concept": {
+          "label": "The sum",
+          "task": "First term over 1 minus the ratio.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "3",
+          "task": "The first term is 4/9, not 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with the first term 2/3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-senior-27": {
+    "insight": "Look at one round of the outer loop.",
+    "check": "M = 2, N = 3, P = 4: 5 in each of 4 rounds, 20.",
+    "diagnostic": {
+      "question": "Which step in counting the operations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One round",
+          "task": "M and N add."
+        },
+        "concept": {
+          "label": "All rounds",
+          "task": "Multiply by P."
+        },
+        "carelessness": {
+          "label": "M times N",
+          "task": "The two inner loops are separate."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if the N loop runs inside the M loop."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-senior-30": {
+    "practiceCard": "casework-method",
+    "insight": "Track both jugs as a pair.",
+    "check": "3 + 4 = 7 gallons stand on the scale after 6 pours.",
+    "diagnostic": {
+      "question": "Which step in following the pours needs practice?",
+      "choices": {
+        "starting": {
+          "label": "States",
+          "task": "Pairs of numbers."
+        },
+        "concept": {
+          "label": "Step by step",
+          "task": "Every new state after each pour.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "6",
+          "task": "The 3-jug is still full then."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for jugs of 3 and 7 gallons and 5 gallons of water."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
