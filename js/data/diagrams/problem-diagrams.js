@@ -9059,4 +9059,20 @@
     const s = 4 * Math.sqrt(2), pts = { D: [0, 0], L: [-s, s], M: [s, s], T: [s, s + 12] };
     return planeFig({ pts, quiet: ["M"], names: { D: "dock", L: "Luna", T: "Tuna" }, segs: [["D", "L", ACC, 2], ["D", "M", GLD, 2], ["M", "T", GLD, 2]], mark: ["D", "L", "T"], place: { D: [0, 20], L: [-6, -12], T: [0, -12] }, lens: [["D", "L", "8 km", 1, 16], ["D", "M", "8 km", -1, 16], ["M", "T", "90 min", -1, 22]], cap: "The ways of the two boats, with north up.", ok: eq(dist(pts.D, pts.L), 8) && eq(dist(pts.D, pts.M), 8) }, 320, 360, 40);
   })();
+
+  // ---- Fermat 1998 to 2003 ----------------------------------------------------------------------
+  PROB["2003-fermat-contest-22"] = (() => {
+    const pts = { A: [-2.22, -2.37], B: [1.9, -2.49], C: [3.39, 0.83], D: [0.2, 3], E: [-3.27, 1.02] };
+    return planeFig({ pts, polys: [["A B C D E", ACC, "none", 2]], segs: [["A", "C", DIM, 1.4], ["B", "D", DIM, 1.4], ["C", "E", DIM, 1.4], ["D", "A", DIM, 1.4], ["E", "B", DIM, 1.4]], cap: "Pentagon ABCDE with its five diagonals.", ok: ["ABC", "BCD", "CDE", "DEA", "EAB"].map((t) => { const [p, q, r] = [...t].map((n) => pts[n]); return Math.abs((q[0] - p[0]) * (r[1] - p[1]) - (r[0] - p[0]) * (q[1] - p[1])); }).every((v, i, all) => Math.abs(v - all[0]) < 0.1) }, 340, 300, 30);
+  })();
+
+  // ---- Fermat 2004 to 2008 ----------------------------------------------------------------------
+  PROB["2005-fermat-contest-13"] = (() => {
+    const pts = {}; "ABCDEF".split("").forEach((n, i) => { const t = Math.PI * i / 3; pts[n] = [3 * Math.cos(t), 3 * Math.sin(t)]; });
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["A B C D E F", ACC, "none", 2]], circles: [[[0.5, -0.4], 1.1, GLD, 2, "none"]], cap: "A regular hexagon with a circle inside it.", ok: eq(dist(pts.A, pts.B), 3) }, 320, 290, 20);
+  })();
+  PROB["2006-fermat-contest-15"] = (() => {
+    const pts = { A: [5, 3], B: [1, -1], G: [-1.4, 0], H: [6.6, 0], J: [0, -2.2], K: [0, 4.6] };
+    return planeFig({ pts, quiet: ["G", "H", "J", "K"], names: { A: "(5, 3)", B: "(1, -1)" }, segs: [["G", "H", FNT, 1.6], ["J", "K", FNT, 1.6]], mark: ["A", "B"], place: { A: [0, -12], B: [22, 16] }, cap: "The two points on the graph paper.", ok: eq(dist(pts.A, pts.B), 4 * Math.SQRT2) }, 340, 300, 20);
+  })();
 })();
