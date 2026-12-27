@@ -8616,4 +8616,10 @@
     Object.assign(pts, { P: cs[0][0], Q: cs[1][0], R: cs[6][0] });
     return planeFig({ pts, quiet: Object.keys(pts), segs: [["Z", "O", FNT, 1.8], ["O", "X", FNT, 1.8]], circles: cs, polys: [["P Q R", ACC]], cap: "The lower left corner of the new packing.", ok: eq(dist(pts.P, pts.R), 1) && eq(dist(pts.Q, pts.R), 1) }, 420, 320, 12);
   })();
+
+  // ---- Cayley 1998 to 2003 ----------------------------------------------------------------------
+  PROB["2000-cayley-contest-22"] = PROB["2000-fermat-contest-19"] = (() => {
+    const pts = { A: [0, 0], B: [150, 0], C: [150, 18], D: [0, 18], X: [0, 6], P: [12, 18], Q: [30, 0], R: [48, 18], S: [60, 6], M: [150, 9] };
+    return planeFig({ pts, quiet: ["A", "B", "C", "D", "P", "Q", "R", "S"], polys: [["A B C D", FNT, "none", 1.8]], segs: [["X", "P", ACC, 2], ["P", "Q", ACC, 2], ["Q", "R", ACC, 2], ["R", "S", ACC, 2, "5 5"]], mark: ["X", "M"], place: { X: [-12, 4], M: [12, 4] }, lens: [["C", "B", "18", 1, 14], ["A", "B", "150", 1, 16]], cap: "The start of a possible path. The ant is to arrive at the midpoint M of the right side.", ok: eq(pts.P[0], 18 - pts.X[1]) && eq(pts.M[1], 9) }, 520, 130, 34);
+  })();
 })();
