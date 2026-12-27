@@ -8036,6 +8036,48 @@
     return planeFig({ pts: { M, A, T, H, E, U }, polys: [["M A T H", DIM], ["T H E", ACC, ACCS], ["H U M", ACC, ACCS]], segs: [["U", "A", GLD, 1.7], ["U", "E", GLD, 1.7], ["A", "E", GLD, 1.7]], cap: "One of the four possible positions.", ok: eq(dist(T, E), 3) && eq(dist(H, U), 1) }, 400, 420);
   })();
 
+  // ---- BmMT ------------------------------------------------------------------------------------
+
+  PROB["2025-bmmt-individual-18"] = (() => {
+    const v = k => onC([0, 0], 12, 120 - 60 * k), A = v(0), B = v(1), C = v(2), D = v(3), E = v(4), F = v(5), P = add(B, mul(sub(F, B), 0.75)), Q = lineInt(C, P, F, A);
+    return planeFig({ pts: { A, B, C, D, E, F, P, Q }, polys: [["A B C D E F", DIM]], segs: [["B", "F", ACC, 1.8], ["C", "Q", GLD, 1.8]], place: { P: [4, 16] }, cap: "P lies on BF with BP = 3PF.", ok: eq(dist(B, P), 3 * dist(P, F)) }, 420, 390);
+  })();
+
+  PROB["2025-bmmt-individual-online-18"] = (() => {
+    const v = k => onC([0, 0], 20, 120 - 60 * k), A = v(0), B = v(1), C = v(2), D = v(3), E = v(4), F = v(5), P = add(B, mul(sub(F, B), 5 / 7)), Q = lineInt(C, P, F, A);
+    return planeFig({ pts: { A, B, C, D, E, F, P, Q }, polys: [["A B C D E F", DIM]], segs: [["B", "F", ACC, 1.8], ["C", "Q", GLD, 1.8]], place: { P: [4, 16] }, cap: "P lies on BF with BP : PF = 5 : 2.", ok: eq(2 * dist(B, P), 5 * dist(P, F)) }, 420, 390);
+  })();
+
+  PROB["2025-bmmt-individual-online-11"] = (() => {
+    const C = [0, 0], A = [0, 11], B = [-6, 0], D = [121 / 6, 0], O = mul(add(A, B), 0.5);
+    return planeFig({ pts: { A, B, C, D }, circles: [[O, dist(O, A), DIM, 1.8]], polys: [["A C D", ACC, ACCS]], segs: [["B", "C", DIM, 1.7]], right: [["C", "A", "D"]], lens: [["A", "C", "11", 1, 12], ["B", "C", "6", -1, 13]], place: { C: [8, 16] }, cap: "AD touches the circle at A.", ok: eq(inner(sub(A, O), sub(D, A)), 0) }, 520, 340);
+  })();
+
+  PROB["2024-bmmt-individual-10"] = (() => {
+    const B = [0, 0], C = [5, 0], t = Math.PI / 180, a = 55 * t, c = 85 * t, A = lineInt(B, [Math.cos(a), Math.sin(a)], C, [5 - Math.cos(c), Math.sin(c)]), E = add(A, mul(sub(C, A), dist(A, B) / 2 / Math.cos(40 * t) / dist(A, C))), D = add(A, mul(sub(B, A), dist(A, E) / dist(A, C)));
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C", DIM, ACCS]], segs: [["D", "E", ACC, 1.8], ["B", "E", GLD, 1.8]], arcs: [["D", "B", "E", 16, "125°"], ["C", "A", "B", 18, "85°"]], cap: "DE is parallel to BC, and AE = BE.", ok: eq(dist(A, E), dist(B, E)) }, 420, 420);
+  })();
+
+  PROB["2024-bmmt-individual-18"] = (() => {
+    const h = Math.sqrt(3) / 2, A = [0, 0], B = [1, 0], C = [0.5, h], O = [0.5, h / 3], r = 0.13, m = 1 / Math.sqrt(3) - 3 * r, p = mul([h, 0.5], 2 * r), q = [1 - p[0], p[1]], s = [0.5, h - 2 * r];
+    return planeFig({ pts: { A, B, C }, polys: [["A B C", DIM]], circles: [[p, r, ACC, 1.8, ACCS], [q, r, ACC, 1.8, ACCS], [s, r, ACC, 1.8, ACCS], [O, m, GLD, 1.8, GLDS]], more: at => [txt(at([0.5, h / 3 - 0.02]), "Oₘ", GLD, 13)], cap: "One position. The size of the circles can change.", ok: eq(dist(O, p), r + m) }, 440, 400);
+  })();
+
+  PROB["2023-bmmt-individual-20"] = (() => {
+    const R = 1 / Math.sin(Math.PI / 8), cs = [0, 1, 2, 3, 4, 5, 6, 7].map(k => onC([0, 0], R, 22.5 + 45 * k));
+    return planeFig({ pts: { C: [0, 0] }, quiet: ["C"], circles: [...cs.map(c => [c, 1, DIM, 1.8]), [[0, 0], R - 1, ACC, 1.9, ACCS]], more: at => [txt(at([0, -0.08]), "C", ACC, 15)], cap: "", ok: eq(dist(cs[0], cs[1]), 2) }, 400, 400);
+  })();
+
+  PROB["2021-bmmt-individual-8"] = (() => {
+    const B = [0, 0], C = [6, 0], D = [6, 6], A = [0, 6], E = [3, 0], F = lineInt(A, C, D, E);
+    return planeFig({ pts: { A, B, C, D, E, F }, polys: [["A B C D", DIM], ["A B E F", ACC, ACCS]], segs: [["A", "C", DIM, 1.6], ["D", "E", DIM, 1.6]], place: { F: [14, 0] }, cap: "E is the midpoint of BC. The square has area 36.", ok: eq(F[0], 4) }, 400, 400);
+  })();
+
+  PROB["2021-bmmt-individual-14"] = (() => {
+    const B = [0, 0], D = [3, 0], C = [4, 0], A = [1.5, 1.5 * Math.sqrt(3)];
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B D", ACC, ACCS], ["A D C", GLD, GLDS]], cap: "ABD is equilateral.", ok: eq(dist(A, D), 3) }, 440, 330);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {

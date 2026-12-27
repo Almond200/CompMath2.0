@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Solutions for 70 BmMT problems (2021 to 2025) (Claude, 2026-12-27; asked for by the owner).** The 70 problems of the BmMT Individual rounds of 2021 to 2025 that had no solution now have a brief one, with a Mark your mistake follow-up and a review register entry. All stored answers agree with a second solving. 8 new figures. No rating was changed.
+
 **Brief solutions for Fermat 2004 to 2008 (Claude, 2026-12-27; asked for by the owner).** 71 Fermat problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, and two of them have a new figure. The figure of 2003 Fermat 22 no longer shows the word MISMATCH in its caption. Every answer key holds. No rating changed.
 
 **Brief solutions for Fermat 1998 to 2003 (Claude, 2026-12-27; asked for by the owner).** 57 Fermat problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11. 2003 Fermat 22 has a new figure. Every answer key holds. No rating changed.
