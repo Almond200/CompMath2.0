@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Solutions for Lehigh 2020 to 2026 (Claude, 2026-12-27; asked for by the owner).** 74 Lehigh problems that had no solution anywhere now have a brief one, a Mark your mistake follow-up and a review entry. All stored answers were solved again and agree. 18 figures were drawn. No rating was changed.
+
 **No stray asterisks in brief solutions (Claude, 2026-12-27; asked for by the owner).** Brief solutions written today marked step names with asterisks (*Step.*), which the pages show as plain asterisks. All 622 of these marks are gone, and tools/add-problems.py now refuses them.
 
 **Solutions for Calgary Junior (Claude, 2026-12-27; asked for by the owner).** All 126 Calgary Junior problems that had no solution anywhere (2004 to 2025) now have a brief one, a Mark your mistake follow-up and a review entry. All stored answers were solved again and agree. Five figures were drawn for geometry problems that were printed without one. No rating was changed.
