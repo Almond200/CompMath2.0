@@ -662,6 +662,8 @@ check('2012-chmmc-fall-individual-14', '1225/1024', 'Correct');
 check('2012-chmmc-fall-individual-14', '9216/11025', 'Incorrect');
 check('2013-chmmc-individual-10', '12', 'Correct');
 check('2014-chmmc-individual-2', '65', 'Correct');
+check('2019-chmmc-individual-3', '2/3', 'Correct');
+check('2019-chmmc-individual-3', '23', 'Incorrect');
 answers['radical-test'] = { answers: ['(sqrt(6)+sqrt(2))/4'] };
 check('radical-test', 'sqrt6/4+sqrt2/4', 'Correct');
 check('radical-test', '(sqrt(6)+sqrt(2))/5', 'Incorrect');

@@ -14118,41 +14118,33 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2021-chmmc-individual-14": {
-    "practiceCard": "eulers-criterion",
-    "insight": "Double and complete the square: 2(2g(m) + 2021) = (2m + 1)² + 2021². So an odd n works exactly when x² ≡ −2021² (mod n) has a solution, and modulo a prime p not dividing 2021 that needs −1 to be a square, that is p ≡ 1 (mod 4).",
-    "check": "2021 = 43·47, so 43 and 47 work too, though they are 3 more than a multiple of 4. Then count the odd n below 100 built from these primes: 17.",
+    "practiceCard": "completing-the-square",
+    "insight": "Completing the square turns the number into a sum of two squares.",
+    "check": "For n = 5: 2021 leaves the remainder 1, and 2^2 + 1 = 5.",
     "diagnostic": {
-      "question": "Which step in counting the g-friendly numbers needs practice?",
+      "question": "Which step in counting the numbers needs practice?",
       "choices": {
-        "concept": {
-          "label": "Knowing when −1 is a square modulo p",
-          "task": "Use Euler's criterion to decide whether −1 is a square modulo 13 and modulo 19, then find a square root of −1 modulo 13.",
-          "card": "eulers-criterion"
-        },
         "starting": {
-          "label": "Turning 2g(m) + 2021 into a sum of two squares",
-          "task": "Multiply 2m² + 2m + c by 2 and complete the square in 2m + 1. Do it for c = 3 and say which odd primes can divide the result.",
+          "label": "Complete the square",
+          "task": "Multiply the number by 2 and write it as a sum of two squares.",
           "card": "completing-the-square"
         },
         "recognition": {
-          "label": "Going from primes to all odd n",
-          "task": "Explain why 25 and 65 work once 5 and 13 do, and why 3 can never be a factor."
+          "label": "Primes",
+          "task": "For which primes is -1 a square?",
+          "card": "eulers-criterion"
+        },
+        "concept": {
+          "label": "Two special primes",
+          "task": "What is different for 43 and 47?"
         },
         "carelessness": {
-          "label": "Forgetting the prime factors of 2021",
-          "task": "Factor 2021 and check directly that 43 divides (2m + 1)² + 2021² when 43 divides 2m + 1."
-        },
-        "timing": {
-          "label": "Listing the n below 100",
-          "task": "List the primes below 100 that are one more than a multiple of 4, then the products of two of them below 100."
-        },
-        "connect": {
-          "label": "I understood the steps but could not connect them.",
-          "task": "Write the condition as x² ≡ −2021² (mod n), test it prime by prime, then combine the primes by the Chinese remainder theorem."
+          "label": "Count",
+          "task": "List all odd n below 100."
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "If you tested n one at a time, check your list against the rule: every prime factor is 43, 47 or one more than a multiple of 4."
+          "task": "Find the friendly numbers between 100 and 130."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -26208,30 +26200,33 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2025-chmmc-individual-10": {
-    "insight": "A staircase cut lets one piece slide by one step. The sides then change from a·b to other factor pairs in a fixed way.",
-    "check": "If the cut has n steps, one side is multiplied by n/(n + 1) or (n + 1)/n and the other by the reciprocal.",
+    "practiceCard": "factor-pair-counting",
+    "insight": "A staircase cut turns a side into n/(n + 1) of its length, so neighboring divisors are needed.",
+    "check": "All of them have the area 2024 times 2025; for example 1518 times 2700.",
     "diagnostic": {
-      "question": "Which step in counting the rectangles needs practice?",
+      "question": "Which step in counting the new rectangles needs practice?",
       "choices": {
         "starting": {
-          "label": "Drawing a small case",
-          "task": "Cut a 4 by 9 rectangle into two pieces that make a square."
-        },
-        "concept": {
-          "label": "Finding the condition",
-          "task": "Decide when a staircase with equal steps fits the rectangle."
-        },
-        "carelessness": {
-          "label": "Removing repeats",
-          "task": "Compare the rectangles you found, also with their sides swapped."
+          "label": "Staircases",
+          "task": "Draw a cut with two steps and shift one piece."
         },
         "recognition": {
-          "label": "Listing the cuts",
-          "task": "List the consecutive numbers of which one divides 2024 and the other 2025."
+          "label": "Side lengths",
+          "task": "Say how both sides change for n steps."
+        },
+        "concept": {
+          "label": "Divisors",
+          "task": "Which n fit the numbers 2024 and 2025?",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "The same twice",
+          "task": "Compute the new sides and compare them.",
+          "card": "casework-method"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Check one of the new rectangles by its area."
+          "task": "Do the same for a 4 by 9 rectangle."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -101910,6 +101905,2204 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "Do the same if the distance to B must always increase."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-chmmc-individual-1": {
+    "practiceCard": "divisibility-rules",
+    "insight": "X and Y(X) differ by a multiple of 98.",
+    "check": "For n = 3 take X = 1002: 3 divides 1002, but Y = 20 + 2 = 22.",
+    "diagnostic": {
+      "question": "Which step in finding all n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The difference",
+          "task": "Compute X - Y(X).",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Good numbers",
+          "task": "Which n work because of this difference? Add them.",
+          "card": "sum-of-divisors"
+        },
+        "concept": {
+          "label": "Large n",
+          "task": "How large can Y(X) be? What follows for large n?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The last number",
+          "task": "Look at n = 10000 on its own."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the rule that belongs to 100 - 2 = 98 for three digit numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-chmmc-individual-4": {
+    "practiceCard": "vietas-general",
+    "insight": "The expression is almost the product (1 - x)(1 - y)(1 - z).",
+    "check": "For x = y = z = 2/3 the expression is 4/3 - 8/27 = 28/27.",
+    "diagnostic": {
+      "question": "Which step in finding both values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A product",
+          "task": "Multiply out (1 - x)(1 - y)(1 - z) and use the sum 2.",
+          "card": "vietas-general"
+        },
+        "recognition": {
+          "label": "The largest value",
+          "task": "Bound the product of three numbers with sum 1.",
+          "card": "am-gm"
+        },
+        "carelessness": {
+          "label": "The smallest value",
+          "task": "Which sticks make the product as small as possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for x + y + z = 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-chmmc-individual-5": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Fix the copy of the H; then the letters before and after it are chosen separately.",
+    "check": "With 3 copies there are only 3 ways: the first C in copy 1, the H in copy 2 and the last C in copy 3.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Places",
+          "task": "Write down where C, H and M stand in one copy."
+        },
+        "recognition": {
+          "label": "The H in the middle",
+          "task": "Fix the copy of the H. How many choices has the first C?"
+        },
+        "concept": {
+          "label": "The two Ms",
+          "task": "Count the choices for the Ms if the last C is d copies later.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Add up",
+          "task": "Add over all copies of the H.",
+          "card": "organized-listing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the number of ways with 3 and with 4 copies."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-chmmc-individual-8": {
+    "practiceCard": "bayes-theorem",
+    "insight": "The number of slips cancels the chance of drawing Bob, so the top is just 1.",
+    "check": "Without the condition the expected number is 5.5. Given that Bob wins it is only about 5.005.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The number of slips",
+          "task": "Find the probability of k other slips."
+        },
+        "recognition": {
+          "label": "Bob wins",
+          "task": "Find the probability that Bob is drawn.",
+          "card": "bayes-theorem"
+        },
+        "concept": {
+          "label": "A sum",
+          "task": "Simplify the sum with k + 1 in the bottom.",
+          "card": "weighted-binomial-sums"
+        },
+        "carelessness": {
+          "label": "The expected value",
+          "task": "Weigh k + 1 with the probabilities given that Bob is drawn.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the problem for a class of 3 students by a table."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-chmmc-individual-11": {
+    "practiceCard": "angle-bisector-theorem",
+    "insight": "OX is an angle bisector of triangle XYZ, so the ratio is one of two sides.",
+    "check": "The angles of ABC are about 12.2, 67.1 and 100.7 degrees.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A bisector",
+          "task": "Say what the line OX is for the triangle XYZ.",
+          "card": "angle-bisector-theorem"
+        },
+        "recognition": {
+          "label": "Angles of XYZ",
+          "task": "Write the angles at Y and Z with B and C.",
+          "card": "tangent-facts"
+        },
+        "concept": {
+          "label": "The angles B and C",
+          "task": "Use the two given conditions.",
+          "card": "triple-angle"
+        },
+        "carelessness": {
+          "label": "Put it together",
+          "task": "Find the ratio XZ : XY.",
+          "card": "law-of-sines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What changes in the drawing if C is acute?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-chmmc-individual-13": {
+    "practiceCard": "casework-method",
+    "insight": "The narrow grid forces the trip to finish one or two rows at a time.",
+    "check": "For one row 2 of 4 colorings work, and 2 times 2 - 2 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first moves",
+          "task": "Follow a trip that leaves the top row before it is finished."
+        },
+        "recognition": {
+          "label": "Parts of one or two rows",
+          "task": "Describe every possible trip."
+        },
+        "concept": {
+          "label": "Colors",
+          "task": "Say how one row or a pair of rows must be colored.",
+          "card": "casework-method"
+        },
+        "connect": {
+          "label": "A recursion",
+          "task": "Count the colorings for a fixed first color.",
+          "card": "recursive-counting"
+        },
+        "carelessness": {
+          "label": "Both colors",
+          "task": "Remove what was counted twice.",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the good colorings for two rows."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-chmmc-individual-14": {
+    "practiceCard": "exradii",
+    "insight": "The midpoint M makes four harmonic points, and this puts T on the tangent parallel to BC.",
+    "check": "The area is 9/4 of the area of ABC.",
+    "diagnostic": {
+      "question": "Which step in finding the area of ATB needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The excircle",
+          "task": "Find its radius and the lengths AE and AF.",
+          "card": "exradii"
+        },
+        "recognition": {
+          "label": "Tangents and points on BC",
+          "task": "Which points of BC belong to the tangents at E, F and G?",
+          "card": "incircle-tangent-lengths"
+        },
+        "concept": {
+          "label": "Harmonic points",
+          "task": "Use that M is the midpoint of BC.",
+          "card": "harmonic-quadrilateral"
+        },
+        "connect": {
+          "label": "Where T lies",
+          "task": "Say on which other tangent the point T lies.",
+          "card": "pole-polar"
+        },
+        "carelessness": {
+          "label": "Coordinates",
+          "task": "Find T and the area.",
+          "card": "coordinate-bash"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find l directly by reflecting BC in the line from M to the center."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-chmmc-individual-1": {
+    "practiceCard": "mean-median-mode",
+    "insight": "Only two numbers are missing, and 94 must be one of them.",
+    "check": "The list is 90, 91, 92, 93, 95, 96, 98 with 97 or 99.",
+    "diagnostic": {
+      "question": "Which step in finding the sixth number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The median",
+          "task": "Say which two numbers have the average 94.",
+          "card": "mean-median-mode"
+        },
+        "recognition": {
+          "label": "Missing numbers",
+          "task": "How many of the ten numbers are missing?"
+        },
+        "carelessness": {
+          "label": "Odd numbers",
+          "task": "Find the second missing number with the last condition.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sixth number if the number of odd integers must be odd?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-chmmc-individual-3": {
+    "practiceCard": "power-sums",
+    "insight": "Two neighbors have two factors in common, so their difference is short.",
+    "check": "With only the first pair and the matching last term, 6 - 24 + 2 times 3 times 5 = 12, which is 2 times 6.",
+    "diagnostic": {
+      "question": "Which step in computing the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Subtract two neighboring products."
+        },
+        "recognition": {
+          "label": "A formula",
+          "task": "Write the pairs with a counter j."
+        },
+        "concept": {
+          "label": "Known sums",
+          "task": "Use the sums of j and of j squared.",
+          "card": "power-sums"
+        },
+        "carelessness": {
+          "label": "The last term",
+          "task": "Take out the common factor 1010.",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try the sum that ends with -4 times 5 times 6 and the last term 3 times 5 times 7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-chmmc-individual-6": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "Factor the cubic; each factor gives one value of P.",
+    "check": "16 times 7 times 24 = 2688, and the sign comes from the five factors.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor the cubic",
+          "task": "Find its three integer roots.",
+          "card": "factor-remainder-theorem"
+        },
+        "recognition": {
+          "label": "One factor",
+          "task": "Write the product of the numbers a - 2 over all roots with P.",
+          "card": "products-over-roots"
+        },
+        "carelessness": {
+          "label": "Three values",
+          "task": "Compute P(-1), P(2) and P(3)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the product of the numbers a^2 + 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-chmmc-individual-7": {
+    "practiceCard": "ptolemys-theorem",
+    "insight": "All six points lie on one circle, and Ptolemy gives BX.",
+    "check": "For w = 11 the rectangle is the square itself, X = B, and the area is 0.",
+    "diagnostic": {
+      "question": "Which step in finding the largest area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One circle",
+          "task": "Say why A, B, X, C lie on a circle."
+        },
+        "recognition": {
+          "label": "Which side is 11?",
+          "task": "Decide with the position of X."
+        },
+        "concept": {
+          "label": "The length BX",
+          "task": "Use Ptolemy's theorem.",
+          "card": "ptolemys-theorem"
+        },
+        "connect": {
+          "label": "The area",
+          "task": "Find the angle at X and the area.",
+          "card": "trig-area"
+        },
+        "carelessness": {
+          "label": "The largest value",
+          "task": "Choose the best width.",
+          "card": "max-product-fixed-sum"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find BX in coordinates with A at the origin."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-chmmc-individual-8": {
+    "practiceCard": "reflection-principle",
+    "insight": "Fold along the diagonal, and count at each point how the path can be unfolded.",
+    "check": "For the house at (1, 1) this gives 1 times 4 = 4 paths.",
+    "diagnostic": {
+      "question": "Which step in counting the paths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fold",
+          "task": "Say what a teleport does if you do not distinguish mirror images.",
+          "card": "reflection-principle"
+        },
+        "recognition": {
+          "label": "Folded paths",
+          "task": "Count the paths that stay on one side of the diagonal.",
+          "card": "catalan-numbers"
+        },
+        "concept": {
+          "label": "Unfold",
+          "task": "At each point, how many choices does Earl have?",
+          "card": "bijection-method"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Multiply the choices at the eight points."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the four paths to (1, 1)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-chmmc-individual-10": {
+    "practiceCard": "symmetry-probability",
+    "insight": "First order the Aces and Kings, then spread the other cards evenly over the gaps.",
+    "check": "The result is about 8.4 cards. Between two neighboring special cards there are about 4.9 others.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Eight special cards",
+          "task": "Look only at the Aces and Kings. How many Kings come before the first Ace?",
+          "card": "symmetry-probability"
+        },
+        "recognition": {
+          "label": "The condition",
+          "task": "Find the average of this number if a King comes first.",
+          "card": "conditional-probability"
+        },
+        "concept": {
+          "label": "Gaps",
+          "task": "How many gaps lie between the first King and the first Ace?"
+        },
+        "carelessness": {
+          "label": "The other cards",
+          "task": "Find how many of the 44 others fall into these gaps.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with only one King and one Ace in the deck."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-chmmc-individual-11": {
+    "practiceCard": "angle-addition",
+    "insight": "The slopes of the light repeat after two reflections, and the points settle down.",
+    "check": "The limit points are 0.8 and 0.6 away from the corners ahead.",
+    "diagnostic": {
+      "question": "Which step in finding the limit of the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The angle",
+          "task": "Find theta from the first reflection.",
+          "card": "angle-addition"
+        },
+        "recognition": {
+          "label": "More reflections",
+          "task": "Find the angles at the next two points.",
+          "card": "periodic-sequences"
+        },
+        "concept": {
+          "label": "Distances",
+          "task": "Write the position on one side with the position before.",
+          "card": "first-order-recurrence"
+        },
+        "carelessness": {
+          "label": "The limit",
+          "task": "Find the two limit positions and the area of the quadrilateral."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the first five points as decimals."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-chmmc-individual-1": {
+    "practiceCard": "thales-theorem",
+    "insight": "The sides 3 and 4 can be the two legs, or 4 can be the hypotenuse.",
+    "check": "The other leg in the second case is root 7.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The diameter",
+          "task": "Say what the hypotenuse is for the circle.",
+          "card": "thales-theorem"
+        },
+        "recognition": {
+          "label": "Two cases",
+          "task": "Which side can the 4 be?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Volumes",
+          "task": "Find the height and the volume in each case.",
+          "card": "cone-formulas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which radius is the volume of such a cone largest?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-chmmc-individual-2": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Count by pairs of students, then repair what was counted more than once.",
+    "check": "For 6 students the same count gives 30 - 4 = 26.",
+    "diagnostic": {
+      "question": "Which step in counting the triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One pair",
+          "task": "How many equilateral triangles have two given points as vertices?",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "All pairs",
+          "task": "Multiply by the number of pairs."
+        },
+        "concept": {
+          "label": "Three students",
+          "task": "Which triangles were counted more than once, and how often?",
+          "card": "uniform-overcount"
+        },
+        "carelessness": {
+          "label": "Repair",
+          "task": "Subtract the extra counts."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw all triangles for 4 students."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-chmmc-individual-6": {
+    "practiceCard": "binomial-probability",
+    "insight": "Only the number of points on each side of the border matters.",
+    "check": "In the printed figure i = 2 and j = 1, so 2 pieces have both colors.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The border",
+          "task": "Say which pieces contain both kinds of chocolate."
+        },
+        "recognition": {
+          "label": "Count the points",
+          "task": "Write the number of these pieces with i and j."
+        },
+        "concept": {
+          "label": "Probabilities",
+          "task": "Find the probability of each pair i, j.",
+          "card": "binomial-probability"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the cases with a difference of 2.",
+          "card": "vandermonde"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability that only one piece has both colors."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-chmmc-individual-7": {
+    "practiceCard": "handshake-lemma",
+    "insight": "The nine different degrees force the whole picture.",
+    "check": "A has degree 5, which is odd as required.",
+    "diagnostic": {
+      "question": "Which step in counting the red triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Possible degrees",
+          "task": "Say which nine different numbers can occur."
+        },
+        "recognition": {
+          "label": "Odd or even",
+          "task": "Use that A has an odd degree.",
+          "card": "handshake-lemma"
+        },
+        "concept": {
+          "label": "Build the graph",
+          "task": "Start with the point joined to all others.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Count triangles",
+          "task": "Find a rule for red segments and count.",
+          "card": "organized-listing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 6 points in place of 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-chmmc-individual-9": {
+    "practiceCard": "choose-modulus",
+    "insight": "The number on top leaves the remainder 2 mod 4, so phi(n) can have at most one factor 2.",
+    "check": "For n = 6: 7776 times 12 - 2 = 93310, and phi(6) = 2.",
+    "diagnostic": {
+      "question": "Which step in finding all even n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Mod 4",
+          "task": "Find the remainder of the numerator mod 4.",
+          "card": "choose-modulus"
+        },
+        "recognition": {
+          "label": "Few primes",
+          "task": "What does this say about the primes of n?",
+          "card": "multiplicative-functions"
+        },
+        "concept": {
+          "label": "The form 2p",
+          "task": "Write phi and sigma for n = 2p."
+        },
+        "carelessness": {
+          "label": "Mod p - 1",
+          "task": "Use that p leaves the remainder 1.",
+          "card": "power-minus-self"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which odd n work?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-chmmc-individual-10": {
+    "practiceCard": "basic-probability",
+    "insight": "Only the position in the tour matters: jumping back means a cycle.",
+    "check": "The result is a little less than 1/2, because the new target can't be the hacked room itself.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The tour",
+          "task": "Number the rooms by the order in which they are visited."
+        },
+        "recognition": {
+          "label": "Back or forward",
+          "task": "Say when the researcher is trapped.",
+          "card": "basic-probability"
+        },
+        "carelessness": {
+          "label": "Average",
+          "task": "Average over all positions of the hacked room.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the problem with 4 rooms by listing."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-chmmc-individual-12": {
+    "practiceCard": "tangent-chord-angle",
+    "insight": "The tangents make PC = PB and PD = PA, so only the angle CPD is left.",
+    "check": "For 60 degrees the three points C, P, D would lie on a line.",
+    "diagnostic": {
+      "question": "Which step in finding all angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal angles",
+          "task": "Mark all angles that the two tangents give.",
+          "card": "tangent-chord-angle"
+        },
+        "recognition": {
+          "label": "Equal lengths",
+          "task": "Compare PC with PB and PD with PA.",
+          "card": "law-of-sines"
+        },
+        "concept": {
+          "label": "The area",
+          "task": "Turn the condition into a condition on the angle CPD.",
+          "card": "trig-area"
+        },
+        "connect": {
+          "label": "The angle CPD",
+          "task": "Write it with the angle APB."
+        },
+        "carelessness": {
+          "label": "Cases",
+          "task": "Solve and use that CPD is larger than APB.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What does the figure look like for 60 degrees?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-chmmc-individual-15": {
+    "practiceCard": "halls-marriage",
+    "insight": "A set without a full matching has a large empty block, and the smallest possible block is 2 by n - 1.",
+    "check": "For n = 3 the block is 2 by 2, so the largest bad set has 5 cells.",
+    "diagnostic": {
+      "question": "Which step in finding both numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Matchings",
+          "task": "Say what the set L is in terms of rows and columns."
+        },
+        "recognition": {
+          "label": "No matching",
+          "task": "What must be missing if there is no such L?",
+          "card": "halls-marriage"
+        },
+        "concept": {
+          "label": "The smallest block",
+          "task": "Use that no row and no column is empty.",
+          "card": "bound-and-construct"
+        },
+        "carelessness": {
+          "label": "Count the blocks",
+          "task": "In how many ways can the block be chosen?",
+          "card": "konigs-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw all bad sets with 5 cells for n = 3 up to turning."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-chmmc-individual-3": {
+    "practiceCard": "invariants-coloring",
+    "insight": "Watch only whether the number of coins is odd or even.",
+    "check": "With 1 coin the first player can win at once, and the second player never can win on the second turn.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One turn",
+          "task": "By how much does the number of coins change?"
+        },
+        "recognition": {
+          "label": "Odd and even",
+          "task": "Say in which turns the last coin can be removed.",
+          "card": "invariants-coloring"
+        },
+        "carelessness": {
+          "label": "Three starts",
+          "task": "Find who wins for each number of coins.",
+          "card": "symmetry-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer with 1 to 5 coins at the start?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-chmmc-individual-4": {
+    "practiceCard": "thales-theorem",
+    "insight": "Equal areas over the same base put R on the parallel to BU through E.",
+    "check": "With B = (0, 0), U = (2, 0), E = (1, 1) the point R is (3, 1).",
+    "diagnostic": {
+      "question": "Which step in finding the angle RUE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The right angle",
+          "task": "Say what BU is for the circle.",
+          "card": "thales-theorem"
+        },
+        "recognition": {
+          "label": "The angle of 45 degrees",
+          "task": "Find another angle over the same chord.",
+          "card": "inscribed-angle-theorem"
+        },
+        "concept": {
+          "label": "Equal areas",
+          "task": "Say where R must lie.",
+          "card": "same-base-area-ratio"
+        },
+        "carelessness": {
+          "label": "Triangle EUR",
+          "task": "Find its angles.",
+          "card": "isosceles-triangle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where could R lie on the other side of BU, and why is that not meant?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-chmmc-individual-8": {
+    "practiceCard": "linear-change-of-variables",
+    "insight": "Use half of a + b as the new letter; then b is almost free.",
+    "check": "The smallest solution has s = 1: a = b = 1 and c = 2018.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Remove the squares",
+          "task": "Say why the brackets are equal."
+        },
+        "recognition": {
+          "label": "A new letter",
+          "task": "Write c with s = (a + b)/2 and b.",
+          "card": "linear-change-of-variables"
+        },
+        "concept": {
+          "label": "The limit for c",
+          "task": "Say which b are allowed for each s.",
+          "card": "bounded-diophantine-count"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the cases.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 5 in place of 2019 and list the solutions."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-chmmc-individual-9": {
+    "practiceCard": "symmetry-probability",
+    "insight": "The difference between vertex 1 and vertex 3 halves and changes its sign with each jump.",
+    "check": "After 1 jump Fred is at 3 with probability 1/2 and never at 1, and the difference is -1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The last jump",
+          "task": "Say which two last vertices have the sum 3."
+        },
+        "recognition": {
+          "label": "Two pairs",
+          "task": "Find the probability of the vertices 2 and 4.",
+          "card": "symmetry-probability"
+        },
+        "concept": {
+          "label": "The difference",
+          "task": "Find a rule for the difference between vertices 1 and 3.",
+          "card": "first-order-recurrence"
+        },
+        "carelessness": {
+          "label": "Put it together",
+          "task": "Find the probability after 2018 jumps and then the last jump.",
+          "card": "states-recursion-prob"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your formula for 1, 2 and 3 jumps by hand."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-chmmc-individual-10": {
+    "practiceCard": "golden-ratio-pentagon",
+    "insight": "7 is just a little more than the fourth power of the golden ratio, and the rest is a power too.",
+    "check": "6.8541 + 0.1459 = 7.",
+    "diagnostic": {
+      "question": "Which step in finding the representation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers of phi",
+          "task": "Compute the powers up to the fifth.",
+          "card": "golden-ratio-pentagon"
+        },
+        "recognition": {
+          "label": "The rest",
+          "task": "Subtract the largest power that fits from 7."
+        },
+        "concept": {
+          "label": "Whole numbers",
+          "task": "Say why the fourth power and its reciprocal add to a whole number.",
+          "card": "binets-formula"
+        },
+        "carelessness": {
+          "label": "Fewest ones",
+          "task": "Explain why one digit 1 is not enough.",
+          "card": "base-conversion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the base phi representation of 3 and of 18."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-chmmc-individual-12": {
+    "practiceCard": "functional-substitution",
+    "insight": "Adding twice the second number to the first changes nothing, so large first numbers become small.",
+    "check": "For i = 2 the terms are f(15, 4) = 8 and f(17, 4) = 0.",
+    "diagnostic": {
+      "question": "Which step in computing the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First values",
+          "task": "Find f(1, 2) and f(2, 1)."
+        },
+        "recognition": {
+          "label": "Adding twice b",
+          "task": "Use the third rule two times.",
+          "card": "functional-substitution"
+        },
+        "concept": {
+          "label": "Second number 1",
+          "task": "Find f(k, 1) for all k."
+        },
+        "connect": {
+          "label": "The two terms",
+          "task": "Reduce both terms for b = 2^i.",
+          "card": "defined-operation"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add over i and take care of i = 1.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute f(63, 8) step by step."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-chmmc-individual-13": {
+    "practiceCard": "geometric-series",
+    "insight": "The cost depends only on the total height of the new towers.",
+    "check": "For n = 1 the formula gives 12 - 10 + 3 = 5: 0 to 4 new towers of height 1.",
+    "diagnostic": {
+      "question": "Which step in counting the costs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One new tower",
+          "task": "Find what a new tower costs together with its wall."
+        },
+        "recognition": {
+          "label": "The largest castle",
+          "task": "Say how many towers of each height there can be.",
+          "card": "geometric-series"
+        },
+        "concept": {
+          "label": "Small sums",
+          "task": "Which total heights below 2^n are possible?"
+        },
+        "carelessness": {
+          "label": "No other gaps",
+          "task": "Show that all larger sums up to the maximum occur.",
+          "card": "induction"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all sums for n = 2. [complete-subset-sums]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-chmmc-individual-14": {
+    "practiceCard": "floor-basics",
+    "insight": "Count multiples with two floors, and look at the result mod n.",
+    "check": "For n = 2 the numbers are 2 and 3, one of them is a multiple of 3, and 2 divides 1 + 2019.",
+    "diagnostic": {
+      "question": "Which step in finding all n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The range",
+          "task": "Which numbers have n digits in base n?"
+        },
+        "recognition": {
+          "label": "Count multiples",
+          "task": "Write the count with floors.",
+          "card": "floor-basics"
+        },
+        "concept": {
+          "label": "Remainders",
+          "task": "Find both remainders mod n + 1 for even and for odd n.",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "Mod n",
+          "task": "Find the count mod n and the possible n.",
+          "card": "divisibility-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check n = 5 directly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-chmmc-individual-15": {
+    "practiceCard": "bijection-method",
+    "insight": "Swaps are exactly the moves of the Tower of Hanoi with three pegs.",
+    "check": "For 3 disks s = 6 and p = 6.",
+    "diagnostic": {
+      "question": "Which step in finding p and s needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A known game",
+          "task": "Read the coefficients as three pegs and the powers as disks.",
+          "card": "bijection-method"
+        },
+        "recognition": {
+          "label": "The largest disk",
+          "task": "Write the distance to a tower with the position of the largest disk.",
+          "card": "recursive-counting"
+        },
+        "concept": {
+          "label": "The smallest maximum",
+          "task": "Do the same for the second largest disk."
+        },
+        "carelessness": {
+          "label": "Count positions",
+          "task": "Find all positions with this value."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the result with 3 disks by a drawing. [small-cases-pattern]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-chmmc-individual-1": {
+    "practiceCard": "divisibility-rules",
+    "insight": "The primes 13, 7, 3 and 5 decide who must come before whom.",
+    "check": "13 + 2 + 3 + 1 + 4 + 8 + 8 = 39.",
+    "diagnostic": {
+      "question": "Which step in finding the least number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One turn",
+          "task": "Write the stash before and after Epsilon with e."
+        },
+        "recognition": {
+          "label": "The prime 13",
+          "task": "Where must Zeta stand if e is small?",
+          "card": "divisibility-rules"
+        },
+        "concept": {
+          "label": "Eta",
+          "task": "Look at the factor 3 if Eta comes after Epsilon."
+        },
+        "connect": {
+          "label": "Eta first",
+          "task": "Count the factors 2 when you go backward from 8e.",
+          "card": "p-adic-valuation"
+        },
+        "carelessness": {
+          "label": "An example",
+          "task": "Find an order and a number of coins with e = 3.",
+          "card": "working-backwards"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the least number of coins that Zeta can get?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-chmmc-individual-2": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Both conditions give the ratio of the difference to the first term.",
+    "check": "For n = 4: the terms 1, 2, 4 and 1, 4, 16 belong to 1, 2, 3, 4, ..., and p = 16.",
+    "diagnostic": {
+      "question": "Which step in finding c and d needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two unknowns",
+          "task": "Write all terms with a and d."
+        },
+        "recognition": {
+          "label": "First condition",
+          "task": "Find d in terms of a and n.",
+          "card": "arithmetic-series"
+        },
+        "concept": {
+          "label": "Second condition",
+          "task": "Do the same with p.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Remove a and d.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the rule if a1, a3, am is also geometric."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-chmmc-individual-3": {
+    "practiceCard": "complementary-counting",
+    "insight": "Every digit is correct for exactly one turn of the lock.",
+    "check": "The bad ones with 0 fixed are the rules 2i, 3i and 4i mod 5.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One digit",
+          "task": "For how many turns is one digit in its place?"
+        },
+        "recognition": {
+          "label": "The opposite",
+          "task": "Say when no turn has two correct digits.",
+          "card": "complementary-counting"
+        },
+        "concept": {
+          "label": "Count them",
+          "task": "Fix one digit and find all such permutations.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The probability",
+          "task": "Multiply by 5 and compare with 120.",
+          "card": "symmetry-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a lock with 3 and with 4 numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-chmmc-individual-5": {
+    "practiceCard": "forced-entries",
+    "insight": "One pair of equal neighbors in a row forces all the other rows.",
+    "check": "For a 2 by 2 grid the formula gives 4 + 4 - 2 = 6, which is right.",
+    "diagnostic": {
+      "question": "Which step in counting the grids needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two rows",
+          "task": "Take a first row with two equal neighbors. What must stand below?"
+        },
+        "recognition": {
+          "label": "Forced or free",
+          "task": "Say when the next row is forced and when there is a choice.",
+          "card": "forced-entries"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count both kinds of first rows.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why does the same count come out if you use columns?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-chmmc-individual-6": {
+    "practiceCard": "chord-length",
+    "insight": "The circle has its center in the middle of the parallelogram, and its two chords through P are as long as the widths.",
+    "check": "sin of the angle is 5/6, and 20 divided by 5/6 is 24.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The feet",
+          "task": "Say which feet lie on one line with P, and how far apart they are."
+        },
+        "recognition": {
+          "label": "The center",
+          "task": "Find where the center of the circle must be."
+        },
+        "concept": {
+          "label": "Distances",
+          "task": "Find how far the two chords are from the center.",
+          "card": "chord-length"
+        },
+        "carelessness": {
+          "label": "Compare areas",
+          "task": "Write both areas with the angle between the strips.",
+          "card": "parallelogram-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which circles does no such point P exist?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-chmmc-individual-7": {
+    "practiceCard": "euclidean-algorithm",
+    "insight": "Follow the terms mod 6 and mod 7: each kind of step only changes one of them.",
+    "check": "One example is 0, 6, 13, 19, 25, 32, ... with two sixes after the first seven.",
+    "diagnostic": {
+      "question": "Which step in counting the sequences needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The steps",
+          "task": "How many steps are 6 and how many are 7?"
+        },
+        "recognition": {
+          "label": "The condition",
+          "task": "Say what the condition means for a step of 7 and for a step of 6.",
+          "card": "euclidean-algorithm"
+        },
+        "concept": {
+          "label": "The first step",
+          "task": "Treat the two possible first steps one after the other.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Places for the sixes",
+          "task": "Count where the remaining sixes can stand.",
+          "card": "stars-and-bars"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What changes if the condition also held for the first step?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-chmmc-individual-12": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Only the distance between the pair and the third number matters.",
+    "check": "The value is about 5.22 hours, a little more than twice the constant 2.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number of hours needs practice?",
+      "choices": {
+        "starting": {
+          "label": "States",
+          "task": "What must you know about the three numbers?",
+          "card": "states-recursion-prob"
+        },
+        "recognition": {
+          "label": "One hour",
+          "task": "Write how the distance d changes, for d = 0, d = 1 and larger d."
+        },
+        "concept": {
+          "label": "Equations",
+          "task": "Write the equations for the expected numbers.",
+          "card": "expected-value"
+        },
+        "connect": {
+          "label": "A recurrence",
+          "task": "Solve the equation for large d and keep the bounded solution.",
+          "card": "linear-recurrence"
+        },
+        "carelessness": {
+          "label": "The start",
+          "task": "Use the equations for d = 1 and d = 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same problem with two people and the numbers being different."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-chmmc-individual-1": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Everyone must be in before the first person leaves.",
+    "check": "With 4 numbers the same count gives 2 of 3 pairings.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The condition",
+          "task": "Say in terms of the numbers when all are in at once."
+        },
+        "recognition": {
+          "label": "Good pairings",
+          "task": "Count the ways to pair the two halves.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "All pairings",
+          "task": "Count all ways to make four pairs.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for six numbers and three people."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-chmmc-individual-3": {
+    "practiceCard": "floor-basics",
+    "insight": "The two floors lose at most the next integer above the square root of n.",
+    "check": "2025 itself is a square, so it is allowed, and for 1981 the bound would be 2026.",
+    "diagnostic": {
+      "question": "Which step in finding the largest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Between integers",
+          "task": "What is the largest left side for x between m and m + 1?",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "What happens if n is a perfect square?"
+        },
+        "concept": {
+          "label": "Two floors",
+          "task": "Write the loss from the two floors with a fractional part."
+        },
+        "carelessness": {
+          "label": "The worst case",
+          "task": "How large can this loss be? Solve for n.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test n = 3 with small m."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-chmmc-individual-5": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Weigh the divisors with +1 and -1; then the sum is a product over the primes.",
+    "check": "For n = 75 the divisors 1 and 25 leave 1, the divisor 5 leaves 2, and 3, 15, 75 are multiples of 3.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiples of 3",
+          "task": "Find the exponent of 3 in n.",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "Plus and minus",
+          "task": "Count divisors with +1 and -1. What is the sum for a prime power?",
+          "card": "multiplicative-functions"
+        },
+        "concept": {
+          "label": "The exponents",
+          "task": "Find the exponents of the primes that leave remainder 2."
+        },
+        "carelessness": {
+          "label": "List the numbers",
+          "task": "Find all n below 1000.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which even numbers below 200 have the same property?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-chmmc-individual-7": {
+    "practiceCard": "gliding-principle",
+    "insight": "Count squares by counting the crossings with the grid lines.",
+    "check": "A circle with radius 0.5 shades 4 squares, and one with radius root 2 shades 8.",
+    "diagnostic": {
+      "question": "Which step in counting the values of N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Crossings",
+          "task": "Say why the number of squares equals the number of crossings.",
+          "card": "gliding-principle"
+        },
+        "recognition": {
+          "label": "No lattice points",
+          "task": "Count the crossings for a general radius."
+        },
+        "concept": {
+          "label": "Lattice points",
+          "task": "Say how a lattice point on the circle changes the number.",
+          "card": "lattice-points-circle"
+        },
+        "carelessness": {
+          "label": "Two kinds",
+          "task": "Find all values, sorted by the remainder mod 8.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find N for r = 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-chmmc-individual-8": {
+    "practiceCard": "tangent-chord-angle",
+    "insight": "All angles in the circle can be written with the angle ADB.",
+    "check": "BE is about 5.77, a little less than the diameter 7.02.",
+    "diagnostic": {
+      "question": "Which step in finding BE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles at B and D",
+          "task": "Name the angles of triangle ABD and use both conditions."
+        },
+        "recognition": {
+          "label": "The tangent",
+          "task": "Find the angles DBE and EBC.",
+          "card": "tangent-chord-angle"
+        },
+        "concept": {
+          "label": "Triangle DEC",
+          "task": "Find its angle at E, the side DC and the diameter.",
+          "card": "law-of-cosines"
+        },
+        "connect": {
+          "label": "The angle at D",
+          "task": "Find the angle BDE.",
+          "card": "inscribed-angle-theorem"
+        },
+        "carelessness": {
+          "label": "The chord BE",
+          "task": "Find BE with the diameter.",
+          "card": "law-of-sines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use Ptolemy's theorem as a second way."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-chmmc-individual-9": {
+    "practiceCard": "functional-substitution",
+    "insight": "The rules describe the length of a vector, and two uses of the second rule prove it.",
+    "check": "20^2 + 25^2 = 400 + 625 = 1025.",
+    "diagnostic": {
+      "question": "Which step in finding all operations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A guess",
+          "task": "Which well known expression has the first property and fits the second?"
+        },
+        "recognition": {
+          "label": "One number is 0",
+          "task": "Find a with 0, and what the second rule gives for b = d = 0.",
+          "card": "functional-substitution"
+        },
+        "concept": {
+          "label": "Two uses",
+          "task": "Find two choices with the same left side and different right sides.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Check",
+          "task": "Show that both signs satisfy the rules."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find 3 with 4 for all operations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-chmmc-individual-11": {
+    "practiceCard": "altitude-hypotenuse",
+    "insight": "With complex numbers a similar triangle is just a multiplication by the same number.",
+    "check": "For t = root 3 / 2: m = 7/4 and both parts of the equation hold with lambda = 7/2.",
+    "diagnostic": {
+      "question": "Which step in finding AB : AC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Put D at 0 and C at 1. What does the ratio AB : AC mean then?",
+          "card": "altitude-hypotenuse"
+        },
+        "recognition": {
+          "label": "Similar triangles",
+          "task": "Write P, Q and R with one complex number z.",
+          "card": "spiral-similarity"
+        },
+        "concept": {
+          "label": "The equal angles",
+          "task": "Turn the condition into a formula for z."
+        },
+        "connect": {
+          "label": "Equilateral",
+          "task": "Write the condition with a turn by 60 degrees."
+        },
+        "carelessness": {
+          "label": "Two real equations",
+          "task": "Compare real and imaginary parts and solve.",
+          "card": "complex-bash"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show directly that AP = QR in every such figure."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-chmmc-individual-12": {
+    "practiceCard": "complex-modulus-argument",
+    "insight": "Only the absolute values matter, since the three directions can be chosen freely.",
+    "check": "At the minimum |z| = root 3 / 2, |x| = 2 root 6 and |y| = 2 root 2, and their product is 12.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Absolute values",
+          "task": "Write the three products with the absolute values of x, y and z.",
+          "card": "complex-modulus-argument"
+        },
+        "recognition": {
+          "label": "Free angles",
+          "task": "Say which values |xy* + z| can have for given sizes.",
+          "card": "triangle-inequality"
+        },
+        "concept": {
+          "label": "Ranges",
+          "task": "Find the allowed sizes of z and of x.",
+          "card": "quadratic-formula"
+        },
+        "carelessness": {
+          "label": "The best product",
+          "task": "Which allowed product of the two is best?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest possible value of the third expression?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-chmmc-individual-1": {
+    "practiceCard": "clock-angle",
+    "insight": "The seconds hand only sees the part of a minute, and this is a multiple of 1/11.",
+    "check": "4/11 of a minute is 21.8 seconds, close to 20.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Meeting times",
+          "task": "Find when the minute and hour hands point in the same direction.",
+          "card": "clock-angle"
+        },
+        "recognition": {
+          "label": "The seconds hand",
+          "task": "Which seconds are closest to the 4:00 label?"
+        },
+        "carelessness": {
+          "label": "Elevenths",
+          "task": "Find the k whose time fits."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which label is the seconds hand close to at the other meetings?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-chmmc-individual-2": {
+    "practiceCard": "linear-elimination",
+    "insight": "The number of pirates must be a whole number, and that leaves three values of Q.",
+    "check": "Between 1/10 and 1/6 of the treasure is a fair share for 7, 8 or 9 pirates.",
+    "diagnostic": {
+      "question": "Which step in finding all values of Q needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Silver and gold",
+          "task": "Write S with G.",
+          "card": "linear-elimination"
+        },
+        "recognition": {
+          "label": "Values",
+          "task": "Write the whole treasure and Jack's share in silver coins."
+        },
+        "concept": {
+          "label": "Pirates",
+          "task": "Write the number of pirates with Q."
+        },
+        "carelessness": {
+          "label": "Integers",
+          "task": "Find all Q larger than 1.",
+          "card": "bounding-diophantine"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many coins could the chest hold for 8 pirates?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-chmmc-individual-3": {
+    "practiceCard": "binomial-probability",
+    "insight": "Count the houses above the third one.",
+    "check": "Both cases give the same probability because the list can be turned upside down.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "After three visits",
+          "task": "Where can the third house stand?"
+        },
+        "recognition": {
+          "label": "Five more",
+          "task": "Say how each later house changes its rank.",
+          "card": "binomial-probability"
+        },
+        "concept": {
+          "label": "Rank 4 or 5",
+          "task": "Find the probability in both cases."
+        },
+        "carelessness": {
+          "label": "The opposite",
+          "task": "Subtract from 1.",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability that the first house ends up at the top."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-chmmc-individual-4": {
+    "practiceCard": "log-rules",
+    "insight": "The floor turns the right side into 4 plus a fractional part.",
+    "check": "For f = 0 we get x = 81: log_3 81 = 4 and (81 + 15)/4 - 20 = 4.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The range",
+          "task": "Which x satisfy the second equation?",
+          "card": "log-rules"
+        },
+        "recognition": {
+          "label": "Integer and rest",
+          "task": "Split (x - 1)/4 into its integer part and the rest.",
+          "card": "floor-basics"
+        },
+        "concept": {
+          "label": "One equation",
+          "task": "Write an equation with k and f only."
+        },
+        "carelessness": {
+          "label": "Count k",
+          "task": "For which k is there a solution?",
+          "card": "intermediate-value-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many solutions are there without the second condition?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-chmmc-individual-5": {
+    "practiceCard": "subset-sum-facts",
+    "insight": "The powers of 2 give all multiples of 4, so only the remainder mod 4 has to be fixed.",
+    "check": "31 = 27 + 4 and 34 = 25 + 9.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "List",
+          "task": "Write down the first ten flavorful numbers."
+        },
+        "recognition": {
+          "label": "Powers of 2",
+          "task": "Which numbers can be made from 4, 8, 16, 32, ...?",
+          "card": "subset-sum-facts"
+        },
+        "concept": {
+          "label": "Remainders",
+          "task": "Find a way for each remainder mod 4."
+        },
+        "carelessness": {
+          "label": "The last gap",
+          "task": "Show that 30 can't be made and all larger numbers can.",
+          "card": "strong-induction"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all numbers that can't be made."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-chmmc-individual-6": {
+    "practiceCard": "parallelogram-vertices",
+    "insight": "Opposite edges are cut at heights with the same sum, and here this sum is the height of the box.",
+    "check": "The volumes are 147, 189 and 210.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the volumes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The cut",
+          "task": "Say which figure the plane makes and what this means for the four lengths.",
+          "card": "parallelogram-vertices"
+        },
+        "recognition": {
+          "label": "Half the volume",
+          "task": "Write the lower volume with the four lengths.",
+          "card": "averaging-principle"
+        },
+        "concept": {
+          "label": "Which pair",
+          "task": "Say which two of 3, 4, 6 can be opposite."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Find the three heights and volumes.",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the lower part has a third of the volume?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-chmmc-individual-7": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Name the teams by their side, not by their name, since the side decides the next game.",
+    "check": "The series has 3 to 5 games, and about two thirds of them are won by blue: 238/81 is about 2.94.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "What to remember",
+          "task": "Which numbers describe the state before a game?",
+          "card": "states-recursion-prob"
+        },
+        "recognition": {
+          "label": "One game",
+          "task": "Write the expected number with the values after a win and after a loss of blue.",
+          "card": "expected-value"
+        },
+        "concept": {
+          "label": "Work backward",
+          "task": "Start with 2 to 2."
+        },
+        "carelessness": {
+          "label": "The first game",
+          "task": "Find the value for 0 to 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability that T1 wins the series."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-chmmc-individual-8": {
+    "practiceCard": "products-over-roots",
+    "insight": "Both products of the roots are values of the polynomial, at 0 and at -1.",
+    "check": "The first term, k = 2, is 9/9 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two values",
+          "task": "Which values of the polynomial give the two products?",
+          "card": "products-over-roots"
+        },
+        "recognition": {
+          "label": "Compute them",
+          "task": "Find both values and simplify.",
+          "card": "vietas-general"
+        },
+        "concept": {
+          "label": "Split",
+          "task": "Write the term with fractions that cancel.",
+          "card": "partial-fractions"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the terms that are left.",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add the first four terms as decimals."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-chmmc-individual-9": {
+    "practiceCard": "triangle-13-14-15",
+    "insight": "The condition puts X exactly over the mirror image of the foot of the height, seen from the middle of BC.",
+    "check": "The foot of the height is 8 from B, and X is above the point 8 from C.",
+    "diagnostic": {
+      "question": "Which step in finding AX needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The triangle",
+          "task": "Find the height from A and coordinates of A.",
+          "card": "triangle-13-14-15"
+        },
+        "recognition": {
+          "label": "One length",
+          "task": "Write YC with the angle XBC.",
+          "card": "law-of-sines"
+        },
+        "concept": {
+          "label": "The condition",
+          "task": "Do the same for ZB and compare.",
+          "card": "orthocenter-properties"
+        },
+        "carelessness": {
+          "label": "Two points",
+          "task": "Find X and use YZ smaller than BC.",
+          "card": "coordinate-bash"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where would X be if the condition were YC = ZB?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-chmmc-individual-10": {
+    "practiceCard": "modular-basics",
+    "insight": "Brian sits next to Stephanie, so the number of people divides 2023 or 2025.",
+    "check": "For 2 people both are neighbors on both sides, but 2 divides neither 2023 nor 2025.",
+    "diagnostic": {
+      "question": "Which step in counting the values of k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The number of people",
+          "task": "What does it mean that Brian has the ball after 2024 passes?",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Back to Stephanie",
+          "task": "Say which k work for a given number of people."
+        },
+        "concept": {
+          "label": "Primes",
+          "task": "Write the condition on k with the primes 7, 17, 3 and 5."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the k that fail in a full block and in the rest.",
+          "card": "pie"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which k up to 20 fail?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-chmmc-individual-11": {
+    "practiceCard": "leibniz-formula",
+    "insight": "The area of the triangle with sides PA, PB, PC depends only on the distance from P to the center.",
+    "check": "For P = O the three lengths are equal and the area is 1/3 of the triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A triangle from three lengths",
+          "task": "Turn the figure by 60 degrees about A."
+        },
+        "recognition": {
+          "label": "Its area",
+          "task": "Write the area with the distance OP.",
+          "card": "leibniz-formula"
+        },
+        "concept": {
+          "label": "The region",
+          "task": "For which P is the area large enough?",
+          "card": "trig-area"
+        },
+        "carelessness": {
+          "label": "Disk and triangle",
+          "task": "Find the part of the disk inside the triangle.",
+          "card": "circular-segment"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which fraction in place of 2/9 is the whole disk inside? [geometric-probability]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-chmmc-individual-12": {
+    "practiceCard": "beatty-theorem",
+    "insight": "The two lists of floors cover all integers, and each term is the distance to the last number of the other list.",
+    "check": "The terms start with 0, 1, 2, -1, 1, 2, 3, -1, ...",
+    "diagnostic": {
+      "question": "Which step in computing the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two lists",
+          "task": "Show that the two multipliers fit together.",
+          "card": "beatty-theorem"
+        },
+        "recognition": {
+          "label": "The inner floor",
+          "task": "Say what the inner floor counts."
+        },
+        "concept": {
+          "label": "Blocks",
+          "task": "Write the terms between two numbers of the second list."
+        },
+        "connect": {
+          "label": "Count the gaps",
+          "task": "How many gaps of 4 and of 5 are there?",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "The end",
+          "task": "Treat the last terms on their own.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the first ten terms directly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-chmmc-individual-13": {
+    "practiceCard": "necklace-formula",
+    "insight": "Turned copies come in groups of prime size, so only the unchanged tuples count.",
+    "check": "17 + 23 = 40 is even, as needed.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Turned copies",
+          "task": "Which changes of a tuple keep its sum?",
+          "card": "necklace-formula"
+        },
+        "recognition": {
+          "label": "Mod 23",
+          "task": "Which good tuples stay the same if you turn by 2 places?"
+        },
+        "concept": {
+          "label": "Mod 8 and mod 11",
+          "task": "Count the pairs a, b.",
+          "card": "fermats-little-theorem"
+        },
+        "connect": {
+          "label": "Mod 2",
+          "task": "Turn by 23 places."
+        },
+        "carelessness": {
+          "label": "Combine",
+          "task": "Find the remainder mod 46.",
+          "card": "crt"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with tuples of length 6 and small numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-chmmc-individual-14": {
+    "practiceCard": "orthic-triangle",
+    "insight": "The cyclic condition fixes B from C, and then the angle at W is 90 degrees minus B.",
+    "check": "The value is about 0.936.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles at F",
+          "task": "Find the angles that EF and DF make with AB.",
+          "card": "orthic-triangle"
+        },
+        "recognition": {
+          "label": "The circle",
+          "task": "Turn the condition into an equation for the angles B and C.",
+          "card": "cyclic-equal-angles"
+        },
+        "concept": {
+          "label": "The angle at W",
+          "task": "Find its tangent with FI and FE."
+        },
+        "connect": {
+          "label": "FI and FE",
+          "task": "Write the ratio with the angles and simplify.",
+          "card": "half-angle"
+        },
+        "carelessness": {
+          "label": "Triangle WBI",
+          "task": "Find the ratio and put in cos C = 2/5.",
+          "card": "law-of-sines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is special about the line WI?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-chmmc-individual-15": {
+    "practiceCard": "bijection-method",
+    "insight": "Such functions are the same as permutations, cut into falling blocks.",
+    "check": "For functions on {1, 2} with enough values there are 2: both places 6, or 5 then 6.",
+    "diagnostic": {
+      "question": "Which step in counting the functions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Used values",
+          "task": "Say which sets of values are possible."
+        },
+        "recognition": {
+          "label": "A small case",
+          "task": "List all such functions on two and three places."
+        },
+        "concept": {
+          "label": "Write places",
+          "task": "Turn a function into a permutation.",
+          "card": "bijection-method"
+        },
+        "connect": {
+          "label": "Read it back",
+          "task": "Say how the values are found from the permutation."
+        },
+        "carelessness": {
+          "label": "Too many values",
+          "task": "Count the permutations that need 6 or 7 values.",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the values 5 and 6 only. [inversions-adjacent-swaps]"
         },
         "none": {
           "label": "None of these describes my difficulty."

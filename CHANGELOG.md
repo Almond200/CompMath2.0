@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Solutions for CHMMC 2019 to 2026 (Claude, 2026-12-27; asked for by the owner).** The other 63 CHMMC problems (Individual rounds of 2019 to 2022 and 2024 to 2026) have a brief solution, cards and topic compared, a Mark your mistake follow-up and a register entry, so CHMMC is complete with 128 problems. Eleven figures were drawn. One stored answer was wrong: 2019 Problem 3 is 2/3, as the official solutions say, and the page had lost the fraction bar and showed 23. A note on 2019 Problem 9 explains a slip in a sign, which does not change the answer. No rating was changed.
+
 **Brief solutions for CHMMC 2010 to 2018 (Claude, 2026-12-27; asked for by the owner).** The 65 CHMMC Individual problems of these years that had no solution anywhere have one now. Each went through the table in CONVENTIONS §11: solved again and checked against the key, cards and topic compared with the solution, a Mark your mistake follow-up, and an entry in the register. 15 problems got a figure.
 - *Three answers differ from the official ones, each with a note:* 2010 Fall 9 is √2 + 1 (official (√2 + 1)/(√2 − 1), which would be the 100th root), 2012 Fall 7 is 1 (official 2, but the sum already diverges for r = 1), and 2012 Fall 14 is 1225/1024 (official 9216/11025, the reciprocal, which is less than 1).
 - *Two keys take a second answer:* 2013 Problem 10 also takes 12 (round trips with their direction) and 2014 Problem 2 also takes 65 (every single sock counts).

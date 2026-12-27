@@ -5054,17 +5054,25 @@
   },
   "2021-chmmc-individual-14": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Found while selecting problems for N2.6. Doubling gives 2(2g(m) + 2021) = 4m² + 4m + 4,084,442 = (2m + 1)² + 2021², and n is odd, so n works exactly when n divides x² + 2021² for some odd x; since every residue modulo an odd n is hit by an odd x, this is x² ≡ −2021² (mod n). 2021 = 43·47. For a prime p not dividing 2021 this needs −1 to be a square modulo p, so p ≡ 1 (mod 4), and then every power of p works (lift the root); 43 and 47 work with x a multiple of them, but 43², 47² and 43·47 exceed 100. By the CRT the odd n < 100 are 1, the eleven primes 5, 13, 17, 29, 37, 41, 53, 61, 73, 89, 97, the products 25, 65, 85, and 43, 47: 17 in all. A direct search over every odd n < 100 and every residue m mod n gives the same 17. CHMMC's answer list gives 18; the official solution PDF could not be opened from this session to see where the extra value comes from. The route is completing the square, then −1 as a quadratic residue, so the cards are completing-the-square and eulers-criterion; squares-mod-small (the tables modulo 3, 4 and 8) is not used and was removed.",
+    "verification": "A computer tested every odd n below 100 with all m; there are 17.",
     "sources": [
-      "https://www.caltechmathmeet.org/_files/ugd/006423_f9910d7abbe4409ba9138e2dd2e1b4e5.pdf"
+      "https://www.caltechmathmeet.org/_files/ugd/006423_f9910d7abbe4409ba9138e2dd2e1b4e5.pdf",
+      "https://www.caltechmathmeet.org/_files/ugd/006423_b54510281b29442da636c53d863ef26a.pdf"
     ],
     "ratingReview": {
+      "judged": false,
       "previous": 2100,
       "elo": 2100,
-      "reason": "Unchanged. Completing the square after doubling, −1 as a residue modulo each prime factor, and a CRT count of the odd n below 100; the trap is forgetting the prime factors 43 and 47 of 2021 itself."
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2016-cmimc-number-theory-6": {
@@ -10473,13 +10481,26 @@
   },
   "2025-chmmc-individual-10": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "2024*45/44 = 2070 = 2025*46/45, so two cuts agree; one more cut only swaps 2024 and 2025. That leaves 6.",
+    "verification": "A computer tested all n up to 2999 for both directions; seven rectangles occur, and one is the original.",
     "sources": [
-      "https://www.caltechmathmeet.org/_files/ugd/006423_b0f218885a5445a382b1394779ce59da.pdf"
-    ]
+      "https://www.caltechmathmeet.org/_files/ugd/006423_b0f218885a5445a382b1394779ce59da.pdf",
+      "https://www.caltechmathmeet.org/_files/ugd/006423_71b733a8366e47c4bdd51d740960d0a3.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2025-mbmt-lower-geometry-6": {
     "subject": "geometry",
@@ -51783,6 +51804,1282 @@
       "judged": false,
       "previous": 1500,
       "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-chmmc-individual-1": {
+    "subject": "number theory",
+    "verification": "A computer tested every n up to 10000 with all four digit X: exactly 1, 2, 7, 14, 49, 98 and 10000 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_1d46be5fd88740ddbd5d9664f7fe8167.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-chmmc-individual-4": {
+    "subject": "algebra",
+    "verification": "A computer tried all sticks in steps of 1/300; the values lie between 0 and 1.037037, which is 28/27.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-chmmc-individual-5": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the subsequences CHMMC letter by letter: 434.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_1d46be5fd88740ddbd5d9664f7fe8167.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-chmmc-individual-8": {
+    "subject": "combinatorics",
+    "verification": "A computer added the fractions exactly: 5120/1023.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_1d46be5fd88740ddbd5d9664f7fe8167.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-chmmc-individual-11": {
+    "subject": "geometry",
+    "verification": "The figure was built in coordinates; ZP/YP = 1.96875, which is 63/32.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_1d46be5fd88740ddbd5d9664f7fe8167.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-chmmc-individual-13": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all colorings of the 7 by 2 grid; 688 have such a trip.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_1d46be5fd88740ddbd5d9664f7fe8167.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-chmmc-individual-14": {
+    "subject": "geometry",
+    "verification": "In coordinates l was found by a reflection; T = (-24.5, -15.8745) and the area is 89.2941, which is 135 root 7 / 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_1d46be5fd88740ddbd5d9664f7fe8167.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-chmmc-individual-1": {
+    "subject": "algebra",
+    "verification": "A computer checked all 45 lists; two fit, and both have 96 in the sixth place.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_b54510281b29442da636c53d863ef26a.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-chmmc-individual-3": {
+    "subject": "algebra",
+    "verification": "A computer added all terms: 3060300.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-chmmc-individual-6": {
+    "subject": "algebra",
+    "verification": "With numerical roots a computer got -2688.000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-chmmc-individual-7": {
+    "subject": "geometry",
+    "verification": "A computer computed the area in coordinates for 1000 widths; the largest is 7.5625, which is 121/16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_b54510281b29442da636c53d863ef26a.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-chmmc-individual-8": {
+    "subject": "combinatorics",
+    "verification": "A computer listed the paths to (1, 1), (2, 2), (3, 3) and (4, 4): 4, 32, 320 and 3584.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-chmmc-individual-10": {
+    "subject": "combinatorics",
+    "verification": "A computer averaged exactly over all orders of the Aces and Kings: 379/45.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_b54510281b29442da636c53d863ef26a.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-chmmc-individual-11": {
+    "subject": "geometry",
+    "verification": "A computer followed the light for 60 reflections; the distances become 0.8 and 0.6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-chmmc-individual-1": {
+    "subject": "geometry",
+    "verification": "Both volumes were computed: 10.853 and 9.366.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: a cone given by the radius of its base and the length 3 of its side"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_8a6df432c9e34aa7b9d9129202117b7e.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-chmmc-individual-2": {
+    "subject": "geometry",
+    "verification": "A computer listed all triangles for 6, 9 and 12 points: 26, 66 and 124, as the formula says.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: points on a circle and triangles over pairs of them"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_8a6df432c9e34aa7b9d9129202117b7e.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-chmmc-individual-6": {
+    "subject": "combinatorics",
+    "verification": "A computer added all pairs i, j exactly: 7/32.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-chmmc-individual-7": {
+    "subject": "combinatorics",
+    "verification": "A computer built the graph with the rule; the degrees are 1 to 9 and 5, and there are 30 red triangles.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-chmmc-individual-9": {
+    "subject": "number theory",
+    "verification": "A computer tested all even n up to 20000; only 2, 4, 6, 22 and 382 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-chmmc-individual-10": {
+    "subject": "combinatorics",
+    "verification": "For 4, 5 and 6 rooms a computer listed all cases: the probabilities are 1/3, 3/8 and 2/5, as the formula says.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-chmmc-individual-12": {
+    "subject": "geometry",
+    "verification": "The figure was built in coordinates for 10, 50, 70, 110, 130 and 170 degrees; the area is always 1/4 of PA times PB, and CPD is 30, 150, 150, 30, 30 and 150 degrees.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-chmmc-individual-15": {
+    "subject": "combinatorics",
+    "verification": "For n = 3 and n = 4 a computer checked all subsets: the largest bad sets have 5 and 10 cells. For n = 4 there are 48 of them, as the count by blocks says. (For n = 3 there are only 9, because there both kinds of blocks are the same.)",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_8a6df432c9e34aa7b9d9129202117b7e.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-chmmc-individual-3": {
+    "subject": "combinatorics",
+    "verification": "A computer played 200000 games; among those that ended within 400 turns the first player won 66.6 percent.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_a175f91b8a4a4a8bab31ca0a14792d08.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-chmmc-individual-4": {
+    "subject": "geometry",
+    "verification": "In coordinates UE and UR have the same length and are perpendicular.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_a175f91b8a4a4a8bab31ca0a14792d08.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-chmmc-individual-8": {
+    "subject": "number theory",
+    "verification": "A computer counted the pairs s, b: 4078384.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_a175f91b8a4a4a8bab31ca0a14792d08.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-chmmc-individual-9": {
+    "subject": "combinatorics",
+    "verification": "A computer followed the exact probabilities for 2018 jumps: the result is 1/8 + 1/2^2021.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_a175f91b8a4a4a8bab31ca0a14792d08.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-chmmc-individual-10": {
+    "subject": "number theory",
+    "verification": "The fourth power and its reciprocal were added by computer: 7.000000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-chmmc-individual-12": {
+    "subject": "algebra",
+    "verification": "A computer evaluated f with the rules for i up to 7; the sums agree with 2^(m+2) - 6 for each m.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-chmmc-individual-13": {
+    "subject": "combinatorics",
+    "verification": "A computer built all possible sums for n = 1 to 6: 5, 20, 73, 250, 819 and 2604 values, as the formula says.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-chmmc-individual-14": {
+    "subject": "number theory",
+    "verification": "A computer computed the count for every n from 2 to 2099; exactly these five n work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-chmmc-individual-15": {
+    "subject": "combinatorics",
+    "verification": "A computer found all distances for 3 to 7 disks: s is 6, 12, 24, 48, 96, and p is 6 each time.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-chmmc-individual-1": {
+    "subject": "number theory",
+    "verification": "A computer tried all 720 orders with the least possible stash; the smallest share of Epsilon is 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-chmmc-individual-2": {
+    "subject": "algebra",
+    "verification": "A computer found p for n = 4 to 8: 16, 25, 34, 43, 52, which is 9n - 20 each time.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_3b1888df47f145499354cebef416fbcb.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-chmmc-individual-3": {
+    "subject": "combinatorics",
+    "verification": "A computer checked all 120 permutations; 15 have five different differences.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_3b1888df47f145499354cebef416fbcb.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-chmmc-individual-5": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the grids row by row for sizes 2, 3 and 10: 6, 14 and 2046.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_3b1888df47f145499354cebef416fbcb.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-chmmc-individual-6": {
+    "subject": "geometry",
+    "verification": "The four points were computed in coordinates; all feet are root 50 from the center, the points are inside, and the area is 24.000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_3b1888df47f145499354cebef416fbcb.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-chmmc-individual-7": {
+    "subject": "number theory",
+    "verification": "A computer listed all 120 sequences of steps; 12 satisfy the condition.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_3b1888df47f145499354cebef416fbcb.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-chmmc-individual-12": {
+    "subject": "combinatorics",
+    "verification": "A computer solved the equations for d up to 59 step by step: 5.218951, which is the same number.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_3b1888df47f145499354cebef416fbcb.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2500,
+      "elo": 2500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-chmmc-individual-1": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all 105 pairings; 24 are good.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_71b733a8366e47c4bdd51d740960d0a3.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-chmmc-individual-3": {
+    "subject": "algebra",
+    "verification": "A computer took the largest value over all m from -4000 to 4000: 2025 for n = 1980 and 2026 for n = 1981.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_71b733a8366e47c4bdd51d740960d0a3.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-chmmc-individual-5": {
+    "subject": "number theory",
+    "verification": "A computer tested every odd n below 1000; exactly 75, 363, 525, 867 and 975 fit.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_71b733a8366e47c4bdd51d740960d0a3.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-chmmc-individual-7": {
+    "subject": "geometry",
+    "verification": "A computer counted the squares for every r^2 = k/2 with k below 200, which covers all cases; 17 different numbers occur.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: a circle on a grid, counted by its crossings with the grid lines"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_71b733a8366e47c4bdd51d740960d0a3.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-chmmc-individual-8": {
+    "subject": "geometry",
+    "verification": "With this value of the angle a computer got DE = 4.00000 and BE = 5.773503.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_71b733a8366e47c4bdd51d740960d0a3.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-chmmc-individual-9": {
+    "subject": "algebra",
+    "verification": "Both rules were checked by hand for the three operations 0, plus the root and minus the root.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-chmmc-individual-11": {
+    "subject": "geometry",
+    "verification": "A computer algebra program factored the last equation; its only positive solution is root 3 / 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_71b733a8366e47c4bdd51d740960d0a3.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-chmmc-individual-12": {
+    "subject": "algebra",
+    "verification": "A computer searched a fine grid of allowed sizes near the corner; the smallest value found is 1.4144, just above root 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2500,
+      "elo": 2500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-chmmc-individual-1": {
+    "subject": "algebra",
+    "verification": "A computer checked k = 1 to 11; only k = 3 fits, with 21.8 seconds.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_252fd9f5089c44018f2573b19cdd81a6.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-chmmc-individual-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand: for Q = 12, 4 and 4/3 there are 7, 8 and 9 pirates.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_252fd9f5089c44018f2573b19cdd81a6.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-chmmc-individual-3": {
+    "subject": "combinatorics",
+    "verification": "A computer went through all 256 ways to place the houses: 136 of them, which is 17/32.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_252fd9f5089c44018f2573b19cdd81a6.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-chmmc-individual-4": {
+    "subject": "algebra",
+    "verification": "A computer searched for the solutions for each k: 11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-chmmc-individual-5": {
+    "subject": "number theory",
+    "verification": "A computer found all sums up to 2500; the largest gap is 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_252fd9f5089c44018f2573b19cdd81a6.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-chmmc-individual-6": {
+    "subject": "geometry",
+    "verification": "A computer tried all ways to place 3, 4 and 6 on the edges; the heights are 7, 9 and 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: a box cut by a plane, described by the four lengths on its edges"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_252fd9f5089c44018f2573b19cdd81a6.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-chmmc-individual-7": {
+    "subject": "combinatorics",
+    "verification": "A computer solved the recursion with exact fractions: 238/81.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_252fd9f5089c44018f2573b19cdd81a6.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-chmmc-individual-8": {
+    "subject": "algebra",
+    "verification": "A computer added 200000 terms: 1.687495, and 27/16 is 1.6875.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-chmmc-individual-9": {
+    "subject": "geometry",
+    "verification": "In coordinates both products are 125.263 for X = (20, 2), YZ = 19.48 and AX = 17.6918.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_252fd9f5089c44018f2573b19cdd81a6.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-chmmc-individual-10": {
+    "subject": "number theory",
+    "verification": "A computer counted the k with a common factor of k + 1 and 2023 or of k - 1 and 2025: 1153.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-chmmc-individual-11": {
+    "subject": "combinatorics",
+    "verification": "A computer tested one million random points: 0.7367, and the formula gives 0.7364.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_252fd9f5089c44018f2573b19cdd81a6.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-chmmc-individual-12": {
+    "subject": "algebra",
+    "verification": "A computer computed all 104 terms with 40 digits; the squares add up to 347.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-chmmc-individual-13": {
+    "subject": "number theory",
+    "verification": "A computer counted N mod 46 with a table over all 46 places: 40.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_252fd9f5089c44018f2573b19cdd81a6.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-chmmc-individual-14": {
+    "subject": "geometry",
+    "verification": "The figure was built in coordinates: A, K, B, I lie on a circle and WB/WI = 0.936268, equal to the formula.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_252fd9f5089c44018f2573b19cdd81a6.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-chmmc-individual-15": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 78125 functions; 4919 are roughly monotonic.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_252fd9f5089c44018f2573b19cdd81a6.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
       "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
     }
   }
