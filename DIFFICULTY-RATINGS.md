@@ -8,11 +8,11 @@ This is the whole rule (owner, 2026-12-27). It replaces every other method descr
 
 1. **There is one scale, the app's current one.** It began with LIVE's ratings of AMC and AIME problems, and every estimate and formula was fitted to it. A single LIVE number can still be wrong. A rating stays unless it is way off beside others in its contest and beside modern problems of the same kind.
 2. **Solve the problem first.** Then compare it with problems whose routes ask for about as much: what must be known, the hardest step to find, and the work after it. A loose description of a range ("What each range is like" below) helps when a comparison is vague. It never decides alone.
-3. **A change needs two separate judgments** that agree on the direction and are both far from the old number. The second is made without seeing the first. One judgment of a middle or hard problem can be off by several hundred points, so a smaller difference is no reason to move a rating. Record the old number, the new one and why, on every copy of the problem.
+3. **Judgments alone never lower a rating, not even two that agree.** Claude's judgments of a problem come out too low, the more so the harder it is ("How far off judgments are" below): a solved problem looks easier than it was to find, and real ratings also count the students who ran out of time. So a rating that looks way off goes on a list for the owner, with what speaks against it: published solve counts where the contest has them, or else a direct comparison with problems whose ratings are trusted and that stand at a similar place in their contest. It is changed only after the owner has seen the list. Record the old number, the new one and why, on every copy of the problem.
 4. **Ratings from LIVE or from official solve counts are not changed** (HMMT from 2010 on, and Lehigh's years with counts). One that looks wrong goes on a list for the owner. LIVE's values are refreshed only when the owner asks, and what would change is shown first.
 5. **Moving a whole contest is the owner's decision.**
 
-A new problem has no old number: place it by step 2, with a one-line reason. A rating that nobody has judged is recorded as not judged (CONVENTIONS §11, "Finishing a problem").
+A new problem has no old number: place it by step 2, close to trusted ratings at a similar place in a similar contest, since a number guessed from the solution alone comes out too low. Give a one-line reason. A rating that nobody has judged is recorded as not judged (CONVENTIONS §11, "Finishing a problem").
 
 ## What each range is like
 
@@ -67,7 +67,11 @@ The papers of 2020 to 2026 by fifths, medians again (all taken on 2026-12-27):
 | HMMT November | 1110 | 1400 | 1730 | 2030 | 2450 |
 | HMMT February | 1590 | 2060 | 2460 | 3210 | 3780 |
 
-PUMaC, BMT and SMT are left out on purpose: many of their ratings may be too low (the history below).
+PUMaC, BMT and SMT are left out on purpose: they carry author estimates, and many were changed twice in November 2026 (the history below).
+
+## How far off judgments are
+
+On 2026-12-27 Claude rated ten recent AMC and AIME problems twice, from the bare text, each time without seeing the contest, the rating or the other judgment. The first judgments were 300 points below LIVE's ratings on average and the second 450. Up to about 1250 the gap was at most 200; from about 2100 up it was mostly 400 to 650. For five of the ten both judgments were more than 300 too low, so a rule of "two judgments that agree" would have lowered five sound ratings. The same test on the 2013 Duke Math Meet came out 190 and 315 below the current ratings, so that set stays as it is. Ten problems are a small sample, but every hard one went the same way.
 
 ## Data and provenance
 
@@ -105,7 +109,7 @@ The ten 2019 HMMT February Geometry problems and fifty 2026 AMC 10A/12A problems
 
 **Lehigh (2026-11-13).** Lehigh posts how many students solved each problem in most years, so these ratings come from the counts: 1500 + 300 ln((N - s + 1/2)/(s + 1/2)) for the whole field of N students with s solvers, with intercept 1700 when only the top students are counted; rounded to 10 and kept between 500 (600) and 2900. Years without counts get author estimates.
 
-**PUMaC and BMT (November 2026).** Their author estimates were lowered by about 550 on average on 2026-11-20 (PR #374, the owner's review). On 2026-11-26 and 27 the audits of all PUMaC and BMT papers (PRs #455 to #481) changed about 840 of them again, almost all downward, by 200 to 680 on average in a pull request; most have no entry in the register. The reviews after that (PRs #500 to #522 and #608) changed about 400 more in SMT, BMT and PUMaC. PUMaC publishes solve counts for some years, and the audit used those of 2016 to 2018 as a cross-check ([the audit](docs/history/audits/problems.md)). Many of these ratings may now be too low. Whether they are put right, and how, waits for the owner.
+**PUMaC and BMT (November 2026).** Their author estimates were lowered by about 550 on average on 2026-11-20 (PR #374, the owner's review). On 2026-11-26 and 27 the audits of all PUMaC and BMT papers (PRs #455 to #481) changed about 840 of them again, almost all downward, by 200 to 680 on average in a pull request; most have no entry in the register. The reviews after that (PRs #500 to #522 and #608) changed about 400 more in SMT, BMT and PUMaC. PUMaC publishes solve counts for some years, and the audit used those of 2016 to 2018 as a cross-check ([the audit](docs/history/audits/problems.md)). Judging of this kind runs too low ("How far off judgments are" above), so on 2026-12-27 the owner had 1,058 PUMaC, BMT and SMT ratings put back to their exact values from just before 2026-11-26: every one that had ended up lower, except 38. Those stay for a look one by one: 32 whose accepted answer changed since, four whose current rating fits the published solve count better, one voided, and one whose cut was confirmed by a second solution. The lowering of 2026-11-20 stays in the restored values, and the 75 ratings that ended up higher are untouched.
 
 **Ten reference problems (2026-11-28, no longer used).** Ten problems were placed without looking at existing ratings, as a trial of a new scale (PR #486). Their own file says provisional. The owner dropped this method on 2026-12-27.
 
