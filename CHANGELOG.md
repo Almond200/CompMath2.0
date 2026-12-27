@@ -2,6 +2,11 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**The ratings lowered in November are put back (Claude, 2026-12-27; asked for by the owner).** 1,058 PUMaC, BMT and SMT ratings return to their exact values from just before the audits that began on 2026-11-26, on every copy of a problem. The average goes from 1754 to 2264 for PUMaC (1575 to 2208 for 2016 to 2018), from 2001 to 2307 for BMT and from 1771 to 2093 for SMT.
+- *Why:* a blind test on ten recent AMC and AIME problems showed that Claude's judgments come out too low, by 300 to 450 points on average and more for hard problems. The November cuts came from the same kind of judging. The late problems of PUMaC 2009 to 2017 now average about as much as those of 2018 to 2023, which were hardly cut.
+- *Not put back:* 38 ratings, mostly of problems whose accepted answer changed since.
+- *The rule:* DIFFICULTY-RATINGS.md now says that judgments alone never lower a rating, even two that agree. An odd rating goes on a list for the owner.
+
 **A loose guide to the Elo ranges (Claude, 2026-12-27; asked for by the owner).** DIFFICULTY-RATINGS.md, "What each range is like", describes what solving a problem of each range is like, from 100 to above 3500, where it usually sits in recent papers and a typical problem. It rests on the AMC, AIME and HMMT papers of 2020 to 2026, and a table shows how much harder the same question numbers have become. It helps when a comparison is vague and never decides alone. No rating changed.
 
 **The rules for working on a problem put straight, and the mistakes of the rules audit repaired (Claude, 2026-12-27; asked for by the owner).** An audit of the documents, the textbooks, the cards and the answer keys found rules that disagreed and some wrong statements. No rating changed and no solution was written.
