@@ -15,3 +15,4 @@ lines=lines.map(l=>{const p=parse(l);if(!p||!p.o.ref)return l;const o=p.o;
   const keys=[...ORDER.filter(k=>k in o),...Object.keys(o).filter(k=>!ORDER.includes(k))];
   return '  { '+keys.map(k=>k+': '+ser(o[k])).join(', ')+' }'+p.c;});
 fs.writeFileSync(P,lines.join('\n'));
+console.log('The tags are changed. What else a retagged problem needs (follow-up, copies, register): CONVENTIONS §11, "Finishing a problem". Then tools/check-problems.sh.');

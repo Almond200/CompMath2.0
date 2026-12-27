@@ -1,5 +1,7 @@
 <!-- nav --> [Curriculum](../README.md) · Development roadmap, execution sequence and release gates
 
+*This is the plan of November 2026, kept as it was adopted. Where it differs from [AUTHORING-STANDARD.md](../AUTHORING-STANDARD.md) or from the finished books (138 chapters), those are right.*
+
 # Development roadmap — read this first
 
 This consolidated edition is the single planning baseline for the Learn redesign. It retains the 136 chapters and 791 numbered concept sections from the Integrated Teaching Edition, incorporates all eight refinements from the fifth-pass solution audit at their existing curricular homes, and preserves the full 30-problem audit and four teaching pilots at the end. Earlier drafts are historical; they are not separate sources of requirements.

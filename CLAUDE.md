@@ -6,7 +6,7 @@ The app is complete in its main parts: the cards, the twelve textbooks (live in 
 
 ## Start, and hand over
 
-1. **Read `PLAN.md`, "Current state" and "What is left", before doing anything.** They say where things stand, what is in progress and what is still open. Start no work that the owner has not asked for. After a usage limit resets, don't resume on your own: wait until the owner says to go on.
+1. **Read `PLAN.md`, "Current state" and "What is left", before doing anything.** They say where things stand, what is in progress and what is still open. Start no work that the owner has not asked for. After a usage limit resets, don't resume on your own: wait until the owner says to go on. If the owner allows a job to restart by itself, that holds for that one job and ends with it.
 2. **Ask when a request is unclear.** If what the owner asks can be read in more than one way, ask which is meant before acting, instead of assuming. Small development decisions that a request leaves open are yours to make, and plain writing and fixes go ahead without asking. A new card or topic, or a real choice about the app, waits for the owner in `QUESTIONS.md`.
 3. **Changing a rule.** A rule the owner asks to change is changed, without asking again. Ask first only when the owner is vague about what the rule should say. Never change a rule silently: say in your answer which rules you changed.
 4. **Keep the record as you go.** Credits can run out at any time, and the next chat starts from these files. At the end of each step, and in long work about every 30 cards or 25 problems:
@@ -25,31 +25,26 @@ The app is complete in its main parts: the cards, the twelve textbooks (live in 
 ## Publish a change
 
 1. **Build what the change needs.** `python3 tools/bump-versions.py --changed` raises the version numbers in `index.html` for every changed file and rebuilds the files generated from the textbooks and the problem data.
-2. **Don't run the test suites yourself, and don't wait for GitHub's.** Take one quick look at a page whose looks or behavior you changed. For code that the whole app shares (`js/app.js`, `js/learn-answer.js`, `index.html` beyond its version numbers), open the app and try the changed feature before merging. This comes before every list of checks in these files.
+2. **Don't run the test suites yourself, and don't wait for GitHub's.** Take one quick look at a page whose looks or behavior you changed. For code that the whole app shares (`js/app.js`, `js/learn-answer.js`, `index.html` beyond its version numbers), open the app and try the changed feature before merging. This comes before every list of checks in these files. **One exception, for problem data** (owner, 2026-12-27): after a change to a problem, its answer, tags, rating, statement or follow-up, run `tools/check-problems.sh` (about ten seconds) and merge only when it passes.
 3. **Compare before and after for a significant change to the architecture** (owner, 2026-12-26). That is a change to something many pages are built on: the shared layout or styles, the structure of a kind of page, or a reorganization of the app's code. Do this before merging, on top of step 2:
    - run `node tools/compare-pages.cjs`, which opens the same pages in the old and the new version, at a laptop's width (1512px) and a phone's;
    - press through the dialogs, sets and menus the change touches, in both versions;
    - explain or repair every difference, also on pages the change was not meant for, and say in the pull request what was compared.
 
    It isn't needed for a card, a problem, a textbook chapter, wording, or a change to one page.
-4. **Merge your own pull request right away,** after each chapter or other finished piece of work, so that pull requests don't pile up and clash. First pull `main` into your branch and keep both sides of any conflict. Then push, open the pull request and merge it. `main` is what the live app shows, so a merged change is live. Bring your branch up to date with `main` before the next piece of work. If the last pull request has merged, open a new one from the same branch. Never merge another agent's pull request.
+4. **Merge your own pull request right away,** after each chapter or other finished piece of work (for problem data, about once per contest), so that pull requests don't pile up and clash. First pull `main` into your branch and keep both sides of any conflict. Then push, open the pull request and merge it. `main` is what the live app shows, so a merged change is live. Bring your branch up to date with `main` before the next piece of work. If the last pull request has merged, open a new one from the same branch. Never merge another agent's pull request.
 5. **Describe it fully, in plain English.** Pull requests are how the owner follows the work: say what changed and why, for every commit in it. If a pull request gets another push after it is opened, update its title and description, and add a short comment that says what the new commit changed and why.
 6. **Look at GitHub's results on `main` now and then,** and fix anything red in a later push.
 
 ## Problems and answers
 
+- **What a problem needs** when it is added, finished or corrected is one table: CONVENTIONS §11, "Finishing a problem". It names every step (solving, brief solution, cards, topic, rating, follow-up, figure, copies, register) and what needs none of them. A problem is done when every step has an answer. Don't work from a shorter list, and don't write one.
+- **Ratings:** a rating stays unless it is way off. The whole rule is at the top of [DIFFICULTY-RATINGS.md](DIFFICULTY-RATINGS.md).
 - **Mark your mistake.** Every problem that is added, or edited in its key, statement, solution or tags, gets a Mark your mistake follow-up if it has none.
-  - Not needed: a bulk move or renaming of many problems, topics or cards (check that the move is right, and write follow-ups only where an answer, statement or solution really changed), a voided problem, a spelling fix, or placing a problem in a textbook.
   - It belongs to Practice and Arena only. The textbooks have no Mark your mistake panel.
-  - Paused: going back over older problems that nobody has touched, and the problem diagnostics, which stopped at PR #515. Resume either only when the owner asks. If the diagnostics resume, use the live [register](tools/data/diagnostic-reviews.json) to leave out problems already done ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
+  - Paused: going back over older problems that nobody has touched, and the problem diagnostics, which stopped at PR #515. Resume either only when the owner asks. If the diagnostics resume, use the live [register](tools/data/diagnostic-reviews.json) to leave out problems whose `steps` say that everything needed is done; an entry without `steps` doesn't show that ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
 - **The agent that finds an issue fixes it and marks it.** That includes a wrong key, tag or figure found while choosing problems for a textbook. A corrected answer key always gets a grading note that explains the difference (AUTHORING-STANDARD §11).
-- **How to correct a problem** (CONTRIBUTING, "Cards, solution routes and follow-up questions"; CONVENTIONS §11):
-  1. solve it again;
-  2. correct the key or the wording;
-  3. record the derivation and the rating decision in `tools/data/diagnostic-reviews.json`;
-  4. write the follow-up in `js/data/problems/review-guidance.js`;
-  5. rebuild the catalog with `node tools/build-problem-catalog.cjs`.
-- **Every number is checked by computation,** not only by reading.
+- **Every number is checked by computation** where it can be, not only by reading. The record of a check says what was really done, by computer or by hand, and never names a computation that wasn't run.
 - How a contest is added: [CONTRIBUTING.md](CONTRIBUTING.md), "Adding a contest". How a problem is filed: [TOPIC-TREE.md](TOPIC-TREE.md), "How problems get their nodes".
 
 ## Cards, tags and topics
@@ -95,6 +90,7 @@ Write a rule so that a new chat understands it alone: say what to do, when it ap
 | how the interface looks and behaves | [CONVENTIONS.md](CONVENTIONS.md) §16 |
 | writing a textbook | [curriculum/AUTHORING-STANDARD.md](curriculum/AUTHORING-STANDARD.md) |
 | the topic tree, and filing a problem in it | [TOPIC-TREE.md](TOPIC-TREE.md) |
+| what a problem needs when it is added or edited | [CONVENTIONS.md](CONVENTIONS.md) §11, "Finishing a problem" |
 | difficulty ratings; mock contests | [DIFFICULTY-RATINGS.md](DIFFICULTY-RATINGS.md); [MOCK-CONTESTS.md](MOCK-CONTESTS.md) |
 
 These files hold no rules of their own, or only procedures and records:

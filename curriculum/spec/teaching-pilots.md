@@ -1,5 +1,7 @@
 <!-- nav --> [Curriculum](../README.md) · Teaching pilots and acceptance tests
 
+*This is the plan of November 2026, kept as it was adopted. Where it differs from [AUTHORING-STANDARD.md](../AUTHORING-STANDARD.md) or from the finished books (138 chapters), those are right.*
+
 ## 5 \| How to make a textbook feel like teaching
 
 The next pages are student-facing mini-units. They model several connected lessons within selected chapters rather than reproduce the entire chapter or impose a universal page template. Each starts from a problem a student can understand. A result is introduced only when it advances the reasoning. Exercises deliberately alternate with worked examples, and the final problems do not announce the method.

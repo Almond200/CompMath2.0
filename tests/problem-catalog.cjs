@@ -56,7 +56,14 @@ const reviews = require('../tools/data/diagnostic-reviews.json');
 for (const [slug, review] of Object.entries(reviews)) {
   const problem = catalog.bySlug[slug];
   assert.equal(problem.identity,slug);
-  assert(review.mathVerified && review.cardsReviewed && review.followUpsReviewed && review.verification);
+  assert(review.verification, slug);
+  // Each step has one honest answer, "not done" included. An entry from before 2026-12-27 has three flags instead
+  // (CONVENTIONS §11, "Finishing a problem").
+  if (review.steps) {
+    assert.deepEqual(Object.keys(review.steps), ['solved','solution','cards','topic','rating','followup','figure'], slug);
+    for (const answer of Object.values(review.steps)) assert.match(answer, /^(done|not done|not needed: \S.*)$/, slug);
+  } else assert(typeof review.mathVerified === 'boolean' && typeof review.cardsReviewed === 'boolean' &&
+    typeof review.followUpsReviewed === 'boolean', slug);
   if (review.ratingReview) assert.equal(problem.elo, review.ratingReview.elo, slug);
   // A voided problem has no answer to miss, so it needs no follow-up.
   if (!activity.guidanceFor(slug) && keyFiles.some(keys => keys.voided?.[slug])) continue;

@@ -1,5 +1,7 @@
 <!-- nav --> [Curriculum](../README.md) · Solution-level audit of the 2026 AIME papers
 
+*This is the plan of November 2026, kept as it was adopted. Where it differs from [AUTHORING-STANDARD.md](../AUTHORING-STANDARD.md) or from the finished books (138 chapters), those are right.*
+
 # Solution-level audit and teaching pilots
 
 Fifth-pass evidence and student-facing model units. The audit covers both 2026 AIME papers and preserves the four original mini-units. The eight curricular refinements in the audit ledger have been incorporated into the numbered chapters above; the ledger is retained for traceability. No extra numbered concept lessons or live repository edits are implied.

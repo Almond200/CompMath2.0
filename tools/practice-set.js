@@ -19,3 +19,4 @@ for(const ref of Object.keys(edits)){
   console.log('set',ref);
 }
 fs.writeFileSync(P,lines.join('\n'));
+console.log('The database is changed. What else a changed problem needs (follow-up, rating, copies, register): CONVENTIONS §11, "Finishing a problem". Then tools/check-problems.sh.');

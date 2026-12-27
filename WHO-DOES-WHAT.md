@@ -17,8 +17,9 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | Brief solutions for PUMaC, then SMT (the row below has the other contests) | `claude/project-thread-f9tcnw` | 2026-12-26 | In progress; what is done is in PLAN.md, "Asked for" |
-| Claude | Brief solutions for the problems with none on their page or in a lesson: HMMT, PUMaC, SMT and BMT first, then the rest | `claude/project-thread-jmwy24` | 2026-12-26 | In progress; what is done is in PLAN.md, "Asked for" |
+| Claude | Brief solutions for PUMaC, then SMT (the row below has the other contests) | `claude/project-thread-f9tcnw` | 2026-12-26 | Stopped by the owner, 2026-12-27, until the owner says to go on; what is done is in PLAN.md, "Asked for" |
+| Claude | Brief solutions for the problems with none on their page or in a lesson: HMMT and BMT, then the rest except PUMaC and SMT (the row above) | `claude/project-thread-jmwy24` | 2026-12-26 | Stopped by the owner, 2026-12-27, until the owner says to go on; what is done is in PLAN.md, "Asked for" |
+| Claude | The rules for working on a problem put straight, and the repairs of the rules audit | `claude/project-thread-0izu94` | 2026-12-27 | In progress |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.
 
