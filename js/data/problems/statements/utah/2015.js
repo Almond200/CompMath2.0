@@ -80,7 +80,7 @@ The average speed of the car from two minutes to six minutes is
 "2015-utah-state-math-contest-junior-21": { s: String.raw`If $x^ax^b=1$ and $x>1$, find $4a-b^2+a^2+4b-10$.
 
 (a) $-20$  (b) $-10$  (c) $0$  (d) $10$  (e) $20$`, u: "https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC_2015_Junior_Exam.pdf" },
-"2015-utah-state-math-contest-junior-22": { s: String.raw`Find the number of digits in the product $2^{25}\times5^{60}$.
+"2015-utah-state-math-contest-junior-22": { s: String.raw`Find the number of digits in the product $25^{25}\times2^{60}$.
 
 (a) $76$  (b) $37$  (c) $54$  (d) $28$  (e) $65$`, u: "https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC_2015_Junior_Exam.pdf" },
 "2015-utah-state-math-contest-junior-23": { s: String.raw`Positive integers $m$ and $n$ satisfy the equation $(2m-7)(2n-7)=25$. What are all possible values for $m+n$?
@@ -207,7 +207,7 @@ $$6x+4y+8z=10.$$
 "2015-utah-state-math-contest-senior-19": { s: String.raw`If $x^ax^b=1$ and $x>1$, find $4a-b^2+a^2+4b-10$.
 
 (a) $-20$  (b) $-10$  (c) $0$  (d) $10$  (e) $20$`, u: "https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2015_Senior_Exam.pdf" },
-"2015-utah-state-math-contest-senior-20": { s: String.raw`Find the number of digits in the product $2^{25}\times5^{60}$.
+"2015-utah-state-math-contest-senior-20": { s: String.raw`Find the number of digits in the product $25^{25}\times2^{60}$.
 
 (a) $76$  (b) $37$  (c) $54$  (d) $28$  (e) $65$`, u: "https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2015_Senior_Exam.pdf" },
 "2015-utah-state-math-contest-senior-21": { s: String.raw`Positive integers $m$ and $n$ satisfy the equation $(2m-7)(2n-7)=25$. What are all possible values for $m+n$?
