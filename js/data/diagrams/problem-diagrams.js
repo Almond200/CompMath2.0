@@ -10168,4 +10168,22 @@
     const pts = { X: [-2.6, 0], X2: [4.6, 0], Y: [0, -2.5], Y2: [0, 3.6], P: [-0.6, 3.45], Q: [4.4, -0.3] };
     return planeFig({ pts, quiet: Object.keys(pts), circles: [[[0, 0], 2, ACC, 2.2]], segs: [["X", "X2", FNT, 1.4], ["Y", "Y2", FNT, 1.4], ["P", "Q", GLD, 2]], cap: "The circle x² + y² = 4 and the line 3x + 4y = 12.", ok: eq(3 * -0.6 + 4 * 3.45, 12) && eq(3 * 4.4 - 4 * 0.3, 12) }, 360, 310, 16);
   })();
+
+  // ---- Columbus State 2014 to 2016 --------------------------------------------------------------
+  PROB["2015-columbus-state-tournament-15"] = (() => {
+    const k = 4 / 3, pts = { P: [-1, 0], Q: [1, 0], B: [0, 3], X: [-2.4, 0], X2: [2.4, 0], Y: [0, -0.8], Y2: [0, 3.7] };
+    return planeFig({ pts, quiet: ["X", "X2", "Y", "Y2"], names: { P: "(-a, 0)", Q: "(a, 0)", B: "(0, b)" }, place: { P: [-24, 16], Q: [24, 16], B: [26, -8] }, circles: [[[0, k], 5 / 3, ACC, 2.2]], segs: [["X", "X2", FNT, 1.4], ["Y", "Y2", FNT, 1.4]], cap: "The circle through the three points.", ok: eq(Math.hypot(1, k), 5 / 3) }, 300, 300, 18);
+  })();
+  PROB["2015-columbus-state-tournament-22"] = (() => {
+    const pts = { O: [0, 0], T: [0, 8], X: [-4, 0], X2: [11, 0], Y: [0, -3], Y2: [0, 12], U: [-4, 4], V: [4, 12] };
+    return planeFig({ pts, quiet: ["X", "X2", "Y", "Y2", "U", "V"], names: { T: "(0, 8)" }, place: { O: [-12, 16], T: [-26, 0] }, circles: [[[4, 4], Math.sqrt(32), ACC, 2.2]], segs: [["X", "X2", FNT, 1.4], ["Y", "Y2", FNT, 1.4], ["U", "V", GLD, 2]], cap: "The circle through the origin with its tangent at (0, 8).", ok: eq(Math.hypot(4, 4), Math.sqrt(32)) }, 310, 320, 16);
+  })();
+  PROB["2015-columbus-state-tournament-43"] = (() => {
+    const a = 50 * Math.PI / 180, pts = { O: [0, 0], A: [-Math.sin(a), -Math.cos(a)], B: [Math.sin(a), -Math.cos(a)] };
+    return planeFig({ pts, quiet: ["A", "B", "O"], circles: [[[0, 0], 1, FNT, 2]], segs: [["O", "A", ACC, 2], ["O", "B", ACC, 2], ["A", "B", GLD, 2.2]], arcs: [["O", "A", "B", 22, "θ"]], lens: [["O", "A", "R", -1, 13], ["A", "B", "d", -1, 14]], mark: ["O"], cap: "The chord d and its central angle.", ok: eq(Math.hypot(...pts.A), 1) }, 280, 290, 20);
+  })();
+  PROB["2016-columbus-state-tournament-42"] = (() => {
+    const pts = { X: [-4.4, 0], X2: [2.6, 0], Y: [0, -2.4], Y2: [0, 4.4], M: [-1, 1], O: [0, 0] };
+    return planeFig({ pts, quiet: ["X", "X2", "Y", "Y2"], names: { M: "(-1, 1)" }, place: { M: [-26, -6], O: [12, 16] }, circles: [[[-1, 1], 2 * Math.SQRT2, ACC, 2.2]], segs: [["X", "X2", FNT, 1.4], ["Y", "Y2", FNT, 1.4]], cap: "The circle and the origin O.", ok: eq((1 + 1) ** 2 + (-1 - 1) ** 2, 8) }, 310, 310, 16);
+  })();
 })();

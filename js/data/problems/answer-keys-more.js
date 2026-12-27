@@ -2854,7 +2854,6 @@ window.MATH_EXTRA_KEYS = {
   "2015-columbus-state-tournament-11": "A",
   "2015-columbus-state-tournament-12": "D",
   "2015-columbus-state-tournament-13": "D",
-  "2015-columbus-state-tournament-14": "E",
   "2015-columbus-state-tournament-15": "E",
   "2015-columbus-state-tournament-16": "B",
   "2015-columbus-state-tournament-17": "A",
@@ -5516,6 +5515,7 @@ window.MATH_EXTRA_KEYS = {
   "2012-utah-state-math-contest-senior-4": "Organizer ruling. The organizers withdrew the question because it asked for ten-digit numbers where the intended question used fifteen digits.",
   "2012-utah-state-math-contest-senior-13": "Organizer ruling. The organizers withdrew the question because all five listed numbers of pieces are possible. The intended question asked for the maximum.",
   "2013-utah-state-math-contest-senior-14": "Practice ruling. None of the choices is correct. The minute hand gains 5.5 degrees each minute on a lead of 210 degrees, so the hands meet after 420/11 = 38 2/11 minutes. The official key gives 38 3/11.",
+  "2015-columbus-state-tournament-14": "Practice ruling. None of the choices is correct. The car has to gain its own 14 feet and the truck's 30 feet in 6 seconds, which is 5 mi/h, so she must drive 55 mi/h. The official 51.59 leaves out the length of the truck.",
   "2015-columbus-state-tournament-31": "Practice ruling. The printed angles and lengths are incompatible. The angles give BD/AD ≈ 2.879 and the lengths give BD/AD = 3."
  },
  "notes": {
