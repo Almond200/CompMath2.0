@@ -7609,6 +7609,84 @@
     return planeFig({ pts: { A, B, C, D, M, N, X, Y }, polys: [["A B C", DIM, ACCS]], segs: [["X", "A", DIM, 2], ["Y", "C", DIM, 2], ["X", "N", ACC, 1.7], ["Y", "D", ACC, 1.7], ["X", "Y", GLD, 1.8]], lens: [["X", "Y", "4", 1, 13]], cap: "M and N are midpoints, and the triangle has side 1.", ok: eq(dist(X, Y), 4) }, 420, 540);
   })();
 
+  // ---- CHMMC 2010 to 2014 ----------------------------------------------------------------------
+
+  PROB["2010-chmmc-fall-individual-5"] = PROB["2013-chmmc-individual-9"] = (() => {
+    const A = [0, 0], B = [1, 0], C = onC(A, 0.55, 40), e = onC(A, 1.25, 40), F = foot(B, A, e);
+    return planeFig({ pts: { A, B, C, e }, quiet: ["e"], segs: [["A", "B", DIM, 1.8], ["A", "e", FNT, 1.5], ["A", "C", ACC, 2.4], ["B", "C", FNT, 1.6]], lens: [["A", "B", "1", -1, 12]], cap: "One walk from A to C. The distance to B always gets smaller.", ok: dist(A, C) < dist(A, F) }, 440, 340);
+  })();
+
+  PROB["2010-chmmc-fall-individual-9"] = (() => {
+    const q = (Math.SQRT2 - 1) ** 2, r = [0, 1, 2, 3].map(i => 0.5 * q ** i), A = [0, 0], B = [1, 0], C = [1, 1], D = [0, 1];
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C D", DIM]], circles: r.map((t, i) => [[t, t], t, i ? GLD : ACC, 1.7, i ? GLDS : ACCS]), more: at => [txt(at([0.5, 0.48]), "C₀", ACC, 14), txt(add(at([r[1], r[1]]), [0, 5]), "C₁", GLD, 13)], cap: "Each circle touches AB, AD and the circle before it.", ok: eq(Math.SQRT2 * (r[0] - r[1]), r[0] + r[1]) }, 400, 420);
+  })();
+
+  PROB["2013-chmmc-individual-3"] = (() => {
+    const a = Math.SQRT2, O = [0, 0], P = [a, a], Q = [-a, a], e = [2.1, 2.1], f = [-2.1, 2.1], x0 = [-2.6, 0], x1 = [2.6, 0], y0 = [0, -2.5], y1 = [0, 2.6];
+    return planeFig({ pts: { O, P, Q, e, f, x0, x1, y0, y1 }, quiet: ["e", "f", "x0", "x1", "y0", "y1", "P", "Q"], polys: [["O P Q", DIM, ACCS]], circles: [[O, 2, GLD, 1.8]], segs: [["x0", "x1", FNT, 1.4], ["y0", "y1", FNT, 1.4], ["O", "e", ACC, 2], ["O", "f", ACC, 2]], place: { O: [11, 13] }, more: at => [txt(at([1.25, 2.3]), "ay = b|x|", ACC, 13)], cap: "The triangle has its corners at the origin and where the graph meets the circle.", ok: eq(dist(O, P), 2) }, 440, 440);
+  })();
+
+  PROB["2014-chmmc-individual-5"] = (() => {
+    const A = [0, 0], O = [6, 0], B = onC(A, 3 * Math.sqrt(3), 30), C = onC(A, 3 * Math.sqrt(3), -30);
+    return planeFig({ pts: { A, B, C }, circles: [[O, 3, ACC, 1.9]], segs: [["A", "B", DIM, 1.9], ["A", "C", DIM, 1.9]], arcs: [["A", "C", "B", 24, "π/3"]], lens: [["A", "B", "3√3", 1, 13], ["A", "C", "3√3", -1, 13]], cap: "AB and AC touch the circle that the arc belongs to.", ok: eq(dist(O, B), 3) && eq(dist(O, foot(O, A, C)), 3) }, 440, 340);
+  })();
+
+  PROB["2014-chmmc-individual-11"] = (() => {
+    const S = [1.3, 1.1, 3.2], A = [0, 0, 0], B = [3, 0, 0], C = [3.6, 2.4, 0], D = [0.6, 2.4, 0], x = 0.8, y = 1 / (3 - 1 / x), at3 = (P, t) => S.map((s, i) => s + t * (P[i] - s)), M = at3(B, x), N = at3(D, y), P = at3(C, 0.5);
+    const { Pj } = projector([45, 292], 72, [1, 0.06], [0.3, -0.32]), q = { S, A, B, C, D, M, N, P }, p = Object.fromEntries(Object.entries(q).map(([k, v]) => [k, Pj(v)])), off = { S: [0, -10], A: [-12, 6], B: [6, 16], C: [13, 4], D: [-13, 4], M: [13, 6], N: [-13, 0], P: [13, -3] };
+    const vv = (a, b) => a.map((t, i) => t - b[i]), det = (a, b, c) => a[0] * (b[1] * c[2] - b[2] * c[1]) - a[1] * (b[0] * c[2] - b[2] * c[0]) + a[2] * (b[0] * c[1] - b[1] * c[0]);
+    return wrap(440, 340, [poly([p.A, p.M, p.P, p.N], ACC, 1.8, ACCS), ...["SA", "SB", "SC", "AB", "BC"].map(e => seg(p[e[0]], p[e[1]], DIM, 1.8)), ...["SD", "AD", "DC"].map(e => seg(p[e[0]], p[e[1]], DIM, 1.4, "5 4")), ...Object.keys(p).flatMap(k => [dot(p[k], DIM, 3), txt(add(p[k], off[k]), k, DIM, 13)]), cap(440, 340, "P is the midpoint of SC. One plane AMPN is drawn." + MM(eq(det(vv(M, A), vv(P, A), vv(N, A)), 0)))]);
+  })();
+
+  // ---- CHMMC 2015 to 2018 ----------------------------------------------------------------------
+
+  PROB["2015-chmmc-individual-2"] = (() => {
+    const s = Math.sqrt(3), A = [0, 0], B = [s, 0], C = [1 / s, -Math.SQRT2 / s], D = [s / 2, 0.5], E = [0, 1];
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C", DIM, ACCS]], segs: [["B", "E", ACC, 1.9], ["A", "D", ACC, 1.9], ["A", "E", GLD, 1.9]], right: [["C", "A", "B"]], lens: [["A", "B", "√3", -1, 12], ["B", "C", "√2", -1, 14], ["C", "A", "1", -1, 12], ["A", "D", "1", -1, 9], ["D", "B", "1", 1, 11]], cap: "E is on the line BD, with ED = EA.", ok: eq(dist(A, C), 1) && eq(dist(B, C), Math.SQRT2) && eq(dist(E, D), dist(E, A)) }, 420, 400);
+  })();
+
+  PROB["2015-chmmc-individual-11"] = (() => {
+    const A = [0, 0], C = [1, 0], B = [0.5, Math.sqrt(3) / 2], M = [0.5, 0], x = (3 + Math.sqrt(21)) / 12, D = onC(A, x, 60), v = sub(D, M), rot = t => [M[0] + v[0] * Math.cos(t * deg) - v[1] * Math.sin(t * deg), M[1] + v[0] * Math.sin(t * deg) + v[1] * Math.cos(t * deg)], E = rot(120), F = rot(240);
+    return planeFig({ pts: { A, B, C, D, E, F, M }, polys: [["A B C", DIM, ACCS], ["D E F", GLD, GLDS]], place: { M: [10, 13] }, cap: "Both triangles have side 1. M is the center of DEF and the midpoint of AC.", ok: eq(dist(D, E), 1) }, 420, 440);
+  })();
+
+  PROB["2015-chmmc-individual-13"] = (() => {
+    const X = [0, 0], A = [-77, 0], Y = [157, 0], Z = [55, 0], L = 234 * Math.cos(Math.asin(1 / 6)), al = Math.asin(1 / 6) / deg, p = onC(A, L, al), q = onC(A, L, -al);
+    return planeFig({ pts: { A, X, Y, p, q }, quiet: ["p", "q"], circles: [[X, 77, DIM, 1.8], [Y, 39, DIM, 1.8], [Z, 22, ACC, 1.9, ACCS]], segs: [["A", "Y", FNT, 1.5], ["A", "p", GLD, 1.8], ["A", "q", GLD, 1.8]], place: { A: [-12, 4], X: [0, 15], Y: [11, -6] }, more: at => [txt(at([-50, 40]), "J₁", DIM, 14), txt(at([170, 22]), "J₂", DIM, 14), txt(add(at(Z), [0, -8]), "Ω", ACC, 14)], cap: "Ω touches both tangents from A to J₂ and, from inside, J₁.", ok: eq(dist(p, Y), 39) && eq(dist(Z, foot(Z, A, p)), 22) }, 500, 330);
+  })();
+
+  PROB["2015-chmmc-individual-15"] = (() => {
+    const h = [36, 40, 47, 57], ang = h.map(t => t * deg), s0 = [200]; ang.forEach((g, i) => s0.push(s0[i] + 180 - 2 * h[i]));
+    const O = [0, 0], V = h.map((t, i) => onC(O, 1 / Math.sin(ang[i]), (s0[i] + s0[i + 1]) / 2)), r = ang.map(g => (1 - Math.sin(g)) / (1 + Math.sin(g))), Q = V.map((v, i) => mul(v, (1 + r[i]) * Math.sin(ang[i])));
+    return planeFig({ pts: { A: V[0], B: V[1], C: V[2], D: V[3] }, polys: [["A B C D", DIM]], circles: [[O, 1, ACC, 1.9, ACCS], ...Q.map((q, i) => [q, r[i], GLD, 1.7, GLDS])], more: at => [txt(at([0, -0.05]), "Ω", ACC, 16)], cap: "One example. Each small circle touches Ω and two sides.", ok: V.every((v, i) => eq(dist(O, foot(O, v, V[(i + 1) % 4])), 1)) && Q.every((q, i) => eq(dist(q, foot(q, V[i], V[(i + 1) % 4])), r[i])) }, 440, 430);
+  })();
+
+  PROB["2016-chmmc-individual-9"] = (() => {
+    const D = [0, 0], B = [1, 0], A = onC(D, 2 * Math.sin(18 * deg), 72), k = Math.sin(96 * deg) / Math.sin(54 * deg), C = onC(D, k, -30);
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C D", DIM, ACCS]], segs: [["B", "D", ACC, 1.9]], arcs: [["B", "A", "D", 34, "36°"], ["C", "D", "B", 24, "54°"]], cap: "AB = DB and AD = BC.", ok: eq(dist(A, B), 1) && eq(dist(A, D), dist(B, C)) }, 440, 390);
+  })();
+
+  PROB["2017-chmmc-individual-1"] = (() => {
+    const P = [0, 0], Q = [10, 0], T = [3, 0], e = onC(T, 10, 60);
+    return planeFig({ pts: { P, Q, T, e }, quiet: ["P", "Q", "T", "e"], segs: [["P", "Q", DIM, 3], ["T", "e", ACC, 1.8]], lens: [["P", "Q", "10 m of fence", -1, 13], ["T", "e", "10 m leash", 1, 40]], more: at => [dot(at(T), GLD, 5), dot(at(e), ACC, 4)], cap: "The leash is tied to a point of the fence.", ok: eq(dist(T, e), 10) }, 420, 330);
+  })();
+
+  PROB["2018-chmmc-individual-1"] = (() => {
+    const b = 1, a = Math.SQRT2 - 1, O = [0, 0], P = [a, b], k = (a + b) / 2, m = [k, k], c = [a, 0], x1 = [0.95, 0], y1 = [0, 1.15];
+    return planeFig({ pts: { O, P, c, m, x1, y1 }, names: { P: "(a, b)" }, quiet: ["c", "m", "x1", "y1"], segs: [["O", "x1", FNT, 1.5], ["O", "y1", FNT, 1.5], ["O", "c", GLD, 2.4], ["c", "P", GLD, 2.4], ["O", "m", ACC, 2.4], ["m", "P", ACC, 2.4]], place: { O: [-10, 12], P: [-6, -11] }, cap: "Gold: the first robot. Blue: the second robot.", ok: eq(a + b, dist(O, m) + dist(m, P)) }, 380, 420);
+  })();
+
+  PROB["2018-chmmc-individual-6"] = (() => {
+    const A = [0, 1, 2, 3, 4, 5].map(i => onC([0, 0], 1, 120 - 60 * i)), t = [0.35, 0.6, 0.5, 0.3, 0.7, 0.45], B = A.map((p, i) => add(p, mul(sub(A[(i + 1) % 6], p), t[i]))), pts = {}, names = {}, sb = ["₁", "₂", "₃", "₄", "₅", "₆"];
+    A.forEach((p, i) => { pts["A" + i] = p; names["A" + i] = "A" + sb[i]; }); B.forEach((p, i) => { pts["B" + i] = p; names["B" + i] = "B" + sb[i]; });
+    return planeFig({ pts, names, polys: [["A0 A1 A2 A3 A4 A5", DIM], ["B0 B1 B2 B3 B4 B5", ACC, ACCS]], cap: "The points Bₙ are chosen at random on the sides.", ok: eq(dist(A[0], A[1]), 1) }, 420, 420);
+  })();
+
+  PROB["2018-chmmc-individual-11"] = (() => {
+    const R = 32 / 3, d = 28 / 3, h = Math.sqrt(12 * d), E = [0, 0], C = [0, 12], D = [0, -d], A = [-h, 0], B = [h, 0], O = [0, 12 - R], F = foot(E, A, D);
+    return planeFig({ pts: { A, B, C, D, E, F }, circles: [[O, R, DIM, 1.8], [mid(E, D), d / 2, ACC, 1.8]], segs: [["A", "B", DIM, 1.8], ["C", "D", DIM, 1.8], ["A", "D", DIM, 1.8], ["E", "F", GLD, 2]], lens: [["E", "C", "12", -1, 13], ["E", "F", "7", 1, 9]], place: { E: [12, -8] }, cap: "ED is a diameter of the blue circle.", ok: eq(dist(E, F), 7) && eq(dist(O, A), R) }, 420, 440);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
