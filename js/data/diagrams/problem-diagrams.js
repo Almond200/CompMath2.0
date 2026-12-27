@@ -8782,4 +8782,22 @@
     const pts = { O: [0, 0], Q: [4, 4], P: [0, 10], G: [-6.8, 0], H: [5.6, 0], U: [0, -1.6], V: [0, 11.4] }, c = [-1, 5], r = Math.sqrt(26);
     return planeFig({ pts, quiet: ["G", "H", "U", "V"], segs: [["G", "H", FNT, 1.6], ["U", "V", FNT, 1.6]], circles: [[c, r, ACC, 2, "none"]], mark: ["O", "P", "Q"], place: { O: [10, 14], P: [12, -8], Q: [16, -4] }, cap: "One possible position of P on the y-axis, with Q = (4, 4).", ok: eq(dist(c, pts.O), r) && eq(dist(c, pts.P), r) && eq(dist(c, pts.Q), r) }, 340, 330, 20);
   })();
+
+  // ---- Cayley 2015 to 2019 ----------------------------------------------------------------------
+  PROB["2017-cayley-contest-19"] = (() => {
+    const pts = { A: [1, 1], U: [0, 0.75], V: [6.2, 2.3], S: [0, -0.25], T: [5.9, 7.125], G: [-0.6, 0], H: [7, 0], J: [0, -0.8], K: [0, 7.4], L: [5, -0.8], M: [5, 7.4] };
+    return planeFig({ pts, quiet: ["U", "V", "S", "T", "G", "H", "J", "K", "L", "M"], names: { A: "(1, 1)" }, segs: [["G", "H", FNT, 1.6], ["J", "K", FNT, 1.6], ["L", "M", GLD, 2], ["U", "V", ACC, 2], ["S", "T", ACC, 2]], mark: ["A"], place: { A: [6, 20] }, cap: "The lines with slopes 1/4 and 5/4 through (1, 1), and the line x = 5.", ok: eq((pts.V[1] - 1) / 5.2, 0.25) && eq((pts.T[1] - 1) / 4.9, 1.25) }, 330, 340, 22);
+  })();
+  PROB["2018-cayley-contest-18"] = (() => {
+    const pts = { A: [-0.8, -2.8], B: [5.4, 3.4], C: [-0.8, 2.2], D: [5.4, 8.4], J: [0, -3.4], K: [0, 8.6], L: [4, -3.4], M: [4, 8.6], G: [-1.4, 0], H: [6, 0] };
+    return planeFig({ pts, quiet: Object.keys(pts), segs: [["G", "H", FNT, 1.6], ["J", "K", GLD, 2], ["L", "M", GLD, 2], ["A", "B", ACC, 2], ["C", "D", ACC, 2]], cap: "The lines x = 0, x = 4, y = x - 2 and y = x + 3.", ok: eq(pts.A[1], pts.A[0] - 2) && eq(pts.D[1], pts.D[0] + 3) }, 300, 380, 20);
+  })();
+  PROB["2018-cayley-contest-23"] = (() => {
+    const s = 2 + 2 * Math.sqrt(3), pts = { A: [0, 0], B: [s, 0], C: [s / 2, s * Math.sqrt(3) / 2] }, a = [Math.sqrt(3), 1], b = [s - Math.sqrt(3), 1], c = [s / 2, 1 + Math.sqrt(3)];
+    return planeFig({ pts, quiet: ["A", "B", "C"], polys: [["A B C", ACC, "none", 2]], circles: [[a, 1, GLD, 2, "none"], [b, 1, GLD, 2, "none"], [c, 1, GLD, 2, "none"]], cap: "The container from above, with the three lower spheres.", ok: eq(dist(a, b), 2) && eq(dist(a, c), 2) }, 340, 320, 20);
+  })();
+  PROB["2016-cayley-contest-23"] = (() => {
+    const pts = {}; "PQRSTUVW".split("").forEach((n, i) => { const t = (112.5 - 45 * i) * Math.PI / 180; pts[n] = [3 * Math.cos(t), 3 * Math.sin(t)]; });
+    return planeFig({ pts, polys: [["P Q R S T U V W", ACC, "none", 2]], cap: "The regular octagon PQRSTUVW.", ok: eq(dist(pts.P, pts.Q), dist(pts.W, pts.P)) }, 320, 320, 30);
+  })();
 })();
