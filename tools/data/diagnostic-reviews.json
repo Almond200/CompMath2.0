@@ -7691,256 +7691,509 @@
   },
   "2026-cayley-contest-1": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "13 + 15 + 17 = 45.",
+    "verification": "By hand: 13 + 15 + 17 = 45.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: three numbers with a middle."
+    }
   },
   "2026-cayley-contest-2": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "10^6 = 1000000.",
+    "verification": "By hand: 1000 * 1000 = 10^3 * 10^3.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: counting zeros."
+    }
   },
   "2026-cayley-contest-3": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "3*13 = 39.",
+    "verification": "By hand; x = 3 gives 39 too.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 780,
+      "elo": 780,
+      "reason": "Keep 780: three times the whole expression."
+    }
   },
   "2026-cayley-contest-4": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "M = 1 and N = 4.5.",
+    "verification": "By hand from the printed line: M = 1 and N = 4.5.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 780,
+      "elo": 780,
+      "reason": "Keep 780: parts on a number line."
+    }
   },
   "2026-cayley-contest-5": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "18, 20, 22, 24.",
+    "verification": "By hand: 8 days, half of them.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: every other day."
+    }
   },
   "2026-cayley-contest-6": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "30 chocolate, 10 vanilla, 10 + 20 = 30.",
+    "verification": "By hand: 30 of 60 is half.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: equal numbers of two kinds."
+    }
   },
   "2026-cayley-contest-8": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "(4-5, 2-6) = (-1, -4).",
+    "verification": "By hand.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: a shift of one point"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a shift of a point."
+    }
   },
   "2026-cayley-contest-9": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "3*4*5 = 60, with faces 12, 15, 20.",
+    "verification": "By hand: the edges are 3, 4 and 5.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: a plain box"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: three areas multiplied."
+    }
   },
   "2026-cayley-contest-10": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Means 6, 7, 8, 9 for (3,7,8), (6,7,8), (6,10,8), (6,10,11).",
+    "verification": "By hand: the sums are 18, 21, 24 and 27.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a mean that goes up by 1."
+    }
   },
   "2026-cayley-contest-11": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "90 - 42 = 48.",
+    "verification": "By hand: 42 + 48 = 90.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: parallel sides and a right angle."
+    }
   },
   "2026-cayley-contest-13": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "4 * 15 pi = 60 pi.",
+    "verification": "By hand: twice the length gives four times the area.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: two plain circles"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: twice the radius."
+    }
   },
   "2026-cayley-contest-14": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "2*(4/5) - 1 = 3/5.",
+    "verification": "By hand with m = 4, n = 5: 3/5.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a fraction taken apart."
+    }
   },
   "2026-cayley-contest-15": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "d = 2(d - 8) + 5 gives d = 11.",
+    "verification": "By hand: PU is 27 both ways.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: one line measured in two ways."
+    }
   },
   "2026-cayley-contest-16": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "sqrt(272) = 16.49.",
+    "verification": "By hand: the root of 272 is 16.492.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1280,
+      "elo": 1280,
+      "reason": "Keep 1280: coordinates for two boats."
+    }
   },
   "2026-cayley-contest-17": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "n - s = 9a, and 54 = 9*6.",
+    "verification": "By hand: 60 - 6 = 54.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: a number minus its digits."
+    }
   },
   "2026-cayley-contest-18": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Direct generation gives 4, 9, 16, 25, 36, 49 points.",
+    "verification": "By computer: 49 points.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1470,
+      "elo": 1470,
+      "reason": "Keep 1470: two diagonal directions."
+    }
   },
   "2026-cayley-contest-19": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Listing all 216 triples gives 36.",
+    "verification": "By computer over all 216 triples: 36.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1470,
+      "elo": 1470,
+      "reason": "Keep 1470: the sum of three dice."
+    }
   },
   "2026-cayley-contest-20": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "2025 = 3*625 + 1*125 + 1*25, so the string is DBBAA.",
+    "verification": "By computer: DBBAA.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1470,
+      "elo": 1470,
+      "reason": "Keep 1470: strings as numbers in base 5."
+    }
   },
   "2026-cayley-contest-21": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "256 - 64 pi = 54.94.",
+    "verification": "By hand: 64 pi is about 201.06.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1470,
+      "elo": 1470,
+      "reason": "Keep 1470: a square minus four quarters."
+    }
   },
   "2026-cayley-contest-22": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "d + x = 53 with d >= 41 gives x <= 12.",
+    "verification": "By hand: 35 + 29 + 12 + 24 = 100.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: two sets and their overlap."
+    }
   },
   "2026-cayley-contest-23": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Testing r from 1 to 400 gives r = 25 and r = 41.",
+    "verification": "By computer for r up to 400: only 25 and 41.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1860,
+      "elo": 1860,
+      "reason": "Keep 1860: the largest number and the sum."
+    }
   },
   "2026-cayley-contest-24": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Numerical integration of the region gives 153.00, so the last two digits are 53.",
+    "verification": "By hand; the common part was also found by adding up the cross sections: 2.25.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1990,
+      "reason": "Keep 1990: two pyramids that overlap."
+    }
   },
   "2026-cayley-contest-25": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "A search over k and the first erased number gives k = 26 and k = 39.",
+    "verification": "By computer over all k and a: only (26, 9) and (39, 39).",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: a product with two bounds."
+    }
   },
   "2026-fermat-contest-1": {
     "subject": "algebra",
@@ -65147,6 +65400,909 @@
       "previous": 2140,
       "elo": 2140,
       "reason": "Keep 2140: powers of 2 around a circle."
+    }
+  },
+  "2023-cayley-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand: 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: three ones added."
+    }
+  },
+  "2023-cayley-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand: 27.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 640,
+      "elo": 640,
+      "reason": "Keep 640: a small equation."
+    }
+  },
+  "2023-cayley-contest-3": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 133 minutes.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 700,
+      "elo": 700,
+      "reason": "Keep 700: adding minutes over an hour."
+    }
+  },
+  "2023-cayley-contest-4": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: two kinds of bars."
+    }
+  },
+  "2023-cayley-contest-5": {
+    "subject": "geometry",
+    "verification": "By hand from the printed pictures.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a picture seen from behind."
+    }
+  },
+  "2023-cayley-contest-6": {
+    "subject": "geometry",
+    "verification": "By hand: 180.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: an outer angle."
+    }
+  },
+  "2023-cayley-contest-7": {
+    "subject": "geometry",
+    "verification": "By hand: 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: a plain cube"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: from the surface to the edge."
+    }
+  },
+  "2023-cayley-contest-8": {
+    "subject": "algebra",
+    "verification": "By hand: 16 of 20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: four fifths and one fifth."
+    }
+  },
+  "2023-cayley-contest-9": {
+    "subject": "algebra",
+    "verification": "By hand: 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two percents of different numbers."
+    }
+  },
+  "2023-cayley-contest-12": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 14.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: a plain rectangle"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: posts around a closed line."
+    }
+  },
+  "2023-cayley-contest-14": {
+    "subject": "algebra",
+    "verification": "By hand: 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: parts of a line."
+    }
+  },
+  "2023-cayley-contest-15": {
+    "subject": "algebra",
+    "verification": "By hand and with n = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a number between 0 and 1."
+    }
+  },
+  "2023-cayley-contest-16": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 17.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: a trapezoid with a missing side."
+    }
+  },
+  "2023-cayley-contest-17": {
+    "subject": "algebra",
+    "verification": "By hand: both distances are 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: time from speed and back."
+    }
+  },
+  "2023-cayley-contest-19": {
+    "subject": "algebra",
+    "verification": "By hand: 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: a number counted twice."
+    }
+  },
+  "2023-cayley-contest-20": {
+    "subject": "algebra",
+    "verification": "By computer over 2000 jumps: only n = 323.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: four jumps as one step."
+    }
+  },
+  "2023-cayley-contest-23": {
+    "subject": "geometry",
+    "verification": "By computer: the exact area is 1850 - 800 root 5, about 61.15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: three small triangles along a line."
+    }
+  },
+  "2024-cayley-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: the order of operations."
+    }
+  },
+  "2024-cayley-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: simplify, then put in."
+    }
+  },
+  "2024-cayley-contest-4": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 72.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: a percent of a number."
+    }
+  },
+  "2024-cayley-contest-5": {
+    "subject": "geometry",
+    "verification": "By hand: 3200.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: base times depth."
+    }
+  },
+  "2024-cayley-contest-6": {
+    "subject": "algebra",
+    "verification": "By hand: 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: the rest split 2 to 1."
+    }
+  },
+  "2024-cayley-contest-9": {
+    "subject": "algebra",
+    "verification": "By hand: 125.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: the middle of five numbers."
+    }
+  },
+  "2024-cayley-contest-10": {
+    "subject": "combinatorics",
+    "verification": "By hand: 4 rolls.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: four rolls of 36."
+    }
+  },
+  "2024-cayley-contest-11": {
+    "subject": "algebra",
+    "verification": "By hand: 700.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: equal numbers of bills."
+    }
+  },
+  "2024-cayley-contest-12": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 232.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two exchange rates."
+    }
+  },
+  "2024-cayley-contest-13": {
+    "subject": "geometry",
+    "verification": "By hand: 60.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a right triangle on a rectangle."
+    }
+  },
+  "2024-cayley-contest-14": {
+    "subject": "algebra",
+    "verification": "By hand: 870.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a total without two numbers."
+    }
+  },
+  "2024-cayley-contest-15": {
+    "subject": "geometry",
+    "verification": "By hand with a square.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: cuts that make new edges."
+    }
+  },
+  "2024-cayley-contest-19": {
+    "subject": "geometry",
+    "verification": "By hand: the slope is 1/2 in both triangles.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: squares in a row under a line."
+    }
+  },
+  "2024-cayley-contest-20": {
+    "subject": "algebra",
+    "verification": "By hand with 100 m.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: time and speed over one distance."
+    }
+  },
+  "2024-cayley-contest-23": {
+    "subject": "geometry",
+    "verification": "By hand: exactly 48.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: the same area in two ways."
+    }
+  },
+  "2024-cayley-contest-25": {
+    "subject": "combinatorics",
+    "verification": "By computer over all 128 patterns: 43.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2140,
+      "elo": 2140,
+      "reason": "Keep 2140: which runs can occur."
+    }
+  },
+  "2025-cayley-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand: 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: equal top and bottom."
+    }
+  },
+  "2025-cayley-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand: 14.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: one product and a difference."
+    }
+  },
+  "2025-cayley-contest-3": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 52.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: adding widths."
+    }
+  },
+  "2025-cayley-contest-4": {
+    "subject": "algebra",
+    "verification": "By hand: 68.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: numbers around a middle."
+    }
+  },
+  "2025-cayley-contest-5": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 75%.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: the same people in two theatres."
+    }
+  },
+  "2025-cayley-contest-9": {
+    "subject": "algebra",
+    "verification": "By hand: bound and example.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a bound and an example."
+    }
+  },
+  "2025-cayley-contest-10": {
+    "subject": "algebra",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: five values compared."
+    }
+  },
+  "2025-cayley-contest-12": {
+    "subject": "algebra",
+    "verification": "By hand: 25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: pairs of circles."
+    }
+  },
+  "2025-cayley-contest-13": {
+    "subject": "combinatorics",
+    "verification": "By hand in two ways: 1/3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: pairs of a hat and a scarf."
+    }
+  },
+  "2025-cayley-contest-15": {
+    "subject": "geometry",
+    "verification": "By hand: 300.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a leg as a diameter."
+    }
+  },
+  "2025-cayley-contest-16": {
+    "subject": "algebra",
+    "verification": "By hand: 540.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: amounts, then a new ratio."
+    }
+  },
+  "2025-cayley-contest-18": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 3 L.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: following the steps."
+    }
+  },
+  "2025-cayley-contest-19": {
+    "subject": "geometry",
+    "verification": "By hand with coordinates: 9/32.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: a height between two known ones."
+    }
+  },
+  "2025-cayley-contest-20": {
+    "subject": "algebra",
+    "verification": "By hand: 18 and 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: equal paths."
+    }
+  },
+  "2025-cayley-contest-21": {
+    "subject": "geometry",
+    "verification": "By hand: 27.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: only steps along the line"
+    },
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2025/2025CayleyContest.html"
+    ],
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: steps along a line."
+    }
+  },
+  "2025-cayley-contest-24": {
+    "subject": "geometry",
+    "verification": "By computer: 64.871.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: regular polygons cut into triangles."
+    }
+  },
+  "2025-cayley-contest-25": {
+    "subject": "combinatorics",
+    "verification": "By computer over all 4096 colourings: 732.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: colouring a ring."
     }
   }
 }
