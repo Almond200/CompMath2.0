@@ -8169,46 +8169,94 @@
   },
   "2008-pumac-division-a-geometry-5": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "1/(1 - cos 72) = 1.4472 = 1 + sqrt(5)/5.",
+    "verification": "By hand; 1/(1 - cos 72 degrees) = 1.4472 = 1 + sqrt(5)/5 was computed.",
     "sources": [
       "https://pumac.princeton.edu/s/PUMaC2008_GeometrySol.pdf",
-      "https://pumac.princeton.edu/s/PUMaC2008_GeometrySol-sar4.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometrySol-sar4.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometryA.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 2350,
+      "elo": 2350,
+      "reason": "Keep 2350: the closing speed is a known idea, and a cosine of 72 degrees has to be simplified."
+    }
   },
   "2008-pumac-division-a-geometry-7": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The boundary gives the slopes sqrt(3) for x > 0 alone and 2 when both signs of x are allowed, as the key records.",
+    "verification": "By hand; both bounds were checked by completing the square.",
     "sources": [
       "https://pumac.princeton.edu/s/PUMaC2008_GeometrySol.pdf",
-      "https://pumac.princeton.edu/s/PUMaC2008_GeometrySol-sar4.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometrySol-sar4.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometryA.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 2370,
+      "elo": 2370,
+      "reason": "Keep 2370: a region bounded by a hyperbola, and a line that has to avoid two parts of it."
+    }
   },
   "2008-pumac-division-a-geometry-9": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The sphere meets each perpendicular plane in a circle of radius sqrt(4-1) through an end of AB; the chord sqrt(7-4) = sqrt(3) subtends 60 at the center, so 30 or 150 at AB.",
+    "verification": "By hand; the lengths sqrt(4 - 1) and sqrt(7 - 4) were checked.",
     "sources": [
-      "https://pumac.princeton.edu/s/PUMaC2008_GeometrySol.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometrySol.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometryA.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 2560,
+      "elo": 2560,
+      "reason": "Keep 2560: the view along AB turns the space problem into one chord of a circle."
+    }
   },
   "2008-pumac-division-a-number-theory-2": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Positive solutions are (2,1) and (3,2); with y = 0 the equation reads 1 - 0 = 1 for x > 0.",
+    "verification": "By computer the only solutions with 1 to 59 are (2,1) and (3,2); the proof and the negative cases were checked by hand.",
     "sources": [
       "https://pumac.princeton.edu/s/PUMaC2008_NumberTheorySol.pdf",
-      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheorySol-j4w8.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheorySol-j4w8.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheoryA.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2320,
+      "elo": 2320,
+      "reason": "Keep 2320: the small cases are easy to find, but a proof for large numbers and the other signs take care."
+    }
   },
   "2008-pumac-division-a-number-theory-6": {
     "subject": "number theory",
@@ -8245,14 +8293,26 @@
   },
   "2009-pumac-division-a-geometry-3": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "A rotation symmetry has order 11 and would make all angles equal; two reflections compose to a rotation.",
+    "verification": "By hand; 9 * 180 / 11 is 147.3 degrees.",
     "sources": [
       "https://pumac.princeton.edu/s/PUMaC2009_GeometryASol.pdf",
-      "https://pumac.princeton.edu/s/PUMaC2009_GeometryBSol.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2009_GeometryBSol.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2009_GeometryA.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the polygon is not given, and any example would show the answer"
+    },
+    "ratingReview": {
+      "previous": 1760,
+      "elo": 1760,
+      "reason": "Keep 1760: it needs a proof that rotations are impossible, with two ways to count the symmetries."
+    }
   },
   "2009-pumac-division-a-number-theory-4": {
     "subject": "number theory",
@@ -30564,6 +30624,615 @@
       "previous": 2020,
       "elo": 2020,
       "reason": "Keep 2020: One use of AM-GM, with an unusual final answer. In line with its round, next to Problem 4 (1820) and Problem 6 (2520).."
+    }
+  },
+  "2009-pumac-division-a-combinatorics-4": {
+    "subject": "geometry",
+    "verification": "By computer the regions of a square, a circle and an equilateral triangle with a common center were counted for many sizes and turns; the most was 22. The bound was checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: finding the arrangement is the question, so a drawing would give the answer"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200: the crossings of each pair are easy to count, but the formula for regions has to be known or found."
+    }
+  },
+  "2009-pumac-division-a-combinatorics-6": {
+    "subject": "combinatorics",
+    "verification": "An integer program found the largest number for squares of side 1 to 6: 1, 3, 6, 10, 16, 21.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2820,
+      "elo": 2820,
+      "reason": "Keep 2820: the choice of the right points for the bound is one short idea that is hard to find."
+    }
+  },
+  "2009-pumac-division-a-geometry-2": {
+    "subject": "geometry",
+    "verification": "By computer all 120 placements of the five lengths were tested with the triangle inequality in all faces; only CD = 13 remains, and the Cayley-Menger determinant is positive for it.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1620,
+      "elo": 1620,
+      "reason": "Keep 1620: the triangle inequality decides everything, but the cases have to be organized."
+    }
+  },
+  "2009-pumac-division-a-geometry-5": {
+    "subject": "geometry",
+    "verification": "The bound was derived by hand; 1000(1 + sqrt 2) = 2414.21 was computed.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2450,
+      "elo": 2450,
+      "reason": "Keep 2450: the triangle has to be guessed as the best shape and compared with every other polygon."
+    }
+  },
+  "2009-pumac-division-a-geometry-6": {
+    "subject": "geometry",
+    "verification": "By computer the convex hull of the 12 corners, scaled to side 1, has a volume whose square is 7.34722 = 529/72.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2150,
+      "elo": 2150,
+      "reason": "Keep 2150: once the solid is seen as a cut tetrahedron, one volume formula is used twice."
+    }
+  },
+  "2009-pumac-division-b-geometry-1": {
+    "subject": "geometry",
+    "verification": "Computed: 12 * 1/2 * sin 30 degrees = 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1040,
+      "elo": 1040,
+      "reason": "Keep 1040: twelve equal triangles with an angle of 30 degrees, a standard first problem."
+    }
+  },
+  "2009-pumac-division-a-number-theory-5": {
+    "subject": "algebra",
+    "verification": "By computer the first n above 7 with equal first two digits is 98, and all such n up to 3000 give 31.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_NumberTheoryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: the product of the two powers is the one idea, and a short estimate finishes."
+    }
+  },
+  "2009-pumac-division-a-number-theory-6": {
+    "subject": "number theory",
+    "verification": "By computer 1111 is the largest solution up to 200000; the bound covers all larger numbers.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2250,
+      "elo": 2250,
+      "reason": "Keep 2250: the inequality for the digit sum of a product is needed, and then only three small cases are left."
+    }
+  },
+  "2008-pumac-division-a-algebra-1": {
+    "subject": "algebra",
+    "verification": "By computer the partial sums were added up: the sum 2008 is reached at n = 1026, and 2009 never.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Keep 1430: blocks are easy to see, and two sums have to be added correctly."
+    }
+  },
+  "2008-pumac-division-a-algebra-2": {
+    "subject": "algebra",
+    "verification": "Interpolated by computer: x^4 + x^3 - 3x^2 - 2x + 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Keep 1650: the degree comes from a difference table, and a small system gives the coefficients."
+    }
+  },
+  "2008-pumac-division-a-algebra-5": {
+    "subject": "algebra",
+    "verification": "By computer the formula agrees with exact fractions for n from 1 to 39.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: the change of the order of summation is one step, and the rest is short."
+    }
+  },
+  "2008-pumac-division-a-algebra-8": {
+    "subject": "algebra",
+    "verification": "By computer f(x) is divisible by 72 for x from 0 to 71, and no polynomial with smaller coefficients from the top down passes.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 3270,
+      "elo": 3270,
+      "reason": "Keep 3270: falling factorials and a careful choice of six coefficients from the top down."
+    }
+  },
+  "2008-pumac-division-a-algebra-10": {
+    "subject": "number theory",
+    "verification": "By computer all x, y, z with the two smaller ones below 80 and the largest below 900 were tested, and the squares in y^3 + 1 for y up to 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3360,
+      "elo": 3360,
+      "reason": "Keep 3360: two estimates are linked, and a list of cases remains."
+    }
+  },
+  "2008-pumac-division-b-algebra-1": {
+    "subject": "algebra",
+    "verification": "Computed: 34.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_AlgebraB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 950,
+      "elo": 950,
+      "reason": "Keep 950: one line of arithmetic with a power."
+    }
+  },
+  "2008-pumac-division-b-algebra-2": {
+    "subject": "algebra",
+    "verification": "Computed: 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_AlgebraB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1210,
+      "elo": 1210,
+      "reason": "Keep 1210: nested logarithms with small powers, worked from the inside out."
+    }
+  },
+  "2008-pumac-division-a-combinatorics-2": {
+    "subject": "combinatorics",
+    "verification": "By hand, in two ways: per corner and per hexagon.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Keep 1600: the figure has to be continued in the mind, and then corners are counted."
+    }
+  },
+  "2008-pumac-division-a-combinatorics-6": {
+    "subject": "combinatorics",
+    "verification": "Counted by computer: 90 fillings.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2020,
+      "elo": 2020,
+      "reason": "Keep 2020: quick with the hook length formula, long without it."
+    }
+  },
+  "2008-pumac-division-a-combinatorics-7": {
+    "subject": "geometry",
+    "verification": "By computer 400 rounds of the recurrence give 5534.457547, equal to 2974267296/537409, which is in lowest terms.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: only the numbers of outside faces count"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2900,
+      "elo": 2900,
+      "reason": "Keep 2900: two fractions of outside faces and one recurrence, with large numbers."
+    }
+  },
+  "2008-pumac-division-a-combinatorics-8": {
+    "subject": "combinatorics",
+    "verification": "The argument was checked by hand and the product by computer.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 3500,
+      "elo": 3500,
+      "reason": "Keep 3500: it needs the affine maps of a space over the integers modulo 3, which few contestants know."
+    }
+  },
+  "2008-pumac-division-a-combinatorics-9": {
+    "subject": "combinatorics",
+    "verification": "The determinant of the reduced Laplacian was computed: 75; the cases 27 + 36 + 12 agree.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300: a case count or one theorem, both of moderate length."
+    }
+  },
+  "2008-pumac-division-b-combinatorics-1": {
+    "subject": "combinatorics",
+    "verification": "Computed: 1350/13800 = 9/92.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_CombinatoricsB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1210,
+      "elo": 1210,
+      "reason": "Keep 1210: three draws without replacement and one product."
+    }
+  },
+  "2008-pumac-division-a-geometry-1": {
+    "subject": "geometry",
+    "verification": "Computed: 16/pi = 5.093.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: one circle with a known circumference"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 900,
+      "reason": "Keep 900: two formulas for the circle."
+    }
+  },
+  "2008-pumac-division-a-geometry-2": {
+    "subject": "geometry",
+    "verification": "By hand; the three volumes were added again.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: the solid has to be pictured and cut into three kinds of pieces."
+    }
+  },
+  "2008-pumac-division-a-geometry-6": {
+    "subject": "geometry",
+    "verification": "Minimized by computer: (0.384615, 0.399704), equal to (5/13, 3 sqrt(3)/13).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the three points are given by coordinates"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2520,
+      "elo": 2520,
+      "reason": "Keep 2520: the construction of the Fermat point has to be known, and then two lines are intersected."
+    }
+  },
+  "2008-pumac-division-a-geometry-8": {
+    "subject": "geometry",
+    "verification": "By computer the convex hull of the 24 points has the volume 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the solid has four dimensions"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3360,
+      "elo": 3360,
+      "reason": "Keep 3360: one symmetry gives the volume, but it lies in four dimensions."
+    }
+  },
+  "2008-pumac-division-a-geometry-10": {
+    "subject": "geometry",
+    "verification": "By computer the solid angle from the determinant formula has the cosine 0.851852 = 23/27.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3500,
+      "elo": 3500,
+      "reason": "Keep 3500: it needs the area formula for spherical triangles, one angle between planes and a triple angle."
+    }
+  },
+  "2008-pumac-division-b-geometry-1": {
+    "subject": "algebra",
+    "verification": "Computed: 1.3 * 0.7 = 0.91.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: only the two percent changes matter"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Keep 1100: one product of two percent factors."
+    }
+  },
+  "2008-pumac-division-b-geometry-5": {
+    "subject": "geometry",
+    "verification": "Computed: 23.5151 = 48 sqrt(6)/5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1920,
+      "elo": 1920,
+      "reason": "Keep 1920: the tangent length is standard, and one angle turns it into the trapezoid."
+    }
+  },
+  "2008-pumac-division-b-geometry-6": {
+    "subject": "geometry",
+    "verification": "Computed: sin(60 degrees - arcsin(1/3)) = 0.64983 = (2 sqrt(6) - 1)/6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1980,
+      "elo": 1980,
+      "reason": "Keep 1980: the figure shows the lines, and one difference of angles is needed."
+    }
+  },
+  "2008-pumac-division-b-number-theory-7": {
+    "subject": "algebra",
+    "verification": "Computed: the exponents of 2 are 7, 8, 10, 11 for d = 4 to 7, and 3840 leaves 768 modulo 1024.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheoryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2820,
+      "elo": 2820,
+      "reason": "Keep 2820: it combines a product of consecutive odd steps with differences, two ideas that are rarely seen together."
     }
   }
 }

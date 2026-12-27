@@ -80069,5 +80069,999 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2009-pumac-division-a-combinatorics-4": {
+    "practiceCard": "plane-regions",
+    "insight": "Every crossing point adds one region.",
+    "check": "The circle and the triangle alone give 2 + 6 = 8 regions.",
+    "diagnostic": {
+      "question": "Which step in counting the regions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Crossings of two figures",
+          "task": "Say how often one side can cross a convex figure."
+        },
+        "concept": {
+          "label": "Regions from crossings",
+          "task": "Add one figure at a time and count the new regions.",
+          "card": "plane-regions"
+        },
+        "carelessness": {
+          "label": "The total",
+          "task": "Add the crossings of all three pairs, and count the outside as a region."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the circle and the rectangle with 8 crossings first and count the regions."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-pumac-division-a-combinatorics-6": {
+    "practiceCard": "pigeonhole-argument",
+    "insight": "Look at the ends of the diagonals, not at the squares.",
+    "check": "A 2 by 2 square has 9 points, 3 of them in the middle row, and 3 diagonals are possible.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Counting ends",
+          "task": "Say in which rows of points the two ends of a diagonal lie."
+        },
+        "concept": {
+          "label": "The bound",
+          "task": "Find a small set of points that every diagonal has to use.",
+          "card": "pigeonhole-argument"
+        },
+        "carelessness": {
+          "label": "An example",
+          "task": "Draw 21 diagonals to show that the bound is reached.",
+          "card": "extremal-principle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the 2 by 2 and the 3 by 3 square first."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-pumac-division-a-geometry-2": {
+    "practiceCard": "triangle-inequality",
+    "insight": "The longest edge lies in two faces, and in each of them the other two sides must be long together.",
+    "check": "7 + 36 = 43 and 18 + 27 = 45 are both more than 41, and 7 + 13 = 20 is more than 18.",
+    "diagnostic": {
+      "question": "Which step in finding CD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Faces with AB",
+          "task": "Write the triangle inequality for the two faces that contain AB.",
+          "card": "triangle-inequality"
+        },
+        "concept": {
+          "label": "Two short edges",
+          "task": "Say which partners 7 and 13 can have."
+        },
+        "carelessness": {
+          "label": "The two cases",
+          "task": "Test CD = 7 and CD = 13 in the other two faces.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try each of the five lengths for CD and look for a face that is impossible."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-pumac-division-a-geometry-5": {
+    "practiceCard": "extremal-principle",
+    "insight": "A long thin side needs a pointed end, and the short side should be as wide as possible: a triangle.",
+    "check": "Half of the area of a triangle lies above the line at 1/sqrt(2) = 0.707 of the height, and 0.707 / 0.293 = 2.41.",
+    "diagnostic": {
+      "question": "Which step in finding the largest ratio needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The best shape",
+          "task": "Compare a rectangle, a trapezoid and a triangle.",
+          "card": "extremal-principle"
+        },
+        "starting": {
+          "label": "The triangle",
+          "task": "Find where a line parallel to the base halves the area.",
+          "card": "similar-figures-ratios"
+        },
+        "concept": {
+          "label": "No other polygon is better",
+          "task": "Bound the area on both sides of the line with the same segment."
+        },
+        "carelessness": {
+          "label": "Rounding",
+          "task": "Multiply the ratio by 1000 and round down."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test a square that is cut by a line parallel to a side, and then change its shape."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-pumac-division-a-geometry-6": {
+    "practiceCard": "regular-tetrahedron",
+    "insight": "Extend the hexagons until they meet, and a tetrahedron appears.",
+    "check": "The large tetrahedron has 27 small volumes, and 4 of them are removed.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The larger solid",
+          "task": "Extend the four hexagons and name the solid they enclose."
+        },
+        "starting": {
+          "label": "Its side",
+          "task": "Find the parts of one edge of the large solid."
+        },
+        "concept": {
+          "label": "The volume",
+          "task": "Subtract four corner pieces.",
+          "card": "regular-tetrahedron"
+        },
+        "carelessness": {
+          "label": "The answer format",
+          "task": "Reduce the fraction before you join the two numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Build the net of the solid and find the piece that is missing at each triangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-pumac-division-b-geometry-1": {
+    "practiceCard": "regular-dodecagon",
+    "insight": "The angle of each central triangle is 30 degrees, and its sine is 1/2.",
+    "check": "The circle has the area 3.14, a little more than 3.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Central triangles",
+          "task": "Cut the dodecagon into 12 triangles from the center."
+        },
+        "concept": {
+          "label": "One triangle",
+          "task": "Find its area from two sides and the angle between them.",
+          "card": "regular-dodecagon"
+        },
+        "carelessness": {
+          "label": "The factor 100",
+          "task": "Multiply the area by 100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the height of a triangle with base 1 and an angle of 30 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-pumac-division-a-number-theory-5": {
+    "practiceCard": "log-rules",
+    "insight": "The product of the two powers is a power of 10.",
+    "check": "The square root of 10 is 3.162, between the two leading parts for n = 98.",
+    "diagnostic": {
+      "question": "Which step in finding the two digits needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using both powers",
+          "task": "Multiply 2^n and 5^n."
+        },
+        "starting": {
+          "label": "Leading parts",
+          "task": "Write each power as a number from 1 to 10 times a power of 10.",
+          "card": "log-rules"
+        },
+        "concept": {
+          "label": "The product 10",
+          "task": "Say why two equal beginnings must be close to the square root of 10.",
+          "card": "bounding-diophantine"
+        },
+        "carelessness": {
+          "label": "Two digits",
+          "task": "Compare 3.1 squared and 3.2 squared with 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the first powers and compare their first digits."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-pumac-division-a-number-theory-6": {
+    "practiceCard": "digit-sum-carries",
+    "insight": "Squaring a number can't make its digit sum larger than the square of the old one.",
+    "check": "For 1111 the multiplication has no carrying, so the digit sum is exactly 4 squared.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Digit sums of squares",
+          "task": "Compare s(n^2) with s(n)^2.",
+          "card": "digit-sum-carries"
+        },
+        "concept": {
+          "label": "Few values are left",
+          "task": "Find all k with 2^k at most k^2.",
+          "card": "bounding-diophantine"
+        },
+        "starting": {
+          "label": "The largest number",
+          "task": "Build the longest number with digit sum 4 and no zeros."
+        },
+        "carelessness": {
+          "label": "Testing it",
+          "task": "Square the number and add its digits."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the numbers 11, 111, 1111 and 11111."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-algebra-1": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Group the terms so that every group starts with 1.",
+    "check": "The next term is a 2, so the sum jumps from 2008 to 2010, and there is only one answer.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Blocks",
+          "task": "Write the sum and the number of terms of block k."
+        },
+        "concept": {
+          "label": "Whole blocks",
+          "task": "Find how many whole blocks fit into 2008.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "The last block",
+          "task": "Count the terms that make up the rest."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare the sum with 2n and count the ones."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-algebra-2": {
+    "practiceCard": "finite-differences",
+    "insight": "Five points in a row: a difference table shows the degree and the leading coefficient.",
+    "check": "p(2) = 16 + 8 - 12 - 4 + 2 = 10 and p(-2) = 16 - 8 - 12 + 4 + 2 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the polynomial needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The degree",
+          "task": "Make a table of differences.",
+          "card": "finite-differences"
+        },
+        "recognition": {
+          "label": "Opposite points",
+          "task": "Add and subtract the values at x and -x.",
+          "card": "odd-even-functions"
+        },
+        "concept": {
+          "label": "The coefficients",
+          "task": "Solve the equations for a and c.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Checking",
+          "task": "Put in all five points."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the interpolation formula of Lagrange and collect terms."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-algebra-5": {
+    "practiceCard": "double-summation",
+    "insight": "Count how often each fraction 1/i appears.",
+    "check": "For n = 2: 1 + 3/2 = 5/2, and 3 * 3/2 - 2 = 5/2.",
+    "diagnostic": {
+      "question": "Which step in finding the formula needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Changing the order",
+          "task": "Write the terms in rows and add the columns.",
+          "card": "double-summation"
+        },
+        "concept": {
+          "label": "How often",
+          "task": "Count the rows that contain 1/i."
+        },
+        "carelessness": {
+          "label": "Splitting the fraction",
+          "task": "Divide n + 1 - i by i and add up both parts."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the sum for n = 1, 2, 3 and look for the pattern."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-algebra-8": {
+    "practiceCard": "finite-differences",
+    "insight": "Products of consecutive numbers carry the divisibility, so use them in place of powers.",
+    "check": "f(1) = 1 + 1 + 34 + 36 = 72 and f(2) = 64 + 16 + 136 + 72 = 288 = 4 * 72.",
+    "diagnostic": {
+      "question": "Which step in finding the polynomial needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Falling factorials",
+          "task": "Write the divisibility with differences at 0.",
+          "card": "finite-differences"
+        },
+        "starting": {
+          "label": "The degree",
+          "task": "Find the smallest d for which 72 divides d factorial.",
+          "card": "modular-basics"
+        },
+        "concept": {
+          "label": "From the top down",
+          "task": "Make each coefficient as small as possible before you go on to the next."
+        },
+        "carelessness": {
+          "label": "Expansions",
+          "task": "Expand the products of consecutive factors and check them at one value.",
+          "card": "binomial-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test values modulo 8 and modulo 9 separately."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-algebra-10": {
+    "practiceCard": "wlog-symmetry",
+    "insight": "The square of the largest number divides the sum of the other two cubes.",
+    "check": "(1, 2, 3): 1 + 8 + 27 = 36 = (1 * 2 * 3)^2.",
+    "diagnostic": {
+      "question": "Which step in finding all n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Whole numbers",
+          "task": "Clear the denominators and order the variables.",
+          "card": "wlog-symmetry"
+        },
+        "concept": {
+          "label": "Two estimates",
+          "task": "Bound x from above and from below with y and z.",
+          "card": "bounding-diophantine"
+        },
+        "recognition": {
+          "label": "Divisibility",
+          "task": "Say why x^2 divides y^3 + z^3."
+        },
+        "carelessness": {
+          "label": "The cases",
+          "task": "Go through the values of y with z = 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Look for solutions with small numbers first and note the values of n."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-b-algebra-1": {
+    "practiceCard": "exponent-laws",
+    "insight": "Everything in the fraction is a power of 2.",
+    "check": "4 * 64 = 256, and 256 / 8 = 32.",
+    "diagnostic": {
+      "question": "Which step in computing x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The power first",
+          "task": "Compute 2^6 before you multiply by 4.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "The order",
+          "task": "Finish the fraction before you add 2."
+        },
+        "concept": {
+          "label": "Dividing powers",
+          "task": "Subtract the exponents.",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Cancel 4 and 8 first."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-b-algebra-2": {
+    "practiceCard": "log-rules",
+    "insight": "Start with the innermost logarithm.",
+    "check": "4^3 = 64 = 8^2, so the logarithm of 8 to the base 4 is 3/2.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The inner logarithm",
+          "task": "Find the power of 3 that is 9.",
+          "card": "log-rules"
+        },
+        "concept": {
+          "label": "A fraction as a logarithm",
+          "task": "Write 8 and 4 as powers of 2.",
+          "card": "log-rules"
+        },
+        "carelessness": {
+          "label": "The factors 2 and 3",
+          "task": "Multiply by the numbers in front, one bracket at a time."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write every number as a power of 2 or 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-combinatorics-2": {
+    "practiceCard": "double-counting",
+    "insight": "Every corner of the figure looks the same, so count around one corner.",
+    "check": "Per hexagon there are 3 squares and 2 triangles: every square lies between two hexagons, and every triangle between three.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One corner",
+          "task": "List the figures that meet at a corner of the hexagon."
+        },
+        "concept": {
+          "label": "Counting by corners",
+          "task": "Divide the number of corners by the corners of each figure.",
+          "card": "double-counting"
+        },
+        "carelessness": {
+          "label": "The order of the ratio",
+          "task": "Put the triangles first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the squares and triangles that belong to one hexagon."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-combinatorics-6": {
+    "practiceCard": "hook-length-formula",
+    "insight": "Each cell must be smaller than everything in its hook.",
+    "check": "The corner cell has the hook 4 + 3 = 7, so its row and column hold 7 of the 8 cells.",
+    "diagnostic": {
+      "question": "Which step in counting the fillings needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The formula",
+          "task": "Recognize the shape and the rule for the numbers.",
+          "card": "hook-length-formula"
+        },
+        "starting": {
+          "label": "Hook lengths",
+          "task": "Write the length of the hook into every cell."
+        },
+        "carelessness": {
+          "label": "The product",
+          "task": "Multiply the lengths and divide 8 factorial by the result."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Place the 8 first: it can only stand at the end of a row that ends a column. Then count smaller shapes."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-combinatorics-7": {
+    "practiceCard": "indicator-variables",
+    "insight": "Follow a single face: only its chance to lie outside matters.",
+    "check": "Without the remover all 10374 faces would end up painted, so about 5534 is reasonable.",
+    "diagnostic": {
+      "question": "Which step in finding the limit needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "One face at a time",
+          "task": "Use the same chance for every face.",
+          "card": "indicator-variables"
+        },
+        "starting": {
+          "label": "Outside faces",
+          "task": "Count the outside faces of the four cubes.",
+          "card": "painted-cubes"
+        },
+        "concept": {
+          "label": "The limit",
+          "task": "Write the chance after one round and set it equal to the chance before.",
+          "card": "first-order-recurrence"
+        },
+        "carelessness": {
+          "label": "The arithmetic",
+          "task": "Multiply by the number of faces, not by the number of cubes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Follow the expected number of painted faces for two or three rounds."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-combinatorics-8": {
+    "practiceCard": "modular-basics",
+    "insight": "The condition says that the map is linear, up to a shift.",
+    "check": "With one characteristic there are 3 cards, and the count 3 * 2 = 6 is every permutation.",
+    "diagnostic": {
+      "question": "Which step in counting the permutations needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Linear maps",
+          "task": "Move the image of card (0,0,0,0) back to itself and see what stays true."
+        },
+        "concept": {
+          "label": "Why g is linear",
+          "task": "Use the SETs 0, x, -x and x, y, -x-y.",
+          "card": "modular-basics"
+        },
+        "starting": {
+          "label": "Images of unit vectors",
+          "task": "Choose the images one after the other.",
+          "card": "constructive-counting"
+        },
+        "carelessness": {
+          "label": "The product",
+          "task": "Don't forget the choices for the image of the zero card."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the problem with two characteristics (9 cards) first."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-combinatorics-9": {
+    "practiceCard": "tree-basics",
+    "insight": "The picture is two triangles joined by three edges.",
+    "check": "The five edges split as 1 + 4, 2 + 3 and 3 + 2 between connections and triangle edges.",
+    "diagnostic": {
+      "question": "Which step in counting the spanning trees needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Reading the graph",
+          "task": "Find the two triangles and the three edges between them."
+        },
+        "starting": {
+          "label": "Number of edges",
+          "task": "Say how many edges a spanning tree on 6 points has.",
+          "card": "tree-basics"
+        },
+        "concept": {
+          "label": "The cases",
+          "task": "Count by the number of edges between the triangles.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Two connections",
+          "task": "Make sure that the lonely corner is joined."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the Laplacian matrix and one determinant. [matrix-tree-theorem]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-b-combinatorics-1": {
+    "practiceCard": "conditional-probability",
+    "insight": "Multiply the chances of the three draws, and take one gumball away each time.",
+    "check": "9/92 is about 0.098, a little more than 0.4 * 0.6 * 0.4 = 0.096 with replacement.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "After each draw",
+          "task": "Update the total and the number of orange gumballs.",
+          "card": "conditional-probability"
+        },
+        "concept": {
+          "label": "Green or yellow",
+          "task": "Add the two colors before you divide."
+        },
+        "carelessness": {
+          "label": "Canceling",
+          "task": "Reduce the fractions before you multiply."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count ordered choices and divide by 25 * 24 * 23."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-geometry-1": {
+    "practiceCard": "circle-basics",
+    "insight": "Find the radius first.",
+    "check": "A circle with circumference 8 has the area 5.09, more than the square with perimeter 8, which has 4.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The radius",
+          "task": "Solve the formula for the circumference for r.",
+          "card": "circle-basics"
+        },
+        "concept": {
+          "label": "The area",
+          "task": "Put the radius into the area formula."
+        },
+        "carelessness": {
+          "label": "Powers of pi",
+          "task": "Cancel one factor pi."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the formula: area = half the radius times the circumference."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-geometry-2": {
+    "practiceCard": "steiner-neighborhood",
+    "insight": "The shape of the polygon doesn't matter, only its perimeter and its area.",
+    "check": "In the plane the same idea gives 30 + 20 + pi for the area.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The pieces",
+          "task": "Separate the points over the polygon, over an edge and at a corner.",
+          "card": "steiner-neighborhood"
+        },
+        "starting": {
+          "label": "Edges",
+          "task": "Say why the piece along an edge is half of a cylinder.",
+          "card": "area-by-pieces"
+        },
+        "concept": {
+          "label": "Corners",
+          "task": "Add the angles of the wedges."
+        },
+        "carelessness": {
+          "label": "The volumes",
+          "task": "Compute the prism, the half cylinders and the ball.",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take a rectangle with area 30 as an example and list the pieces."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-geometry-6": {
+    "practiceCard": "fermat-point",
+    "insight": "The point with the least sum of distances sees all three sides at 120 degrees.",
+    "check": "The point is about (0.385, 0.400), inside the triangle and near the right angle.",
+    "diagnostic": {
+      "question": "Which step in finding the point needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The Fermat point",
+          "task": "Recall which point has the smallest sum of distances.",
+          "card": "fermat-point"
+        },
+        "starting": {
+          "label": "Two equilateral triangles",
+          "task": "Find their outer corners.",
+          "card": "equilateral-triangle-facts"
+        },
+        "concept": {
+          "label": "Two lines",
+          "task": "Write the lines and intersect them.",
+          "card": "line-forms"
+        },
+        "carelessness": {
+          "label": "Checking",
+          "task": "Find the angle between the directions to two of the points."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Set the sum of the three unit vectors from the point equal to zero."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-geometry-8": {
+    "practiceCard": "bijection-method",
+    "insight": "In every corner cube the solid takes the half with the smaller sum.",
+    "check": "In three dimensions the points (±1, ±1, 0) give a solid of volume 20/3, less than the cube with 8.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Inequalities",
+          "task": "Say which limits hold for the entries and for the sum of their sizes."
+        },
+        "recognition": {
+          "label": "Halving",
+          "task": "Pair each point of the unit cube with its mirror image in the center.",
+          "card": "bijection-method"
+        },
+        "concept": {
+          "label": "All signs",
+          "task": "Count the cubes with side 1 that fill the region |x_i| at most 1."
+        },
+        "carelessness": {
+          "label": "The hull",
+          "task": "Check that every corner of the region is reached by the given points."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Cut the solid into pyramids with the center as top; its 24 boundary pieces are octahedra."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-geometry-10": {
+    "practiceCard": "dihedral-angle",
+    "insight": "The area of a triangle on the unit sphere is the sum of its angles minus pi.",
+    "check": "The solid angle is about 0.551. Eight of them cover 4.41 of the whole sphere 12.57, and the six squares cover the rest.",
+    "diagnostic": {
+      "question": "Which step in finding the cosine needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The spherical triangle",
+          "task": "Recall the area of a triangle on the unit sphere."
+        },
+        "starting": {
+          "label": "One angle",
+          "task": "Find the angle between two planes through the origin.",
+          "card": "dihedral-angle"
+        },
+        "concept": {
+          "label": "Three times the angle",
+          "task": "Use the formula for cos 3A.",
+          "card": "triple-angle"
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "Use cos(t - pi) = -cos t.",
+          "card": "common-angle-values"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the law of cosines for spherical triangles with sides of 60 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-b-geometry-1": {
+    "practiceCard": "axis-stretch-area",
+    "insight": "Multiply the two factors; the percents don't cancel.",
+    "check": "A 10 by 10 square becomes 13 by 7, with the area 91.",
+    "diagnostic": {
+      "question": "Which step in finding the change needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors",
+          "task": "Write each change as a number to multiply with.",
+          "card": "axis-stretch-area"
+        },
+        "concept": {
+          "label": "The area",
+          "task": "Multiply the factors."
+        },
+        "carelessness": {
+          "label": "The direction",
+          "task": "Say whether the area gets larger or smaller."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take a rectangle with the sides 10 and 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-b-geometry-5": {
+    "practiceCard": "common-tangent-lengths",
+    "insight": "All lengths of the trapezoid contain the same cosine.",
+    "check": "The area is about 23.5. The trapezoid has parallel sides 3.92 and 5.88 and height 4.8.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The tangent",
+          "task": "Find the length between the points of tangency.",
+          "card": "common-tangent-lengths"
+        },
+        "recognition": {
+          "label": "A right triangle",
+          "task": "Draw a parallel to the tangent through the smaller center.",
+          "card": "triangle-similarity"
+        },
+        "concept": {
+          "label": "The trapezoid",
+          "task": "Find both parallel sides and the height.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "carelessness": {
+          "label": "The product",
+          "task": "Square the cosine and simplify."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the point where the two tangents meet and subtract two triangles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-b-geometry-6": {
+    "practiceCard": "common-tangent-lengths",
+    "insight": "Compare both lines with the sides of the equilateral triangle.",
+    "check": "The angle is 60 - 19.5 = 40.5 degrees, and its sine is 0.650.",
+    "diagnostic": {
+      "question": "Which step in finding the sine needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The outer tangent",
+          "task": "Compare the line at B and C with the side BC."
+        },
+        "concept": {
+          "label": "The inner tangent",
+          "task": "Find the angle between this line and AC.",
+          "card": "common-tangent-lengths"
+        },
+        "recognition": {
+          "label": "Difference of angles",
+          "task": "Express the angle asked for with 60 degrees.",
+          "card": "angle-addition"
+        },
+        "carelessness": {
+          "label": "The formula",
+          "task": "Use the sine of a difference."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put C at the origin and write both lines with coordinates."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-b-number-theory-7": {
+    "practiceCard": "p-adic-valuation",
+    "insight": "Find the smallest degree of a polynomial with leading coefficient 1 that vanishes at all odd numbers modulo 1024.",
+    "check": "The powers of 2 in 2^d d! for d = 4, 5, 6 are 7, 8 and 10.",
+    "diagnostic": {
+      "question": "Which step in finding the largest degree needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "A vanishing product",
+          "task": "Multiply factors x - 1, x - 3, ... and put in odd numbers.",
+          "card": "p-adic-valuation"
+        },
+        "starting": {
+          "label": "Lowering the degree",
+          "task": "Subtract multiples of this product from p."
+        },
+        "concept": {
+          "label": "Degree 5 is needed",
+          "task": "Use the fifth difference with steps of 2.",
+          "card": "finite-differences"
+        },
+        "carelessness": {
+          "label": "Powers of 2",
+          "task": "Count the factors 2 in 2^d and in d factorial."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the problem modulo 2^3 first."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
