@@ -22,13 +22,18 @@ How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand 
 
 **Clear instructions (2026-12-26):** every point of the instructions audit is fixed (CHANGELOG, "Clearer words across the app"); CONVENTIONS §16, "One name for each thing", has the names to use.
 
-**The brief solutions are running again** (owner, 2026-12-27), in two chats: PUMaC and SMT in one, every other contest in the other. First the missing steps of the problems already solved are finished (topics, cards, figures, the register), then new contests follow from CMIMC on. No rating changes: ratings that look odd are only listed for the owner. The ratings lowered in November are put back ("Long term", item 3). The rules for working on a problem are: one table of steps (CONVENTIONS §11, "Finishing a problem"), one rule for ratings (top of DIFFICULTY-RATINGS.md) and quick checks for problem data (CLAUDE.md, "Publish a change"). Other chats' work is in WHO-DOES-WHAT.md. Only Safari itself is still untried.
+**The brief solutions are running** (owner, 2026-12-27, "Start"; both chats may go on after each usage-limit reset). The order the owner approved:
+1. Every problem with no solution anywhere gets one, with everything in the table of CONVENTIONS §11, "Finishing a problem", except new ratings. One chat does PUMaC and SMT, the other every other contest: first the missing steps of the problems already solved, then new contests from CMIMC on.
+2. When all of step 1 is done: the other problems. A problem solved only in a textbook gets a brief solution on its own page, and missing steps are filled in. Wrong solutions are repaired. AMC and AIME solutions that are too brief to follow, or badly laid out, are explained further or rewritten. The PUMaC and SMT chat takes AMC, AIME, PUMaC and SMT.
+3. At the end, the contests that are only linked (MATHCOUNTS, UKMT, Math Prize for Girls): our own solutions from the linked papers, without copying the question. Papers that can't be opened are skipped and listed.
+
+No rating changes: ratings that look odd are only listed for the owner. Other chats' work is in WHO-DOES-WHAT.md. Only Safari itself is still untried.
 
 **Finished audits:** every audit and review of December 2026 is worked through, the friend's latest included, and nothing from them is open. What each found and what was done is in [PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md#the-audits-of-december-26-as-recorded-in-the-plan-2026-12-26). The owner's decision on the scan of the textbooks stands: every section stays as it is (2026-12-26).
 
 ## What is left
 
-### Asked for, stopped until the owner says to go on (2026-12-27)
+### Asked for, in progress (2026-12-27)
 
 **Brief solutions for the problems with none anywhere** (owner, 2026-12-26). 7,549 problems had none on their page or in a textbook lesson, not counting voided ones. The owner's order: HMMT, PUMaC, SMT and BMT, then the rest of the AHSME; the other contests after that. Each gets everything in the table of CONVENTIONS §11, "Finishing a problem" (`tools/add-problems.py --finish`). The problems below have their solution, follow-up and register entry. **They are not finished yet:** most of the estimated ratings were never judged (`"judged": false` in the register), and outside PUMaC the topics and missing figures were not gone through. That comes before any new contest. Solutions written so far:
 - AHSME 1993 to 1999: 60 problems.
