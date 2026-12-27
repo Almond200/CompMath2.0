@@ -9081,4 +9081,10 @@
     const pts = { P: [0, 4], Q: [4, 4], R: [4, 0], S: [0, 0], M: [2, 4], N: [2, 0] };
     return planeFig({ pts, polys: [["P Q R S", ACC, "none", 2]], segs: [["M", "N", ACC, 2]], cap: "Square PQRS with the midpoints M and N.", ok: eq(dist(pts.P, pts.M), dist(pts.M, pts.Q)) && eq(dist(pts.S, pts.N), dist(pts.N, pts.R)) }, 300, 290, 34);
   })();
+
+  // ---- Fermat 2014 to 2018 ----------------------------------------------------------------------
+  PROB["2015-fermat-contest-5"] = (() => {
+    const pts = { P: [3, -2], Q: [3, 1], R: [7, 1], G: [-1, 0], H: [8.6, 0], J: [0, -3], K: [0, 2.6] };
+    return planeFig({ pts, quiet: ["G", "H", "J", "K"], names: { P: "P(3, -2)", Q: "Q(3, 1)", R: "R(7, 1)" }, segs: [["G", "H", FNT, 1.6], ["J", "K", FNT, 1.6], ["P", "Q", ACC, 2], ["Q", "R", ACC, 2]], mark: ["P", "Q", "R"], place: { P: [0, 18], Q: [0, -12], R: [0, -12] }, cap: "Three corners of the rectangle.", ok: eq(dist(pts.P, pts.Q), 3) && eq(dist(pts.Q, pts.R), 4) }, 360, 260, 22);
+  })();
 })();
