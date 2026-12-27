@@ -107,7 +107,7 @@ What is the area of the region of all points that are of distance at most $1$ fr
 === upper-geometry-6
 In rectangle $ABCD$, $AB$ is $3$ and $BC$ is $2$. Let $E$ lie on side $CD$, and let circle $O$ be inscribed inside triangle $ABE$. What is the maximal possible area of $O$?
 === upper-geometry-7
-Triangle $ABC$ is inscribed in circle $O$. Point $P$ is drawn outside circle $O$ such that $P$, $B$, and $C$ are collinear in that order, and $PA$ is tangent to the circle. Given that $PB$ and $AB$ are both integers and $PB\cdot AB=10$, what is the maximal area of triangle $PAC$?
+Triangle $ABC$ is inscribed in circle $O$. Point $P$ is drawn outside circle $O$ such that $P$, $B$, and $C$ are collinear in that order, and $PA$ is tangent to the circle. Given that $PB$ and $PA$ are both integers and $PB\cdot PA=10$, what is the maximal area of triangle $PAC$?
 === upper-geometry-8
 Triangle $ABC$ has $AB=5$, $AC=6$, $BC=7$. The circumcenter of the triangle has center $O$. Segment $BO$ is extended through side $AC$ to meet the circumcircle at point $B'$. What is the length of $B'C$?
 === upper-number-theory-1
