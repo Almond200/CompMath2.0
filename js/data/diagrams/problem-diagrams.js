@@ -9642,4 +9642,21 @@
     const s = Math.SQRT1_2, pts = { O: [0, 0], A: [-s, s], B: [s, s] };
     return planeFig({ pts, quiet: ["O", "A", "B"], segs: [["O", "A", FNT, 1.6], ["O", "B", FNT, 1.6], ["A", "B", ACC, 2.4]], circles: [[[0, 0], 1, ACC, 2]], cap: "A circle with a chord and the arc above it.", ok: eq(Math.hypot(s, s), 1) }, 280, 290, 22);
   })();
+
+  // ---- Utah State 2015 and 2016 -----------------------------------------------------------------
+  PROB["2015-utah-state-math-contest-junior-8"] = (() => {
+    const pts = { A: [0, 0], B: [30, 0], C: [12, 6], P: [10, 0], Q: [15, 0], R: [15, 5], S: [10, 5] };
+    return planeFig({ pts, quiet: ["P", "Q", "R", "S"], polys: [["A B C", FNT, "none", 2], ["P Q R S", ACC, "none", 2]], place: { A: [-10, 14], B: [10, 14], C: [0, -12] }, cap: "The triangle ABC with the square on side AB.", ok: eq(5 / 10, 6 / 12) && eq((30 - 15) / 5, 18 / 6) }, 380, 140, 30);
+  })();
+  PROB["2015-utah-state-math-contest-junior-25"] = (() => {
+    const t = 0.42, s = 2, c = Math.cos(t), d = Math.sin(t), pts = { K: [-1, -1], L: [1, -1], M: [1, 1], N: [-1, 1], O: [0, 0], P: [s * c, s * d], Q: [s * (c - d), s * (c + d)], R: [-s * d, s * c] };
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["K L M N", ACC, "none", 2], ["O P Q R", GLD, "none", 2]], mark: ["O"], cap: "Two equal squares. One has a corner at the center of the other.", ok: eq(Math.hypot(s * c, s * d), 2) }, 320, 330, 24);
+  })();
+  PROB["2016-utah-state-math-contest-junior-28"] = (() => {
+    const R = Math.SQRT1_2, r = Math.sqrt(4 / (3 * Math.sqrt(3))), h = R * Math.SQRT1_2, g = r * Math.sqrt(3) / 2, x = 1.9;
+    const pts = { A: [-h, -h], B: [h, -h], C: [h, h], D: [-h, h], E: [x - g, -r / 2], F: [x + g, -r / 2], G: [x, r] };
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["A B C D", ACC, "none", 2], ["E F G", ACC, "none", 2]], circles: [[[0, 0], R, FNT, 1.8], [[x, 0], r, FNT, 1.8]], cap: "The square and the triangle have the same area. Each has its circumscribed circle.", ok: eq(4 * h * h, 1) && eq(3 * Math.sqrt(3) / 4 * r * r, 1) }, 400, 210, 16);
+  })();
+  PROB["2015-utah-state-math-contest-senior-23"] = PROB["2015-utah-state-math-contest-junior-25"];
+  PROB["2016-utah-state-math-contest-senior-27"] = PROB["2016-utah-state-math-contest-junior-28"];
 })();
