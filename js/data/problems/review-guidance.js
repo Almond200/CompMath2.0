@@ -78516,5 +78516,1558 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2012-pumac-division-a-algebra-3": {
+    "practiceCard": "telescoping",
+    "insight": "The numerator is a quarter of the difference of the two squares below.",
+    "check": "The first terms are 2/9 + 3/64 + 4/225, about 0.287, a little less than 5/16 = 0.3125.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing a difference",
+          "task": "Compute 1/n^2 - 1/(n + 2)^2 with a common denominator.",
+          "card": "telescoping"
+        },
+        "carelessness": {
+          "label": "The terms that remain",
+          "task": "Write the first four differences and cross out what cancels."
+        },
+        "concept": {
+          "label": "The factor in front",
+          "task": "Compare your difference with the given term."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add the first ten terms with a calculator."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-pumac-division-a-algebra-4": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "The values at 0 and 1 already say which integers can be roots.",
+    "check": "Odd values at 0 and at 1 mean that f(n) is odd for every integer n.",
+    "diagnostic": {
+      "question": "Which step in finding the possible roots needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using f(0)",
+          "task": "Say what an integer root must divide.",
+          "card": "factor-remainder-theorem"
+        },
+        "concept": {
+          "label": "Using f(1)",
+          "task": "Do the same for the root minus 1.",
+          "card": "factor-remainder-theorem"
+        },
+        "carelessness": {
+          "label": "Comparing",
+          "task": "Look for a number in both lists."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Decide whether f(n) is even or odd for even n and for odd n."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-pumac-division-b-algebra-2": {
+    "practiceCard": "cycle-hunting",
+    "insight": "A rule that uses two terms repeats as soon as two terms in a row come back.",
+    "check": "a_4 = -a_1 and a_5 = -a_2, so the sum of six terms is 0.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first terms",
+          "task": "Compute terms until the first two come back.",
+          "card": "cycle-hunting"
+        },
+        "concept": {
+          "label": "One period",
+          "task": "Add the terms of one period."
+        },
+        "carelessness": {
+          "label": "The remaining terms",
+          "task": "Divide 1000 by the length of the period and add the rest.",
+          "card": "periodic-sequences"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write a_n + a_(n+3) with the rule."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-pumac-division-a-combinatorics-1": {
+    "practiceCard": "casework-method",
+    "insight": "Only the parity of the three numbers matters.",
+    "check": "Odd sums: 7 choose 3 plus 7 times 28 = 35 + 196 = 231, and 224 + 231 = 455.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even and odd numbers",
+          "task": "Count the even and the odd numbers from 16 to 30."
+        },
+        "concept": {
+          "label": "The two cases",
+          "task": "Say how many odd numbers an even sum can have.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Counting the choices",
+          "task": "Count each case and all choices of three numbers.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability that the sum is odd."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-pumac-division-a-combinatorics-8": {
+    "practiceCard": "permutation-cycle-structure",
+    "insight": "The third step undoes the relabeling of the first step, so only the cycle lengths of the rule survive.",
+    "check": "70 ways to split into two groups of 4, halved, times 6 times 6: 35 * 36 = 1260.",
+    "diagnostic": {
+      "question": "Which step in counting the final orders needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Following one student",
+          "task": "Write the place of student s_i after each step with L."
+        },
+        "recognition": {
+          "label": "The form of the result",
+          "task": "Compare the final order with the rule 3i + 1.",
+          "card": "permutation-cycle-structure"
+        },
+        "concept": {
+          "label": "The cycles",
+          "task": "Find the cycles of the rule modulo 8."
+        },
+        "carelessness": {
+          "label": "Counting",
+          "task": "Count the permutations with these cycle lengths.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for four students with the rule j = i + 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-pumac-division-b-combinatorics-4": {
+    "practiceCard": "complementary-counting",
+    "insight": "Count the numbers that are missing instead of the numbers that are chosen.",
+    "check": "For m = 1, 2, 3 every set works: 1 + 2 + 4 = 7.",
+    "diagnostic": {
+      "question": "Which step in counting the subsets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fixing the maximum",
+          "task": "Say which numbers S may contain when its largest element is m."
+        },
+        "concept": {
+          "label": "Missing numbers",
+          "task": "Translate the condition into the number of missing elements.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Adding over m",
+          "task": "Add the three parts with the hockey stick identity.",
+          "card": "hockey-stick"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the sets for {1, 2, 3, 4, 5} directly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-pumac-division-a-geometry-3": {
+    "practiceCard": "relative-motion",
+    "insight": "The hexagon keeps its shape, so its side obeys one simple equation.",
+    "check": "The area shrinks by 1 percent per year at the start, and 100 ln 3 is about 110 years.",
+    "diagnostic": {
+      "question": "Which step in finding T needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Symmetry",
+          "task": "Say why the hexagon stays regular."
+        },
+        "starting": {
+          "label": "How fast a side shrinks",
+          "task": "Split the speed of the next ant along the line that joins the two.",
+          "card": "relative-motion"
+        },
+        "concept": {
+          "label": "From side to area",
+          "task": "Write the side and the area as functions of time.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Solving for T",
+          "task": "Solve the exponential equation with a logarithm.",
+          "card": "log-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the problem for four ants on a square."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-pumac-division-a-geometry-6": {
+    "practiceCard": "unfold-the-bounces",
+    "insight": "After unfolding, the midpoint of a route is halfway between the center and a midpoint in the net.",
+    "check": "The three shortest routes go straight to a side and give the points of type 5, 5, 2.",
+    "diagnostic": {
+      "question": "Which step in counting the marked points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Unfolding the route",
+          "task": "Draw the net of reflected triangles and one straight route.",
+          "card": "unfold-the-bounces"
+        },
+        "concept": {
+          "label": "Coordinates",
+          "task": "Describe the center, a midpoint in the net and the point halfway."
+        },
+        "recognition": {
+          "label": "What folding keeps",
+          "task": "See what a reflection does to the remainders modulo 3.",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "Counting",
+          "task": "List the points and leave out those with three even numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the halfway points for all targets in the nearest triangles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-pumac-division-a-geometry-8": {
+    "practiceCard": "cyclic-opposite-angles",
+    "insight": "Opposite angles add up to 180 degrees, so the four cotangents form two simple pairs.",
+    "check": "The value is a little more than 16, which it would be for equal sines.",
+    "diagnostic": {
+      "question": "Which step in evaluating the expression needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs of opposite angles",
+          "task": "Write cot(C/2) with the angle A.",
+          "card": "cyclic-opposite-angles"
+        },
+        "concept": {
+          "label": "Simplifying",
+          "task": "Show that only the ratio of the sines matters."
+        },
+        "recognition": {
+          "label": "Sines and diagonals",
+          "task": "Express the two sines with the diagonals.",
+          "card": "law-of-sines"
+        },
+        "carelessness": {
+          "label": "The ratio of the diagonals",
+          "task": "Compute it from the four sides.",
+          "card": "ptolemy-second-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find cos A and cos B with the law of cosines."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-pumac-division-b-geometry-7": {
+    "practiceCard": "relative-motion",
+    "insight": "Each pair of trains wants to be half a lap apart, but the three pairs can't all have this at once.",
+    "check": "The three deviations share 15 units, 5 for each pair.",
+    "diagnostic": {
+      "question": "Which step in finding the largest length needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two trains",
+          "task": "Find when two trains of length L miss each other at a crossing.",
+          "card": "relative-motion"
+        },
+        "concept": {
+          "label": "The three crossings",
+          "task": "Find how far apart the crossings lie on one track."
+        },
+        "recognition": {
+          "label": "Combining the three pairs",
+          "task": "Add the time differences so that the starting positions cancel."
+        },
+        "carelessness": {
+          "label": "The best choice",
+          "task": "Share the deviation equally among the three pairs.",
+          "card": "extremal-principle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Start one train at a pole and look for places for the other two."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-pumac-division-a-number-theory-5": {
+    "practiceCard": "log-rules",
+    "insight": "The leading digits of a power depend only on the fractional part of a multiple of log x.",
+    "check": "For x = 2 there are powers that start with any digits you like.",
+    "diagnostic": {
+      "question": "Which step in counting the leaders needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Leading digits",
+          "task": "Translate \"starts with 2012\" into a condition on the logarithm.",
+          "card": "log-rules"
+        },
+        "concept": {
+          "label": "Irrational logarithms",
+          "task": "Show that the multiples come close to every fractional part.",
+          "card": "pigeonhole-argument"
+        },
+        "starting": {
+          "label": "Rational logarithms",
+          "task": "Find all x with x^b = 10^a.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "carelessness": {
+          "label": "Counting the exceptions",
+          "task": "List the powers of 10 up to 2012, with 1 included."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a power of 2 that starts with 7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-pumac-division-a-number-theory-7": {
+    "practiceCard": "useful-factorizations",
+    "insight": "The first equation factors, and the second one keeps ab small.",
+    "check": "7^4 + 56^2 + 8^4 = 2401 + 3136 + 4096 = 9633.",
+    "diagnostic": {
+      "question": "Which step in finding a, b and c needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Factoring",
+          "task": "Write the first left side as a difference of squares.",
+          "card": "useful-factorizations"
+        },
+        "concept": {
+          "label": "Bounding",
+          "task": "Use the second equation to bound ab.",
+          "card": "bounding-diophantine"
+        },
+        "carelessness": {
+          "label": "The factor pairs",
+          "task": "List the pairs and compare their differences."
+        },
+        "starting": {
+          "label": "The last unknown",
+          "task": "Put ab and a^2 + b^2 into the second equation."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test a and b up to 9 directly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-pumac-division-a-algebra-3": {
+    "practiceCard": "simulate-the-process",
+    "insight": "Watch the distance from 3, because 3 and 6 form a loop of the machine.",
+    "check": "67 - 3 = 64, and 100 is still below 3 + 128.",
+    "diagnostic": {
+      "question": "Which step in finding the best input needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Trying numbers",
+          "task": "Follow a few numbers and see where they end.",
+          "card": "simulate-the-process"
+        },
+        "recognition": {
+          "label": "The distance from 3",
+          "task": "See what two steps do to n - 3 when n is odd."
+        },
+        "concept": {
+          "label": "The longest path",
+          "task": "Say when every halving comes after a step of plus 3.",
+          "card": "extremal-principle"
+        },
+        "carelessness": {
+          "label": "The limit 100",
+          "task": "Find the multiples of 64 that are allowed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Go backward from 4 and choose the longer way each time."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-pumac-division-a-algebra-4": {
+    "practiceCard": "vietas-general",
+    "insight": "The product of the roots already contains c, so either c is 0 or ab = -1.",
+    "check": "1 + (-1) + 1 = 1 and 1 * (-1) * 1 = -1.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three equations",
+          "task": "Write the sums and the product of the roots with the coefficients.",
+          "card": "vietas-general"
+        },
+        "concept": {
+          "label": "The two cases",
+          "task": "Use abc = -c.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "One unknown",
+          "task": "Write b and c with a and simplify."
+        },
+        "carelessness": {
+          "label": "Solving",
+          "task": "Find a simple root and factor.",
+          "card": "factor-remainder-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the cases a = 1 and a = -1 first."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-pumac-division-a-algebra-7": {
+    "practiceCard": "roots-of-unity",
+    "insight": "The permutation must respect every relation, so the image of one primitive root fixes all the others.",
+    "check": "The numbers 1 and -1 can't move, since x - 1 = 0 and x + 1 = 0 are relations too.",
+    "diagnostic": {
+      "question": "Which step in counting the permutations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Simple relations",
+          "task": "Find which roots can't move, and use x^2 - x + 1 = 0.",
+          "card": "roots-of-unity"
+        },
+        "concept": {
+          "label": "One root decides",
+          "task": "Say why the image of a primitive root determines the other images."
+        },
+        "recognition": {
+          "label": "The second permutation",
+          "task": "Show that complex conjugation keeps every relation.",
+          "card": "conjugate-both-sides"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the problem for the roots of x^4 - 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-pumac-division-a-algebra-8": {
+    "practiceCard": "eulers-criterion",
+    "insight": "A sum of roots of unity whose square is -11 is built from the squares modulo 11.",
+    "check": "In each product exactly one of the two indices is a square, since -1 is not a square modulo 11.",
+    "diagnostic": {
+      "question": "Which step in finding the coefficients needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The number -11",
+          "task": "Try the sum of all powers with the signs of squares and nonsquares.",
+          "card": "eulers-criterion"
+        },
+        "concept": {
+          "label": "Squaring the sum",
+          "task": "Group the products by the quotient of the two exponents.",
+          "card": "roots-of-unity"
+        },
+        "starting": {
+          "label": "The conditions",
+          "task": "Check the values at 0 and 1 and the leading coefficient."
+        },
+        "carelessness": {
+          "label": "The final sum",
+          "task": "List the squares modulo 11 and put in the signs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for x^3 - 1 and the number -3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-pumac-division-b-algebra-1": {
+    "practiceCard": "defined-operation",
+    "insight": "The denominator is just the middle number.",
+    "check": "The denominator of the second value is negative, so the value is negative.",
+    "diagnostic": {
+      "question": "Which step in evaluating the expression needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading the denominator",
+          "task": "Say which of the three numbers remains there.",
+          "card": "defined-operation"
+        },
+        "concept": {
+          "label": "The inner values",
+          "task": "Compute both inner operations first."
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "Order the numbers -3, -4 and 2 with care."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try the operation on 1, 2, 3 in different orders."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-pumac-division-a-combinatorics-1": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "The total of the digits is fixed, so the units are determined by the hundreds and the tens.",
+    "check": "The least sum is 99 + 45 + 15 = 159 = 24 + 135.",
+    "diagnostic": {
+      "question": "Which step in counting the sums needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing with digits",
+          "task": "Write both numbers with place values.",
+          "card": "numeral-as-polynomial"
+        },
+        "concept": {
+          "label": "Fewer unknowns",
+          "task": "Use that the five digits add up to 15."
+        },
+        "recognition": {
+          "label": "Different sums",
+          "task": "Say when two choices give the same sum."
+        },
+        "carelessness": {
+          "label": "Listing",
+          "task": "For each hundreds digit list the sums of two other digits.",
+          "card": "organized-listing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the sums that begin with 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-pumac-division-a-combinatorics-4": {
+    "practiceCard": "complementary-counting",
+    "insight": "Four bishops can fill only one diagonal with three, so the bad cases don't overlap.",
+    "check": "The long diagonal: 10 * 20 + 5 = 205.",
+    "diagnostic": {
+      "question": "Which step in counting the placements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All placements",
+          "task": "Count all ways and decide what to take away.",
+          "card": "complementary-counting"
+        },
+        "concept": {
+          "label": "One diagonal",
+          "task": "Count placements with exactly three and with four bishops on it.",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "No double counting",
+          "task": "Say why two diagonals can't both have three bishops."
+        },
+        "carelessness": {
+          "label": "Adding",
+          "task": "List the diagonals of both directions with their lengths."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the count for a 3 by 3 board."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-pumac-division-a-combinatorics-5": {
+    "practiceCard": "tail-sum-expectation",
+    "insight": "The expected length is the sum of the chances that the length is at least 1, at least 2, and so on.",
+    "check": "In the first example 2, 3, 4, 6 is increasing, but L is 3. So the numbers must be neighbors.",
+    "diagnostic": {
+      "question": "Which step in finding the expected value needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Reading the examples",
+          "task": "Find out why L = 3 in the first example."
+        },
+        "starting": {
+          "label": "A sum of probabilities",
+          "task": "Write E(L) with the chances of L at least k.",
+          "card": "tail-sum-expectation"
+        },
+        "concept": {
+          "label": "Counting beginnings",
+          "task": "Count the runs of k neighbors from 1 to 6 in both directions.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Adding fractions",
+          "task": "Use the common denominator 2520."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the problem for the numbers 0 to 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-pumac-division-a-combinatorics-8": {
+    "practiceCard": "tree-basics",
+    "insight": "A network with exactly one trip between any two cities is a tree, and its leaves can be moved.",
+    "check": "For k = 4: six pairs of branches with 4 * 4 = 16 pairs of cities each.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first rule",
+          "task": "Translate it into the language of graphs.",
+          "card": "tree-basics"
+        },
+        "concept": {
+          "label": "Moving leaves",
+          "task": "Say why a leaf can be moved next to another one without loss.",
+          "card": "smoothing-method"
+        },
+        "recognition": {
+          "label": "The best shape",
+          "task": "Describe the trees in which all leaves of different groups are at distance 4."
+        },
+        "carelessness": {
+          "label": "Choosing k",
+          "task": "Compare the best values for 2, 3, 4 and 5 branches.",
+          "card": "extremal-principle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the best tree with 7 cities."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-pumac-division-b-combinatorics-4": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "The images of the primes 2, 3, 5 and 7 determine the whole function.",
+    "check": "For a = 4 and b = 8, f(8) = 64 and f(9) = 64 would be equal.",
+    "diagnostic": {
+      "question": "Which step in counting the functions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "What is determined",
+          "task": "Write f(1) to f(9) with the images of the primes.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "concept": {
+          "label": "Bounds",
+          "task": "Use the largest value 88 for the powers."
+        },
+        "recognition": {
+          "label": "Injective pairs",
+          "task": "For each a find the b that give no repeated value.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The free primes",
+          "task": "Count the choices for f(5) and f(7).",
+          "card": "counting-functions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the functions for n = 4 first."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-pumac-division-a-geometry-1": {
+    "practiceCard": "circle-basics",
+    "insight": "In the cross-section the small circle is fixed, and the large one moves on a ring around it.",
+    "check": "The ring part is 16 pi, and the two half disks make 9 pi.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The cross-section",
+          "task": "Draw both circles on the ground and the line of centers.",
+          "card": "circle-basics"
+        },
+        "concept": {
+          "label": "The angle of the motion",
+          "task": "Find how high the line of centers rises at the start and at the end."
+        },
+        "recognition": {
+          "label": "The swept region",
+          "task": "Cut it into a part of a ring and two half disks.",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "From area to volume",
+          "task": "Multiply by the length of the log.",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it for two logs of radius 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-pumac-division-a-geometry-3": {
+    "practiceCard": "angle-chasing",
+    "insight": "The point S is as far from P as the two points of tangency.",
+    "check": "P is the center of a circle through Q, S and R.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles at S",
+          "task": "Use the right triangle with H.",
+          "card": "angle-chasing"
+        },
+        "recognition": {
+          "label": "An isosceles triangle",
+          "task": "Compare the angles at R and S in triangle PRS.",
+          "card": "tangent-chord-angle"
+        },
+        "concept": {
+          "label": "The second triangle",
+          "task": "Use that both tangents are equally long.",
+          "card": "isosceles-triangle"
+        },
+        "carelessness": {
+          "label": "The line ASR",
+          "task": "Add the three angles at S."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the circle with center P through Q and R."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-pumac-division-a-geometry-5": {
+    "practiceCard": "vector-bash",
+    "insight": "The two segments have a vector sum that never changes.",
+    "check": "For AB = 10 sqrt(3), ABCD has AD and BC parallel with length 10 sqrt(3) each.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Put both lines horizontally and find AC and BD."
+        },
+        "recognition": {
+          "label": "A constant sum",
+          "task": "Compare AD + BC with AC + BD as vectors.",
+          "card": "vector-bash"
+        },
+        "concept": {
+          "label": "The inequality",
+          "task": "Bound the sum of two lengths by the length of the sum.",
+          "card": "triangle-inequality"
+        },
+        "carelessness": {
+          "label": "Equality",
+          "task": "Find AB so that both vectors point the same way."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Reflect one point so that the two segments form one path."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-pumac-division-a-geometry-8": {
+    "practiceCard": "law-of-cosines",
+    "insight": "The center of the semicircle lies on the bisector of the angle at M.",
+    "check": "PA = PC = sqrt(3), and MO = 2/3 is less than MB = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The angle at M",
+          "task": "Find BC and then the angle BMC.",
+          "card": "law-of-cosines"
+        },
+        "concept": {
+          "label": "The point O",
+          "task": "Say why MO is a bisector and find its length.",
+          "card": "angle-bisector-theorem"
+        },
+        "recognition": {
+          "label": "Coordinates",
+          "task": "Put A at the origin and find O and P.",
+          "card": "coordinate-bash"
+        },
+        "carelessness": {
+          "label": "The ratio",
+          "task": "Compute OP and divide."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find OP with the law of cosines in triangle OPC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-pumac-division-b-geometry-1": {
+    "practiceCard": "law-of-sines",
+    "insight": "Triangles ABC and ABD have two pairs of equal sides, so the law of sines compares their angles.",
+    "check": "The angles of ABD are then 20, 110 and 50 degrees.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The angle ABD",
+          "task": "Use the altitude from B."
+        },
+        "concept": {
+          "label": "The same ratio of sides",
+          "task": "Compare AB : BC with AB : BD.",
+          "card": "law-of-sines"
+        },
+        "recognition": {
+          "label": "Solving for the angle",
+          "task": "Look for angles with the same sines.",
+          "card": "triangle-angle-identities"
+        },
+        "carelessness": {
+          "label": "Only one solution",
+          "task": "Say why there can be no second angle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find AH and HD with BC = 1 and use the tangent."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-pumac-division-b-geometry-3": {
+    "practiceCard": "parallelogram-vertices",
+    "insight": "The midpoint M makes a parallelogram with the short base.",
+    "check": "Q is twice as far from D as from C.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "A parallelogram",
+          "task": "Compare MD with BC.",
+          "card": "parallelogram-vertices"
+        },
+        "concept": {
+          "label": "The point P",
+          "task": "Say where the diagonals meet."
+        },
+        "starting": {
+          "label": "Three points on a line",
+          "task": "Use triangle CMD and the line through A, P and Q.",
+          "card": "menelaus-theorem"
+        },
+        "carelessness": {
+          "label": "The ratio",
+          "task": "Check which segment is twice the other."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use coordinates with A at the origin and D = (2, 0)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-pumac-division-a-number-theory-8": {
+    "practiceCard": "power-sums",
+    "insight": "Sums of cubes are squares, so the equation becomes a Pell equation with one more square condition.",
+    "check": "T_7 = 28, 12 * 28^2 + 1 = 9409 = 97^2 and T_96 = 4656 = 48 * 97.",
+    "diagnostic": {
+      "question": "Which step in finding all pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sums of cubes",
+          "task": "Write both sums with triangular numbers.",
+          "card": "power-sums"
+        },
+        "concept": {
+          "label": "A Pell equation",
+          "task": "Divide by 48^2 and name the two squares.",
+          "card": "pell-equation"
+        },
+        "recognition": {
+          "label": "Even solutions",
+          "task": "Write the solutions with s even through smaller ones."
+        },
+        "carelessness": {
+          "label": "The last equation",
+          "task": "Factor a difference of two squares equal to 385.",
+          "card": "difference-of-squares"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the first four solutions of the Pell equation one by one."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-pumac-division-a-algebra-3": {
+    "practiceCard": "exponent-laws",
+    "insight": "Both sides are perfect squares, and one solution is negative.",
+    "check": "4^2 = 2^4 and 4^4 = 4^4.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Simplifying",
+          "task": "Take square roots on both sides.",
+          "card": "exponent-laws"
+        },
+        "concept": {
+          "label": "Counting solutions",
+          "task": "Sketch 2^x and x^2 and count the points where they meet.",
+          "card": "piecewise-graph-counting"
+        },
+        "carelessness": {
+          "label": "The negative solution",
+          "task": "Find it to one decimal place."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the integers from -2 to 5 first."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-pumac-division-b-algebra-1": {
+    "practiceCard": "defined-operation",
+    "insight": "The second number is the base and the first is the exponent.",
+    "check": "The products cancel, so the answer is 64 - 81.",
+    "diagnostic": {
+      "question": "Which step in evaluating the expression needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading the definition",
+          "task": "Say which number is the base.",
+          "card": "defined-operation"
+        },
+        "concept": {
+          "label": "The two values",
+          "task": "Compute both powers and subtract the product."
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "Subtract the second value from the first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Simplify the difference with letters before you put in numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-pumac-division-a-combinatorics-2": {
+    "practiceCard": "casework-method",
+    "insight": "Two-digit numbers are compared by their tens digits, and the units digit matters only for a tie.",
+    "check": "221 works: 22 > 21 > 12.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Comparing two numbers",
+          "task": "Say when ab is larger than bc."
+        },
+        "concept": {
+          "label": "Ties",
+          "task": "Decide which of the digits may be equal.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Counting",
+          "task": "Count choices of three and of two different digits.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the numbers with the digits 1, 2, 3 only."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-pumac-division-a-combinatorics-4": {
+    "practiceCard": "symmetry-probability",
+    "insight": "Reflection exchanges the two amounts, so every square in the middle row or column is worth exactly 3.",
+    "check": "The start is close to a one-dollar corner, so the value is a little less than 3.",
+    "diagnostic": {
+      "question": "Which step in finding the expected value needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using symmetry",
+          "task": "Say what a reflection does to the amounts.",
+          "card": "symmetry-probability"
+        },
+        "starting": {
+          "label": "The middle squares",
+          "task": "Find their expected value without calculation."
+        },
+        "concept": {
+          "label": "Two equations",
+          "task": "Write the values near the start as averages of their neighbors.",
+          "card": "states-recursion-prob"
+        },
+        "carelessness": {
+          "label": "Solving",
+          "task": "Solve for the start and write the fraction in lowest terms.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Follow the walk for four steps and estimate the value."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-pumac-division-a-combinatorics-6": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Count crossing pairs first, and then repair the points that were counted several times.",
+    "check": "A regular hexagon with the same method: 15 - 2 = 13.",
+    "diagnostic": {
+      "question": "Which step in counting the points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs of diagonals",
+          "task": "Say why four vertices give one crossing.",
+          "card": "permutations-combinations"
+        },
+        "concept": {
+          "label": "The center",
+          "task": "Count how often it was counted."
+        },
+        "recognition": {
+          "label": "Points on a diameter",
+          "task": "Find pairs of mirror images that meet on a diameter."
+        },
+        "carelessness": {
+          "label": "Correcting",
+          "task": "Take away the extra counts.",
+          "card": "uniform-overcount"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw a regular hexagon with all its diagonals and count."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-pumac-division-a-combinatorics-7": {
+    "practiceCard": "constructive-counting",
+    "insight": "The shape is up, down, up, so each number only has to choose its part.",
+    "check": "For the numbers 1 to 4 the formula gives (9 - 5)/4 = 1, the order 1, 3, 2, 4.",
+    "diagnostic": {
+      "question": "Which step in counting the orders needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The shape",
+          "task": "Sketch how the numbers rise and fall."
+        },
+        "concept": {
+          "label": "Three groups",
+          "task": "Say why the groups determine the order.",
+          "card": "constructive-counting"
+        },
+        "recognition": {
+          "label": "Double counts",
+          "task": "Decide in which groups the peak and the valley can be.",
+          "card": "uniform-overcount"
+        },
+        "carelessness": {
+          "label": "The order without a valley",
+          "task": "Count the ways that give 1, 2, 3, ..., 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the orders for the numbers 1 to 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-pumac-division-b-combinatorics-5": {
+    "practiceCard": "handshakes-diagonals",
+    "insight": "The girls can't win games that two boys play against each other.",
+    "check": "With 9 people there are 36 games: 21 won by girls and 15 by boys, all among the boys.",
+    "diagnostic": {
+      "question": "Which step in finding the number of people needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All games",
+          "task": "Count the games and split them in the ratio 7 to 5.",
+          "card": "handshakes-diagonals"
+        },
+        "concept": {
+          "label": "The most the girls can win",
+          "task": "Count games with at least one girl."
+        },
+        "carelessness": {
+          "label": "Small cases",
+          "task": "Test the values of n that remain.",
+          "card": "bounding-diophantine"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the games among the boys and compare with the number of games the boys won."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-pumac-division-b-combinatorics-6": {
+    "practiceCard": "symmetry-probability",
+    "insight": "By symmetry there are only a few kinds of regions, and each return starts the same game again.",
+    "check": "With return probability 2/3 the ant explodes with probability 1/3 after each visit, so there are 3 visits on average, the first included.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Kinds of regions",
+          "task": "Draw all ten lines and group the bounded regions.",
+          "card": "symmetry-probability"
+        },
+        "concept": {
+          "label": "Equations",
+          "task": "Write the chance of a return from each kind of region.",
+          "card": "states-recursion-prob"
+        },
+        "carelessness": {
+          "label": "Solving",
+          "task": "Find the chance of a return from a triangle next to the center."
+        },
+        "recognition": {
+          "label": "Counting returns",
+          "task": "Add the chances of at least 1, 2, 3, ... returns.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Follow the ant for the first three seconds and list the regions."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-pumac-division-a-geometry-1": {
+    "practiceCard": "same-base-area-ratio",
+    "insight": "Move the point A along a parallel to the opposite side.",
+    "check": "The side AB is not needed.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Parallel diagonals",
+          "task": "Compare the directions of AC and GE."
+        },
+        "starting": {
+          "label": "Moving a corner",
+          "task": "Replace A with a point at the same distance from GE.",
+          "card": "same-base-area-ratio"
+        },
+        "carelessness": {
+          "label": "The easy triangle",
+          "task": "Compute the area of half the small square.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take AB = s and find the area by taking away right triangles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-pumac-division-a-geometry-3": {
+    "practiceCard": "angle-bisector-theorem",
+    "insight": "Both lengths come from the sides alone.",
+    "check": "AM = CM means that the angle at A is twice the angle at C.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The parts of BC",
+          "task": "Divide BC in the ratio of the other sides.",
+          "card": "angle-bisector-theorem"
+        },
+        "concept": {
+          "label": "The bisector",
+          "task": "Use the formula for the length of a bisector.",
+          "card": "angle-bisector-length"
+        },
+        "carelessness": {
+          "label": "The ratio",
+          "task": "Compute 100 times the ratio."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find cos C and use the law of cosines in triangle AMC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-pumac-division-a-geometry-4": {
+    "practiceCard": "coordinate-bash",
+    "insight": "The points A, C and E form an equilateral triangle, and B is the mirror image of the center.",
+    "check": "x is about 0.577, so M is a little past the middle of AC.",
+    "diagnostic": {
+      "question": "Which step in finding r needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Choose C as the origin with CA and CE as directions.",
+          "card": "coordinate-bash"
+        },
+        "concept": {
+          "label": "The point B",
+          "task": "Find its coordinates from the center of the hexagon."
+        },
+        "recognition": {
+          "label": "Collinear points",
+          "task": "Write the line through M and N."
+        },
+        "carelessness": {
+          "label": "Solving",
+          "task": "Simplify the equation for x and take care of 1/r."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use areas: compare the triangles BCM, MCN and BCN."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-pumac-division-a-geometry-5": {
+    "practiceCard": "regular-octahedron",
+    "insight": "Cut the corners off a cube to get the cuboctahedron.",
+    "check": "The volume 5 sqrt(2)/3 is about 2.36, a bit less than the cube with 2.83.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "From a cube",
+          "task": "See how the solid comes from a cube."
+        },
+        "starting": {
+          "label": "The octahedron",
+          "task": "Find its volume from its side.",
+          "card": "regular-octahedron"
+        },
+        "concept": {
+          "label": "The corners",
+          "task": "Find the volume of one corner piece.",
+          "card": "prism-pyramid-volumes"
+        },
+        "carelessness": {
+          "label": "The ratio",
+          "task": "Square the ratio and multiply by 100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Cut the cuboctahedron into pyramids from its center."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-pumac-division-a-geometry-6": {
+    "practiceCard": "equal-chords-arcs",
+    "insight": "Equal angles in circles of the same size have equal chords.",
+    "check": "AM^2 = 2 * 10 = 20, and 20 + 80 = 100.",
+    "diagnostic": {
+      "question": "Which step in finding x^2 needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Equal chords",
+          "task": "Compare AM and AB with the angle at N.",
+          "card": "equal-chords-arcs"
+        },
+        "starting": {
+          "label": "The foot of the height",
+          "task": "Find where the height from A meets MN."
+        },
+        "concept": {
+          "label": "A right triangle",
+          "task": "Use the diameter MN and the height.",
+          "card": "right-triangle-altitude"
+        },
+        "carelessness": {
+          "label": "The lengths",
+          "task": "Split 10 in the ratio 2 to 3 first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Reflect B in the line AN and use the point on the semicircle. [folded-paper]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-pumac-division-a-geometry-7": {
+    "practiceCard": "two-variable-identities",
+    "insight": "The condition on the areas is exactly the formula for the tangent of a sum.",
+    "check": "For a = b the condition gives a = sqrt(2) - 1 = tan 22.5 degrees.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two lengths",
+          "task": "Name BF and DH and write both areas."
+        },
+        "concept": {
+          "label": "The condition",
+          "task": "Simplify the equation between the areas.",
+          "card": "two-variable-identities"
+        },
+        "recognition": {
+          "label": "Tangents",
+          "task": "Write the tangents of the angles BAF and DAH and of their sum.",
+          "card": "angle-addition"
+        },
+        "carelessness": {
+          "label": "The angle asked for",
+          "task": "Take the sum away from 90 degrees."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Rotate triangle ADH by 90 degrees around A."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-pumac-division-b-geometry-4": {
+    "practiceCard": "rotation-trick",
+    "insight": "A rotation puts the two lengths BF and DH next to each other on one line.",
+    "check": "With BF = 1/4 the condition gives DH = 3/5 and FH = 17/20.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "A rotation",
+          "task": "Move DH next to BF.",
+          "card": "rotation-trick"
+        },
+        "concept": {
+          "label": "Congruent triangles",
+          "task": "Compare the triangles AFH and AFH'.",
+          "card": "triangle-congruence"
+        },
+        "starting": {
+          "label": "Checking with numbers",
+          "task": "Find DH from the condition and the Pythagorean theorem."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the tangents of the angles BAF and DAH."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-pumac-division-a-number-theory-3": {
+    "practiceCard": "difference-of-squares",
+    "insight": "The two factors differ by 2, and together they contain three different primes.",
+    "check": "24 fails because 25 = 5^2, and 30 fails because 29 and 31 are both primes.",
+    "diagnostic": {
+      "question": "Which step in finding the five numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factoring",
+          "task": "Write the number as a product of two numbers that differ by 2.",
+          "card": "difference-of-squares"
+        },
+        "concept": {
+          "label": "Sharing three primes",
+          "task": "Say how the primes can be split between the factors.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "carelessness": {
+          "label": "The list",
+          "task": "Test every even number up to 32."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the products of two odd primes up to 40 and look at their neighbors."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-pumac-division-b-number-theory-5": {
+    "practiceCard": "am-gm",
+    "insight": "Three positive numbers with product 1 can't have a small sum.",
+    "check": "The least sum is 3, for x = y = z.",
+    "diagnostic": {
+      "question": "Which step in finding the solutions needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The product",
+          "task": "Multiply the three fractions."
+        },
+        "concept": {
+          "label": "The least sum",
+          "task": "Bound the sum with AM-GM.",
+          "card": "am-gm"
+        },
+        "carelessness": {
+          "label": "No solutions",
+          "task": "Decide what the sum of no numbers is."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try small numbers and look for the smallest sum."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
