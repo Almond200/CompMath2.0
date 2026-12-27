@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**62 problems filed under a better topic (Claude, 2026-12-27; asked for by the owner).** The topics of the 1,253 HMMT, BMT, AHSME and Duke problems with new brief solutions were compared with their solutions once more. 62 moved: some sat on a broad topic although a narrower one fits, some under a method their solution does not use (2016 HMMT February Combinatorics 4 is about trees in a graph, 1973 AHSME 30 about the area of a circle and the floor function). Only the topics changed. This is the first of the steps still missing on these problems.
+
 **The ratings lowered in November are put back (Claude, 2026-12-27; asked for by the owner).** 1,058 PUMaC, BMT and SMT ratings return to their exact values from just before the audits that began on 2026-11-26, on every copy of a problem. The average goes from 1754 to 2264 for PUMaC (1575 to 2208 for 2016 to 2018), from 2001 to 2307 for BMT and from 1771 to 2093 for SMT.
 - *Why:* a blind test on ten recent AMC and AIME problems showed that Claude's judgments come out too low, by 300 to 450 points on average and more for hard problems. The November cuts came from the same kind of judging. The late problems of PUMaC 2009 to 2017 now average about as much as those of 2018 to 2023, which were hardly cut.
 - *Not put back:* 38 ratings, mostly of problems whose accepted answer changed since.
