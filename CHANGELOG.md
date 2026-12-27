@@ -2,6 +2,12 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Figures for 130 HMMT February geometry problems, and every step of 1,253 problems recorded (Claude, 2026-12-27; asked for by the owner).** The geometry problems of HMMT February 2002 to 2026 with a new brief solution and no printed figure now have one in Solution and topics, unless they need none.
+- *What a figure shows:* only what the statement gives, never a computed answer. Each one checks its own lengths. Where a true drawing would be unreadable (2004 Geometry 10, 2008 Geometry 10, 2011 Algebra and Geometry 12, 2022 Geometry 3), the caption says that it isn't to scale.
+- *No figure:* 24 of them need none, and the register says why. Two have data that no drawing can meet: the hexagon of 2012 Geometry 8 has no inscribed circle, and in 2013 Geometry 9 one angle opens to the other side. Their answers follow the official solutions.
+- *The register:* all 1,253 HMMT, BMT, AHSME and Duke problems now name each step. About 110 figures still say `not done`. So does the rating step of the problems with an author estimate, since the ratings wait for the owner.
+- *Odd ratings:* docs/ODD-RATINGS.md is the new list for ratings that look way off. No rating changed.
+
 **Brief solutions for PUMaC 2008 and 2009 (Claude, 2026-12-27; asked for by the owner).** The last 56 PUMaC problems without a solution (35 different ones and their copies in the other division) have one now, so all 366 are done. Each went through the table in CONVENTIONS §11: solved again and checked against the key, cards and topic compared with the solution, a Mark your mistake follow-up, and an entry in the register. Eleven problems printed without a figure have one. No key and no rating changed; two ratings that look high are listed for the owner. Where the printed question allows two readings (2008 A Geometry 7 and 9, 2009 A Geometry 3), the solution explains both accepted answers.
 
 **The two brief-solution chats have stopped (Claude, 2026-12-27; asked for by the owner).** The owner continues the work in another tool. PLAN.md, "Asked for", says what is done, what comes next and where the notes are, and both rows in WHO-DOES-WHAT.md are free to take.
