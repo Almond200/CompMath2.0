@@ -38,9 +38,11 @@ No rating changes: ratings that look odd are only listed for the owner. Other ch
 **Brief solutions for the problems with none anywhere** (owner, 2026-12-26). 7,549 problems had none on their page or in a textbook lesson, not counting voided ones. The owner's order: HMMT, PUMaC, SMT and BMT, then the rest of the AHSME; the other contests after that. Each gets everything in the table of CONVENTIONS §11, "Finishing a problem" (`tools/add-problems.py --finish`). The problems below have their solution, follow-up and register entry. PUMaC is finished by the table; the other contests in the list still miss some steps.
 
 What is next, in the owner's order:
-1. *The missing steps of the 1,253 HMMT, BMT, AHSME and Duke problems.* Their solutions, cards, topics and follow-ups are done, and AHSME has its figures. Left: figures for the geometry problems of HMMT (about 215), BMT (32) and Duke (13) that print none, unless they need none; and the `steps` in the register, which none of these problems has yet. Ratings are not changed; odd ones are listed for the owner, and nobody has gone through these problems for that yet.
+1. *The missing steps of the 1,253 HMMT, BMT, AHSME and Duke problems* (`claude/solutions-a`). Every problem has its `steps` in the register now, and HMMT February 2002 to 2026 has its figures. Left: figures for about 110 geometry problems of HMMT November, HMMT February 1998 to 2001, BMT and Duke whose `figure` step says `not done`. The rating step of those with an author estimate says `not done`, since the ratings wait for the owner.
 2. *SMT 2011 to 2025* (176 problems). PUMaC is complete.
 3. *New contests:* CMIMC, CHMMC, MMATHS, Girls in Math at Yale, ARML, BmMT, MBMT, Calgary Junior, then the school contests (Pascal, Cayley, Fermat, Utah, Columbus, Lehigh, UMD and others).
+
+Ratings that look way off are listed in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md), for the owner; none is changed.
 
 Notes and drafts that are not in the repository are in the files of the owner's Claude project, in the folder `brief-solutions/`: `STATE.md` says what each one is (checked answers for PUMaC 2008 and 2009, coordinates for HMMT figures, the reasons why 92 AHSME problems need no figure, and the small tools). Solutions written so far:
 - AHSME 1993 to 1999: 60 problems.
