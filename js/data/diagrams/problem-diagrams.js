@@ -7745,6 +7745,96 @@
     return planeFig({ pts: { a: V[0], b: V[1], c: V[2], d: V[3], P, E, F, G, H }, quiet: ["a", "b", "c", "d", "E", "F", "G", "H"], polys: [["a b c d", DIM, ACCS]], circles: [[[0, 0], Math.sqrt(50), ACC, 1.8]], segs: [["E", "F", GLD, 1.8], ["G", "H", GLD, 1.8]], place: { P: [11, -7] }, more: at => [...[E, F, G, H].map(q => dot(at(q), GLD, 4))], cap: "One point P. The feet of its altitudes lie on a circle.", ok: [E, F, G, H].every(q => eq(inner(q, q), 50)) }, 480, 400);
   })();
 
+  // ---- MMATHS ----------------------------------------------------------------------------------
+
+  PROB["2014-mmaths-individual-8"] = (() => {
+    const r = Math.sqrt(39) - Math.sqrt(3), O = [0, 0], A = onC(O, r, -90), C = onC(O, r, 150), B = [A[0] + 6, A[1]], D = secondHit(O, C, B);
+    return planeFig({ pts: { O, A, B, C, D }, circles: [[O, r, ACC, 1.9]], polys: [["A B C", DIM, ACCS]], segs: [["O", "A", FNT, 1.6], ["O", "C", FNT, 1.6]], arcs: [["O", "C", "A", 16, "120°"]], lens: [["A", "B", "6", 1, 12], ["B", "D", "3", 1, 12]], cap: "BA touches the circle at A.", ok: eq(dist(B, D), 3) }, 460, 340);
+  })();
+
+  PROB["2015-mmaths-individual-2"] = (() => {
+    const s = Math.sqrt(3), A = [0, 0], B = [s, 0], C = [s, 1], D = [0, 1], P = [s / 2, 0.5], Q = [2 / s, 0];
+    return planeFig({ pts: { A, B, C, D, P, Q }, polys: [["A B C D", DIM], ["P Q B C", ACC, ACCS]], segs: [["A", "C", DIM, 1.6]], right: [["P", "Q", "A"]], lens: [["A", "B", "√3", 1, 13], ["A", "D", "1", -1, 12]], cap: "PQ is a part of the line ℓ.", ok: eq(inner(sub(Q, P), sub(C, A)), 0) }, 440, 300);
+  })();
+
+  PROB["2019-mmaths-individual-2"] = (() => {
+    const H = [0, 1, 2, 3, 4, 5].map(i => onC([0, 0], 10, 60 * i)), V = H[0], R = onC(V, 20, 35);
+    return planeFig({ pts: { V, R, a: H[1], b: H[2], c: H[3], d: H[4], e: H[5] }, quiet: ["a", "b", "c", "d", "e"], polys: [["V a b c d e", DIM, ACCS]], segs: [["V", "R", GLD, 2]], place: { V: [4, 15] }, lens: [["V", "R", "20", 1, 13], ["b", "a", "10", -1, 12]], cap: "The leash is fixed at V. R is one position of Rover.", ok: eq(dist(V, H[1]), 10) }, 460, 330);
+  })();
+
+  PROB["2020-mmaths-individual-7"] = (() => {
+    const A = [0, 6], B = [0, 0], C = [12, 0], D = [3, 0], E = [7.5, 2.25];
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C", DIM, ACCS]], segs: [["A", "D", ACC, 1.8], ["D", "E", GLD, 2]], right: [["B", "A", "C"], ["D", "A", "E"]], lens: [["A", "B", "6", 1, 13]], cap: "DE and EC are equal.", ok: eq(dist(D, E), dist(E, C)) && eq(inner(sub(A, D), sub(E, D)), 0) }, 480, 300);
+  })();
+
+  PROB["2020-mmaths-individual-11"] = (() => {
+    const s = Math.sqrt(5), A = [0, 3 * s], B = [-2, 0], C = [6, 0], D = [0, 0], M = [2, 0], E = foot(M, A, B), F = foot(M, A, C), P = [2, 12 * s / 11];
+    return planeFig({ pts: { A, B, C, D, M, E, F, P }, circles: [[[1, 1.5 * s], 3.5, FNT, 1.6]], polys: [["A B C", DIM, ACCS]], segs: [["A", "D", FNT, 1.6], ["M", "E", FNT, 1.6], ["M", "F", FNT, 1.6], ["E", "P", ACC, 1.8], ["F", "P", ACC, 1.8], ["M", "P", GLD, 2]], lens: [["A", "B", "7", 1, 12], ["A", "C", "9", -1, 12]], place: { E: [-12, 3], M: [4, 15], D: [-2, 15] }, cap: "D, E and F lie on the circle with diameter AM.", ok: eq(dist(E, [1, 1.5 * s]), 3.5) && eq(dist(F, [1, 1.5 * s]), 3.5) }, 440, 420);
+  })();
+
+  PROB["2021-mmaths-individual-3"] = (() => {
+    const nm = ["A", "B", "C", "D", "E", "F"], H = nm.map((_, i) => onC([0, 0], 6, 120 - 60 * i)), sq = [["H", "G"], ["J", "I"], ["L", "K"], ["N", "M"], ["P", "O"], ["R", "Q"]], pts = {}, polys = [["A B C D E F", DIM, ACCS]];
+    nm.forEach((k, i) => { pts[k] = H[i]; });
+    nm.forEach((k, i) => { const p = H[i], q = H[(i + 1) % 6], m = mul(add(p, q), 0.5), u = mul(m, 6 / dist(m, [0, 0])); pts[sq[i][0]] = add(p, u); pts[sq[i][1]] = add(q, u); polys.push([`${k} ${nm[(i + 1) % 6]} ${sq[i][1]} ${sq[i][0]}`, ACC]); });
+    polys.push(["H G J I L K N M P O R Q", GLD]);
+    const inn = Object.fromEntries(nm.map((k, i) => [k, mul(H[i], -13 / 6)].map((v, j) => j ? [v[0], -v[1]] : v)));
+    return planeFig({ pts, polys, place: inn, lens: [["A", "B", "6", -1, 12]], cap: "The dodecagon is drawn in gold.", ok: eq(dist(pts.G, pts.J), 6) && eq(dist(pts.H, pts.G), 6) }, 460, 460);
+  })();
+
+  PROB["2021-mmaths-individual-10"] = (() => {
+    const B = [0, 0], C = [20, 0], x = (400 + 196 - 676) / 40, A = [x, Math.sqrt(196 - x * x)], I = mul(add(add(mul(A, 20), mul(B, 26)), mul(C, 14)), 1 / 60), O = circumcenterOf(A, B, C), R0 = dist(O, A), P = lineInt(O, I, A, B), Q = lineInt(O, I, A, C), u = mul(sub(O, I), 1 / dist(O, I)), n = [-u[1], u[0]];
+    const p = inner(sub(P, O), u), q = inner(sub(Q, O), u), k = R0 * R0 * (p + q) / (p * q + R0 * R0), h = Math.sqrt(R0 * R0 - k * k), cand = [1, -1].map(s => add(O, add(mul(u, k), mul(n, s * h)))), R = cand.find(r => r[1] > 0), w = circumcenterOf(P, Q, R);
+    return planeFig({ pts: { A, B, C, O, I, P, Q, R }, circles: [[O, R0, FNT, 1.7], [w, dist(w, P), ACC, 1.8]], polys: [["A B C", DIM, ACCS]], segs: [[p < q ? "P" : "Q", "O", GLD, 1.8], [p < q ? "Q" : "P", "O", GLD, 1.8], ["R", "B", FNT, 1.6], ["R", "C", FNT, 1.6]], lens: [["B", "C", "20", 1, 13]], cap: "The circle through P, Q and R touches the circumcircle at R.", ok: eq(dist(R, C), 4 * dist(R, B)) }, 480, 420);
+  })();
+
+  PROB["2021-mmaths-individual-12"] = (() => {
+    const A = [0, 0, 0], B = [1, 0, 0], C = [0.5, Math.sqrt(3) / 2, 0], D = [0.5, Math.sqrt(3) / 6, Math.sqrt(2 / 3)], rf = (P, U, V, W) => P.map((v, i) => 2 * (U[i] + V[i] + W[i]) / 3 - v), X = rf(A, B, C, D), Y = rf(B, A, C, D), Z = rf(C, A, B, D);
+    const { Pj } = projector([85, 275], 145, [1, 0.1], [0.42, -0.34]), q = { A, B, C, D, X, Y, Z }, p = Object.fromEntries(Object.entries(q).map(([k, v]) => [k, Pj(v)])), off = { A: [-10, 12], B: [8, 14], C: [16, 6], D: [2, -12], X: [15, -3], Y: [-14, -4], Z: [-14, 6] };
+    return wrap(440, 400, [...["AB", "BC", "CA", "DA", "DB", "DC"].map(e => seg(p[e[0]], p[e[1]], FNT, 1.6)), ...["AY", "AZ", "BX", "BZ", "CX", "CY"].map(e => seg(p[e[0]], p[e[1]], DIM, 1.8)), poly([p.X, p.Y, p.Z], ACC, 2, ACCS), ...Object.keys(p).flatMap(k => [dot(p[k], DIM, 3), txt(add(p[k], off[k]), k, DIM, 13)]), cap(440, 400, "X, Y and Z are the mirror images of A, B and C." + MM(eq(Math.hypot(...X.map((v, i) => v - B[i])), 1)))]);
+  })();
+
+  PROB["2022-mmaths-individual-2"] = (() => {
+    const A = [0, 3], B = [0, 0], C = [4, 0], D = [0, -3], E = [0, 6], F = [8, 0], G = [-4, 0], H = [-4, 6], I = [8, -3];
+    return planeFig({ pts: { A, B, C, D, E, F, G, H, I }, polys: [["E F I D G H", ACC, ACCS], ["A B C", DIM, GLDS]], segs: [["D", "E", FNT, 1.6], ["G", "F", FNT, 1.6], ["H", "I", FNT, 1.6]], lens: [["A", "B", "3", 1, 11], ["B", "C", "4", 1, 11], ["A", "C", "5", -1, 11]], place: { A: [12, -6], B: [-10, 14], C: [6, 15] }, cap: "The hexagon and the triangle ABC in its middle.", ok: eq(dist(H, C), 2 * dist(A, C)) }, 480, 380);
+  })();
+
+  PROB["2023-mmaths-individual-4"] = (() => {
+    const h = (r, a) => [0, 1, 2, 3, 4, 5].map(i => onC([0, 0], r, a + 60 * i)), P = h(1, 0), Q = h(1, 15);
+    return planeFig({ pts: { a: P[0], b: P[1], c: P[2], d: P[3], e: P[4], f: P[5], O: [0, 0] }, quiet: ["a", "b", "c", "d", "e", "f", "O"], polys: [["a b c d e f", DIM, ACCS]], far: [[0, 1], [0, -1]], more: at => [poly(Q.map(at), GLD, 2, "none")], cap: "One position of the two hexagons.", ok: eq(dist(P[0], P[1]), 1) }, 380, 390);
+  })();
+
+  PROB["2023-mmaths-individual-9"] = (() => {
+    const A = [5, 9 * Math.sqrt(3)], u = onC([0, 0], 1, 240), v = onC([0, 0], 1, 300), B = add(A, mul(u, 10)), C = add(A, mul(v, 18)), D = mul(add(B, C), 0.5), E = add(A, mul(v, 5)), F = add(A, mul(u, 9));
+    return planeFig({ pts: { A, B, C, D, E, F }, polys: [["A B C", DIM], ["D E F", ACC, ACCS]], arcs: [["A", "B", "C", 20, "60°"]], place: { F: [2, -11], B: [-9, 11] }, lens: [["B", "F", "1", -1, 9], ["E", "C", "13", -1, 13]], cap: "D is the midpoint of BC.", ok: eq(dist(D, E), dist(E, F)) && eq(dist(D, F), dist(E, F)) }, 420, 440);
+  })();
+
+  PROB["2023-mmaths-individual-12"] = (() => {
+    const T = d => { const B = d * deg, A = 75 * deg, C = Math.PI - A - B, c = Math.sin(C), x = c * Math.cos(B), y = c * Math.sin(B), a = Math.sin(A), D = (a + c - Math.sin(B)) / 2; return [Math.atan2(y, x) * 0 + Math.atan2(y, x - D), x, y, a, D, c]; };
+    let lo = 2, hi = 100; const f = d => { const [, x, y, , D] = T(d), u = [-x, -y], w = [D - x, -y]; return Math.acos(inner(u, w) / Math.hypot(...u) / Math.hypot(...w)) / deg - 45; }; const s0 = Math.sign(f(lo)); for (let i = 0; i < 80; i++) { const m = (lo + hi) / 2; if (Math.sign(f(m)) === s0) lo = m; else hi = m; }
+    const [, x, y, a, dx] = T(lo), k = 10, A = [x * k, y * k], B = [0, 0], C = [a * k, 0], D = [dx * k, 0], I = incenterOf(A, B, C), r = I[1], E = foot(I, A, C), F = foot(I, A, B), D2 = [D[0], 2 * r], g = secondHit(I, D, A), P = sub(mul(I, 2), g);
+    return planeFig({ pts: { A, B, C, D, E, F, I, P, d: D2 }, names: { d: "D′" }, place: { d: [0, 16] }, circles: [[I, r, ACC, 1.8]], polys: [["A B C", DIM, ACCS]], segs: [["A", "D", FNT, 1.6], ["P", "D", FNT, 1.6]], right: [["D", "A", "P"]], cap: "D′, E, F, I and P lie on the hyperbola.", ok: eq(dist(P, I), r) && eq(inner(sub(A, D), sub(P, D)), 0) }, 440, 420);
+  })();
+
+  PROB["2024-mmaths-individual-4"] = (() => {
+    const h = Math.sqrt(3) / 2, A = [0.5, h], B = [0, 0], C = [1, 0], M = [0.5, 0];
+    return planeFig({ pts: { A, B, C, M }, polys: [["A B C", DIM, ACCS]], cap: "M is the midpoint of BC.", ok: eq(dist(A, B), 1) }, 380, 350);
+  })();
+
+  PROB["2024-mmaths-individual-8"] = (() => {
+    const r = 2.5, A = [0, 0], B = [4, 0], x = 4 - Math.sqrt(50), P = [x, r], Q = [x, -r];
+    return planeFig({ pts: { A, B, p: P, q: Q }, quiet: ["p", "q"], circles: [[A, 9, DIM, 1.9], [B, 5, ACC, 1.9], [P, r, GLD, 1.9], [Q, r, GLD, 1.9]], cap: "One position. The two equal circles can be larger.", ok: eq(dist(P, B), 5 + r) && dist(P, A) < 9 - r }, 400, 420);
+  })();
+
+  PROB["2024-mmaths-individual-12"] = (() => {
+    const t = Math.acos((2 * Math.sqrt(3) + Math.sqrt(37)) / 10), Bb = Math.PI / 3 + t, c = 5 * Math.sin(Math.PI / 3 - t) / Math.sin(Math.PI / 3), A = [c * Math.cos(Bb), c * Math.sin(Bb)], B = [0, 0], C = [5, 0], b = mirror(B, A, C), g = mirror(C, A, B), a = lineInt(B, g, C, b), H = lineInt(A, foot(A, B, C), B, foot(B, A, C)), D = lineInt(a, H, B, C);
+    return planeFig({ pts: { A, B, C, H, D, a, b, g }, names: { a: "A′", b: "B′", g: "C′" }, polys: [["A B C", DIM, ACCS]], segs: [["a", "g", FNT, 1.6], ["a", "b", FNT, 1.6], ["A", "g", FNT, 1.5], ["A", "b", FNT, 1.5], ["a", "H", GLD, 1.9]], place: { D: [-8, 13] }, cap: "B′ and C′ are the mirror images of B and C.", ok: eq(dist(a, D), 4) }, 480, 440);
+  })();
+
+  PROB["2025-mmaths-individual-3"] = (() => {
+    const A = [0, 0], B = onC(A, 55, 65), D = [45, 0], C = add(B, D), E = [55, 0];
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C D", DIM, ACCS]], segs: [["A", "E", DIM, 1.9], ["B", "E", ACC, 1.9]], arcs: [["B", "A", "E", 20, ""], ["B", "E", "C", 26, ""]], lens: [["A", "B", "55", -1, 13], ["B", "C", "45", -1, 12]], cap: "BE cuts the angle ABC in half.", ok: eq(dist(A, E), dist(A, B)) }, 460, 380);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {

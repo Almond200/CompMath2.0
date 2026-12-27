@@ -59225,5 +59225,1232 @@
       "elo": 2050,
       "reason": "Keep 2050: four quarter turns."
     }
+  },
+  "2014-mmaths-individual-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the signs of the factors.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2014_individual_solutions.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-mmaths-individual-2": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the sums for every X; 17 is the first one with 29.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2014_individual_solutions.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-mmaths-individual-5": {
+    "subject": "geometry",
+    "verification": "Compared as decimals: both forms are 199.49874.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: a right triangle cut by lines parallel to one leg, described in full in the text"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2014_individual_solutions.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-mmaths-individual-8": {
+    "subject": "geometry",
+    "verification": "In coordinates BC = 12.000 and the angle BAC is 120 degrees for this radius.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2014_individual_solutions.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-mmaths-individual-11": {
+    "subject": "combinatorics",
+    "verification": "A computer turned three balls at random one million times: 0.8797, and 95/108 is 0.8796.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2014_individual_solutions.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-mmaths-individual-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand with a = 5 and a = 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2015_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-mmaths-individual-2": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the areas are 0.866 and 0.289, and their difference is 0.577.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2015_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-mmaths-individual-5": {
+    "subject": "geometry",
+    "verification": "A computer tested two million random points: 1465.8, and the exact value is 1464.1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: a box and the layer around it, counted piece by piece"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2015_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-mmaths-individual-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand. Without the number 1000 (the words \"less than 1000\") the value is 3742004/998001, which is accepted too.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2015_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-mmaths-individual-2": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 1008 times 3 is 3024.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: two balls that touch, described by their centers"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2016_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-mmaths-individual-12": {
+    "subject": "number theory",
+    "verification": "A computer tested every x from -3 to 20000; only -3 gives a cube.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2016_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mmaths-individual-2": {
+    "subject": "algebra",
+    "verification": "A computer tried all multiples of 1/4 from -50 to 100; it found -9, 6 and 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2018_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mmaths-individual-9": {
+    "subject": "combinatorics",
+    "verification": "A computer solved it step by step with exact fractions: 5/28.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2018_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mmaths-individual-11": {
+    "subject": "combinatorics",
+    "verification": "A computer went through all possible final amounts and found 34 rankings.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2018_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mmaths-individual-1": {
+    "subject": "number theory",
+    "verification": "Checked by hand in both directions, 10 hours behind and 2 hours ahead.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2019_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mmaths-individual-2": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the three sectors have the angles 240, 60 and 60 degrees and do not overlap.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2019_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mmaths-individual-3": {
+    "subject": "combinatorics",
+    "verification": "A computer listed the 216 rolls: 10 have the sum 6, and 6 of them show different numbers.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2019_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mmaths-individual-10": {
+    "subject": "number theory",
+    "verification": "A computer tried all n below 3000, which covers every case; the largest value is 650.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2019_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mmaths-individual-11": {
+    "subject": "geometry",
+    "verification": "A computer listed all triangulations for 5 to 10 sides; the numbers are 5, 12, 28, 64, 144 and 320, as in the formula.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: triangulations of a polygon with 2019 sides, counted and not drawn"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2019_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-mmaths-individual-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: every three neighbors of 643643643 add up to 13.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2020_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-mmaths-individual-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand: DE = 5.03, AD = 6.71 and AE = 8.39, and 5.03^2 + 6.71^2 = 8.39^2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2020_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-mmaths-individual-11": {
+    "subject": "geometry",
+    "verification": "A computer found P with exact roots from the two bisectors: (2, 12 root 5 / 11).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2020_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-mmaths-individual-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 100 times 1/2 times 1 times 3/2 is 75.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2021_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-mmaths-individual-3": {
+    "subject": "geometry",
+    "verification": "Checked by hand; the twelve sides are equal and all angles are 150 degrees.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2021_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-mmaths-individual-4": {
+    "subject": "combinatorics",
+    "verification": "A computer went through the three statements: 13, 17, 37, 79, then 13, 17, 37, then 13.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-mmaths-individual-7": {
+    "subject": "algebra",
+    "verification": "A computer tested all 495 choices, once with the roots and once with neighbors: 108 both times.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2021_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-mmaths-individual-8": {
+    "subject": "combinatorics",
+    "verification": "A computer solved the equations for all 18 states: 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2021_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-mmaths-individual-9": {
+    "subject": "algebra",
+    "verification": "A computer tried all roots for primes below 700: P(0) = 9, 289 and 332929.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2021_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-mmaths-individual-10": {
+    "subject": "geometry",
+    "verification": "A computer found both touching circles in coordinates; the one on the arc BAC gives RC/RB = 4.0000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2021_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-mmaths-individual-12": {
+    "subject": "geometry",
+    "verification": "A computer added the signed volumes in coordinates: 0.5587017, which is 32 root 2 / 81.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2021_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2500,
+      "elo": 2500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-mmaths-individual-2": {
+    "subject": "geometry",
+    "verification": "The area was also found from the coordinates of the six points: 78.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2022_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-mmaths-individual-4": {
+    "subject": "combinatorics",
+    "verification": "A computer followed the statements: 25, 36, 49, 81 and then 36.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-mmaths-individual-6": {
+    "subject": "combinatorics",
+    "verification": "A computer went through all 256 pairs: 56 of them, which is 7/32.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2022_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-mmaths-individual-9": {
+    "subject": "algebra",
+    "verification": "A computer took m = 10 million: 1/product is 1, 1, 2, 3, 5, 8, 13, 21, 34, and it saw that the product grows with m.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2022_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-mmaths-individual-10": {
+    "subject": "number theory",
+    "verification": "A computer tested all products of at least three distinct primes below 400; the first that works is 105.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-mmaths-individual-11": {
+    "subject": "algebra",
+    "verification": "A computer put w and k in; all three imaginary parts are -0.7486144.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2022_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-mmaths-individual-1": {
+    "subject": "combinatorics",
+    "verification": "A computer followed both statements; only 77 is left.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-mmaths-individual-2": {
+    "subject": "combinatorics",
+    "verification": "A computer went through all 32 colorings of the five squares: 24 of them, which is 3/4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2023_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-mmaths-individual-3": {
+    "subject": "number theory",
+    "verification": "A computer tried all u and v between -99 and 98: 2 pairs.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2023_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-mmaths-individual-4": {
+    "subject": "geometry",
+    "verification": "A computer found the union for 601 angles; the largest is at 30 degrees, and the difference is 0.186533.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2023_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-mmaths-individual-9": {
+    "subject": "geometry",
+    "verification": "A computer solved for the triangle in coordinates: AB = 10, AC = 18, and all three sides of DEF have the square 61.000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2023_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-mmaths-individual-11": {
+    "subject": "geometry",
+    "verification": "A computer moved the set of squares 100 times and found 70401; for 3 to 12 moves the numbers also match the formula.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-mmaths-individual-12": {
+    "subject": "geometry",
+    "verification": "A computer built the triangle, fitted the conic through the five points and found the angle 82.5000 degrees.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2023_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2800,
+      "elo": 2800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-mmaths-individual-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 16128 divided by 168 is 96.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2024_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-mmaths-individual-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand with f(x) = 1/x.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2024_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-mmaths-individual-4": {
+    "subject": "geometry",
+    "verification": "A computer tested one million random points in the triangle: area 0.21654, and root 3 / 8 is 0.21651.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2024_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-mmaths-individual-7": {
+    "subject": "algebra",
+    "verification": "Checked by hand: for x = 1 the pair is 2/3 + 1/3 = 1, and for y = 1 it is 3/4 + 1/4 = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2024_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-mmaths-individual-8": {
+    "subject": "geometry",
+    "verification": "A computer solved the limit case for the arc of centers: 3.6734694, which is 180/49, and both touching conditions hold.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2024_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-mmaths-individual-9": {
+    "subject": "combinatorics",
+    "verification": "Computed with exact fractions: 2048 times 2871/4096 is 2871/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2024_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-mmaths-individual-11": {
+    "subject": "geometry",
+    "verification": "A computer searched for the smallest value; its square is 66.000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: two points in space on opposite sides of a plane, given by coordinates"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-mmaths-individual-12": {
+    "subject": "geometry",
+    "verification": "A computer built the triangle in coordinates: A'D = 4.0000 and the area is 9.546864.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2024_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2500,
+      "elo": 2500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-mmaths-individual-3": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the angles in the rhombus with side 55.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2025_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-mmaths-individual-4": {
+    "subject": "combinatorics",
+    "verification": "A computer followed all sentences with the 90 two-digit numbers; only 63 and 28 are left.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-mmaths-individual-6": {
+    "subject": "algebra",
+    "verification": "A computer found the roots (sizes 0.739, 0.823, 0.823) and the sum 2.000000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-mmaths-individual-9": {
+    "subject": "algebra",
+    "verification": "Checked by hand; the argument uses only the two equations for n = k and n = k - 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2025_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-mmaths-individual-10": {
+    "subject": "combinatorics",
+    "verification": "A computer played 40000 random starts with the stacks: 0.418. A second test with one million samples and the worst-shirt rule gave 0.4226. 19/45 is 0.4222.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2025_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-mmaths-individual-11": {
+    "subject": "number theory",
+    "verification": "A computer checked the inequality for all n below 3000; below 60 there is equality exactly for the primes and 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2500,
+      "elo": 2500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   }
 }
