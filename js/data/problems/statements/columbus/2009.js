@@ -150,7 +150,7 @@ What is $3\#7$ ?
 
 (A) $\dfrac{9-3\sqrt2}7$  (B) $\dfrac{7-3\sqrt2}9$  (C) $\dfrac{9-2\sqrt3}7$  (D) $\dfrac{6-3\sqrt2}5$  (E) $\dfrac{3\sqrt2-\sqrt2}4$`, u: "https://www.columbusstate.edu/math/_docs/tournament/2009individual.pdf" },
 "2009-columbus-state-tournament-44": { s: String.raw`Let $r_1,r_2,\ldots,r_n$ be $n$ positive integers, not necessarily distinct, such that
-$$(x+r_1)(x+r_2)\cdots(x+r_n)=2009=x^n+56x^{n-1}+\cdots+2009.$$
+$$(x+r_1)(x+r_2)\cdots(x+r_n)=x^n+56x^{n-1}+\cdots+2009.$$
 What is the value of $n$ ?
 
 (A) $4$  (B) $20$  (C) $73$  (D) $758$  (E) $2009$`, u: "https://www.columbusstate.edu/math/_docs/tournament/2009individual.pdf" },

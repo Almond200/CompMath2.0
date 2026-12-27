@@ -10,7 +10,7 @@ Object.assign(window.MATH_STATEMENTS = window.MATH_STATEMENTS || {}, {
 "2008-columbus-state-tournament-3": { s: String.raw`What are the last two digits of $5^{2008}$.
 
 (A) $75$  (B) $65$  (C) $35$  (D) $25$  (E) $15$`, u: "https://www.columbusstate.edu/math/_docs/tournament/Test_2008.pdf" },
-"2008-columbus-state-tournament-4": { s: String.raw`Little Billy's score on this year Columbus State Invitation Mathematics Tournament test is $410$. (See the rule on the first page.) His score would be $32$ if he had been given $+2$ points for each correct answer, $-1$ point for each incorrect answer, $0$ for each left blank, and an initial score of $0$. How many did he leave blank?
+"2008-columbus-state-tournament-4": { s: String.raw`Little Billy's score on this year Columbus State Invitation Mathematics Tournament test is $410$. (See the rule on the first page: the test has $50$ questions and an initial score of $+200$, with $+12$ for each correct answer, $-3$ for each incorrect answer, and $0$ for each left blank.) His score would be $32$ if he had been given $+2$ points for each correct answer, $-1$ point for each incorrect answer, $0$ for each left blank, and an initial score of $0$. How many did he leave blank?
 
 (A) $10$  (B) $15$  (C) $25$  (D) $26$  (E) $30$`, u: "https://www.columbusstate.edu/math/_docs/tournament/Test_2008.pdf" },
 "2008-columbus-state-tournament-5": { s: String.raw`It takes $40$ minutes for Moe to paint a room alone and it takes $60$ minutes for Joe to paint the same room alone. If they decide to paint the room together, how long will it take them to paint one-third of the room?

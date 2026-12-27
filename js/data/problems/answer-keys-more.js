@@ -1383,7 +1383,7 @@ window.MATH_EXTRA_KEYS = {
   "2008-columbus-state-tournament-3": "D",
   "2008-columbus-state-tournament-30": "E",
   "2008-columbus-state-tournament-31": "D",
-  "2008-columbus-state-tournament-32": "B",
+  "2008-columbus-state-tournament-32": "A",
   "2008-columbus-state-tournament-33": "A",
   "2008-columbus-state-tournament-34": "C",
   "2008-columbus-state-tournament-35": "D",
