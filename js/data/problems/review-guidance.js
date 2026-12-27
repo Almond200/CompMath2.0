@@ -124101,5 +124101,2074 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2009-arml-individual-1": {
+    "practiceCard": "age-problems",
+    "insight": "The sum of the three ages is 7 times the youngest one, and this must be a prime.",
+    "check": "The children were 1, 2 and 4 and are now 8, 9 and 11.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the ages needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Back then",
+          "task": "Write the three ages with the youngest one.",
+          "card": "age-problems"
+        },
+        "recognition": {
+          "label": "A prime",
+          "task": "What does the sum say about p?"
+        },
+        "carelessness": {
+          "label": "Today",
+          "task": "Add the years for all three children."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the ratio were 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-arml-individual-4": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Write the area of the triangle in two ways.",
+    "check": "For equal legs of length 120 the bisector foot is 60 from both, and 1/120 + 1/120 = 1/60.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the reciprocals needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The bisector",
+          "task": "What do you know about PR and PS?"
+        },
+        "recognition": {
+          "label": "Two areas",
+          "task": "Write the area of BEN as one triangle and as two.",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide so that the reciprocals appear.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find BE and BN with EN = 221."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-arml-individual-5": {
+    "practiceCard": "change-of-base",
+    "insight": "Write everything with base 2 and give the inner logarithms a name.",
+    "check": "log_4 of root 2 is 1/4, and log_4 of 1/4 is -1.",
+    "diagnostic": {
+      "question": "Which step in solving the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base 2",
+          "task": "Write the logarithms with base 4 as logarithms with base 2.",
+          "card": "change-of-base"
+        },
+        "carelessness": {
+          "label": "One unknown",
+          "task": "Find an equation for the outer logarithm and go back.",
+          "card": "log-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it with bases 2 and 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-arml-individual-6": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "Each lowered exponent removes certain numbers from the list; count what is removed.",
+    "check": "Losing nothing leaves k itself, which is divisible by all 30.",
+    "diagnostic": {
+      "question": "Which step in counting the divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Write the least common multiple with its prime powers.",
+          "card": "lcm-common-multiples"
+        },
+        "recognition": {
+          "label": "One change",
+          "task": "Which numbers are lost if one exponent gets smaller?"
+        },
+        "carelessness": {
+          "label": "Two numbers",
+          "task": "Combine the changes so that exactly two numbers are lost.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many divisors are divisible by exactly 29 of the numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-arml-individual-9": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "The sum of the reciprocals is half of the surface divided by the volume.",
+    "check": "The radius does not have to be found.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Formulas",
+          "task": "Write the volume and the surface.",
+          "card": "prism-pyramid-volumes"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide the surface by the volume."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for a volume of 2 and a surface of 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-individual-3": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "The two triangles over opposite sides overlap, and the overlap of their heights is a diagonal.",
+    "check": "The area is about 0.27.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Heights",
+          "task": "Where are P and R on the middle line of the square?",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "The diagonal",
+          "task": "How long is PR?"
+        },
+        "carelessness": {
+          "label": "The area",
+          "task": "What kind of quadrilateral is PQRS?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area if the triangles are drawn outside of the square?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-individual-5": {
+    "practiceCard": "figure-symmetries",
+    "insight": "Mirror lines make equal pieces, and all curved pieces cancel.",
+    "check": "The corner (4, 3) is inside the circle, since its distance from the center is 5.",
+    "diagnostic": {
+      "question": "Which step in finding the combination of areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Mirror",
+          "task": "Add the mirror images of both lines.",
+          "card": "figure-symmetries"
+        },
+        "recognition": {
+          "label": "Pieces",
+          "task": "Write each region as a sum of the pieces.",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "Combine",
+          "task": "What is left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the result for the lines x = 1 and y = 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-individual-8": {
+    "practiceCard": "figure-symmetries",
+    "insight": "Vertical angles have a common bisector, so the distance is twice the way from G to one incenter.",
+    "check": "cos 15 is (root 6 + root 2)/4, and the distance is about 0.536.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Symmetry",
+          "task": "Where is G, and how are the two triangles related?",
+          "card": "figure-symmetries"
+        },
+        "recognition": {
+          "label": "Angles",
+          "task": "Find all angles of triangle AGE.",
+          "card": "angle-addition"
+        },
+        "concept": {
+          "label": "The bisector",
+          "task": "Why do both incenters and G lie on one line?"
+        },
+        "carelessness": {
+          "label": "Lengths",
+          "task": "Find AG and then the distance from G to the incenter.",
+          "card": "half-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the radius of the two incircles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-individual-2": {
+    "practiceCard": "tangent-facts",
+    "insight": "A circle that touches both arms of an angle has its center on the bisector.",
+    "check": "The tangent point on AB is 12 from B, so 1 from A, and r^2 + 1 = (5 - r)^2 gives r = 2.4 too.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two tangents",
+          "task": "What does it mean for M that the circle touches AB and BC?",
+          "card": "tangent-facts"
+        },
+        "carelessness": {
+          "label": "Divide the side",
+          "task": "Find AB and the parts of AC.",
+          "card": "angle-bisector-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the radius of the circle with its center on BC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-individual-4": {
+    "practiceCard": "same-base-area-ratio",
+    "insight": "A quarter of the rectangle is one of the n slices of the polygon.",
+    "check": "n is even, so opposite sides exist.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The center",
+          "task": "Where is the center of the rectangle?"
+        },
+        "recognition": {
+          "label": "One slice",
+          "task": "What part of the rectangle is the triangle with the center and one side?",
+          "card": "same-base-area-ratio"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many such triangles make the polygon?",
+          "card": "regular-polygon-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the square with four corners of the 40-gon?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-individual-6": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Dividing the equations shows that a, b and d are fixed multiples of one number.",
+    "check": "k = 1: (3, 2, 2000, 6) gives 12000, 24000 and 36000.",
+    "diagnostic": {
+      "question": "Which step in counting the quadruples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "Which ratios do the equations give?"
+        },
+        "recognition": {
+          "label": "One number",
+          "task": "Write a, b and d with one integer k."
+        },
+        "carelessness": {
+          "label": "Squares",
+          "task": "Which squares divide 2000? Think of negative numbers too.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of the quadruples have only positive numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-individual-7": {
+    "practiceCard": "arithmetic-series",
+    "insight": "The factor n + 1 cancels, and a linear equation is left.",
+    "check": "For n = 14 the first fraction is 40 times 22.5 over 66 times 37.5, that is 900/2475 = 4/11.",
+    "diagnostic": {
+      "question": "Which step in finding the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Number of terms",
+          "task": "How many numbers are in each sum?",
+          "card": "arithmetic-series"
+        },
+        "recognition": {
+          "label": "Find n",
+          "task": "Cancel and solve."
+        },
+        "carelessness": {
+          "label": "The second fraction",
+          "task": "Add both sums and simplify."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the second fraction for general n."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-individual-9": {
+    "practiceCard": "arithmetic-series",
+    "insight": "First the difference as large as possible, then move the whole list up.",
+    "check": "The middle answer is 502 = 5 + 7 times 71.",
+    "diagnostic": {
+      "question": "Which step in finding the largest sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Steps",
+          "task": "How many steps are there from the first to the last answer?"
+        },
+        "recognition": {
+          "label": "The difference",
+          "task": "What is the largest possible difference?"
+        },
+        "carelessness": {
+          "label": "Move up",
+          "task": "How large can the answers be? Add them.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible sum with this difference?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-individual-2": {
+    "practiceCard": "joined-shapes-perimeter",
+    "insight": "The perimeter is the sum of all sides minus twice every shared length.",
+    "check": "Both kinds of squares reach the same maximum 32.",
+    "diagnostic": {
+      "question": "Which step in finding the largest perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Areas",
+          "task": "Write 41 as a sum of three squares."
+        },
+        "recognition": {
+          "label": "Shared sides",
+          "task": "How much do neighboring squares share?",
+          "card": "joined-shapes-perimeter"
+        },
+        "carelessness": {
+          "label": "Which in the middle",
+          "task": "Compare all orders.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest perimeter?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-individual-3": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "A chord as long as the radius gives an equilateral triangle.",
+    "check": "The area is 1/8 of the area of the equilateral triangle, root 3 / 4.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The big triangle",
+          "task": "What is special about triangle OAB?",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "The small triangle",
+          "task": "Find its angles and its legs.",
+          "card": "special-right-triangles"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the length OP."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-individual-10": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "The bisector theorem and the height give one short relation, x^2 = 7c.",
+    "check": "AC = 146 is less than 2 times 343.",
+    "diagnostic": {
+      "question": "Which step in finding AC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Names",
+          "task": "Use the symmetry of the figure and name the parts of AC.",
+          "card": "isosceles-triangle"
+        },
+        "recognition": {
+          "label": "A bisector",
+          "task": "In which triangle is the second trisector a bisector?",
+          "card": "angle-bisector-theorem"
+        },
+        "concept": {
+          "label": "Squares",
+          "task": "Write AB^2 - BD^2 with the parts of AC.",
+          "card": "stewarts-theorem"
+        },
+        "carelessness": {
+          "label": "Integers",
+          "task": "Find x and AC, and use that AC is an integer."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for AB - BD = 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-individual-2": {
+    "practiceCard": "counting-shapes",
+    "insight": "Count all squares and take away those that need the missing piece.",
+    "check": "For k = 4 every one of the 16 squares covers the center.",
+    "diagnostic": {
+      "question": "Which step in counting the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All squares",
+          "task": "Count the squares of each size in a full grid.",
+          "card": "counting-shapes"
+        },
+        "recognition": {
+          "label": "The hole",
+          "task": "How many squares of each size cover the center?"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Take them away.",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a 5 by 5 bar."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-individual-3": {
+    "practiceCard": "composing-transformations",
+    "insight": "The second hexagon is a shifted copy, and the part cut off is a strip of constant width.",
+    "check": "18 is less than 24, so G is on the side AB.",
+    "diagnostic": {
+      "question": "Which step in finding LF needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A shift",
+          "task": "How does the second hexagon come from the first one?",
+          "card": "composing-transformations"
+        },
+        "recognition": {
+          "label": "The strip",
+          "task": "Which part of the first hexagon is not covered, and what is its area?",
+          "card": "parallelogram-area"
+        },
+        "carelessness": {
+          "label": "Half",
+          "task": "Compare with the area of the hexagon.",
+          "card": "regular-hexagon-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which shift is a third of the hexagon covered?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-individual-6": {
+    "practiceCard": "angle-chord-secant",
+    "insight": "Angles between chords of a regular polygon come in steps of 180/n degrees.",
+    "check": "One step is 3 degrees for n = 60, and 159 = 53 times 3.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Arcs",
+          "task": "How is the angle of two chords connected with the arcs?",
+          "card": "angle-chord-secant"
+        },
+        "recognition": {
+          "label": "Steps",
+          "task": "Which angles are possible in an n-gon?",
+          "card": "inscribed-angle-theorem"
+        },
+        "carelessness": {
+          "label": "Lowest terms",
+          "task": "For which n is 159 degrees possible? Check the smallest one."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 100 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-individual-8": {
+    "practiceCard": "cross-section-method",
+    "insight": "Cut through the axis and two opposite lower marbles; the cut shows all lengths.",
+    "check": "Neighboring lower centers are root(2/3) = 0.816 apart, more than 2r = 0.667, so the marbles do not overlap.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A cut",
+          "task": "Cut the bubble along the axis through two lower marbles.",
+          "card": "cross-section-method"
+        },
+        "recognition": {
+          "label": "Touching",
+          "task": "Write the distances of the centers with r.",
+          "card": "tangent-circle-packing"
+        },
+        "concept": {
+          "label": "Find r",
+          "task": "Use that the upper marble rests on the lower ones."
+        },
+        "carelessness": {
+          "label": "The pyramid",
+          "task": "Find its base and its height.",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the lower marbles touch each other?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-individual-10": {
+    "practiceCard": "base-conversion",
+    "insight": "Count for each place how many numbers have a pair there, not for each number.",
+    "check": "The average number of pairs is 448/256 = 7/4: 7 places with probability 1/4.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Eight digits",
+          "task": "Write all numbers with the same length.",
+          "card": "base-conversion"
+        },
+        "carelessness": {
+          "label": "Count places",
+          "task": "For one place, how many numbers have two 1s there?",
+          "card": "double-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the sum up to 1023."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-individual-5": {
+    "practiceCard": "cycle-hunting",
+    "insight": "Every third term is the product of two palindromes in the wrong order; all others are palindromes.",
+    "check": "OX and OXOXOOXO are not palindromes, OXO and OXOXO are.",
+    "diagnostic": {
+      "question": "Which step in counting the palindromes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Six terms",
+          "task": "Which of the first six terms are palindromes?",
+          "card": "cycle-hunting"
+        },
+        "recognition": {
+          "label": "Two in a row",
+          "task": "Start with two palindromes p and q and write the next three terms.",
+          "card": "palindromes"
+        },
+        "concept": {
+          "label": "Never",
+          "task": "Why is every third term no palindrome?",
+          "card": "induction"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the multiples of 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is the tenth word?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-arml-individual-2": {
+    "practiceCard": "shared-angle-area-ratio",
+    "insight": "The area share is the share of BC, and this gives the difference of the two other sides.",
+    "check": "Sides 5, 5, 1: half of the perimeter is 5.5, so BP = 4.5, and 4.5/5 = 90 percent.",
+    "diagnostic": {
+      "question": "Which step in finding the largest tangent needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The turn",
+          "task": "On which side does the ant turn, and where?"
+        },
+        "recognition": {
+          "label": "Areas",
+          "task": "Compare the two triangles with the same height.",
+          "card": "shared-angle-area-ratio"
+        },
+        "carelessness": {
+          "label": "Isosceles",
+          "task": "Which two sides can be equal? Find tan A for both cases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the path surrounds 75 percent?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-arml-individual-5": {
+    "practiceCard": "log-rules",
+    "insight": "A power product is 1 only if each prime has the exponent 0.",
+    "check": "16^5 times 18^4 = 2^24 times 3^8 = 24^8.",
+    "diagnostic": {
+      "question": "Which step in finding the least value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One product",
+          "task": "Write the sum of logarithms as one logarithm.",
+          "card": "log-rules"
+        },
+        "recognition": {
+          "label": "Primes",
+          "task": "Compare the exponents of 2 and 3.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "carelessness": {
+          "label": "Smallest integers",
+          "task": "Find the smallest integers and add their squares."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with log 4, log 6 and log 9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-arml-individual-6": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The two right triangles at J give all short lengths; a height from O brings in the rest.",
+    "check": "9, 12, 15 and 15, 20, 25 are both 3-4-5 triangles.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two right triangles",
+          "task": "Write JE^2 in two ways.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "The height from O",
+          "task": "Find a triangle similar to EJS.",
+          "card": "triangle-similarity"
+        },
+        "concept": {
+          "label": "Parallel lines",
+          "task": "Find the point L with the heights 9 and 16."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Find all sides."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of triangle LEO."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-arml-individual-8": {
+    "practiceCard": "comparing-coefficients",
+    "insight": "Use only the coefficients that are given as numbers.",
+    "check": "The constant term of P(x + 1) is P(1).",
+    "diagnostic": {
+      "question": "Which step in finding the coefficients needs practice?",
+      "choices": {
+        "starting": {
+          "label": "x squared",
+          "task": "Which coefficient of P(x + 2) contains only A?",
+          "card": "comparing-coefficients"
+        },
+        "recognition": {
+          "label": "x",
+          "task": "Find B with P(x + 1)."
+        },
+        "carelessness": {
+          "label": "The constant",
+          "task": "Find C from P(1) and check with P(2)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find D and E."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-arml-individual-9": {
+    "practiceCard": "casework-method",
+    "insight": "Ask which die shows the sum; the three cases exclude each other.",
+    "check": "The case with the largest die is the most common one.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three cases",
+          "task": "Which die can show the sum?"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "Count the results in each case.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The probability",
+          "task": "Divide by all results.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for three 6-sided dice."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-arml-individual-2": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The height is the same for both legs, so it cancels when you subtract.",
+    "check": "The feet of the heights cut ML into 5, 4 and 3: 25 + 17 = 42 and 9 + 17 = 26.",
+    "diagnostic": {
+      "question": "Which step in finding the diagonal needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Heights",
+          "task": "Draw the heights from A and R and name the parts of ML."
+        },
+        "recognition": {
+          "label": "Two legs",
+          "task": "Write both legs with the Pythagorean theorem and subtract.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "The diagonal",
+          "task": "Find AM."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the other diagonal RL."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-arml-individual-5": {
+    "practiceCard": "name-the-whole-expression",
+    "insight": "The exponents are chosen so that a perfect square appears.",
+    "check": "For cos = 3/4 the left side is 1 + 1 and the right side is 2^1.",
+    "diagnostic": {
+      "question": "Which step in finding the cosine of the double angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A new name",
+          "task": "Which power has the first term as its square?",
+          "card": "name-the-whole-expression"
+        },
+        "recognition": {
+          "label": "Quadratic",
+          "task": "Write the equation with it.",
+          "card": "quadratic-perfect-square"
+        },
+        "carelessness": {
+          "label": "The angle",
+          "task": "Find cos of the angle and of the double angle.",
+          "card": "double-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Make a similar equation that gives cos of the angle = 1/3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-arml-individual-6": {
+    "practiceCard": "handshakes-diagonals",
+    "insight": "All lengths appear equally often, so count lengths in place of diagonals.",
+    "check": "In a regular 7-gon there are 2 lengths with 7 diagonals each, 14 in all.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Kinds",
+          "task": "How many different lengths are there?",
+          "card": "handshakes-diagonals"
+        },
+        "carelessness": {
+          "label": "The middle",
+          "task": "Which one is the median, and how many are longer?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for a regular 2019-gon?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-arml-individual-7": {
+    "practiceCard": "binomial-theorem",
+    "insight": "The terms are the expansion of a cube with one term changed.",
+    "check": "x + y = 0 makes the big cube vanish.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The pattern",
+          "task": "Which cube has the first three terms? Name its two parts.",
+          "card": "binomial-theorem"
+        },
+        "recognition": {
+          "label": "Their sum",
+          "task": "Compute x + y."
+        },
+        "carelessness": {
+          "label": "The rest",
+          "task": "Compute the two cubes that are left.",
+          "card": "complex-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the last term have to be to give the answer 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-arml-individual-8": {
+    "practiceCard": "equal-chords-arcs",
+    "insight": "The bisector gives equal chords, and later a ratio of sides.",
+    "check": "149^2 - 140^2 = 9 times 289 = 51^2.",
+    "diagnostic": {
+      "question": "Which step in finding AB needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal chords",
+          "task": "Which two segments are equal because of the circle?",
+          "card": "equal-chords-arcs"
+        },
+        "recognition": {
+          "label": "A small right triangle",
+          "task": "Find CE and EB.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "The bisector",
+          "task": "Find the ratio of AC and AB and then AB.",
+          "card": "angle-bisector-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the length AF."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-arml-individual-10": {
+    "practiceCard": "floor-basics",
+    "insight": "Turned by 45 degrees, the graph is a set of equal vertical segments at even distances.",
+    "check": "For a = 5 the half diagonal is 0.8, and the segments have length 2, so it fits.",
+    "diagnostic": {
+      "question": "Which step in finding the largest tangent needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The graph",
+          "task": "Draw the graph. What do the pieces have in common?",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Turn it",
+          "task": "Use x + y and x - y as coordinates.",
+          "card": "rotated-line-angle"
+        },
+        "concept": {
+          "label": "Equal sides",
+          "task": "What do equal side lengths say about the steps?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The area",
+          "task": "Use the area and the length of the pieces, then find the angle.",
+          "card": "double-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the bound for the area 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-arml-individual-4": {
+    "practiceCard": "angle-addition",
+    "insight": "The sines of the angles give the ratio of the sides.",
+    "check": "Heron: 12 times 5 times 3 times 4 = 720 = (12 root 5)^2.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sines",
+          "task": "Find sin A and sin B."
+        },
+        "recognition": {
+          "label": "The third angle",
+          "task": "Find sin C with the sum formula.",
+          "card": "angle-addition"
+        },
+        "concept": {
+          "label": "Sides",
+          "task": "Turn the sines into side lengths.",
+          "card": "law-of-sines"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Find the area.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the radius of the circumcircle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-arml-individual-6": {
+    "practiceCard": "thales-theorem",
+    "insight": "Both diagonals of the rectangle are diameters; the first makes the triangle isosceles, the second gives the angle.",
+    "check": "With 72 degrees: arc AR is 72 and arc AL is 108, together 180.",
+    "diagnostic": {
+      "question": "Which step in finding the angle A needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Diameters",
+          "task": "Why are AM and RL diameters?",
+          "card": "thales-theorem"
+        },
+        "recognition": {
+          "label": "The median",
+          "task": "What does it mean that the median is a diameter?"
+        },
+        "concept": {
+          "label": "Arcs",
+          "task": "Write the arcs AR and AL with the angle B.",
+          "card": "inscribed-angle-theorem"
+        },
+        "carelessness": {
+          "label": "Half a circle",
+          "task": "Use that RL is a diameter."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the angles of the rectangle's diagonals?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-arml-individual-8": {
+    "practiceCard": "triangle-similarity",
+    "insight": "Two similar triangles share the rectangle's side, once as the long side and once as a leg.",
+    "check": "Triangle ABQ has the area 243/6 = 40.5.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the square needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal angles",
+          "task": "Which triangles in the figure have the same angles?",
+          "card": "triangle-similarity"
+        },
+        "recognition": {
+          "label": "A common length",
+          "task": "Compare the triangles with PS = QR.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "The square",
+          "task": "Find the position of Q and then the area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of PQRS."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-arml-individual-9": {
+    "practiceCard": "digit-manipulation",
+    "insight": "The hundreds digits must differ, so there must be a carry from the last two digits.",
+    "check": "1, 4, 8, 9 and 3, 5, 0, 7.",
+    "diagnostic": {
+      "question": "Which step in finding the least number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Hundreds",
+          "task": "When do N and N + 2018 have different hundreds digits?",
+          "card": "digit-manipulation"
+        },
+        "recognition": {
+          "label": "Smallest hundreds digit",
+          "task": "Which hundreds digit is possible?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The end",
+          "task": "Try the last two digits from 82 on.",
+          "card": "placing-digits-extremes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the largest such four-digit N below 2000."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-arml-individual-10": {
+    "practiceCard": "inverse-trig-identities",
+    "insight": "The least t is the cube of the ratio, so make the ratio small.",
+    "check": "9 - 4 root 5 is about 0.056, and the ratio is about 0.382.",
+    "diagnostic": {
+      "question": "Which step in finding the least t needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The function",
+          "task": "Draw y = Arcsin(sin x) from 0 to 7 pi / 2.",
+          "card": "inverse-trig-identities"
+        },
+        "recognition": {
+          "label": "The ratio",
+          "task": "Write the ratio with the first two terms. How is t connected with it?"
+        },
+        "concept": {
+          "label": "The third term",
+          "task": "Treat the pieces of the graph for 7 times the angle.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Smallest ratio",
+          "task": "Compare the solutions and cube the smallest ratio."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which value of t belongs to the angle pi/3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-arml-individual-1": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Take away the two corners that are cut off.",
+    "check": "The corners take 30 percent of the rectangle: 180 + 90 = 270.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corners",
+          "task": "Which parts of the rectangle are not in the pentagon?",
+          "card": "area-by-pieces"
+        },
+        "recognition": {
+          "label": "Lengths",
+          "task": "Find the legs of the two right triangles."
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Find both areas and subtract."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of triangle DEF."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-arml-individual-2": {
+    "practiceCard": "lattice-points-gcd",
+    "insight": "Count crossings with grid lines, not squares.",
+    "check": "The formula is length + width - gcd = 125 + 8 - 1.",
+    "diagnostic": {
+      "question": "Which step in counting the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Crossings",
+          "task": "How many grid lines does the diagonal cross?"
+        },
+        "carelessness": {
+          "label": "Grid points",
+          "task": "Does it pass through grid points? Count the squares.",
+          "card": "lattice-points-gcd"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 120 by 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-arml-individual-5": {
+    "practiceCard": "angle-bisector-theorem",
+    "insight": "The bisector ratio with integers forces the prime 229 into AB.",
+    "check": "888 + 444 + 687 = 2019 and 444 + 687 is more than 888.",
+    "diagnostic": {
+      "question": "Which step in finding BC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The bisector",
+          "task": "Write AD with the three sides.",
+          "card": "angle-bisector-theorem"
+        },
+        "recognition": {
+          "label": "Divisibility",
+          "task": "Which side is a multiple of 229? Why?",
+          "card": "euclids-lemma"
+        },
+        "carelessness": {
+          "label": "The perimeter",
+          "task": "Factor 2019 and test the cases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find DB."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-arml-individual-6": {
+    "practiceCard": "floor-basics",
+    "insight": "The common value must be 15; then push a to its limit.",
+    "check": "a = 5, b = 3.19: the floors are 15, 15 and 15.",
+    "diagnostic": {
+      "question": "Which step in finding the bound needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ranges",
+          "task": "Write the ranges of a and b with the common value n.",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Only one n",
+          "task": "For which n can the product fit?"
+        },
+        "carelessness": {
+          "label": "Largest sum",
+          "task": "Find the largest a + b with a product below 16."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest lower bound of a + b?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-arml-individual-8": {
+    "practiceCard": "coordinate-bash",
+    "insight": "The 3-4-5 triangle gives simple coordinates, and only the length PQ is free.",
+    "check": "For q = 5 the areas are 10 and 7.5.",
+    "diagnostic": {
+      "question": "Which step in finding the largest ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right angle",
+          "task": "What do the lengths 3, 4, 5 say? Choose coordinates.",
+          "card": "coordinate-bash"
+        },
+        "recognition": {
+          "label": "The point I",
+          "task": "Where are the points with the same distance from A and L?",
+          "card": "perpendicular-bisector-locus"
+        },
+        "concept": {
+          "label": "Areas",
+          "task": "Write both areas with the length PQ."
+        },
+        "carelessness": {
+          "label": "Largest value",
+          "task": "Find the maximum of the ratio.",
+          "card": "am-gm"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which q does I reach the end R?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-arml-local-individual-1": {
+    "practiceCard": "defined-operation",
+    "insight": "A wedge B is the same as 1/A + 1/B.",
+    "check": "With reciprocals: 3/2 + 12/7 = 21/14 + 24/14 = 45/14.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Brackets first",
+          "task": "Compute both brackets.",
+          "card": "defined-operation"
+        },
+        "carelessness": {
+          "label": "Once more",
+          "task": "Use the rule for the two results."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is the operation associative?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-arml-local-individual-2": {
+    "practiceCard": "mean-median-mode",
+    "insight": "For small n the median doesn't depend on n.",
+    "check": "The mean of 12, 13, 21, 26, 28, 41 is 141/6 = 23.5.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small n",
+          "task": "What is the median if n is at most 21?",
+          "card": "mean-median-mode"
+        },
+        "carelessness": {
+          "label": "Equal",
+          "task": "Set the mean equal to it and check n.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the other values of n."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-arml-local-individual-3": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Fix the smallest element; it also gives the size.",
+    "check": "34 is a Fibonacci number, as these diagonal sums in Pascal's triangle always are.",
+    "diagnostic": {
+      "question": "Which step in counting the subsets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Smallest element",
+          "task": "If it is k, how many more elements are needed, and from where?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Compute the numbers for all k and add.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count them for the set from 1 to 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-arml-local-individual-4": {
+    "practiceCard": "regular-polygon-area",
+    "insight": "With so many sides the polygon is nearly a circle with diameter 6.",
+    "check": "The exact area is 28.27431, and 9 pi is 28.27433.",
+    "diagnostic": {
+      "question": "Which step in finding the whole part of the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The segment",
+          "task": "How does the segment lie in the circle?"
+        },
+        "carelessness": {
+          "label": "The circle",
+          "task": "Compare the polygon with the circle. Is the error small enough?",
+          "card": "regular-polygon-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a regular 9-gon with A_1 A_5 = 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-local-individual-1": {
+    "practiceCard": "average-speed",
+    "insight": "Average speed is the whole distance divided by the whole time.",
+    "check": "175 minutes for 21.25 miles is about 8.2 minutes per mile.",
+    "diagnostic": {
+      "question": "Which step in finding the average speed needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distances and times",
+          "task": "Find both for each of the three parts."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Add and divide.",
+          "card": "average-speed"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How fast must he run to reach an average of 10 miles per hour?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-local-individual-3": {
+    "practiceCard": "log-rules",
+    "insight": "Write 150 with 2, 3 and powers of 10 only.",
+    "check": "2 + 0.477 - 0.301 = 2.176, and 10^2.176 is about 150.",
+    "diagnostic": {
+      "question": "Which step in finding the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors",
+          "task": "Write 150 with powers of 2, 3 and 10."
+        },
+        "carelessness": {
+          "label": "Logarithm",
+          "task": "Take the logarithm and read off the integers.",
+          "card": "log-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 0.45."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-local-individual-10": {
+    "practiceCard": "law-of-cosines",
+    "insight": "The angle at D is 150 degrees, and its sine is 1/2.",
+    "check": "The diameter 5.29 is twice FH = 2.65.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The point H",
+          "task": "What kind of triangle is CDH?"
+        },
+        "recognition": {
+          "label": "Triangle DFH",
+          "task": "Find two sides and the angle between them."
+        },
+        "concept": {
+          "label": "The third side",
+          "task": "Use the law of cosines.",
+          "card": "law-of-cosines"
+        },
+        "carelessness": {
+          "label": "The circle",
+          "task": "Find the radius from a side and the opposite angle.",
+          "card": "circumradius-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where is the center of this circle in the figure?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-local-individual-1": {
+    "practiceCard": "mean-median-mode",
+    "insight": "The large number 2011 must be balanced by a very small one.",
+    "check": "2 + 0 + 11 - 2014 + 2011 = 10, and 10/5 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Mean",
+          "task": "Write the mean with x.",
+          "card": "mean-median-mode"
+        },
+        "carelessness": {
+          "label": "Median",
+          "task": "Treat the possible places of x.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if 2011 is replaced by 20?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-local-individual-4": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Exterior angles always add up to 360 degrees.",
+    "check": "12 angles of 150 on average give 1800 = 180 times 10.",
+    "diagnostic": {
+      "question": "Which step in counting the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Average",
+          "task": "What is the average angle in an arithmetic progression?",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Exterior angles",
+          "task": "Use the sum of the exterior angles.",
+          "card": "polygon-angle-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the difference between neighboring angles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-local-individual-8": {
+    "practiceCard": "special-right-triangles",
+    "insight": "The figure is symmetric about the diagonal AC.",
+    "check": "s is about 1.035, a little more than the side of the square.",
+    "diagnostic": {
+      "question": "Which step in finding AE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Symmetry",
+          "task": "Which triangles are congruent?"
+        },
+        "recognition": {
+          "label": "The corner",
+          "task": "What kind of triangle is ECF?",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "One equation",
+          "task": "Use the right triangle ABE.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of triangle AEF."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-local-individual-2": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Both right triangles have the leg BC, so subtract.",
+    "check": "16 + 36 = 52 and 64 + 36 = 100.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Names",
+          "task": "Name one third of AB and the side BC."
+        },
+        "recognition": {
+          "label": "Two triangles",
+          "task": "Write CS^2 and CR^2.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Find both lengths and the area.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the length CA."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-local-individual-4": {
+    "practiceCard": "special-right-triangles",
+    "insight": "There are only two kinds of such triangles, one for each axis.",
+    "check": "The top of the second triangle is at x = 40.8, to the right of 20.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The vertices",
+          "task": "How can three vertices lie on two axes?"
+        },
+        "recognition": {
+          "label": "Two cases",
+          "task": "Write the line through (20, 12) for each case.",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Find both sides and take the smaller one."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which points on the line y = x are both triangles equal?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-local-individual-6": {
+    "practiceCard": "trig-area",
+    "insight": "Both triangles stand on RL, so only their heights count.",
+    "check": "The angle A is almost 90 degrees and M almost 180, so M is very close to RL.",
+    "diagnostic": {
+      "question": "Which step in finding the cosine of A needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Same base",
+          "task": "What do the two triangles have in common?"
+        },
+        "recognition": {
+          "label": "Heights",
+          "task": "Write the heights with half of the angles.",
+          "card": "trig-area"
+        },
+        "carelessness": {
+          "label": "One angle",
+          "task": "Use the formula for half an angle and solve.",
+          "card": "double-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the cosine if the ratio is 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-local-individual-8": {
+    "practiceCard": "sfft",
+    "insight": "In the second equation x and z appear only as the product xz.",
+    "check": "4 + 280 + 280 = 564 and 70 + 4 + 280 = 354.",
+    "diagnostic": {
+      "question": "Which step in solving the system needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A product",
+          "task": "Which product can get a short name in the second equation?"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Add 1 and factor.",
+          "card": "sfft"
+        },
+        "carelessness": {
+          "label": "Two cases",
+          "task": "Put both cases into the first equation.",
+          "card": "factor-pair-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if 564 were replaced by 600?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-local-individual-10": {
+    "practiceCard": "power-of-a-point",
+    "insight": "Equal areas give AD, and on an arc smaller than half a circle the chord grows with the arc.",
+    "check": "12 times 64/3 = 256 = 32 times 8.",
+    "diagnostic": {
+      "question": "Which step in counting the values of AE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Half of AC",
+          "task": "What does it say about the triangles ABD and CBD?",
+          "card": "power-of-a-point"
+        },
+        "recognition": {
+          "label": "The side AD",
+          "task": "Find AD from the equal areas.",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "The arc",
+          "task": "How long can AE be on the arc AD?",
+          "card": "triangle-inequality"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many integer values can DE have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-local-individual-2": {
+    "practiceCard": "relative-motion",
+    "insight": "The minute hand gains one round every 8/7 hours.",
+    "check": "For M = 56 the hands meet after 64 minutes.",
+    "diagnostic": {
+      "question": "Which step in finding M needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Meetings",
+          "task": "How often do the hands meet in one day?",
+          "card": "relative-motion"
+        },
+        "recognition": {
+          "label": "The time",
+          "task": "After how many minutes do they meet first?",
+          "card": "clock-angle"
+        },
+        "carelessness": {
+          "label": "Divisibility",
+          "task": "Which M fit both conditions?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for a day with 12 hours and M a multiple of 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-local-individual-4": {
+    "practiceCard": "vietas-general",
+    "insight": "Small coefficients need small roots: 1, -1 and 2.",
+    "check": "The coefficients 1, -2, -1, 2 are all different from 0.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The last coefficient",
+          "task": "How small can d be?"
+        },
+        "recognition": {
+          "label": "Five",
+          "task": "Which roots would be needed for the sum 5?",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "Six",
+          "task": "Compute the coefficients for these roots.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the smallest sum if the roots must all be positive."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-local-individual-5": {
+    "practiceCard": "calendar-problems",
+    "insight": "Month and day always need the digits 0 and 1, so the year can't have them.",
+    "check": "2, 3, 4, 5, 0, 6, 1, 7 are eight different digits.",
+    "diagnostic": {
+      "question": "Which step in finding the date needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Month and day",
+          "task": "Which first digits are possible for the month and the day?",
+          "card": "calendar-problems"
+        },
+        "recognition": {
+          "label": "Used digits",
+          "task": "Which digits can't be in the year?"
+        },
+        "carelessness": {
+          "label": "Earliest",
+          "task": "Choose the smallest year, then the month, then the day.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What was the last such date before 2013?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-local-individual-6": {
+    "practiceCard": "triangle-similarity",
+    "insight": "The similar triangles put the angles C and B next to each other at A.",
+    "check": "A is about 109.5 degrees, and DAE is about 38.9 degrees.",
+    "diagnostic": {
+      "question": "Which step in finding the cosine of A needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Shared angles",
+          "task": "Which angles do ABD and ACE have?",
+          "card": "triangle-similarity"
+        },
+        "recognition": {
+          "label": "At A",
+          "task": "Write the angle DAE with the angle A."
+        },
+        "carelessness": {
+          "label": "Double angle",
+          "task": "Use the formula for the cosine of the double angle.",
+          "card": "double-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is special about triangle ADE?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-local-individual-8": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "The b sequence should have its fourth term at 2013 and the largest possible step.",
+    "check": "The b sequence is 6, 675, 1344, 2013, 2682, 3351, 4020, and so on.",
+    "diagnostic": {
+      "question": "Which step in finding the largest b_7 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Common terms",
+          "task": "What do the common terms look like?",
+          "card": "lcm-common-multiples"
+        },
+        "recognition": {
+          "label": "Early",
+          "task": "Which place can 2013 have in the b sequence?"
+        },
+        "carelessness": {
+          "label": "The step",
+          "task": "How large can the common difference be so that the a sequence fits too?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest possible a_10 for exactly four common terms with the largest 2013?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-local-individual-9": {
+    "practiceCard": "distance-3d",
+    "insight": "Measure to the center and take away the radius.",
+    "check": "The distance is about 8.77.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Where is the center of the ball?",
+          "card": "distance-3d"
+        },
+        "carelessness": {
+          "label": "Center to corner",
+          "task": "Find the distance and subtract the radius.",
+          "card": "space-diagonal"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest distance from a point of the ball to this corner?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-local-individual-3": {
+    "practiceCard": "change-of-base",
+    "insight": "With base 2 only one unknown is left.",
+    "check": "x = 8: 3/2 + log_64(1/8) = 3/2 - 1/2 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base 2",
+          "task": "Write both logarithms with log_2 of x.",
+          "card": "change-of-base"
+        },
+        "carelessness": {
+          "label": "Quadratic",
+          "task": "Solve for it and find x.",
+          "card": "log-substitution"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which x are not allowed in the equation?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-local-individual-5": {
+    "practiceCard": "casework-method",
+    "insight": "Repeated digit sums only depend on the remainder mod 9.",
+    "check": "039 stands for 39, whose digits 3, 9 do not fall.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Mod 9",
+          "task": "Which digit sums are possible?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Lists",
+          "task": "List the rising triples for each sum."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the numbers with the final digit sum 9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-local-individual-8": {
+    "practiceCard": "thales-theorem",
+    "insight": "The diameter gives a right angle, and the bisector divides AB in the ratio of the sides.",
+    "check": "5, 12, 13 doubled gives 10, 24, 26.",
+    "diagnostic": {
+      "question": "Which step in finding ED needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The diameter",
+          "task": "Find AC.",
+          "card": "thales-theorem"
+        },
+        "carelessness": {
+          "label": "The bisector",
+          "task": "Find DB and compare with the radius.",
+          "card": "angle-bisector-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the length CD."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-local-individual-10": {
+    "practiceCard": "special-right-triangles",
+    "insight": "There are only four positions, and coordinates give all four areas.",
+    "check": "The ratio is about 3.16: 13.16 divided by 4.16.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Positions",
+          "task": "In how many ways can the two triangles be placed?",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "Coordinates",
+          "task": "Write U and E for each position.",
+          "card": "coordinate-bash"
+        },
+        "carelessness": {
+          "label": "Areas",
+          "task": "Find the four areas and the ratio.",
+          "card": "determinant-geometric"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What kind of triangle is UAE in the mixed cases?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
