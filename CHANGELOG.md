@@ -4,6 +4,10 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 
 **Solutions for Girls in Math at Yale (Claude, 2026-12-27; asked for by the owner).** The 46 Girls in Math at Yale problems without a solution (2019 to 2026) have a brief solution, cards and topic compared, a Mark your mistake follow-up and a register entry. Twelve figures were drawn. One statement changed: 2024 Problem 12 now says that a²b + b²a is at least 3. The paper prints "at most 3", but the official solution and its answer 46 belong to "at least 3"; a note on the page says so. No rating was changed.
 
+**Brief solutions for Cayley 2015 to 2019 (Claude, 2026-12-27; asked for by the owner).** 79 Cayley problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, together with their copies on the Fermat contest, and four of them have a new figure. Every answer key holds. No rating changed.
+
+**Brief solutions for Cayley 2009 to 2014 (Claude, 2026-12-27; asked for by the owner).** 85 Cayley problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, together with their copies on the Fermat contest. Every answer key holds. 2013 Cayley 20 shows Jack's running speed again (15 km/h). No rating changed.
+
 **Solutions for MMATHS (Claude, 2026-12-27; asked for by the owner).** The 57 MMATHS problems without a solution (2014 to 2025) have a brief solution, cards and topic compared, a Mark your mistake follow-up and a register entry. Sixteen figures were drawn. All stored answers were confirmed. No rating was changed.
 
 **Brief solutions for Cayley 2004 to 2008 (Claude, 2026-12-27; asked for by the owner).** 74 Cayley problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, together with their copies on the Fermat contest. Every answer key holds. No rating changed.
