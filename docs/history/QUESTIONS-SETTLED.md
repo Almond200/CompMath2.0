@@ -118,6 +118,7 @@ New rows go at the top of this table, as the next P-number. The next is P89. For
 
 | # | Card | Kind, subject / subsection | Proposed tier, importance | Needed by | Answer |
 |---|---|---|---|---|---|
+| P89 | Trigonometric Menelaus (`trig-menelaus`) | formula, geometry / Advanced Triangle Theorems | Olympiad, lower | No archive problem has it as its route (statements searched); textbook section G3.5.3 states it in one sentence; two supplementary exercises | Requested and added on 2026-12-27. |
 | P88 | Landau's Theorem (`landaus-theorem`) | formula, counting / Graph Theory | Olympiad, lower | No archive problem needs the full theorem; textbook section C3.8.6 proves it; two supplementary exercises | Requested and added on 2026-12-26. |
 | P87 | Matrix Geometric Series (`matrix-geometric-series`) | formula, algebra / Matrices, Determinants & Linear Systems | AIME Late, low | 2020 AIME I #8, matrix displacement solution | Requested and added on 2026-11-26. |
 | P86 | Fibonacci Doubling Formulas (`fibonacci-doubling`) | formula, algebra / Sequences & Series | AMC, low | 2024 AMC 10B #23 / 12B #18, ratio of doubled terms | Requested and added on 2026-11-26. |

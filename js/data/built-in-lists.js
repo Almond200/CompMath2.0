@@ -308,7 +308,7 @@ window.MATH_BUILTIN_LISTS = [
     ] },
 
   { id: "route-olympiad-geometry", name: "Olympiad Geometry", kind: "route", tier: "Olympiad", subject: "Geometry",
-    blurb: "Builds on the AIME list for geometry: only the cards that are new at this level, so each list stays short. 56 cards across 11 sections, with a few older cards repeated because this level uses them in a broader way.",
+    blurb: "Builds on the AIME list for geometry: only the cards that are new at this level, so each list stays short. 57 cards across 11 sections, with a few older cards repeated because this level uses them in a broader way.",
     sections: [
       { title: "Relations Between Centers",
         note: "The distances and incidences that tie the centers to one another. This is where olympiad triangle problems usually turn.",
@@ -318,7 +318,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["excentral-triangle", "isogonal-conjugate", "isotomic-conjugate", "cevian-nest"] },
       { title: "Advanced Triangle Theorems",
         note: "Named results about one triangle that are heavy enough to be the whole solution.",
-        ids: ["mollweides-formula", "morleys-theorem", "perpendicularity-lemma", "weitzenbock-inequality", "steiner-lehmus"] },
+        ids: ["mollweides-formula", "trig-menelaus", "morleys-theorem", "perpendicularity-lemma", "weitzenbock-inequality", "steiner-lehmus"] },
       { title: "Olympiad Triangle Lemmas",
         note: "The named lemmas that olympiad solutions quote about one triangle: incircle and excircles, the orthocenter with a median, isogonal lines, and perpendiculars to the sides.",
         ids: ["incenter-excenter-lemma", "iran-lemma", "steiner-ratio-theorem", "isogonal-line-lemma", "humpty-queue-points", "dumpty-point", "shooting-lemma", "carnots-perpendicularity-theorem"] },
@@ -465,7 +465,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["medial-triangle", "pedal-triangle", "incenter-coordinates", "barycentric-coordinates", "fermat-point"] }
     ] },
   { id: "config-geometry-deep", name: "Deeper Configurations", kind: "configuration", subject: "Recognize",
-    blurb: "The named-configuration catalog: results that are genuinely lovely and occasionally decisive, but that you will not meet often. Most cards here are of low importance, and many are olympiad-only. 57 cards across 8 sections. Work Geometry Configurations first; this is what is left after it.",
+    blurb: "The named-configuration catalog: results that are genuinely lovely and occasionally decisive, but that you will not meet often. Most cards here are of low importance, and many are olympiad-only. 58 cards across 8 sections. Work Geometry Configurations first; this is what is left after it.",
     sections: [
       { title: "Circle Configurations",
         note: "Named results about points on a circle. Beautiful, and worth knowing exist, but rarely the step a problem is waiting for.",
@@ -481,7 +481,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["isogonal-conjugate", "isotomic-conjugate", "spiral-similarity", "inversion-properties", "pappus-hexagon"] },
       { title: "Cevians & Ratios",
         note: "The heavier cevian machinery, plus the inequalities that live on the same picture.",
-        ids: ["trig-ceva", "rouths-theorem", "vivianis-theorem", "perp-to-angle-bisector", "erdos-mordell", "van-aubel-cevians", "cevian-nest", "cevian-ratio-sum"] },
+        ids: ["trig-ceva", "trig-menelaus", "rouths-theorem", "vivianis-theorem", "perp-to-angle-bisector", "erdos-mordell", "van-aubel-cevians", "cevian-nest", "cevian-ratio-sum"] },
       { title: "Quadrilateral Configurations",
         note: "Build on the sides of a quadrilateral and something unexpectedly regular appears.",
         ids: ["van-aubel", "newtons-line", "ptolemy-second-theorem", "japanese-theorem"] },
@@ -840,7 +840,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["sin-cos-ap-sum", "even-power-sin-cos-sums", "trig-telescoping-product", "cot-tan-telescoping", "evenly-spaced-angle-products", "trig-series-complex"] },
       { title: "Angles of a Triangle",
         note: "When the angles add to 180 degrees.",
-        ids: ["triangle-angle-identities", "triangle-square-identities", "trig-ceva"] },
+        ids: ["triangle-angle-identities", "triangle-square-identities", "trig-ceva", "trig-menelaus"] },
       { title: "Triangle Laws",
         note: "Sides and angles together.",
         ids: ["law-of-sines", "law-of-cosines", "law-of-tangents", "mollweides-formula", "trig-area"] },
