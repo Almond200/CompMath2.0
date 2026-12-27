@@ -52,7 +52,7 @@ For example, if $(a_0,a_1)=(1,2)$, then $a_2$ would be chosen from the set $\{-2
 $f(A)$:
 • For $i=1,\dots,\text{length}(A)-1$:
 • • $A[i]\leftarrow A[A[i]]$
-• $A[0]\leftarrow A[0]-1$
+• • $A[0]\leftarrow A[0]-1$
 • Return $A$.
 
 Suppose the list $B$ is equal to $[0,1,2,8,2,0,1,7,0]$. In how many entries do $B$ and $f(B)$ differ?`, u: "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2017_ComputerScience.pdf" },
