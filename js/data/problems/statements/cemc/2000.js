@@ -7,9 +7,7 @@ Object.assign(window.MATH_STATEMENTS = window.MATH_STATEMENTS || {}, {
 (A) $-19$  (B) $-4$  (C) $1$  (D) $-11$  (E) $-17$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2000/2000CayleyContest.pdf" },
 "2000-cayley-contest-2": { s: String.raw`If the following sequence of five arrows repeats itself continuously, what arrow would be in the 48th position?
 
-$$\longrightarrow,\quad
-earrow,\quad
-warrow,\quad\longleftarrow,\quad\downarrow$$
+$$\longrightarrow,\quad\nearrow,\quad\nwarrow,\quad\longleftarrow,\quad\downarrow$$
 
 (A) $\longrightarrow$  (B) $\nearrow$  (C) $\nwarrow$  (D) $\longleftarrow$  (E) $\downarrow$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2000/2000CayleyContest.pdf" },
 "2000-cayley-contest-3": { s: String.raw`In the given diagram, the numbers shown are the lengths of the sides. What is the perimeter of the figure?
@@ -104,9 +102,7 @@ warrow,\quad\longleftarrow,\quad\downarrow$$
 (A) $6^2$  (B) $4^4$  (C) $8^8$  (D) $64^0$  (E) $2^6$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2000/2000FermatContest.pdf" },
 "2000-fermat-contest-2": { s: String.raw`If the following sequence of five arrows repeats itself continuously, what arrow will be in the 48th position?
 
-$$\longrightarrow,\quad
-earrow,\quad
-warrow,\quad\longleftarrow,\quad\downarrow$$
+$$\longrightarrow,\quad\nearrow,\quad\nwarrow,\quad\longleftarrow,\quad\downarrow$$
 
 (A) $\longrightarrow$  (B) $\nearrow$  (C) $\nwarrow$  (D) $\longleftarrow$  (E) $\downarrow$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2000/2000FermatContest.pdf" },
 "2000-fermat-contest-3": { s: String.raw`A farmer has 7 cows, 8 sheep and 6 goats. How many more goats should be bought so that half of her animals will be goats?
@@ -207,9 +203,7 @@ warrow,\quad\longleftarrow,\quad\downarrow$$
 (A) $-\frac12$  (B) $-2$  (C) $\frac{10}7$  (D) $-\frac27$  (E) $10$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2000/2000PascalContest.pdf" },
 "2000-pascal-contest-4": { s: String.raw`If the following sequence of five arrows repeats itself continuously, what arrow would be in the 48th position?
 
-$$\longrightarrow,\quad
-earrow,\quad
-warrow,\quad\longleftarrow,\quad\downarrow$$
+$$\longrightarrow,\quad\nearrow,\quad\nwarrow,\quad\longleftarrow,\quad\downarrow$$
 
 (A) $\longrightarrow$  (B) $\nearrow$  (C) $\nwarrow$  (D) $\longleftarrow$  (E) $\downarrow$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2000/2000PascalContest.pdf" },
 "2000-pascal-contest-5": { s: String.raw`If $y=6+\frac16$, then $\frac1y$ is

@@ -43686,5 +43686,2039 @@
       "elo": 1700,
       "reason": "Keep 1700: the signs first, and then a short list."
     }
+  },
+  "1998-pascal-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand: 9/18 = 1/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 440,
+      "elo": 440,
+      "reason": "Keep 440: two short sums and a fraction."
+    }
+  },
+  "1998-pascal-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand: 3 * 13 = 39 on both sides.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: both sides have the same form."
+    }
+  },
+  "1998-pascal-contest-3": {
+    "subject": "algebra",
+    "verification": "By hand: 1000 - 200 - 450 = 350.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: one missing percentage."
+    }
+  },
+  "1998-pascal-contest-4": {
+    "subject": "algebra",
+    "verification": "By hand: 8^2 = 64.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: two square roots and a square."
+    }
+  },
+  "1998-pascal-contest-7": {
+    "subject": "algebra",
+    "verification": "Computed the whole sum: 500.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: grouping in pairs."
+    }
+  },
+  "1998-pascal-contest-8": {
+    "subject": "algebra",
+    "verification": "By hand: 60/12 = 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: the total stays easy because the average is 0."
+    }
+  },
+  "1998-pascal-contest-9": {
+    "subject": "algebra",
+    "verification": "By hand: twice 6.0 * 10^29 is 1.2 * 10^30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: half of a number in scientific notation."
+    }
+  },
+  "1998-pascal-contest-10": {
+    "subject": "algebra",
+    "verification": "By hand: 25 - 14 = 11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 640,
+      "elo": 640,
+      "reason": "Keep 640: one subtraction."
+    }
+  },
+  "1998-pascal-contest-11": {
+    "subject": "algebra",
+    "verification": "By hand: 11, 16, 17, 27, 33, 60 for x = 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: follow x through three rows."
+    }
+  },
+  "1998-pascal-contest-12": {
+    "subject": "geometry",
+    "verification": "By hand: the angles are 55, 55, 70 and 40, 40, 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two isosceles triangles."
+    }
+  },
+  "1998-pascal-contest-13": {
+    "subject": "algebra",
+    "verification": "By hand: each wheel rests for 40 km, and 5 * 40 = 2 * 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: share the total distance of the wheels."
+    }
+  },
+  "1998-pascal-contest-15": {
+    "subject": "algebra",
+    "verification": "By hand: 4, 8 and 5 fit both ratios.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: two ratios with a common part."
+    }
+  },
+  "1998-pascal-contest-16": {
+    "subject": "geometry",
+    "verification": "Followed the ball with coordinates: the bounces are at (2,0), (4,2), (5,1), (4,0) and (2,2).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: follow the ball in the figure."
+    }
+  },
+  "1998-pascal-contest-18": {
+    "subject": "geometry",
+    "verification": "By hand: the trapezoid with the sides 3 and 1 also has the area 8, and 8 + 1 = 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: similar triangles and two areas."
+    }
+  },
+  "1998-pascal-contest-19": {
+    "subject": "algebra",
+    "verification": "Built the sequence by computer: the 100th digit is 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: block lengths and a remainder."
+    }
+  },
+  "1998-pascal-contest-20": {
+    "subject": "algebra",
+    "verification": "By hand: 99 - 90 = 9 minutes.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: the difference of two times."
+    }
+  },
+  "1998-pascal-contest-21": {
+    "subject": "geometry",
+    "verification": "Computed with R = (0, 0, 0) and Q = (2, 1, 1): sqrt(6).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: two right triangles in a cube."
+    }
+  },
+  "1998-pascal-contest-23": {
+    "subject": "number theory",
+    "verification": "Computed the product: 123456788876543211.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: replace 999999999 by a power of 10 minus 1."
+    }
+  },
+  "1998-pascal-contest-25": {
+    "subject": "geometry",
+    "verification": "Computed: 115 rows need 99.73 units, 116 rows need 100.6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: the distance of the rows and a careful count."
+    }
+  },
+  "1999-pascal-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand: 20/2 = 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 440,
+      "elo": 440,
+      "reason": "Keep 440: the order of operations."
+    }
+  },
+  "1999-pascal-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand: (8 - 8) * 3 = 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: a factor that is 0."
+    }
+  },
+  "1999-pascal-contest-3": {
+    "subject": "algebra",
+    "verification": "By hand: 4 * 6^2 = 144.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: one division and one root."
+    }
+  },
+  "1999-pascal-contest-4": {
+    "subject": "algebra",
+    "verification": "By hand: 22/3, 22/4, 22/5 and 22/7 are not whole numbers.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: one root and one division."
+    }
+  },
+  "1999-pascal-contest-5": {
+    "subject": "algebra",
+    "verification": "By hand: 40 - 25 = 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: a percentage and a subtraction."
+    }
+  },
+  "1999-pascal-contest-6": {
+    "subject": "geometry",
+    "verification": "By hand: 360 - 170 = 190.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: angles around a point."
+    }
+  },
+  "1999-pascal-contest-7": {
+    "subject": "algebra",
+    "verification": "By hand: 6 + 15 = 21.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 670,
+      "elo": 670,
+      "reason": "Keep 670: the terms 2x and 3y are enough."
+    }
+  },
+  "1999-pascal-contest-8": {
+    "subject": "algebra",
+    "verification": "By hand: -30 - 5 + 5 + 30 = 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: from an average to a total."
+    }
+  },
+  "1999-pascal-contest-9": {
+    "subject": "geometry",
+    "verification": "By hand: 9/2 - 3/2 = 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: base and height on a grid."
+    }
+  },
+  "1999-pascal-contest-10": {
+    "subject": "algebra",
+    "verification": "By hand: 1010.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 640,
+      "elo": 640,
+      "reason": "Keep 640: a small sum in scientific notation."
+    }
+  },
+  "1999-pascal-contest-11": {
+    "subject": "algebra",
+    "verification": "By hand: 14 * 7 = 98.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 630,
+      "elo": 630,
+      "reason": "Keep 630: a remainder by 7."
+    }
+  },
+  "1999-pascal-contest-12": {
+    "subject": "algebra",
+    "verification": "By hand: 11:11 is 671 minutes and 5:55 is 355 minutes after 0:00, and 671 - 355 = 316.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: the next time with equal digits."
+    }
+  },
+  "1999-pascal-contest-14": {
+    "subject": "geometry",
+    "verification": "By hand: (64 - 16) * 8 = 384.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: two volumes and a subtraction."
+    }
+  },
+  "1999-pascal-contest-16": {
+    "subject": "algebra",
+    "verification": "By hand: 72 - 48 = 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: the lead in percent."
+    }
+  },
+  "1999-pascal-contest-17": {
+    "subject": "geometry",
+    "verification": "By hand: 180 - 110 = 70.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two facts about angles and one triangle."
+    }
+  },
+  "1999-pascal-contest-18": {
+    "subject": "geometry",
+    "verification": "By hand: 26.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: one right triangle in a trapezoid."
+    }
+  },
+  "1999-pascal-contest-19": {
+    "subject": "combinatorics",
+    "verification": "By hand: all five pairs have the sum 62.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: the largest number goes with the smallest."
+    }
+  },
+  "1999-pascal-contest-20": {
+    "subject": "number theory",
+    "verification": "Computed the whole product: it ends in 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: last digits only."
+    }
+  },
+  "1999-pascal-contest-23": {
+    "subject": "algebra",
+    "verification": "By hand: both need 3.75 hours for d = 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: two people with the same total time."
+    }
+  },
+  "1999-pascal-contest-24": {
+    "subject": "combinatorics",
+    "verification": "Built a number with 73 digits by computer that uses all 72 pairs once.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: every ordered pair once, and a path that uses all of them."
+    }
+  },
+  "1999-pascal-contest-25": {
+    "subject": "geometry",
+    "verification": "By hand: r = 12 fits all three pairs of circles.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: three tangent lengths and one right triangle."
+    }
+  },
+  "2000-pascal-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand: 31.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 440,
+      "elo": 440,
+      "reason": "Keep 440: the order of operations."
+    }
+  },
+  "2000-pascal-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand: 2^6 = 64.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 570,
+      "elo": 570,
+      "reason": "Keep 570: a sum and a list of powers."
+    }
+  },
+  "2000-pascal-contest-3": {
+    "subject": "algebra",
+    "verification": "By hand: 10/1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 480,
+      "elo": 480,
+      "reason": "Keep 480: signs in a fraction."
+    }
+  },
+  "2000-pascal-contest-4": {
+    "subject": "algebra",
+    "verification": "By hand: 48 = 45 + 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: a remainder by 5."
+    }
+  },
+  "2000-pascal-contest-6": {
+    "subject": "algebra",
+    "verification": "By hand: 0.667, 0.733, 0.767, 0.8 and 0.9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: five fractions with one denominator."
+    }
+  },
+  "2000-pascal-contest-7": {
+    "subject": "geometry",
+    "verification": "By hand: 22 - 12 = 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: the same distance on both sides."
+    }
+  },
+  "2000-pascal-contest-8": {
+    "subject": "geometry",
+    "verification": "By hand: 60 + 80 + 40 = 180.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: parallel lines and one equation."
+    }
+  },
+  "2000-pascal-contest-9": {
+    "subject": "algebra",
+    "verification": "By hand: 177, 181 and 176 months have the average 178.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: an average of months."
+    }
+  },
+  "2000-pascal-contest-11": {
+    "subject": "algebra",
+    "verification": "By hand: 116/8 = 14.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: groups of three shirts."
+    }
+  },
+  "2000-pascal-contest-12": {
+    "subject": "algebra",
+    "verification": "By hand: 10, 5, 30, 70, 200.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: use the rule backwards once."
+    }
+  },
+  "2000-pascal-contest-13": {
+    "subject": "algebra",
+    "verification": "Tried all orders of the six digits by computer: the largest value is 59/6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: large tops, small bottoms, and the best pairing."
+    }
+  },
+  "2000-pascal-contest-14": {
+    "subject": "algebra",
+    "verification": "By hand: 91 - 56 = 35.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: from a mean to a total."
+    }
+  },
+  "2000-pascal-contest-16": {
+    "subject": "geometry",
+    "verification": "Computed with coordinates: 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: halves and quarters of squares."
+    }
+  },
+  "2000-pascal-contest-17": {
+    "subject": "geometry",
+    "verification": "By hand: 25 * 12 = 20 * 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: the area of a right triangle in two ways."
+    }
+  },
+  "2000-pascal-contest-18": {
+    "subject": "geometry",
+    "verification": "By hand: a 5 by 3 rectangle is filled by five 3 by 1 rectangles.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: compare the two kinds of rectangles."
+    }
+  },
+  "2000-pascal-contest-20": {
+    "subject": "combinatorics",
+    "verification": "Counted by computer for a line close to the diagonal: 15 squares.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: count the crossings with the inner lines."
+    }
+  },
+  "2000-pascal-contest-21": {
+    "subject": "geometry",
+    "verification": "Computed: 10 * 17.854 - 78.540 = 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: an area equation with one unknown side."
+    }
+  },
+  "2000-pascal-contest-22": {
+    "subject": "geometry",
+    "verification": "Counted all 120 cubes by computer: 36 and 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: a block of small cubes, only its three lengths matter"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: cubes along the edges."
+    }
+  },
+  "2000-pascal-contest-25": {
+    "subject": "geometry",
+    "verification": "Computed M and N with coordinates: MN = 2.7735.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: coordinates and one projection."
+    }
+  },
+  "2001-pascal-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand: 18/9 = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 480,
+      "elo": 480,
+      "reason": "Keep 480: two products and a fraction."
+    }
+  },
+  "2001-pascal-contest-2": {
+    "subject": "number theory",
+    "verification": "By hand: 12345678 = 10 * 1234567 + 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: the last digit."
+    }
+  },
+  "2001-pascal-contest-3": {
+    "subject": "algebra",
+    "verification": "By hand: 24/4 = 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 480,
+      "elo": 480,
+      "reason": "Keep 480: small powers of 2."
+    }
+  },
+  "2001-pascal-contest-4": {
+    "subject": "algebra",
+    "verification": "By hand: 0.25, 0.0625, 0.125, 4 and 0.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 600,
+      "elo": 600,
+      "reason": "Keep 600: five small values."
+    }
+  },
+  "2001-pascal-contest-5": {
+    "subject": "geometry",
+    "verification": "By hand: 50 + 50 + 80 = 180.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a straight line and an isosceles triangle."
+    }
+  },
+  "2001-pascal-contest-6": {
+    "subject": "algebra",
+    "verification": "By hand: 80 + 3 = 83.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a weighted average of two marks."
+    }
+  },
+  "2001-pascal-contest-8": {
+    "subject": "algebra",
+    "verification": "By hand: the rule fits all five printed terms.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: two patterns in one sequence."
+    }
+  },
+  "2001-pascal-contest-9": {
+    "subject": "geometry",
+    "verification": "By hand: 225 + 64 = 289 = 17^2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: one side of a right triangle."
+    }
+  },
+  "2001-pascal-contest-10": {
+    "subject": "algebra",
+    "verification": "By hand: 18 * 9.5 = 171.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: averages and totals for two players."
+    }
+  },
+  "2001-pascal-contest-16": {
+    "subject": "geometry",
+    "verification": "Counted by computer from the 16 points of the figure: 28.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: count by size, with the triangles across the middle."
+    }
+  },
+  "2001-pascal-contest-17": {
+    "subject": "geometry",
+    "verification": "By hand: (5 + 15)/2 = (9 + 11)/2 and (5 + 10)/2 = (2 + 13)/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: the same step along two parallel sides."
+    }
+  },
+  "2001-pascal-contest-19": {
+    "subject": "geometry",
+    "verification": "By hand: x = 6 gives the radius 3 and the distance 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: the width of the rectangle in three parts."
+    }
+  },
+  "2001-pascal-contest-21": {
+    "subject": "algebra",
+    "verification": "By hand: 15 km take 45, 90 and 75 minutes at 20, 10 and 12 km/h.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: find the distance and the start first."
+    }
+  },
+  "2001-pascal-contest-22": {
+    "subject": "geometry",
+    "verification": "Checked the paper: the areas are given with pi. Computed: 6.283 - 4 = 2.283.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: a sector without a triangle."
+    }
+  },
+  "2002-pascal-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand: 18/6 = 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 440,
+      "elo": 440,
+      "reason": "Keep 440: a sum, a product and a division."
+    }
+  },
+  "2002-pascal-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand: 1001.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 400,
+      "elo": 400,
+      "reason": "Keep 400: half of a number."
+    }
+  },
+  "2002-pascal-contest-3": {
+    "subject": "algebra",
+    "verification": "By hand: 8 + 7 = 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 640,
+      "elo": 640,
+      "reason": "Keep 640: two short equations."
+    }
+  },
+  "2002-pascal-contest-4": {
+    "subject": "algebra",
+    "verification": "By hand: 36.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: a bracket and a square."
+    }
+  },
+  "2002-pascal-contest-5": {
+    "subject": "algebra",
+    "verification": "By hand: 14 + 7 - 6 + 5 = 20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: the ride as one change."
+    }
+  },
+  "2002-pascal-contest-6": {
+    "subject": "geometry",
+    "verification": "By hand: both ways give 60.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: parallel lines cut by one line."
+    }
+  },
+  "2002-pascal-contest-7": {
+    "subject": "algebra",
+    "verification": "By hand: 80 both ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: two fractions of a number."
+    }
+  },
+  "2002-pascal-contest-8": {
+    "subject": "algebra",
+    "verification": "By hand: 25/25 - 1/25 = 24/25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: a negative exponent."
+    }
+  },
+  "2002-pascal-contest-9": {
+    "subject": "geometry",
+    "verification": "By hand: widths 2 and 5 and heights 3 and 5 give 6, 15, 10 and 25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 950,
+      "elo": 950,
+      "reason": "Keep 950: equal ratios in the two rows."
+    }
+  },
+  "2002-pascal-contest-10": {
+    "subject": "algebra",
+    "verification": "By hand: 1 + 3 * 10 = 31.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: three more toothpicks each time."
+    }
+  },
+  "2002-pascal-contest-11": {
+    "subject": "geometry",
+    "verification": "By hand: 4 * 24 = 96.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: two sides of a square."
+    }
+  },
+  "2002-pascal-contest-12": {
+    "subject": "algebra",
+    "verification": "By hand: 128.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: one unknown and doubling."
+    }
+  },
+  "2002-pascal-contest-13": {
+    "subject": "geometry",
+    "verification": "By hand: 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a vertical base in the plane."
+    }
+  },
+  "2002-pascal-contest-14": {
+    "subject": "algebra",
+    "verification": "By hand: 75 - 175/30 = 69.17.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a weighted average."
+    }
+  },
+  "2002-pascal-contest-15": {
+    "subject": "geometry",
+    "verification": "By hand: 160 + 80 = 120 + 120.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: half of the perimeter."
+    }
+  },
+  "2002-pascal-contest-16": {
+    "subject": "number theory",
+    "verification": "Computed the product: it ends in 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: an odd multiple of 5."
+    }
+  },
+  "2002-pascal-contest-18": {
+    "subject": "algebra",
+    "verification": "By hand: (101 + 91 - 88)/2 = 52.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: add three sums of pairs."
+    }
+  },
+  "2002-pascal-contest-19": {
+    "subject": "algebra",
+    "verification": "By hand: 7 * 286 = 2002.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1120,
+      "elo": 1120,
+      "reason": "Keep 1120: the last column holds the multiples of 7."
+    }
+  },
+  "2002-pascal-contest-21": {
+    "subject": "geometry",
+    "verification": "By hand: 120 - 64 = 56.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: a block of small cubes, only its three lengths matter"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: the largest cube inside a block."
+    }
+  },
+  "2002-pascal-contest-24": {
+    "subject": "geometry",
+    "verification": "Computed: 0.7854 - 0.2854 = 0.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: a moon-shaped region by adding and subtracting."
+    }
+  },
+  "2002-pascal-contest-25": {
+    "subject": "geometry",
+    "verification": "By hand: the water that runs in while it sinks from the height 2 to 0 is 36 * 2 = 72, again 72 pi.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1750,
+      "elo": 1750,
+      "reason": "Keep 1750: follow the water in two steps."
+    }
+  },
+  "2003-pascal-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand: 13 - 5 = 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 440,
+      "elo": 440,
+      "reason": "Keep 440: two square roots."
+    }
+  },
+  "2003-pascal-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand: 162 * 3 = 486.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: one step of a geometric sequence."
+    }
+  },
+  "2003-pascal-contest-3": {
+    "subject": "algebra",
+    "verification": "By hand: 2 + 6 - 1 = 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 480,
+      "elo": 480,
+      "reason": "Keep 480: the order of operations."
+    }
+  },
+  "2003-pascal-contest-4": {
+    "subject": "geometry",
+    "verification": "By hand: 120 - 40 = 80.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: two angles of a triangle from outside."
+    }
+  },
+  "2003-pascal-contest-5": {
+    "subject": "algebra",
+    "verification": "By hand: 256/64 = 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: powers of 2."
+    }
+  },
+  "2003-pascal-contest-6": {
+    "subject": "algebra",
+    "verification": "By hand: 19/6 is less than 3.2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: five forms of one number."
+    }
+  },
+  "2003-pascal-contest-7": {
+    "subject": "combinatorics",
+    "verification": "By hand: the rows are 8, 10, 1, 6 / 2, 9, 5 / 7, 4 / 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: the numbers force each other."
+    }
+  },
+  "2003-pascal-contest-8": {
+    "subject": "geometry",
+    "verification": "By hand: 5 * 3 = 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 640,
+      "elo": 640,
+      "reason": "Keep 640: side lengths from coordinates."
+    }
+  },
+  "2003-pascal-contest-11": {
+    "subject": "algebra",
+    "verification": "By hand: the check gives 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: put in two numbers."
+    }
+  },
+  "2003-pascal-contest-12": {
+    "subject": "algebra",
+    "verification": "By hand: 100 * 3 * 2 = 600.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a chain of exchange rates."
+    }
+  },
+  "2003-pascal-contest-13": {
+    "subject": "combinatorics",
+    "verification": "By hand: the coloring with 4 colors works for all 15 squares.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a 2 by 2 square needs four colors."
+    }
+  },
+  "2003-pascal-contest-15": {
+    "subject": "geometry",
+    "verification": "By hand: both ways give 20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: subtract four corners from a square."
+    }
+  },
+  "2003-pascal-contest-16": {
+    "subject": "algebra",
+    "verification": "By hand with n = 10: the middle number is 9 = n - 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: compare what is added to n."
+    }
+  },
+  "2003-pascal-contest-18": {
+    "subject": "algebra",
+    "verification": "By hand: n = 17 fits.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: totals before and after."
+    }
+  },
+  "2003-pascal-contest-19": {
+    "subject": "geometry",
+    "verification": "By hand: 14 + 4 = 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: two right triangles with a common side."
+    }
+  },
+  "2003-pascal-contest-21": {
+    "subject": "algebra",
+    "verification": "By hand: each further light takes 10 seconds away, and 90 - 70 = 20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: the first and the last light decide."
+    }
+  },
+  "2003-pascal-contest-22": {
+    "subject": "geometry",
+    "verification": "By hand with b = 1: PQ = sqrt(2) and the areas are 2 pi and pi.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: the common chord links the radii."
+    }
+  },
+  "2003-pascal-contest-23": {
+    "subject": "algebra",
+    "verification": "By hand: 2 * 29 - 11 = 47.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: own steps and steps of the escalator."
+    }
+  },
+  "2003-pascal-contest-25": {
+    "subject": "geometry",
+    "verification": "Computed: s = 6.85994 and the volume is 322.83.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: the foot of the perpendicular is the midpoint of LK."
+    }
   }
 }

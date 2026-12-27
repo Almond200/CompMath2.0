@@ -8439,4 +8439,12 @@
     const es = Array.from({ length: 72 }, (_, i) => ["e" + i, "e" + (i + 1), GLD, 1.8]);
     return planeFig({ pts, quiet: Object.keys(pts).filter(q => q[0] === "e"), names: { G: "F₁", H: "F₂" }, polys: [["A B C D E F", DIM]], segs: [["A", "C", FNT, 1.4], ["D", "F", FNT, 1.4], ...es, ["G", "Y", ACC, 1.8], ["Z", "Q", ACC, 1.8]], place: { G: [-2, 17], H: [0, 17], W: [-4, 18], Q: [6, 18], Z: [0, -9], A: [-8, -8], F: [8, -8], C: [-8, 16], D: [10, 16], U: [-10, -6], V: [-10, 14], X: [10, 14], Y: [10, -6] }, cap: "The hexagon with sides of 45 and the inscribed ellipse.", ok: eq(dist(A, B), 45) && eq(dist(G, W), 45) && eq((Y[0] - G[0]) * (Q[0] - Z[0]) + (Y[1] - G[1]) * (Q[1] - Z[1]), 0) }, 460, 330, 22);
   })();
+
+  // ---- Pascal 1998 to 2003 ----------------------------------------------------------------------
+  PROB["1998-pascal-contest-25"] = PROB["1998-cayley-contest-25"] = (() => {
+    const h = Math.sqrt(3) / 2, cs = [], pts = { O: [0, 0], X: [6, 0], Y: [6, 4.6], Z: [0, 4.6] };
+    for (let r = 0; r < 5; r++) for (let k = 0; k < (r % 2 ? 5 : 6); k++) cs.push([[0.5 + (r % 2) / 2 + k, 0.5 + r * h], 0.5, DIM, 1.5, r === 0 && k < 2 || r === 1 && k === 0 ? ACCS : "none"]);
+    Object.assign(pts, { P: cs[0][0], Q: cs[1][0], R: cs[6][0] });
+    return planeFig({ pts, quiet: Object.keys(pts), segs: [["Z", "O", FNT, 1.8], ["O", "X", FNT, 1.8]], circles: cs, polys: [["P Q R", ACC]], cap: "The lower left corner of the new packing.", ok: eq(dist(pts.P, pts.R), 1) && eq(dist(pts.Q, pts.R), 1) }, 420, 320, 12);
+  })();
 })();
