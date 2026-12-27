@@ -2,6 +2,12 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**The cards of the solved problems compared with their solutions (Claude, 2026-12-27; asked for by the owner).** The second missing step on the 1,253 HMMT, BMT, AHSME and Duke problems. A search listed every card whose words do not occur in the solution and every method a solution names without its card; the doubtful ones were read. 28 problems changed.
+- *Taken off:* cards the solution does not use, such as Coordinate Bash on 1987 AHSME 14 or Triangle Similarity where the solution works with coordinates.
+- *Added:* cards it does use, such as the Law of Sines on 2023 BMT Geometry 10.
+- *Follow-ups:* 16 pointed to a card that was taken off and now point to the one used. The 33 follow-ups older than the solutions were read against them; two needed a correction.
+- *Two solutions* (1951 AHSME 41, 1957 AHSME 15) now say why the table belongs to a quadratic.
+
 **PUMaC 2016 to 2025: every step recorded (Claude, 2026-12-27; asked for by the owner).** The 157 problems with new brief solutions were compared with the table "Finishing a problem" (CONVENTIONS §11). Their 108 register entries (copies share one) now name each step, say why a geometry problem has no figure, and give a reason for each kept rating from the other problems of its round. No rating changed. Two ratings look high beside their round and are listed for the owner.
 
 **62 problems filed under a better topic (Claude, 2026-12-27; asked for by the owner).** The topics of the 1,253 HMMT, BMT, AHSME and Duke problems with new brief solutions were compared with their solutions once more. 62 moved: some sat on a broad topic although a narrower one fits, some under a method their solution does not use (2016 HMMT February Combinatorics 4 is about trees in a graph, 1973 AHSME 30 about the area of a circle and the floor function). Only the topics changed. This is the first of the steps still missing on these problems.
