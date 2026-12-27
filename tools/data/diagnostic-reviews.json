@@ -11721,11 +11721,21 @@
   },
   "2019-columbus-state-tournament-21": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "a = 2018 and b = 1 give a + 3b = 2021, with units digit 1.",
-    "sources": []
+    "verification": "By computer for all pairs: a = 2018 and b = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: one ratio."
+    }
   },
   "2021-pascal-contest-25": {
     "subject": "algebra",
@@ -12217,15 +12227,20 @@
   },
   "2020-columbus-state-tournament-8": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Half of 8 · 6 is 24 (B). Same as 2005 AMC 12B #7 (1270).",
-    "sources": [],
+    "verification": "By hand: the diagonals 8 and 6 give 24 too.",
     "ratingReview": {
-      "previous": 500,
+      "previous": 1270,
       "elo": 1270,
-      "reason": "500 to 1270. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+      "reason": "Keep 1270: one rhombus."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
     }
   },
   "2003-columbus-state-tournament-17": {
@@ -12292,15 +12307,20 @@
   },
   "2019-columbus-state-tournament-3": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "q = 2, 4, …, 78: 39 ways (C). Same as 1968 AHSME #19 with twice the money.",
-    "sources": [],
+    "verification": "By computer: 39.",
     "ratingReview": {
-      "previous": 700,
+      "previous": 1500,
       "elo": 1500,
-      "reason": "700 to 1500. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+      "reason": "Keep 1500: one equation in whole numbers."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2003-columbus-state-tournament-23": {
@@ -12408,15 +12428,20 @@
   },
   "2020-columbus-state-tournament-28": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The domains shrink to {−231} for n = 5, and f₆ would need √(36 − x) = −231. So n = 5 (B). Same as 2011 AMC 12A #21 (2270).",
-    "sources": [],
+    "verification": "By hand: all six domains.",
     "ratingReview": {
-      "previous": 1300,
+      "previous": 2200,
       "elo": 2200,
-      "reason": "1300 to 2200. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+      "reason": "Keep 2200: one domain after another."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2016-columbus-state-tournament-47": {
@@ -112565,6 +112590,1770 @@
       "previous": 1700,
       "elo": 1700,
       "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-columbus-state-tournament-1": {
+    "subject": "algebra",
+    "verification": "By hand with a = 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: one comparison of two equations."
+    }
+  },
+  "2017-columbus-state-tournament-4": {
+    "subject": "algebra",
+    "verification": "By hand: 16/8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: one power of a power."
+    }
+  },
+  "2017-columbus-state-tournament-5": {
+    "subject": "algebra",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: one excluded value."
+    }
+  },
+  "2017-columbus-state-tournament-7": {
+    "subject": "algebra",
+    "verification": "By computer for the whole numbers from -5 to 5, and by hand for the cases.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: three cases."
+    }
+  },
+  "2017-columbus-state-tournament-9": {
+    "subject": "geometry",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: two intercepts."
+    }
+  },
+  "2017-columbus-state-tournament-12": {
+    "subject": "algebra",
+    "verification": "By hand in two ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: everything as a power of 3."
+    }
+  },
+  "2017-columbus-state-tournament-13": {
+    "subject": "algebra",
+    "verification": "By hand: both equations.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: one subtraction and a quadratic."
+    }
+  },
+  "2017-columbus-state-tournament-17": {
+    "subject": "geometry",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: standard form."
+    }
+  },
+  "2017-columbus-state-tournament-20": {
+    "subject": "algebra",
+    "verification": "By hand with F(x) = c sqrt(x).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: one substitution."
+    }
+  },
+  "2017-columbus-state-tournament-21": {
+    "subject": "algebra",
+    "verification": "By hand with a = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: one rule."
+    }
+  },
+  "2017-columbus-state-tournament-22": {
+    "subject": "combinatorics",
+    "verification": "By computer for every number of red chips: only 4 fits.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: one equation is enough."
+    }
+  },
+  "2017-columbus-state-tournament-23": {
+    "subject": "geometry",
+    "verification": "By hand with decimals.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: one diagonal."
+    }
+  },
+  "2017-columbus-state-tournament-26": {
+    "subject": "algebra",
+    "verification": "By hand: the sixth power is 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: one use of De Moivre."
+    }
+  },
+  "2017-columbus-state-tournament-27": {
+    "subject": "algebra",
+    "verification": "By hand with the angle 30 degrees.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: the ratio is a root of unity."
+    }
+  },
+  "2017-columbus-state-tournament-28": {
+    "subject": "algebra",
+    "verification": "By hand with x = 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: one step."
+    }
+  },
+  "2017-columbus-state-tournament-30": {
+    "subject": "algebra",
+    "verification": "By hand: both solutions.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: a quadratic in the logarithm."
+    }
+  },
+  "2017-columbus-state-tournament-33": {
+    "subject": "algebra",
+    "verification": "By computer: 1009.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: a telescoping product."
+    }
+  },
+  "2017-columbus-state-tournament-37": {
+    "subject": "algebra",
+    "verification": "By computer: the list was written out.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: one triangular number."
+    }
+  },
+  "2017-columbus-state-tournament-38": {
+    "subject": "algebra",
+    "verification": "By hand with decimals.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: one square and one sign."
+    }
+  },
+  "2017-columbus-state-tournament-39": {
+    "subject": "algebra",
+    "verification": "By hand in two ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: equality in one inequality."
+    }
+  },
+  "2017-columbus-state-tournament-43": {
+    "subject": "algebra",
+    "verification": "By hand with x^3 - 5x - 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2170,
+      "elo": 2170,
+      "reason": "Keep 2170: each root in its own equation."
+    }
+  },
+  "2017-columbus-state-tournament-46": {
+    "subject": "algebra",
+    "verification": "By hand with the three numbers above.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: one sum of fractions."
+    }
+  },
+  "2017-columbus-state-tournament-48": {
+    "subject": "combinatorics",
+    "verification": "By hand, and the official solution finds the same.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2170,
+      "elo": 2170,
+      "reason": "Keep 2170: cases and a quarter circle."
+    }
+  },
+  "2017-columbus-state-tournament-49": {
+    "subject": "geometry",
+    "verification": "By computer: 1016736/1632 = 623.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2170,
+      "elo": 2170,
+      "reason": "Keep 2170: two triangles with one equation."
+    }
+  },
+  "2018-columbus-state-tournament-1": {
+    "subject": "number theory",
+    "verification": "By hand: the list.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 980,
+      "elo": 980,
+      "reason": "Keep 980: two primes."
+    }
+  },
+  "2018-columbus-state-tournament-2": {
+    "subject": "number theory",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 980,
+      "elo": 980,
+      "reason": "Keep 980: one square root."
+    }
+  },
+  "2018-columbus-state-tournament-3": {
+    "subject": "algebra",
+    "verification": "By hand: 3 and 450.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: one identity."
+    }
+  },
+  "2018-columbus-state-tournament-4": {
+    "subject": "algebra",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: the base changes."
+    }
+  },
+  "2018-columbus-state-tournament-13": {
+    "subject": "number theory",
+    "verification": "By computer: 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: one cycle."
+    }
+  },
+  "2018-columbus-state-tournament-18": {
+    "subject": "number theory",
+    "verification": "By computer for all pairs: only 15 and 21.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: one factoring trick."
+    }
+  },
+  "2018-columbus-state-tournament-20": {
+    "subject": "algebra",
+    "verification": "By computer: both numbers fit.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: one ratio."
+    }
+  },
+  "2018-columbus-state-tournament-23": {
+    "subject": "combinatorics",
+    "verification": "By computer for all 216 rolls.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1990,
+      "reason": "Keep 1990: two sets of numbers."
+    }
+  },
+  "2018-columbus-state-tournament-24": {
+    "subject": "algebra",
+    "verification": "By hand: both speeds.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: average of two speeds."
+    }
+  },
+  "2018-columbus-state-tournament-28": {
+    "subject": "algebra",
+    "verification": "By hand with m = -6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: a power sum."
+    }
+  },
+  "2018-columbus-state-tournament-31": {
+    "subject": "number theory",
+    "verification": "By computer: 500.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: two counts."
+    }
+  },
+  "2018-columbus-state-tournament-32": {
+    "subject": "algebra",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: two equal powers."
+    }
+  },
+  "2018-columbus-state-tournament-35": {
+    "subject": "algebra",
+    "verification": "By hand with 3/5 and 4/5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: one identity."
+    }
+  },
+  "2018-columbus-state-tournament-40": {
+    "subject": "geometry",
+    "verification": "By computer: 1319360/1330 = 992.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2170,
+      "elo": 2170,
+      "reason": "Keep 2170: two triangles with one equation."
+    }
+  },
+  "2018-columbus-state-tournament-41": {
+    "subject": "geometry",
+    "verification": "By hand in two ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1990,
+      "reason": "Keep 1990: three equal corners."
+    }
+  },
+  "2018-columbus-state-tournament-44": {
+    "subject": "algebra",
+    "verification": "By computer with a numerical integral: 0.59399.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "not needed: outside the topic tree",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: one area under a curve."
+    }
+  },
+  "2018-columbus-state-tournament-45": {
+    "subject": "algebra",
+    "verification": "By computer for n = 10000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "not needed: outside the topic tree",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: the root close to a half."
+    }
+  },
+  "2018-columbus-state-tournament-46": {
+    "subject": "algebra",
+    "verification": "By computer with 200000 steps.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "not needed: outside the topic tree",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: square the rule."
+    }
+  },
+  "2018-columbus-state-tournament-47": {
+    "subject": "algebra",
+    "verification": "By hand with a = b = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "not needed: outside the topic tree",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: the solution x = 0 is always there."
+    }
+  },
+  "2018-columbus-state-tournament-48": {
+    "subject": "combinatorics",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: one arc."
+    }
+  },
+  "2019-columbus-state-tournament-9": {
+    "subject": "algebra",
+    "verification": "By computer: the smallest value is 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: one smallest value."
+    }
+  },
+  "2019-columbus-state-tournament-11": {
+    "subject": "algebra",
+    "verification": "By computer: 89.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: pairs that add to 1."
+    }
+  },
+  "2019-columbus-state-tournament-14": {
+    "subject": "algebra",
+    "verification": "By hand with a_1 = 334.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: differences only."
+    }
+  },
+  "2019-columbus-state-tournament-22": {
+    "subject": "number theory",
+    "verification": "By computer: n = 22.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: a careful list."
+    }
+  },
+  "2019-columbus-state-tournament-23": {
+    "subject": "combinatorics",
+    "verification": "By computer for all 56 orders: 5/8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: look at the very last ball."
+    }
+  },
+  "2019-columbus-state-tournament-28": {
+    "subject": "algebra",
+    "verification": "By computer: 759.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: two equations for two values."
+    }
+  },
+  "2019-columbus-state-tournament-31": {
+    "subject": "algebra",
+    "verification": "By computer with alpha = 0.7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: square and add."
+    }
+  },
+  "2019-columbus-state-tournament-32": {
+    "subject": "combinatorics",
+    "verification": "By hand in two ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: one average."
+    }
+  },
+  "2019-columbus-state-tournament-33": {
+    "subject": "algebra",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "not needed: outside the topic tree",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: one smallest value."
+    }
+  },
+  "2019-columbus-state-tournament-34": {
+    "subject": "algebra",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "not needed: outside the topic tree",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: the slope of an inverse."
+    }
+  },
+  "2019-columbus-state-tournament-36": {
+    "subject": "algebra",
+    "verification": "By computer: 5/12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "not needed: outside the topic tree",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: one difference of cubes."
+    }
+  },
+  "2019-columbus-state-tournament-37": {
+    "subject": "algebra",
+    "verification": "By computer with decimals.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: one new quadratic."
+    }
+  },
+  "2019-columbus-state-tournament-39": {
+    "subject": "algebra",
+    "verification": "By hand with a = b = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "not needed: outside the topic tree",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: the solution x = 0 is always there."
+    }
+  },
+  "2019-columbus-state-tournament-40": {
+    "subject": "geometry",
+    "verification": "By computer with a numerical integral: 1.2732.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "not needed: outside the topic tree",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: one average."
+    }
+  },
+  "2019-columbus-state-tournament-41": {
+    "subject": "number theory",
+    "verification": "By hand: the sum.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: always the largest one."
+    }
+  },
+  "2019-columbus-state-tournament-45": {
+    "subject": "algebra",
+    "verification": "By computer with a numerical integral: 0.450158.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "not needed: outside the topic tree",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2240,
+      "reason": "Keep 2240: replace x by 1 - x and add."
+    }
+  },
+  "2019-columbus-state-tournament-47": {
+    "subject": "algebra",
+    "verification": "By computer with the first 50 terms: k = 42.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "not needed: outside the topic tree",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: one known series."
+    }
+  },
+  "2019-columbus-state-tournament-48": {
+    "subject": "geometry",
+    "verification": "By computer: AB = 31.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2240,
+      "reason": "Keep 2240: one radius from two circles."
+    }
+  },
+  "2019-columbus-state-tournament-50": {
+    "subject": "geometry",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2170,
+      "elo": 2170,
+      "reason": "Keep 2170: two right triangles."
+    }
+  },
+  "2020-columbus-state-tournament-7": {
+    "subject": "number theory",
+    "verification": "By computer: 250.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: count by hundreds."
+    }
+  },
+  "2020-columbus-state-tournament-11": {
+    "subject": "combinatorics",
+    "verification": "By hand in two ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: two outer numbers of one kind."
+    }
+  },
+  "2020-columbus-state-tournament-12": {
+    "subject": "algebra",
+    "verification": "By hand for n = 1, 2, 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: subtract neighboring sums."
+    }
+  },
+  "2020-columbus-state-tournament-13": {
+    "subject": "algebra",
+    "verification": "By computer: 1 and one more value.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: one common factor."
+    }
+  },
+  "2020-columbus-state-tournament-15": {
+    "subject": "algebra",
+    "verification": "By hand with x = 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: one falling function."
+    }
+  },
+  "2020-columbus-state-tournament-18": {
+    "subject": "algebra",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: one square."
+    }
+  },
+  "2020-columbus-state-tournament-19": {
+    "subject": "algebra",
+    "verification": "By hand in two ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: a sum of odd numbers."
+    }
+  },
+  "2020-columbus-state-tournament-21": {
+    "subject": "algebra",
+    "verification": "By hand with decimals.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: the fraction contains itself."
+    }
+  },
+  "2020-columbus-state-tournament-22": {
+    "subject": "algebra",
+    "verification": "By hand: 3^10 = 59049.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: powers of 3."
+    }
+  },
+  "2020-columbus-state-tournament-33": {
+    "subject": "algebra",
+    "verification": "By hand for n = 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "not needed: outside the topic tree",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: the root is close to n."
+    }
+  },
+  "2020-columbus-state-tournament-35": {
+    "subject": "algebra",
+    "verification": "By hand with alpha = 1 - i.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2170,
+      "elo": 2170,
+      "reason": "Keep 2170: two conditions on the parts."
+    }
+  },
+  "2020-columbus-state-tournament-36": {
+    "subject": "algebra",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "not needed: outside the topic tree",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: compare the squares."
+    }
+  },
+  "2020-columbus-state-tournament-37": {
+    "subject": "algebra",
+    "verification": "By hand for two factors.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: one extra factor."
+    }
+  },
+  "2020-columbus-state-tournament-40": {
+    "subject": "geometry",
+    "verification": "By hand: every choice of the number without a partner.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: opposite faces belong together."
+    }
+  },
+  "2020-columbus-state-tournament-41": {
+    "subject": "number theory",
+    "verification": "By hand with the divisor 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1990,
+      "reason": "Keep 1990: one factoring trick."
+    }
+  },
+  "2020-columbus-state-tournament-43": {
+    "subject": "algebra",
+    "verification": "By hand with a = b = c = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2240,
+      "reason": "Keep 2240: one hidden sum."
+    }
+  },
+  "2020-columbus-state-tournament-45": {
+    "subject": "geometry",
+    "verification": "By hand in two ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: two chords."
+    }
+  },
+  "2020-columbus-state-tournament-47": {
+    "subject": "algebra",
+    "verification": "By hand: the derivative and the proof that no other value works.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "not needed: outside the topic tree",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2240,
+      "reason": "Keep 2240: one integral with a fast wave."
+    }
+  },
+  "2020-columbus-state-tournament-48": {
+    "subject": "algebra",
+    "verification": "By computer: the three cube roots add up to 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2330,
+      "elo": 2330,
+      "reason": "Keep 2330: three cube roots with the sum 0."
+    }
+  },
+  "2020-columbus-state-tournament-49": {
+    "subject": "algebra",
+    "verification": "By computer with n = 100000: 0.5236.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "not needed: outside the topic tree",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: a sum that becomes an integral."
+    }
+  },
+  "2020-columbus-state-tournament-50": {
+    "subject": "combinatorics",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: the classic square."
+    }
+  },
+  "2021-columbus-state-tournament-1": {
+    "subject": "algebra",
+    "verification": "By hand with the product too.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: a quadratic in x^2."
+    }
+  },
+  "2021-columbus-state-tournament-4": {
+    "subject": "algebra",
+    "verification": "By hand: a proof for every such f.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: two fixed points."
+    }
+  },
+  "2021-columbus-state-tournament-8": {
+    "subject": "algebra",
+    "verification": "By hand with a few terms.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: two geometric series."
+    }
+  },
+  "2021-columbus-state-tournament-11": {
+    "subject": "geometry",
+    "verification": "By hand with decimals.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1990,
+      "reason": "Keep 1990: one area with m."
+    }
+  },
+  "2021-columbus-state-tournament-13": {
+    "subject": "combinatorics",
+    "verification": "By computer for all 1296 rolls: 140.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: one count of rolls."
+    }
+  },
+  "2021-columbus-state-tournament-14": {
+    "subject": "number theory",
+    "verification": "By hand: the sum.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: always the largest one."
+    }
+  },
+  "2021-columbus-state-tournament-18": {
+    "subject": "algebra",
+    "verification": "By computer with x = 0.1 and smaller.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "not needed: outside the topic tree",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: two terms of a series."
+    }
+  },
+  "2021-columbus-state-tournament-19": {
+    "subject": "geometry",
+    "verification": "By computer with the coordinates of the figure.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: one of twelve equal triangles."
+    }
+  },
+  "2021-columbus-state-tournament-20": {
+    "subject": "geometry",
+    "verification": "By hand with coordinates.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: two small triangles away from a half."
+    }
+  },
+  "2021-columbus-state-tournament-23": {
+    "subject": "algebra",
+    "verification": "By hand with y = 2x.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: one square."
+    }
+  },
+  "2021-columbus-state-tournament-25": {
+    "subject": "geometry",
+    "verification": "By hand in two ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: two right triangles."
+    }
+  },
+  "2021-columbus-state-tournament-26": {
+    "subject": "algebra",
+    "verification": "By hand with a third set of numbers.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: two test values."
+    }
+  },
+  "2021-columbus-state-tournament-27": {
+    "subject": "algebra",
+    "verification": "By hand: both derivatives.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "not needed: outside the topic tree",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: one derivative."
+    }
+  },
+  "2021-columbus-state-tournament-30": {
+    "subject": "algebra",
+    "verification": "By computer with a numerical integral: 1.9132.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "not needed: outside the topic tree",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: a sum that becomes an area."
     }
   }
 }

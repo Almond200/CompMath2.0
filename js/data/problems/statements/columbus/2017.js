@@ -152,7 +152,7 @@ Find the average of $x_1^{2017},x_2^{2017},\cdots,x_{2017}^{2017}$.
 "2017-columbus-state-tournament-45": { s: String.raw`If $A=3^{2017}-3^{2016}+3^{2015}-3^{2014}$, what are the tens and ones digits of $A$?
 
 (A) $10$  (B) $20$  (C) $40$  (D) $60$  (E) $80$`, u: "https://www.columbusstate.edu/math/_docs/tournament/Tournament_Fan2017withoutSolu.pdf" },
-"2017-columbus-state-tournament-46": { s: String.raw`Let $a$, $b$, and $c$ be positive numbers such that $a+b+c=9$ and
+"2017-columbus-state-tournament-46": { s: String.raw`Let $a$, $b$, and $c$ be real numbers such that $a+b+c=9$ and
 $$\frac1{a+b}+\frac1{b+c}+\frac1{c+a}=\frac13.$$
 What is the value of $\dfrac a{b+c}+\dfrac b{c+a}+\dfrac c{a+b}$?
 
