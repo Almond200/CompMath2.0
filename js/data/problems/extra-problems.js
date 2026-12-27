@@ -2360,4 +2360,10 @@
     { q: String.raw`Four points on a tilted plane project to $A'=(0,0)$, $B'=(2,1)$, $C'=(6,2)$ and $D'=(0,-1)$. The plane has heights $6,8,11$ at $A,B,C$. Find the height at $D$.`,
       s: String.raw`The projected moves are $(2,1)$ from $A'$ to $B'$ and $(-6,-3)=-3(2,1)$ from $C'$ to $D'$. The first rise is $8-6=2$, so the second height change is $-3\cdot2=-6$. Thus $D$ has height $11-6=5$.` }
   );
+  add("disproof-by-counterexample",
+    { q: String.raw`Is $n^2 + n + 41$ prime for every positive integer $n$?`,
+      s: String.raw`No. The claimed reason has to break where $41$ can be factored out. Write $n^2 + n + 41 = n(n + 1) + 41$ and take $n = 40$: this is $40 \cdot 41 + 41 = 41^2 = 1681$, not a prime. One such $n$ is enough, although every $n$ from $1$ to $39$ gives a prime.` },
+    { q: String.raw`Let $a$ and $b$ be positive integers such that $a^2$ divides $b^3$. Must $a$ divide $b$? If not, find a counterexample with $a \lt 10$.`,
+      s: String.raw`No. If a prime appears $\alpha$ times in $a$ and $\beta$ times in $b$, the condition says $2\alpha \le 3\beta$, which allows $\alpha = 3$ and $\beta = 2$. With the prime $2$ this gives $a = 8$ and $b = 4$: $8^2 = 64 = 4^3$, so $a^2 \mid b^3$, but $8 \nmid 4$.` }
+  );
 })();
