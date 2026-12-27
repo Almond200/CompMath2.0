@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Solutions for Lehigh 2008 to 2011 (Claude, 2026-12-27; asked for by the owner).** The 72 problems of these four years that had no solution anywhere now have a short one, with a check question, steps and follow-up questions for Mark your mistake. All official answers were confirmed. 13 problems got a figure (12 drawings, one shared by two problems). No rating changed.
+
 **Utah State 2019 and 2020 have solutions (Claude, 2026-12-27; asked for by the owner).** All 95 problems of the 2019 and 2020 Utah State contests that had no solution now have a short one that a student can follow, a check, and a Mark your mistake follow-up. With them every Utah State problem from 2009 to 2020 has a solution. Two wrong official keys are fixed, and eight problems got a drawing.
 
 **Solutions for Lehigh 2012 to 2015 (Claude, 2026-12-27; asked for by the owner).** 75 Lehigh problems that had no solution anywhere now have a brief one, a Mark your mistake follow-up and a review entry. All stored answers were solved again and agree. A wrong letter in 2015 Problem 38 was corrected, and 14 figures were drawn. No rating was changed.
