@@ -22,7 +22,7 @@ How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand 
 
 **Clear instructions (2026-12-26):** every point of the instructions audit is fixed (CHANGELOG, "Clearer words across the app"); CONVENTIONS §16, "One name for each thing", has the names to use.
 
-**The brief solutions: stopped here on 2026-12-27, free for whoever the owner hands them to.** The owner stopped both chats that wrote them and is continuing the work in another tool. No branch here holds unpublished solutions, and nothing restarts by itself. What is done and what comes next is under "Asked for" below. The order the owner approved the same day:
+**The brief solutions: in progress in two chats since 2026-12-27.** WHO-DOES-WHAT.md says which contests each chat has. The owner lets this one job go on by itself after a usage limit. What is done and what comes next is under "Asked for" below. The order the owner approved the same day:
 1. Every problem with no solution anywhere gets one, with everything in the table of CONVENTIONS §11, "Finishing a problem", except new ratings.
 2. When all of step 1 is done: the other problems. A problem solved only in a textbook gets a brief solution on its own page, and missing steps are filled in. Wrong solutions are repaired. AMC and AIME solutions that are too brief to follow, or badly laid out, are explained further or rewritten.
 3. At the end, the contests that are only linked (MATHCOUNTS, UKMT, Math Prize for Girls): our own solutions from the linked papers, without copying the question. Papers that can't be opened are skipped and listed.
@@ -33,18 +33,18 @@ No rating changes: ratings that look odd are only listed for the owner. Other ch
 
 ## What is left
 
-### Asked for, not in progress here (2026-12-27)
+### Asked for, in progress (2026-12-27)
 
 **Brief solutions for the problems with none anywhere** (owner, 2026-12-26). 7,549 problems had none on their page or in a textbook lesson, not counting voided ones. The owner's order: HMMT, PUMaC, SMT and BMT, then the rest of the AHSME; the other contests after that. Each gets everything in the table of CONVENTIONS §11, "Finishing a problem" (`tools/add-problems.py --finish`). The problems below have their solution, follow-up and register entry. PUMaC is finished by the table; the other contests in the list still miss some steps.
 
 What is next, in the owner's order:
 1. *The missing steps of the 1,253 HMMT, BMT, AHSME and Duke problems.* Their solutions, cards, topics and follow-ups are done, and AHSME has its figures. Left: figures for the geometry problems of HMMT (about 215), BMT (32) and Duke (13) that print none, unless they need none; and the `steps` in the register, which none of these problems has yet. Ratings are not changed; odd ones are listed for the owner, and nobody has gone through these problems for that yet.
-2. *PUMaC 2008 and 2009* (56 problems), then *SMT 2011 to 2025* (176 problems).
+2. *SMT 2011 to 2025* (176 problems). PUMaC is complete.
 3. *New contests:* CMIMC, CHMMC, MMATHS, Girls in Math at Yale, ARML, BmMT, MBMT, Calgary Junior, then the school contests (Pascal, Cayley, Fermat, Utah, Columbus, Lehigh, UMD and others).
 
 Notes and drafts that are not in the repository are in the files of the owner's Claude project, in the folder `brief-solutions/`: `STATE.md` says what each one is (checked answers for PUMaC 2008 and 2009, coordinates for HMMT figures, the reasons why 92 AHSME problems need no figure, and the small tools). Solutions written so far:
 - AHSME 1993 to 1999: 60 problems.
-- PUMaC: 310 of 366 problems (2010 to 2025), finished by the table.
+- PUMaC: 366 of 366 problems (2008 to 2025), finished by the table.
 - HMMT: all 525 problems (February 1998 to 2026 and November 2011 to 2025).
 - BMT: 83 of 83 problems (2013 to 2025).
 - AHSME 1950 to 1992: all 519 problems, 2026-12-27.
