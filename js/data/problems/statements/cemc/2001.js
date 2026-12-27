@@ -280,11 +280,11 @@ For every positive integer $n$, $t_n$ can be expressed as $t_n=p\cdot q^n+r$, wh
 "2001-pascal-contest-21": { s: String.raw`Cindy leaves school at the same time every day. If she cycles at 20 km/h, she arrives home at 4:30 in the afternoon. If she cycles at 10 km/h, she arrives home at 5:15 in the afternoon. At what speed, in km/h, must she cycle to arrive home at 5:00 in the afternoon?
 
 (A) $16\frac23$  (B) $15$  (C) $13\frac13$  (D) $12$  (E) $18\frac34$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2001/2001PascalContest.pdf" },
-"2001-pascal-contest-22": { s: String.raw`In the diagram, $AB$ and $BD$ are radii of a circle with centre $B$. The area of sector $ABD$ is $2T$, which is one-eighth of the area of the circle. The area of the shaded region is
+"2001-pascal-contest-22": { s: String.raw`In the diagram, $AB$ and $BD$ are radii of a circle with centre $B$. The area of sector $ABD$ is $2\pi$, which is one-eighth of the area of the circle. The area of the shaded region is
 
 @@fig:cemc/2001/pascal-22.png@@
 
-(A) $2T-4$  (B) $T$  (C) $2T-2$  (D) $2T-4.5$  (E) $2T-8$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2001/2001PascalContest.pdf" },
+(A) $2\pi-4$  (B) $\pi$  (C) $2\pi-2$  (D) $2\pi-4.5$  (E) $2\pi-8$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2001/2001PascalContest.pdf" },
 "2001-pascal-contest-23": { s: String.raw`Five points are located on a line. When the ten distances between pairs of points are listed from smallest to largest, the list reads: 2, 4, 5, 7, 8, $k$, 13, 15, 17, 19. What is the value of $k$?
 
 (A) $11$  (B) $9$  (C) $13$  (D) $10$  (E) $12$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2001/2001PascalContest.pdf" },
