@@ -9734,4 +9734,23 @@
   })();
   PROB["2015-utah-state-math-contest-senior-23"] = PROB["2015-utah-state-math-contest-junior-25"];
   PROB["2016-utah-state-math-contest-senior-27"] = PROB["2016-utah-state-math-contest-junior-28"];
+
+  // ---- Utah State 2017 and 2018 -----------------------------------------------------------------
+  PROB["2017-utah-state-math-contest-junior-23"] = PROB["2017-utah-state-math-contest-senior-10"] = (() => {
+    const pts = { O: [0, 0], A: [1, 0.5], B: [2, 1], C: [2, 0], D: [0, 3], X: [2.6, 0], Y: [0, 3.5] };
+    return planeFig({ pts, quiet: ["X", "Y"], segs: [["O", "X", FNT, 1.6], ["O", "Y", FNT, 1.6]], names: { O: "(0, 0)", A: "(1, 0.5)", B: "(2, 1)", C: "(2, 0)", D: "(0, 3)" }, place: { O: [4, 18], A: [0, -12], B: [0, -12], C: [0, 18], D: [30, 4] }, cap: "The five points.", ok: true }, 300, 350, 34);
+  })();
+  PROB["2017-utah-state-math-contest-junior-40"] = (() => {
+    const pts = { O: [0, 0], M: [2, 0] };
+    return planeFig({ pts, names: { O: "(0, 0)", M: "(2, 0)" }, place: { O: [0, 18], M: [0, 18] }, mark: ["O", "M"], circles: [[[0, 0], 1, ACC, 2], [[2, 0], Math.sqrt(3), GLD, 2]], cap: "The two circles with the radii 1 and √3.", ok: eq(1 + 3, 4) }, 360, 290, 18);
+  })();
+  PROB["2017-utah-state-math-contest-senior-34"] = (() => {
+    const pts = { W: [-2, 0], E: [2, 0], S: [0, -1.7], N: [0, 2] }, segs = [["W", "E", FNT, 1.5], ["S", "N", FNT, 1.5]], q = [];
+    for (let k = 0; k <= 32; k++) { const x = -1.35 + 2.7 * k / 32; pts["q" + k] = [x, x * x]; q.push("q" + k); if (k) segs.push(["q" + (k - 1), "q" + k, GLD, 2.2]); }
+    return planeFig({ pts, quiet: Object.keys(pts), segs, circles: [[[0, 0], Math.SQRT2, ACC, 2]], cap: "The circle x² + y² = 2 and the parabola y = x².", ok: eq(1 + 1, 2) }, 330, 320, 18);
+  })();
+  PROB["2018-utah-state-math-contest-junior-22"] = (() => {
+    const d = 13, x = d * 6 / 15, pts = { A: [0, 0], B: [d, 0], P: [0, 10], Q: [d, 15], X: [x, 6], F: [x, 0] };
+    return planeFig({ pts, quiet: Object.keys(pts), segs: [["A", "B", FNT, 2], ["A", "P", ACC, 2.6], ["B", "Q", ACC, 2.6], ["P", "B", GLD, 1.8], ["Q", "A", GLD, 1.8], ["X", "F", FNT, 1.6, "5 4"]], lens: [["A", "P", "10", -1, 14], ["B", "Q", "15", 1, 14], ["F", "X", "6", 1, 11]], cap: "The two poles and the two lines (distances not to scale).", ok: eq(10 * (d - x) / d, 6) }, 320, 330, 32);
+  })();
 })();
