@@ -8157,4 +8157,78 @@
     const r = 2 * Math.sqrt(3) - 3, d = 1 - r, P = [90, 210, 330].map(t => onC([0, 0], d, t)), pts = { P: P[0], Q: P[1], R: P[2] };
     return planeFig({ pts, quiet: ["P", "Q", "R"], circles: [[[0, 0], 1, FNT, 1.8], ...P.map(p => [p, r, DIM, 1.8, ACCS])], segs: [["P", "Q", ACC, 2], ["Q", "R", ACC, 2], ["R", "P", ACC, 2]], more: at => P.map(p => dot(at(p), ACC, 3)), cap: "Three equal circles in a circle of radius 1, with the triangle of their centers.", ok: eq(dist(P[0], P[1]), 2 * r) }, 420, 300, 14);
   })();
+
+  // ---- SMT 2021 and 2022 ------------------------------------------------------------------------
+  PROB["2021-smt-geometry-6"] = (() => {
+    const A = [0, 0], B = [13, 0], C = [70 / 13, Math.sqrt(196 - (70 / 13) ** 2)], D = [C[0], -C[1]], E = onC(A, 14, 148), u = norm(sub(C, E)), t = 2 * ((B[0] - C[0]) * u[0] + (B[1] - C[1]) * u[1]), F = add(C, mul(u, t)), M = mid(D, E), N = mid(D, F), G = lineInt(A, M, B, N);
+    return planeFig({ pts: { A, B, C, D, E, F, M, N, G }, circles: [[A, 14, FNT, 1.6], [B, 15, FNT, 1.6]], polys: [["D E F", DIM]], segs: [["A", "B", ACC, 1.8], ["G", "M", GRN, 1.6], ["G", "B", GRN, 1.6], ["B", "N", GRN, 1.6], ["A", "M", GRN, 1.6]], place: { C: [4, -10], D: [2, 18], G: [12, -4] },
+      cap: "One position of E. AB = 13, and the radii are 14 and 15.", ok: eq(dist(F, B), 15) && eq(dist(C, B), 15) }, 420, 360, 12);
+  })();
+
+  PROB["2021-smt-geometry-7"] = (() => {
+    const O = [0, 0], P = [0, 1, 2, 3, 4].map(i => onC(O, 1, 90 + 72 * i)), Q = P.map((_, i) => onC(O, 1, 126 + 72 * i)), r = Math.cos(Math.PI / 5), S = Array.from({ length: 10 }, (_, i) => onC(O, r / Math.cos(Math.PI / 10), 108 + 36 * i)), pts = {};
+    P.forEach((p, i) => { pts["P" + i] = p; pts["Q" + i] = Q[i]; }); S.forEach((p, i) => { pts["S" + i] = p; });
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [[P.map((_, i) => "P" + i).join(" "), DIM], [Q.map((_, i) => "Q" + i).join(" "), FNT], [S.map((_, i) => "S" + i).join(" "), ACC, ACCS]], cap: "The same picture for n = 5. The inner polygon has 10 sides.", ok: eq(dist(S[0], S[1]), 2 * r * Math.tan(Math.PI / 10)) }, 420, 290, 14);
+  })();
+
+  PROB["2021-smt-geometry-10"] = (() => {
+    const [A, B, C] = triABC(Math.sin(Math.PI / 3), Math.sin(5 * Math.PI / 12), Math.sin(Math.PI / 4)), D = foot(A, B, C), E = foot(B, A, C), F = foot(C, A, B);
+    return planeFig({ pts: { A, B, C, D, E, F }, polys: [["A B C", DIM], ["A E F", GRN, "none"], ["D E F", ACC, ACCS]], segs: [["A", "D", FNT, 1.4], ["B", "E", FNT, 1.4], ["C", "F", FNT, 1.4]], more: at => [txt(add(at(mid(A, mid(E, F))), [10, 6]), "1", GRN, 14), txt(add(at(mid(C, mid(D, E))), [0, 8]), "2", GRN, 14)],
+      cap: "The feet of the altitudes cut off three corners.", ok: eq(dist(A, E), dist(A, B) / 2) }, 420, 300, 24);
+  })();
+
+  PROB["2021-smt-general-3"] = (() => {
+    const A = [0, 0], B = [15, 0], C = [15, 8], D = [0, 8];
+    return planeFig({ pts: { A, B, C, D }, quiet: ["A", "B", "C", "D"], polys: [["A B C D", DIM, ACCS]], segs: [["A", "C", ACC, 1.8]], lens: [["A", "C", "17", 1, 12]], cap: "The area is 120.", ok: eq(dist(A, C), 17) }, 420, 230, 20);
+  })();
+
+  PROB["2021-smt-general-10"] = (() => {
+    const t = 75 * Math.PI / 180, c = Math.cos(t), s = Math.sin(t), B = [0, 0], C = [1, 0], A = [c * c, c * s], D = [0.42, 0], O = mid(A, D), r = dist(O, A), E = foot(D, A, B), F = foot(D, A, C);
+    return planeFig({ pts: { A, B, C, D, E, F, O }, circles: [[O, r, FNT, 1.6]], polys: [["A B C", DIM]], segs: [["A", "D", ACC, 1.6], ["E", "F", GRN, 1.6]], mark: ["O"], place: { B: [-12, 12], C: [12, 12], E: [-13, 6], F: [12, -6], O: [2, 17], D: [4, 17] },
+      cap: "O is the midpoint of AD, and it lies on EF.", ok: eq(dist(E, O), r) && eq(dist(F, O), r) && eq(dist(E, F), 2 * r) }, 460, 250, 16);
+  })();
+
+  PROB["2021-smt-general-21"] = (() => {
+    const [A, B, C] = triABC(24, 18, 8);
+    return planeFig({ pts: { A, B, C }, quiet: ["A", "B", "C"], circles: [[A, 1, DIM, 1.8, GLDS], [B, 7, DIM, 1.8, ACCS], [C, 17, DIM, 1.8, ACCS]], polys: [["A B C", ACC]], cap: "The spheres seen from above, with the triangle of the centers.", ok: eq(dist(A, B), 8) && eq(dist(A, C), 18) && eq(dist(B, C), 24) }, 420, 340, 12);
+  })();
+
+  PROB["2022-smt-geometry-4"] = (() => {
+    const R = Math.PI / 180, a = 67.5 * R, c = 63.62014468 * R, b = Math.PI - a - c, s = Math.sqrt(225 * Math.SQRT2 / 8), B = [0, 0], C = [15, 0], k = 15 * Math.sin(c) / Math.sin(a), u = [Math.cos(b), Math.sin(b)], A = mul(u, k), Z = [s * Math.sin(c) / Math.sin(b), 0], W = mul(u, s * Math.sin(a) / Math.sin(b)), v = sub(W, Z), n = [v[1], -v[0]], X = add(W, n), Y = add(Z, n);
+    return planeFig({ pts: { A, B, C, W, X, Y, Z }, polys: [["A B C", DIM], ["W X Y Z", ACC, ACCS]], more: at => [txt(add(at([11.2, 0]), [0, 17]), "BC = 15", DIM, 13)], arcs: [["A", "B", "C", 24, "67.5°"]], place: { Z: [0, 18], Y: [-9, -6], W: [-13, -4], X: [12, -4] }, cap: "One such triangle with the square.", ok: eq(dist(W, Z), s) && Math.abs((X[0] - A[0]) * (C[1] - A[1]) - (X[1] - A[1]) * (C[0] - A[0])) < 1e-5 }, 420, 340, 24);
+  })();
+
+  PROB["2022-smt-geometry-6"] = (() => {
+    const [A, B, C] = triABC(5.3, 9, 10), I = incenterOf(A, B, C), M = foot(I, A, B), N = foot(I, B, C), P = foot(I, A, C);
+    return planeFig({ pts: { A, B, C, M, N, P }, circles: [[I, dist(I, M), GLD, 1.8, GLDS]], polys: [["A B C", DIM]], segs: [["B", "P", ACC, 1.8], ["C", "M", GRN, 1.8]], cap: "BP and CM go to the points where the incircle touches the sides.", ok: eq(dist(B, M), dist(B, N)) && eq(dist(C, P), dist(C, N)) }, 420, 360, 24);
+  })();
+
+  PROB["2022-smt-geometry-7"] = (() => {
+    const C = [0, 0], B = [15, 0], A = [-4.2, 5.6], D = foot(A, B, C), E = foot(B, A, C), F = foot(C, A, B);
+    return planeFig({ pts: { A, B, C, D, E, F }, polys: [["A B C", DIM, ACCS], ["D E F", ACC]], segs: [["A", "D", FNT, 1.5], ["B", "E", FNT, 1.5], ["C", "F", FNT, 1.5], ["B", "D", DIM, 1.4], ["A", "E", DIM, 1.4]], lens: [["A", "B", "20", 1, 12], ["B", "C", "15", -1, 26], ["A", "C", "7", 1, 14]], place: { C: [3, 18], F: [4, -10], E: [2, 18], D: [-13, 6] }, cap: "The feet of the altitudes. The orthocenter H is not shown.", ok: eq(dist(A, B), 20) && eq(dist(A, C), 7) }, 440, 300, 24);
+  })();
+
+  PROB["2022-smt-geometry-8"] = (() => {
+    const P = [0, 0], X = [27, 0], F = [12, 0], Y = [12, Math.sqrt(481)], A = [54, 0], B = [24, 2 * Math.sqrt(481)], o = circumcenterOf(P, X, Y), O = circumcenterOf(P, A, B), a = mid(X, Y), b = mid(A, B), r = dist(X, Y) / 2, R = dist(A, B) / 2, d = dist(a, b), w = Math.atan2(b[1] - a[1], b[0] - a[0]) * 180 / Math.PI, f = Math.acos((r - R) / d) * 180 / Math.PI, M = onC(a, r, w - f), T = onC(b, R, w - f);
+    return planeFig({ pts: { P, X, F, Y, A, B, T, M }, circles: [[o, dist(o, P), DIM, 1.8], [O, dist(O, P), DIM, 1.8], [a, r, GRN, 1.5], [b, R, GRN, 1.5]], polys: [["P A B", ACC]], segs: [["X", "Y", ACC, 1.5], ["F", "Y", FNT, 1.5], ["T", "P", GLD, 1.8]], place: { P: [-13, 5], X: [14, -5], F: [0, 18], A: [13, 8], M: [4, 18], T: [4, 18], Y: [-12, -4] },
+      cap: "Γ and Ω touch at P. The green circles have the diameters XY and AB, and TM touches both.", ok: eq(dist(T, M), 18) && eq(dist(P, B), 50) }, 460, 400, 12);
+  })();
+
+  PROB["2022-smt-geometry-9"] = (() => {
+    const g = (1 + Math.sqrt(5)) / 2, t = Math.PI / 5, B = [0, 0], C = [g, 0], u = [Math.cos(t), Math.sin(t)], A = mul(u, g), K = mul(u, g + g * g), L = [1, 0], X = [2.15, 0];
+    return planeFig({ pts: { A, B, C, K, L, X }, quiet: ["X"], polys: [["A B C", DIM, ACCS]], segs: [["B", "K", DIM, 1.8], ["C", "K", GRN, 1.8], ["A", "L", ACC, 1.8], ["B", "X", DIM, 1.4]], lens: [["B", "L", "1", 1, 15]], arcs: [["B", "L", "A", 30, "36°"]], cap: "AL halves the angle at A, and CK halves the outer angle at C.", ok: eq(dist(A, K), g * g) && eq(dist(A, C), 1) }, 420, 330, 22);
+  })();
+
+  PROB["2022-smt-general-5"] = (() => {
+    const x = 4 + 4 * Math.sqrt(5), h = Math.sqrt(64 - ((x - 8) / 2) ** 2), D = [0, 0], C = [x, 0], A = [(x - 8) / 2, h], B = [(x + 8) / 2, h], E = [-8, 0];
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C D", DIM, ACCS]], segs: [["E", "C", DIM, 1.8], ["A", "E", ACC, 1.8]], lens: [["A", "B", "8", 1, 11], ["B", "C", "8", 1, 13], ["A", "D", "8", 1, 13], ["E", "D", "8", -1, 14]], cap: "CD and AE have the same length.", ok: eq(dist(A, E), x) && eq(dist(A, D), 8) }, 420, 220, 24);
+  })();
+
+  PROB["2022-smt-general-22"] = (() => {
+    const a = 4, h = Math.sqrt(2 / 3), H = 1.0, rot = 0.35, P3 = (r, d, z) => [r * Math.cos(d * Math.PI / 180 + rot), r * Math.sin(d * Math.PI / 180 + rot), z], R = a / Math.sqrt(3), q = a / (2 * Math.sqrt(3));
+    const A = P3(R, 90, 0), B = P3(R, 210, 0), C = P3(R, 330, 0), A1 = P3(R, 90, h * H), B1 = P3(R, 210, h * H), C1 = P3(R, 330, h * H), M = P3(q, 150, 0), N = P3(q, 270, 0), P = P3(q, 30, 0), Q = [0, 0, h * H];
+    const { Pj } = projector([210, 150], 74, [0.96, 0.0], [0.0, -0.5]), l = (p, r, c, w, d) => seg(Pj(p), Pj(r), c, w, d), lab = (p, s, o, c = DIM) => txt(add(Pj(p), o), s, c, 13);
+    return wrap(420, 270, [l(A, B, DIM, 1.7), l(B, C, DIM, 1.7), l(C, A, DIM, 1.7), l(A1, B1, FNT, 1.5), l(B1, C1, FNT, 1.5), l(C1, A1, FNT, 1.5), l(A, A1, FNT, 1.5), l(B, B1, FNT, 1.5), l(C, C1, FNT, 1.5), l(Q, M, ACC, 2), l(Q, N, ACC, 2), l(Q, P, ACC, 2), l(M, P, GRN, 2), ...[M, N, P, Q].map(p => dot(Pj(p), GLD, 3.4)),
+      lab(A, "A", [-14, 6]), lab(B, "B", [-13, 10]), lab(C, "C", [13, 12]), lab(M, "M", [-12, -6], GLD), lab(N, "N", [2, 18], GLD), lab(P, "P", [13, 4], GLD), lab(Q, "Q", [0, -9], GLD), cap(420, 270, "The points where the sphere touches. The sphere is not drawn." + MM(eq(Math.hypot(...v3.sub(Q, M)), Math.SQRT2)))]);
+  })();
 })();
