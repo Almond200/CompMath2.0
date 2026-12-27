@@ -9001,4 +9001,20 @@
     const pts = {}; "PQRSTUVW".split("").forEach((n, i) => { const t = (112.5 - 45 * i) * Math.PI / 180; pts[n] = [3 * Math.cos(t), 3 * Math.sin(t)]; });
     return planeFig({ pts, polys: [["P Q R S T U V W", ACC, "none", 2]], cap: "The regular octagon PQRSTUVW.", ok: eq(dist(pts.P, pts.Q), dist(pts.W, pts.P)) }, 320, 320, 30);
   })();
+
+  // ---- Cayley 2020 to 2022 ----------------------------------------------------------------------
+  PROB["2021-cayley-contest-25"] = (() => {
+    const pts = { O: [0, 0], A: [10, 0], B: [10, 10], C: [0, 10], J: [2, 7], K: [5, 3] };
+    return planeFig({ pts, quiet: ["O", "A", "B", "C"], names: { J: "J(2, 7)", K: "K(5, 3)" }, polys: [["O A B C", FNT, "none", 1.8]], segs: [["J", "K", ACC, 2.2]], mark: ["J", "K"], place: { J: [6, -8], K: [34, 6] }, cap: "J and K in the square with 0 to 10 on both axes, where L can lie.", ok: eq(dist(pts.J, pts.K), 5) }, 320, 320, 20);
+  })();
+  PROB["2022-cayley-contest-19"] = (() => {
+    const pts = { G: [-1, 0], H: [8, 0], J: [0, -6.8], K: [0, 8.6], A: [-0.4, -6.8], B: [7.4, 8.8], L: [6.4, -1.4], M: [6.4, 8.6] };
+    return planeFig({ pts, quiet: Object.keys(pts), segs: [["G", "H", FNT, 1.6], ["J", "K", FNT, 1.6], ["A", "B", ACC, 2.2], ["L", "M", GLD, 2]], cap: "The line y = 2x - 6, the axes and a line x = d (not to scale).", ok: eq(pts.A[1], 2 * pts.A[0] - 6) && eq(pts.B[1], 2 * pts.B[0] - 6) }, 320, 380, 20);
+  })();
+
+  // ---- Cayley 2023 to 2026 ----------------------------------------------------------------------
+  PROB["2026-cayley-contest-16"] = (() => {
+    const s = 4 * Math.sqrt(2), pts = { D: [0, 0], L: [-s, s], M: [s, s], T: [s, s + 12] };
+    return planeFig({ pts, quiet: ["M"], names: { D: "dock", L: "Luna", T: "Tuna" }, segs: [["D", "L", ACC, 2], ["D", "M", GLD, 2], ["M", "T", GLD, 2]], mark: ["D", "L", "T"], place: { D: [0, 20], L: [-6, -12], T: [0, -12] }, lens: [["D", "L", "8 km", 1, 16], ["D", "M", "8 km", -1, 16], ["M", "T", "90 min", -1, 22]], cap: "The ways of the two boats, with north up.", ok: eq(dist(pts.D, pts.L), 8) && eq(dist(pts.D, pts.M), 8) }, 320, 360, 40);
+  })();
 })();

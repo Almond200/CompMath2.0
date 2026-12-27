@@ -4,6 +4,10 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 
 **Solutions for ARML and ARML Local (Claude, 2026-12-27; asked for by the owner).** The 68 ARML problems without a solution (43 Individual, 25 ARML Local, 2009 to 2019) have a brief solution, cards and topic compared, a Mark your mistake follow-up and a register entry. 27 figures were drawn. One stored answer was wrong: 2013 Problem 8 is 2/27, not 1/54. For 2013 ARML Local Problem 6 the answer 1/3 is accepted beside -1/3, because the conditions as written fit both. Notes on the pages explain this. No rating was changed.
 
+**Brief solutions for Cayley 2023 to 2026 (Claude, 2026-12-27; asked for by the owner).** 73 Cayley problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, together with their copies on the Fermat contest. With them every Cayley problem has a solution. 2026 Cayley 16 has a new figure. Every answer key holds. No rating changed.
+
+**Brief solutions for Cayley 2020 to 2022 (Claude, 2026-12-27; asked for by the owner).** 45 Cayley problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, together with their copies on the Fermat contest, and two of them have a new figure. Every answer key holds. No rating changed.
+
 **Solutions for Girls in Math at Yale (Claude, 2026-12-27; asked for by the owner).** The 46 Girls in Math at Yale problems without a solution (2019 to 2026) have a brief solution, cards and topic compared, a Mark your mistake follow-up and a register entry. Twelve figures were drawn. One statement changed: 2024 Problem 12 now says that a²b + b²a is at least 3. The paper prints "at most 3", but the official solution and its answer 46 belong to "at least 3"; a note on the page says so. No rating was changed.
 
 **Brief solutions for Cayley 2015 to 2019 (Claude, 2026-12-27; asked for by the owner).** 79 Cayley problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, together with their copies on the Fermat contest, and four of them have a new figure. Every answer key holds. No rating changed.

@@ -33819,7 +33819,7 @@
     ],
     "2023 Fermat Contest, Problem 18": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): every 4 jumps move (-2, -2); after 4k + 3 jumps the position is (-2k - 2, -2k + 2), which is (-162, -158) at k = 80: n = 323, so 9 + 4 + 9 = 22."
+      "Author estimate: four jumps as one step."
     ],
     "2023 Fermat Contest, Problem 19": [
       1780,
@@ -33971,7 +33971,7 @@
     ],
     "2021 Fermat Contest, Problem 6": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the fold and the unfold cancel, so the figure is just the original turned 90 degrees clockwise."
+      "Author estimate: folding changes nothing in the end."
     ],
     "2021 Fermat Contest, Problem 7": [
       1030,
@@ -34051,7 +34051,7 @@
     ],
     "2020 Fermat Contest, Problem 1": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the fourth corner of the rectangle is (5, 3). Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the fourth corner of a rectangle."
     ],
     "2020 Fermat Contest, Problem 2": [
       590,
@@ -36347,23 +36347,23 @@
     ],
     "2025 Cayley Contest, Problem 1": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the numerator and denominator are equal: 1. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: equal top and bottom."
     ],
     "2025 Cayley Contest, Problem 2": [
       560,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 14 - 12 = 2. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: one product and a difference."
     ],
     "2025 Cayley Contest, Problem 3": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the rectangles side by side across the width: 5 times 4 + 4 times 8 = 52."
+      "Author estimate: adding widths."
     ],
     "2025 Cayley Contest, Problem 4": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the four terms average n = 17."
+      "Author estimate: numbers around a middle."
     ],
     "2025 Cayley Contest, Problem 5": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 150 people in 200 seats: 75%."
+      "Author estimate: the same people in two theatres."
     ],
     "2025 Cayley Contest, Problem 6": [
       1030,
@@ -36379,11 +36379,11 @@
     ],
     "2025 Cayley Contest, Problem 9": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 21 = 5 + 5 + 5 + 3 + 3 needs 5 blocks, and four reach at most 20."
+      "Author estimate: a bound and an example."
     ],
     "2025 Cayley Contest, Problem 10": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): with x = 1/4: 3x = 3/4 beats sqrt x = 1/2, x^2 and -x."
+      "Author estimate: five values compared."
     ],
     "2025 Cayley Contest, Problem 11": [
       1030,
@@ -36391,11 +36391,11 @@
     ],
     "2025 Cayley Contest, Problem 12": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the outer pentagons give v + w = 7 and y + z = 8, so the middle one gives x = 25 - 15 = 10."
+      "Author estimate: pairs of circles."
     ],
     "2025 Cayley Contest, Problem 13": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 2 matching pairs of 6: 1/3."
+      "Author estimate: pairs of a hat and a scarf."
     ],
     "2025 Cayley Contest, Problem 14": [
       1030,
@@ -36403,11 +36403,11 @@
     ],
     "2025 Cayley Contest, Problem 15": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): BC = sqrt(1600 - 400) = 20 sqrt 3, radius 10 sqrt 3: area 300 pi/2 = 150 pi."
+      "Author estimate: a leg as a diameter."
     ],
     "2025 Cayley Contest, Problem 16": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 280, 120, 200 become 260, 100, 180: 13 : 5 : 9."
+      "Author estimate: amounts, then a new ratio."
     ],
     "2025 Cayley Contest, Problem 17": [
       1030,
@@ -36415,19 +36415,19 @@
     ],
     "2025 Cayley Contest, Problem 18": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): each round leaves 1 L more in the 5 L bottle: 1, then 2, then 3."
+      "Author estimate: following the steps."
     ],
     "2025 Cayley Contest, Problem 19": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): with B at the origin and side s, line ED meets x = s/4 at height 3s/4: FGC has legs 3s/4 and 3s/4, area 9k/32."
+      "Author estimate: a height between two known ones."
     ],
     "2025 Cayley Contest, Problem 20": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): both paths have length 24 pi (four semicircles of diameter 12, three of diameter 16), so t - t/3 = 12: Violet takes 18 s."
+      "Author estimate: equal paths."
     ],
     "2025 Cayley Contest, Problem 21": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): C = B + 4(B - A) = (12, 15): 27."
+      "Author estimate: steps along a line."
     ],
     "2025 Cayley Contest, Problem 22": [
       1570,
@@ -36439,19 +36439,19 @@
     ],
     "2025 Cayley Contest, Problem 24": [
       1930,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the octagon has area 2 sqrt 2 x^2 and the dodecagon 3y^2, each half the circle's: x - y is about 64.9, so 65."
+      "Author estimate: regular polygons cut into triangles."
     ],
     "2025 Cayley Contest, Problem 25": [
       1930,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): proper colourings of a 6-cycle with 4 colours: 3^6 + 3 = 732, so 32."
+      "Author estimate: colouring a ring."
     ],
     "2024 Cayley Contest, Problem 1": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 0 + 8 = 8. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the order of operations."
     ],
     "2024 Cayley Contest, Problem 2": [
       560,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): -(15 - 18) = 3. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: simplify, then put in."
     ],
     "2024 Cayley Contest, Problem 3": [
       1030,
@@ -36459,15 +36459,15 @@
     ],
     "2024 Cayley Contest, Problem 4": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 0.8 times 90 = 72. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a percent of a number."
     ],
     "2024 Cayley Contest, Problem 5": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): base area times depth: 400 times 8 = 3200."
+      "Author estimate: base times depth."
     ],
     "2024 Cayley Contest, Problem 6": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): gingerbread and sugar share 100 - 22 - 33 = 45%, with g = 2s: 30%."
+      "Author estimate: the rest split 2 to 1."
     ],
     "2024 Cayley Contest, Problem 7": [
       860,
@@ -36479,31 +36479,31 @@
     ],
     "2024 Cayley Contest, Problem 9": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the middle one is 125/5 = 25, so the smallest is 21."
+      "Author estimate: the middle of five numbers."
     ],
     "2024 Cayley Contest, Problem 10": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): (2, 6), (6, 2), (3, 4), (4, 3): 4/36."
+      "Author estimate: four rolls of 36."
     ],
     "2024 Cayley Contest, Problem 11": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 5n + 10n + 20n = 700: n = 20."
+      "Author estimate: equal numbers of bills."
     ],
     "2024 Cayley Contest, Problem 12": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 1 Zed = 16 Exes = 8 times 29 Wyes = 232."
+      "Author estimate: two exchange rates."
     ],
     "2024 Cayley Contest, Problem 13": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): AD = sqrt(12^2 + 5^2) = 13: 20 + 12 + 15 + 13 = 60."
+      "Author estimate: a right triangle on a rectangle."
     ],
     "2024 Cayley Contest, Problem 14": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): (870 - 51 - 99)/8 = 90."
+      "Author estimate: a total without two numbers."
     ],
     "2024 Cayley Contest, Problem 15": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the four pieces' perimeters add to 4(x + y) = 24: x + y = 6."
+      "Author estimate: cuts that make new edges."
     ],
     "2024 Cayley Contest, Problem 16": [
       1200,
@@ -36519,11 +36519,11 @@
     ],
     "2024 Cayley Contest, Problem 19": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the squares along the leg grow in a constant ratio, 6/4, so the third has side 9: 81."
+      "Author estimate: squares in a row under a line."
     ],
     "2024 Cayley Contest, Problem 20": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): Hari takes 4/5 of Jiwei's first time, so Jiwei must run 5/4 as fast: 25%."
+      "Author estimate: time and speed over one distance."
     ],
     "2024 Cayley Contest, Problem 21": [
       1930,
@@ -36535,7 +36535,7 @@
     ],
     "2024 Cayley Contest, Problem 23": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the circle has radius 5; semicircles of radii 3 and 4 plus the rectangle less the circle: 25 pi + 48 - 25 pi = 48."
+      "Author estimate: the same area in two ways."
     ],
     "2024 Cayley Contest, Problem 24": [
       1930,
@@ -36543,43 +36543,43 @@
     ],
     "2024 Cayley Contest, Problem 25": [
       2140,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): list the final grids: the process stops at the first run of three X's, so count the arrangements whose last X completes the first run of three: 43."
+      "Author estimate: which runs can occur."
     ],
     "2023 Cayley Contest, Problem 1": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 1 + 1 + 1 = 3. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: three ones added."
     ],
     "2023 Cayley Contest, Problem 2": [
       640,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 3n = 27: n = 9. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a small equation."
     ],
     "2023 Cayley Contest, Problem 3": [
       700,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 1:48 + 0:25 = 2:13."
+      "Author estimate: adding minutes over an hour."
     ],
     "2023 Cayley Contest, Problem 4": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): add the cardinal and blue jay bars over the three days: 3 more cardinals."
+      "Author estimate: two kinds of bars."
     ],
     "2023 Cayley Contest, Problem 5": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): from the other side the number appears reflected left to right."
+      "Author estimate: a picture seen from behind."
     ],
     "2023 Cayley Contest, Problem 6": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): angle ACB = 30, so x = 180 - 90 - 30 = 60."
+      "Author estimate: an outer angle."
     ],
     "2023 Cayley Contest, Problem 7": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 6s^2 = 24 gives s = 2: volume 8."
+      "Author estimate: from the surface to the edge."
     ],
     "2023 Cayley Contest, Problem 8": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 4 green beads are 1/5 of 20, so 16 yellow."
+      "Author estimate: four fifths and one fifth."
     ],
     "2023 Cayley Contest, Problem 9": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 1/1.6 = 0.625: decrease by 37.5%."
+      "Author estimate: two percents of different numbers."
     ],
     "2023 Cayley Contest, Problem 10": [
       1030,
@@ -36591,7 +36591,7 @@
     ],
     "2023 Cayley Contest, Problem 12": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): posts every 2 m round a 28 m perimeter: 14."
+      "Author estimate: posts around a closed line."
     ],
     "2023 Cayley Contest, Problem 13": [
       1200,
@@ -36599,19 +36599,19 @@
     ],
     "2023 Cayley Contest, Problem 14": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): AB = 6 and BD = 18, so BC = 9 and AC = 15."
+      "Author estimate: parts of a line."
     ],
     "2023 Cayley Contest, Problem 15": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): for 0 < a < 1: a^2 < a < 1/a."
+      "Author estimate: a number between 0 and 1."
     ],
     "2023 Cayley Contest, Problem 16": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): ABDE has height 14 and parallel sides 30 and ED: (30 + ED)7 = 266 gives ED = 8, so DC = 30 - 5 - 8 = 17."
+      "Author estimate: a trapezoid with a missing side."
     ],
     "2023 Cayley Contest, Problem 17": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): Megan takes 100/(5/4) = 80 s, Hana 75 s: 4/3 m/s."
+      "Author estimate: time from speed and back."
     ],
     "2023 Cayley Contest, Problem 18": [
       1570,
@@ -36619,11 +36619,11 @@
     ],
     "2023 Cayley Contest, Problem 19": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): a + b + c = 48, c + d + e = 78 and the five sum to 100: c = 26."
+      "Author estimate: a number counted twice."
     ],
     "2023 Cayley Contest, Problem 20": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): every 4 jumps move (-2, -2); after 4k + 3 jumps the position is (-2k - 2, -2k + 2), which is (-162, -158) at k = 80: n = 323, so 9 + 4 + 9 = 22."
+      "Author estimate: four jumps as one step."
     ],
     "2023 Cayley Contest, Problem 21": [
       1370,
@@ -36635,7 +36635,7 @@
     ],
     "2023 Cayley Contest, Problem 23": [
       2050,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the radius is BQ = 10 sqrt 5, and AC cuts off isosceles right triangles with legs 30 - 10 sqrt 5 and 10 sqrt 5 - 20: 1850 - 800 sqrt 5 = 61.1, so 61."
+      "Author estimate: three small triangles along a line."
     ],
     "2023 Cayley Contest, Problem 24": [
       1930,
@@ -36647,7 +36647,7 @@
     ],
     "2022 Cayley Contest, Problem 1": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 2 + 0 = 2. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a product with zero."
     ],
     "2022 Cayley Contest, Problem 2": [
       560,
@@ -36655,15 +36655,15 @@
     ],
     "2022 Cayley Contest, Problem 3": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): compare each with 1/2 and 1: the largest is the fraction above 1."
+      "Author estimate: comparing with one half."
     ],
     "2022 Cayley Contest, Problem 4": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the pattern repeats every 5 and 22 is 2 mod 5: the second shape."
+      "Author estimate: a remainder in a pattern."
     ],
     "2022 Cayley Contest, Problem 5": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 5 times 25 = 125. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: five equal products."
     ],
     "2022 Cayley Contest, Problem 6": [
       860,
@@ -36671,7 +36671,7 @@
     ],
     "2022 Cayley Contest, Problem 7": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): six equal arcs of 60 degrees; A to C spans two: 120."
+      "Author estimate: equal parts of a circle."
     ],
     "2022 Cayley Contest, Problem 8": [
       1030,
@@ -36683,7 +36683,7 @@
     ],
     "2022 Cayley Contest, Problem 10": [
       950,
-      "Solved again on 2026-12-24 and rated against AMC problems. Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): x = 0.2y = 0.5z, so z = 0.4y: 40%."
+      "Author estimate: two percents of unknown numbers."
     ],
     "2022 Cayley Contest, Problem 11": [
       860,
@@ -36691,11 +36691,11 @@
     ],
     "2022 Cayley Contest, Problem 12": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): each flip reflects the triangle in the edge kept on the table; track the vertices through both flips: (E)."
+      "Author estimate: two flips over an edge."
     ],
     "2022 Cayley Contest, Problem 13": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the small cubes have edge 2, so the large one has edge 4: 64."
+      "Author estimate: side lengths of cubes."
     ],
     "2022 Cayley Contest, Problem 14": [
       1370,
@@ -36707,7 +36707,7 @@
     ],
     "2022 Cayley Contest, Problem 16": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): extending PQ and TS makes the square PXTU; QXS is an isosceles right triangle with hypotenuse 8, QX = 4 sqrt 2: perimeter 40 + 16 sqrt 2, about 63."
+      "Author estimate: a square with a corner cut out."
     ],
     "2022 Cayley Contest, Problem 17": [
       1370,
@@ -36715,11 +36715,11 @@
     ],
     "2022 Cayley Contest, Problem 18": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the gold balls double each day, to 128, and each day adds two blacks per gold: 1 + 2(1 + 2 + ... + 64) = 255 black, 383 in all."
+      "Author estimate: a number that doubles."
     ],
     "2022 Cayley Contest, Problem 19": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the first triangle has area 9, so the second (from x = 3 to d, height 2d - 6) has area (d - 3)^2 = 36: d = 9."
+      "Author estimate: two similar triangles."
     ],
     "2022 Cayley Contest, Problem 20": [
       1930,
@@ -36735,7 +36735,7 @@
     ],
     "2022 Cayley Contest, Problem 23": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the sum is even when an even number of the four are odd (5 odd and 4 even choices): (9^4 + 1)/2 = 3281 of 6561, digits 3, 2, 8, 1 give 78."
+      "Author estimate: pairs of outcomes and one left over."
     ],
     "2022 Cayley Contest, Problem 24": [
       2050,
@@ -36743,19 +36743,19 @@
     ],
     "2022 Cayley Contest, Problem 25": [
       2140,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): follow the removals round the circle (a Josephus-type process with every second remaining token removed): T = 337 leaves 162, and the smallest T leaving 162 is 209: 9."
+      "Author estimate: powers of 2 around a circle."
     ],
     "2021 Cayley Contest, Problem 1": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 6/3 = 2. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: one fraction."
     ],
     "2021 Cayley Contest, Problem 2": [
       480,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the units digit of 3 times 2 is 6. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: only the last digit counts."
     ],
     "2021 Cayley Contest, Problem 3": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): three squares show 3 unit sides each and one shows 1: 10."
+      "Author estimate: four joined squares."
     ],
     "2021 Cayley Contest, Problem 4": [
       670,
@@ -36767,15 +36767,15 @@
     ],
     "2021 Cayley Contest, Problem 6": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 3 times 34 - 30 - 45 = 27."
+      "Author estimate: a missing number from an average."
     ],
     "2021 Cayley Contest, Problem 7": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): x^3 < x^2 exactly when x < 1 and x is nonzero: only 3/4 qualifies."
+      "Author estimate: powers of numbers below 1."
     ],
     "2021 Cayley Contest, Problem 8": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the fold and the unfold cancel, so the figure is just the original turned 90 degrees clockwise."
+      "Author estimate: folding changes nothing in the end."
     ],
     "2021 Cayley Contest, Problem 9": [
       860,
@@ -36783,19 +36783,19 @@
     ],
     "2021 Cayley Contest, Problem 10": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): TP = PS makes TPS isosceles with apex 60 + 90 = 150, so angle PTS = 15 and likewise QTR = 15: STR = 60 - 30 = 30."
+      "Author estimate: two thin isosceles triangles."
     ],
     "2021 Cayley Contest, Problem 11": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): A, B, C and E are each 3 and 1 away from P (distance sqrt 10); D is not."
+      "Author estimate: distances on a grid."
     ],
     "2021 Cayley Contest, Problem 12": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): y = -1 and z = 1 - 5 = -4."
+      "Author estimate: one value after the other."
     ],
     "2021 Cayley Contest, Problem 13": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the angles along PQR give 3x + 2y = 180, and x + y = 76: x = 28."
+      "Author estimate: five angles on a line."
     ],
     "2021 Cayley Contest, Problem 14": [
       1030,
@@ -36803,7 +36803,7 @@
     ],
     "2021 Cayley Contest, Problem 15": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): each avocado costs 2/3 and sells for 4/5, a profit of 2/15: 15n times 2/15 = 2n = 100, n = 50."
+      "Author estimate: cost and income with n."
     ],
     "2021 Cayley Contest, Problem 16": [
       950,
@@ -36815,11 +36815,11 @@
     ],
     "2021 Cayley Contest, Problem 18": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): after 12 minutes they are 2.4 km and 1 km out, 2.6 km apart, closing at 17 km/h: 9.2 more minutes, about 3:21."
+      "Author estimate: a right triangle, then a closing speed."
     ],
     "2021 Cayley Contest, Problem 19": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): each space between four unit circles is a 2 by 2 square less four quarter discs, 4 - pi: 4 pi + 3(4 - pi) = 12 + pi, about 15.1."
+      "Author estimate: circles and the spaces between them."
     ],
     "2021 Cayley Contest, Problem 20": [
       1370,
@@ -36827,11 +36827,11 @@
     ],
     "2021 Cayley Contest, Problem 21": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): from the sums: a = 15, b = 12, c = 27, d = 39, e = 4, f = 31: a + c + f = 73."
+      "Author estimate: the possible sums."
     ],
     "2021 Cayley Contest, Problem 22": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): with n in the bottom-left corner, the line sums n + 134 fix every entry in terms of n, and the relations force n = 22: x = 138 - 2n = 94."
+      "Author estimate: a magic square with its middle."
     ],
     "2021 Cayley Contest, Problem 23": [
       1930,
@@ -36839,31 +36839,31 @@
     ],
     "2021 Cayley Contest, Problem 24": [
       2050,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): QU^2 = 2r^2 + m^2 = 2673 and UT^2 = 2r^2 + (m - n)^2 = 1600 give n(2m - n) = 1073 = 29 times 37: n = 29, m = 33, r^2 = 792, and QT^2 = n^2 + 4r^2 = 4009."
+      "Author estimate: right triangles and a factoring."
     ],
     "2021 Cayley Contest, Problem 25": [
       2140,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): area at most 10 with base JK = 5 means distance at most 4 from 4x + 3y = 29: the strip 9 <= 4x + 3y <= 49 inside the square has area 313/4 = (300 + 13)/(40 - 36): 49."
+      "Author estimate: a strip across a square."
     ],
     "2020 Cayley Contest, Problem 1": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 0/40 = 0. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: one fraction."
     ],
     "2020 Cayley Contest, Problem 2": [
       560,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 12 - 3 = 9. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: putting two numbers in."
     ],
     "2020 Cayley Contest, Problem 3": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the fourth corner of the rectangle is (5, 3). Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the fourth corner of a rectangle."
     ],
     "2020 Cayley Contest, Problem 4": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 1/25 < 1/20. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: comparing with one twentieth."
     ],
     "2020 Cayley Contest, Problem 5": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): angle QSP = 130, and the exterior angle RQS = 150 = 130 + x: x = 20."
+      "Author estimate: an outer angle."
     ],
     "2020 Cayley Contest, Problem 6": [
       860,
@@ -36871,23 +36871,23 @@
     ],
     "2020 Cayley Contest, Problem 7": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): m + n = 10 with m >= 1: n = 9."
+      "Author estimate: a fixed sum."
     ],
     "2020 Cayley Contest, Problem 8": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 140 remains, 15% of it is 21, and Dale gets half: 10.50."
+      "Author estimate: percents one after the other."
     ],
     "2020 Cayley Contest, Problem 9": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): row k has 2k - 1 squares, k of them unshaded: row 2020 has 2019 shaded."
+      "Author estimate: a pattern in rows."
     ],
     "2020 Cayley Contest, Problem 10": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): extend RQ to U on PT: UQ = 12, so PU = 5; the perimeter gives RS = 8 and PT = 13: 30 times 8 + 30 = 270."
+      "Author estimate: a right triangle on a rectangle."
     ],
     "2020 Cayley Contest, Problem 11": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 5 times 45 = 225."
+      "Author estimate: a common factor."
     ],
     "2020 Cayley Contest, Problem 12": [
       1030,
@@ -36899,15 +36899,15 @@
     ],
     "2020 Cayley Contest, Problem 14": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): two negatives and the largest positive: (-6)(-4)(7) = 168."
+      "Author estimate: signs of a product."
     ],
     "2020 Cayley Contest, Problem 15": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 63 non-red marbles are 7 parts, so a part is 9 and red is 18."
+      "Author estimate: parts of a ratio."
     ],
     "2020 Cayley Contest, Problem 16": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): OQ is the square's diagonal and a radius: 2s^2 = r^2 = 72, so s^2 = 36."
+      "Author estimate: the diagonal is a radius."
     ],
     "2020 Cayley Contest, Problem 17": [
       1370,
@@ -36915,7 +36915,7 @@
     ],
     "2020 Cayley Contest, Problem 18": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): d/40 - d/60 = 2 gives d = 240 and the right time 5 hours: 48 km/h."
+      "Author estimate: two times that differ by 2 hours."
     ],
     "2020 Cayley Contest, Problem 19": [
       1570,
@@ -36927,7 +36927,7 @@
     ],
     "2020 Cayley Contest, Problem 21": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): integer points on y = 4x + 3 strictly inside the box need 25 < x < 75 and 120 < 4x + 3 < 250: x = 30 to 61, 32 points."
+      "Author estimate: an inequality for x."
     ],
     "2020 Cayley Contest, Problem 22": [
       1780,
@@ -52415,27 +52415,27 @@
     ],
     "2026 Cayley Contest, Problem 1": [
       520,
-      "Author estimate: one addition."
+      "Author estimate: three numbers with a middle."
     ],
     "2026 Cayley Contest, Problem 2": [
       590,
-      "Author estimate: count the zeros of a million."
+      "Author estimate: counting zeros."
     ],
     "2026 Cayley Contest, Problem 3": [
       780,
-      "Author estimate: triple the equation."
+      "Author estimate: three times the whole expression."
     ],
     "2026 Cayley Contest, Problem 4": [
       780,
-      "Author estimate: read a number line with half-unit steps."
+      "Author estimate: parts on a number line."
     ],
     "2026 Cayley Contest, Problem 5": [
       860,
-      "Author estimate: list alternate days."
+      "Author estimate: every other day."
     ],
     "2026 Cayley Contest, Problem 6": [
       860,
-      "Author estimate: a percentage and a comparison."
+      "Author estimate: equal numbers of two kinds."
     ],
     "2026 Cayley Contest, Problem 7": [
       860,
@@ -52443,19 +52443,19 @@
     ],
     "2026 Cayley Contest, Problem 8": [
       860,
-      "Author estimate: two shifts of a point."
+      "Author estimate: a shift of a point."
     ],
     "2026 Cayley Contest, Problem 9": [
       1030,
-      "Author estimate: three face areas determine the edges."
+      "Author estimate: three areas multiplied."
     ],
     "2026 Cayley Contest, Problem 10": [
       1030,
-      "Author estimate: the total rises by 3 each time."
+      "Author estimate: a mean that goes up by 1."
     ],
     "2026 Cayley Contest, Problem 11": [
       1030,
-      "Author estimate: two right angles and a triangle's angles."
+      "Author estimate: parallel sides and a right angle."
     ],
     "2026 Cayley Contest, Problem 12": [
       1030,
@@ -52463,55 +52463,55 @@
     ],
     "2026 Cayley Contest, Problem 13": [
       1030,
-      "Author estimate: doubling the radius multiplies the area by 4."
+      "Author estimate: twice the radius."
     ],
     "2026 Cayley Contest, Problem 14": [
       1030,
-      "Author estimate: split a fraction."
+      "Author estimate: a fraction taken apart."
     ],
     "2026 Cayley Contest, Problem 15": [
       1200,
-      "Author estimate: equal lengths along a line."
+      "Author estimate: one line measured in two ways."
     ],
     "2026 Cayley Contest, Problem 16": [
       1280,
-      "Author estimate: directions, then one right triangle."
+      "Author estimate: coordinates for two boats."
     ],
     "2026 Cayley Contest, Problem 17": [
       1200,
-      "Author estimate: a number less its digit sum."
+      "Author estimate: a number minus its digits."
     ],
     "2026 Cayley Contest, Problem 18": [
       1470,
-      "Author estimate: parity and distance after six jumps."
+      "Author estimate: two diagonal directions."
     ],
     "2026 Cayley Contest, Problem 19": [
       1470,
-      "Author estimate: the last three rolls have total 3, 9 or 15."
+      "Author estimate: the sum of three dice."
     ],
     "2026 Cayley Contest, Problem 20": [
       1470,
-      "Author estimate: the list is counting in base 5."
+      "Author estimate: strings as numbers in base 5."
     ],
     "2026 Cayley Contest, Problem 21": [
       1470,
-      "Author estimate: a square less four quarter circles."
+      "Author estimate: a square minus four quarters."
     ],
     "2026 Cayley Contest, Problem 22": [
       1570,
-      "Author estimate: one equation with a bound."
+      "Author estimate: two sets and their overlap."
     ],
     "2026 Cayley Contest, Problem 23": [
       1860,
-      "Author estimate: pair four expressions, one twice the other in each pair."
+      "Author estimate: the largest number and the sum."
     ],
     "2026 Cayley Contest, Problem 24": [
       1990,
-      "Author estimate: two overlapping pyramids at each vertical edge."
+      "Author estimate: two pyramids that overlap."
     ],
     "2026 Cayley Contest, Problem 25": [
       2050,
-      "Author estimate: two series sums, a factorization and a bound."
+      "Author estimate: a product with two bounds."
     ],
     "2026 Fermat Contest, Problem 1": [
       520,
