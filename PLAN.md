@@ -47,6 +47,7 @@ Ratings that look way off are listed in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.m
 Notes and drafts that are not in the repository are in the files of the owner's Claude project, in the folder `brief-solutions/`: `STATE.md` says what each one is (checked answers for PUMaC 2008 and 2009, coordinates for HMMT figures, the reasons why 92 AHSME problems need no figure, and the small tools). Solutions written so far:
 - AHSME 1993 to 1999: 60 problems.
 - PUMaC: 366 of 366 problems (2008 to 2025), finished by the table.
+- SMT: 78 of 176 problems (2011, 2012, 2019 and 2020), 2026-12-27.
 - HMMT: all 525 problems (February 1998 to 2026 and November 2011 to 2025).
 - BMT: 83 of 83 problems (2013 to 2025).
 - AHSME 1950 to 1992: all 519 problems, 2026-12-27.

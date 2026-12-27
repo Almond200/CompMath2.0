@@ -4,3 +4,5 @@ Problems whose rating looked way off to the agent who solved them. **Nothing her
 
 | Problem | Rating now | Why it looks wrong |
 |---|---|---|
+| 2008 PUMaC Division A Geometry, Problem 8 | 3360 | Looks high: one symmetry of the unit cube gives the volume, and the problems beside it have 2370 and 2560. |
+| 2008 PUMaC Division A Geometry, Problem 10 (and its copy, Division B Geometry 10) | 3500 | Looks high: one angle between two planes and the formula for cos 3A, once the area of a spherical triangle is known. |
