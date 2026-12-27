@@ -717,6 +717,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2014-bmmt-individual-13": "The stored answer was 5/36. That is what you get if the step 2 (1,3,5 and 2,4,6) is forgotten. All steps 0, 1 and 2 give 42/216 = 7/36.",
     "2014-bmmt-individual-18": "The stored answer was 3/8. With the points as printed here, BD has the slope −4, so the perpendicular has the slope 1/4.",
     "2014-chmmc-individual-2": "The official answer 52 counts kinds of pairs: two pairs that look the same are one choice. If every single sock counts, the maximum is 65: put 5, 5 and 4 socks into the three lengths, and use each color in one length only. Then all 5·5 + 5·4 + 5·4 = 65 pairs of different length also have different colors. Both answers are accepted.",
+    "2015-lehigh-math-contest-38": "The segments next to $DE$ on side $AB$ are $AD$ and $EB$. The statement used to say $EC$, a slip that was corrected here.",
     "2016-cmimc-computer-science-6": "The official answer is 616, but the terms agree for 617 values of k. The two sequences repeat after 8 and after 9 terms, and they agree 22 times in every 72 terms. The values k = 0 to 2015 give 28 times 22, which is 616, and k = 2016 is one more agreement: both terms are 0. A direct count of all terms gives 617.",
     "2017-bmmt-individual-19": "The stored answer was 3/3, a root sign was missing. The sum is √3/3.",
     "2017-bmmt-individual-2": "The stored answer was .96. The tub holds 10 · 1.2 = 12 gallons and then 12 · 0.8 = 9.6 gallons.",

@@ -77,7 +77,7 @@ An interior diagonal of a convex $3$-dimensional polyhedron $P$ is a line segmen
 === 37
 What is the largest area of an ellipse that can be inscribed in a triangle with sides $3$, $4$, and $5$?
 === 38
-In triangle $ABC$, points $D$ and $E$ lie on side $AB$ dividing the side in a ratio $1{:}2{:}1$; i.e., $DE$ is twice as long as the segments $AD$ and $EC$ on either side of it. Let $AM$ be the median to $BC$, and let $G$ and $H$ denote the intersection points of this with $CD$ and $CE$, respectively. What is the ratio $AG{:}GH{:}HM$? Write your answer as integers with no factors common to all.
+In triangle $ABC$, points $D$ and $E$ lie on side $AB$ dividing the side in a ratio $1{:}2{:}1$; i.e., $DE$ is twice as long as the segments $AD$ and $EB$ on either side of it. Let $AM$ be the median to $BC$, and let $G$ and $H$ denote the intersection points of this with $CD$ and $CE$, respectively. What is the ratio $AG{:}GH{:}HM$? Write your answer as integers with no factors common to all.
 === 39
 Let $P(n)$ denote the probability that in $n$ tosses of a fair coin there will be a string of at least $3$ consecutive Heads. What is the smallest $n$ such that $P(n)\ge 1/2$?
 === 40

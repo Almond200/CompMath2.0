@@ -91043,5 +91043,1181 @@
     "sources": [
       "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
     ]
+  },
+  "2015-lehigh-math-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand with decimals.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 3/15 = 20 percent.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 80 = 20 + 60.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand: the three lengths add up to 64.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-6": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 45^2 = 2025.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 8 - 4.19 = 3.81.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the eight corners share the space equally"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-11": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the root of 200 is 10 root 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the two points are found by an equation"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-12": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 36 + 72 + 72 = 180.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-14": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all fillings with integers from -60 to 119: only 12 and 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-15": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 4950 - 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-18": {
+    "subject": "combinatorics",
+    "verification": "A computer added the fractions exactly: -2/21!.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-19": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the line meets the axis at 64, and 64 - 60 = 4, 64 + 60 = 124.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: one circle is far larger than the other"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-23": {
+    "subject": "number theory",
+    "verification": "A computer calculated the remainder: 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-26": {
+    "subject": "algebra",
+    "verification": "Checked by hand: the product of the solutions is -6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-28": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 1 - 4.5 x^2 = 4x^2 for the power of the point.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-30": {
+    "subject": "geometry",
+    "verification": "Checked by hand by listing all sign choices.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the different positions of the line are the cases"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-38": {
+    "subject": "geometry",
+    "verification": "Checked by hand with A = (0, 0), B = (4, 0), C = (0, 4): G = (4/5, 4/5) and H = (12/7, 12/7), M = (2, 2).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 6/12 = 1/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the formula 2ab/(a + b).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 3774 + 100 = 3874 = 52 times 74.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-7": {
+    "subject": "algebra",
+    "verification": "A computer tested all cases: Don always has 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand: the times add up to 60.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-15": {
+    "subject": "geometry",
+    "verification": "Checked by hand: AB^2 = 400/21 fits the right triangle BFC.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2014-lehigh-math-contest-17": {
+    "subject": "algebra",
+    "verification": "A computer tested all class sizes: 17.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-19": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 36 terms of alternating sign and equal size.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2014-lehigh-math-contest-20": {
+    "subject": "geometry",
+    "verification": "Checked by hand: about 2.905.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-22": {
+    "subject": "geometry",
+    "verification": "Checked by hand with decimals: pi times 19.90/12 = 5.21.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-23": {
+    "subject": "geometry",
+    "verification": "A computer followed the particle: vertex B after 9 hits.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the path is the answer"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-24": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the difference is s times 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-29": {
+    "subject": "number theory",
+    "verification": "Checked by hand: (1, 4): 2.5 times 10; (1, 9): (5/3) times 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-30": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the third side squared is 75 + 49 = 124.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-31": {
+    "subject": "geometry",
+    "verification": "Checked by hand with a unit square: G = (1/2, 1/6).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-33": {
+    "subject": "number theory",
+    "verification": "A computer tested all 4-digit numbers: 6284 and 6824.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-35": {
+    "subject": "combinatorics",
+    "verification": "A computer tested N from 2 on: 7 is the first.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-37": {
+    "subject": "combinatorics",
+    "verification": "A computer played all games: 78 full boards.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-40": {
+    "subject": "algebra",
+    "verification": "Checked by hand: the area 0.7071 divided by 0.4330 is 1.633.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-3": {
+    "subject": "geometry",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the diameter is the side"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-7": {
+    "subject": "number theory",
+    "verification": "A computer tested all pairs of digits: these two.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-8": {
+    "subject": "algebra",
+    "verification": "A computer followed the rule: 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-9": {
+    "subject": "number theory",
+    "verification": "A computer tested all values below 80: only this one.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-14": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 0.828 + 0.586 = 1.414.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the best position is the answer"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-16": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 6 root 6 over 4 is about 3.67.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2013-lehigh-math-contest-19": {
+    "subject": "number theory",
+    "verification": "A computer tested all nine numbers: 51.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-20": {
+    "subject": "number theory",
+    "verification": "A computer tested all numbers below 100000: 80.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-22": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the turns are 60 + 120 + 60 + 120 = 360 degrees.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2013-lehigh-math-contest-23": {
+    "subject": "geometry",
+    "verification": "Checked by hand in a second way with the area.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-24": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 20.9 > 20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-25": {
+    "subject": "geometry",
+    "verification": "Checked by hand: from the short base: 12 times 5/9 = 20/3 too.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-30": {
+    "subject": "algebra",
+    "verification": "Checked by hand: the lower end is 3 only for the excluded double root.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-31": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: c = 6 and m = 5 fit both equations.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2013-lehigh-math-contest-34": {
+    "subject": "geometry",
+    "verification": "A computer tested r below 999: 17, 25, 39, 113.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: all triangles have the same form"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-38": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 12 times 5 times 4 times 3 = 720 = 144 times 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2013-lehigh-math-contest-40": {
+    "subject": "algebra",
+    "verification": "A computer built the polynomial exactly: 1023/512.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2012-lehigh-math-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand with decimals.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest12after.pdf"
+    ]
+  },
+  "2012-lehigh-math-contest-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest12after.pdf"
+    ]
+  },
+  "2012-lehigh-math-contest-3": {
+    "subject": "geometry",
+    "verification": "Checked by hand with Heron's formula.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: two right triangles 5-12-13"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest12after.pdf"
+    ]
+  },
+  "2012-lehigh-math-contest-4": {
+    "subject": "combinatorics",
+    "verification": "A computer counted: 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest12after.pdf"
+    ]
+  },
+  "2012-lehigh-math-contest-5": {
+    "subject": "algebra",
+    "verification": "A computer wrote out the number: 42 digits.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest12after.pdf"
+    ]
+  },
+  "2012-lehigh-math-contest-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 54/36 = 3/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest12after.pdf"
+    ]
+  },
+  "2012-lehigh-math-contest-12": {
+    "subject": "number theory",
+    "verification": "A computer converted both numbers: 19612.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest12after.pdf"
+    ]
+  },
+  "2012-lehigh-math-contest-14": {
+    "subject": "algebra",
+    "verification": "Checked by hand in all four equations.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2012-lehigh-math-contest-15": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 8 + 24 + 24 = 56.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: only the inner cube counts"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest12after.pdf"
+    ]
+  },
+  "2012-lehigh-math-contest-16": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all 100000 numbers: 50400.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest12after.pdf"
+    ]
+  },
+  "2012-lehigh-math-contest-18": {
+    "subject": "geometry",
+    "verification": "Checked by hand: both triangles have integer sides.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest12after.pdf"
+    ]
+  },
+  "2012-lehigh-math-contest-19": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all subsets: 63.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest12after.pdf"
+    ]
+  },
+  "2012-lehigh-math-contest-22": {
+    "subject": "number theory",
+    "verification": "A computer tested c below 200: only (8, 12, 4).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest12after.pdf"
+    ]
+  },
+  "2012-lehigh-math-contest-24": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the circumradius is root 3 over root 3 = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest12after.pdf"
+    ]
+  },
+  "2012-lehigh-math-contest-28": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 0.6 + 0.4 = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest12after.pdf"
+    ]
+  },
+  "2012-lehigh-math-contest-30": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 324 = 3 times 108.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: two square pyramids"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest12after.pdf"
+    ]
+  },
+  "2012-lehigh-math-contest-32": {
+    "subject": "geometry",
+    "verification": "A computer placed the points and counted the crossings: 265.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2012-lehigh-math-contest-33": {
+    "subject": "geometry",
+    "verification": "Checked by hand: diagonals squared 4.8 and 1.2, legs squared 1.6 and 0.4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest12after.pdf"
+    ]
+  },
+  "2012-lehigh-math-contest-37": {
+    "subject": "algebra",
+    "verification": "A computer tested all b below 2000: 60, 68, 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest12after.pdf"
+    ]
+  },
+  "2012-lehigh-math-contest-40": {
+    "subject": "geometry",
+    "verification": "Checked by hand for 4 and 5 points: 8 and 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the picture with 28 chords is crowded"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest12after.pdf"
+    ]
   }
 }
