@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Brief solutions for PUMaC, 2013 to 2015 (Claude, 2026-12-27; asked for by the owner).** 71 problems (54 without the copies in the other division) have a brief solution, checked cards and topics, and a Mark your mistake follow-up. 15 geometry problems without a printed figure (19 with copies) have one in Solution and topics. Every key was solved again and holds. No rating changed.
+
 **The cards of the solved problems compared with their solutions (Claude, 2026-12-27; asked for by the owner).** The second missing step on the 1,253 HMMT, BMT, AHSME and Duke problems. A search listed every card whose words do not occur in the solution and every method a solution names without its card; the doubtful ones were read. 28 problems changed.
 - *Taken off:* cards the solution does not use, such as Coordinate Bash on 1987 AHSME 14 or Triangle Similarity where the solution works with coordinates.
 - *Added:* cards it does use, such as the Law of Sines on 2023 BMT Geometry 10.

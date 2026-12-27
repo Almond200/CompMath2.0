@@ -40711,7 +40711,7 @@
     ],
     "2015 PUMaC Division A Algebra, Problem 1": [
       1460,
-      "Count bounded integer base-power pairs by their positive exponent, using exact integer power bounds. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1120 to 1460 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Each exponent gives one count of bases, and the seven counts are added. In line with its round, next to Problem 2 (2020).."
     ],
     "2015 PUMaC Division A Algebra, Problem 2": [
       2020,
@@ -40719,7 +40719,7 @@
     ],
     "2015 PUMaC Division A Algebra, Problem 3": [
       1880,
-      "Factor a sextic into repeated and simple quadratic factors and sum only the simple roots. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1570 to 1880 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: A repeated quadratic factor has to be found by trial, and then the sum is read off. In line with its round, next to Problem 2 (2020) and Problem 4 (2020).."
     ],
     "2015 PUMaC Division A Algebra, Problem 4": [
       2020,
@@ -40731,11 +40731,11 @@
     ],
     "2015 PUMaC Division A Algebra, Problem 6": [
       2990,
-      "Recognize equal divided differences as three collinear quartic graph points and bound their minimum height with the fixed sum of squared shifted roots. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1830 to 2990 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Two subtractions give one symmetric condition, and a shift by 1 leads to a bound with an example. In line with its round, next to Problem 5 (2350) and Problem 7 (2230).."
     ],
     "2015 PUMaC Division A Algebra, Problem 7": [
       2230,
-      "Reviewed against the printed paper. The two maps contract the same bounded interval. The middle gap is wider than all its contracted descendants."
+      "Author estimate: The two kinds of numbers and the fixed point of the rule have to be seen, and then other gaps are shown to be shorter. In line with its round, next to Problem 6 (2990) and Problem 8 (3500).."
     ],
     "2015 PUMaC Division A Algebra, Problem 8": [
       3500,
@@ -40747,11 +40747,11 @@
     ],
     "2015 PUMaC Division B Algebra, Problem 2": [
       1330,
-      "Enumerate functions on a three-element set satisfying one constrained sum of iterated values. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1090 to 1330 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Few functions fit, and the cases are followed by hand. In line with its round, next to Problem 1 (1100) and Problem 3 (1820).."
     ],
     "2015 PUMaC Division B Algebra, Problem 3": [
       1820,
-      "Under the intended integer-pair restriction, turn the difference between two progression predictions into a square-divisibility condition and count bounded multiples; the printed pair domain omits integrality. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Author estimate: The difference of the two numbers is a square over a, and then multiples are counted. In line with its round, next to Problem 2 (1330) and Problem 4 (2020).."
     ],
     "2015 PUMaC Division B Algebra, Problem 4": [
       2020,
@@ -40759,7 +40759,7 @@
     ],
     "2015 PUMaC Division B Algebra, Problem 5": [
       1880,
-      "Factor a sextic into repeated and simple quadratic factors and sum only the simple roots. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1570 to 1880 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: A repeated quadratic factor has to be found by trial, and then the sum is read off. In line with its round, next to Problem 2 (2020) and Problem 4 (2020).."
     ],
     "2015 PUMaC Division B Algebra, Problem 6": [
       2020,
@@ -40767,11 +40767,11 @@
     ],
     "2015 PUMaC Division B Algebra, Problem 7": [
       2990,
-      "Recognize equal divided differences as three collinear quartic graph points and bound their minimum height with the fixed sum of squared shifted roots. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1830 to 2990 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Two subtractions give one symmetric condition, and a shift by 1 leads to a bound with an example. In line with its round, next to Problem 5 (2350) and Problem 7 (2230).."
     ],
     "2015 PUMaC Division B Algebra, Problem 8": [
       2230,
-      "Reviewed against the printed paper. The two maps contract the same bounded interval. The middle gap is wider than all its contracted descendants."
+      "Author estimate: The two kinds of numbers and the fixed point of the rule have to be seen, and then other gaps are shown to be shorter. In line with its round, next to Problem 6 (2990) and Problem 8 (3500).."
     ],
     "2015 PUMaC Division A Combinatorics, Problem 1": [
       1430,
@@ -40791,11 +40791,11 @@
     ],
     "2015 PUMaC Division A Combinatorics, Problem 5": [
       3080,
-      "Count ten-mark three-dimensional line-hitting colorings by two permutation layers and a four-mark layer, checking every admissible layer combination. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1980 to 3080 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Each layer needs three cubes, and pairs of layers are counted by the cells they share. It is high for its place in the round, and it is already on the owner's list of restored ratings that may be too high.."
     ],
     "2015 PUMaC Division A Combinatorics, Problem 6": [
       2450,
-      "Solve the waiting-time equations for four consecutive daily successes and recover the unique success probability. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Author estimate: One recurrence for the waiting time, and then a geometric sum. In line with its round, next to Problem 5 (3080) and Problem 7 (3270).."
     ],
     "2015 PUMaC Division A Combinatorics, Problem 7": [
       3270,
@@ -40803,7 +40803,7 @@
     ],
     "2015 PUMaC Division A Combinatorics, Problem 8": [
       2800,
-      "Reviewed against the printed paper. Only one small strongly connected component can survive. Burnside gives the isomorphism counts to place it."
+      "Author estimate: The groups of teams, the bound of five teams in a group and the count of small tournaments are three linked ideas. In line with its round, next to Problem 7 (3270).."
     ],
     "2015 PUMaC Division B Combinatorics, Problem 1": [
       1120,
@@ -40831,11 +40831,11 @@
     ],
     "2015 PUMaC Division B Combinatorics, Problem 7": [
       3080,
-      "Count ten-mark three-dimensional line-hitting colorings by two permutation layers and a four-mark layer, checking every admissible layer combination. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1980 to 3080 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Each layer needs three cubes, and pairs of layers are counted by the cells they share. It is high for its place in the round, and it is already on the owner's list of restored ratings that may be too high.."
     ],
     "2015 PUMaC Division B Combinatorics, Problem 8": [
       3360,
-      "Count maximum nonattacking king placements on a square board; an independent row-mask transfer count verifies the inclusion-exclusion total. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 2710 to 3360 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: One cell in each block, then words in rows and columns, and a count of the diagonal contacts. It is high for its place in the round, and it is already on the owner's list of restored ratings that may be too high.."
     ],
     "2015 PUMaC Division A Geometry, Problem 1": [
       1350,
@@ -40855,7 +40855,7 @@
     ],
     "2015 PUMaC Division A Geometry, Problem 5": [
       2400,
-      "Identify an equilateral chord triangle through Ptolemy and solve the remaining chord with the cosine rule. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1830 to 2400 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: An equilateral triangle has to be found before the law of cosines finishes. In line with its round, next to Problem 4 (2300) and Problem 6 (3500).."
     ],
     "2015 PUMaC Division A Geometry, Problem 6": [
       3500,
@@ -40895,7 +40895,7 @@
     ],
     "2015 PUMaC Division B Geometry, Problem 7": [
       2400,
-      "Identify an equilateral chord triangle through Ptolemy and solve the remaining chord with the cosine rule. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1830 to 2400 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: An equilateral triangle has to be found before the law of cosines finishes. In line with its round, next to Problem 4 (2300) and Problem 6 (3500).."
     ],
     "2015 PUMaC Division B Geometry, Problem 8": [
       3500,
@@ -40947,7 +40947,7 @@
     ],
     "2015 PUMaC Division B Number Theory, Problem 4": [
       1620,
-      "Use equality of the reflected chord angles to obtain a constant central step and count the distinct circular billiard impacts before returning to the origin. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1240 to 1620 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Each bounce moves the ball by the same arc, and one least common multiple finishes. In line with its round, next to Problem 3 (1490) and Problem 5 (1680).."
     ],
     "2015 PUMaC Division B Number Theory, Problem 5": [
       1680,
@@ -40971,7 +40971,7 @@
     ],
     "2014 PUMaC Division A Algebra, Problem 2": [
       1880,
-      "Subtract equal-expenditure equations, use integer purchase counts to bound a common ratio and recover the first-day purchase. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1420 to 1880 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Three equations with a common price difference and one argument on whole numbers. In line with its round, next to Problem 1 (1720) and Problem 3 (2050).."
     ],
     "2014 PUMaC Division A Algebra, Problem 3": [
       2050,
@@ -40979,7 +40979,7 @@
     ],
     "2014 PUMaC Division A Algebra, Problem 4": [
       2020,
-      "Evaluate a floor-and-ceiling divide recurrence by its dyadic triangular-wave structure. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1540 to 2020 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The meaning of the recursion has to be found from small cases. In line with its round, next to Problem 3 (2050) and Problem 5 (2100).."
     ],
     "2014 PUMaC Division A Algebra, Problem 5": [
       2100,
@@ -40987,7 +40987,7 @@
     ],
     "2014 PUMaC Division A Algebra, Problem 6": [
       2400,
-      "Prove a rational recurrence has period six and sum the two alternating geometric subsequences actually sampled. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1490 to 2400 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The period of six is found quickly, and two geometric series are added. In line with its round, next to Problem 5 (2100) and Problem 7 (2520).."
     ],
     "2014 PUMaC Division A Algebra, Problem 7": [
       2520,
@@ -40995,7 +40995,7 @@
     ],
     "2014 PUMaC Division A Algebra, Problem 8": [
       3450,
-      "Invert the triangular-index decomposition of a signed recursive function and minimize the first index attaining the prescribed value. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 2390 to 3450 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The rows have to be discovered, and the first places of all small values are followed one after the other. In line with its round, next to Problem 7 (2520).."
     ],
     "2014 PUMaC Division B Algebra, Problem 1": [
       1100,
@@ -41011,7 +41011,7 @@
     ],
     "2014 PUMaC Division B Algebra, Problem 4": [
       1880,
-      "Subtract equal-expenditure equations, use integer purchase counts to bound a common ratio and recover the first-day purchase. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1420 to 1880 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Three equations with a common price difference and one argument on whole numbers. In line with its round, next to Problem 1 (1720) and Problem 3 (2050).."
     ],
     "2014 PUMaC Division B Algebra, Problem 5": [
       2050,
@@ -41019,7 +41019,7 @@
     ],
     "2014 PUMaC Division B Algebra, Problem 6": [
       2020,
-      "Evaluate a floor-and-ceiling divide recurrence by its dyadic triangular-wave structure. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1540 to 2020 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The meaning of the recursion has to be found from small cases. In line with its round, next to Problem 3 (2050) and Problem 5 (2100).."
     ],
     "2014 PUMaC Division B Algebra, Problem 7": [
       2100,
@@ -41027,11 +41027,11 @@
     ],
     "2014 PUMaC Division B Algebra, Problem 8": [
       2400,
-      "Prove a rational recurrence has period six and sum the two alternating geometric subsequences actually sampled. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1490 to 2400 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The period of six is found quickly, and two geometric series are added. In line with its round, next to Problem 5 (2100) and Problem 7 (2520).."
     ],
     "2014 PUMaC Division A Combinatorics, Problem 1": [
       1880,
-      "Exclude a five-square dissection by corner boundary constraints and construct all larger counts from three seed dissections. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1600 to 1880 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Small examples are easy, and the proof that five fails needs an idea about the corners. In line with its round, next to Problem 2 (1750).."
     ],
     "2014 PUMaC Division A Combinatorics, Problem 2": [
       1750,
@@ -41047,35 +41047,35 @@
     ],
     "2014 PUMaC Division A Combinatorics, Problem 5": [
       2600,
-      "Translate divisor incomparability to an antichain in a product of three exponent chains and match a middle-rank construction to an exact chain-cover bound. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1950 to 2600 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The middle layer is easy to guess and hard to prove largest. In line with its round, next to Problem 4 (1620) and Problem 6 (2820).."
     ],
     "2014 PUMaC Division A Combinatorics, Problem 6": [
       2820,
-      "Classify all intersections of hypercube vertex diagonals by coordinates fixed at endpoints or one half and count the admissible coordinate patterns. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1640 to 2820 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Each intersection point has to be recognized as the center of a face. In line with its round, next to Problem 5 (2600) and Problem 7 (2290).."
     ],
     "2014 PUMaC Division A Combinatorics, Problem 7": [
       2290,
-      "Reviewed against the printed paper. For hidden information, matching theory characterizes when all candidate permutations can be avoided."
+      "Author estimate: A cyclic construction and a proof with Hall's theorem. In line with its round, next to Problem 6 (2820) and Problem 8 (2820).."
     ],
     "2014 PUMaC Division A Combinatorics, Problem 8": [
       2820,
-      "Encode visiting schedules as pairwise incomparable day subsets and compare the two consecutive middle-layer capacities. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1800 to 2820 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The translation to sets without containment leads to Sperner's theorem. In line with its round, next to Problem 7 (2290).."
     ],
     "2014 PUMaC Division B Combinatorics, Problem 1": [
       1410,
-      "Compute the diagonal-band area in an unequal arrival-time rectangle under the intended independent-uniform model; independence is not explicitly stated. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Author estimate: A standard picture of two arrival times with one unusual edge. In line with its round, next to Problem 2 (1570).."
     ],
     "2014 PUMaC Division B Combinatorics, Problem 2": [
       1570,
-      "Separate grid labels into row and column contributions so fixed selection degrees force the same total for every valid choice. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1090 to 1570 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: One idea, splitting each entry into a row part and a column part. In line with its round, next to Problem 1 (1410) and Problem 3 (1880).."
     ],
     "2014 PUMaC Division B Combinatorics, Problem 3": [
       1880,
-      "Exclude a five-square dissection by corner boundary constraints and construct all larger counts from three seed dissections. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1600 to 1880 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Small examples are easy, and the proof that five fails needs an idea about the corners. In line with its round, next to Problem 2 (1750).."
     ],
     "2014 PUMaC Division B Combinatorics, Problem 4": [
       2200,
-      "Bound a noncrossing equal-label circular matching by removing a shortest chord interval and attain the bound with nested chords. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1810 to 2200 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: An outermost segment, an induction and an example are needed. In line with its round, next to Problem 3 (1880) and Problem 5 (1620).."
     ],
     "2014 PUMaC Division B Combinatorics, Problem 5": [
       1620,
@@ -41091,15 +41091,15 @@
     ],
     "2014 PUMaC Division B Combinatorics, Problem 8": [
       2820,
-      "Encode visiting schedules as pairwise incomparable day subsets and compare the two consecutive middle-layer capacities. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1800 to 2820 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The translation to sets without containment leads to Sperner's theorem. In line with its round, next to Problem 7 (2290).."
     ],
     "2014 PUMaC Division A Geometry, Problem 1": [
       1780,
-      "Read the printed cevian-area diagram and solve the two common-altitude ratio relations for its unknown upper region. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1460 to 1780 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: One extra line and two ratios of areas. In line with its round, next to Problem 2 (1780).."
     ],
     "2014 PUMaC Division A Geometry, Problem 2": [
       1780,
-      "Find the intersection ratio of a median and angle bisector, then subtract their overlapping area contributions. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1630 to 1780 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The bisector theorem twice and one ratio of areas. In line with its round, next to Problem 1 (1780) and Problem 3 (1920).."
     ],
     "2014 PUMaC Division A Geometry, Problem 3": [
       1920,
@@ -41107,7 +41107,7 @@
     ],
     "2014 PUMaC Division A Geometry, Problem 4": [
       2300,
-      "Recover the circumdiameter of a cyclic quadrilateral from its ordered side lengths and exact area. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1580 to 2300 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Either a known formula or the exchange of arcs gives the diameter. In line with its round, next to Problem 3 (1920) and Problem 5 (2450).."
     ],
     "2014 PUMaC Division A Geometry, Problem 5": [
       2450,
@@ -41115,11 +41115,11 @@
     ],
     "2014 PUMaC Division A Geometry, Problem 6": [
       2900,
-      "Combine the actual circumcenter and successive altitude-foot projections to find the area of the constructed concave quadrilateral. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1950 to 2900 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Two perpendicular diagonals have to be found, and then three standard formulas follow. In line with its round, next to Problem 5 (2450) and Problem 7 (2600).."
     ],
     "2014 PUMaC Division A Geometry, Problem 7": [
       2600,
-      "Relate a right angle on a chord to the chord midpoint, then apply the midpoint squared-distance identity to obtain a fixed length. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1580 to 2600 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The right angle and a median formula combine, and the given angle is a distraction. In line with its round, next to Problem 6 (2900) and Problem 8 (3270).."
     ],
     "2014 PUMaC Division A Geometry, Problem 8": [
       3270,
@@ -41127,11 +41127,11 @@
     ],
     "2014 PUMaC Division B Geometry, Problem 1": [
       1780,
-      "Find the intersection ratio of a median and angle bisector, then subtract their overlapping area contributions. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1630 to 1780 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The bisector theorem twice and one ratio of areas. In line with its round, next to Problem 1 (1780) and Problem 3 (1920).."
     ],
     "2014 PUMaC Division B Geometry, Problem 2": [
       1820,
-      "Slice an equilateral-based pyramid through a base midpoint and convert the section area into the requested perpendicular distance. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1320 to 1820 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The area of one triangle in two ways after two standard lengths. In line with its round, next to Problem 1 (1780) and Problem 3 (1880).."
     ],
     "2014 PUMaC Division B Geometry, Problem 3": [
       1880,
@@ -41143,7 +41143,7 @@
     ],
     "2014 PUMaC Division B Geometry, Problem 5": [
       2300,
-      "Recover the circumdiameter of a cyclic quadrilateral from its ordered side lengths and exact area. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1580 to 2300 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Either a known formula or the exchange of arcs gives the diameter. In line with its round, next to Problem 3 (1920) and Problem 5 (2450).."
     ],
     "2014 PUMaC Division B Geometry, Problem 6": [
       2450,
@@ -41151,7 +41151,7 @@
     ],
     "2014 PUMaC Division B Geometry, Problem 7": [
       2680,
-      "For the intended convex quadrilateral, identify a circumcenter from two angle constraints and find the diagonal angle; allowing a simple concave quadrilateral produces a different answer. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1880 to 2680 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The center of a hidden circle has to be recognized. In line with its round, next to Problem 6 (2450) and Problem 8 (3270).."
     ],
     "2014 PUMaC Division B Geometry, Problem 8": [
       3270,
@@ -41187,7 +41187,7 @@
     ],
     "2014 PUMaC Division A Number Theory, Problem 8": [
       3650,
-      "Use consecutive-square gaps to force the two largest variables equal and reduce all remaining cases to two exact linear systems. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 2460 to 3650 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Four conditions are squeezed one after the other, and a last equation with one parameter remains. In line with its round, next to Problem 7 (2680).."
     ],
     "2014 PUMaC Division B Number Theory, Problem 1": [
       1620,
@@ -41215,7 +41215,7 @@
     ],
     "2014 PUMaC Division B Number Theory, Problem 7": [
       3080,
-      "Determine automorphisms of a finite divisibility order from multiplication neighborhoods, keeping the forced coupled swaps of prime multiples. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 2070 to 3080 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The rule has to be read as keeping divisibility, and then primes are sorted by their multiples. It is high for its place in the round, and it is already on the owner's list of restored ratings that may be too high.."
     ],
     "2014 PUMaC Division B Number Theory, Problem 8": [
       2680,
@@ -45831,7 +45831,7 @@
     ],
     "2013 PUMaC Division A Algebra, Problem 3": [
       2100,
-      "Factor a large target expression through a quadratic form whose value doubles under the two-variable linear recurrence. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1590 to 2100 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The hidden expression doubles at each step, and the target factors with it. In line with its round, next to Problem 2 (1880) and Problem 4 (2300).."
     ],
     "2013 PUMaC Division A Algebra, Problem 4": [
       2300,
@@ -45843,15 +45843,15 @@
     ],
     "2013 PUMaC Division A Algebra, Problem 6": [
       3270,
-      "Recognize a cosine tripling functional equation, group the prescribed iterates by their residue period and bound the final radical between consecutive integers. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 2260 to 3270 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The nested root and the rule have to be recognized as cosines, and a product over a period is computed. It is high for its place in the round, and it is already on the owner's list of restored ratings that may be too high.."
     ],
     "2013 PUMaC Division A Algebra, Problem 7": [
       2680,
-      "Identify a linear tail value in a generalized Ramanujan radical and justify the limit using bounded finite truncations. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 2100 to 2680 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: A linear formula for the levels has to be guessed and proved. In line with its round, next to Problem 6 (3270) and Problem 8 (4000).."
     ],
     "2013 PUMaC Division A Algebra, Problem 8": [
       4000,
-      "Classify composition-preserving bijections of the six-letter symmetric group and impose the condition on every eligible permutation; exhaustive Cayley-map verification corrects the official overcount of outer automorphisms. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 2940 to 4000 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: It needs the automorphisms of the permutations of six objects, with their exceptional ones. It is high for its place in the round, and it is already on the owner's list of restored ratings that may be too high.."
     ],
     "2013 PUMaC Division B Algebra, Problem 1": [
       1620,
@@ -45859,7 +45859,7 @@
     ],
     "2013 PUMaC Division B Algebra, Problem 2": [
       1880,
-      "Reduce alternating row and column flips to parity classes and optimize the total lit cells under odd row and column counts. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1540 to 1880 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The parity of flips and one factored expression. In line with its round, next to Problem 1 (1620) and Problem 3 (2450).."
     ],
     "2013 PUMaC Division B Algebra, Problem 3": [
       2450,
@@ -45879,15 +45879,15 @@
     ],
     "2013 PUMaC Division B Algebra, Problem 7": [
       2680,
-      "Identify a linear tail value in a generalized Ramanujan radical and justify the limit using bounded finite truncations. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 2100 to 2680 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: A linear formula for the levels has to be guessed and proved. In line with its round, next to Problem 6 (3270) and Problem 8 (4000).."
     ],
     "2013 PUMaC Division B Algebra, Problem 8": [
       3650,
-      "Classify bounded-modulus integer quartics by zero roots, real unit roots and conjugate pairs, correcting the source intermediate table; exact coefficient enumeration checks the final count. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 2540 to 3650 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Kronecker's theorem on roots of unity, and then a count of products. It is high for its place in the round, and it is already on the owner's list of restored ratings that may be too high.."
     ],
     "2013 PUMaC Division A Combinatorics, Problem 1": [
       2200,
-      "Convert a no-three-collinear choice among five-line intersections to a cycle on the lines and verify all geometric incidences. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1520 to 2200 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The change from points to edges of a graph makes the count short. In line with its round, next to Problem 2 (1720).."
     ],
     "2013 PUMaC Division A Combinatorics, Problem 2": [
       1720,
@@ -45907,11 +45907,11 @@
     ],
     "2013 PUMaC Division A Combinatorics, Problem 6": [
       2040,
-      "Reviewed against the printed paper. A spanning forest gives a lower bound from fundamental cycles and a cactus of triangles attains it. The literal two-vertex walks add a fixed count."
+      "Author estimate: Extra edges give loops, and an example with triangles reaches the bound. In line with its round, next to Problem 5 (2350) and Problem 7 (2250).."
     ],
     "2013 PUMaC Division A Combinatorics, Problem 7": [
       2250,
-      "Enumerate terminal best-of-five game sequences to obtain the expectation polynomial and evaluate it outside the probability interval; the intended model assumes independent games. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Author estimate: A short expected value, evaluated outside the usual range. In line with its round, next to Problem 6 (2040) and Problem 8 (3080).."
     ],
     "2013 PUMaC Division A Combinatorics, Problem 8": [
       3080,
@@ -45935,7 +45935,7 @@
     ],
     "2013 PUMaC Division B Combinatorics, Problem 5": [
       2040,
-      "Reviewed against the printed paper. A spanning forest gives a lower bound from fundamental cycles and a cactus of triangles attains it. The literal two-vertex walks add a fixed count."
+      "Author estimate: Extra edges give loops, and an example with triangles reaches the bound. In line with its round, next to Problem 5 (2350) and Problem 7 (2250).."
     ],
     "2013 PUMaC Division B Combinatorics, Problem 6": [
       1780,
@@ -45959,15 +45959,15 @@
     ],
     "2013 PUMaC Division A Geometry, Problem 3": [
       2350,
-      "Identify the rectangle swept during arc contact and the added quadrant during the final pivot, verifying the union boundaries. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1650 to 2350 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: The motion has two parts, and their overlap has to be checked. In line with its round, next to Problem 2 (2300) and Problem 4 (2750).."
     ],
     "2013 PUMaC Division A Geometry, Problem 4": [
       2750,
-      "Reconstruct the twelve rotated side segments, identify the smallest triangular region and compare its area with the original equilateral triangle; the referenced source diagram is absent. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 2120 to 2750 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Twelve lines at one distance from the center, and one ratio with the tangent of 15 degrees. In line with its round, next to Problem 3 (2350) and Problem 5 (3450).."
     ],
     "2013 PUMaC Division A Geometry, Problem 5": [
       3450,
-      "Derive a sphere perspective-silhouette equation from line tangency; the printed height is not uniquely determined because the free horizontal projection parameter allows a full family of spheres. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Author estimate: A shadow of a sphere has to be connected with the focus of a parabola. In line with its round, next to Problem 4 (2750) and Problem 6 (2990).."
     ],
     "2013 PUMaC Division A Geometry, Problem 6": [
       2990,
@@ -45983,7 +45983,7 @@
     ],
     "2013 PUMaC Division B Geometry, Problem 1": [
       1350,
-      "Use a diameter angle to make a right triangle and compare circle areas proportional to its squared side lengths. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 960 to 1350 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: A right angle and the sum of two areas. In line with its round, next to Problem 2 (1880).."
     ],
     "2013 PUMaC Division B Geometry, Problem 2": [
       1880,
@@ -45999,23 +45999,23 @@
     ],
     "2013 PUMaC Division B Geometry, Problem 5": [
       2450,
-      "Relate the two cyclic-circle chord triangles and use the outside-point condition to select the correct radius branch. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1740 to 2450 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Ptolemy's theorem and the law of cosines in one chain. In line with its round, next to Problem 4 (2300) and Problem 6 (2750).."
     ],
     "2013 PUMaC Division B Geometry, Problem 6": [
       2750,
-      "Reconstruct the twelve rotated side segments, identify the smallest triangular region and compare its area with the original equilateral triangle; the referenced source diagram is absent. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 2120 to 2750 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Twelve lines at one distance from the center, and one ratio with the tangent of 15 degrees. In line with its round, next to Problem 3 (2350) and Problem 5 (3450).."
     ],
     "2013 PUMaC Division B Geometry, Problem 7": [
       3500,
-      "Bound the distance-angle product of two fixed skew edges through the projected connecting edges and attain the sharp tetrahedron-volume maximum; the final signed exponent product is correct despite erroneous intermediate powers. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 2390 to 3500 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: A good position in space and a maximum of one variable. It is high for its place in the round, and it is already on the owner's list of restored ratings that may be too high.."
     ],
     "2013 PUMaC Division B Geometry, Problem 8": [
       2200,
-      "Multiply the squared side ratios of four successive affine equilateral-triangle constructions to obtain the exact area fraction. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1350 to 2200 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: One factor for each step, multiplied four times. In line with its round, next to Problem 7 (3500).."
     ],
     "2013 PUMaC Division A Number Theory, Problem 1": [
       1620,
-      "Force one prime factor from a divisibility condition, then factor the remaining shifted prime-pair equation. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1250 to 1620 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: One prime is forced and one factorization finishes. In line with its round, next to Problem 2 (1950).."
     ],
     "2013 PUMaC Division A Number Theory, Problem 2": [
       1950,
@@ -46023,7 +46023,7 @@
     ],
     "2013 PUMaC Division A Number Theory, Problem 3": [
       2050,
-      "Use exchange arguments to reduce a maximal integer product to twos and threes, then read its prime exponents. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1270 to 2050 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: A known fact about products with a fixed sum. In line with its round, next to Problem 2 (1950) and Problem 4 (2750).."
     ],
     "2013 PUMaC Division A Number Theory, Problem 4": [
       2750,
@@ -46031,7 +46031,7 @@
     ],
     "2013 PUMaC Division A Number Theory, Problem 5": [
       2520,
-      "Bound a self-describing digit histogram and enumerate all ten-slot count vectors with the required total. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1690 to 2520 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Two counts of the digits leave few cases. In line with its round, next to Problem 4 (2750) and Problem 6 (2750).."
     ],
     "2013 PUMaC Division A Number Theory, Problem 6": [
       2750,
@@ -46043,11 +46043,11 @@
     ],
     "2013 PUMaC Division A Number Theory, Problem 8": [
       2820,
-      "Use invertibility of a power map for every nonexceptional prime and verify an explicit residue witness for the remaining prime. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1630 to 2820 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Eleventh powers settle all primes but one, and that one needs a test for squares. In line with its round, next to Problem 7 (3500).."
     ],
     "2013 PUMaC Division B Number Theory, Problem 1": [
       1620,
-      "Force one prime factor from a divisibility condition, then factor the remaining shifted prime-pair equation. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1250 to 1620 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: One prime is forced and one factorization finishes. In line with its round, next to Problem 2 (1950).."
     ],
     "2013 PUMaC Division B Number Theory, Problem 2": [
       1950,
@@ -46063,7 +46063,7 @@
     ],
     "2013 PUMaC Division B Number Theory, Problem 5": [
       2050,
-      "Use exchange arguments to reduce a maximal integer product to twos and threes, then read its prime exponents. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1270 to 2050 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: A known fact about products with a fixed sum. In line with its round, next to Problem 2 (1950) and Problem 4 (2750).."
     ],
     "2013 PUMaC Division B Number Theory, Problem 6": [
       2750,
@@ -46071,7 +46071,7 @@
     ],
     "2013 PUMaC Division B Number Theory, Problem 7": [
       2520,
-      "Bound a self-describing digit histogram and enumerate all ten-slot count vectors with the required total. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February. Put back from 1690 to 2520 on 2026-12-27: the audits after 2026-11-25 rated this kind of problem too low."
+      "Author estimate: Two counts of the digits leave few cases. In line with its round, next to Problem 4 (2750) and Problem 6 (2750).."
     ],
     "2013 PUMaC Division B Number Theory, Problem 8": [
       2750,
