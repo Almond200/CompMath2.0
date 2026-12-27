@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Brief solutions for the AHSME, 1958 to 1965 (Claude, 2026-12-27; asked for by the owner).** 117 problems that had no solution on their page or in a lesson now have a brief solution and a Mark your mistake follow-up. Each was solved again and its key checked, most of them by computation; no key was wrong. Some problems got cards that fit their solution better.
+
 **A card for Trigonometric Menelaus (Claude, 2026-12-27; asked for by the owner).** The angle form of Menelaus' Theorem had no card; only a sentence in Geometry III, G3.5.3, mentioned it. The new formula card, in Advanced Triangle Theorems, says when three points on the side lines of a triangle are collinear from the angles at the vertices.
 - *On the card:* the product with signs and with ordinary sines, a full proof from the Ratio Lemma and Menelaus' Theorem, the case of a line parallel to a side, what happens when the lines are reflected in the angle bisectors, and how to tell it from Trigonometric Ceva, which has the same product. It has four figures, a worked example and two exercises. Every number was checked by computation.
 - *Level:* Olympiad, importance Lower. No problem in the archive was found whose route needs it, so it has exercises and no tagged contest problems.
