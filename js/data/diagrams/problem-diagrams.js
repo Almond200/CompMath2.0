@@ -6766,4 +6766,92 @@
     return planeFig({ pts: { A, B, C, M }, polys: [["A B C", DIM, ACCS]], segs: [["A", "M", ACC, 2]], arcs: [["A", "B", "M", 22, ""], ["A", "M", "C", 28, ""]], lens: [["A", "B", "4", -1, 11], ["A", "C", "5", 1, 11], ["B", "C", "6", -1, 15]],
       cap: "AM bisects the angle at A.", ok: eq(dist(foot(M, A, B), M), dist(foot(M, A, C), M)) }, 420, 250, 26);
   })();
+
+  PROB["2009-pumac-division-a-combinatorics-6"] = PROB["2009-pumac-division-b-combinatorics-7"] = (() => {
+    const pts = {}, segs = [], D = [[0, 1, 1, 0], [2, 1, 3, 2], [4, 3, 5, 4], [1, 4, 2, 3], [4, 0, 5, 1], [3, 5, 4, 6]];
+    for (let i = 0; i <= 6; i++) { pts["a" + i] = [i, 0]; pts["b" + i] = [i, 6]; pts["c" + i] = [0, i]; pts["d" + i] = [6, i]; segs.push(["a" + i, "b" + i, FNT, 1.3], ["c" + i, "d" + i, FNT, 1.3]); }
+    D.forEach(([a, b, c, d], i) => { pts["p" + i] = [a, b]; pts["q" + i] = [c, d]; segs.push(["p" + i, "q" + i, ACC, 2.6]); });
+    const ends = D.flatMap(([a, b, c, d]) => [a + "," + b, c + "," + d]);
+    return planeFig({ pts, quiet: Object.keys(pts), segs, cap: "The square with six diagonals that have no common point.", ok: new Set(ends).size === 12 && D.every(([a, b, c, d]) => Math.abs(a - c) === 1 && Math.abs(b - d) === 1) }, 420, 280, 16);
+  })();
+
+  PROB["2009-pumac-division-a-geometry-2"] = PROB["2009-pumac-division-b-geometry-4"] = (() => {
+    const A = [0, 0], B = [4.1, 0], C = [1.2, 1.9], D = [2.6, -0.95];
+    return planeFig({ pts: { A, B, C, D }, segs: [["A", "C"], ["C", "B"], ["A", "D"], ["D", "B"], ["A", "B", DIM, 1.8, "5 4"], ["C", "D", ACC, 2.4]], more: at => [txt(add(at([3.05, 0]), [0, -8]), "41", DIM, 12)],
+      cap: "The tetrahedron, not to scale. AB = 41, and the length of CD (blue) is asked for.", ok: true }, 420, 260, 28);
+  })();
+
+  PROB["2009-pumac-division-a-geometry-5"] = PROB["2009-pumac-division-b-geometry-7"] = (() => {
+    // a convex polygon whose two parts above and below the x-axis have equal areas
+    const lo = [[-2.4, 0], [-1.9, -1.1], [0.6, -1.35], [2.2, -0.9], [2.5, 0]], area = P => Math.abs(P.reduce((s, p, i) => { const q = P[(i + 1) % P.length]; return s + p[0] * q[1] - p[1] * q[0]; }, 0)) / 2;
+    const up = h => [[2.5, 0], [1.9, 0.62 * h], [0.3, h], [-1.7, 0.62 * h], [-2.4, 0]], h = area(lo) / area(up(1)), hi = up(h), V = [...lo.slice(0, 5), ...hi.slice(1, 4)], pts = Object.fromEntries(V.map((v, i) => ["V" + i, v]));
+    Object.assign(pts, { L: [-3.2, 0], R: [3.2, 0], M: [4, -2], N: [4, 2.2], P: [4, h], O: [4, 0], Q: [4, -1.35], X: V[6], Y: [0.6, -1.35] });
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [[V.map((_, i) => "V" + i).join(" "), DIM, ACCS]], segs: [["L", "R", GLD, 2], ["M", "N", FNT, 1.6], ["X", "P", FNT, 1.2, "4 4"], ["Y", "Q", FNT, 1.2, "4 4"], ["O", "P", ACC, 3], ["O", "Q", GRN, 3], ["R", "O", GLD, 1.4, "4 4"]],
+      more: at => [txt(add(at([-3.2, 0]), [0, -8]), "l", GLD, 13), txt(add(at([4, 2.2]), [12, 4]), "m", DIM, 13), txt(add(at([4, h / 2]), [12, 4]), "a", ACC, 13), txt(add(at([4, -0.68]), [12, 4]), "b", GRN, 13)],
+      cap: "The line l halves the area. The polygon has the shadow a + b on the line m.", ok: eq(area(lo), area(hi)) }, 420, 260, 22);
+  })();
+
+  PROB["2009-pumac-division-a-geometry-6"] = PROB["2009-pumac-division-b-geometry-8"] = (() => {
+    const T = [[1, 1, 1], [1, -1, -1], [-1, 1, -1], [-1, -1, 1]].map(p => { const c = Math.cos(1.15), s = Math.sin(1.15); return [c * p[0] - s * p[1], s * p[0] + c * p[1], p[2]]; }), V = {}, { Pj, view } = projector([210, 128], 74, [0.9, 0.2], [0.42, -0.3]);
+    for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) if (i !== j) V["" + i + j] = T[i].map((x, k) => x + (T[j][k] - x) / 3);
+    const faces = [0, 1, 2, 3].map(i => [0, 1, 2, 3].filter(j => j !== i).map(j => "" + i + j));
+    for (let i = 0; i < 4; i++) { const [a, b, c] = [0, 1, 2, 3].filter(j => j !== i); faces.push(["" + a + b, "" + b + a, "" + b + c, "" + c + b, "" + c + a, "" + a + c]); }
+    const d = (p, q) => Math.hypot(...v3.sub(V[p], V[q])), ok = faces.every(f => f.every((p, i) => eq(d(p, f[(i + 1) % f.length]), d("01", "10"))));
+    return wrap(420, 280, [...solidEdges(V, faces, view, Pj), cap(420, 280, "Four triangles and four regular hexagons, all sides equal." + MM(ok))]);
+  })();
+
+  PROB["2008-pumac-division-a-combinatorics-2"] = PROB["2008-pumac-division-b-combinatorics-3"] = (() => {
+    const H = [0, 1, 2, 3, 4, 5].map(i => onC([0, 0], 1, 60 * i)), pts = {}, polys = [];
+    H.forEach((v, i) => { pts["H" + i] = v; });
+    H.forEach((v, i) => { const w = H[(i + 1) % 6], n = mul(norm(add(v, w)), 1); pts["S" + i] = add(v, n); pts["T" + i] = add(w, n); });
+    H.forEach((_, i) => { polys.push([`H${i} H${(i + 1) % 6} T${i} S${i}`, DIM, GLDS]); polys.push([`H${(i + 1) % 6} T${i} S${(i + 1) % 6}`, DIM, ACCS]); });
+    polys.push(["H0 H1 H2 H3 H4 H5", DIM]);
+    return planeFig({ pts, quiet: Object.keys(pts), polys, cap: "The hexagon with the first squares and triangles.", ok: eq(dist(pts.T0, pts.S1), 1) && eq(dist(pts.S0, pts.T0), 1) }, 420, 290, 14);
+  })();
+
+  PROB["2008-pumac-division-a-geometry-2"] = PROB["2008-pumac-division-b-geometry-3"] = (() => {
+    const V = [[0, 0], [6.2, -0.6], [7.4, 2.9], [3.4, 5], [-0.4, 3.4]], pts = Object.fromEntries(V.map((v, i) => ["V" + i, v])), n = V.length;
+    const out = V.map((v, i) => { const w = V[(i + 1) % n], u = norm(sub(w, v)); return [u[1], -u[0]]; }), path = [];
+    V.forEach((v, i) => { const a = out[(i + n - 1) % n], b = out[i], s = Math.atan2(a[1], a[0]) * 180 / Math.PI; let t = Math.atan2(b[1], b[0]) * 180 / Math.PI; while (t < s) t += 360; for (let j = 0; j <= 10; j++) path.push(onC(v, 1, s + (t - s) * j / 10)); });
+    path.forEach((p, i) => { pts["W" + i] = p; });
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [[path.map((_, i) => "W" + i).join(" "), ACC, ACCS, 1.8], [V.map((_, i) => "V" + i).join(" "), DIM, GLDS]], more: at => [txt(at([3.4, 2.2]), "P", DIM, 16), seg(at(V[1]), at(add(V[1], out[1])), DIM, 1.4, "4 3"), txt(add(at(add(V[1], mul(out[1], 0.5))), [2, -8]), "1", DIM, 12)],
+      cap: "The region seen from above, for one possible polygon.", ok: path.every(p => Math.min(...V.map(v => dist(p, v))) < 1 + 1e-9) }, 420, 290, 14);
+  })();
+
+  PROB["2008-pumac-division-a-geometry-5"] = PROB["2008-pumac-division-b-geometry-8"] = (() => {
+    const V = [0, 1, 2, 3, 4].map(i => onC([0, 0], 1, 90 + 72 * i)), pts = { ...Object.fromEntries(V.map((v, i) => ["V" + i, v])), C: [0, 0] };
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["V0 V1 V2 V3 V4", FNT, ACCS]], more: at => [dot(at([0, 0]), GLD, 4), ...V.flatMap((v, i) => { const a = at(v), w = at(V[(i + 1) % 5]), t = lerp(a, w, 0.3), u = norm(sub(w, a)), n = perp(u);
+      return [seg(a, t, ACC, 2.4), poly([add(t, mul(u, 8)), add(t, mul(n, 4.5)), sub(t, mul(n, 4.5))], ACC, 1, ACC), dot(a, ACC, 4.5)]; }), txt(add(mid(at(V[2]), at(V[3])), [0, 18]), "1", DIM, 12)],
+      cap: "The starting directions, for a regular pentagon.", ok: eq(dist(V[0], V[1]), dist(V[2], V[3])) }, 420, 290, 26);
+  })();
+
+  PROB["2008-pumac-division-a-geometry-7"] = PROB["2008-pumac-division-b-geometry-9"] = (() => {
+    const A = [1, 0], B = [2, 1.8], C = [-2, 1.8], D = [-1, 0];
+    return planeFig({ pts: { A, B, C, D, X: [-2.9, 0], Y: [2.9, 0], S: [0, -0.7], T: [0, 2.5] }, quiet: ["X", "Y", "S", "T"], names: { A: "(1, 0)", B: "(x, y)", C: "(−x, y)", D: "(−1, 0)" }, segs: [["X", "Y", FNT, 1.4], ["S", "T", FNT, 1.4]], polys: [["A B C D", ACC, ACCS]],
+      place: { A: [14, 18], B: [26, -8], C: [-28, -8], D: [-18, 18] }, cap: "One of the trapezoids. Its legs are shorter than its upper base.", ok: dist(A, B) < dist(B, C) && eq(dist(A, B), dist(C, D)) }, 420, 260, 20);
+  })();
+
+  PROB["2008-pumac-division-a-geometry-9"] = (() => {
+    const r = Math.sqrt(3), q = (x, t) => [x, r * Math.cos(rad(t)), r * Math.sin(rad(t))], A = q(-1, 205), B = q(1, 205), C = q(1, 85), D = q(-1, 25), V = { A, B, C, D }, { Pj, view } = projector([210, 128], 52, [0.93, 0.2], [0.45, -0.34]);
+    const faces = [["A", "B", "C"], ["A", "B", "D"], ["A", "C", "D"], ["B", "C", "D"]], P = n => Pj(V[n]), d = (p, s) => Math.hypot(...v3.sub(p, s)), c = mul(["A", "B", "C", "D"].reduce((s, n) => add(s, P(n)), [0, 0]), 0.25);
+    const ok = [A, B, C, D].every(p => eq(d(p, [0, 0, 0]), 2)) && eq(d(C, D), Math.sqrt(7)) && eq(v3.dot(v3.sub(C, B), v3.sub(A, B)), 0) && eq(v3.dot(v3.sub(D, A), v3.sub(B, A)), 0);
+    return wrap(420, 290, [pline(sphereOutline(Pj, [0, 0, 0], 2), FNT, 1.6), ...solidEdges(V, faces, view, Pj), ...Object.keys(V).flatMap(n => [dot(P(n), DIM, 3.2), txt(add(add(P(n), mul(norm(sub(P(n), c)), 14)), [0, 4]), n, DIM, 13)]),
+      txt(add(mid(P("A"), P("B")), [-2, -7]), "2", DIM, 12), txt(add(mid(P("C"), P("D")), [2, 16]), "√7", DIM, 12), cap(420, 290, "The tetrahedron in its sphere with radius 2. BC and AD are perpendicular to AB." + MM(ok))]);
+  })();
+
+  PROB["2008-pumac-division-a-geometry-10"] = PROB["2008-pumac-division-b-geometry-10"] = (() => {
+    const V = {}, name = p => p.map(x => "m0p"[x + 1]).join(""), { Pj, view } = projector([210, 128], 72, [0.9, 0.22], [0.4, -0.32]), S = [-1, 1], faces = [];
+    for (const a of S) for (const b of S) for (const p of [[a, b, 0], [a, 0, b], [0, a, b]]) V[name(p)] = p;
+    for (const a of S) for (const b of S) for (const c of S) faces.push([[a, b, 0], [a, 0, c], [0, b, c]].map(name));
+    for (const a of S) for (const k of [0, 1, 2]) faces.push([[1, 0], [0, 1], [-1, 0], [0, -1]].map(([u, v]) => { const p = [0, 0, 0]; p[k] = a; p[(k + 1) % 3] = u; p[(k + 2) % 3] = v; return name(p); }));
+    const best = faces.slice(0, 8).sort((f, g) => { const m = h => v3.dot(h.reduce((s, n) => s.map((x, i) => x + V[n][i]), [0, 0, 0]), view); return m(g) - m(f); })[0], O = Pj([0, 0, 0]);
+    return wrap(420, 280, [poly(best.map(n => Pj(V[n])), ACC, 1.5, ACCS), ...solidEdges(V, faces, view, Pj), ...best.map(n => seg(O, Pj(V[n]), ACC, 1.4, "4 3")), dot(O, ACC, 3.5), txt(add(O, [-10, 12]), "O", ACC, 13),
+      cap(420, 280, "The solid with one triangular face (blue), seen from the origin O." + MM(faces.length === 14 && Object.keys(V).length === 12))]);
+  })();
+
+  PROB["2008-pumac-division-b-geometry-5"] = (() => {
+    const s = 0.2, c = Math.sqrt(1 - s * s), P = [0, 0], Q = [5, 0], n = [-s, c], m = [-s, -c], A = mul(n, 2), B = add(Q, mul(n, 3)), D = mul(m, 2), C = add(Q, mul(m, 3)), u = t => add(A, mul(sub(B, A), t)), w = t => add(D, mul(sub(C, D), t));
+    return planeFig({ pts: { A, B, C, D, P, Q, E: u(-0.45), F: u(1.4), G: w(-0.45), K: w(1.4) }, quiet: ["A", "B", "C", "D", "P", "Q", "E", "F", "G", "K"], circles: [[P, 2, FNT, 1.6], [Q, 3, FNT, 1.6]], polys: [["A B C D", ACC, ACCS]], segs: [["E", "F", DIM, 1.6], ["G", "K", DIM, 1.6], ["P", "A", FNT, 1.4, "4 3"], ["Q", "B", FNT, 1.4, "4 3"]],
+      more: at => [...[A, B, C, D, P, Q].map(p => dot(at(p), DIM, 3)), txt(add(at(mid(P, A)), [11, 0]), "2", DIM, 12), txt(add(at(mid(Q, B)), [10, 4]), "3", DIM, 12)], cap: "The four points of tangency are the corners of the quadrilateral.", ok: eq(v3.dot([...sub(B, A), 0], [...n, 0]), 0) && eq(dist(P, Q), 5) }, 420, 290, 12);
+  })();
 })();
