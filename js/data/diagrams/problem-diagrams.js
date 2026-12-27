@@ -7898,6 +7898,144 @@
     return planeFig({ pts: { O, A, B, C, M, N, L }, quiet: ["M", "N", "L"], circles: [[O, 5, FNT, 1.8]], polys: [["A B C", DIM, ACCS]], segs: [["O", "M", ACC, 1.8], ["O", "N", ACC, 1.8], ["O", "L", ACC, 1.8]], right: [["M", "O", "C"], ["N", "O", "C"], ["L", "O", "B"]], lens: [["B", "C", "6", 1, 12]], cap: "The three distances from O. The position of A is only an example.", ok: eq(dist(B, C), 6) }, 380, 390);
   })();
 
+  // ---- ARML and ARML Local ---------------------------------------------------------------------
+
+  PROB["2009-arml-individual-4"] = (() => {
+    const B = [0, 0], E = [0, 1.55], N = [2.2, 0], k = 1.55 * 2.2 / 3.75, P = [k, k], R = [0, k], S = [k, 0];
+    return planeFig({ pts: { B, E, N, P, R, S }, polys: [["B E N", DIM, ACCS]], segs: [["B", "P", ACC, 1.8], ["P", "R", GLD, 1.8], ["P", "S", GLD, 1.8]], right: [["B", "E", "N"], ["R", "P", "E"], ["S", "P", "N"]], lens: [["P", "R", "60", 1, 11]], cap: "BP cuts the right angle in half. Not to scale.", ok: eq(P[0] / 2.2 + P[1] / 1.55, 1) }, 420, 320);
+  })();
+
+  PROB["2010-arml-individual-3"] = (() => {
+    const h = Math.sqrt(3) / 2, A = [0, 0], B = [1, 0], C = [1, 1], D = [0, 1], P = [0.5, h], Q = [1 - h, 0.5], R = [0.5, 1 - h], S = [h, 0.5];
+    return planeFig({ pts: { A, B, C, D, P, Q, R, S }, polys: [["A B C D", DIM], ["A B P", FNT], ["B C Q", FNT], ["C D R", FNT], ["D A S", FNT], ["P Q R S", ACC, ACCS]], cap: "", ok: eq(dist(B, P), 1) && eq(dist(C, Q), 1) }, 380, 380);
+  })();
+
+  PROB["2010-arml-individual-5"] = (() => {
+    const s = Math.sqrt(20), t = Math.sqrt(27);
+    return planeFig({ pts: { O: [0, 0], a: [4, s], b: [4, -s], c: [t, 3], d: [-t, 3] }, quiet: ["a", "b", "c", "d"], circles: [[[0, 0], 6, DIM, 1.9]], segs: [["a", "b", ACC, 1.9], ["c", "d", ACC, 1.9]], more: at => [txt(at([4.45, -2.2]), "x = 4", ACC, 12, "start"), txt(at([-3.2, 3.45]), "y = 3", ACC, 12)], cap: "The two lines cut the disk into four regions.", ok: eq(16 + s * s, 36) && eq(9 + t * t, 36) }, 400, 400);
+  })();
+
+  PROB["2010-arml-individual-8"] = (() => {
+    const t = 1 / Math.sqrt(3), A = [0, 1], B = [0, 0], C = [1, 0], D = [1, 1], E = [0, t], F = [t, 0], G = lineInt(C, E, A, F), I = incenterOf(A, G, E), J = incenterOf(C, G, F);
+    return planeFig({ pts: { A, B, C, D, E, F, G, I, J }, polys: [["A B C D", DIM], ["A G E", ACC, ACCS], ["C G F", ACC, ACCS]], segs: [["I", "J", GLD, 1.9]], place: { I: [11, -6], J: [6, -10], G: [12, -6] }, cap: "I and J are the incenters.", ok: eq(G[0], G[1]) }, 400, 400);
+  })();
+
+  PROB["2011-arml-individual-2"] = (() => {
+    const C = [0, 0], B = [12, 0], A = [0, 5], M = [0, 2.4], T = foot(M, A, B);
+    return planeFig({ pts: { A, B, C, M }, polys: [["A B C", DIM, ACCS]], circles: [[M, 2.4, ACC, 1.9]], right: [["C", "A", "B"]], lens: [["B", "C", "12", 1, 12]], cap: "AC = 5. The circle has its center M on AC.", ok: eq(dist(M, T), 2.4) }, 500, 250);
+  })();
+
+  PROB["2012-arml-individual-3"] = (() => {
+    const O = [0, 0], A = [1, 0], B = onC(O, 1, 60), M = mul(add(A, B), 0.5), P = foot(M, O, A);
+    return planeFig({ pts: { O, A, B, M, P }, circles: [[O, 1, FNT, 1.7]], polys: [["M A P", ACC, ACCS]], segs: [["O", "A", DIM, 1.8], ["A", "B", DIM, 1.8]], right: [["P", "M", "O"]], cap: "The chord AB has length 1.", ok: eq(dist(A, B), 1) }, 380, 380);
+  })();
+
+  PROB["2012-arml-individual-10"] = (() => {
+    const g = 0.42, B = [0, 1], A = onC(B, 1, -90 - 1.5 * g / deg), C = onC(B, 1, -90 + 1.5 * g / deg), D = lineInt(B, onC(B, 1, -90 - 0.5 * g / deg), A, C), E = lineInt(B, onC(B, 1, -90 + 0.5 * g / deg), A, C);
+    return planeFig({ pts: { A, B, C, D, E }, quiet: ["E"], polys: [["A B C", DIM, ACCS]], segs: [["B", "D", ACC, 1.8], ["B", "E", FNT, 1.6]], cap: "BD and the gray line cut the angle at B into three equal parts. Not to scale.", ok: eq(dist(B, D), dist(B, E)) }, 420, 340);
+  })();
+
+  PROB["2013-arml-individual-2"] = (() => {
+    const pts = { a: [0, 0], b: [7, 0], c: [7, 7], d: [0, 7] };
+    return planeFig({ pts, quiet: ["a", "b", "c", "d"], polys: [["a b c d", DIM, ACCS]], more: at => [...[1, 2, 3, 4, 5, 6].flatMap(i => [seg(at([i, 0]), at([i, 7]), DIM, 1.4), seg(at([0, i]), at([7, i]), DIM, 1.4)]), poly([[3, 3], [4, 3], [4, 4], [3, 4]].map(at), DIM, 1.8, "var(--bg-card)")], cap: "The bar with the missing center square.", ok: true }, 360, 360);
+  })();
+
+  PROB["2013-arml-individual-3"] = (() => {
+    const H = [120, 60, 0, -60, -120, 180].map(a => onC([0, 0], 24, a)), n1 = "ABCDEF".split(""), n2 = "GHIJKL".split(""), pts = {};
+    n1.forEach((k, i) => { pts[k] = H[i]; }); n2.forEach((k, i) => { pts[k] = add(H[i], [18, 0]); });
+    return planeFig({ pts, polys: [["A B C D E F", DIM], ["G H I J K L", ACC], ["G B C D K L", GLD, GLDS]], cap: "The common part is the hexagon GBCDKL.", ok: eq(dist(pts.L, pts.F), 18) }, 500, 380);
+  })();
+
+  PROB["2013-arml-individual-8"] = (() => {
+    const r = 1 / 3, q = 1 / Math.sqrt(3), arc = Array.from({ length: 91 }, (_, i) => onC([0, 0], 1, 2 * i));
+    return planeFig({ pts: { a: [-1, 0], b: [1, 0], t: [0, 1] }, quiet: ["a", "b", "t"], circles: [[[-q, r], r, ACC, 1.8, ACCS], [[q, r], r, ACC, 1.8, ACCS], [[0, 2 * r], r, ACC, 1.8, ACCS]], segs: [["a", "b", DIM, 2]], more: at => [pline(arc.map(at), DIM, 2), dot(at([-q, r]), DIM, 3), dot(at([q, r]), DIM, 3), dot(at([0, 2 * r]), DIM, 3)], cap: "A cut through the top marble and two opposite lower marbles.", ok: eq(Math.hypot(q, r), 1 - r) }, 460, 290);
+  })();
+
+  PROB["2016-arml-individual-2"] = (() => {
+    const B = [0, 0], C = [5, 0], x = (25 + 9 - 20) / 10, A = [x, Math.sqrt(9 - x * x)], hp = (5 + 3 + Math.sqrt(20)) / 2, P = [hp - 3, 0];
+    return planeFig({ pts: { A, B, C, P }, polys: [["A B C", DIM], ["A B P", ACC, ACCS]], cap: "The ant walks from A over B to P and back to A. Not to scale.", ok: eq(dist(A, C), Math.sqrt(20)) }, 440, 300);
+  })();
+
+  PROB["2016-arml-individual-6"] = (() => {
+    const E = [0, 0], L = [300 / 7, 0], O = [-12, 16], J = [12, 9], S = [12, 0];
+    return planeFig({ pts: { L, E, O, J, S }, polys: [["L E O", DIM, ACCS]], segs: [["J", "E", ACC, 1.8], ["J", "S", ACC, 1.8]], right: [["E", "J", "O"], ["S", "J", "L"]], lens: [["J", "S", "9", 1, 11], ["E", "O", "20", 1, 13]], cap: "", ok: eq(inner(J, O), 0) }, 520, 250);
+  })();
+
+  PROB["2017-arml-individual-2"] = (() => {
+    const h = Math.sqrt(17), A = [5, h], R = [9, h], M = [12, 0], L = [0, 0];
+    return planeFig({ pts: { A, R, M, L }, polys: [["A R M L", DIM, ACCS]], segs: [["A", "M", ACC, 1.8]], lens: [["A", "R", "4", -1, 11], ["R", "M", "√26", -1, 15], ["M", "L", "12", -1, 13], ["L", "A", "√42", -1, 16]], cap: "", ok: eq(dist(R, M), Math.sqrt(26)) && eq(dist(L, A), Math.sqrt(42)) }, 460, 260);
+  })();
+
+  PROB["2017-arml-individual-8"] = (() => {
+    const AB = 149 / 3, AC = Math.sqrt(AB * AB - 289), C = [0, 0], A = [AC, 0], B = [0, 17], E = [0, 140 / 17], F = [3, 0], w = circumcenterOf(A, B, E), r = dist(w, A);
+    return planeFig({ pts: { A, B, C, E, F, n: [0, -7] }, quiet: ["n"], circles: [[w, r, FNT, 1.6, "none", true]], polys: [["A B C", DIM, ACCS]], segs: [["A", "E", ACC, 1.8], ["E", "F", GLD, 1.8]], right: [["C", "A", "B"]], lens: [["C", "F", "3", 1, 11]], place: { F: [9, 14], C: [-10, 10] }, cap: "AE cuts the angle at A in half. BC = 17.", ok: eq(dist(w, F), r) }, 520, 330, 44);
+  })();
+
+  PROB["2017-arml-individual-10"] = (() => {
+    const X = -2.6, Y = 3.6, L = [-2, -1, 0, 1, 2];
+    return planeFig({ pts: { a: [X, 0], b: [Y, 0], c: [0, -3.4], d: [0, 2.6] }, quiet: ["a", "b", "c", "d"], segs: [["a", "b", FNT, 1.5], ["c", "d", FNT, 1.5]], more: at => L.flatMap(n => [seg(at([n, n]), at([n + 1, n - 1]), ACC, 2.2), dot(at([n, n]), ACC, 3.5)]), cap: "A part of the graph. The left end of each piece belongs to it, the right end does not.", ok: true }, 420, 400);
+  })();
+
+  PROB["2018-arml-individual-6"] = (() => {
+    const O = [0, 0], A = onC(O, 1, 90), B = onC(O, 1, 90 + 144 / 1), C = onC(O, 1, 90 - 144), R = onC(O, 1, 90 - 72), M = [0, -1], L = onC(O, 1, 90 + 108);
+    return planeFig({ pts: { A, B, C, R, M, L }, circles: [[O, 1, FNT, 1.8]], polys: [["A B C", DIM, ACCS], ["A R M L", GLD]], segs: [["A", "M", ACC, 1.7], ["B", "R", ACC, 1.7], ["C", "L", ACC, 1.7]], cap: "", ok: eq(inner(sub(L, C), sub(A, B)), 0) && eq(dist(A, R), dist(R, C)) }, 400, 400);
+  })();
+
+  PROB["2019-arml-individual-1"] = (() => {
+    const P = [0, 0], A = [36, 0], U = [36, 25], L = [0, 25], D = [18, 25], E = [0, 15], F = [24, 0];
+    return planeFig({ pts: { P, A, U, L, D, E, F }, polys: [["P A U L", DIM], ["A U D E F", ACC, ACCS]], lens: [["P", "A", "36", 1, 26], ["A", "U", "25", 1, 14]], cap: "", ok: eq(dist(P, F), 2 * dist(F, A)) }, 460, 340, 34);
+  })();
+
+  PROB["2019-arml-individual-5"] = (() => {
+    const A = [0, 0], B = [687, 0], b = 444, a = 888, x = (b * b + 687 * 687 - a * a) / (2 * 687), C = [x, Math.sqrt(b * b - x * x)], D = [229, 0];
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C", DIM, ACCS]], segs: [["C", "D", ACC, 1.8]], lens: [["A", "D", "229", 1, 12]], cap: "CD cuts the angle at C in half.", ok: eq(dist(C, B), 888) }, 480, 280);
+  })();
+
+  PROB["2019-arml-individual-8"] = (() => {
+    const q = 6.2, P = [0, 0], X = [3, 0], R = [3, 4], Q = [q, 0], A = add(Q, R), L = sub(Q, R), M = [-3, -4], I = [3, 0.75 * (q - 3)];
+    return planeFig({ pts: { A, R, M, L, P, Q, X, I }, polys: [["A R M L", DIM, ACCS]], segs: [["P", "Q", DIM, 1.8], ["R", "X", ACC, 1.8], ["I", "A", GLD, 1.7], ["I", "L", GLD, 1.7]], lens: [["P", "X", "3", 1, 11], ["R", "P", "5", 1, 11]], cap: "RX = 4. The gold segments are equal.", ok: eq(dist(I, A), dist(I, L)) }, 480, 360);
+  })();
+
+  PROB["2010-arml-local-individual-10"] = (() => {
+    const H6 = [0, 1, 2, 3, 4, 5].map(i => onC([0, 0], 1, 120 - 60 * i)), [A, B, C, D, E, F] = H6, H = lineInt(B, C, D, E), w = circumcenterOf(D, F, H);
+    return planeFig({ pts: { A, B, C, D, E, F, H, n: [0, -1.45] }, quiet: ["n"], polys: [["A B C D E F", DIM, ACCS]], segs: [["B", "H", DIM, 1.6], ["E", "H", DIM, 1.6]], more: at => [pline(Array.from({ length: 61 }, (_, i) => { const a0 = Math.atan2(F[1] - w[1], F[0] - w[0]) / deg, a1 = Math.atan2(H[1] - w[1], H[0] - w[0]) / deg; return onC(w, dist(w, F), a0 - 4 + (a1 - a0 + 8) * i / 60); }).map(at), ACC, 1.9)], cap: "A part of the circle through F, D and H.", ok: eq(dist(w, H), Math.sqrt(7)) }, 440, 340);
+  })();
+
+  PROB["2011-arml-local-individual-8"] = (() => {
+    const t = Math.tan(15 * deg), A = [0, 0], B = [1, 0], C = [1, 1], D = [0, 1], E = [1, t], F = [t, 1];
+    return planeFig({ pts: { A, B, C, D, E, F }, polys: [["A B C D", DIM], ["A E F", ACC, ACCS]], cap: "", ok: eq(dist(A, E), dist(E, F)) }, 340, 340);
+  })();
+
+  PROB["2012-arml-local-individual-2"] = (() => {
+    const A = [0, 0], B = [12, 0], C = [12, 6], D = [0, 6], R = [4, 0], S = [8, 0];
+    return planeFig({ pts: { A, B, C, D, R, S }, polys: [["A B C D", DIM, ACCS]], segs: [["C", "R", ACC, 1.8], ["C", "S", ACC, 1.8]], lens: [["C", "R", "10", -1, 12], ["C", "S", "2√13", -1, 20]], cap: "", ok: eq(dist(C, R), 10) }, 460, 280);
+  })();
+
+  PROB["2012-arml-local-individual-6"] = (() => {
+    const a = 62, h = 1 / Math.tan(a / 2 * deg), k = 1 / Math.tan(a * deg), A = [0, h], R = [1, 0], L = [-1, 0], M = [0, -k];
+    return planeFig({ pts: { A, R, M, L }, polys: [["A R M L", DIM, ACCS]], segs: [["R", "L", ACC, 1.8]], cap: "The shape of the quadrilateral. Not to scale.", ok: eq(dist(A, R), dist(A, L)) }, 360, 360);
+  })();
+
+  PROB["2012-arml-local-individual-10"] = (() => {
+    const R = 16.527276958363924, an = c => 2 * Math.asin(c / 2 / R) / deg, O = [0, 0], A = onC(O, R, 200), B = onC(O, R, 200 + an(12)), C = onC(O, R, 200 + 360 - an(64 / 3) - an(8)), D = onC(O, R, 200 - an(64 / 3)), E = onC(O, R, 165);
+    return planeFig({ pts: { A, B, C, D, E }, circles: [[O, R, FNT, 1.7]], polys: [["A B C D E", DIM, ACCS]], segs: [["A", "C", ACC, 1.7], ["B", "D", ACC, 1.7]], lens: [["A", "B", "12", 1, 12], ["B", "C", "32", 1, 13], ["C", "D", "8", 1, 12]], cap: "One position of E. BD cuts AC in half.", ok: Math.abs(dist(B, C) - 32) < 1e-6 && Math.abs(dist(mul(add(A, C), 0.5), foot(mul(add(A, C), 0.5), B, D))) < 1e-6 }, 420, 420);
+  })();
+
+  PROB["2013-arml-local-individual-6"] = (() => {
+    const a = Math.acos(-1 / 3), b = (Math.PI - a) * 0.45, c = Math.PI - a - b, B = [0, 0], C = [Math.sin(a), 0], A = [Math.sin(c) * Math.cos(b), Math.sin(c) * Math.sin(b)], D = [Math.sin(c) ** 2 / Math.sin(a), 0], E = [Math.sin(a) - Math.sin(b) ** 2 / Math.sin(a), 0];
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C", DIM, ACCS]], segs: [["A", "D", ACC, 1.8], ["A", "E", ACC, 1.8]], cap: "The case of an obtuse angle at A.", ok: eq(inner(sub(D, A), sub(E, A)) / dist(D, A) / dist(E, A), 7 / 9) }, 480, 240);
+  })();
+
+  PROB["2014-arml-local-individual-8"] = (() => {
+    const E = [0, 0], A = [-13, 0], B = [13, 0], x = 13 - 100 / 26, C = [x, Math.sqrt(169 - x * x)], D = [91 / 17, 0];
+    return planeFig({ pts: { A, B, C, D, E }, circles: [[E, 13, FNT, 1.8]], polys: [["A B C", DIM, ACCS]], segs: [["C", "D", ACC, 1.8]], lens: [["B", "C", "10", 1, 13], ["A", "E", "13", 1, 13]], cap: "CD cuts the angle ACB in half.", ok: eq(dist(B, C), 10) }, 380, 390);
+  })();
+
+  PROB["2014-arml-local-individual-10"] = (() => {
+    const s = Math.sqrt(3), M = [0, 0], A = [3, 0], T = [3, 1], H = [0, 1], E = [1.5, 1 + 1.5 * s], U = [s / 2, 0.5];
+    return planeFig({ pts: { M, A, T, H, E, U }, polys: [["M A T H", DIM], ["T H E", ACC, ACCS], ["H U M", ACC, ACCS]], segs: [["U", "A", GLD, 1.7], ["U", "E", GLD, 1.7], ["A", "E", GLD, 1.7]], cap: "One of the four possible positions.", ok: eq(dist(T, E), 3) && eq(dist(H, U), 1) }, 400, 420);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
