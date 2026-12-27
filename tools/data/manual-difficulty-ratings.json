@@ -6467,7 +6467,7 @@
     ],
     "2021 SMT Algebra, Problem 1": [
       1200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): evaluate at the roots 1 and 2."
+      "Author estimate: the Remainder Theorem at two points."
     ],
     "2021 SMT Algebra, Problem 2": [
       2000,
@@ -6491,11 +6491,11 @@
     ],
     "2021 SMT Algebra, Problem 7": [
       2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the three logs multiply to 1; a cubic for them."
+      "Author estimate: three logarithms with the product 1 as roots of a cubic."
     ],
     "2021 SMT Algebra, Problem 8": [
       2800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): shift and factor the quartic into quadratics."
+      "Author estimate: a quartic that factors with a parameter, and then four points on a parabola."
     ],
     "2021 SMT Algebra, Problem 9": [
       2500,
@@ -6503,7 +6503,7 @@
     ],
     "2021 SMT Algebra, Problem 10": [
       2700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): f(f(s)) = s or a fixed point; case on the root pair."
+      "Author estimate: the map s to s^2 - 6 on two roots, with a list of cases."
     ],
     "2021 SMT Combinatorics, Problem 1": [
       900,
@@ -6519,11 +6519,11 @@
     ],
     "2021 SMT Combinatorics, Problem 4": [
       2100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): each corner cube has one place-orientation pairing up to the paint."
+      "Author estimate: places and turns of eight pieces, with rotations divided out."
     ],
     "2021 SMT Combinatorics, Problem 5": [
       2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): win chance of the first roller, then a two-state chain over rounds."
+      "Author estimate: one geometric series, and then three rounds."
     ],
     "2021 SMT Combinatorics, Problem 6": [
       2200,
@@ -6531,11 +6531,11 @@
     ],
     "2021 SMT Combinatorics, Problem 7": [
       2600,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): probabilities of the stopping sums by the last roll."
+      "Author estimate: a recursion for reaching a sum, and only its last step is needed."
     ],
     "2021 SMT Combinatorics, Problem 8": [
       2700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): small boards fail; a strategy works on 5 x 5."
+      "Author estimate: a winning strategy with forced answers, and a pairing for the smaller board."
     ],
     "2021 SMT Combinatorics, Problem 9": [
       2600,
@@ -6607,11 +6607,11 @@
     ],
     "2021 SMT Geometry, Problem 6": [
       2600,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): triangle DEF has fixed angles from the arcs."
+      "Author estimate: a constant angle in two circles, and then the Law of Sines."
     ],
     "2021 SMT Geometry, Problem 7": [
       2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): side of the 2n-gon in terms of n by trigonometry."
+      "Author estimate: two polygons with the same inscribed circle and one tangent formula."
     ],
     "2021 SMT Geometry, Problem 8": [
       2500,
@@ -6619,11 +6619,11 @@
     ],
     "2021 SMT Geometry, Problem 9": [
       2800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): WXYZ is tangential; Pitot gives its perimeter."
+      "Author estimate: the center has the same distance from all four tangents."
     ],
     "2021 SMT Geometry, Problem 10": [
       2900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): corner triangles are similar to ABC with ratios cos A, cos B, cos C."
+      "Author estimate: three area ratios and the identity for the squares of the cosines."
     ],
     "2022 SMT Algebra, Problem 1": [
       1700,
@@ -6639,7 +6639,7 @@
     ],
     "2022 SMT Algebra, Problem 4": [
       1700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the double sums factor into sums of roots."
+      "Author estimate: the double sums split into products."
     ],
     "2022 SMT Algebra, Problem 5": [
       2200,
@@ -6655,11 +6655,11 @@
     ],
     "2022 SMT Algebra, Problem 8": [
       2800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): locate solutions near powers of ten and bound their number."
+      "Author estimate: a floor equation that turns into an inequality with a binomial estimate."
     ],
     "2022 SMT Algebra, Problem 9": [
       3000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): a cubic with no rational root has its root's conjugates as roots."
+      "Author estimate: a cubic without rational roots allows only p plus a cube root."
     ],
     "2022 SMT Algebra, Problem 10": [
       3200,
@@ -6691,15 +6691,15 @@
     ],
     "2022 SMT Discrete, Problem 7": [
       2700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the phi-weights sum to n; the choice splits prime by prime."
+      "Author estimate: the primes can be treated one by one."
     ],
     "2022 SMT Discrete, Problem 8": [
       2700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): a prime factor has order 4, 8, 44 or 88 for 20."
+      "Author estimate: the order leaves few primes, and then some work with remainders."
     ],
     "2022 SMT Discrete, Problem 9": [
       3000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): vectors over GF(2): a parity bound on the number of groups."
+      "Author estimate: linear algebra modulo 2, and then an easy sum."
     ],
     "2022 SMT Discrete, Problem 10": [
       3000,
@@ -6719,7 +6719,7 @@
     ],
     "2022 SMT Geometry, Problem 4": [
       2700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): similar corner triangle and the square's side by sines."
+      "Author estimate: the side of the square as a function of an angle, and then its maximum."
     ],
     "2022 SMT Geometry, Problem 5": [
       2400,
@@ -6727,19 +6727,19 @@
     ],
     "2022 SMT Geometry, Problem 6": [
       2600,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): distances to BC as fractions of the altitude, by tangent lengths."
+      "Author estimate: two length ratios and a half-angle formula."
     ],
     "2022 SMT Geometry, Problem 7": [
       2700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): in an obtuse triangle H is an excentre of the orthic triangle."
+      "Author estimate: the incenter is a corner of the triangle, and then one short length."
     ],
     "2022 SMT Geometry, Problem 8": [
       3000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the homothety at P maps X Y to A B."
+      "Author estimate: a dilation, a tangent length and then right triangles."
     ],
     "2022 SMT Geometry, Problem 9": [
       2900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): reflect to equal lengths, then the law of sines with 36 degrees."
+      "Author estimate: a condition with an angle bisector that forces the angle at A."
     ],
     "2022 SMT Geometry, Problem 10": [
       3200,
@@ -8671,7 +8671,7 @@
     ],
     "2021 SMT General, Problem 1": [
       900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): 30 as a base angle or as the apex."
+      "Author estimate: three cases of an isosceles triangle."
     ],
     "2021 SMT General, Problem 2": [
       1000,
@@ -8679,11 +8679,11 @@
     ],
     "2021 SMT General, Problem 3": [
       1000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): (a + b)^2 from the diagonal and area."
+      "Author estimate: the square of a sum."
     ],
     "2021 SMT General, Problem 4": [
       1100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): compare the cube and cylinder volumes."
+      "Author estimate: two volumes with the same height."
     ],
     "2021 SMT General, Problem 5": [
       1700,
@@ -8703,11 +8703,11 @@
     ],
     "2021 SMT General, Problem 9": [
       1700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): every row is the first row or its complement."
+      "Author estimate: the first row decides, and then two choices for each row."
     ],
     "2021 SMT General, Problem 10": [
       2100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): EF is a diameter, so angle A is right."
+      "Author estimate: an angle in a semicircle and the angle sum."
     ],
     "2021 SMT General, Problem 11": [
       1300,
@@ -8719,11 +8719,11 @@
     ],
     "2021 SMT General, Problem 13": [
       1100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): two speeds, a 27-minute difference."
+      "Author estimate: the difference of two times."
     ],
     "2021 SMT General, Problem 14": [
       1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): choose and split the volunteers for each game."
+      "Author estimate: a sum of squares of binomial coefficients, squared."
     ],
     "2021 SMT General, Problem 15": [
       1500,
@@ -8747,11 +8747,11 @@
     ],
     "2021 SMT General, Problem 20": [
       1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): (x + y)^2 = 49xy."
+      "Author estimate: the square of x + y and two rules for logarithms."
     ],
     "2021 SMT General, Problem 21": [
       2100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the top triangle's sides from radius differences."
+      "Author estimate: three right triangles, and then Heron's formula."
     ],
     "2021 SMT General, Problem 22": [
       1500,
@@ -8759,7 +8759,7 @@
     ],
     "2022 SMT General, Problem 1": [
       1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the continued fraction satisfies a quadratic."
+      "Author estimate: one equation for a continued fraction."
     ],
     "2022 SMT General, Problem 2": [
       1600,
@@ -8775,7 +8775,7 @@
     ],
     "2022 SMT General, Problem 5": [
       1900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): isosceles triangles with equal sides give similar triangles."
+      "Author estimate: an isosceles trapezoid and one quadratic."
     ],
     "2022 SMT General, Problem 6": [
       1500,
@@ -8787,7 +8787,7 @@
     ],
     "2022 SMT General, Problem 8": [
       2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): a Josephus elimination; the survivor from the binary form."
+      "Author estimate: the first steps show the pattern."
     ],
     "2022 SMT General, Problem 9": [
       2000,
@@ -8795,7 +8795,7 @@
     ],
     "2022 SMT General, Problem 10": [
       1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): compare expected times of the two search orders."
+      "Author estimate: four travel times and a comparison."
     ],
     "2022 SMT General, Problem 11": [
       1900,
@@ -8807,11 +8807,11 @@
     ],
     "2022 SMT General, Problem 13": [
       2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the triangles' sizes as functions of the tangent point."
+      "Author estimate: the triangle under a tangent of a hyperbola always has the same area."
     ],
     "2022 SMT General, Problem 14": [
       2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): reach 6-6, then pairs of points decide it."
+      "Author estimate: the serves are balanced, so the two players have the same chance."
     ],
     "2022 SMT General, Problem 15": [
       1900,
@@ -8823,11 +8823,11 @@
     ],
     "2022 SMT General, Problem 17": [
       2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the heaviest town dominates; put the station there."
+      "Author estimate: the triangle inequality with weights 100, 200 and 300."
     ],
     "2022 SMT General, Problem 18": [
       2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): chains n, 2n, 4n, ...; take alternate elements."
+      "Author estimate: chains of doubles, and then a count."
     ],
     "2022 SMT General, Problem 19": [
       2200,
@@ -8843,7 +8843,7 @@
     ],
     "2022 SMT General, Problem 22": [
       2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the sphere's touching points on the base form the incircle."
+      "Author estimate: a corner of a cube is hidden in the figure."
     ],
     "2022 SMT General, Problem 23": [
       2600,
@@ -8855,7 +8855,7 @@
     ],
     "2022 SMT General, Problem 25": [
       2700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): rewrite and apply AM-GM to the product."
+      "Author estimate: the expression is a ratio of two radii of a hidden triangle."
     ],
     "2023 SMT General, Problem 1": [
       1200,
