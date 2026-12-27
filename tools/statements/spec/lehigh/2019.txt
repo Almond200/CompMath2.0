@@ -60,7 +60,7 @@ Let $x=\underline{a}\,\underline{b}\,\underline{c}$ be the integer formed by wri
 === 30
 Find all numbers of the form $p^n$, where $p$ is a (positive) prime number and $n$ is a positive integer, which can be obtained as $2x^2+3x-2$ for some integer $x$.
 === 31
-If $x$, $y$, and $z$ are positive real numbers satisfying $x^2+xy+y^2=9$, $y^2+yz+z^2=16$, and $x^2+\sqrt3xz+z^2=25$, what is the value of $2xy+xz+\sqrt3yz$?
+If $x$, $y$, and $z$ are positive real numbers satisfying $x^2+y^2=9$, $y^2+yz+z^2=16$, and $x^2+\sqrt3xz+z^2=25$, what is the value of $2xy+xz+\sqrt3yz$?
 === 32
 Equilateral triangle $ABC$ with side length $4$ is inscribed in a circle. Point $P$ on minor arc $AC$ satisfies $AP\cdot PC=5$. What is the length of $BP$?
 === 33
