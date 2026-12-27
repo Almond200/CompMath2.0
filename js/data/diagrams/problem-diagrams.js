@@ -9318,4 +9318,22 @@
     const d = (p, q) => Math.hypot(...p.map((v, i) => v - q[i]));
     return planeFig({ pts, quiet: Object.keys(pts).filter(k => k !== "M"), names: { M: "" }, polys: [["A B C D", FNT, "none", 1.8], ["B E F C", FNT, "none", 1.8], ["D C F G", FNT, "none", 1.8]], segs: [["M", "N", ACC, 2.4], ["N", "K", ACC, 2.4]], mark: ["M"], cap: "The cube with the rope tied to the centre of its top face.", ok: Math.abs(d(at.M, at.N) + d(at.N, at.K) - 5) < 0.05 }, 340, 340, 26);
   })();
+
+  // ---- Utah State 2009 and 2010 -----------------------------------------------------------------
+  PROB["2009-utah-state-math-contest-junior-38"] = (() => {
+    const r = Math.sqrt(20), h = r / Math.SQRT2, pts = { O: [0, 0], A: [-5, 5], B: [5, 5], W: [-5.6, 0], E: [5.6, 0], S: [0, -5.4], N: [0, 5.6] };
+    return planeFig({ pts, quiet: Object.keys(pts), segs: [["W", "E", FNT, 1.6], ["S", "N", FNT, 1.6], ["O", "A", GLD, 2.2], ["O", "B", GLD, 2.2]], circles: [[[0, 0], r, ACC, 2]], cap: "The graphs of y = |x| and x² + y² = 20.", ok: eq(2 * h * h, 20) }, 330, 320, 18);
+  })();
+  PROB["2010-utah-state-math-contest-junior-18"] = (() => {
+    const t = 1.05, pts = { A: [-1, 0], B: [1, 0], C: [Math.cos(t), Math.sin(t)] };
+    return planeFig({ pts, quiet: ["A", "B", "C"], polys: [["A B C", ACC, "none", 2]], circles: [[[0, 0], 1, FNT, 2]], right: [["C", "A", "B"]], cap: "A right triangle inscribed in a circle (not to scale).", ok: eq(Math.hypot(...pts.C), 1) }, 300, 300, 24);
+  })();
+  PROB["2010-utah-state-math-contest-senior-11"] = (() => {
+    const k = 4 * Math.SQRT2, w = 8 + 2 * k, pts = { A: [0, 0], B: [8, 0], C: [8 + k, k], D: [8 + k, 8 + k], E: [8, w], F: [0, w], G: [-k, 8 + k], H: [-k, k] };
+    return planeFig({ pts, polys: [["A B C D E F G H", FNT, "none", 2], ["A B D G", ACC, "none", 2.2]], place: { A: [-4, 18], B: [4, 18], C: [14, 6], D: [14, 0], E: [6, -10], F: [-6, -10], G: [-14, 0], H: [-14, 6] }, cap: "The regular octagon ABCDEFGH with the quadrilateral ABDG.", ok: eq(Math.hypot(pts.C[0] - 8, k), 8) }, 340, 340, 34);
+  })();
+  PROB["2010-utah-state-math-contest-senior-23"] = (() => {
+    const pts = { A: [0, 9], B: [3, 9], C: [6.75, 0], D: [0, 0] };
+    return planeFig({ pts, polys: [["A B C D", ACC, "none", 2]], right: [["A", "D", "B"], ["D", "A", "C"]], lens: [["A", "D", "9", 1, 14]], cap: "The trapezoid ABCD with right angles at A and D.", ok: eq(Math.hypot(3.75, 9), 9.75) }, 300, 330, 34);
+  })();
 })();
