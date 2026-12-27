@@ -8776,4 +8776,10 @@
     const pts = { A: [0, 0], B: [1, 0], C: [1, 1], D: [0, 1], T: [0.5, 1], G: [-0.6, 0], H: [5.4, 0], P: [1.35, 0.5], Q: [2.1, 0.5], U: [1.96, 0.58], V: [1.96, 0.42] };
     return planeFig({ pts, quiet: ["A", "B", "C", "D", "T", "G", "H", "P", "Q", "U", "V"], polys: [["A B C D", ACC, ACCS, 2]], segs: [["G", "H", FNT, 1.8], ["P", "Q", GLD, 2], ["Q", "U", GLD, 2], ["Q", "V", GLD, 2]], circles: [[[0.5, 1], 0.05, GLD, 2, GLD]], lens: [["D", "A", "1", -1, 12]], cap: "The cube from the side, with the dot on top. It rolls to the right along the table.", ok: eq(dist(pts.T, pts.C), 0.5) }, 460, 170, 26);
   })();
+
+  // ---- Cayley 2009 to 2014 ----------------------------------------------------------------------
+  PROB["2014-cayley-contest-25"] = (() => {
+    const pts = { O: [0, 0], Q: [4, 4], P: [0, 10], G: [-6.8, 0], H: [5.6, 0], U: [0, -1.6], V: [0, 11.4] }, c = [-1, 5], r = Math.sqrt(26);
+    return planeFig({ pts, quiet: ["G", "H", "U", "V"], segs: [["G", "H", FNT, 1.6], ["U", "V", FNT, 1.6]], circles: [[c, r, ACC, 2, "none"]], mark: ["O", "P", "Q"], place: { O: [10, 14], P: [12, -8], Q: [16, -4] }, cap: "One possible position of P on the y-axis, with Q = (4, 4).", ok: eq(dist(c, pts.O), r) && eq(dist(c, pts.P), r) && eq(dist(c, pts.Q), r) }, 340, 330, 20);
+  })();
 })();

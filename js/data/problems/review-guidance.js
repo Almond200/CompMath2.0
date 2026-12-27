@@ -115320,5 +115320,2441 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2009-cayley-contest-1": {
+    "insight": "Work out the top first.",
+    "check": "10 * 9 = 90 = 10 * 10 - 10.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The top",
+          "task": "Square, then subtract."
+        },
+        "carelessness": {
+          "label": "Not (10 - 10)",
+          "task": "The square belongs to the first 10 only."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find (n^2 - n)/(n - 1) for any n."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-cayley-contest-3": {
+    "insight": "Work out the left side, then subtract 2.",
+    "check": "-8 + 2 = -6.",
+    "diagnostic": {
+      "question": "Which step in solving the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The left side",
+          "task": "3 times -2."
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "Take 2 away from -6."
+        },
+        "carelessness": {
+          "label": "The direction",
+          "task": "-4 would come from adding 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with -2 on the right."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-cayley-contest-4": {
+    "insight": "The number under the root is 49.",
+    "check": "The root of 5 + 44 is 7.",
+    "diagnostic": {
+      "question": "Which step in solving for n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "7 squared is 49."
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "Take 5 away."
+        },
+        "carelessness": {
+          "label": "Adding",
+          "task": "49 + 5 is wrong."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with the root of 5n."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-cayley-contest-5": {
+    "insight": "3, 4, 5 and 5, 12, 13 fit together.",
+    "check": "25 + 144 = 169.",
+    "diagnostic": {
+      "question": "Which step in adding the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first two",
+          "task": "9 + 16 is 25."
+        },
+        "concept": {
+          "label": "The last one",
+          "task": "Add 144."
+        },
+        "carelessness": {
+          "label": "Adding the numbers",
+          "task": "3 + 4 + 12 = 19 gives choice (B), which is wrong."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the length of the diagonal in a 3 by 4 by 12 box."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-cayley-contest-6": {
+    "practiceCard": "circle-basics",
+    "insight": "Area and angle of a sector grow together.",
+    "check": "Five such sectors fill the circle: 5 * 72 = 360.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The part",
+          "task": "20% is one fifth.",
+          "card": "circle-basics"
+        },
+        "concept": {
+          "label": "The angle",
+          "task": "Divide 360 by 5."
+        },
+        "carelessness": {
+          "label": "Of what",
+          "task": "20% of 90 or 180 is wrong."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the percent for 45 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-cayley-contest-7": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Find the angle at P first.",
+    "check": "In triangle QRS the angle at Q is 25 degrees, and 65 - 25 = 40.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The angle at P",
+          "task": "Two angles are 65 degrees.",
+          "card": "isosceles-triangle"
+        },
+        "concept": {
+          "label": "The right triangle",
+          "task": "Subtract from 90."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find x in terms of the angle at R."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-cayley-contest-10": {
+    "insight": "The product of the three areas is the square of the volume.",
+    "check": "The edges are 4, 3 and 2: 4 * 3 = 12, 3 * 2 = 6 and 4 * 2 = 8.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The edges",
+          "task": "Write the areas as products."
+        },
+        "concept": {
+          "label": "Multiply",
+          "task": "Each edge occurs twice."
+        },
+        "carelessness": {
+          "label": "The root",
+          "task": "576 is the square of the volume."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the three edges."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-cayley-contest-12": {
+    "practiceCard": "arithmetic-series",
+    "insight": "The whole table is one arithmetic sequence.",
+    "check": "The last column is 17, 35, 53, 71, 89, 107, in steps of 18.",
+    "diagnostic": {
+      "question": "Which step in finding the term needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "One sequence",
+          "task": "The next row goes on with the same step.",
+          "card": "arithmetic-series"
+        },
+        "concept": {
+          "label": "The 36th term",
+          "task": "From the first term there are 35 steps."
+        },
+        "carelessness": {
+          "label": "35 or 36",
+          "task": "2 is the first number, not one step."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find in which box 74 stands."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-cayley-contest-13": {
+    "practiceCard": "alternating-sum-grouping",
+    "insight": "The order of the moves doesn't change the end.",
+    "check": "Right 12 and left 9.",
+    "diagnostic": {
+      "question": "Which step in adding the moves needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The signs",
+          "task": "Even goes right, odd goes left.",
+          "card": "alternating-sum-grouping"
+        },
+        "concept": {
+          "label": "Pairs",
+          "task": "-1 + 2, -3 + 4 and -5 + 6 are 1 each."
+        },
+        "carelessness": {
+          "label": "The row",
+          "task": "15 squares are wide enough, 7 on each side."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find rolls that leave the coin on its first square."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-cayley-contest-15": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Make the fourth number as small as possible.",
+    "check": "8 + 8 + 9 + 10 + 15 = 50.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sum",
+          "task": "Use the average.",
+          "card": "averages-to-totals"
+        },
+        "recognition": {
+          "label": "The first three",
+          "task": "The two 8s lie below the median."
+        },
+        "concept": {
+          "label": "The fourth",
+          "task": "Take the smallest value that is allowed."
+        },
+        "carelessness": {
+          "label": "9 again",
+          "task": "9 may not occur twice."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the smallest possible largest number."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-cayley-contest-16": {
+    "insight": "Write the height with the small square.",
+    "check": "24 + 6 = 30 and 4 * 6 = 24.",
+    "diagnostic": {
+      "question": "Which step in finding the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The height",
+          "task": "Three shaded squares."
+        },
+        "recognition": {
+          "label": "The small squares",
+          "task": "Four fit along the largest one."
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "Find s, then 4s."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 5 small squares and shaded squares of side 12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-cayley-contest-17": {
+    "practiceCard": "counting-blocks",
+    "insight": "Two opposite visible faces always give 7. Only the others can be chosen.",
+    "check": "The visible faces are 6 * 2 + 3 + 2 + 2 + 2 = 21.",
+    "diagnostic": {
+      "question": "Which step in counting the visible faces needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Hidden faces",
+          "task": "See which faces touch another die or the floor.",
+          "card": "counting-blocks"
+        },
+        "starting": {
+          "label": "Opposite pairs",
+          "task": "They give 7, whatever the position."
+        },
+        "concept": {
+          "label": "Single faces",
+          "task": "Take 6, or 6 and 5 for two neighbours."
+        },
+        "carelessness": {
+          "label": "Two faces of one die",
+          "task": "They can't both be 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the minimum in the same way."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-cayley-contest-18": {
+    "practiceCard": "slope-to-a-point",
+    "insight": "The slope tells how far left you get when you go down 6.",
+    "check": "The lines are y = x + 5 and y = 2x + 4.",
+    "diagnostic": {
+      "question": "Which step in finding the base needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both points",
+          "task": "Use the slopes from P.",
+          "card": "slope-to-a-point"
+        },
+        "concept": {
+          "label": "The area",
+          "task": "QR is the base and 6 is the height."
+        },
+        "carelessness": {
+          "label": "Which is steeper",
+          "task": "The steeper line meets the axis nearer to P."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the slopes 2 and 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-cayley-contest-20": {
+    "practiceCard": "time-per-leg",
+    "insight": "One minute late and one minute early are 2 minutes apart.",
+    "check": "35/70 hours are 30 minutes and 35/75 hours are 28 minutes.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both times",
+          "task": "Distance over speed.",
+          "card": "time-per-leg"
+        },
+        "concept": {
+          "label": "The difference",
+          "task": "Use the denominator 1050."
+        },
+        "carelessness": {
+          "label": "Minutes",
+          "task": "2 minutes are 1/30 of an hour."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how long before work begins he leaves."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-cayley-contest-21": {
+    "insight": "Count the x values.",
+    "check": "x = 2 gives y = 1 and x = 671 gives y = 2008.",
+    "diagnostic": {
+      "question": "Which step in counting the points needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Integers",
+          "task": "An integer x always gives an integer y."
+        },
+        "starting": {
+          "label": "The limits",
+          "task": "Use the y values 0 and 2009."
+        },
+        "concept": {
+          "label": "Count",
+          "task": "Last minus first plus one."
+        },
+        "carelessness": {
+          "label": "The sides",
+          "task": "No lattice point of the line lies on the top or bottom side, since 5 and 2014 are not multiples of 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for y = 2x - 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-cayley-contest-23": {
+    "practiceCard": "weighted-average",
+    "insight": "Choose an area for the land and make a small table.",
+    "check": "22 + 18 = 40.",
+    "diagnostic": {
+      "question": "Which step in filling the table needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Amounts",
+          "task": "Take 100 units of land."
+        },
+        "concept": {
+          "label": "Angela",
+          "task": "Split 60 in the ratio 4 to 1."
+        },
+        "recognition": {
+          "label": "Barry",
+          "task": "Subtract from the totals.",
+          "card": "weighted-average"
+        },
+        "carelessness": {
+          "label": "Averaging ratios",
+          "task": "The two portions differ in size."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find Angela's ratio if Barry's were 1 to 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-cayley-contest-24": {
+    "practiceCard": "bisector-closer-region",
+    "insight": "The border between two sides is the line of points that are equally far from both.",
+    "check": "The bisectors would meet at the height 57.7, above the middle at 43.3, so the region is a trapezoid.",
+    "diagnostic": {
+      "question": "Which step in finding the region needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Near a corner",
+          "task": "The angle bisector is the border.",
+          "card": "bisector-closer-region"
+        },
+        "starting": {
+          "label": "Against the short side",
+          "task": "Half the height is the border."
+        },
+        "concept": {
+          "label": "The region",
+          "task": "Find its upper side."
+        },
+        "carelessness": {
+          "label": "Which comes first",
+          "task": "Compare the height of the middle with the point where the bisectors meet."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the fraction for one of the legs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-cayley-contest-25": {
+    "practiceCard": "bezouts-identity",
+    "insight": "The area of the triangle depends only on mq - np and mn.",
+    "check": "For m = 34, n = 15: 34 * 4 - 15 * 9 = 1, and 1/1020 is less than 0.001.",
+    "diagnostic": {
+      "question": "Which step in finding the condition needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The small triangle",
+          "task": "Write its height and its width with m and n."
+        },
+        "recognition": {
+          "label": "Integers",
+          "task": "mq - np can be any multiple of the common divisor.",
+          "card": "bezouts-identity"
+        },
+        "concept": {
+          "label": "The search",
+          "task": "Go through n from 13 on."
+        },
+        "carelessness": {
+          "label": "504",
+          "task": "36 and 14 have the common divisor 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 0.99 instead of 0.999."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-cayley-contest-1": {
+    "insight": "Divide first, then add.",
+    "check": "4/2 = 2.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The order",
+          "task": "Division comes before addition."
+        },
+        "carelessness": {
+          "label": "From left to right",
+          "task": "10/2 = 5 is wrong."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put in brackets to get 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-cayley-contest-2": {
+    "practiceCard": "clock-angle",
+    "insight": "One number is 30 degrees.",
+    "check": "120 is a third of 360, and 4 is a third of 12.",
+    "diagnostic": {
+      "question": "Which step in turning the hand needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One number",
+          "task": "Divide 360 by 12.",
+          "card": "clock-angle"
+        },
+        "concept": {
+          "label": "Count",
+          "task": "Start at 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the number after 210 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-cayley-contest-3": {
+    "insight": "Work out both roots first.",
+    "check": "1 + 5 = 6.",
+    "diagnostic": {
+      "question": "Which step in solving for x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The roots",
+          "task": "5 and 6."
+        },
+        "carelessness": {
+          "label": "36 - 25",
+          "task": "The roots are taken before subtracting."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with the roots of 49 and 81."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-cayley-contest-5": {
+    "insight": "Area is length times width, so divide.",
+    "check": "3/5 * 5/9 = 1/3.",
+    "diagnostic": {
+      "question": "Which step in finding the width needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The equation",
+          "task": "3/5 times the width is 1/3."
+        },
+        "concept": {
+          "label": "Divide",
+          "task": "Multiply by 5/3."
+        },
+        "carelessness": {
+          "label": "Upside down",
+          "task": "9/5 is length over area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the perimeter of the rectangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-cayley-contest-6": {
+    "insight": "The angles add up to 10x.",
+    "check": "54 + 108 + 18 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The angle sum",
+          "task": "Add all three."
+        },
+        "concept": {
+          "label": "The largest",
+          "task": "It is 6x."
+        },
+        "carelessness": {
+          "label": "The question",
+          "task": "18 is x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with the angles x, 2x and 3x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-cayley-contest-7": {
+    "practiceCard": "averages-to-totals",
+    "insight": "The mean is the third integer.",
+    "check": "7 + 8 + 9 + 10 + 11 = 45 = 5 * 9.",
+    "diagnostic": {
+      "question": "Which step in finding the integers needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The middle",
+          "task": "Two are below it and two above.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "The smallest",
+          "task": "Go down by 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 9 consecutive integers with the mean 20."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-cayley-contest-8": {
+    "insight": "The triangle has half the side as both legs.",
+    "check": "It is 1/2 * 1/2 * 1/2 = 1/8 of 900.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The side",
+          "task": "Take the root of 900."
+        },
+        "concept": {
+          "label": "The triangle",
+          "task": "Half the product of the legs."
+        },
+        "carelessness": {
+          "label": "A quarter",
+          "task": "225 is the square on PM."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of triangle MNR."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-cayley-contest-12": {
+    "practiceCard": "percent-change",
+    "insight": "Go back to the original price first.",
+    "check": "10% is 14 dollars, and 112 - 14 = 98.",
+    "diagnostic": {
+      "question": "Which step in finding the price needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The original price",
+          "task": "Divide by 0.8.",
+          "card": "percent-change"
+        },
+        "concept": {
+          "label": "The new sale price",
+          "task": "Multiply by 0.7."
+        },
+        "carelessness": {
+          "label": "10% of 112",
+          "task": "The percents are of the original price."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the price at 45% off."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-cayley-contest-13": {
+    "practiceCard": "circle-basics",
+    "insight": "The diameter of a small circle is 6.",
+    "check": "Each small circle is a quarter of the large one, so half is shaded.",
+    "diagnostic": {
+      "question": "Which step in finding the shaded area needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The small circles",
+          "task": "They go from the centre to the edge."
+        },
+        "starting": {
+          "label": "The areas",
+          "task": "Square the radii 6 and 3.",
+          "card": "circle-basics"
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "Take both small circles away."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with three small circles in a row."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-cayley-contest-15": {
+    "insight": "Go from loonies to dimes by mass, then to dollars.",
+    "check": "The mass of one dollar in loonies buys 40 cents in dimes, and 0.4 * 400 = 160.",
+    "diagnostic": {
+      "question": "Which step in comparing the bags needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The number of dimes",
+          "task": "Four for each loonie."
+        },
+        "concept": {
+          "label": "Their worth",
+          "task": "Ten dimes are a dollar."
+        },
+        "carelessness": {
+          "label": "Mass or worth",
+          "task": "One loonie has the mass of 4 dimes, but the worth of 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the worth of the loonies if the dimes are worth 400 dollars."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-cayley-contest-23": {
+    "practiceCard": "averaging-principle",
+    "insight": "Compare the average weights of the three groups.",
+    "check": "29/15 is about 1.93.",
+    "diagnostic": {
+      "question": "Which step in comparing the averages needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The rest",
+          "task": "Blair gets 29% of the weight."
+        },
+        "recognition": {
+          "label": "The order",
+          "task": "Blair's bars lie between the two other groups.",
+          "card": "averaging-principle"
+        },
+        "concept": {
+          "label": "The inequality",
+          "task": "Solve for the number of bars."
+        },
+        "carelessness": {
+          "label": "Percent of bars",
+          "task": "The percents are of the weight."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if Maya's bars were 30% of the weight."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-cayley-contest-1": {
+    "insight": "Add the brackets first.",
+    "check": "5 + 2 + 8 + 6 + 4 + 7 + 3 + 2 = 37.",
+    "diagnostic": {
+      "question": "Which step in adding the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The brackets",
+          "task": "7, 14, 11 and 5."
+        },
+        "concept": {
+          "label": "The sum",
+          "task": "21 and 16."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Group the numbers to tens instead."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-cayley-contest-2": {
+    "insight": "Multiply the known factors first.",
+    "check": "-1 * 2 * -3 * 4 = 24.",
+    "diagnostic": {
+      "question": "Which step in solving for x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The known factors",
+          "task": "Their product is -8."
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "A positive product needs an even number of negative factors."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with -24 on the right."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-cayley-contest-3": {
+    "practiceCard": "angle-chasing",
+    "insight": "An outer angle equals the sum of the two far angles.",
+    "check": "The angle at R inside is 55, and 75 + 55 + 50 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The outer angle",
+          "task": "It belongs to P and Q.",
+          "card": "angle-chasing"
+        },
+        "concept": {
+          "label": "Another way",
+          "task": "Find the inner angle at R first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find x if the triangle were isosceles with PQ = QR."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-cayley-contest-4": {
+    "practiceCard": "working-backwards",
+    "insight": "Undo the last step first.",
+    "check": "3 * 7 - 5 = 16.",
+    "diagnostic": {
+      "question": "Which step in going back needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Undo",
+          "task": "Add 5, then divide by 3.",
+          "card": "working-backwards"
+        },
+        "carelessness": {
+          "label": "The order",
+          "task": "Don't divide 16 by 3 first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write an equation and solve it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-cayley-contest-6": {
+    "insight": "Slope 0 means that y does not change.",
+    "check": "P is upright and has no slope, R goes up, S goes down, and T is not a line.",
+    "diagnostic": {
+      "question": "Which step in reading the graphs needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Slope 0",
+          "task": "The line neither rises nor falls."
+        },
+        "carelessness": {
+          "label": "Upright",
+          "task": "An upright line has no slope, not slope 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say which graph has a negative slope."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-cayley-contest-8": {
+    "practiceCard": "exponent-laws",
+    "insight": "Only one factor of a product is doubled.",
+    "check": "240 million doubled is 480 million.",
+    "diagnostic": {
+      "question": "Which step in doubling the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One factor",
+          "task": "Double 2.4 and keep the power.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "The power",
+          "task": "Changing 10^8 to 20^8 multiplies by 256."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find ten times the number."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-cayley-contest-9": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "Volume is the area of the face times the thickness.",
+    "check": "The stack is 50/5 = 10 cm high, and 10/0.5 = 20.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One coin",
+          "task": "Face times thickness.",
+          "card": "prism-pyramid-volumes"
+        },
+        "concept": {
+          "label": "The stack",
+          "task": "Divide 50 by it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the number for coins twice as thick."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-cayley-contest-10": {
+    "practiceCard": "round-up-whole-items",
+    "insight": "At least 26.4 wins means 27.",
+    "check": "27/44 is about 61.4%, and 26/44 about 59.1%.",
+    "diagnostic": {
+      "question": "Which step in finding the wins needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All games",
+          "task": "Take 60% of 44, not of the games played."
+        },
+        "concept": {
+          "label": "Round up",
+          "task": "26 wins are not enough.",
+          "card": "round-up-whole-items"
+        },
+        "carelessness": {
+          "label": "20 of 35",
+          "task": "The percent is of the whole season."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 65%."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-cayley-contest-11": {
+    "practiceCard": "defined-operation",
+    "insight": "Multiply first with first and second with second.",
+    "check": "12 + 2 = 14.",
+    "diagnostic": {
+      "question": "Which step in using the rule needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The rule",
+          "task": "Match a, b, c and d.",
+          "card": "defined-operation"
+        },
+        "concept": {
+          "label": "The value",
+          "task": "Two products and a sum."
+        },
+        "carelessness": {
+          "label": "Which pairs",
+          "task": "3 goes with 4, and 1 with 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a pair (c, d) that gives 0 with (3, 1)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-cayley-contest-12": {
+    "practiceCard": "reading-graphs",
+    "insight": "The marked right angle gives a quarter.",
+    "check": "60 + 70 + 50 + 20 = 200.",
+    "diagnostic": {
+      "question": "Which step in reading the graph needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The right angle",
+          "task": "It stands for 25%.",
+          "card": "reading-graphs"
+        },
+        "starting": {
+          "label": "The rest",
+          "task": "Subtract from 100%."
+        },
+        "concept": {
+          "label": "The number",
+          "task": "Take it of 200."
+        },
+        "carelessness": {
+          "label": "Percent or number",
+          "task": "10 is the percent."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the angle of the sector for sandwiches."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-cayley-contest-15": {
+    "practiceCard": "parallelogram-vertices",
+    "insight": "Three points allow three parallelograms.",
+    "check": "From Q to R it is (-2, 1), and from S to (-2, 2) it is (-2, 1) too.",
+    "diagnostic": {
+      "question": "Which step in finding the corners needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Three cases",
+          "task": "Any of the points can be the opposite corner."
+        },
+        "starting": {
+          "label": "The formula",
+          "task": "Two neighbours added, minus the opposite one.",
+          "card": "parallelogram-vertices"
+        },
+        "carelessness": {
+          "label": "One case",
+          "task": "The points are not given in order."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw all three parallelograms."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-cayley-contest-17": {
+    "insight": "Length and width need not be known separately.",
+    "check": "For 15 by 5: the large side is 20 and the inner square has the side 10.",
+    "diagnostic": {
+      "question": "Which step in finding the side needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "One side",
+          "task": "See which two lengths it is made of."
+        },
+        "starting": {
+          "label": "Half the perimeter",
+          "task": "Length plus width."
+        },
+        "concept": {
+          "label": "The area",
+          "task": "Square it."
+        },
+        "carelessness": {
+          "label": "Four rectangles",
+          "task": "Their areas are not needed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the inner square if it has the area 36, and the rectangles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-cayley-contest-22": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Every point of the crease is equally far from P and R.",
+    "check": "PX = 6.25 = XR: 6.25^2 = 6^2 + 1.75^2, and SX = 8 - 6.25 = 1.75.",
+    "diagnostic": {
+      "question": "Which step in finding the crease needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The fold",
+          "task": "The crease is the perpendicular bisector of PR."
+        },
+        "starting": {
+          "label": "The diagonal",
+          "task": "It has the length 10.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Similar triangles",
+          "task": "Compare PMX with PSR."
+        },
+        "carelessness": {
+          "label": "Half",
+          "task": "MX is only half of the crease."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the crease for a square sheet."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-cayley-contest-23": {
+    "practiceCard": "double-counting",
+    "insight": "Count the partners of one number, and count all pairs.",
+    "check": "For n = 9: 36 pairs and 12 rows with 3 pairs each.",
+    "diagnostic": {
+      "question": "Which step in finding the conditions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One number",
+          "task": "Its partners come in twos."
+        },
+        "recognition": {
+          "label": "All pairs",
+          "task": "Each row takes care of three.",
+          "card": "double-counting"
+        },
+        "concept": {
+          "label": "Test n",
+          "task": "Only odd values up to 11."
+        },
+        "timing": {
+          "label": "An example",
+          "task": "Write a table for each value left."
+        },
+        "carelessness": {
+          "label": "Conditions only",
+          "task": "They rule out values but don't make a table."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the next n after 9 that passes both conditions."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-cayley-contest-1": {
+    "insight": "Top and bottom are equal.",
+    "check": "5 - 2 = 3 = 2 + 1.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Top and bottom",
+          "task": "Work out each."
+        },
+        "carelessness": {
+          "label": "Equal numbers",
+          "task": "Their quotient is 1, not 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Change one number so that the value is 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-cayley-contest-2": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Turn the average into a total.",
+    "check": "1, 3, 5 has the middle 3.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The total",
+          "task": "Multiply 3 by 3.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "Take away 1 and 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the average 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-cayley-contest-3": {
+    "insight": "Follow each shaded triangle on its own.",
+    "check": "The bottom left square of the picture then has no shading, like the bottom right one before.",
+    "diagnostic": {
+      "question": "Which step in turning the picture needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Corners",
+          "task": "See where each corner goes."
+        },
+        "starting": {
+          "label": "The inner triangle",
+          "task": "It stays next to the centre."
+        },
+        "carelessness": {
+          "label": "The direction",
+          "task": "Counter-clockwise would send the top left to the bottom left."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the picture after half a turn."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-cayley-contest-5": {
+    "insight": "The number under the root is 81.",
+    "check": "100 - 19 = 81 and the root is 9.",
+    "diagnostic": {
+      "question": "Which step in solving for x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "9 squared is 81."
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "100 minus which number is 81."
+        },
+        "carelessness": {
+          "label": "91",
+          "task": "This comes from forgetting to square."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with x - 100 under the root."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-cayley-contest-6": {
+    "insight": "The total changes too.",
+    "check": "The apples are 12/30 = 2/5.",
+    "diagnostic": {
+      "question": "Which step in finding the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both numbers",
+          "task": "Add 3 to the bananas and to the total."
+        },
+        "concept": {
+          "label": "Reduce",
+          "task": "Divide by 6."
+        },
+        "carelessness": {
+          "label": "The old total",
+          "task": "18/27 forgets the new bananas in the total."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how many bananas must be added for 2/3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-cayley-contest-7": {
+    "practiceCard": "reading-graphs",
+    "insight": "The three percents add up to 100.",
+    "check": "30 + 57 + 63 = 150.",
+    "diagnostic": {
+      "question": "Which step in reading the graph needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The rest",
+          "task": "Subtract from 100%.",
+          "card": "reading-graphs"
+        },
+        "concept": {
+          "label": "The number",
+          "task": "Take 42% of 150."
+        },
+        "carelessness": {
+          "label": "The percent",
+          "task": "42 is not the number of students."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the angle of the sector for pizza."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-cayley-contest-10": {
+    "insight": "The three new faces are as large as the three lost ones.",
+    "check": "From each of the six directions the solid looks as large as before.",
+    "diagnostic": {
+      "question": "Which step in comparing the surfaces needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The corner",
+          "task": "Three faces go and three come."
+        },
+        "starting": {
+          "label": "The prism",
+          "task": "Add its three different faces and double."
+        },
+        "carelessness": {
+          "label": "Volume",
+          "task": "The volume changes, the surface does not."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a cube cut out of the middle of an edge."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-cayley-contest-11": {
+    "insight": "Find the pay for one hour first.",
+    "check": "18 + 90 * 0.25 = 18 + 22.50 = 40.50.",
+    "diagnostic": {
+      "question": "Which step in finding the pay needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One hour",
+          "task": "Add the pay for 30 newspapers."
+        },
+        "concept": {
+          "label": "The shift",
+          "task": "Multiply by 3."
+        },
+        "carelessness": {
+          "label": "Per hour",
+          "task": "The newspapers are counted for each hour."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find her pay if she delivers 40 newspapers per hour."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-cayley-contest-12": {
+    "insight": "The coordinates are the sides of the rectangle.",
+    "check": "q = 6 and 15 * 6 = 90.",
+    "diagnostic": {
+      "question": "Which step in finding p needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two equations",
+          "task": "One from the area, one from the line."
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "Put q into the area."
+        },
+        "carelessness": {
+          "label": "The root",
+          "task": "225 is the square of p."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the line y = x/10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-cayley-contest-15": {
+    "practiceCard": "circle-basics",
+    "insight": "OP to PQ is 1 to 2, so OP is a third of OQ.",
+    "check": "The small circle is 1/9 of the large one, and 8/9 of 81 is 72.",
+    "diagnostic": {
+      "question": "Which step in finding the radii needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The ratio",
+          "task": "Three parts make 9."
+        },
+        "concept": {
+          "label": "The ring",
+          "task": "Subtract the areas.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "PQ",
+          "task": "6 is not a radius."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find OP for which the ring is half of the large circle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-cayley-contest-16": {
+    "insight": "x = 0 leaves only c.",
+    "check": "a + b = 9 - 8.",
+    "diagnostic": {
+      "question": "Which step in using the table needs practice?",
+      "choices": {
+        "starting": {
+          "label": "x = 0",
+          "task": "Read off c."
+        },
+        "concept": {
+          "label": "x = 1",
+          "task": "It gives a + b + c."
+        },
+        "carelessness": {
+          "label": "a and b alone",
+          "task": "They can't be found, and need not be."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a and b if y = 14 for x = 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-cayley-contest-19": {
+    "practiceCard": "double-counting",
+    "insight": "Find the sum of a line first.",
+    "check": "p = 21, q = 27, r = 23, s = 19, u = 25: 9 + 21 + 27 + 7 = 64, 3 + 21 + 25 + 15 = 64 and 9 + 25 + 19 + 11 = 64.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of a line needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two lines each",
+          "task": "Add all five lines.",
+          "card": "double-counting"
+        },
+        "concept": {
+          "label": "Pairs",
+          "task": "Subtract the known numbers on each line."
+        },
+        "recognition": {
+          "label": "The shared number",
+          "task": "r is in both sums."
+        },
+        "carelessness": {
+          "label": "25 + 25",
+          "task": "No number is used twice."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the other three numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-cayley-contest-22": {
+    "practiceCard": "basic-probability",
+    "insight": "Once Monkey 1's seat is known, the final order is fixed.",
+    "check": "Of 120 ways to number the monkeys, 18 fit.",
+    "diagnostic": {
+      "question": "Which step in splitting into cases needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Monkey 1",
+          "task": "Go through its five seats.",
+          "card": "basic-probability"
+        },
+        "recognition": {
+          "label": "Seat P",
+          "task": "Count clockwise from Monkey 1."
+        },
+        "concept": {
+          "label": "Seat R",
+          "task": "One certain monkey of four must be there."
+        },
+        "carelessness": {
+          "label": "The two seats left out",
+          "task": "Say why P and R don't work."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the move from Q to P."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-cayley-contest-23": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Draw OQ. It is a radius too.",
+    "check": "With the parallel sides: (6 root 2 + 12 root 2)/2 * 6 root 2 = 108.",
+    "diagnostic": {
+      "question": "Which step in finding the pieces needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The radius OQ",
+          "task": "It cuts the trapezoid into two triangles."
+        },
+        "starting": {
+          "label": "The angles",
+          "task": "Use that PQ is parallel to OS."
+        },
+        "concept": {
+          "label": "Both areas",
+          "task": "The triangles have angles of 45 degrees.",
+          "card": "special-right-triangles"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area for an angle of 120 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-cayley-contest-24": {
+    "practiceCard": "permutation-cycle-structure",
+    "insight": "Every exchange is made of rings.",
+    "check": "6 = 6 and 6 = 3 + 3 are the only sums without 1 and 2.",
+    "diagnostic": {
+      "question": "Which step in finding the rings needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Follow a book",
+          "task": "You come back to the first friend.",
+          "card": "permutation-cycle-structure"
+        },
+        "starting": {
+          "label": "Which rings",
+          "task": "1 and 2 are not allowed."
+        },
+        "concept": {
+          "label": "Count each kind",
+          "task": "One ring of six, and two of three."
+        },
+        "carelessness": {
+          "label": "Two groups",
+          "task": "The order of the groups doesn't matter."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 5 friends."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-cayley-contest-1": {
+    "insight": "Work out the top and the bottom first.",
+    "check": "3 * 4 = 12.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Top and bottom",
+          "task": "Add above, subtract below."
+        },
+        "carelessness": {
+          "label": "Cancelling",
+          "task": "The 8s and 4s can't be cancelled in a sum."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 9 and 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-cayley-contest-2": {
+    "practiceCard": "exponent-laws",
+    "insight": "Work out each power.",
+    "check": "14 = 16 - 2.",
+    "diagnostic": {
+      "question": "Which step in adding the powers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The powers",
+          "task": "8, 4 and 2.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "The exponents",
+          "task": "They are not added in a sum."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Go on up to 2^6 with the shortcut."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-cayley-contest-3": {
+    "insight": "Work out the root first.",
+    "check": "16 + 9 = 25.",
+    "diagnostic": {
+      "question": "Which step in solving for x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The root",
+          "task": "9 times 9 is 81."
+        },
+        "carelessness": {
+          "label": "Adding",
+          "task": "25 + 9 is wrong."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with the root of x plus 9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-cayley-contest-5": {
+    "insight": "Look only at what is added.",
+    "check": "30 * 5 - 20 * 5 = 50.",
+    "diagnostic": {
+      "question": "Which step in finding the increase needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The strip",
+          "task": "Its length is 10 and its width 5."
+        },
+        "carelessness": {
+          "label": "The new area",
+          "task": "150 is not the increase."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if the width grows by 10 m instead."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-cayley-contest-6": {
+    "practiceCard": "estimating-answers",
+    "insight": "Find the volume at the nearest mark.",
+    "check": "30 L would be less than halfway from the second to the third mark.",
+    "diagnostic": {
+      "question": "Which step in estimating the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One part",
+          "task": "Divide 50 by 4.",
+          "card": "estimating-answers"
+        },
+        "recognition": {
+          "label": "The level",
+          "task": "Compare it with the third mark."
+        },
+        "carelessness": {
+          "label": "Below or above",
+          "task": "40 L would be above the mark."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Estimate the volume of the empty part."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-cayley-contest-10": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Turn both averages into totals.",
+    "check": "Barry is 27 plus 4 times 1.",
+    "diagnostic": {
+      "question": "Which step in finding the age needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three sisters",
+          "task": "Multiply 3 by 27.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "All four",
+          "task": "Multiply 4 by 28 and subtract."
+        },
+        "carelessness": {
+          "label": "29",
+          "task": "One year more in the average needs one year for each of four people."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find his age if the average of all four were 26."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-cayley-contest-11": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "The upright line gives a right angle.",
+    "check": "24 is half of the 4 by 12 rectangle.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The height",
+          "task": "Put x = 4 into y = 3x.",
+          "card": "triangle-area-standard"
+        },
+        "concept": {
+          "label": "The area",
+          "task": "Take half of base times height."
+        },
+        "carelessness": {
+          "label": "One half",
+          "task": "48 is the rectangle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area for the line y = x/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-cayley-contest-12": {
+    "practiceCard": "comparing-coefficients",
+    "insight": "Take out the 3 on the right: 3(x + 4).",
+    "check": "3(x + 4) = 3x + 12.",
+    "diagnostic": {
+      "question": "Which step in comparing the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply out",
+          "task": "Get ax + ab.",
+          "card": "comparing-coefficients"
+        },
+        "concept": {
+          "label": "Compare",
+          "task": "First the x terms, then the numbers."
+        },
+        "carelessness": {
+          "label": "b = 12",
+          "task": "The number 12 is a times b."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 5x - 20."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-cayley-contest-19": {
+    "practiceCard": "parallel-by-angle-sum",
+    "insight": "The angle at Y is the sum of the two others.",
+    "check": "In triangle XYZ: the angles at Z and X are (180 - 30 - a) and (a - 20) with a the angle at which ZX meets the lines, and with 50 they add up to 180.",
+    "diagnostic": {
+      "question": "Which step in drawing the extra line needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Through Y",
+          "task": "Draw a third parallel line.",
+          "card": "parallel-by-angle-sum"
+        },
+        "starting": {
+          "label": "Two parts",
+          "task": "Each equals one of the outer angles."
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "20 from 50."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if Y lies on the left of ZX."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-cayley-contest-20": {
+    "practiceCard": "time-per-leg",
+    "insight": "The length of the route cancels, so take 1.",
+    "check": "For 360 km: 30 + 15 = 45 hours and 24 + 16 = 40 hours, and 45/40 = 9/8.",
+    "diagnostic": {
+      "question": "Which step in finding the times needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The length",
+          "task": "Choose one that is easy to divide."
+        },
+        "concept": {
+          "label": "Both times",
+          "task": "Add distance over speed for each part.",
+          "card": "time-per-leg"
+        },
+        "carelessness": {
+          "label": "Parts",
+          "task": "Jack runs two thirds of the route."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the average speed of both."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-cayley-contest-22": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "Add two triangles and take one away.",
+    "check": "With P = (0, 0), T = (-2, 2) and R = (3, 4): 1/2 * |-2 * 4 - 3 * 2| = 7.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The point T",
+          "task": "It is 2 away from the middle of PQ."
+        },
+        "recognition": {
+          "label": "The region PTQR",
+          "task": "Cut it along PQ, then along TR."
+        },
+        "concept": {
+          "label": "The triangle TQR",
+          "task": "Its base is QR.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area with PQ = QR = 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-cayley-contest-23": {
+    "practiceCard": "basic-probability",
+    "insight": "Count the pairs of the same colour among all pairs.",
+    "check": "For g = 5: 1 + 1 + 10 = 12 of 36 pairs.",
+    "diagnostic": {
+      "question": "Which step in setting up the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first bag",
+          "task": "Look at the second draw."
+        },
+        "concept": {
+          "label": "The second bag",
+          "task": "Count pairs of each colour.",
+          "card": "basic-probability"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "The number 12 cancels."
+        },
+        "carelessness": {
+          "label": "g = 0",
+          "task": "It solves the equation but is not allowed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 3 red and 3 blue marbles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-cayley-contest-25": {
+    "practiceCard": "trailing-zeros",
+    "insight": "Look at how f changes from one n to the next.",
+    "check": "2344 occurs for 3119, 3120, 3125 and 2348 for 3124, 3129, 3130.",
+    "diagnostic": {
+      "question": "Which step in finding the repeated values needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Trailing zeros",
+          "task": "Count the factors 5.",
+          "card": "trailing-zeros"
+        },
+        "starting": {
+          "label": "The change",
+          "task": "From n - 1 to n it is 1 minus the number of factors 5 in n."
+        },
+        "concept": {
+          "label": "Around a high power",
+          "task": "Write down six values before and after."
+        },
+        "timing": {
+          "label": "Which powers",
+          "task": "Only multiples of 3125 give a third time."
+        },
+        "carelessness": {
+          "label": "Twice only",
+          "task": "Multiples of 5, 25, 125 and 625 are not enough."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the smallest value that occurs four times, for larger n."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-cayley-contest-1": {
+    "insight": "The last three numbers cancel.",
+    "check": "1920 + 200 = 2120 and 2120 - 120 = 2000.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Group",
+          "task": "80 and 120 make 200."
+        },
+        "carelessness": {
+          "label": "The signs",
+          "task": "Only 200 is added."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 80 and 200 swapped."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-cayley-contest-2": {
+    "insight": "The factor 6 is on both sides.",
+    "check": "24 = 6 * 4.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Compare",
+          "task": "Look for the 6 on the left."
+        },
+        "concept": {
+          "label": "Or divide",
+          "task": "24 by 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 2 * 3 * 4 = 8x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-cayley-contest-5": {
+    "insight": "You don't need n.",
+    "check": "2n = 11, and 11 - 3 = 8.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Compare",
+          "task": "From +5 to -3 it is 8 down."
+        },
+        "concept": {
+          "label": "Or find 2n",
+          "task": "16 - 5 = 11."
+        },
+        "carelessness": {
+          "label": "n",
+          "task": "It is 5.5, but this is not asked."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find 4n - 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-cayley-contest-6": {
+    "practiceCard": "sqrt-approximation",
+    "insight": "Compare the root of 10 with the root of 9.",
+    "check": "The root of 10 is about 3.16.",
+    "diagnostic": {
+      "question": "Which step in ordering the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The fraction",
+          "task": "Write it as a decimal."
+        },
+        "concept": {
+          "label": "The root",
+          "task": "Write 3 as a root.",
+          "card": "sqrt-approximation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put 10/3 in the list too."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-cayley-contest-8": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "10, 24, 26 is twice 5, 12, 13.",
+    "check": "100 + 576 = 676 = 26 * 26.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The missing leg",
+          "task": "QR is the hypotenuse.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "The area",
+          "task": "Half of the product of the legs."
+        },
+        "carelessness": {
+          "label": "26",
+          "task": "It is not a leg."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the height from P to QR."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-cayley-contest-9": {
+    "insight": "Write all facts in one direction.",
+    "check": "Each of the other four is taller than someone.",
+    "diagnostic": {
+      "question": "Which step in putting them in order needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One direction",
+          "task": "Turn every fact into \"is taller than\"."
+        },
+        "concept": {
+          "label": "Chain them",
+          "task": "Start with Amy."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say who is in the middle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-cayley-contest-11": {
+    "practiceCard": "line-forms",
+    "insight": "Read the signs of the slope and of the intercept.",
+    "check": "y = -2x + 3 meets the axes at (1.5, 0) and (0, 3).",
+    "diagnostic": {
+      "question": "Which step in reading the line needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The slope",
+          "task": "It is negative."
+        },
+        "starting": {
+          "label": "The intercept",
+          "task": "It is positive.",
+          "card": "line-forms"
+        },
+        "carelessness": {
+          "label": "Choice (C)",
+          "task": "Its intercept is negative."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say where the other lines meet the axes."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-cayley-contest-12": {
+    "insight": "Write both brackets with y.",
+    "check": "For y = 1, x = 2: 1 * 5 = 5.",
+    "diagnostic": {
+      "question": "Which step in simplifying needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Each bracket",
+          "task": "Put in x = 2y."
+        },
+        "concept": {
+          "label": "The product",
+          "task": "y times 5y."
+        },
+        "carelessness": {
+          "label": "2x",
+          "task": "It is 4y, not 2y."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with x = 3y."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-cayley-contest-13": {
+    "practiceCard": "work-rates",
+    "insight": "Go from Erika to Nick to Sam.",
+    "check": "The numbers are in the ratio 3 : 2 : 6.",
+    "diagnostic": {
+      "question": "Which step in comparing the workers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Nick",
+          "task": "Two for each three of Erika."
+        },
+        "concept": {
+          "label": "Sam",
+          "task": "Three for each one of Nick.",
+          "card": "work-rates"
+        },
+        "carelessness": {
+          "label": "Who is fastest",
+          "task": "Sam assembles more than Erika."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the numbers in the time in which Sam assembles 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-cayley-contest-14": {
+    "insight": "Each GB has 24 MB more than 1000.",
+    "check": "300 * 24 = 7200.",
+    "diagnostic": {
+      "question": "Which step in comparing the sizes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One unit",
+          "task": "Change GB to MB."
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "300 000 MB are used."
+        },
+        "carelessness": {
+          "label": "7.2 GB",
+          "task": "7200 MB are a little less than 7.2 GB, since 7.2 * 1024 = 7372.8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Change the empty space to GB."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-cayley-contest-16": {
+    "practiceCard": "weighted-average",
+    "insight": "Divide all hamburgers by all students.",
+    "check": "14 + 16 + 12 + 8 = 50.",
+    "diagnostic": {
+      "question": "Which step in using the table needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The students",
+          "task": "Add the lower row."
+        },
+        "concept": {
+          "label": "The hamburgers",
+          "task": "Multiply the rows and add.",
+          "card": "weighted-average"
+        },
+        "carelessness": {
+          "label": "The upper row",
+          "task": "Its average, 2, ignores the numbers of students."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the average among the students who ate at least one."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-cayley-contest-17": {
+    "practiceCard": "circle-basics",
+    "insight": "Go once around the figure and count the arcs and the edges.",
+    "check": "Three pieces have 6 radii, and 2 * 2 of them are glued.",
+    "diagnostic": {
+      "question": "Which step in going around the figure needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The radius",
+          "task": "Take it from the area.",
+          "card": "circle-basics"
+        },
+        "recognition": {
+          "label": "The edges",
+          "task": "The dashed lines are inside."
+        },
+        "concept": {
+          "label": "The arcs",
+          "task": "Three quarters of the circumference."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for all four pieces in such a row."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-cayley-contest-25": {
+    "practiceCard": "circle-basics",
+    "insight": "Write the radius with one number that gives the centre.",
+    "check": "r = 4 gives k = 4 and P = (0, 8), and the other value k = 0 is not allowed.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The centre",
+          "task": "It lies on two perpendicular bisectors."
+        },
+        "starting": {
+          "label": "One letter",
+          "task": "Write r^2 with k.",
+          "card": "circle-basics"
+        },
+        "concept": {
+          "label": "Two parts",
+          "task": "Go below and above k = 2."
+        },
+        "carelessness": {
+          "label": "The ends",
+          "task": "p = 0 and p = 100 are not allowed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for p less than 20 and list the radii."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
