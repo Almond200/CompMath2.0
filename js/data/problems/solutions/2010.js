@@ -3631,6 +3631,7 @@ Object.assign(window.MATH_PROBLEM_SOLUTIONS ||= {}, {
 "2015-columbus-state-tournament-21": ["","",[],"","A1.5.3#p-15c"],
 "2015-columbus-state-tournament-26": ["","",[],"","G2.9.5#p-columbus15"],
 "2015-columbus-state-tournament-28": ["","",[],"Two values of x work. For x = 23 the sum is 4 + 5 = 9, which is the official answer A. For x = 7 the first root is 0, and the sum is 0 + 3 = 3, which is choice B. The squares of the two roots differ by 9, so only the pairs 4, 5 and 0, 3 are possible. Practice accepts A or B."],
+"2015-columbus-state-tournament-29": ["Let $u=\\log_22x$. Then $\\log_{2x}2=\\tfrac1u$ and $\\log_42x=\\tfrac u2$. So $\\dfrac1u+\\dfrac u2=-\\dfrac32$, $u^2+3u+2=0$ and $u=-1$ or $u=-2$. $2x=\\tfrac12$ or $\\tfrac14$, so $x=\\tfrac14$ or $\\tfrac18$. The product is $\\dfrac1{32}$, choice (C).","",[]],
 "2015-columbus-state-tournament-31": ["","",[],"Practice ruling. The printed angles and lengths are incompatible. The angles give BD/AD ≈ 2.879 and the lengths give BD/AD = 3."],
 "2015-columbus-state-tournament-33": ["","",[],"","C1.1.5#f-15col"],
 "2015-columbus-state-tournament-34": ["","",[],"","C1.2.4#d-15cs"],
