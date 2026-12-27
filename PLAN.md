@@ -52,6 +52,7 @@ Notes and drafts that are not in the repository are in the files of the owner's 
 - ARML and ARML Local: all 68 problems without one (2009 to 2019).
 - AHSME 1993 to 1999: 60 problems.
 - PUMaC: 366 of 366 problems (2008 to 2025), finished by the table.
+- Fermat: 1998 to 2003 (57 problems, the shared ones came with Pascal and Cayley), 2026-12-27.
 - Cayley: all of it, 1998 to 2026 (437 problems), 2026-12-27.
 - Pascal: all 527 problems (1998 to 2026), done 2026-12-27.
 - SMT: all 176 problems, 2026-12-27.

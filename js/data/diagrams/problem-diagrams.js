@@ -9017,4 +9017,10 @@
     const s = 4 * Math.sqrt(2), pts = { D: [0, 0], L: [-s, s], M: [s, s], T: [s, s + 12] };
     return planeFig({ pts, quiet: ["M"], names: { D: "dock", L: "Luna", T: "Tuna" }, segs: [["D", "L", ACC, 2], ["D", "M", GLD, 2], ["M", "T", GLD, 2]], mark: ["D", "L", "T"], place: { D: [0, 20], L: [-6, -12], T: [0, -12] }, lens: [["D", "L", "8 km", 1, 16], ["D", "M", "8 km", -1, 16], ["M", "T", "90 min", -1, 22]], cap: "The ways of the two boats, with north up.", ok: eq(dist(pts.D, pts.L), 8) && eq(dist(pts.D, pts.M), 8) }, 320, 360, 40);
   })();
+
+  // ---- Fermat 1998 to 2003 ----------------------------------------------------------------------
+  PROB["2003-fermat-contest-22"] = (() => {
+    const pts = { A: [-2.22, -2.37], B: [1.9, -2.49], C: [3.39, 0.83], D: [0.2, 3], E: [-3.27, 1.02] };
+    return planeFig({ pts, polys: [["A B C D E", ACC, "none", 2]], segs: [["A", "C", DIM, 1.4], ["B", "D", DIM, 1.4], ["C", "E", DIM, 1.4], ["D", "A", DIM, 1.4], ["E", "B", DIM, 1.4]], cap: "Pentagon ABCDE with its five diagonals." }, 340, 300, 30);
+  })();
 })();
