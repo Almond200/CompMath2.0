@@ -173485,6 +173485,2421 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     }
   },
+  "2005-columbus-state-tournament-2": {
+    "practiceCard": "exponent-laws",
+    "insight": "Work out the exponent first.",
+    "check": "a = 8: 2^3 = 8.",
+    "diagnostic": {
+      "question": "Which step in finding the exponent needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The exponent",
+          "task": "27 is 3^3."
+        },
+        "concept": {
+          "label": "The cube",
+          "task": "It undoes the root.",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the exponent log 81 with base 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-3": {
+    "practiceCard": "disproof-by-counterexample",
+    "insight": "Look for a counterexample.",
+    "check": "Subtraction and division undo the other two.",
+    "diagnostic": {
+      "question": "Which step in testing the operations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Associative",
+          "task": "The brackets may be moved."
+        },
+        "carelessness": {
+          "label": "Minus and division",
+          "task": "One example is enough against them.",
+          "card": "disproof-by-counterexample"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the mean of two numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-4": {
+    "practiceCard": "exponent-laws",
+    "insight": "Take the exponent apart.",
+    "check": "1/9 is what the exponent +2/3 gives.",
+    "diagnostic": {
+      "question": "Which step in taking the exponent apart needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The minus sign",
+          "task": "Turn over: -27.",
+          "card": "exponent-laws"
+        },
+        "concept": {
+          "label": "Root and square",
+          "task": "-3, then 9."
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "The square makes it positive."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the exponent -1/3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-5": {
+    "practiceCard": "difference-of-squares",
+    "insight": "A number times its reciprocal is 1.",
+    "check": "a = 0: x = 1 or -1.",
+    "diagnostic": {
+      "question": "Which step in setting up the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The product",
+          "task": "1.",
+          "card": "difference-of-squares"
+        },
+        "carelessness": {
+          "label": "a or -a",
+          "task": "Then one factor would be 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find x for a = root 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-6": {
+    "practiceCard": "change-of-base",
+    "insight": "The chain goes from a to a^4.",
+    "check": "Natural logs: 3 and 5 cancel.",
+    "diagnostic": {
+      "question": "Which step in joining the chain needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The chain",
+          "task": "a, 3, 5, a^4.",
+          "card": "change-of-base"
+        },
+        "carelessness": {
+          "label": "a = 1",
+          "task": "This base is not allowed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with a^4 replaced by the root of a."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-7": {
+    "practiceCard": "proportion-properties",
+    "insight": "Change minutes to seconds first.",
+    "check": "a = 6, t = 1: 1 foot a second, 180 feet, 60 yards.",
+    "diagnostic": {
+      "question": "Which step in changing the units needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The time",
+          "task": "180 seconds.",
+          "card": "proportion-properties"
+        },
+        "concept": {
+          "label": "Yards",
+          "task": "Divide by 3."
+        },
+        "carelessness": {
+          "label": "30a/t",
+          "task": "These are feet."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the speed in miles per hour."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-8": {
+    "insight": "Add the inequalities.",
+    "check": "The lines cross at (1, 1), and the region lies above both.",
+    "diagnostic": {
+      "question": "Which step in adding the inequalities needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sum",
+          "task": "y is above 1."
+        },
+        "concept": {
+          "label": "Examples",
+          "task": "One point in each quadrant."
+        },
+        "carelessness": {
+          "label": "Quadrant II",
+          "task": "x may be negative if y is large enough."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for y < x and y > 2 - x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-10": {
+    "practiceCard": "log-rules",
+    "insight": "Take the logarithm of both sides.",
+    "check": "10^1 = 100/10.",
+    "diagnostic": {
+      "question": "Which step in taking logarithms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both sides",
+          "task": "u^2 and 2u - 1.",
+          "card": "log-rules"
+        },
+        "concept": {
+          "label": "The equation",
+          "task": "A square."
+        },
+        "carelessness": {
+          "label": "Base",
+          "task": "log without a base means base 10 here."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for x^2 times 1000."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-11": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Add the pieces, don't trust the outline.",
+    "check": "P has 7 squares and Q has 8.",
+    "diagnostic": {
+      "question": "Which step in adding the pieces needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The triangles",
+          "task": "12 and 5.",
+          "card": "area-by-pieces"
+        },
+        "concept": {
+          "label": "P and Q",
+          "task": "A full rectangle."
+        },
+        "carelessness": {
+          "label": "32.5",
+          "task": "The long side has a bend."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area between the bent side and a straight one."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-12": {
+    "practiceCard": "distance-midpoint",
+    "insight": "Find the midpoint and turn the slope.",
+    "check": "(8, 8) is on the line: root 26 from P and root 26 from Q.",
+    "diagnostic": {
+      "question": "Which step in finding midpoint and slope needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The midpoint",
+          "task": "(6, 5).",
+          "card": "distance-midpoint"
+        },
+        "concept": {
+          "label": "The slope",
+          "task": "-2/3 becomes 3/2."
+        },
+        "carelessness": {
+          "label": "x and y",
+          "task": "5 goes with y."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find where the line meets the x-axis."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-13": {
+    "practiceCard": "proportion-properties",
+    "insight": "Count teeth, not turns.",
+    "check": "The larger wheel turns more slowly.",
+    "diagnostic": {
+      "question": "Which step in counting the teeth needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Teeth a minute",
+          "task": "Equal for both wheels.",
+          "card": "proportion-properties"
+        },
+        "carelessness": {
+          "label": "pi",
+          "task": "The circumference isn't needed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the speed of a third wheel with 100 teeth."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-16": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Factor the difference of squares.",
+    "check": "4^x = 2005 + 9^y: 2014, 2086, 2734, 8566, none a power of 4.",
+    "diagnostic": {
+      "question": "Which step in factoring needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The factors",
+          "task": "Difference and sum.",
+          "card": "difference-of-squares"
+        },
+        "concept": {
+          "label": "The cases",
+          "task": "1 * 2005 and 5 * 401."
+        },
+        "recognition": {
+          "label": "Half the sum",
+          "task": "It must be a power of 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the right side 7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-17": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "At first the beam stands upright.",
+    "check": "18, 24, 30.",
+    "diagnostic": {
+      "question": "Which step in finding the right triangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The height",
+          "task": "24.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "6",
+          "task": "The top is not at 6 feet."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if the top slipped down 12 feet."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-18": {
+    "practiceCard": "weighted-average",
+    "insight": "Compare the distances to 4 dollars.",
+    "check": "180 + 100 = 280 = 4 * 70.",
+    "diagnostic": {
+      "question": "Which step in balancing the mixture needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distances",
+          "task": "2 and 1.50.",
+          "card": "weighted-average"
+        },
+        "concept": {
+          "label": "The equation",
+          "task": "2c = 60."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a price of 5 dollars."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-19": {
+    "practiceCard": "trig-telescoping-product",
+    "insight": "Multiply by the sine.",
+    "check": "0.809 * 0.309 = 0.25.",
+    "diagnostic": {
+      "question": "Which step in multiplying by the sine needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Doubling",
+          "task": "Twice, to sin 4 theta.",
+          "card": "trig-telescoping-product"
+        },
+        "concept": {
+          "label": "Equal sines",
+          "task": "5 theta = 180 degrees."
+        },
+        "recognition": {
+          "label": "Or test",
+          "task": "The product falls: 0.433 at 30, 0.133 at 40 degrees."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for three factors with the product 1/8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-20": {
+    "practiceCard": "herons-formula",
+    "insight": "Write all sides with one factor.",
+    "check": "30, 20, 20 gives only 198.4.",
+    "diagnostic": {
+      "question": "Which step in finding the factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The height",
+          "task": "Half the base is 1.5k.",
+          "card": "herons-formula"
+        },
+        "concept": {
+          "label": "The factor",
+          "task": "10.04."
+        },
+        "carelessness": {
+          "label": "(D)",
+          "task": "The area is asked for exactly 200."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the area 100."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-21": {
+    "practiceCard": "arithmetic-series",
+    "insight": "The mean is the middle term.",
+    "check": "From -195 to 205: the sum is 401 * 5.",
+    "diagnostic": {
+      "question": "Which step in finding the middle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The mean",
+          "task": "5.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "5",
+          "task": "The middle of 401 terms is the 201st."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a_1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-24": {
+    "practiceCard": "absolute-value-rules",
+    "insight": "Split the absolute value into two inequalities.",
+    "check": "x = 2: 2 and 2. x = 6: 18 and 18.",
+    "diagnostic": {
+      "question": "Which step in splitting the absolute value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two inequalities",
+          "task": "Both must hold.",
+          "card": "absolute-value-rules"
+        },
+        "concept": {
+          "label": "Two ranges",
+          "task": "1 to 6, and from 2 on."
+        },
+        "carelessness": {
+          "label": "The ends",
+          "task": "Equality is allowed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with the sign turned around."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-25": {
+    "practiceCard": "trailing-zeros",
+    "insight": "Count the fives.",
+    "check": "2005/5, 401/5, 80/5, 16/5.",
+    "diagnostic": {
+      "question": "Which step in counting the fives needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiples of 5",
+          "task": "401.",
+          "card": "trailing-zeros"
+        },
+        "concept": {
+          "label": "Of 25, 125 and 625",
+          "task": "80, 16 and 3."
+        },
+        "carelessness": {
+          "label": "401",
+          "task": "25 gives two fives."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 1000!."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-29": {
+    "practiceCard": "triangle-similarity",
+    "insight": "Two similar right triangles at the tree.",
+    "check": "125/20 = 6.25 and 1775/284 = 6.25.",
+    "diagnostic": {
+      "question": "Which step in finding the similar triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The corner",
+          "task": "The line of sight touches it.",
+          "card": "triangle-similarity"
+        },
+        "concept": {
+          "label": "The equation",
+          "task": "s(s + 34) = 71000."
+        },
+        "carelessness": {
+          "label": "Half the wall",
+          "task": "The gate is in the middle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 20 meters, 14 meters and 1000 meters."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-30": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Write the radius with the height.",
+    "check": "At h = 15 the volume is 125 pi = 392.7, so t = 115.9.",
+    "diagnostic": {
+      "question": "Which step in writing the volume with h needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Similar cones",
+          "task": "r is a third of h.",
+          "card": "similar-figures-ratios"
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "The cube root of 27 is 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the depth at the start."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-32": {
+    "insight": "Use the part that is left.",
+    "check": "t = 3: 200.",
+    "diagnostic": {
+      "question": "Which step in finding the factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The factor",
+          "task": "2/3 in each step."
+        },
+        "concept": {
+          "label": "The number of steps",
+          "task": "t/3."
+        },
+        "carelessness": {
+          "label": "1/3",
+          "task": "This part is removed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the amount after 9 hours."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-33": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "On the ground the foot is as far away as the pole is long.",
+    "check": "h = 3: L = 5, and 4 + 1 = 5.",
+    "diagnostic": {
+      "question": "Which step in setting up the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "On the ground",
+          "task": "Distance L."
+        },
+        "concept": {
+          "label": "Before",
+          "task": "L - 1 and h.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if the foot moves 2 feet."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-34": {
+    "practiceCard": "circle-equation",
+    "insight": "Subtract the two circle equations.",
+    "check": "For very small r, R is close to 4.",
+    "diagnostic": {
+      "question": "Which step in finding the point Q needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Q",
+          "task": "x is half of r^2.",
+          "card": "circle-equation"
+        },
+        "concept": {
+          "label": "The line",
+          "task": "Compare the falls."
+        },
+        "recognition": {
+          "label": "Simplify",
+          "task": "4 - w^2 is (2 - w)(2 + w)."
+        },
+        "carelessness": {
+          "label": "(E)",
+          "task": "It has the opposite sign."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find R for r = root 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-35": {
+    "practiceCard": "rationalizing",
+    "insight": "Turn the difference into a fraction.",
+    "check": "a = 3, b = 1, x = 1000: 0.999.",
+    "diagnostic": {
+      "question": "Which step in using the conjugate needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The fraction",
+          "task": "(a - b)x on top.",
+          "card": "rationalizing"
+        },
+        "concept": {
+          "label": "The bound",
+          "task": "Both roots exceed x."
+        },
+        "recognition": {
+          "label": "Sharp",
+          "task": "Let x grow."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a - b = 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-45": {
+    "insight": "Keep only the lowest powers.",
+    "check": "With y = mx: m^3(m^2 x^2 - 1) = x^2 - 2, and x = 0 gives m^3 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the terms that count needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small terms",
+          "task": "Fifth powers vanish first."
+        },
+        "concept": {
+          "label": "What is left",
+          "task": "y^3 = 2x^3."
+        },
+        "carelessness": {
+          "label": "The derivative rule",
+          "task": "At (0, 0) it gives 0/0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for y^3(y^2 - 1) = x^3(x^2 - 8)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-47": {
+    "practiceCard": "pigeonhole",
+    "insight": "Cut the triangle into four parts.",
+    "check": "Four points could stay farther apart: near the corners and in the middle.",
+    "diagnostic": {
+      "question": "Which step in cutting the triangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Four parts",
+          "task": "Side 1/2 each.",
+          "card": "pigeonhole"
+        },
+        "concept": {
+          "label": "Five points",
+          "task": "Two share a part."
+        },
+        "carelessness": {
+          "label": "Exactly 1/2",
+          "task": "Only corners of a part are that far apart."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 10 points and the distance 1/3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-48": {
+    "practiceCard": "menelaus-theorem",
+    "insight": "Find a triangle and a line across it.",
+    "check": "Weights: C 1, B 3, E 4, A 8/5: AF : FC = 1 : 8/5.",
+    "diagnostic": {
+      "question": "Which step in choosing triangle and line needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The triangle",
+          "task": "AEC with the line through B.",
+          "card": "menelaus-theorem"
+        },
+        "concept": {
+          "label": "The ratios",
+          "task": "CB : BE = 4."
+        },
+        "carelessness": {
+          "label": "3",
+          "task": "BE : EC is 1 : 3, but BC : BE is 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for DE : DA = 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-50": {
+    "practiceCard": "regular-octagon",
+    "insight": "Compare AF with the side HG.",
+    "check": "0.414 * 2.414 = 1.",
+    "diagnostic": {
+      "question": "Which step in splitting the diagonal needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three pieces",
+          "task": "a and two legs a/root 2.",
+          "card": "regular-octagon"
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "1 over 1 + root 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the longest diagonal."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-1": {
+    "practiceCard": "vietas-general",
+    "insight": "Read the sum from the x^2 term.",
+    "check": "The solutions are near 1.98, 19.0 and 57.0.",
+    "diagnostic": {
+      "question": "Which step in reading the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sum",
+          "task": "Minus the x^2 coefficient.",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "-78",
+          "task": "The sign changes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the product of the solutions."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-2": {
+    "practiceCard": "percent-change",
+    "insight": "Multiply the factors.",
+    "check": "70, then 14 less.",
+    "diagnostic": {
+      "question": "Which step in multiplying the factors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors",
+          "task": "0.7 and 0.8.",
+          "card": "percent-change"
+        },
+        "carelessness": {
+          "label": "50",
+          "task": "The 20% are taken from 70."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 10% more off."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-3": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write everything as a power of 2.",
+    "check": "65536 = 256^2.",
+    "diagnostic": {
+      "question": "Which step in writing powers of 2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The tower",
+          "task": "Work from the top down.",
+          "card": "exponent-laws"
+        },
+        "concept": {
+          "label": "The choices",
+          "task": "Four times 2^16."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write 8^16 as a power of 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-4": {
+    "practiceCard": "working-backwards",
+    "insight": "Start from the nine people.",
+    "check": "36, 18, 12, 9.",
+    "diagnostic": {
+      "question": "Which step in going backward needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The parts that stay",
+          "task": "3/4, 2/3 and 1/2.",
+          "card": "working-backwards"
+        },
+        "carelessness": {
+          "label": "Fractions of the start",
+          "task": "Each part is taken from those who are still there."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 15 people at the end."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-6": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The pole keeps its length.",
+    "check": "256 + 169 = 425.",
+    "diagnostic": {
+      "question": "Which step in comparing the triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The length",
+          "task": "Its square is 425.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "4 more",
+          "task": "The changes aren't equal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how high the pole reaches with the base at 19 feet."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-8": {
+    "practiceCard": "absolute-value-rules",
+    "insight": "One of the two inequalities is enough.",
+    "check": "x = 1.5: -2.25 < 0.",
+    "diagnostic": {
+      "question": "Which step in splitting the absolute value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Or",
+          "task": "One of two is enough.",
+          "card": "absolute-value-rules"
+        },
+        "concept": {
+          "label": "Join the ranges",
+          "task": "They overlap."
+        },
+        "carelessness": {
+          "label": "And",
+          "task": "This would give 1 to 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with the sign turned around."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-10": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Count layer by layer.",
+    "check": "k = 1: (1, 0), (-1, 0), (0, 1), (0, -1). Also 10^2 + 11^2 = 221.",
+    "diagnostic": {
+      "question": "Which step in counting the layers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One layer",
+          "task": "4k points."
+        },
+        "concept": {
+          "label": "The sum",
+          "task": "4 times 55.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "The origin",
+          "task": "Count it once."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-11": {
+    "insight": "Find how far x may go on each side.",
+    "check": "2.0615528^2 = 4.25.",
+    "diagnostic": {
+      "question": "Which step in finding the two ends needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The ends",
+          "task": "Roots of 3.75 and 4.25."
+        },
+        "concept": {
+          "label": "Both sides",
+          "task": "Take the smaller distance."
+        },
+        "carelessness": {
+          "label": "0.0635",
+          "task": "This breaks the rule on the right side."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the bound 0.1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-13": {
+    "practiceCard": "change-of-base",
+    "insight": "Write x as a power of 1/a.",
+    "check": "a = 2, x = 16: (1/2)^(-4) = 16.",
+    "diagnostic": {
+      "question": "Which step in changing the base needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The base",
+          "task": "1/a is a to the -1.",
+          "card": "change-of-base"
+        },
+        "carelessness": {
+          "label": "-1/4",
+          "task": "Only the sign changes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the base a^2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-14": {
+    "practiceCard": "log-rules",
+    "insight": "Split the exponent.",
+    "check": "4 * 2/3 = 8/3 = 2/3 + 2.",
+    "diagnostic": {
+      "question": "Which step in splitting the exponent needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The power",
+          "task": "a^2 times 4.",
+          "card": "log-rules"
+        },
+        "carelessness": {
+          "label": "The negative root",
+          "task": "It can't be a base."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the right side a^2 + 12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-16": {
+    "practiceCard": "palindromes",
+    "insight": "Choose the first and the middle digit.",
+    "check": "101, 111, 121 and so on to 191: ten with the first digit 1.",
+    "diagnostic": {
+      "question": "Which step in choosing the digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Free digits",
+          "task": "9 and 10.",
+          "card": "palindromes"
+        },
+        "carelessness": {
+          "label": "100",
+          "task": "The first digit can't be 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for five digits."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-17": {
+    "practiceCard": "palindromes",
+    "insight": "Pair the numbers.",
+    "check": "101 + 999 = 1100.",
+    "diagnostic": {
+      "question": "Which step in pairing the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "1100 each.",
+          "card": "palindromes"
+        },
+        "concept": {
+          "label": "The number",
+          "task": "90 of them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for four digits."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-18": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Write the sum of the layers.",
+    "check": "6 to 24: 10 * 15 = 150 = 40 + 110.",
+    "diagnostic": {
+      "question": "Which step in summing the layers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sum",
+          "task": "n^2 + 5n.",
+          "card": "arithmetic-series"
+        },
+        "concept": {
+          "label": "The equation",
+          "task": "Two roots, one positive."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how many logs the lowest layer has."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-23": {
+    "practiceCard": "relative-motion",
+    "insight": "Each driver covers the part the other one has done.",
+    "check": "10 hours and 15 hours for the whole way: 1/10 + 1/15 = 1/6.",
+    "diagnostic": {
+      "question": "Which step in comparing the times needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The speeds",
+          "task": "Two ways to write their ratio.",
+          "card": "relative-motion"
+        },
+        "concept": {
+          "label": "The product",
+          "task": "t^2 = 36.",
+          "card": "time-per-leg"
+        },
+        "carelessness": {
+          "label": "(E)",
+          "task": "The distance isn't needed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 1 pm and 4 pm."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-24": {
+    "practiceCard": "drawing-without-replacement",
+    "insight": "Start with the two blue chips.",
+    "check": "10 * 6 = 60.",
+    "diagnostic": {
+      "question": "Which step in finding the number of blue chips needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two blue",
+          "task": "b(b - 1) = 30.",
+          "card": "drawing-without-replacement"
+        },
+        "concept": {
+          "label": "The check",
+          "task": "rb = 60 and r + b = 16."
+        },
+        "carelessness": {
+          "label": "6",
+          "task": "These are the blue chips."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability of two red ones."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-27": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Subtract the multiples of 3.",
+    "check": "The pairs 1 + 2, 4 + 5 up to 97 + 98 have the sum 33 * 99 = 3267, and 100 + 101 = 201.",
+    "diagnostic": {
+      "question": "Which step in subtracting the multiples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All numbers",
+          "task": "5151.",
+          "card": "arithmetic-series"
+        },
+        "concept": {
+          "label": "Multiples of 3",
+          "task": "33 of them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for multiples of 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-28": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write everything with the base 3.",
+    "check": "x = 2: 4011 and 4011.",
+    "diagnostic": {
+      "question": "Which step in writing base 3 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The right side",
+          "task": "The 3 joins the exponent.",
+          "card": "exponent-laws"
+        },
+        "concept": {
+          "label": "The left side",
+          "task": "27 is 3^3."
+        },
+        "carelessness": {
+          "label": "The top exponent",
+          "task": "The 1 is multiplied by 3 as well."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 3^(9^x) = 9^(3^x)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-30": {
+    "insight": "Count each kind of pair.",
+    "check": "3 + 2 + 12.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lines",
+          "task": "3 crossings."
+        },
+        "concept": {
+          "label": "Circles",
+          "task": "2 crossings."
+        },
+        "recognition": {
+          "label": "Mixed",
+          "task": "6 pairs with 2 each."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for four lines and three circles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-32": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Find the side from the radius.",
+    "check": "Three triangles with 1, 1 and 120 degrees: 3 * root 3/4.",
+    "diagnostic": {
+      "question": "Which step in finding the side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The side",
+          "task": "root 3.",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "The height",
+          "task": "It is 3/2, not 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a square."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-33": {
+    "practiceCard": "tethered-animal",
+    "insight": "Follow the rope around the corners.",
+    "check": "20 + 20 is no more than 40, so there is no overlap.",
+    "diagnostic": {
+      "question": "Which step in finding the pieces needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The large piece",
+          "task": "Three quarters.",
+          "card": "tethered-animal"
+        },
+        "concept": {
+          "label": "Past the corners",
+          "task": "60 - 40 = 20."
+        },
+        "carelessness": {
+          "label": "2700 pi",
+          "task": "The rope bends around two corners."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a rope of 40 feet."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-35": {
+    "practiceCard": "incircle-tangent-lengths",
+    "insight": "Tangents from one corner are equal.",
+    "check": "2 + 6 = 8, 2 + 11 = 13, 6 + 11 = 17.",
+    "diagnostic": {
+      "question": "Which step in finding the tangent lengths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Half the perimeter",
+          "task": "19.",
+          "card": "incircle-tangent-lengths"
+        },
+        "concept": {
+          "label": "The side 8",
+          "task": "2 and 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the side 13."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-36": {
+    "practiceCard": "common-chord-length",
+    "insight": "The larger radius is also the distance of the centers.",
+    "check": "Coordinates: x = R/4, y^2 = 15R^2/16.",
+    "diagnostic": {
+      "question": "Which step in finding the triangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The triangle",
+          "task": "R, 2R and 2R.",
+          "card": "common-chord-length"
+        },
+        "concept": {
+          "label": "Half the chord",
+          "task": "The height to the side 2R."
+        },
+        "carelessness": {
+          "label": "Half or whole",
+          "task": "(E) is half of the chord."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the radii R and R."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-37": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "Find the area of the base from the height.",
+    "check": "The height is as long as half the diagonal: 1.",
+    "diagnostic": {
+      "question": "Which step in finding the base needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The right triangle",
+          "task": "Edge, half diagonal and height."
+        },
+        "concept": {
+          "label": "The volume",
+          "task": "A third of base times height.",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for h = 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-39": {
+    "insight": "Find the full place of each sheet.",
+    "check": "Each sheet covers a part of the one before it.",
+    "diagnostic": {
+      "question": "Which step in finding the hidden parts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The size",
+          "task": "All are like H."
+        },
+        "concept": {
+          "label": "Pairs",
+          "task": "The covered one came first."
+        },
+        "carelessness": {
+          "label": "G and C",
+          "task": "G lies on C, so it came later."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Name a sheet that touches only two others."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-41": {
+    "practiceCard": "cone-formulas",
+    "insight": "Cancel pi and r.",
+    "check": "r = 3, h = 4: 24 pi over 12 pi = 2, and 3 * 8/12 = 2.",
+    "diagnostic": {
+      "question": "Which step in writing the formulas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The surface",
+          "task": "Base and side.",
+          "card": "cone-formulas"
+        },
+        "concept": {
+          "label": "Cancel",
+          "task": "pi r in all terms."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it without the base."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-42": {
+    "practiceCard": "cone-formulas",
+    "insight": "Find the missing volume.",
+    "check": "45 + 3 * 115.9 = 392.7, just above 392.699.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The tank",
+          "task": "125 pi.",
+          "card": "cone-formulas"
+        },
+        "concept": {
+          "label": "The time",
+          "task": "The rest over 3."
+        },
+        "carelessness": {
+          "label": "130.9",
+          "task": "45 cubic feet are in it already."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find when the tank is half full by volume."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-44": {
+    "practiceCard": "inverse-trig-identities",
+    "insight": "Test x = pi and x = 0.",
+    "check": "The graph goes up and down between -pi/2 and pi/2.",
+    "diagnostic": {
+      "question": "Which step in testing values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The range",
+          "task": "Only -pi/2 to pi/2.",
+          "card": "inverse-trig-identities"
+        },
+        "carelessness": {
+          "label": "x",
+          "task": "This is right only for small x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find f(2)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-47": {
+    "practiceCard": "inverse-trig-identities",
+    "insight": "Draw the triangle.",
+    "check": "3 and 5: 4/5.",
+    "diagnostic": {
+      "question": "Which step in drawing the triangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The angle",
+          "task": "Its sine is b/c.",
+          "card": "inverse-trig-identities"
+        },
+        "concept": {
+          "label": "The other leg",
+          "task": "Pythagoras."
+        },
+        "carelessness": {
+          "label": "(A)",
+          "task": "It would be larger than 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the tangent."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-48": {
+    "practiceCard": "trig-area",
+    "insight": "Use the sine of the angle between the sides.",
+    "check": "The height on the side 6 is 2 root 3.",
+    "diagnostic": {
+      "question": "Which step in using the formula needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The formula",
+          "task": "Half of ab sin C.",
+          "card": "trig-area"
+        },
+        "carelessness": {
+          "label": "6",
+          "task": "This is for 30 degrees."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the third side."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-52": {
+    "insight": "Use the chain rule and keep the absolute value.",
+    "check": "Near 0, f(x) = x with the slope 1. Near pi, f(x) = pi - x with the slope -1.",
+    "diagnostic": {
+      "question": "Which step in using the chain rule needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The outer derivative",
+          "task": "1 over the root of 1 - u^2."
+        },
+        "concept": {
+          "label": "The root",
+          "task": "An absolute value."
+        },
+        "carelessness": {
+          "label": "1",
+          "task": "This holds only where the cosine is positive."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the inverse cosine of cos x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-4": {
+    "practiceCard": "absolute-value-rules",
+    "insight": "Take the absolute values one by one.",
+    "check": "x = -5: |1 - 4| = 3 = 5 - 2.",
+    "diagnostic": {
+      "question": "Which step in finding the signs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The root",
+          "task": "|1 + x|.",
+          "card": "absolute-value-rules"
+        },
+        "concept": {
+          "label": "Outside",
+          "task": "2 + x is negative."
+        },
+        "carelessness": {
+          "label": "x + 2",
+          "task": "It would be negative here."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for -2 < x < -1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-5": {
+    "practiceCard": "proportion-properties",
+    "insight": "Compare the numbers of women and men.",
+    "check": "30 women and 40 men: 20 couples, 30 single.",
+    "diagnostic": {
+      "question": "Which step in comparing the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Couples",
+          "task": "Equal numbers of both.",
+          "card": "proportion-properties"
+        },
+        "concept": {
+          "label": "Count",
+          "task": "3 women and 4 men."
+        },
+        "carelessness": {
+          "label": "5/12",
+          "task": "The mean of 1/3 and 1/2 ignores the numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 3/4 of the women and 3/5 of the men."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-9": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Write all prices with the first one.",
+    "check": "60 = 5 * 12.",
+    "diagnostic": {
+      "question": "Which step in setting up the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The prices",
+          "task": "50 steps to the last.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "51",
+          "task": "There is one step fewer than books."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the sum of all prices."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-12": {
+    "practiceCard": "relative-motion",
+    "insight": "Use the speed against the man.",
+    "check": "220 feet is what the train itself moves in 5 seconds.",
+    "diagnostic": {
+      "question": "Which step in finding the relative speed needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Same direction",
+          "task": "30 - 4.",
+          "card": "relative-motion"
+        },
+        "concept": {
+          "label": "Units",
+          "task": "Feet per second."
+        },
+        "carelessness": {
+          "label": "34",
+          "task": "This is for walking toward the train."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the other direction."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-13": {
+    "practiceCard": "work-rates",
+    "insight": "Add the rates.",
+    "check": "In 72 minutes: 72/180 + 72/120 = 0.4 + 0.6.",
+    "diagnostic": {
+      "question": "Which step in setting up the rates needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rates",
+          "task": "5/6 of the job each hour.",
+          "card": "work-rates"
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "Test or use a quadratic."
+        },
+        "carelessness": {
+          "label": "120",
+          "task": "This is the new machine."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 3 hours less and 2 hours together."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-14": {
+    "practiceCard": "square-crossing-segments",
+    "insight": "Move the small triangles.",
+    "check": "Distance of the parallel lines: root 5/2 divided by root 1.25 is 1.",
+    "diagnostic": {
+      "question": "Which step in finding the part needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Five equal squares",
+          "task": "The pieces fit together.",
+          "card": "square-crossing-segments"
+        },
+        "concept": {
+          "label": "The area",
+          "task": "5 over 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with the points at a third of each side."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-15": {
+    "practiceCard": "disproof-by-counterexample",
+    "insight": "Test with 1 and 4.",
+    "check": "4 * 9 = 36.",
+    "diagnostic": {
+      "question": "Which step in testing the operations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiplication",
+          "task": "Always a square."
+        },
+        "carelessness": {
+          "label": "The others",
+          "task": "One counterexample is enough.",
+          "card": "disproof-by-counterexample"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the powers of 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-18": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Subtract the terms that are left out.",
+    "check": "Without 0: from 1 on, -1 + 1 + 1 - 1 repeats with the sum 0 for n = 1, 2, 4, 5. 100 and 101 give 0.",
+    "diagnostic": {
+      "question": "Which step in subtracting the left out terms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All terms",
+          "task": "The sum is 0.",
+          "card": "periodic-sequences"
+        },
+        "concept": {
+          "label": "Multiples of 3",
+          "task": "33 terms, sum -1."
+        },
+        "carelessness": {
+          "label": "n = 0",
+          "task": "It stays in, only positive multiples go."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for multiples of 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-19": {
+    "insight": "Look only at the extreme points of A.",
+    "check": "These four lie to the upper left of A.",
+    "diagnostic": {
+      "question": "Which step in finding the extreme values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first number",
+          "task": "At most 2."
+        },
+        "concept": {
+          "label": "The second number",
+          "task": "At least 4."
+        },
+        "carelessness": {
+          "label": "The order",
+          "task": "The second inequality is turned around."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find all pairs that A is less than or equal to."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-20": {
+    "practiceCard": "distance-midpoint",
+    "insight": "Use the level pair of points first.",
+    "check": "To N: 9 + 4 = 13. To P: 4 + 9 = 13.",
+    "diagnostic": {
+      "question": "Which step in finding the center needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The level pair",
+          "task": "x = -1.",
+          "card": "distance-midpoint"
+        },
+        "concept": {
+          "label": "One more equation",
+          "task": "y = 2."
+        },
+        "carelessness": {
+          "label": "13",
+          "task": "This is the square of the radius."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a fourth lattice point on the circle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-21": {
+    "practiceCard": "triangle-inequality",
+    "insight": "Use both limits.",
+    "check": "3 + 8 = 11 > 10.",
+    "diagnostic": {
+      "question": "Which step in finding the limits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Between",
+          "task": "7 and 13.",
+          "card": "triangle-inequality"
+        },
+        "carelessness": {
+          "label": "6",
+          "task": "3 + 6 is less than 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find all whole numbers that work."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-22": {
+    "practiceCard": "cone-formulas",
+    "insight": "Cancel pi.",
+    "check": "7.584/1.047 = 7.24.",
+    "diagnostic": {
+      "question": "Which step in writing the formulas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The slant height",
+          "task": "root 2.",
+          "card": "cone-formulas"
+        },
+        "concept": {
+          "label": "The surface",
+          "task": "Base and side."
+        },
+        "carelessness": {
+          "label": "pi in the answer",
+          "task": "It cancels everywhere."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for r = 3 and h = 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-24": {
+    "practiceCard": "am-gm",
+    "insight": "Compare the two means.",
+    "check": "1, 1, 27 has the sum 29.",
+    "diagnostic": {
+      "question": "Which step in comparing the means needs practice?",
+      "choices": {
+        "starting": {
+          "label": "AM and GM",
+          "task": "The sum is at least 9.",
+          "card": "am-gm"
+        },
+        "concept": {
+          "label": "Reached",
+          "task": "Three equal numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for four numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-27": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "The radius is a third of the height.",
+    "check": "1.732/1.047 = 1.65.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The height",
+          "task": "root 3.",
+          "card": "equilateral-triangle-facts"
+        },
+        "concept": {
+          "label": "The circle",
+          "task": "pi/3."
+        },
+        "carelessness": {
+          "label": "Less than 1",
+          "task": "The triangle is larger than the circle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the circle around the triangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-28": {
+    "practiceCard": "percent-change",
+    "insight": "Multiply the factors and take the cube root.",
+    "check": "1.0391^3 = 1.1219.",
+    "diagnostic": {
+      "question": "Which step in averaging the factors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The product",
+          "task": "1.122.",
+          "card": "percent-change"
+        },
+        "concept": {
+          "label": "The cube root",
+          "task": "1.0391."
+        },
+        "carelessness": {
+          "label": "5%",
+          "task": "The plain mean ignores compounding."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for two years with +50% and -50%."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-30": {
+    "practiceCard": "hyperbola-properties",
+    "insight": "Put the line into the equation.",
+    "check": "m = 3/2 gives 0 = 36.",
+    "diagnostic": {
+      "question": "Which step in putting the line in needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The equation",
+          "task": "x^2 times 9 - 4m^2.",
+          "card": "hyperbola-properties"
+        },
+        "carelessness": {
+          "label": "The ends",
+          "task": "For m = 3/2 the line is an asymptote and never meets the curve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for y = mx + 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-32": {
+    "practiceCard": "reduction-identities",
+    "insight": "Pair the angles.",
+    "check": "360 equal steps around the circle.",
+    "diagnostic": {
+      "question": "Which step in pairing the angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "x and 360 - x.",
+          "card": "reduction-identities"
+        },
+        "concept": {
+          "label": "The rest",
+          "task": "180 and 360 degrees."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it up to 180 degrees with the cosine."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-36": {
+    "practiceCard": "complex-basics",
+    "insight": "Add blocks of four.",
+    "check": "1 + 2i - 3 - 4i = -2 - 2i.",
+    "diagnostic": {
+      "question": "Which step in adding in blocks needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One block",
+          "task": "-2 - 2i.",
+          "card": "complex-basics"
+        },
+        "concept": {
+          "label": "The last term",
+          "task": "401."
+        },
+        "carelessness": {
+          "label": "The number of terms",
+          "task": "401, not 400."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it up to 402i^401."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-37": {
+    "practiceCard": "basic-probability",
+    "insight": "Count the good pairs for each a.",
+    "check": "9 * 223 = 2007.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Good pairs",
+          "task": "36."
+        },
+        "concept": {
+          "label": "All pairs",
+          "task": "9 * 223.",
+          "card": "basic-probability"
+        },
+        "carelessness": {
+          "label": "Equal numbers",
+          "task": "They don't count."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a = b."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-39": {
+    "practiceCard": "point-line-distance",
+    "insight": "Look at the line through two centers.",
+    "check": "r = 0.224, less than half the distance 1 of two centers.",
+    "diagnostic": {
+      "question": "Which step in comparing the distances needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parallel lines",
+          "task": "The tangent and the line of two centers.",
+          "card": "point-line-distance"
+        },
+        "concept": {
+          "label": "The other side",
+          "task": "Twice the radius."
+        },
+        "carelessness": {
+          "label": "root 5/5",
+          "task": "This is 2r."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the third center (1, 2)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-41": {
+    "insight": "Simplify first.",
+    "check": "At x = 0: f'(0) = 1.",
+    "diagnostic": {
+      "question": "Which step in simplifying needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The function",
+          "task": "sin x - 2 cos x."
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "The derivative of -2 cos x is +2 sin x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for tan x + 2 on top."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-43": {
+    "insight": "Use the chain rule and read three values.",
+    "check": "g(0) = 1, f'(1) = -2, g'(0) = 1/2.",
+    "diagnostic": {
+      "question": "Which step in reading the values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The chain rule",
+          "task": "f' at g(0), times g'(0)."
+        },
+        "concept": {
+          "label": "Read",
+          "task": "Two slopes."
+        },
+        "carelessness": {
+          "label": "-2",
+          "task": "Multiply by the slope of g."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find P(0)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-46": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "Write the base with h.",
+    "check": "h = 1.651: base 5.451, volume 3.",
+    "diagnostic": {
+      "question": "Which step in writing the base with h needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The right triangle",
+          "task": "Edge, half diagonal and height."
+        },
+        "concept": {
+          "label": "The volume",
+          "task": "2h^3 over 3.",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the edge."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-47": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Use one letter for each power.",
+    "check": "x = -2: 1/4 and 3/4: 1/4 + 9/16 = 3/4 + 1/16.",
+    "diagnostic": {
+      "question": "Which step in replacing the powers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Letters",
+          "task": "u and v.",
+          "card": "substitute-repeated-block"
+        },
+        "concept": {
+          "label": "Factor",
+          "task": "v = u or v = 1 - u."
+        },
+        "carelessness": {
+          "label": "x = -1",
+          "task": "There both solutions are the same."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find for which x there is only one solution."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-50": {
+    "insight": "Bound the sine by 1.",
+    "check": "n = 99: at most 0.01.",
+    "diagnostic": {
+      "question": "Which step in finding a bound needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sine",
+          "task": "At most 1."
+        },
+        "concept": {
+          "label": "The bound",
+          "task": "1/(n + 1)."
+        },
+        "carelessness": {
+          "label": "(E)",
+          "task": "The sine jumps about, but its factor vanishes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the cosine."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-columbus-state-tournament-49": {
+    "practiceCard": "triangle-13-14-15",
+    "insight": "Move one leg next to the other.",
+    "check": "Parallelogram 10 * 11.2 = 112, and 112 + 84 = 196.",
+    "diagnostic": {
+      "question": "Which step in finding the height needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The triangle",
+          "task": "13, 14, 15 with the area 84.",
+          "card": "triangle-13-14-15"
+        },
+        "concept": {
+          "label": "The height",
+          "task": "On the side 15."
+        },
+        "carelessness": {
+          "label": "12",
+          "task": "This is the height on the side 14."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for AB = 5 and DC = 20."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-columbus-state-tournament-51": {
+    "practiceCard": "change-of-base",
+    "insight": "Write both logarithms with the base 2.",
+    "check": "x = 1/4: -1 and -1/2. x = 1/8: -1/2 and -1.",
+    "diagnostic": {
+      "question": "Which step in changing the bases needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One base",
+          "task": "1/u and u/2.",
+          "card": "change-of-base"
+        },
+        "concept": {
+          "label": "The equation",
+          "task": "(u + 1)(u + 2) = 0."
+        },
+        "carelessness": {
+          "label": "1/8",
+          "task": "This is the product of the values of 2x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the right side 3/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2003-lehigh-math-contest-1": {
     "practiceCard": "lcm-common-multiples",
     "insight": "Add, then turn the fraction over.",

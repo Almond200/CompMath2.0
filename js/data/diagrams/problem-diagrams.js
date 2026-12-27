@@ -10037,4 +10037,28 @@
     const b = 1.5 * Math.SQRT2, pts = { B: [0, 0], A: [b, b], C: [b + Math.sqrt(6) / 2, 0] };
     return planeFig({ pts, polys: [["A B C", ACC, "none", 2.2]], arcs: [["B", "A", "C", 26, "45°"]], place: { A: [0, -12], B: [-12, 8], C: [12, 8] }, lens: [["A", "B", "3", 1, 14], ["A", "C", "√6", -1, 16]], cap: "Triangle ABC.", ok: eq(Math.hypot(Math.sqrt(6) / 2, b), Math.sqrt(6)) }, 340, 260, 34);
   })();
+
+  // ---- Columbus State 2005 to 2007 --------------------------------------------------------------
+  PROB["2005-columbus-state-tournament-29"] = (() => {
+    const s = 3, pts = { A: [0, 0], B: [s, 0], C: [s, s], D: [0, s], T: [s / 2, s + 0.9], N: [s / 2, s], S: [s / 2, 0], K: [s / 2, -0.7], W: [s / 2 - (s / 2) * (0.9 + s + 0.7) / 0.9, -0.7] };
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["A B C D", ACC, "none", 2.2]], segs: [["T", "N", GRN, 1.8], ["S", "K", GRN, 1.8], ["K", "W", GRN, 1.8], ["W", "T", GLD, 1.8, "6 4"]], mark: ["T", "W"], lens: [["T", "N", "20", 1, 14], ["S", "K", "14", 1, 14], ["K", "W", "1775", 1, 14]], cap: "The city, the tree (top) and the walk south and west, in meters (not to scale).", ok: eq((s / 2) / 0.9, (pts.K[0] - pts.W[0]) / 4.6) }, 420, 260, 26);
+  })();
+  PROB["2005-columbus-state-tournament-33"] = (() => {
+    const pts = { O: [0, 0], H: [0, 3], F: [4, 0], G: [5, 0], U: [0, 3.5] };
+    return planeFig({ pts, quiet: Object.keys(pts), segs: [["O", "U", FNT, 3], ["O", "G", FNT, 1.8], ["H", "F", ACC, 2.4]], mark: ["F", "G"], right: [["O", "F", "H"]], lens: [["O", "H", "h", -1, 14], ["F", "G", "1 ft", -1, 14]], cap: "The pole against the wall, and the place of its foot when it lies on the ground.", ok: eq(Math.hypot(3, 4), 5) }, 360, 250, 28);
+  })();
+  PROB["2006-columbus-state-tournament-33"] = (() => {
+    const pts = { A: [0, 0], B: [40, 0], C: [40, 40], D: [0, 40], P: [-42.4, -42.4] };
+    return planeFig({ pts, names: { A: "" }, quiet: Object.keys(pts), polys: [["A B C D", ACC, "none", 2.4]], segs: [["A", "P", GLD, 2]], mark: ["A", "P"], lens: [["B", "C", "40 ft", 1, 24], ["A", "P", "60 ft", -1, 24]], cap: "The building from above and the goat on its rope.", ok: eq(Math.round(Math.hypot(42.4, 42.4)), 60) }, 330, 300, 40);
+  })();
+  PROB["2007-columbus-state-tournament-23"] = (() => {
+    const pts = { A: [-2, 0], B: [0, 1], C: [2, 0], D: [0, -1] };
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["A B C D", ACC, "none", 2.2]], segs: [["A", "C", FNT, 1.7, "5 4"], ["B", "D", FNT, 1.7, "5 4"]], lens: [["B", "C", "s", 1, 14]], cap: "The rhombus, with one diagonal twice as long as the other.", ok: eq(4, 2 * 2) }, 360, 220, 30);
+  })();
+  PROB["2007-columbus-state-tournament-30"] = (() => {
+    const pts = { X: [-6.5, 0], X2: [6.5, 0], Y: [0, -8], Y2: [0, 8] }, segs = [["X", "X2", FNT, 1.4], ["Y", "Y2", FNT, 1.4]];
+    for (const s of [1, -1]) { let last = null; for (let i = -16; i <= 16; i++) { const u = i * 0.1, k = "h" + (s > 0 ? "p" : "m") + (i + 16); pts[k] = [s * 2 * Math.cosh(u), 3 * Math.sinh(u)]; if (last) segs.push([last, k, ACC, 2.2]); last = k; } }
+    pts.L1 = [-6, -2.4]; pts.L2 = [6, 2.4]; segs.push(["L1", "L2", GLD, 1.8, "6 4"]);
+    return planeFig({ pts, quiet: Object.keys(pts), segs, place: {}, cap: "The graph of 9x² − 4y² = 36 with one line y = mx that meets it.", ok: eq(9 * 4, 36) }, 330, 360, 20);
+  })();
 })();
