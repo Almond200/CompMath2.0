@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Brief solutions for Cayley 2023 to 2026 (Claude, 2026-12-27; asked for by the owner).** 73 Cayley problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, together with their copies on the Fermat contest. With them every Cayley problem has a solution. 2026 Cayley 16 has a new figure. Every answer key holds. No rating changed.
+
 **Brief solutions for Cayley 2020 to 2022 (Claude, 2026-12-27; asked for by the owner).** 45 Cayley problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, together with their copies on the Fermat contest, and two of them have a new figure. Every answer key holds. No rating changed.
 
 **Solutions for Girls in Math at Yale (Claude, 2026-12-27; asked for by the owner).** The 46 Girls in Math at Yale problems without a solution (2019 to 2026) have a brief solution, cards and topic compared, a Mark your mistake follow-up and a register entry. Twelve figures were drawn. One statement changed: 2024 Problem 12 now says that a²b + b²a is at least 3. The paper prints "at most 3", but the official solution and its answer 46 belong to "at least 3"; a note on the page says so. No rating was changed.
