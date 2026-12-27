@@ -2583,14 +2583,13 @@ window.MATH_EXTRA_KEYS = {
   "2013-utah-state-math-contest-junior-5": "B",
   "2013-utah-state-math-contest-junior-6": "D",
   "2013-utah-state-math-contest-junior-7": "D",
-  "2013-utah-state-math-contest-junior-8": "B",
+  "2013-utah-state-math-contest-junior-8": "E",
   "2013-utah-state-math-contest-junior-9": "D",
   "2013-utah-state-math-contest-senior-1": "D",
   "2013-utah-state-math-contest-senior-10": "E",
   "2013-utah-state-math-contest-senior-11": "C",
   "2013-utah-state-math-contest-senior-12": "C",
   "2013-utah-state-math-contest-senior-13": "A",
-  "2013-utah-state-math-contest-senior-14": "C",
   "2013-utah-state-math-contest-senior-15": "C",
   "2013-utah-state-math-contest-senior-16": "D",
   "2013-utah-state-math-contest-senior-17": "A",
@@ -5516,6 +5515,7 @@ window.MATH_EXTRA_KEYS = {
   "2022-columbus-state-tournament-28": "Practice ruling. None of the choices is correct. The perimeter can approach 2,778, and every nondegenerate triangle has a larger perimeter.",
   "2012-utah-state-math-contest-senior-4": "Organizer ruling. The organizers withdrew the question because it asked for ten-digit numbers where the intended question used fifteen digits.",
   "2012-utah-state-math-contest-senior-13": "Organizer ruling. The organizers withdrew the question because all five listed numbers of pieces are possible. The intended question asked for the maximum.",
+  "2013-utah-state-math-contest-senior-14": "Practice ruling. None of the choices is correct. The minute hand gains 5.5 degrees each minute on a lead of 210 degrees, so the hands meet after 420/11 = 38 2/11 minutes. The official key gives 38 3/11.",
   "2015-columbus-state-tournament-31": "Practice ruling. The printed angles and lengths are incompatible. The angles give BD/AD ≈ 2.879 and the lengths give BD/AD = 3."
  },
  "notes": {

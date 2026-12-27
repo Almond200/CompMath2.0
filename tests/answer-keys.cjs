@@ -38,7 +38,10 @@ for (const division of ['junior', 'senior']) {
   for (const [i, letter] of [...utah2013].entries()) {
     const slug = `2013-utah-state-math-contest-${division}-${i + 1}`;
     assert.match(statements[slug].s, new RegExp(`\\(${letter}\\)`, 'i'));
-    assert.equal(extra.answers[slug], letter);
+    // junior 8: the official B is wrong; senior 14: no choice is right (tools/answer-keys/README.md)
+    const own = { '2013-utah-state-math-contest-junior-8': 'E', '2013-utah-state-math-contest-senior-14': undefined };
+    assert.equal(extra.answers[slug], slug in own ? own[slug] : letter);
+    if (extra.voided[slug]) continue;
     assert(practice.allowsMultipleChoices(slug));
   }
 }
