@@ -291,7 +291,7 @@ Chapter A2.2 begins the study of particular families of functions with powers an
 ### Reference cards
 
 - [[counting-functions]] Counting the mappings $A\to B$, and the one-to-one ones.
-- [[nested-subset-pairs]] Pairs of subsets, counted by deciding where each element goes.
+- [[pie]] The size of a union: add the sets, then subtract what was counted twice.
 - [[subset-sum-facts]] Sums over all subsets of a set, taken element by element.
 - [[complementary-counting]] Counting the elements that fail a condition, then subtracting.`
   },

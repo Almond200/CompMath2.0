@@ -139,7 +139,6 @@ This is the last chapter of Combinatorics & Probability III. The Combinatorics &
 
 - [[burnsides-lemma]] Classes counted as an average of fixed colorings.
 - [[necklace-formula]] Necklaces counted period by period.
-- [[symmetry-probability]] Equal chances from symmetry.
 - [[casework-method]] Splitting a count into cases.`
   },
   items: {

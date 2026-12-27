@@ -330,7 +330,6 @@ Chapter N3.6 meets equations that no single modulus or factorization settles, so
 - [[quadratic-reciprocity]] Legendre symbols and quadratic reciprocity.
 - [[hensel-lifting]] Lifting roots from $p$ to $p^k$.
 - [[completing-the-square]] Completing the square, modulo $n$ as over the integers.
-- [[difference-of-squares]] The difference of two squares.
 - [[eulers-criterion]] Deciding a quadratic residue by one power.`
   },
   items: {

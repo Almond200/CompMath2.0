@@ -284,7 +284,6 @@ Chapter A2.3 inverts the exponential function: $\log_bx$ is the exponent to whic
 
 - [[exponent-laws]] How powers with a positive base multiply, divide and nest.
 - [[substitute-repeated-block]] Substituting $t=b^x$ for a power that repeats.
-- [[estimating-answers]] Comparing large numbers by their rough size.
 - [[fx-pairing]] Pairing $f(x)$ with $f(1-x)$ in a sum of values.
 - [[intermediate-value-theorem]] A continuous function that changes sign has a zero in between.`
   },

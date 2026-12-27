@@ -307,8 +307,7 @@ Chapter A3.2 applies the same questions to systems: a symmetric system is solved
 - [[reciprocal-power-sums]] Power sums of a number and its reciprocal.
 - [[rationalizing]] Multiplying by a conjugate.
 - [[denesting-radicals]] Writing a nested radical as a sum of simpler ones.
-- [[cardano-cubic]] The cubic satisfied by a sum of cube roots.
-- [[useful-factorizations]] Factorizations that reveal a hidden square.`
+- [[normalization]] Fixing the scale of a homogeneous expression.`
   },
   items: {
     "c-open": {

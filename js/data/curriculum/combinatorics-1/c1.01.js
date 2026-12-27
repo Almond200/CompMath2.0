@@ -506,7 +506,6 @@ The multiplication principle already counts arrangements: $6$ people in a row ca
 
 - [[organized-listing]] Listing every outcome once, in an order fixed before we start.
 - [[fencepost-counting]] The whole numbers from $a$ to $b$, which number $b-a+1$.
-- [[invariants-coloring]] A quantity that no move changes, which shows that a position cannot be reached.
 - [[casework-method]] Cases with no overlap that cover everything, counted one by one and added.
 - [[constructive-counting]] An outcome built step by step, with the numbers of ways multiplied.
 - [[pigeonhole]] More than $kn$ objects in $n$ boxes, and the guarantee this gives.`

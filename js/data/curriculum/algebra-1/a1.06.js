@@ -651,9 +651,7 @@ A forbidden input appeared here only on the side. In Chapter A1.7 it moves to th
 - [[line-forms]] The equations of a line through given points or with a given slope.
 - [[vertex-form]] The vertex and the axis of a parabola.
 - [[quadratic-forms]] The standard, vertex and factored forms of a quadratic, and what each shows.
-- [[reading-graphs]] Reading values, scales and changes from a graph or a table.
-- [[piecewise-graph-counting]] Counting solutions as common points of two graphs.
-- [[periodic-sequences]] A rule applied many times that comes back to an earlier value.`
+- [[reading-graphs]] Reading values, scales and changes from a graph or a table.`
   },
   items: {
     "c-open": {

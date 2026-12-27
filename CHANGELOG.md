@@ -2,6 +2,13 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Every lesson lists only the cards it teaches (Claude, 2026-12-27; asked for by the owner).** Each of the 816 lessons was compared with the cards listed as taught there, and with cards it teaches but did not list.
+- *Taken off:* cards that a lesson only uses or mentions. Trigonometric Menelaus is no longer listed as taught in G3.5.3, which teaches Menelaus' Theorem; it stays there as related.
+- *Moved or added:* a card now points to the lesson that states and explains it. Coordinate Bash is at G1.8.5, Counting Paths by Filling the Grid at C1.8.2, and Point Inside an Equilateral Triangle at G3.1.4.
+- *Cards to know first:* the lessons that use the basic trigonometric values named the card with the values of 15°, 18° and 36°; they now name Common Angle Values. Some other lessons asked for a card that no earlier lesson teaches.
+- *Lists at the end of a chapter:* 31 chapters no longer list a card that is neither taught nor needed in them.
+- *Why it happened:* a check demanded that every card in a chapter's final list be taught in one of its lessons, so cards were filed under the nearest lesson. It now also accepts a card the chapter needs. CONVENTIONS §14 says what "taught" means.
+
 **The tool for brief solutions asks for each check (Claude, 2026-12-27; asked for by the owner).** `tools/add-problems.py --finish` wrote "Solved again, and the level fits the route" for a rating nobody had judged. It no longer does: a block must now give a reason for an estimated rating, also when it stays, and must say whether the cards, the topic and an older follow-up were compared with the solution. The sentence is taken out of the register for the 328 problems whose rating comes from official results. The 498 with an estimated rating are judged next, each with a real reason. No rating changed. PLAN.md now lists an audit of every problem's rating as long-term work.
 
 **Two exercises for Disproof by Counterexample (Claude, 2026-12-27).** The checked tags of PUMaC took the last contest problems away from this card, which left it without practice and turned the Checks job red. It now has two exercises: a formula that gives primes until $n = 40$, and a false divisibility claim.

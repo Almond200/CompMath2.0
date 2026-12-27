@@ -3,10 +3,11 @@
 // reference cards it teaches or mentions, the topics it covers and what it needs.
 //
 // The links come from curriculum/data/section-links.json, which is edited by hand: every section has
-// an entry; "cards" are the cards it teaches (each card in the list that closes its chapter has a
-// section there), "related" are cards it touches on without teaching them, "topics" are nodes of TOPIC-TREE.md, most relevant first, "needs" are the sections
-// that lead into it and "needCards" the cards to understand before it. A mixed section that belongs
-// to no topic has an empty list. The rest is read from the chapters.
+// an entry; "cards" are the cards it teaches, "related" are cards it touches on without teaching
+// them, "topics" are nodes of TOPIC-TREE.md, most relevant first, "needs" are the sections that lead
+// into it and "needCards" the cards to understand before it. Each card in the list that closes a
+// chapter is taught in one of its sections or needed there. A mixed section that belongs to no topic
+// has an empty list. The rest is read from the chapters.
 //
 // usage: node tools/curriculum/build-summary.cjs [--check]
 const assert = require('node:assert/strict');
@@ -80,6 +81,7 @@ for (const book of shelf.books) {
       }
       for (const id of link.needCards) {
         assert(cardIds.has(id), `${section.id} needs the unknown card ${id}`);
+        placed.add(id);
         assert(!link.cards.includes(id), `${section.id} both needs and teaches the card ${id}`);
       }
       const body = data.sections[section.id].body, mentioned = new Set(link.related || []);
@@ -89,7 +91,7 @@ for (const book of shelf.books) {
       if (!lead) missingLead.push(section.id);
       sections[section.id] = [lead, link.cards, [...mentioned], link.topics, link.needs, link.needCards];
     }
-    for (const id of listed) assert(placed.has(id), `${chapter.id}'s reference card ${id} has no section in curriculum/data/section-links.json`);
+    for (const id of listed) assert(placed.has(id), `${chapter.id}'s reference card ${id} is neither taught nor needed in one of its sections (curriculum/data/section-links.json)`);
   }
 }
 for (const id of Object.keys(links)) assert(sections[id], `curriculum/data/section-links.json: ${id} is not a section`);

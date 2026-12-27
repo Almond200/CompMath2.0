@@ -283,7 +283,7 @@ Chapter A2.4 treats $\log_bx$ as a function of $x$: its domain, its graph (the r
 
 - [[log-rules]] The laws for the logarithm of a product, a quotient and a power.
 - [[change-of-base]] Rewriting a logarithm in any other base.
-- [[log-substitution]] Naming a logarithm to turn an equation into a polynomial one.
+- [[log-system]] Several logarithmic equations at once, turned into linear ones.
 - [[take-logs-linearize]] Taking logarithms to turn products and powers into a linear system.`
   },
   items: {

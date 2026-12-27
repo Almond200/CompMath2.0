@@ -297,7 +297,6 @@ Number Theory III proves that powers of the fundamental solution give every solu
 - [[farey-sequences]] Farey neighbors and the mediant between them.
 - [[continued-fraction-convergents]] Convergents, their recurrence and how close they come.
 - [[pell-equation]] Solutions of $x^2-Dy^2=1$ among the convergents of $\sqrt D$.
-- [[sqrt-approximation]] Rational approximations to a square root.
 - [[extended-euclidean-algorithm]] Solving $ax-by=\pm1$ by running the Euclidean algorithm back.`
   },
   items: {
