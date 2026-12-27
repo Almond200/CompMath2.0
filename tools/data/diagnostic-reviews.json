@@ -7133,278 +7133,553 @@
   },
   "2026-pascal-contest-1": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Direct computation gives 4.",
+    "verification": "By hand; going from left to right also gives 4.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 480,
+      "elo": 480,
+      "reason": "Keep 480: pairs in a sum."
+    }
   },
   "2026-pascal-contest-2": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "sqrt(37) = 6.0828.",
+    "verification": "By hand: 6.1 squared is 37.21, so the root is below 6.1.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: a root between two integers."
+    }
   },
   "2026-pascal-contest-3": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "2+2+2+2 = 8 = 2^3.",
+    "verification": "By hand: 8.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: one power of 2."
+    }
   },
   "2026-pascal-contest-4": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Sorted: 2.25, 2.3, 2.45, 2.75, 2.9.",
+    "verification": "By hand: two numbers are below 2.45 and two above.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 640,
+      "elo": 640,
+      "reason": "Keep 640: ordering mixed numbers and decimals."
+    }
   },
   "2026-pascal-contest-5": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "12 - 9 = 3.",
+    "verification": "By hand; the three hidden edges meet in the hidden corner.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 640,
+      "elo": 640,
+      "reason": "Keep 640: the edges of a cube."
+    }
   },
   "2026-pascal-contest-6": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Paths 1, 2, 3 and 5 have length 8; path 4 has length 4 + 2 sqrt 2 = 6.83.",
+    "verification": "By hand from the printed figures: 8 in four of them, and 4 plus twice the root of 2, about 6.8, in Figure 4.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 780,
+      "elo": 780,
+      "reason": "Keep 780: comparing five paths."
+    }
   },
   "2026-pascal-contest-7": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "20 + 15*8 = 140.",
+    "verification": "By hand: 20 + 8 * 15 = 140.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: one linear equation."
+    }
   },
   "2026-pascal-contest-8": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The remainders are (0,1), (2,3), (1,2), (1,1), (2,0).",
+    "verification": "By hand; 13 = 12 + 1, and 12 is divisible by both.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: remainders of five numbers."
+    }
   },
   "2026-pascal-contest-9": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "60 + 30 + 45 = 135.",
+    "verification": "By hand; the angles of PQRST add up to 60 + 135 + 90 + 135 + 120 = 540 degrees.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 940,
+      "elo": 940,
+      "reason": "Keep 940: angles in three triangles."
+    }
   },
   "2026-pascal-contest-10": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The shaded areas are 4, 4, 6, 5, 8 and 4 of 16.",
+    "verification": "By hand from the printed picture: the areas are 4, 4, 6, 5, 8 and 4.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 940,
+      "elo": 940,
+      "reason": "Keep 940: six small areas."
+    }
   },
   "2026-pascal-contest-11": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Bottom 9, 2, 5, 1, 3; middle 11, 7, 6, 4; top 18, y = 10.",
+    "verification": "By hand: 11 + 7 = 18 and 6 + 4 = 10.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 940,
+      "elo": 940,
+      "reason": "Keep 940: a number wall with one gap."
+    }
   },
   "2026-pascal-contest-12": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "(2,3) -> (2,-3) -> (-1,-3).",
+    "verification": "By hand; the two steps in the other order give the same point.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a reflection and a shift."
+    }
   },
   "2026-pascal-contest-13": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "18 - 6 - 5 = 7.",
+    "verification": "By hand: 18 - 6 - 5 = 7.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a fraction of the books and a rest."
+    }
   },
   "2026-pascal-contest-14": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "WV = 8, and 225 - 60 = 165.",
+    "verification": "By hand in two ways: also 225 - 60 = 165.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: one right triangle and a trapezoid."
+    }
   },
   "2026-pascal-contest-15": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "(10.2 - 6.6)*2*1.40 = 10.08.",
+    "verification": "By hand: 28.56 - 18.48 = 10.08.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a difference of two costs."
+    }
   },
   "2026-pascal-contest-16": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "PS = 23 - QR with 0 < QR < 8, so 15 < PS < 23.",
+    "verification": "By hand: PQ = 1, QR = 7, RS = 8 gives PR = 8, QS = 15 and PS = 16.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1120,
+      "elo": 1120,
+      "reason": "Keep 1120: an overlap and a bound."
+    }
   },
   "2026-pascal-contest-17": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The only cycle of four pieces with matching tabs and holes is 1, 5, 2, 3.",
+    "verification": "By hand from the printed pieces; the ring 1, 5, 2, 3 closes.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: matching tabs and notches."
+    }
   },
   "2026-pascal-contest-18": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The sum of 20 to 355 is 63000.",
+    "verification": "By hand; also 336 * (20 + 355)/2 = 63000.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: 336 terms, each 3 larger."
+    }
   },
   "2026-pascal-contest-19": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "A program counts 34 + 22 + 12 + 4 = 72.",
+    "verification": "By hand; the count of unit squares, 28 + 18 - 12 = 34, agrees with the text.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1280,
+      "elo": 1280,
+      "reason": "Keep 1280: counting squares in two overlapping rectangles."
+    }
   },
   "2026-pascal-contest-20": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "9 of the 15 pairs are worth at least 30 cents.",
+    "verification": "By hand: 1 pair of quarters and 2 * 4 pairs with one quarter make 9.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1280,
+      "elo": 1280,
+      "reason": "Keep 1280: pairs of coins."
+    }
   },
   "2026-pascal-contest-21": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The counts for first digits 1, 2, 3, 4 are 7, 5, 3, 1, which add to 16.",
+    "verification": "By hand; the numbers 7, 5, 3, 1 fit the pattern 9 - 2a.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: a short list by the first digit."
+    }
   },
   "2026-pascal-contest-22": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Testing all integers from -100 to 200 gives x = 3, 13, 28.",
+    "verification": "By hand: the lists with 3, 13 and 28 have the means 11, 13 and 16.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: three cases for the median."
+    }
   },
   "2026-pascal-contest-23": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "4*(25 pi/2) - 100 = 57.08.",
+    "verification": "By computer: 50 pi - 100 = 57.08.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: an overlap counted twice."
+    }
   },
   "2026-pascal-contest-24": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Building the string gives S = 9530, with digit sum 17.",
+    "verification": "By computer: the string was written out, and S = 9530.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1860,
+      "elo": 1860,
+      "reason": "Keep 1860: blocks of growing length."
+    }
   },
   "2026-pascal-contest-25": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The eight hexagons give 33, 30, 25, 18, 27, 22, 24, 19, and 6 for side 2; the total is 204, so the answer is 04.",
+    "verification": "By computer: the nine values of n add up to 204.",
     "sources": [
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: eight hexagons and one larger tile."
+    }
   },
   "2026-cayley-contest-1": {
     "subject": "algebra",
@@ -53617,6 +53892,1251 @@
       "previous": 1570,
       "elo": 1570,
       "reason": "Keep 1570: a chord and a height in a cylinder."
+    }
+  },
+  "2022-pascal-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 21.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 440,
+      "elo": 440,
+      "reason": "Keep 440: one fraction."
+    }
+  },
+  "2022-pascal-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand from the printed graph: 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 480,
+      "elo": 480,
+      "reason": "Keep 480: four bars added."
+    }
+  },
+  "2022-pascal-contest-3": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 480,
+      "elo": 480,
+      "reason": "Keep 480: four equal fractions."
+    }
+  },
+  "2022-pascal-contest-4": {
+    "subject": "algebra",
+    "verification": "By hand: 0.6 and 0.4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 440,
+      "elo": 440,
+      "reason": "Keep 440: distances on a number line."
+    }
+  },
+  "2022-pascal-contest-5": {
+    "subject": "algebra",
+    "verification": "By hand: 7 and 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 700,
+      "elo": 700,
+      "reason": "Keep 700: two lengths on a number line."
+    }
+  },
+  "2022-pascal-contest-6": {
+    "subject": "algebra",
+    "verification": "By hand: both have 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: sharing tasks equally."
+    }
+  },
+  "2022-pascal-contest-7": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 10x.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: the perimeter of an L."
+    }
+  },
+  "2022-pascal-contest-8": {
+    "subject": "combinatorics",
+    "verification": "By hand: 180/360.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: the rest of a circle."
+    }
+  },
+  "2022-pascal-contest-11": {
+    "subject": "geometry",
+    "verification": "By hand from the printed grid: 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two lengths in a grid."
+    }
+  },
+  "2022-pascal-contest-13": {
+    "subject": "algebra",
+    "verification": "By hand: 60 + 30 = 90.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: two speeds and one distance."
+    }
+  },
+  "2022-pascal-contest-16": {
+    "subject": "algebra",
+    "verification": "By hand: the wins add up to 60.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: wins in two pairs."
+    }
+  },
+  "2022-pascal-contest-17": {
+    "subject": "algebra",
+    "verification": "By hand: all three equations hold.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: three equations with one letter."
+    }
+  },
+  "2022-pascal-contest-18": {
+    "subject": "algebra",
+    "verification": "By hand; the first two steps agree with the picture.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: following steps until they repeat."
+    }
+  },
+  "2022-pascal-contest-19": {
+    "subject": "combinatorics",
+    "verification": "By hand in two ways: 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: choosing two places."
+    }
+  },
+  "2022-pascal-contest-20": {
+    "subject": "algebra",
+    "verification": "By hand: a sharing is written out for each possible n.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: sizes in 24ths and a check for each number."
+    }
+  },
+  "2022-pascal-contest-23": {
+    "subject": "geometry",
+    "verification": "By hand: both areas are 8 pi/9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1470,
+      "elo": 1470,
+      "reason": "Keep 1470: two parts of circles set equal."
+    }
+  },
+  "2022-pascal-contest-25": {
+    "subject": "geometry",
+    "verification": "By computer: the ratio of the distances is 18.99 for n = 18 and 20.01 for n = 19.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: a path in space and a path on an unrolled side."
+    }
+  },
+  "2023-pascal-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 400,
+      "elo": 400,
+      "reason": "Keep 400: comparing six-digit integers."
+    }
+  },
+  "2023-pascal-contest-2": {
+    "subject": "geometry",
+    "verification": "By hand from the printed picture: 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: every other square."
+    }
+  },
+  "2023-pascal-contest-3": {
+    "subject": "algebra",
+    "verification": "By hand: 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 480,
+      "elo": 480,
+      "reason": "Keep 480: the order of operations."
+    }
+  },
+  "2023-pascal-contest-4": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: two unknowns, one after the other."
+    }
+  },
+  "2023-pascal-contest-6": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: half of a third."
+    }
+  },
+  "2023-pascal-contest-7": {
+    "subject": "algebra",
+    "verification": "By hand forwards from 4:45.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: going back in time."
+    }
+  },
+  "2023-pascal-contest-8": {
+    "subject": "algebra",
+    "verification": "By hand: 12 + 7 + 12 = 31.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: empty spaces on both sides."
+    }
+  },
+  "2023-pascal-contest-10": {
+    "subject": "geometry",
+    "verification": "By hand from the printed grid.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: one right triangle on a grid."
+    }
+  },
+  "2023-pascal-contest-11": {
+    "subject": "geometry",
+    "verification": "By hand with the prism 1 by 3 by 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: only the factors matter"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: three factors."
+    }
+  },
+  "2023-pascal-contest-13": {
+    "subject": "algebra",
+    "verification": "By hand: 16.2 - 19.8 = -3.6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: a difference with a negative number."
+    }
+  },
+  "2023-pascal-contest-14": {
+    "subject": "combinatorics",
+    "verification": "By hand: 6 of 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: two of four."
+    }
+  },
+  "2023-pascal-contest-16": {
+    "subject": "algebra",
+    "verification": "By hand: both changes give 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1120,
+      "elo": 1120,
+      "reason": "Keep 1120: going back from percent changes."
+    }
+  },
+  "2023-pascal-contest-20": {
+    "subject": "geometry",
+    "verification": "By computer: 5 * 1.41421 - 5 = 2.071.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: the diagonal of a square through three circles."
+    }
+  },
+  "2023-pascal-contest-21": {
+    "subject": "algebra",
+    "verification": "By hand; the rule also gives the example 1, 4, 7, 16, 25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: following an algorithm."
+    }
+  },
+  "2023-pascal-contest-22": {
+    "subject": "combinatorics",
+    "verification": "By hand; the filling was checked number by number.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: a total and a bound."
+    }
+  },
+  "2023-pascal-contest-24": {
+    "subject": "geometry",
+    "verification": "By computer over all x from 1 to 99: 28 values.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: a volume that becomes a square."
+    }
+  },
+  "2023-pascal-contest-25": {
+    "subject": "algebra",
+    "verification": "By computer with small numbers in place of 2023, where the formula and a full list agree.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2023/2023PascalContest.html"
+    ],
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: cases by which neighbour equals 2023."
+    }
+  },
+  "2024-pascal-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand: 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 440,
+      "elo": 440,
+      "reason": "Keep 440: adding and subtracting from left to right."
+    }
+  },
+  "2024-pascal-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 480,
+      "elo": 480,
+      "reason": "Keep 480: a distance across zero."
+    }
+  },
+  "2024-pascal-contest-3": {
+    "subject": "geometry",
+    "verification": "By hand; on our page all five choices had shown the same unturned picture, and they are now as in the printed paper.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: half a turn."
+    }
+  },
+  "2024-pascal-contest-4": {
+    "subject": "algebra",
+    "verification": "By hand: Wednesday, Thursday, Friday.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: two weeks and two days."
+    }
+  },
+  "2024-pascal-contest-5": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 14.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: six rhombi with shared sides."
+    }
+  },
+  "2024-pascal-contest-6": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: a bar graph with one empty day."
+    }
+  },
+  "2024-pascal-contest-7": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 950,
+      "elo": 950,
+      "reason": "Keep 950: as many as possible are left."
+    }
+  },
+  "2024-pascal-contest-9": {
+    "subject": "algebra",
+    "verification": "By hand: 6 + 15 + 3 = 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: the last part of a whole."
+    }
+  },
+  "2024-pascal-contest-10": {
+    "subject": "algebra",
+    "verification": "By hand: 22 and 90.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 670,
+      "elo": 670,
+      "reason": "Keep 670: a rule used twice."
+    }
+  },
+  "2024-pascal-contest-11": {
+    "subject": "algebra",
+    "verification": "By hand: 18 + 8 = 26.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: two kinds of baskets."
+    }
+  },
+  "2024-pascal-contest-14": {
+    "subject": "algebra",
+    "verification": "By hand: 144/9 = 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a total before and after."
+    }
+  },
+  "2024-pascal-contest-15": {
+    "subject": "geometry",
+    "verification": "By hand: 30 + 30 + 120 = 180.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: an equilateral triangle and its neighbour."
+    }
+  },
+  "2024-pascal-contest-17": {
+    "subject": "algebra",
+    "verification": "By hand: 4.5 * 89 = 400.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: the whole distance over the whole time."
+    }
+  },
+  "2024-pascal-contest-19": {
+    "subject": "geometry",
+    "verification": "By hand: 25 + 25 + 14 = 64 and 2(12 + 20) = 64.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: equal perimeters and a height."
+    }
+  },
+  "2024-pascal-contest-20": {
+    "subject": "number theory",
+    "verification": "By hand; the largest number is a multiple of 25 with N in the range.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: the largest digit sum of a multiple of 25."
+    }
+  },
+  "2024-pascal-contest-21": {
+    "subject": "algebra",
+    "verification": "By hand: the row steps 1, 3, 2 and the column steps 3, 0, 2 give all nine entries.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: two sums from a table."
+    }
+  },
+  "2024-pascal-contest-24": {
+    "subject": "geometry",
+    "verification": "By computer: 675 pi/4 - 450 = 80.14.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: adding the same part to both areas."
+    }
+  },
+  "2025-pascal-contest-1": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 440,
+      "elo": 440,
+      "reason": "Keep 440: two products."
+    }
+  },
+  "2025-pascal-contest-2": {
+    "subject": "algebra",
+    "verification": "By hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: order of negative numbers."
+    }
+  },
+  "2025-pascal-contest-3": {
+    "subject": "algebra",
+    "verification": "By hand: 54/3 = 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: a sum of equal numbers."
+    }
+  },
+  "2025-pascal-contest-5": {
+    "subject": "geometry",
+    "verification": "By hand: (0, 6).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 620,
+      "elo": 620,
+      "reason": "Keep 620: one more step."
+    }
+  },
+  "2025-pascal-contest-6": {
+    "subject": "algebra",
+    "verification": "By hand in two ways: 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: two powers of 2."
+    }
+  },
+  "2025-pascal-contest-7": {
+    "subject": "algebra",
+    "verification": "By hand: the totals agree.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: one missing entry."
+    }
+  },
+  "2025-pascal-contest-8": {
+    "subject": "algebra",
+    "verification": "By hand: 24 + 12 + 14 = 50.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 950,
+      "elo": 950,
+      "reason": "Keep 950: three equal parts."
+    }
+  },
+  "2025-pascal-contest-12": {
+    "subject": "algebra",
+    "verification": "By hand: 21 + 9 = 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: the others as small as possible."
+    }
+  },
+  "2025-pascal-contest-13": {
+    "subject": "geometry",
+    "verification": "By hand: 15 * 15 = 225.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: the area of a square on a side."
+    }
+  },
+  "2025-pascal-contest-14": {
+    "subject": "algebra",
+    "verification": "By hand: 24/6 = 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: a total before and after."
+    }
+  },
+  "2025-pascal-contest-15": {
+    "subject": "combinatorics",
+    "verification": "By hand: each student has exactly two right answers.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: one answer that must be right."
+    }
+  },
+  "2025-pascal-contest-16": {
+    "subject": "combinatorics",
+    "verification": "By hand: 23 + 15 = 38 counts both of them and those between twice, and 38 - 34 = 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two places in a row."
+    }
+  },
+  "2025-pascal-contest-19": {
+    "subject": "geometry",
+    "verification": "By hand in two ways: 3/16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: two volumes compared."
+    }
+  },
+  "2025-pascal-contest-22": {
+    "subject": "algebra",
+    "verification": "By hand: (-6, -2) after two rounds.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: a drawing of the walk would give the answer away"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: a walk that closes after four rounds."
+    }
+  },
+  "2025-pascal-contest-23": {
+    "subject": "algebra",
+    "verification": "By hand: all eight faces were checked.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: folding a net and a small system."
+    }
+  },
+  "2025-pascal-contest-24": {
+    "subject": "geometry",
+    "verification": "By computer: 1600 + 25 pi = 1678.54.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: a polygon with half circles added and removed."
+    }
+  },
+  "2025-pascal-contest-25": {
+    "subject": "number theory",
+    "verification": "By computer over all 1000 triples: 81.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: a sum that depends on A + B + C only."
+    }
+  },
+  "2017-pascal-contest-12": {
+    "subject": "geometry",
+    "verification": "By hand: 36.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: two areas make a square."
     }
   }
 }

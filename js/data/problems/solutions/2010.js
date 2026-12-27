@@ -3187,6 +3187,7 @@ Object.assign(window.MATH_PROBLEM_SOLUTIONS ||= {}, {
 "2017-pascal-contest-9": ["In twelfths the friends take $\\tfrac4{12}+\\tfrac2{12}+\\tfrac3{12}=\\tfrac9{12}$. So $\\tfrac3{12}=\\tfrac14$ is left, choice (B).","",[]],
 "2017-pascal-contest-10": ["","",[],"","N1.1.2#b-17p"],
 "2017-pascal-contest-11": ["Ursula needs $\\tfrac{30}{10}=3$ hours. Jeff needs $2$ hours. His speed is $\\tfrac{30}2=15$ km/h, choice (D).","",[]],
+"2017-pascal-contest-12": ["The larger square is made of both regions. Its area is $18+18=36\\text{ cm}^2$, so its side is $6$ cm, choice (C).","",[]],
 "2017-pascal-contest-13": ["Go back from the result. Before subtracting $4$ it was $32$. Before doubling it was $16$. Before adding $7$ it was $9$, choice (A).","",[]],
 "2017-pascal-contest-14": ["One app costs $2.00+0.20=2.20$ dollars with tax. So $m=\\tfrac{52.80}{2.20}=24$, choice (D).","",[]],
 "2017-pascal-contest-15": ["Look along the vertical line in the middle. On its right are the sides $3$ and $8$, so it is $11$ long. On its left are the sides $1$, $s$ and $4$, where $s$ is the side of the fifth square.\nSo $1+s+4=11$ and $s=6$. So $k=36$, choice (C).","",[]],
