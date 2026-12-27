@@ -38,7 +38,7 @@ No rating changes: ratings that look odd are only listed for the owner. Other ch
 **Brief solutions for the problems with none anywhere** (owner, 2026-12-26). 7,549 problems had none on their page or in a textbook lesson, not counting voided ones. The owner's order: HMMT, PUMaC, SMT and BMT, then the rest of the AHSME; the other contests after that. Each gets everything in the table of CONVENTIONS §11, "Finishing a problem" (`tools/add-problems.py --finish`). The problems below have their solution, follow-up and register entry. PUMaC is finished by the table; the other contests in the list still miss some steps.
 
 What is next, in the owner's order:
-1. *The missing steps of the 1,253 HMMT, BMT, AHSME and Duke problems* (`claude/solutions-a`). Every problem has its `steps` in the register now, and HMMT February 2002 to 2026 has its figures. Left: figures for about 110 geometry problems of HMMT November, HMMT February 1998 to 2001, BMT and Duke whose `figure` step says `not done`. The rating step of those with an author estimate says `not done`, since the ratings wait for the owner.
+1. *The missing steps of the 1,253 HMMT, BMT, AHSME and Duke problems* (`claude/solutions-a`). Done. Every problem has its `steps` in the register, and every geometry problem has a figure or a reason why it needs none. The rating step of those with an author estimate says `not done`, since the ratings wait for the owner.
 2. *SMT 2011 to 2025* (176 problems). PUMaC is complete.
 3. *New contests:* CMIMC, CHMMC, MMATHS, Girls in Math at Yale, ARML, BmMT, MBMT, Calgary Junior, then the school contests (Pascal, Cayley, Fermat, Utah, Columbus, Lehigh, UMD and others).
 

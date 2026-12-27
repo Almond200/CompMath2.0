@@ -8865,7 +8865,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: one simple shape, nothing to show"
     },
     "verification": "Recomputed: 121 + 2 * 24 = 169.",
     "sources": [
@@ -8908,7 +8908,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Recomputed: the segment of radius 1/sqrt(3) and angle 120 degrees has area pi/9 - sqrt(3)/12.",
     "sources": [
@@ -8931,7 +8931,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Recomputed: 2 * 9 = 7 + 11 and 2 * 7 = 9 + 5; Heron gives sqrt(180).",
     "sources": [
@@ -8954,7 +8954,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Recomputed the values of p + 9/p at 2, 3 and 4: 6.5, 6, 6.25.",
     "sources": [
@@ -8977,7 +8977,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The area was computed from the coordinates of E, F and P: 2.414214 = 1 + sqrt(2).",
     "sources": [
@@ -9834,7 +9834,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Recomputed: d = 1/2 gives 3 pi/4, and d = sqrt(7) - 2 gives 1 - d^2 = 4 sqrt(7) - 10.",
     "sources": [
@@ -9955,7 +9955,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The formula was evaluated for u from 0.3 to 0.99999: the ratio grows from 0.115 toward 1.34949, which is sqrt(225 - 96 sqrt 2)/7.",
     "sources": [
@@ -9988,7 +9988,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Checked by hand: 1/4 + 1/4 = 1/2 at equal radii.",
     "sources": [
@@ -10011,7 +10011,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: nothing in the set-up that a drawing would make clearer"
     },
     "verification": "The factors are odd with sum T, so 1 * 1 * (T-2) is the least product; the earlier review also confirmed that no other form of this number has a smaller sum.",
     "sources": [
@@ -10108,7 +10108,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: nothing in the set-up that a drawing would make clearer"
     },
     "verification": "Recounted: 3 * 35 = 105 four-cycles and 35 * 18 = 630 triangles with another edge; the note about parallel planes agrees with the earlier review, which found a configuration with 725.",
     "sources": [
@@ -10131,7 +10131,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Both positions of A were built in coordinates: EF = 4 sqrt(3) in each, with XY = 9.1652 and 1.3093.",
     "sources": [
@@ -10176,7 +10176,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "A numerical example with a circle meeting all three sides gives the ratio 4 sqrt(3) between the two differences, and 192/(4 sqrt 3) = 16 sqrt(3).",
     "sources": [
@@ -10199,7 +10199,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "A numerical construction with BC = 6 sqrt(5) and AB = AC = sqrt(126) gives AT = 14, AM = 9, both angle conditions and cos A = 2/7.",
     "sources": [
@@ -10222,7 +10222,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Both shapes, with A acute and with A obtuse, were built in coordinates: AF = 2.6 and AF * EG = 6.24.",
     "sources": [
@@ -17032,7 +17032,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Coordinates: X = (1/2, 0), Y = (5/2, 1), C = (3, 0): right angles at X and Y and lengths in ratio 1 : 2 : 1.",
     "sources": [
@@ -17061,7 +17061,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Coordinates with AB = 25, BC = 10, CD = 4: the angle AED is 120 degrees.",
     "sources": [
@@ -17109,7 +17109,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Numerical area of the union of 46 positions on a fine grid: 26.02, just below 5 pi + 6 sqrt 3 = 26.10 as expected.",
     "sources": [
@@ -17357,7 +17357,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Coordinates: MI^2 = 3/2, area 3/4, and I lies between R and A.",
     "sources": [
@@ -17373,7 +17373,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Coordinates: the common points of the circles are at distances 0.5 and 0.377964 = 1/sqrt 7 from O.",
     "sources": [
@@ -17405,7 +17405,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Exact: x = sqrt 3 - 1 satisfies the equation, and the corner area 1/2 x (2 sqrt 3 - x) sin 60 is sqrt 3/2, a third of half of 3 sqrt 3.",
     "sources": [
@@ -17450,7 +17450,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Coordinates: for I on DR with FIA equilateral the four angles at I are all 75 degrees, and IAR = 82.5 degrees.",
     "sources": [
@@ -17691,7 +17691,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Coordinates: center (sqrt 5, 2 below AB), radius 3, distance to A is 3, AT^2 = 5 + 25.",
     "sources": [
@@ -17720,7 +17720,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Decimal check: the two areas multiply to 414.0.",
     "sources": [
@@ -17752,7 +17752,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Numerical solution with OW = 3 sqrt(122/5): a triangle exists with EP = EK = 5 and EA = ES = 6.",
     "sources": [
@@ -18080,7 +18080,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Segment areas from arccos values: 2(11.18) + 2(4.09) = 30.54 = 25 pi - 48.",
     "sources": [
@@ -18141,7 +18141,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Search over all integer heights by computer: only 7 and 15, in either order."
   },
@@ -18170,7 +18170,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: one simple shape, nothing to show"
     },
     "verification": "Listing of the 16 sets with their gaps: 8 of each kind; both areas recomputed from the sines.",
     "sources": [
@@ -18202,7 +18202,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The ratio along line AD computed at 100,000 points: least 0.57735 and largest 1.03923, at distance 8 from A on both sides.",
     "sources": [
@@ -18398,7 +18398,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The side lengths and the area ratios 9/4, 9/4 and 27/2 were recomputed; 18T = 52.285.",
     "sources": [
@@ -18430,7 +18430,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Recomputed with h = 36, CD = 108, AC = 144: areas 2592 and 15552, total 20736 = 8 * 2592.",
     "sources": [
@@ -18494,7 +18494,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: only the side lengths matter, nothing to draw"
     },
     "verification": "Direct count of the triangles for every perimeter up to 399 by computer: only 48 has as many triangles as its perimeter.",
     "sources": [
@@ -18526,7 +18526,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Coordinates with J on line BC at angle 75 degrees: turning J about H by 90 degrees puts I on line CD for every H on line AC.",
     "sources": [
@@ -22806,7 +22806,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The areas were computed: 28.2743 for the circle and 4 for the square, with difference 24.2743. The published 9 pi^2 - 4 would be 84.8, more than the whole circle.",
     "sources": [
@@ -22828,7 +22828,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: the shape is what has to be found"
     },
     "verification": "The octahedron has volume 1/6; each tetrahedron on a face has edge sqrt(2)/2 and volume 1/24, so all bounded pieces together make 1/2.",
     "sources": [
@@ -22850,7 +22850,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The first 60 squares and triangles were added numerically: 2.5.",
     "sources": [
@@ -22872,7 +22872,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "For x = 2 the area between the chords was computed by integration: 5.14159, which is 2 + pi.",
     "sources": [
@@ -22894,7 +22894,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "For r = 5 the point (-4, -3) was checked: it is on the circle and has distances 1 and 2 from two sides, 9 and 8 from the others.",
     "sources": [
@@ -22916,7 +22916,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The common area was measured on a fine grid: 0.27448. The formula gives 0.274519, and the old key 0.1585.",
     "sources": [
@@ -22938,7 +22938,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The four corners were computed, and the area was measured on a grid: 0.1428; with n = 2.857143 the ratio is 0.0175.",
     "sources": [
@@ -22960,7 +22960,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The figure was put in coordinates with angle DAE = 45 degrees: BF, CF and DF agree with the given values, and DE = 0.765367.",
     "sources": [
@@ -23212,7 +23212,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The radius was checked with 3V/S: V = 0.645497 and S = 5 give 0.387298; the ratio of the volumes is 7.216878.",
     "sources": [
@@ -23253,7 +23253,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The path was followed by computer: it is back at P after 11 reflections.",
     "sources": [
@@ -23495,7 +23495,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Both radii were computed: 4.863703 and 2.035276, and 1 + sqrt(2) + sqrt(6) is 4.863703.",
     "sources": [
@@ -23558,7 +23558,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: one simple shape, nothing to show"
     },
     "verification": "Both flows were computed: 52 pi = 163.363 and 4 pi (13/16) 16 = 163.363.",
     "sources": [
@@ -23580,7 +23580,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The ratio of the areas of the spheres was computed: 36 pi / 100 pi = 9/25.",
     "sources": [
@@ -23624,7 +23624,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The area was computed in two ways, from the side and as 3 sqrt(3) times the square of the inradius: 34.5167.",
     "sources": [
@@ -23646,7 +23646,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The four vertices were placed in coordinates with this side; all six distances are 6.9282, which is 4 sqrt(3).",
     "sources": [
@@ -23712,7 +23712,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: one simple shape, nothing to show"
     },
     "verification": "The surface was computed in two ways, 728 - 40 and 672 + 16; both give 688.",
     "sources": [
@@ -23816,7 +23816,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The value was computed: 3.1415333, which agrees with pi to four decimals.",
     "ratingReview": {
@@ -23854,7 +23854,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The path was followed by computer: 27 bounces, then the pocket H, after 208 feet.",
     "ratingReview": {
@@ -24506,7 +24506,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The areas were computed from the parallel sides: 4.25, 4.25, 4.75 and 4.75, together 18.",
     "sources": [
@@ -24547,7 +24547,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "45 is the first n with 88n divisible by 360, 45 times 88 is 22 times 180, and 22n = 45 + 90k has no solution, since the left side is even.",
     "sources": [
@@ -24591,7 +24591,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The crossing was computed in coordinates: 76.8 meters from the Green Building at height 57.6; the times are 12.8 and 5.4 seconds.",
     "sources": [
@@ -24613,7 +24613,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "For n = 13 the share was computed: 182/520 = 0.35.",
     "sources": [
@@ -24635,7 +24635,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "For both values of x the side lengths of the pentagon and the areas were computed numerically; the sum is 1.43934.",
     "sources": [
@@ -24657,7 +24657,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The number of points was computed for many positions of the segment: the smallest is 49.",
     "sources": [
@@ -24723,7 +24723,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: the cuts are what is counted, so a drawing would give away the answer"
     },
     "verification": "The example was checked: 10000 strips of area 100 times 0.01 = 1.",
     "sources": [
@@ -24739,7 +24739,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The largest angle was computed as 60.049 degrees; 2 times 150 + 60.049 is more than 360, and 2 times 147.27 + 60.049 is less.",
     "sources": [
@@ -24771,7 +24771,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "In coordinates AN = 120, BC = 255 and angle MBC is 90 degrees; the tangent is 0.339943, which is 120/353.",
     "sources": [
@@ -24787,7 +24787,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The condition was tested by computer for all lattice points: 21 holes.",
     "sources": [
@@ -24819,7 +24819,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The quadrilateral with these data was computed in coordinates; its area is 57.735027, which is 100 sqrt(3)/3.",
     "sources": [
@@ -24835,7 +24835,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: the arrangement is the question, so a drawing would give away the answer"
     },
     "verification": "All arrangements of arcs were listed by computer, up to turning and reflecting: 13 around the center and 1 with the center outside.",
     "sources": [
@@ -24867,7 +24867,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Both polygons were placed at random 3000 times by computer: there were always 8 intersections.",
     "sources": [
@@ -24883,7 +24883,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "In coordinates with D = (-1, 0), A = (1, 0), H = (0, sqrt(3)) and B = (12, 0), HB is 12.1244, which is 7 sqrt(3).",
     "sources": [
@@ -24928,7 +24928,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The distance 6 cos 60 = 3 and the height 9 were computed; 12.5 times 9 is 112.5.",
     "sources": [
@@ -25005,7 +25005,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The crossings with x = 12, 24, 36, 48 and y = 10, 20, 30, 40, 50 were listed: nine different points before (60, 60).",
     "sources": [
@@ -25021,7 +25021,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The quadrilateral with BE : ED = 1 : 2 was found numerically: AC = 9.43398, the only solution, and the area is 60.",
     "sources": [
@@ -25053,7 +25053,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The points were computed in coordinates: DF = 0.5.",
     "sources": [
@@ -25101,7 +25101,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "A quadrilateral with these four distances was built numerically by solving for r (the four half angles must add to 180 degrees); AB/CD came out as 0.97222, which is 35/36.",
     "sources": [
@@ -25133,7 +25133,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The center was found on the diagonal by equal distances to A and B, at (4/3, 4/3); R is 1.178511 and r is 0.678511.",
     "sources": [
@@ -25181,7 +25181,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The distances 3 and 17 were found by measuring all pairs of points of the two circles in steps of 1 degree.",
     "sources": [
@@ -25197,7 +25197,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "For a rectangle with sides 1 and 1 and XY = 1/1007 the trapezoid was computed: 504/1007.",
     "sources": [
@@ -25323,7 +25323,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "With BC = 2 and AB = 2 sqrt(2) the point F was placed on ray DE at distance 2 from D: BF = 2.828427 = BA and FA = 2 = BC.",
     "sources": [
@@ -25430,7 +25430,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The points (5, 0), (-5, 0), (4, 3) and (-4, 3) were checked on the circle; the area is 27.",
     "sources": [
@@ -25446,7 +25446,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The small parallelogram was built in coordinates with AC as its long diagonal: its other two corners are inside ABCD, and the ratio of the areas is 39/67.",
     "sources": [
@@ -25517,7 +25517,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "For sides 2 and 5 the pieces were computed: 2 and 8, with ratio 4.",
     "sources": [
@@ -25562,7 +25562,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The triangle was put in coordinates and the bisectors intersected: the angle is 61.000 degrees.",
     "sources": [
@@ -25591,7 +25591,7 @@
       "topic": "done",
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The region was measured on a grid from the definition: about 364.8, and 164 + 64 pi is 365.06.",
     "sources": [
@@ -25755,7 +25755,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Checked numerically: t = 2 - sqrt(3) satisfies 1 + t = sqrt(3)(1 - t).",
     "sources": [
@@ -25796,7 +25796,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: the shape is what has to be found"
     },
     "verification": "A computer search over b, i and k finds only (8, 21, 6), with volume 168.",
     "sources": [
@@ -25818,7 +25818,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "A numerical construction in coordinates, varying BC until X and Y are at the same height, gives XY = 3.3636, and 2^(7/4) = 3.3636.",
     "sources": [
@@ -25919,7 +25919,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Checked with P = (6, 2 sqrt 3): AP^2/BP^2 = 48/28 = 12/7 and OP^2 = 37.",
     "sources": [
@@ -25941,7 +25941,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Recomputed: (p+q)^2 = 66, r^2 = 225/66, 9/r^2 = 2.64 = 66/25.",
     "sources": [
@@ -26023,7 +26023,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Recomputed with R = 1: BX = 5 sqrt(2)/4 and sin(BOX) = 0.82680 = 5 sqrt(7)/16.",
     "sources": [
@@ -26146,7 +26146,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Built in coordinates with ratio 9/5: the incenter of BAY lies on line MT, and AY = 14.4.",
     "sources": [
@@ -26190,7 +26190,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The circles were computed in coordinates: X = (9, 8.925), Y = (9, 1.4583), XY = 7.46667.",
     "sources": [
@@ -26212,7 +26212,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Coordinates with P = (0, 0), B = (3, 0), C = (0, 2) give CD = 3, angle PCD = 30 degrees and area 1.29127.",
     "sources": [
@@ -26234,7 +26234,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The triangle was built in coordinates and all four sums minimized numerically: each is 8.485281 = 6 sqrt(2).",
     "sources": [
@@ -26319,7 +26319,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "B and Q were computed in coordinates: the perimeter is 150.691127, equal to 78 + sqrt(5284).",
     "sources": [
@@ -26423,7 +26423,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: one simple shape, nothing to show"
     },
     "verification": "Recomputed: 144 + 2 * 8 = 160.",
     "sources": [
@@ -26445,7 +26445,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Coordinates: A = (0, 3), P = (1.5, 0), D = (8, -3), so M = (3, -3) and PM = 1.5 sqrt(5).",
     "sources": [
@@ -26546,7 +26546,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Recomputed: pi/4 - (pi/4 - 1/2) = 1/2.",
     "sources": [
@@ -26568,7 +26568,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: the arrangement is the question, so a drawing would give away the answer"
     },
     "verification": "The bound and the example (triangle with medians, no two lines parallel) checked by hand.",
     "sources": [
@@ -26590,7 +26590,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Two routes agree: pi/2 - 1, and four petals of area 2(pi/16 - 1/8) each.",
     "sources": [
@@ -26653,7 +26653,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: given by a formula in coordinates, nothing to draw"
     },
     "verification": "Checked with x^2 + y^2 = 4x - 3 for x from 1 to 3: values from 1 to 9.",
     "sources": [
@@ -26855,7 +26855,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Recomputed with the cube's corners: cos = -1/3.",
     "sources": [
@@ -35048,7 +35048,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: one simple shape, nothing to show"
     },
     "verification": "The product was computed exactly: 5^6/(2^2 * 3^18).",
     "sources": [
@@ -35199,7 +35199,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: the diagonals are counted, a drawing of them all would not help"
     },
     "verification": "Counted by computer over all 17550 choices: 189/325.",
     "sources": [
@@ -35306,7 +35306,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The midpoint triangle has a quarter of the area.",
     "sources": [
@@ -35328,7 +35328,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Coordinates with BC^2 = 250: D and E have the same distance from AC.",
     "sources": [
@@ -35555,7 +35555,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: the shape is what has to be found"
     },
     "verification": "A computer search over all legs up to 400 gives 2340 and 210.",
     "sources": [
@@ -35577,7 +35577,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "The projection was computed with coordinates: a regular decagon.",
     "sources": [
@@ -35599,7 +35599,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Numerically 0.215390 = 21 - 12 sqrt(3).",
     "sources": [
@@ -35687,7 +35687,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: the arrangement is the question, so a drawing would give away the answer"
     },
     "verification": "Counted by computer: 416.",
     "sources": [
@@ -35926,7 +35926,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Numerically 0.704771; a count of grid points agrees.",
     "sources": [
@@ -35992,7 +35992,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "24 * 0.5 = 12 and 2 * 6 - 1 = 11.",
     "sources": [
@@ -36080,7 +36080,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "not needed: given by a formula in coordinates, nothing to draw"
     },
     "verification": "The corner (0, 0) lies well inside: 100/10 + 961/31 = 41 < 2009, so the rectangle is inside the ellipse.",
     "ratingReview": {
@@ -36247,7 +36247,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "2 * 5/pi^2 = 1.013212.",
     "sources": [
@@ -36310,7 +36310,7 @@
       "topic": "done",
       "rating": "not done",
       "followup": "done",
-      "figure": "not done"
+      "figure": "done"
     },
     "verification": "Coordinates for BC = 36 and BC = 6 both give 18.103448.",
     "sources": [
