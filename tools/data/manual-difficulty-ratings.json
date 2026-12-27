@@ -33851,39 +33851,39 @@
     ],
     "2022 Fermat Contest, Problem 1": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 6 + 18 - 12 = 12. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the order of operations."
     ],
     "2022 Fermat Contest, Problem 2": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the two total 14: 14 - 5 = 9."
+      "Author estimate: an average of two numbers."
     ],
     "2022 Fermat Contest, Problem 3": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 4500 is the ninth term, 8 days after Monday: Tuesday."
+      "Author estimate: steps of 500 and days of the week."
     ],
     "2022 Fermat Contest, Problem 4": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): a 4 by 4 array of 2 by 2 squares: 16."
+      "Author estimate: squares in rows."
     ],
     "2022 Fermat Contest, Problem 5": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 5 of the 15 entries are 5s: 1/3."
+      "Author estimate: counting equal numbers."
     ],
     "2022 Fermat Contest, Problem 6": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): base PQ = 4 on x = 2 and height 6 to R: area 12."
+      "Author estimate: an upright base."
     ],
     "2022 Fermat Contest, Problem 7": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 6 times 11/6 = 11."
+      "Author estimate: a sum of fractions times 6."
     ],
     "2022 Fermat Contest, Problem 8": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): adding gives 11(x + y) = 132: 12."
+      "Author estimate: adding two equations."
     ],
     "2022 Fermat Contest, Problem 9": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): in 21 days Pearl digs 12 holes and Miguel 14: 26."
+      "Author estimate: two rates over 21 days."
     ],
     "2022 Fermat Contest, Problem 10": [
       1200,
@@ -33899,7 +33899,7 @@
     ],
     "2022 Fermat Contest, Problem 13": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the figures force the long side to be twice the short side x; A is 3x by 2x and B is 4x by 2x: 10x : 12x = 5 : 6."
+      "Author estimate: one ratio from the picture."
     ],
     "2022 Fermat Contest, Problem 14": [
       1370,
@@ -33919,11 +33919,11 @@
     ],
     "2022 Fermat Contest, Problem 18": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): Aria covers 42/70 of the road by 8:42, so Bianca covers 28/70 in 42 minutes and the road in 105: 9:45."
+      "Author estimate: two parts of the road."
     ],
     "2022 Fermat Contest, Problem 19": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): PQ = 20 and QM = 10, so QN = 10 times 20/16 = 12.5 and RN = 3.5: area 21."
+      "Author estimate: equal distances from two points."
     ],
     "2022 Fermat Contest, Problem 20": [
       1780,
@@ -33943,7 +33943,7 @@
     ],
     "2022 Fermat Contest, Problem 24": [
       2140,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): f(x) - 17 = a(x - p)(x - q), so apq = 30: (p, q, a) = (2, 3, 5), (2, 5, 3), (3, 5, 2), giving f(pq) = 77, 137, 257: S = 471."
+      "Author estimate: a quadratic with two known values."
     ],
     "2022 Fermat Contest, Problem 25": [
       2220,
@@ -33951,15 +33951,15 @@
     ],
     "2021 Fermat Contest, Problem 1": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 2 times 3 = 6. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: length times width."
     ],
     "2021 Fermat Contest, Problem 2": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 2 + 15 + 2 = 19. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the order of operations."
     ],
     "2021 Fermat Contest, Problem 3": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 60/4 = 15. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a quarter of a number."
     ],
     "2021 Fermat Contest, Problem 4": [
       860,
@@ -33975,7 +33975,7 @@
     ],
     "2021 Fermat Contest, Problem 7": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): x > x^2 exactly when 0 < x < 1: x = 1/2."
+      "Author estimate: squares of numbers below 1."
     ],
     "2021 Fermat Contest, Problem 8": [
       1030,
@@ -33999,11 +33999,11 @@
     ],
     "2021 Fermat Contest, Problem 13": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): WZ = XZ = 6 and XY = YZ = 3 sqrt 2: 12 sqrt 2 + 6, about 23."
+      "Author estimate: two half squares."
     ],
     "2021 Fermat Contest, Problem 14": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): cycling at 3v for 4 hours against running at v for 1: 12 : 1."
+      "Author estimate: speed times time."
     ],
     "2021 Fermat Contest, Problem 15": [
       1370,
@@ -34015,19 +34015,19 @@
     ],
     "2021 Fermat Contest, Problem 17": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the two largest sum to 44, at best 21 and 23, leaving at most 20 + 19 + 18 + 17 + 16 = 90 for the middle five: (10 + 90 + 44)/9 = 16."
+      "Author estimate: as large as the limits allow."
     ],
     "2021 Fermat Contest, Problem 18": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): semicircle areas go as squared diameters: 2PQ^2 + QR^2 = 5QR^2, so PQ = sqrt 2 QR and cos Q = (QR/2)/PQ = 1/sqrt 8."
+      "Author estimate: areas compared by squares of sides."
     ],
     "2021 Fermat Contest, Problem 19": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): x + y + z = +/- 2 gives z = -5 or -9, so x = 36 or 20 and y = -29 or -13: S = -42."
+      "Author estimate: two values for a sum."
     ],
     "2021 Fermat Contest, Problem 20": [
       2050,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): with ST = a and angle STR = t, RT = a/cos t and QR = a tan t sin t, so PQ = a cos t and PQ times PY = a^2 = 30: a = sqrt 30, about 5.5."
+      "Author estimate: equal angles in two squares."
     ],
     "2021 Fermat Contest, Problem 21": [
       1370,
@@ -34043,7 +34043,7 @@
     ],
     "2021 Fermat Contest, Problem 24": [
       2200,
-      "Solved again on 2026-12-24 and rated against AMC problems. Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the curves meet when (a - 1/2)^2 + b^2 >= 1/4 (the disk is a^2 + b^2 <= 1/4); the excluded lens has area (2 pi/3 - sqrt 3/2)/4: p = 1/3 + sqrt 3/(2 pi) = 0.609, so 61."
+      "Author estimate: a discriminant as a region."
     ],
     "2021 Fermat Contest, Problem 25": [
       2220,
@@ -34055,7 +34055,7 @@
     ],
     "2020 Fermat Contest, Problem 2": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): (3 + 2 - 4) times 2020 = 2020. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a common factor."
     ],
     "2020 Fermat Contest, Problem 3": [
       860,
@@ -34067,7 +34067,7 @@
     ],
     "2020 Fermat Contest, Problem 5": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): (9 + 9)/2 = 9, and sqrt 9 = 3."
+      "Author estimate: roots inside a root."
     ],
     "2020 Fermat Contest, Problem 6": [
       860,
@@ -34083,7 +34083,7 @@
     ],
     "2020 Fermat Contest, Problem 9": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): each right triangle adds its leg squares: 5 + 8 + 32 = 45."
+      "Author estimate: areas on the sides of right triangles."
     ],
     "2020 Fermat Contest, Problem 10": [
       1030,
@@ -34091,19 +34091,19 @@
     ],
     "2020 Fermat Contest, Problem 11": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): two rows hold 4 X's, and each move takes an X out of only one row: at least 2 moves, and 2 suffice."
+      "Author estimate: a bound and an example."
     ],
     "2020 Fermat Contest, Problem 12": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 720 m at 3 m/s take 240 s, leaving 280 m in 140 s: 2 m/s."
+      "Author estimate: what is left of time and distance."
     ],
     "2020 Fermat Contest, Problem 13": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): equal adjacent sums force y = 2 and x = 5: x - y = 3."
+      "Author estimate: equal sums of neighbours."
     ],
     "2020 Fermat Contest, Problem 14": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): (19 - k)/(49 - k) = 2/7 gives k = 7."
+      "Author estimate: the part that does not change."
     ],
     "2020 Fermat Contest, Problem 15": [
       1370,
@@ -34111,15 +34111,15 @@
     ],
     "2020 Fermat Contest, Problem 16": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): (x + y)/x = 1 + y/x with y/x between -2 and -1/2: at most 1/2."
+      "Author estimate: a negative fraction near zero."
     ],
     "2020 Fermat Contest, Problem 17": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): QR = 12 and PR = 13, so QS = 5 times 12/13 = 60/13."
+      "Author estimate: one area in two ways."
     ],
     "2020 Fermat Contest, Problem 18": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): six games give 3 points for a win and 2 for a tie, so S = 18 minus the number of ties, from 12 to 18: not 11."
+      "Author estimate: points for each game."
     ],
     "2020 Fermat Contest, Problem 19": [
       1370,
@@ -34143,7 +34143,7 @@
     ],
     "2020 Fermat Contest, Problem 24": [
       2140,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the big circle has radius 2; with Y = (h, r) from its centre, h^2 + r^2 = (2 - r)^2 and (h + 1)^2 + r^2 = (1 + r)^2 give h = 3r - 2 and 9r^2 = 8r: r = 8/9."
+      "Author estimate: coordinates of one centre."
     ],
     "2020 Fermat Contest, Problem 25": [
       2220,
@@ -34151,7 +34151,7 @@
     ],
     "2019 Fermat Contest, Problem 1": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 14 = 2 times 5 + 4. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: one division."
     ],
     "2019 Fermat Contest, Problem 2": [
       590,
@@ -34159,7 +34159,7 @@
     ],
     "2019 Fermat Contest, Problem 3": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 8 - 6/2 = 5. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the order of operations."
     ],
     "2019 Fermat Contest, Problem 4": [
       860,
@@ -34167,15 +34167,15 @@
     ],
     "2019 Fermat Contest, Problem 5": [
       620,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): a third of an hour at 30 km/h: 10 km. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a third of an hour."
     ],
     "2019 Fermat Contest, Problem 6": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): each shaded triangle has base a third of SR and the full height: three halves of a third, so 1/2."
+      "Author estimate: triangles as high as the rectangle."
     ],
     "2019 Fermat Contest, Problem 7": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): Blythe is north of Arva, which is north of Cans, Dundee and Ernie."
+      "Author estimate: putting towns in order."
     ],
     "2019 Fermat Contest, Problem 8": [
       1030,
@@ -34183,7 +34183,7 @@
     ],
     "2019 Fermat Contest, Problem 9": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): (3/24 + 4/24)/2 = 7/48."
+      "Author estimate: the mean of two fractions."
     ],
     "2019 Fermat Contest, Problem 10": [
       1200,
@@ -34191,15 +34191,15 @@
     ],
     "2019 Fermat Contest, Problem 11": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): perpendicular through (3, 0) has slope -1: y = -x + 3, intercept 3."
+      "Author estimate: perpendicular through one point."
     ],
     "2019 Fermat Contest, Problem 12": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 21 + 20 = 41 of 80: 51.25%."
+      "Author estimate: correct answers of two parts."
     ],
     "2019 Fermat Contest, Problem 13": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 8x + 7x = 60 gives x = 4: 32 minutes after 7, 7:32."
+      "Author estimate: two parts of an hour."
     ],
     "2019 Fermat Contest, Problem 14": [
       1200,
@@ -34211,15 +34211,15 @@
     ],
     "2019 Fermat Contest, Problem 16": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): with x = 2y the figure splits into 7 squares of side y, so 7y^2 = 252 and y = 6; the boundary is 16 segments of length y: 96."
+      "Author estimate: a figure cut into small squares."
     ],
     "2019 Fermat Contest, Problem 17": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): QP = PU makes QPU isosceles with apex angle 108 - 60 = 48, so its base angles are 66; by symmetry 360 - 66 - 60 - 66 = 168."
+      "Author estimate: isosceles triangles in a pentagon."
     ],
     "2019 Fermat Contest, Problem 18": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the last digit is 0 and the number of 1s a multiple of 3: the leading 1 plus 2 or 5 more among the 5 middle digits, C(5, 2) + C(5, 5) = 11."
+      "Author estimate: divisible by 2 and by 3."
     ],
     "2019 Fermat Contest, Problem 19": [
       1370,
@@ -34235,11 +34235,11 @@
     ],
     "2019 Fermat Contest, Problem 22": [
       2050,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): with big radius R the small diameter is 2R - 9; T = (0, R - 5) on the small circle gives R^2 - R(2R - 9) + (R - 5)^2 = 0, so R = 25: 50 + 41 = 91."
+      "Author estimate: two circles and one height."
     ],
     "2019 Fermat Contest, Problem 23": [
       2050,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): n is a sum of k >= 4 consecutive positive integers when n = ka + k(k - 1)/2 with a >= 1; checking each n up to 100 gives 63."
+      "Author estimate: lists for each number of terms."
     ],
     "2019 Fermat Contest, Problem 24": [
       2140,
@@ -34247,19 +34247,19 @@
     ],
     "2019 Fermat Contest, Problem 25": [
       2300,
-      "Solved again on 2026-12-24 and rated against AMC problems. Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): RQ : RS = m : n, so with sides mk, nk the perimeter is (m + n)(k + 1) with 1 < k < (n + m)/(n - m); counting the integers in that range and setting it to m^2 + 2m - 1 forces n - m = 4."
+      "Author estimate: an angle bisector and a range of lengths."
     ],
     "2018 Fermat Contest, Problem 1": [
       640,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): pair the terms: (2016 - 2017) + (2018 - 2019) + 2020 = 2018. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: pairs with the difference 1."
     ],
     "2018 Fermat Contest, Problem 2": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 14 - (-11) = 25. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a difference over zero."
     ],
     "2018 Fermat Contest, Problem 3": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the difference is 4y = -4."
+      "Author estimate: terms that cancel."
     ],
     "2018 Fermat Contest, Problem 4": [
       860,
@@ -34271,11 +34271,11 @@
     ],
     "2018 Fermat Contest, Problem 6": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): angle PRQ = 180 - 158 = 22, so QRS = 11 and QSR = 90 - 11 = 79."
+      "Author estimate: an angle cut in half."
     ],
     "2018 Fermat Contest, Problem 7": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the trip is 1170 km, half is 585: 585 - 312 = 273."
+      "Author estimate: half of the whole way."
     ],
     "2018 Fermat Contest, Problem 8": [
       860,
@@ -34283,19 +34283,19 @@
     ],
     "2018 Fermat Contest, Problem 9": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): PS = 180/15 = 12 and PU = 8, so TU = 6: area 12 times 6/2 = 36."
+      "Author estimate: a height from a right triangle."
     ],
     "2018 Fermat Contest, Problem 10": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): x lies between -1.5 and -1, so x^2 lies between 1 and 2.25: C."
+      "Author estimate: the square of a number below 1."
     ],
     "2018 Fermat Contest, Problem 11": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 8 red are 1/6 of the balls: 48 in all, 40 white."
+      "Author estimate: the part of the red balls."
     ],
     "2018 Fermat Contest, Problem 12": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): containing squares: 1 of side 1, 4 each of sides 2, 3, 4, and the whole grid: 14."
+      "Author estimate: squares sorted by size."
     ],
     "2018 Fermat Contest, Problem 13": [
       1200,
@@ -34307,11 +34307,11 @@
     ],
     "2018 Fermat Contest, Problem 15": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the products force rows {2, 4, 7}, {3, 5, 9}, {1, 6, 8} and columns 7 times 3 times 1, 2 times 9 times 6, 4 times 5 times 8: N = 6."
+      "Author estimate: prime factors that fix the places."
     ],
     "2018 Fermat Contest, Problem 16": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): R is the third vertex of an equilateral triangle on PQ, on either side: 2 places."
+      "Author estimate: two circles of equal radius."
     ],
     "2018 Fermat Contest, Problem 17": [
       1570,
@@ -34323,7 +34323,7 @@
     ],
     "2018 Fermat Contest, Problem 19": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): Peter gains 48 m in 3 minutes, 16 a minute; in 7 minutes he gains 112, so Radford is 112 - 30 = 82 m behind."
+      "Author estimate: the distance between two runners."
     ],
     "2018 Fermat Contest, Problem 20": [
       2050,
@@ -34351,15 +34351,15 @@
     ],
     "2017 Fermat Contest, Problem 1": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): (6 - 4) times 2017 = 4034. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a common factor."
     ],
     "2017 Fermat Contest, Problem 2": [
       620,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): count the shaded unit squares of the 8 by 8 grid: 49. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a grid without a row and a column."
     ],
     "2017 Fermat Contest, Problem 3": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 2 + 3 + 6 = 11, product 36. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: leaving one number out."
     ],
     "2017 Fermat Contest, Problem 4": [
       860,
@@ -34371,7 +34371,7 @@
     ],
     "2017 Fermat Contest, Problem 6": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): (5 + 9)/2 = 7, so (5 + x)/2 = 10 and (x + 9)/2 = 12: x = 15."
+      "Author estimate: means of pairs."
     ],
     "2017 Fermat Contest, Problem 7": [
       860,
@@ -34387,11 +34387,11 @@
     ],
     "2017 Fermat Contest, Problem 10": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): n + (n - 1) + (n - 2) + (n - 3) >= 100 gives n >= 26.5: 27."
+      "Author estimate: four numbers as close as possible."
     ],
     "2017 Fermat Contest, Problem 11": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 45% brought oranges, so 9 is 45% of 20."
+      "Author estimate: the rest as a percent."
     ],
     "2017 Fermat Contest, Problem 12": [
       1030,
@@ -34403,7 +34403,7 @@
     ],
     "2017 Fermat Contest, Problem 14": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): (3/2)(4/3)...(10/9) telescopes to 10/2 = 5."
+      "Author estimate: a product that collapses."
     ],
     "2017 Fermat Contest, Problem 15": [
       1390,
@@ -34415,7 +34415,7 @@
     ],
     "2017 Fermat Contest, Problem 17": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the base l by w has l + w = 10 and lw dividing 144: 2 by 8, 4 by 6 and 1 by 9 give heights 9, 6 and 16, sum 31."
+      "Author estimate: bases with a fixed perimeter."
     ],
     "2017 Fermat Contest, Problem 18": [
       1570,
@@ -34423,7 +34423,7 @@
     ],
     "2017 Fermat Contest, Problem 19": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the point (a, (24 - 3a)/8) needs |24 - 3a| = 8|a|: a = 24/11 or -24/5, sum -144/55."
+      "Author estimate: two lines through the origin."
     ],
     "2017 Fermat Contest, Problem 20": [
       1780,
@@ -34435,7 +34435,7 @@
     ],
     "2017 Fermat Contest, Problem 22": [
       2050,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): in a cross-section the sphere's centre is (12 - s, s) and the cone's side is 30x = 12z; its distance s from that side gives s = 4.84."
+      "Author estimate: a cross section through the axis."
     ],
     "2017 Fermat Contest, Problem 23": [
       2050,
@@ -34447,19 +34447,19 @@
     ],
     "2017 Fermat Contest, Problem 25": [
       2320,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): s = r^2 satisfies s^2 = 3s + 11, and s^3 - 2s^2 - 14s - 11 = (s + 1)(s^2 - 3s - 11) kills the first terms; s^5 = 499s + 1023 forces a = 23, b = 13, c = 121: 15339."
+      "Author estimate: high powers made small."
     ],
     "2016 Fermat Contest, Problem 1": [
       640,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): y = 6 and z = 18. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: one value after the other."
     ],
     "2016 Fermat Contest, Problem 2": [
       620,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): four base edges and four up to the apex: 8. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: counting the edges of a solid."
     ],
     "2016 Fermat Contest, Problem 3": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 20(1 + 16)/(20 times 16) = 17/16."
+      "Author estimate: cancelling a common factor."
     ],
     "2016 Fermat Contest, Problem 4": [
       860,
@@ -34467,15 +34467,15 @@
     ],
     "2016 Fermat Contest, Problem 5": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): R = 2Q - P = (7, 11)."
+      "Author estimate: the same step twice."
     ],
     "2016 Fermat Contest, Problem 6": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): a week has 10 + 5 times 2 = 20 messages: 80 in four weeks."
+      "Author estimate: messages for one week."
     ],
     "2016 Fermat Contest, Problem 7": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): -8 - 9 = -17."
+      "Author estimate: signs of powers."
     ],
     "2016 Fermat Contest, Problem 8": [
       1030,
@@ -34483,23 +34483,23 @@
     ],
     "2016 Fermat Contest, Problem 9": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 12 is 20% of 60, so x = 20 and 15% of 20 is 3."
+      "Author estimate: two percents."
     ],
     "2016 Fermat Contest, Problem 10": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the midpoint square has side sqrt 2 and area 2 against 4: 1 : 2."
+      "Author estimate: a square in a square."
     ],
     "2016 Fermat Contest, Problem 11": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): PS = 5, so PQ = 16 and QR = 20: 11 + 13 + 20 = 44."
+      "Author estimate: two right triangles."
     ],
     "2016 Fermat Contest, Problem 12": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 128 = 2^7 has square divisors 4, 16, 64 above 1: 3."
+      "Author estimate: divisors that are squares."
     ],
     "2016 Fermat Contest, Problem 13": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 2(2x - 3) = 4x + 4x - 3 gives x = -3/4."
+      "Author estimate: the middle of three terms."
     ],
     "2016 Fermat Contest, Problem 14": [
       1200,
@@ -34507,11 +34507,11 @@
     ],
     "2016 Fermat Contest, Problem 15": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 10 km at 12 km/h take 50 minutes, leaving 40 minutes for 6 km: 9 km/h."
+      "Author estimate: the time that is left."
     ],
     "2016 Fermat Contest, Problem 16": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the roots sum to -12: -30."
+      "Author estimate: the sum of the solutions."
     ],
     "2016 Fermat Contest, Problem 17": [
       1370,
@@ -34527,7 +34527,7 @@
     ],
     "2016 Fermat Contest, Problem 20": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): angle YWV = 55, so Q'WY = 125 - 55 = 70, and R'Y parallel to Q'W gives R'YW = 110 = PYV."
+      "Author estimate: a fold keeps angles."
     ],
     "2016 Fermat Contest, Problem 21": [
       1930,
@@ -34539,7 +34539,7 @@
     ],
     "2016 Fermat Contest, Problem 23": [
       2220,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the angles round the central coin add to 180 on each side: with sin = 3/5 and cos = 2/5 the remaining angle is about 39.84, and 2/(r + 2) = cos 39.84 gives r = 0.605."
+      "Author estimate: angles around one centre."
     ],
     "2016 Fermat Contest, Problem 24": [
       2140,
@@ -34551,23 +34551,23 @@
     ],
     "2015 Fermat Contest, Problem 1": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the five numbers centre on 10. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the middle of five numbers."
     ],
     "2015 Fermat Contest, Problem 2": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 10/5 = 2. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: one fraction."
     ],
     "2015 Fermat Contest, Problem 3": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the round trip is 10 gaps and 70% is 7: out 5 and back 2, at S."
+      "Author estimate: parts of a way there and back."
     ],
     "2015 Fermat Contest, Problem 4": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): (-6)^2 = 36."
+      "Author estimate: the square of a negative number."
     ],
     "2015 Fermat Contest, Problem 5": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the fourth corner is (7, -2)."
+      "Author estimate: the fourth corner of a rectangle."
     ],
     "2015 Fermat Contest, Problem 6": [
       1200,
@@ -34595,7 +34595,7 @@
     ],
     "2015 Fermat Contest, Problem 12": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): cos theta = (1/2)/(sqrt 2/2) = sqrt 2/2: 45 degrees."
+      "Author estimate: cosines of known angles."
     ],
     "2015 Fermat Contest, Problem 13": [
       1120,
@@ -34607,11 +34607,11 @@
     ],
     "2015 Fermat Contest, Problem 15": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): c + w = 45 and 4c - w = 135 give c = 36: 9 wrong."
+      "Author estimate: points for two kinds of answers."
     ],
     "2015 Fermat Contest, Problem 16": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): R is on the circle with diameter PQ, so t^2 = 4 times 16: t = 8."
+      "Author estimate: the height over a diameter."
     ],
     "2015 Fermat Contest, Problem 17": [
       1200,
@@ -34635,7 +34635,7 @@
     ],
     "2015 Fermat Contest, Problem 22": [
       2050,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): with a = b - d and c = b + d the terms are 4b - 3d, 4b + d, 4b + 2d, and the geometric condition gives d = -12b/7; then abc = -95b^3/49 = 17955, so b = -21, d = 36: -57, -21, 15, sum -63."
+      "Author estimate: two sequences with one letter."
     ],
     "2015 Fermat Contest, Problem 23": [
       2050,
@@ -34643,7 +34643,7 @@
     ],
     "2015 Fermat Contest, Problem 24": [
       2220,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the upper centre is 65 from the square's top corner, so 33 to its right; the lower centre (279 + r, r) is r + 65 from it: r^2 - 866r + 109089 = 0, r = 153."
+      "Author estimate: coordinates of two centres."
     ],
     "2015 Fermat Contest, Problem 25": [
       2400,
@@ -34651,15 +34651,15 @@
     ],
     "2014 Fermat Contest, Problem 1": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): (15 - 9)/3 = 2. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the order of operations."
     ],
     "2014 Fermat Contest, Problem 2": [
       620,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 1000 < 2014 < 10000, that is between 10^3 and 10^4. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the size of a number."
     ],
     "2014 Fermat Contest, Problem 3": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): (2)(-2) = -4."
+      "Author estimate: terms that cancel."
     ],
     "2014 Fermat Contest, Problem 4": [
       1030,
@@ -34667,15 +34667,15 @@
     ],
     "2014 Fermat Contest, Problem 5": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the side 3 is a radius: 9 pi."
+      "Author estimate: a side as a radius."
     ],
     "2014 Fermat Contest, Problem 6": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): N = 32, and 75% of 32 is 24."
+      "Author estimate: half and three quarters."
     ],
     "2014 Fermat Contest, Problem 7": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): angle PRQ = x and angle PQR = 2x (the two marked parts), so x + 2x + 30 = 180: x = 50."
+      "Author estimate: the angle sum with one letter."
     ],
     "2014 Fermat Contest, Problem 8": [
       860,
@@ -34683,11 +34683,11 @@
     ],
     "2014 Fermat Contest, Problem 9": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): TU spans 8 across and 8 - 1 - 1 = 6 up: 10."
+      "Author estimate: one step across and one up."
     ],
     "2014 Fermat Contest, Problem 10": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): a half turn about 1 sends [-2, 3] to [-1, 4]."
+      "Author estimate: half a turn on a line."
     ],
     "2014 Fermat Contest, Problem 11": [
       1030,
@@ -34703,7 +34703,7 @@
     ],
     "2014 Fermat Contest, Problem 14": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 100w - 20(70 - w) = 5440: w = 57."
+      "Author estimate: money for two kinds of days."
     ],
     "2014 Fermat Contest, Problem 15": [
       1030,
@@ -34711,11 +34711,11 @@
     ],
     "2014 Fermat Contest, Problem 16": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): in 5 hours at most 400 km: the largest palindrome by 14231 is 14141, 310 km, 62 km/h."
+      "Author estimate: the largest palindrome in a range."
     ],
     "2014 Fermat Contest, Problem 17": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 75n + 15 + 3(n - 3) = 78.3n: n = 20."
+      "Author estimate: two totals compared."
     ],
     "2014 Fermat Contest, Problem 18": [
       1570,
@@ -34723,7 +34723,7 @@
     ],
     "2014 Fermat Contest, Problem 19": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the digits may include 0: the largest sum is 2556 (9, 8, 7 in the hundreds) and the smallest 711 (1, 2, 3 hundreds, 0, 4, 5 tens): 1845."
+      "Author estimate: digits in the best places."
     ],
     "2014 Fermat Contest, Problem 20": [
       1370,
@@ -34731,19 +34731,19 @@
     ],
     "2014 Fermat Contest, Problem 21": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): each step keeps 4/5 of the peanuts: 10 times 16/25 = 6.4 kg, raisins 3.6: 16 : 9."
+      "Author estimate: a mixture after two steps."
     ],
     "2014 Fermat Contest, Problem 22": [
       1930,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): adding the two trips, each hill is crossed once each way: 1/99 + 1/63 = 2/77, the same as two flat crossings, so 2D/77 = 8 hours: D = 308."
+      "Author estimate: both ways added."
     ],
     "2014 Fermat Contest, Problem 23": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the area is 7500, so the height from P to QR is 120; the top three sections take 3/4 of the area, a similar triangle of height 120 sqrt 3/2: h = 120 - 103.9 = 16.1."
+      "Author estimate: areas of similar triangles."
     ],
     "2014 Fermat Contest, Problem 24": [
       1930,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 8! - 3 times 7! + 3 times 6! - 5! = 27240."
+      "Author estimate: too many ways taken away."
     ],
     "2014 Fermat Contest, Problem 25": [
       2320,
@@ -34751,7 +34751,7 @@
     ],
     "2013 Fermat Contest, Problem 1": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): (100 + 36)/2 = 68. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: two squares and a half."
     ],
     "2013 Fermat Contest, Problem 2": [
       620,
@@ -34759,7 +34759,7 @@
     ],
     "2013 Fermat Contest, Problem 3": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): angle TPQ = 60 and QPR = 45 (the diagonal): 105."
+      "Author estimate: two known angles."
     ],
     "2013 Fermat Contest, Problem 4": [
       640,
@@ -34767,11 +34767,11 @@
     ],
     "2013 Fermat Contest, Problem 5": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): WS = 15 - 10 = 5, so WR = 5 + 30 = 35."
+      "Author estimate: two lengths that overlap."
     ],
     "2013 Fermat Contest, Problem 6": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 22 + 3z = 40: z = 6."
+      "Author estimate: putting in two numbers."
     ],
     "2013 Fermat Contest, Problem 7": [
       1030,
@@ -34783,19 +34783,19 @@
     ],
     "2013 Fermat Contest, Problem 9": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): savings 64 + 8 = 72 on 400: 18%."
+      "Author estimate: two savings and one total."
     ],
     "2013 Fermat Contest, Problem 10": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): PMNS is s by s/2 with perimeter 3s = 36: s = 12, area 144."
+      "Author estimate: half of a square."
     ],
     "2013 Fermat Contest, Problem 11": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 60 pages on Monday and 4/15 of the 240 left, 64, on Tuesday: 124."
+      "Author estimate: a fraction of the rest."
     ],
     "2013 Fermat Contest, Problem 12": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): m^4 > 100 needs |m| >= 5: 6 of 10, 3/5."
+      "Author estimate: powers and signs."
     ],
     "2013 Fermat Contest, Problem 13": [
       1030,
@@ -34803,7 +34803,7 @@
     ],
     "2013 Fermat Contest, Problem 14": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): students give 3/5 of 75% = 45%, so parents to students is 25 : 45 = 5 : 9."
+      "Author estimate: a ratio of parts."
     ],
     "2013 Fermat Contest, Problem 15": [
       1370,
@@ -34811,11 +34811,11 @@
     ],
     "2013 Fermat Contest, Problem 16": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): squares of side sqrt 2 in a 5 by 12 array: QS = 13 sqrt 2, about 18.4."
+      "Author estimate: a diagonal measured in squares."
     ],
     "2013 Fermat Contest, Problem 17": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the sums of two of five consecutive integers differ by at most 6, so p, q are the largest and s, t the smallest: n = 28 and r = 30."
+      "Author estimate: five integers around their middle."
     ],
     "2013 Fermat Contest, Problem 18": [
       1370,
@@ -34831,7 +34831,7 @@
     ],
     "2013 Fermat Contest, Problem 21": [
       1930,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): with A1 x by y, A2 is 3x by 4y/3 and A3 is 3x/2 by 10y/3; the width 9x/2 = 45 gives x = 10 and the fences 360 give y = 15: 150."
+      "Author estimate: areas that give the lengths."
     ],
     "2013 Fermat Contest, Problem 22": [
       1570,
@@ -34855,39 +34855,39 @@
     ],
     "2012 Fermat Contest, Problem 2": [
       670,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 5 = 6 - x: x = 1. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a small equation."
     ],
     "2012 Fermat Contest, Problem 3": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): angle HFG = 180 - 110 = 70 = angle HGF, so x = 180 - 140 = 40."
+      "Author estimate: a line and an isosceles triangle."
     ],
     "2012 Fermat Contest, Problem 4": [
       620,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): (4/3)(5/4) = 5/3. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: two sums multiplied."
     ],
     "2012 Fermat Contest, Problem 5": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): MQR has legs s/2 and s: s^2/4 = 100, so the square is 400."
+      "Author estimate: a quarter of a square."
     ],
     "2012 Fermat Contest, Problem 6": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): a + (a + 6) + (a + 12) + (a + 18) = 120 gives a = 21: 39."
+      "Author estimate: four numbers around their mean."
     ],
     "2012 Fermat Contest, Problem 7": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): five squares in a row make a 5s by s rectangle: 12s = 48, s = 4, area 80."
+      "Author estimate: a perimeter in squares."
     ],
     "2012 Fermat Contest, Problem 8": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): v = 6: 7 - (-1) = 8."
+      "Author estimate: terms that cancel."
     ],
     "2012 Fermat Contest, Problem 9": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): both were 150 cm; Sally grew 30 and Mary 15: 165."
+      "Author estimate: back to the first height."
     ],
     "2012 Fermat Contest, Problem 10": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 2^(a + b) = 2^6, so the mean is 3."
+      "Author estimate: a sum of exponents."
     ],
     "2012 Fermat Contest, Problem 11": [
       1030,
@@ -34895,7 +34895,7 @@
     ],
     "2012 Fermat Contest, Problem 12": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): QUR and SUR take 120 of the angle round U, and the three congruent isosceles triangles share 240, so each apex is 80 and its base angles 50."
+      "Author estimate: angles around one point."
     ],
     "2012 Fermat Contest, Problem 13": [
       1120,
@@ -34907,11 +34907,11 @@
     ],
     "2012 Fermat Contest, Problem 15": [
       1100,
-      "Solved again on 2026-12-24 and rated against AMC problems. Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): layers 5 by 7, 4 by 6, 3 by 5, 2 by 4, 1 by 3: 35 + 24 + 15 + 8 + 3 = 85."
+      "Author estimate: layers that get smaller."
     ],
     "2012 Fermat Contest, Problem 16": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 18 men must be 40%, so 45 people: 15 more women."
+      "Author estimate: the number of men stays."
     ],
     "2012 Fermat Contest, Problem 17": [
       1200,
@@ -34923,11 +34923,11 @@
     ],
     "2012 Fermat Contest, Problem 19": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the parallelogram on vectors (1, 4) and (4, 1) has area |1 - 16| = 15."
+      "Author estimate: an area from coordinates."
     ],
     "2012 Fermat Contest, Problem 20": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): Sarah runs 95 while Katie runs 100, so while Katie runs 105, Sarah runs 99.75: 0.25 m behind."
+      "Author estimate: the ratio of two speeds."
     ],
     "2012 Fermat Contest, Problem 21": [
       1570,
@@ -34943,23 +34943,23 @@
     ],
     "2012 Fermat Contest, Problem 24": [
       2140,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): QR = 4, RS = 2 and ST = sqrt 3 with angles 90 at T and 150 at S; the largest circle touches three sides, and tangent lengths r/tan(half angle) along them give r about 1.10."
+      "Author estimate: which sides stop the circle."
     ],
     "2012 Fermat Contest, Problem 25": [
       2320,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): doubling a 3, 4, 5, 6 contributes 6, 8, 1, 3 to the digit sum; the two sums give y + z = 100 and 3w + 4x + z = 400, which bound the numbers of digits of the largest and smallest N: the product has 408 digits."
+      "Author estimate: carries, then two counts of digits."
     ],
     "2011 Fermat Contest, Problem 1": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 20/29. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the order of operations."
     ],
     "2011 Fermat Contest, Problem 2": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): (7 times 77 + 77)/77 = 8. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: cancelling y."
     ],
     "2011 Fermat Contest, Problem 3": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the other side is 192/24 = 8: perimeter 64."
+      "Author estimate: a side from an area."
     ],
     "2011 Fermat Contest, Problem 4": [
       860,
@@ -34967,11 +34967,11 @@
     ],
     "2011 Fermat Contest, Problem 5": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): angle QST = 40, angle PSR = 60, so x = 180 - 60 - 40 = 80."
+      "Author estimate: three angles on a line."
     ],
     "2011 Fermat Contest, Problem 6": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 8 + 9 + 10 = 27: product 720."
+      "Author estimate: the middle of three integers."
     ],
     "2011 Fermat Contest, Problem 7": [
       880,
@@ -34987,7 +34987,7 @@
     ],
     "2011 Fermat Contest, Problem 10": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): QR = 2 + 9 = 11 is the side, so the shaded rectangle is 6 - 2 = 4 high and 8 - (11 - 10) = 7 wide: 28."
+      "Author estimate: sides by subtracting."
     ],
     "2011 Fermat Contest, Problem 11": [
       1030,
@@ -34999,7 +34999,7 @@
     ],
     "2011 Fermat Contest, Problem 13": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): Xavier has 30 and the other two 20, with Y = Z + 4: Z = 8."
+      "Author estimate: a ratio, then a difference."
     ],
     "2011 Fermat Contest, Problem 14": [
       1200,
@@ -35007,11 +35007,11 @@
     ],
     "2011 Fermat Contest, Problem 15": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): n^2 - m^2 = n + m = 2m + 1 > 20 needs m >= 10: 100 + 121 = 221."
+      "Author estimate: a difference of neighbouring squares."
     ],
     "2011 Fermat Contest, Problem 16": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): XYZ is similar to the big triangle with legs PR = 4h and RQ = 3w, so 3w/(4h) = YZ/XY = 2: h/w = 3/8."
+      "Author estimate: the slope of one line."
     ],
     "2011 Fermat Contest, Problem 17": [
       1030,
@@ -35019,11 +35019,11 @@
     ],
     "2011 Fermat Contest, Problem 18": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): each cut halves an isosceles right triangle through its right angle, so the longest edge shrinks by sqrt 2 per cut: 4 sqrt 2 after the first cut, then 4, 2 sqrt 2, 2."
+      "Author estimate: right triangles cut in half."
     ],
     "2011 Fermat Contest, Problem 19": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): PQ = 6 and OQ = R - 4, so R^2 = 36 + (R - 4)^2: R = 6.5."
+      "Author estimate: a chord and the part beyond it."
     ],
     "2011 Fermat Contest, Problem 20": [
       1570,
@@ -35031,11 +35031,11 @@
     ],
     "2011 Fermat Contest, Problem 21": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): row 28 runs from 379 to 406 and contains 400: 28 times (379 + 406)/2 = 10990."
+      "Author estimate: the row of a number."
     ],
     "2011 Fermat Contest, Problem 22": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): (p + 1/q)/(1/p + q) = p/q = 17, so p = 17q and 18q <= 100: q = 1 to 5."
+      "Author estimate: a fraction that simplifies."
     ],
     "2011 Fermat Contest, Problem 23": [
       2050,
@@ -35043,27 +35043,27 @@
     ],
     "2011 Fermat Contest, Problem 24": [
       1930,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): w + x = 1 and w + y = 2; either x + y = 3 and w + z = 4 (z = 4) or w + z = 3 and x + y = 4 (z = 3.5), both with distinct sums: 15/2."
+      "Author estimate: the order of six sums."
     ],
     "2011 Fermat Contest, Problem 25": [
       2220,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the critical points lie on the end circles, centred 5 from the middle along the diagonal; requiring each point (with distance m from the centre line in the face direction and height z) to satisfy z <= H(1 - m/10) gives H about 22.07."
+      "Author estimate: the tightest point of a circle."
     ],
     "2010 Fermat Contest, Problem 1": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 1/2 + 1/2 + 1/3 + 1/3 + 1/3 = 2. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: two whole numbers from fractions."
     ],
     "2010 Fermat Contest, Problem 2": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 2% of 1 is 2/100. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: what percent means."
     ],
     "2010 Fermat Contest, Problem 3": [
       700,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): PQ = 1, QR = 2 and RS = 6: 9."
+      "Author estimate: three lengths in a row."
     ],
     "2010 Fermat Contest, Problem 4": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): (3 + 24)/3 = 9."
+      "Author estimate: putting in a negative number."
     ],
     "2010 Fermat Contest, Problem 5": [
       860,
@@ -35079,11 +35079,11 @@
     ],
     "2010 Fermat Contest, Problem 8": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): half of 2/3 plus half of 2/4: 1/3 + 1/4 = 7/12."
+      "Author estimate: parts of two halves."
     ],
     "2010 Fermat Contest, Problem 9": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 5 times 4 + 4 times 3 = 32."
+      "Author estimate: a rule used twice."
     ],
     "2010 Fermat Contest, Problem 10": [
       1030,
@@ -35099,7 +35099,7 @@
     ],
     "2010 Fermat Contest, Problem 13": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 3800 - 3200 = 600 over ten numbers: 60."
+      "Author estimate: a total without a part."
     ],
     "2010 Fermat Contest, Problem 14": [
       1200,
@@ -35119,7 +35119,7 @@
     ],
     "2010 Fermat Contest, Problem 18": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): opposite rectangles in a 2 by 2 split have equal perimeter sums: W + Z = X + Y, so Z = 6."
+      "Author estimate: opposite rectangles."
     ],
     "2010 Fermat Contest, Problem 19": [
       1780,
@@ -35127,7 +35127,7 @@
     ],
     "2010 Fermat Contest, Problem 20": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): distances to opposite sides sum to 5, so they pair as {1, 4} and {2, 3}; choosing which pair is horizontal and the order in each: 2 times 2 times 2 = 8."
+      "Author estimate: distances in pairs."
     ],
     "2010 Fermat Contest, Problem 21": [
       1570,
@@ -35135,7 +35135,7 @@
     ],
     "2010 Fermat Contest, Problem 22": [
       2050,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): QS = 25 is an edge; P and R are 12 from it, at 16 and 9 along it from Q, in perpendicular faces: PR = sqrt(7^2 + 12^2 + 12^2) = sqrt 337, about 18.4."
+      "Author estimate: three perpendicular steps."
     ],
     "2010 Fermat Contest, Problem 23": [
       2050,
@@ -35151,11 +35151,11 @@
     ],
     "2009 Fermat Contest, Problem 1": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 3 + 27 = 30. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: one power and a sum."
     ],
     "2009 Fermat Contest, Problem 2": [
       620,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 14 = x + 5: 9. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a small equation."
     ],
     "2009 Fermat Contest, Problem 3": [
       1030,
@@ -35163,7 +35163,7 @@
     ],
     "2009 Fermat Contest, Problem 4": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 2/3 + 3/5 = 19/15."
+      "Author estimate: roots of fractions of squares."
     ],
     "2009 Fermat Contest, Problem 5": [
       860,
@@ -35171,7 +35171,7 @@
     ],
     "2009 Fermat Contest, Problem 6": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): count the cubes removed from the visible front of the 4 by 4 by 4 stack: 64 - 18 = 46."
+      "Author estimate: the missing cubes column by column."
     ],
     "2009 Fermat Contest, Problem 7": [
       860,
@@ -35183,11 +35183,11 @@
     ],
     "2009 Fermat Contest, Problem 9": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): each move takes a spade out of one overfull row and column into one short row and column; the counts need at least 3 moves, and 3 suffice."
+      "Author estimate: a bound and an example."
     ],
     "2009 Fermat Contest, Problem 10": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the top drops from 24 to 20, so the foot moves from 7 to 15: 8 m."
+      "Author estimate: two right triangles with one ladder."
     ],
     "2009 Fermat Contest, Problem 11": [
       1200,
@@ -35207,7 +35207,7 @@
     ],
     "2009 Fermat Contest, Problem 15": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 90% of the present plus 10% of the absent: 81 + 1 = 82%."
+      "Author estimate: percents of two groups."
     ],
     "2009 Fermat Contest, Problem 16": [
       1370,
@@ -35215,7 +35215,7 @@
     ],
     "2009 Fermat Contest, Problem 17": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): r(pi + 2) = 20 gives r = 3.89 and area pi r^2/2 = 23.8."
+      "Author estimate: a radius from a perimeter."
     ],
     "2009 Fermat Contest, Problem 18": [
       1370,
@@ -35227,7 +35227,7 @@
     ],
     "2009 Fermat Contest, Problem 20": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the square has side sqrt pi, so O is sqrt pi/2 from the side: PQ = 2 sqrt(1 - pi/4) = sqrt(4 - pi)."
+      "Author estimate: a chord at half the side."
     ],
     "2009 Fermat Contest, Problem 21": [
       1570,
@@ -35247,7 +35247,7 @@
     ],
     "2009 Fermat Contest, Problem 25": [
       2220,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): each circle's plane meets the base plane in a side of an equilateral triangle with the tangency points at the midpoints; the tilt of 45 degrees and radius 10 place the contact points on a circle of radius about 7.3."
+      "Author estimate: coordinates and one symmetry."
     ],
     "2008 Fermat Contest, Problem 1": [
       590,

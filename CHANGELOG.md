@@ -4,6 +4,12 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 
 **Solutions for the BmMT problems of 2012 to 2019 (Claude, 2026-12-27; asked for by the owner).** The 89 problems of the BmMT Individual rounds of 2012 to 2019 that had no solution now have a brief one, with a Mark your mistake follow-up and a review register entry. Six stored answers did not agree with a second solving and were corrected, each with a note: 2012 Problem 7 (35), 2014 Problems 11 (180), 13 (7/36) and 18 (1/4), 2017 Problems 2 (9.6) and 19 (√3/3). The official papers could not be opened from here, so these six are still to be compared with them. 12 new figures. No rating was changed.
 
+**Brief solutions for Fermat 2019 to 2022 (Claude, 2026-12-27; asked for by the owner).** 50 Fermat problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11. Every answer key holds. No rating changed.
+
+**Brief solutions for Fermat 2014 to 2018 (Claude, 2026-12-27; asked for by the owner).** 64 Fermat problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11. 2015 Fermat 5 has a new figure. Every answer key holds. No rating changed.
+
+**Brief solutions for Fermat 2009 to 2013 (Claude, 2026-12-27; asked for by the owner).** 63 Fermat problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11. 2013 Fermat 10 has a new figure. Every answer key holds. No rating changed.
+
 **Solutions for 70 BmMT problems (2021 to 2025) (Claude, 2026-12-27; asked for by the owner).** The 70 problems of the BmMT Individual rounds of 2021 to 2025 that had no solution now have a brief one, with a Mark your mistake follow-up and a review register entry. All stored answers agree with a second solving. 8 new figures. No rating was changed.
 
 **Brief solutions for Fermat 2004 to 2008 (Claude, 2026-12-27; asked for by the owner).** 71 Fermat problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, and two of them have a new figure. The figure of 2003 Fermat 22 no longer shows the word MISMATCH in its caption. Every answer key holds. No rating changed.
