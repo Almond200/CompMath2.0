@@ -127798,5 +127798,2023 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2004-fermat-contest-1": {
+    "insight": "Work out the bottom first.",
+    "check": "10(11 - 10) = 10.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The bottom",
+          "task": "110 minus 100."
+        },
+        "carelessness": {
+          "label": "The square",
+          "task": "Only the 10 is squared."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 12 in place of 11."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-2": {
+    "practiceCard": "exponent-laws",
+    "insight": "Work out the powers first.",
+    "check": "9 * 9 = 81.",
+    "diagnostic": {
+      "question": "Which step in computing the root needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The powers",
+          "task": "1, 16 and 64.",
+          "card": "exponent-laws"
+        },
+        "concept": {
+          "label": "The root",
+          "task": "Add first."
+        },
+        "carelessness": {
+          "label": "4^0",
+          "task": "It is 1, not 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the root of 9^0 + 9^1 + 9^2 + 9 - 3^2, or show that it is the root of 91."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-3": {
+    "insight": "Work out both values first.",
+    "check": "Term by term: 1 - 1 + 1 = 1.",
+    "diagnostic": {
+      "question": "Which step in computing the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both values",
+          "task": "From left to right."
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "4 minus 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 3 - 5 + 7 for x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-4": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "Find the mass of the whole loaf.",
+    "check": "One piece has 72 cubic centimetres, and 2 * 72 = 144.",
+    "diagnostic": {
+      "question": "Which step in finding the mass needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The volume",
+          "task": "Multiply the edges.",
+          "card": "prism-pyramid-volumes"
+        },
+        "concept": {
+          "label": "The mass",
+          "task": "2 g for each cubic centimetre."
+        },
+        "carelessness": {
+          "label": "72",
+          "task": "This is the volume of one piece."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 30 pieces."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-5": {
+    "insight": "Work out the left side.",
+    "check": "1/(30 + 5) = 1/35.",
+    "diagnostic": {
+      "question": "Which step in solving for x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The left side",
+          "task": "5 times 7 at the bottom."
+        },
+        "concept": {
+          "label": "Compare",
+          "task": "x + 5 is 35."
+        },
+        "carelessness": {
+          "label": "35",
+          "task": "This is x + 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with x - 5 at the bottom."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-6": {
+    "insight": "Go to one third of a jug first.",
+    "check": "36 cans are 12 times 3 cans, and 12 * 2/3 = 8.",
+    "diagnostic": {
+      "question": "Which step in finding the cans needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One third",
+          "task": "Half of 3 cans."
+        },
+        "concept": {
+          "label": "One jug",
+          "task": "Three times as many."
+        },
+        "carelessness": {
+          "label": "16",
+          "task": "This multiplies by 2/3 instead of dividing."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how many jugs 27 cans fill."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-8": {
+    "practiceCard": "reading-graphs",
+    "insight": "The line starts at 10 L, not at 0.",
+    "check": "40 * 0.915 = 36.60.",
+    "diagnostic": {
+      "question": "Which step in reading the graph needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The litres",
+          "task": "50 minus 10.",
+          "card": "reading-graphs"
+        },
+        "concept": {
+          "label": "The price",
+          "task": "Dollars over litres."
+        },
+        "carelessness": {
+          "label": "73.2",
+          "task": "This divides by 50."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the cost of 25 L."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-9": {
+    "practiceCard": "percent-change",
+    "insight": "The minus sign means that the town gets smaller.",
+    "check": "22000 - 10400 = 11600.",
+    "diagnostic": {
+      "question": "Which step in finding both populations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Growth",
+          "task": "Add 400.",
+          "card": "percent-change"
+        },
+        "concept": {
+          "label": "Loss",
+          "task": "Take 3000 away."
+        },
+        "carelessness": {
+          "label": "17600",
+          "task": "This adds the 3000."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the percent change of both towns together."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-11": {
+    "insight": "The square of a number between -1 and 1 is nearer to 0.",
+    "check": "The letter b is on the other side of x.",
+    "diagnostic": {
+      "question": "Which step in placing the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The size",
+          "task": "The square is smaller than 0.6."
+        },
+        "concept": {
+          "label": "The sign",
+          "task": "The minus is not squared."
+        },
+        "carelessness": {
+          "label": "d",
+          "task": "This would be x^2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Place the cube of x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-12": {
+    "practiceCard": "distance-midpoint",
+    "insight": "S is three quarters of the way.",
+    "check": "R = (10, 5), and the middle of R and Q is (14, 7).",
+    "diagnostic": {
+      "question": "Which step in finding Q needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The part",
+          "task": "PS is three of four equal parts."
+        },
+        "starting": {
+          "label": "One part",
+          "task": "A third of the step from P to S."
+        },
+        "concept": {
+          "label": "Q",
+          "task": "One more part from S.",
+          "card": "distance-midpoint"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find P if Q = (20, 0) and S = (14, 3)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-14": {
+    "practiceCard": "altitude-hypotenuse",
+    "insight": "Write the area of the triangle in two ways.",
+    "check": "AE = 1.8, and 1.8^2 + 2.4^2 = 9.",
+    "diagnostic": {
+      "question": "Which step in finding the height needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The height",
+          "task": "It is as long as AD."
+        },
+        "starting": {
+          "label": "The hypotenuse",
+          "task": "3, 4, 5."
+        },
+        "concept": {
+          "label": "The area",
+          "task": "Two ways.",
+          "card": "altitude-hypotenuse"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find AE and EB."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-16": {
+    "practiceCard": "circle-basics",
+    "insight": "Add the overlap to both sides.",
+    "check": "3.1416 * 2.76^2 is about 23.9.",
+    "diagnostic": {
+      "question": "Which step in comparing the areas needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The overlap",
+          "task": "It belongs to both."
+        },
+        "starting": {
+          "label": "The triangle",
+          "task": "Its legs are 6 and 8."
+        },
+        "concept": {
+          "label": "The radius",
+          "task": "Solve for r.",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a square with the side 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-17": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Write the difference in more than one way.",
+    "check": "2, 8, 14, 20.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two differences",
+          "task": "y - x and 3x.",
+          "card": "arithmetic-series"
+        },
+        "concept": {
+          "label": "The fourth term",
+          "task": "Compare 9x + 2 with 10x."
+        },
+        "carelessness": {
+          "label": "x",
+          "task": "2 is not the answer."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the 100th term."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-19": {
+    "insight": "Count all income in full prices.",
+    "check": "890 * 80.90 = 72001.",
+    "diagnostic": {
+      "question": "Which step in setting up the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The copies",
+          "task": "600, 400 and 200."
+        },
+        "concept": {
+          "label": "The prices",
+          "task": "60% and 25% of p."
+        },
+        "carelessness": {
+          "label": "Off",
+          "task": "75% off leaves 25%."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the average price of a copy."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-21": {
+    "practiceCard": "work-rates",
+    "insight": "Add the parts that both paint.",
+    "check": "For B = J = 3: t = 12/6 = 2, so he paints 2/3 and she 1/3.",
+    "diagnostic": {
+      "question": "Which step in setting up the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parts",
+          "task": "Time over the time for the whole line.",
+          "card": "work-rates"
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "Multiply by BJ."
+        },
+        "carelessness": {
+          "label": "Jill's time",
+          "task": "She works one hour less, not more."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find an expression for Jill's hours."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-23": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "Cut the triangle along AP.",
+    "check": "s = 32.5 * 65/25 = 84.5, and 1/2 * 84.5 * 60 = 2535.",
+    "diagnostic": {
+      "question": "Which step in finding the height needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Two triangles",
+          "task": "Add their areas over the equal sides.",
+          "card": "triangle-area-standard"
+        },
+        "starting": {
+          "label": "The foot F",
+          "task": "25, 60, 65 is a right triangle."
+        },
+        "concept": {
+          "label": "The height from A",
+          "task": "Use similar triangles."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find BP."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-25": {
+    "practiceCard": "space-diagonal",
+    "insight": "Find the height at which the cone is just wide enough.",
+    "check": "The distance is about 12.96, and at the upper three corners the cone is 2.74 wide, more than 2.45.",
+    "diagnostic": {
+      "question": "Which step in finding the touching corners needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The corners",
+          "task": "Which height do they have above L?",
+          "card": "space-diagonal"
+        },
+        "starting": {
+          "label": "The distance from the axis",
+          "task": "Use a right triangle with an edge."
+        },
+        "concept": {
+          "label": "The cone",
+          "task": "Its radius is a sixth of the height."
+        },
+        "carelessness": {
+          "label": "The touching point",
+          "task": "L itself is lower by root 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a cube with the edge 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-1": {
+    "insight": "Do the bracket first.",
+    "check": "165/10 = 16.5.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The bracket",
+          "task": "150 over 10."
+        },
+        "concept": {
+          "label": "The fraction",
+          "task": "165 over 10."
+        },
+        "carelessness": {
+          "label": "Only one part",
+          "task": "The bottom divides the whole top."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with minus at the top."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-2": {
+    "insight": "Reduce 3/9.",
+    "check": "9/18 - 6/18 + 6/18 = 9/18.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reduce",
+          "task": "3/9 is 1/3."
+        },
+        "carelessness": {
+          "label": "The order",
+          "task": "Don't add 1/3 and 3/9 first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 2/9 in place of 3/9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-5": {
+    "insight": "Equal ways mean equal turns.",
+    "check": "Two quarter turns in the same direction are half a turn, whichever direction it is.",
+    "diagnostic": {
+      "question": "Which step in following the turn needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first way",
+          "task": "Compare the F at P and at Q."
+        },
+        "concept": {
+          "label": "The second way",
+          "task": "Turn by the same amount again."
+        },
+        "carelessness": {
+          "label": "Turned or reflected",
+          "task": "Choice (B) is the F in a mirror."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the coin after a third such way."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-8": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Each of the oldest three is 4 years older than one of the youngest three.",
+    "check": "42 + 3 * 4 = 54.",
+    "diagnostic": {
+      "question": "Which step in finding the ages needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The middle one",
+          "task": "42 over 3.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "The oldest three",
+          "task": "Go up by 4 for each."
+        },
+        "carelessness": {
+          "label": "3 years",
+          "task": "From the first to the fifth it is 4 years."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the sum of all seven ages."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-10": {
+    "insight": "Double both sides.",
+    "check": "For Q = 100: P = 40, and half of 40 is 20.",
+    "diagnostic": {
+      "question": "Which step in comparing the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The equation",
+          "task": "Write percents as decimals."
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "Multiply by 2."
+        },
+        "carelessness": {
+          "label": "250%",
+          "task": "This is Q as a percent of P."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find Q as a percent of P."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-11": {
+    "insight": "Find the sides one after the other.",
+    "check": "The areas 36 + 25 + 1 + 49 + 16 + 16 = 143 = 11 * 13.",
+    "diagnostic": {
+      "question": "Which step in finding the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The small square",
+          "task": "The difference of 6 and 5."
+        },
+        "concept": {
+          "label": "The others",
+          "task": "7 and 4."
+        },
+        "recognition": {
+          "label": "The check",
+          "task": "The upper and the lower side are equally long."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the areas 64 and 49."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-13": {
+    "insight": "Ask where the centre must be if three sides are touched.",
+    "check": "Two different bisectors of the hexagon meet only in the middle.",
+    "diagnostic": {
+      "question": "Which step in finding the centre needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two sides",
+          "task": "A circle in a corner works."
+        },
+        "recognition": {
+          "label": "Three sides",
+          "task": "The centre is on two bisectors."
+        },
+        "concept": {
+          "label": "The middle",
+          "task": "There the distance to all sides is the same."
+        },
+        "carelessness": {
+          "label": "A guess",
+          "task": "Three sides look possible, but the circle would grow to all six."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a square."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-14": {
+    "insight": "Write both cubs as fractions of the lioness.",
+    "check": "42 - 28 = 14.",
+    "diagnostic": {
+      "question": "Which step in setting up the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The cubs",
+          "task": "A quarter and a sixth."
+        },
+        "concept": {
+          "label": "The difference",
+          "task": "1/4 - 1/6 is 1/12."
+        },
+        "carelessness": {
+          "label": "Which is heavier",
+          "task": "A quarter is more than a sixth."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 5 times and 3 times with the difference 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-16": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "You need only the squares of the radii.",
+    "check": "The second radius is twice the first, so its area is 4 times 2 pi.",
+    "diagnostic": {
+      "question": "Which step in finding the radii needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two right triangles",
+          "task": "Legs 1 and 1, and 2 and 2.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "The ring",
+          "task": "Subtract the areas.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "The radius",
+          "task": "Two parts of root 2 make the larger one."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add one more circle in the same way and find the next ring."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-17": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "Compare the base areas.",
+    "check": "4 pi * 8 = 32 pi = 16 pi * 2.",
+    "diagnostic": {
+      "question": "Which step in finding the depth needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The bases",
+          "task": "4 pi and 16 pi.",
+          "card": "prism-pyramid-volumes"
+        },
+        "concept": {
+          "label": "The depth",
+          "task": "Volume over base."
+        },
+        "carelessness": {
+          "label": "4",
+          "task": "Twice the radius is not twice the area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the radii 3 and 4 and the height 16."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-19": {
+    "practiceCard": "relative-motion",
+    "insight": "Only the difference of the speeds counts.",
+    "check": "In 1/8 hour Chris rides 3 km and Sam 2 km.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The closing speed",
+          "task": "Subtract.",
+          "card": "relative-motion"
+        },
+        "concept": {
+          "label": "The time",
+          "task": "1 km at 8 km/h."
+        },
+        "carelessness": {
+          "label": "Units",
+          "task": "Change hours to minutes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the time if they rode towards each other."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-22": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Both R and U are on the circle.",
+    "check": "18^2 + 4^2 = 324 + 16 = 340.",
+    "diagnostic": {
+      "question": "Which step in finding the side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The radius",
+          "task": "Use the point R.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "The square",
+          "task": "Use the point U."
+        },
+        "carelessness": {
+          "label": "The start",
+          "task": "Measure from O, not from S."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how long VY is."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-1": {
+    "insight": "Bring the bottom to 100.",
+    "check": "20 * 0.05 = 1.",
+    "diagnostic": {
+      "question": "Which step in writing the decimal needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The bottom",
+          "task": "4 times 5."
+        },
+        "concept": {
+          "label": "Hundredths",
+          "task": "Multiply by 5."
+        },
+        "carelessness": {
+          "label": "0.20",
+          "task": "This is 1/5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 1/(4 * 25)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-2": {
+    "insight": "Add each side first.",
+    "check": "6 + 9 + 12 = 27.",
+    "diagnostic": {
+      "question": "Which step in solving for x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both sides",
+          "task": "9x and 27."
+        },
+        "concept": {
+          "label": "Divide",
+          "task": "By 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with x + 3x + 5x on the left."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-3": {
+    "insight": "Work out all powers first.",
+    "check": "(10 - 6)(10 + 6) = 4 * 16 = 4^3.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The powers",
+          "task": "64, 100 and 36."
+        },
+        "carelessness": {
+          "label": "4^2 at the bottom",
+          "task": "The square of 10 - 6 is something else."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 5^3 at the top and 15^2 - 10^2 at the bottom."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-4": {
+    "insight": "Go from the inside to the outside.",
+    "check": "The fourth power of a root is the square: 4^2 = 16.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Inside",
+          "task": "3 plus 1."
+        },
+        "concept": {
+          "label": "Outside",
+          "task": "The root, then the fourth power."
+        },
+        "carelessness": {
+          "label": "The root of 10",
+          "task": "Roots can't be added inside."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 25 and 16 inside."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-5": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "Find the volumes before the mean.",
+    "check": "64 + 125 + 216 = 405.",
+    "diagnostic": {
+      "question": "Which step in finding the mean needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The volumes",
+          "task": "Third powers.",
+          "card": "prism-pyramid-volumes"
+        },
+        "concept": {
+          "label": "The mean",
+          "task": "Divide the sum by 3."
+        },
+        "carelessness": {
+          "label": "125",
+          "task": "The mean edge does not give the mean volume."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the mean of their surfaces."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-6": {
+    "practiceCard": "percent-change",
+    "insight": "Find each discount in dollars.",
+    "check": "17.50 + 67.50 = 85 = 100 - 15.",
+    "diagnostic": {
+      "question": "Which step in adding the discounts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The T-shirt",
+          "task": "30% of 25.",
+          "card": "percent-change"
+        },
+        "concept": {
+          "label": "The jeans",
+          "task": "10% of 75."
+        },
+        "carelessness": {
+          "label": "40%",
+          "task": "Percents of different prices can't be added."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the discount as a percent of both prices together."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-9": {
+    "practiceCard": "angle-chasing",
+    "insight": "Look only at the large triangle.",
+    "check": "The angles are 110, 35 and 35.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The outer angle",
+          "task": "At A, between BA and the line through C.",
+          "card": "angle-chasing"
+        },
+        "starting": {
+          "label": "The equation",
+          "task": "Two times 20 + x."
+        },
+        "carelessness": {
+          "label": "x in the small triangles",
+          "task": "They are not needed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the angle BDC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-10": {
+    "practiceCard": "bound-and-construct",
+    "insight": "Count the crossings on one side.",
+    "check": "The outline of the two squares is a star with 8 crossing points.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "One side",
+          "task": "A line meets a rectangle at most twice, if it does not lie along a side."
+        },
+        "starting": {
+          "label": "The bound",
+          "task": "4 sides with 2 points.",
+          "card": "bound-and-construct"
+        },
+        "concept": {
+          "label": "An example",
+          "task": "Two squares, one turned."
+        },
+        "carelessness": {
+          "label": "4",
+          "task": "A cross of two rectangles gives only four."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a triangle and a rectangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-14": {
+    "insight": "Put x = 2 and y = -4 into both equations.",
+    "check": "Adding both equations gives (p + 3) * 2 = 46 at once.",
+    "diagnostic": {
+      "question": "Which step in finding p needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The second equation",
+          "task": "It has only q."
+        },
+        "concept": {
+          "label": "The first equation",
+          "task": "Put in q."
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "Minus q times -4 is plus 4q."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the solution (3, -2)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-15": {
+    "practiceCard": "perpendicular-bisector-locus",
+    "insight": "The fold goes through the midpoint.",
+    "check": "(4, 0) is on the line and is as far from (5, 3) as from (1, -1): root 10.",
+    "diagnostic": {
+      "question": "Which step in finding the line needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The fold",
+          "task": "Each of its points is equally far from both points.",
+          "card": "perpendicular-bisector-locus"
+        },
+        "starting": {
+          "label": "The midpoint",
+          "task": "Average the coordinates."
+        },
+        "concept": {
+          "label": "The slope",
+          "task": "Perpendicular to the segment."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for (5, 3) and (1, 1)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-18": {
+    "practiceCard": "circle-basics",
+    "insight": "One rotation moves the bicycle by the circumference.",
+    "check": "1020 * 2.356 is about 2403.",
+    "diagnostic": {
+      "question": "Which step in finding the rotations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The distance",
+          "task": "A tenth of 24 km."
+        },
+        "concept": {
+          "label": "The circumference",
+          "task": "Pi times the diameter.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "The radius",
+          "task": "Use the diameter once, not twice."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the rotations per second."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-1": {
+    "insight": "Work out the top and the bottom first.",
+    "check": "3 * 8 = 24.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Top and bottom",
+          "task": "24 and 8."
+        },
+        "carelessness": {
+          "label": "Cancelling",
+          "task": "36/12 and 12/4 are both 3, but in general you can't divide term by term."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 36 - 12 and 12 - 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-2": {
+    "insight": "Find x first.",
+    "check": "7 * 4 = 28 and 4 + 5 = 9.",
+    "diagnostic": {
+      "question": "Which step in finding x and w needs practice?",
+      "choices": {
+        "starting": {
+          "label": "x",
+          "task": "28 over 7."
+        },
+        "concept": {
+          "label": "w",
+          "task": "9 minus x."
+        },
+        "carelessness": {
+          "label": "9",
+          "task": "This is the sum."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 8x = 28."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-3": {
+    "insight": "Write all with the denominator 16.",
+    "check": "7/8 - 4/8 = 3/8.",
+    "diagnostic": {
+      "question": "Which step in comparing the fractions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sixteenths",
+          "task": "Compare the tops."
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "14 minus 8."
+        },
+        "carelessness": {
+          "label": "13/16",
+          "task": "It looks larger than 7/8, but it is not."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put 15/17 in the list."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-10": {
+    "insight": "Compare what she gets with what she pays.",
+    "check": "50 of 60 dollars is 5/6.",
+    "diagnostic": {
+      "question": "Which step in comparing the discounts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "What she pays",
+          "task": "2.5 times the price."
+        },
+        "concept": {
+          "label": "Whole numbers",
+          "task": "Double both."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the discount if the third one were free."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-11": {
+    "practiceCard": "averages-to-totals",
+    "insight": "The median gives x at once.",
+    "check": "2, 5, 7, 10, 16 are in increasing order.",
+    "diagnostic": {
+      "question": "Which step in finding y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The median",
+          "task": "The third number."
+        },
+        "concept": {
+          "label": "The total",
+          "task": "Use the mean.",
+          "card": "averages-to-totals"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the mean 9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-12": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Triangle QRS is isosceles.",
+    "check": "In triangle PRS: PS = 10 root 3 and PR = 30 = 10 root 3 * root 3.",
+    "diagnostic": {
+      "question": "Which step in finding QS needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The right triangle",
+          "task": "The hypotenuse is twice the short leg.",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "The other triangle",
+          "task": "It has two equal angles."
+        },
+        "carelessness": {
+          "label": "The outer angle",
+          "task": "60 = 30 + 30 shows that the angles fit."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of triangle QRS."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-15": {
+    "practiceCard": "digit-sum-carries",
+    "insight": "See what a carry does.",
+    "check": "206 * 2 = 412 has an odd digit.",
+    "diagnostic": {
+      "question": "Which step in finding the digits needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Carrying",
+          "task": "It makes the next digit odd.",
+          "card": "digit-sum-carries"
+        },
+        "starting": {
+          "label": "Allowed digits",
+          "task": "0, 2 and 4."
+        },
+        "concept": {
+          "label": "Count",
+          "task": "The first digit is not 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for four-digit integers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-16": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Find how much of each side is hidden.",
+    "check": "18 + 12 - 6 root 2 = 30 - 8.49 = 21.51.",
+    "diagnostic": {
+      "question": "Which step in going around the outline needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Half a diagonal",
+          "task": "3 root 2 over 2.",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "The outline",
+          "task": "See which sides are full."
+        },
+        "concept": {
+          "label": "Add",
+          "task": "Six full sides and four pieces."
+        },
+        "carelessness": {
+          "label": "24",
+          "task": "This would forget the hidden parts."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of the whole figure."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-18": {
+    "practiceCard": "working-backwards",
+    "insight": "Start with what Karen has now.",
+    "check": "Both start with 60. Karen: 48, then 24. Alphonso: 72, then 96 = 4 * 24.",
+    "diagnostic": {
+      "question": "Which step in writing both numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Karen",
+          "task": "Go back step by step.",
+          "card": "working-backwards"
+        },
+        "concept": {
+          "label": "Alphonso",
+          "task": "He gets 12 and x."
+        },
+        "carelessness": {
+          "label": "The start",
+          "task": "Both had the same number."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if he has three times as many in the end."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-19": {
+    "practiceCard": "triangle-inequality",
+    "insight": "AC belongs to two triangles.",
+    "check": "15 + 5 = 20 is more than 19, and 9 + 10 is more than 15.",
+    "diagnostic": {
+      "question": "Which step in finding the range needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangle ABC",
+          "task": "Upper limit.",
+          "card": "triangle-inequality"
+        },
+        "concept": {
+          "label": "Triangle ACD",
+          "task": "Lower limit."
+        },
+        "carelessness": {
+          "label": "One triangle",
+          "task": "Both must exist."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with CD = 12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-22": {
+    "insight": "Take the way across and the way up and down apart.",
+    "check": "w = 2.47 and h = 1.24.",
+    "diagnostic": {
+      "question": "Which step in taking the path apart needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "45 degrees",
+          "task": "Both parts are equally long."
+        },
+        "starting": {
+          "label": "Count",
+          "task": "4 times the height and 2 times the width."
+        },
+        "concept": {
+          "label": "The perimeter",
+          "task": "Add 2w and 2h."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a path that touches each side once."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-23": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Write the length of the slanted part in two ways.",
+    "check": "OX = 65 and 65^2 = 4225 = 55^2 + 1200.",
+    "diagnostic": {
+      "question": "Which step in finding the two parts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The centre",
+          "task": "How far is it from a corner?",
+          "card": "equilateral-triangle-facts"
+        },
+        "concept": {
+          "label": "The slanted part",
+          "task": "Use a right triangle.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "The whole wire",
+          "task": "Slanted part plus upright part is 100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a triangle with the side 30."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-25": {
+    "practiceCard": "basic-probability",
+    "insight": "Write the condition with the difference and the sum.",
+    "check": "k = 4: b = 6, g = 10, and (30 + 90)/(16 * 15) = 1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the condition needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The ends",
+          "task": "Choose the two end balls first.",
+          "card": "basic-probability"
+        },
+        "concept": {
+          "label": "Simplify",
+          "task": "Get a square on one side."
+        },
+        "recognition": {
+          "label": "One letter",
+          "task": "Write b and g with k."
+        },
+        "timing": {
+          "label": "The range",
+          "task": "Test both limits."
+        },
+        "carelessness": {
+          "label": "k = 3",
+          "task": "It gives b = 3, which is too small."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find all pairs with b + g at most 100."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-1": {
+    "insight": "Work out the top and the bottom first.",
+    "check": "5 * 6 = 30.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The squares",
+          "task": "1, 4, 9 and 16."
+        },
+        "concept": {
+          "label": "Divide",
+          "task": "By 6."
+        },
+        "carelessness": {
+          "label": "The square of the sum",
+          "task": "100 is something else."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it up to 5^2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-2": {
+    "insight": "Multiply each fraction by 6.",
+    "check": "3/2 + 2/3 = 13/6.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply out",
+          "task": "The fractions go away."
+        },
+        "concept": {
+          "label": "Or add first",
+          "task": "9/6 + 4/6."
+        },
+        "carelessness": {
+          "label": "6",
+          "task": "Reciprocals cancel in a product, not in a sum."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 12 and 3/4 + 4/3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-3": {
+    "insight": "Compare term by term.",
+    "check": "15 + 100 = 115.",
+    "diagnostic": {
+      "question": "Which step in comparing the sums needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "1 with 21, 2 with 22 and so on."
+        },
+        "concept": {
+          "label": "Five pairs",
+          "task": "20 each."
+        },
+        "carelessness": {
+          "label": "20",
+          "task": "This is the difference of one pair."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 1 to 10 and 21 to 30."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-4": {
+    "insight": "Take the empty truck away first.",
+    "check": "40 * 710 = 28400.",
+    "diagnostic": {
+      "question": "Which step in finding the weight needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All crates",
+          "task": "Subtract the truck."
+        },
+        "concept": {
+          "label": "One crate",
+          "task": "Divide by 40."
+        },
+        "carelessness": {
+          "label": "950",
+          "task": "This forgets the truck."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the total weight with 25 crates."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-6": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Both triangles stand on QS.",
+    "check": "The angle at R is 60 = 30 + 15 + 15.",
+    "diagnostic": {
+      "question": "Which step in finding the angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both triangles",
+          "task": "Their angles at QS are equal.",
+          "card": "isosceles-triangle"
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "75 minus 60."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the angles 40 and 100."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-9": {
+    "insight": "Find what one percent is.",
+    "check": "5000 + 10500 + 9500 = 25000.",
+    "diagnostic": {
+      "question": "Which step in finding the rest needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Percents",
+          "task": "Change 1/5."
+        },
+        "concept": {
+          "label": "One percent",
+          "task": "10500 over 42."
+        },
+        "carelessness": {
+          "label": "25000",
+          "task": "This is all of her savings."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how much more to move to X so that X and Z are equal."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-10": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "Find the three corners.",
+    "check": "The corners are (0, 0), (3/2, 0) and (1, 1).",
+    "diagnostic": {
+      "question": "Which step in finding the corners needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The top",
+          "task": "Set both lines equal."
+        },
+        "concept": {
+          "label": "The base",
+          "task": "Put y = 0."
+        },
+        "recognition": {
+          "label": "The area",
+          "task": "Half of base times height.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for y = -x + 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-12": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Make y as large as possible.",
+    "check": "340 + 22 + 100 = 462.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The total",
+          "task": "7 times 66.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "The rest",
+          "task": "Subtract the known marks."
+        },
+        "recognition": {
+          "label": "The limit",
+          "task": "No mark is above 100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the average 70."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-13": {
+    "practiceCard": "tangent-circles",
+    "insight": "Add the radii of touching circles.",
+    "check": "16 + 9 = 25.",
+    "diagnostic": {
+      "question": "Which step in finding the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sides",
+          "task": "Sums of radii.",
+          "card": "tangent-circles"
+        },
+        "concept": {
+          "label": "The right angle",
+          "task": "3, 4, 5."
+        },
+        "carelessness": {
+          "label": "12",
+          "task": "Take half of the product."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the radii 10, 3 and 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-14": {
+    "practiceCard": "circle-basics",
+    "insight": "The large diameter is 20.",
+    "check": "48 + 52 = 100.",
+    "diagnostic": {
+      "question": "Which step in finding the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The radii",
+          "task": "Half of 12, 8 and 20.",
+          "card": "circle-basics"
+        },
+        "concept": {
+          "label": "Shaded",
+          "task": "The large circle minus the two others."
+        },
+        "carelessness": {
+          "label": "12 : 25",
+          "task": "This compares with the whole circle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for XZ = ZY."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-15": {
+    "practiceCard": "time-per-leg",
+    "insight": "A faster runner needs less time.",
+    "check": "240 + 22 = 262.",
+    "diagnostic": {
+      "question": "Which step in finding the times needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Speed and time",
+          "task": "Turn the fraction over.",
+          "card": "time-per-leg"
+        },
+        "starting": {
+          "label": "One after the other",
+          "task": "Each time uses the one before."
+        },
+        "concept": {
+          "label": "Add",
+          "task": "Change to minutes."
+        },
+        "carelessness": {
+          "label": "9/10 of 72",
+          "task": "This would make the slower runner faster."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the time if Dana ran at Ainslee's speed."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-16": {
+    "insight": "Measure both angles from the lower side.",
+    "check": "The tangent of the difference is (1 - 1/3)/(1 + 1/3) = 1/2, which is 26.57 degrees.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two angles",
+          "task": "From the grid."
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "The larger minus the smaller."
+        },
+        "carelessness": {
+          "label": "22.5",
+          "task": "OQ does not halve the angle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for Q one square lower on the right."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-18": {
+    "practiceCard": "arithmetic-series",
+    "insight": "The common difference is a itself.",
+    "check": "-1, -2, -3, and -1 - 6 + 3 = -4.",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The difference",
+          "task": "Second minus first.",
+          "card": "arithmetic-series"
+        },
+        "concept": {
+          "label": "The fourth term",
+          "task": "Compare with 4a."
+        },
+        "recognition": {
+          "label": "The 100th term",
+          "task": "It is 100a."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the sum of the first 100 terms."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-20": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Find how much higher X is than W.",
+    "check": "XT = 2.750/3 = 0.917, and 0.917^2 + 0.4^2 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the two heights needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The height of W",
+          "task": "A right triangle with 3 and 1.2.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Similar triangles",
+          "task": "They have the ratio 1 to 3.",
+          "card": "similar-figures-ratios"
+        },
+        "concept": {
+          "label": "Add",
+          "task": "The height of W and the rest."
+        },
+        "carelessness": {
+          "label": "Which leg",
+          "task": "ZM corresponds to WT, not to TX."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the distance from Y to MN."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-23": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Find the angle QPW.",
+    "check": "The tangent of 31.367 degrees is 0.6096, so QW = 2.438 and 16 + 5.946 = 21.946 = 4.685^2.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The circle",
+          "task": "Find PU and the radius.",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "The tangent",
+          "task": "The radius to it is perpendicular.",
+          "card": "tangent-lines-from-point"
+        },
+        "concept": {
+          "label": "The angle QPW",
+          "task": "45 minus alpha."
+        },
+        "carelessness": {
+          "label": "Rounding",
+          "task": "Keep enough places for three decimals."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the exact length of QW."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-25": {
+    "insight": "Write everything with the height above the centre.",
+    "check": "7 + 4 + 10 + 19 + 22 + 16 = 78.",
+    "diagnostic": {
+      "question": "Which step in finding the height at the centre needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Opposite corners",
+          "task": "Their mean is the height at the centre."
+        },
+        "starting": {
+          "label": "Three neighbours",
+          "task": "Use the parallelogram with the centre."
+        },
+        "concept": {
+          "label": "The places",
+          "task": "Go through three cases."
+        },
+        "carelessness": {
+          "label": "Opposite pair",
+          "task": "The guess 10 and 7 opposite gives only 51."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the smallest possible sum with positive heights."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

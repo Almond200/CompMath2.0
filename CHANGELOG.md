@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Brief solutions for Fermat 2004 to 2008 (Claude, 2026-12-27; asked for by the owner).** 71 Fermat problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, and two of them have a new figure. The figure of 2003 Fermat 22 no longer shows the word MISMATCH in its caption. Every answer key holds. No rating changed.
+
 **Brief solutions for Fermat 1998 to 2003 (Claude, 2026-12-27; asked for by the owner).** 57 Fermat problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11. 2003 Fermat 22 has a new figure. Every answer key holds. No rating changed.
 
 **Solutions for ARML and ARML Local (Claude, 2026-12-27; asked for by the owner).** The 68 ARML problems without a solution (43 Individual, 25 ARML Local, 2009 to 2019) have a brief solution, cards and topic compared, a Mark your mistake follow-up and a register entry. 27 figures were drawn. One stored answer was wrong: 2013 Problem 8 is 2/27, not 1/54. For 2013 ARML Local Problem 6 the answer 1/3 is accepted beside -1/3, because the conditions as written fit both. Notes on the pages explain this. No rating was changed.
