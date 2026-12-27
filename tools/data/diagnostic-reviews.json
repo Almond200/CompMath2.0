@@ -11217,13 +11217,26 @@
   },
   "2019-calgary-junior-math-contest-8": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "N = 36, 156 and 540 are the values from 13 to 700.",
+    "verification": "A computer tested all numbers from 13 to 599: 36, 156 and 540.",
     "sources": [
-      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2019-sol-v2.pdf"
-    ]
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2019-sol-v2.pdf",
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2019-v2.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2019-duke-math-meet-individual-9": {
     "subject": "combinatorics",
@@ -12790,17 +12803,25 @@
   },
   "2016-calgary-junior-math-contest-7": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "0.8 · 1.2 = 0.96.",
+    "verification": "Checked by hand with 100.",
     "sources": [
-      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2016-april-15_solutions.pdf"
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2016-april-15_solutions.pdf",
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/english-exam-2016.pdf"
     ],
     "ratingReview": {
-      "previous": 300,
+      "judged": false,
+      "previous": 920,
       "elo": 920,
-      "reason": "300 to 920. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2024-calgary-junior-math-contest-3": {
@@ -12820,17 +12841,25 @@
   },
   "2019-calgary-junior-math-contest-2": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "1.1p − 10 = 0.9p gives p = 50.",
+    "verification": "Checked by hand: 55 - 10 = 45.",
     "sources": [
-      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2019-sol-v2.pdf"
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2019-sol-v2.pdf",
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2019-v2.pdf"
     ],
     "ratingReview": {
-      "previous": 400,
+      "judged": false,
+      "previous": 1050,
       "elo": 1050,
-      "reason": "400 to 1050. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2013-calgary-junior-math-contest-9": {
@@ -84277,6 +84306,2568 @@
       "judged": false,
       "previous": 2100,
       "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2004-calgary-junior-math-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 6/9 + 3/9 = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam04.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 790,
+      "elo": 790,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2004-calgary-junior-math-contest-2": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the angles can be split into two triangles.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: only the angle sums count"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam04.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 920,
+      "elo": 920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2004-calgary-junior-math-contest-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 101 = 14 times 7 + 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2004-calgary-junior-math-contest-4": {
+    "subject": "algebra",
+    "verification": "A computer counted the uses birthday by birthday: 21.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam04.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2004-calgary-junior-math-contest-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand with a 1 by 2 rectangle.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam04.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 920,
+      "elo": 920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2004-calgary-junior-math-contest-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 48 times 0.375 = 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam04.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2004-calgary-junior-math-contest-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand by following coffee and milk.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam04.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2004-calgary-junior-math-contest-9": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the product of the diagonals.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2005-calgary-junior-math-contest-1": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand with all amounts from 1 to 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam05.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2005-calgary-junior-math-contest-3": {
+    "subject": "geometry",
+    "verification": "Checked by hand by moving a circle through the angle.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2005-calgary-junior-math-contest-5": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 20 times 15.7 = 314.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2005-calgary-junior-math-contest-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 24 = 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam05.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2005-calgary-junior-math-contest-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand with both given shapes.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2005-calgary-junior-math-contest-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 250 times 8 = 2000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam05.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2005-calgary-junior-math-contest-9": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the figure: the order of the sides is 4, 9, 16, x.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2006-calgary-junior-math-contest-2": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 143.75 - 133.75 = 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam06.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2006-calgary-junior-math-contest-3": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the two extreme cases 1 and 19.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the question is about all possible lengths"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam06.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2006-calgary-junior-math-contest-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 750 is three quarters of 1000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam06.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2006-calgary-junior-math-contest-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 2550 : 30 = 85.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam06.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2006-calgary-junior-math-contest-7": {
+    "subject": "number theory",
+    "verification": "A computer counted: 24 ones are reached at page 102, and page 103 has one more.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam06.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2006-calgary-junior-math-contest-8": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand with the list of the first seven codes.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam06.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2007-calgary-junior-math-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 55 - 18 = 37.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam07.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 510,
+      "elo": 510,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2007-calgary-junior-math-contest-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 223 times 9 = 2007.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 920,
+      "elo": 920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2007-calgary-junior-math-contest-3": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all days after August 28, 2006: February 2, 2008.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam07.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2007-calgary-junior-math-contest-5": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the square of 2 root 2 is 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2007-calgary-junior-math-contest-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the first three figures: 1, 5, 13.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2007-calgary-junior-math-contest-7": {
+    "subject": "algebra",
+    "verification": "A computer tested all A below 10000: 100, 600 and 3100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2007-calgary-junior-math-contest-9": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 56.25 + 16 = 72.25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2008-calgary-junior-math-contest-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand by testing a = 0 to 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam08.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2008-calgary-junior-math-contest-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 8 + 16 + 32 = 56.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2008-calgary-junior-math-contest-9": {
+    "subject": "geometry",
+    "verification": "Checked by hand: area and half of the perimeter are equal for r = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2009-calgary-junior-math-contest-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 60 below and 60 above.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam09.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2009-calgary-junior-math-contest-3": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the figure: green comes first below P.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2009-calgary-junior-math-contest-4": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the triangle 8, 8, 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the longest side is the question"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam09.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2009-calgary-junior-math-contest-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 200 : 300 and 300 : 400.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam09.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2009-calgary-junior-math-contest-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the areas 25 pi and 100 pi.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2009-calgary-junior-math-contest-9": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 225 + 1296 = 1521 = 39^2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2010-calgary-junior-math-contest-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 24 : 4 = 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam10.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 920,
+      "elo": 920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2010-calgary-junior-math-contest-3": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 1/2 times 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the best position would give the answer away"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam10.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2010-calgary-junior-math-contest-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 5 times 84 = 420.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam10.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2010-calgary-junior-math-contest-5": {
+    "subject": "algebra",
+    "verification": "A computer computed the brackets from inside: -50.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2010-calgary-junior-math-contest-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand with three 3-4-5 triangles.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2010-calgary-junior-math-contest-9": {
+    "subject": "algebra",
+    "verification": "A computer followed the process: 64.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam10.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2011-calgary-junior-math-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 12/3 = 8/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam11.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 410,
+      "elo": 410,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2011-calgary-junior-math-contest-2": {
+    "subject": "geometry",
+    "verification": "Checked by hand in a second way: 48 - 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 920,
+      "elo": 920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2011-calgary-junior-math-contest-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 7 times 3 = 21.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam11.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2011-calgary-junior-math-contest-5": {
+    "subject": "number theory",
+    "verification": "A computer subtracted the numbers: 809.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam11.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2011-calgary-junior-math-contest-6": {
+    "subject": "geometry",
+    "verification": "Checked by hand with a star made of two squares.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2011-calgary-junior-math-contest-8": {
+    "subject": "geometry",
+    "verification": "Checked by hand with one semicircle over the whole segment.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-calgary-junior-math-contest-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 1/3 + 2/3 = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/examenglish-2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 790,
+      "elo": 790,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-calgary-junior-math-contest-4": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 13/4 = 3.25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/examenglish-2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-calgary-junior-math-contest-6": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 16 + 16 + 16 = 48.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-calgary-junior-math-contest-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand by filling the pyramid.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-calgary-junior-math-contest-9": {
+    "subject": "geometry",
+    "verification": "Checked by hand with triangle XBE.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-calgary-junior-math-contest-1": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 5 + 4 = 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 410,
+      "elo": 410,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-calgary-junior-math-contest-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand with 12 marbles: 4 red, 3 blue, 5 green.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-calgary-junior-math-contest-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 6.25 times 7.2 = 45.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-calgary-junior-math-contest-5": {
+    "subject": "geometry",
+    "verification": "Checked by hand: half of 8 plus half of 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-calgary-junior-math-contest-7": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 2.5 times 0.16 = 0.4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-calgary-junior-math-contest-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 26 + 25 + 36 = 87.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr_math_examenglish_2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 920,
+      "elo": 920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-calgary-junior-math-contest-4": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 3/150 = 0.02.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-calgary-junior-math-contest-5": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 20 for each hundred.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr_math_examenglish_2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-calgary-junior-math-contest-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand with legs and heads.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr_math_examenglish_2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-calgary-junior-math-contest-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 2 times 120.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-calgary-junior-math-contest-8": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the top is 5, the bottom 8 and the difference 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-calgary-junior-math-contest-9": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 9 - 7 = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-calgary-junior-math-contest-1": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 9 times 7 = 63.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2015-final.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 790,
+      "elo": 790,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-calgary-junior-math-contest-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 3 times 8 = 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2015-final.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-calgary-junior-math-contest-4": {
+    "subject": "geometry",
+    "verification": "Checked by hand with triangle OLP.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-calgary-junior-math-contest-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 38 = 38.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2015-final.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-calgary-junior-math-contest-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand: both left at 8:00 am.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2015-final.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-calgary-junior-math-contest-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand with r = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-calgary-junior-math-contest-8": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand with the example.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-calgary-junior-math-contest-9": {
+    "subject": "geometry",
+    "verification": "A computer counted: 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-calgary-junior-math-contest-1": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 1 + 13 + 1 + 13.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: one rectangle"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/english-exam-2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 790,
+      "elo": 790,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-calgary-junior-math-contest-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 31 times 63 = 1953.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/english-exam-2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-calgary-junior-math-contest-6": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the figure: 9 + 3 + 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-calgary-junior-math-contest-9": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 3 times 27 = 81.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/english-exam-2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-calgary-junior-math-contest-1": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 4 times 25 + 1 = 101.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-calgary-junior-math-contest-2": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 8 + 6 + 8 + 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 920,
+      "elo": 920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-calgary-junior-math-contest-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 5 + 15 = 20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-2017-english.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-calgary-junior-math-contest-7": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 24 - 18 = 6 = 18 - 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-2017-english.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-calgary-junior-math-contest-8": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the angles of the arcs add up to 360 degrees.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-calgary-junior-math-contest-9": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: 20 + 9 = 29.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-2017-english.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-calgary-junior-math-contest-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 3285 + 2 = 3287.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-calgary-junior-math-contest-6": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 144 + 18 + 18 = 180.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-calgary-junior-math-contest-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the figure: 4 arrows up and 3 down.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-calgary-junior-math-contest-9": {
+    "subject": "geometry",
+    "verification": "Checked by hand: pi + (4 - pi) + 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-calgary-junior-math-contest-1": {
+    "subject": "geometry",
+    "verification": "Checked by hand with both rectangles.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: only two rectangles are possible"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2019-v2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 790,
+      "elo": 790,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-calgary-junior-math-contest-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 1/2 + 3/6 = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2019-v2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-calgary-junior-math-contest-5": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 15.9 < 16 and 16 < 25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the holes only have to fit, which a 5 by 5 grid shows"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2019-v2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-calgary-junior-math-contest-6": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 7.5 + 8 = 15.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2019-v2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-calgary-junior-math-contest-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand in a second way: 1 cubic metre.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: a flat box, only the powers of ten matter"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2019-v2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-calgary-junior-math-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 6 times 45 = 270.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2021.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 920,
+      "elo": 920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-calgary-junior-math-contest-2": {
+    "subject": "combinatorics",
+    "verification": "A computer found the largest distance 4 and a plan that infects all 20 houses in 4 days.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-calgary-junior-math-contest-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 40/9 times 9/100 = 0.4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2021.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-calgary-junior-math-contest-4": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 9 - 1.57.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-calgary-junior-math-contest-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 60 + 130 = 100 + 90.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2021.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-calgary-junior-math-contest-9": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all pairs: 20 for the difference 1, 18 for 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2021.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-calgary-junior-math-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the list of days.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2022.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 920,
+      "elo": 920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-calgary-junior-math-contest-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 0.001 times 100 = 0.1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2022.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 920,
+      "elo": 920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-calgary-junior-math-contest-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 60 + 20 = 80.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2022.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-calgary-junior-math-contest-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 252 times 8 = 2016.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2022.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-calgary-junior-math-contest-5": {
+    "subject": "geometry",
+    "verification": "A computer tested the diameters from 1 to 29: 4 to 11 fit.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: eight circles of different sizes"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2022.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-calgary-junior-math-contest-6": {
+    "subject": "combinatorics",
+    "verification": "A computer tested every day after February 22, 2022: November 11, 2111.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2022.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-calgary-junior-math-contest-8": {
+    "subject": "geometry",
+    "verification": "Checked by hand with a 14 by 10 rectangle.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-calgary-junior-math-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 10/2 + 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2023-v4.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 410,
+      "elo": 410,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-calgary-junior-math-contest-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand by adding all five days.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2023-v4.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-calgary-junior-math-contest-4": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 324 - 314.2 = 9.8 and 314.2 - 289 = 25.2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: two areas are compared as numbers"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2023-v4.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-calgary-junior-math-contest-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 1900 + 40 = 1940.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2023-v4.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-calgary-junior-math-contest-6": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 12/15 = 20/25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-calgary-junior-math-contest-7": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 88 - 81 = 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-calgary-junior-math-contest-9": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 10 times 14 + 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-calgary-junior-math-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 8/4 = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2024-v4.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 790,
+      "elo": 790,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-calgary-junior-math-contest-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand by going forward.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2024-v4.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-calgary-junior-math-contest-8": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 3/4 of 4 root 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-calgary-junior-math-contest-9": {
+    "subject": "number theory",
+    "verification": "A computer tested every day from January 1, 2024 on: March 10, 2031.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2024-v4.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-calgary-junior-math-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 1/3 of 3/4 = 1/4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2025.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 920,
+      "elo": 920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-calgary-junior-math-contest-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 14.4 metres a day.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2025.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 920,
+      "elo": 920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-calgary-junior-math-contest-4": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 20 - 5 = 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the two positions of C are the point of the question"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2025.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-calgary-junior-math-contest-6": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 52 + 26 + 102 = 180.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2025.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-calgary-junior-math-contest-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand with Jooni 5 and Isaac 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2025.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-calgary-junior-math-contest-9": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 25 times 3 = 75.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1560,
+      "elo": 1560,
       "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
     }
   }
