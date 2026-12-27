@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Solutions for Lehigh 2008 to 2011 (Claude, 2026-12-27; asked for by the owner).** The 72 problems of these four years that had no solution anywhere now have a short one, with a check question, steps and follow-up questions for Mark your mistake. All official answers were confirmed. 13 problems got a figure (12 drawings, one shared by two problems). No rating changed.
+
 **Solutions for Lehigh 2012 to 2015 (Claude, 2026-12-27; asked for by the owner).** 75 Lehigh problems that had no solution anywhere now have a brief one, a Mark your mistake follow-up and a review entry. All stored answers were solved again and agree. A wrong letter in 2015 Problem 38 was corrected, and 14 figures were drawn. No rating was changed.
 
 **Brief solutions for Utah State 2017 and 2018 (Claude, 2026-12-27; asked for by the owner).** 67 Utah State problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, with the copies on the other paper. 2017 Junior 10 (Senior 4) had lost the long bar over two of its sets, so its key could not be right; the bars are back. Four problems got the figure they were missing. No rating changed.

@@ -53,7 +53,7 @@ Notes and drafts that are not in the repository are in the files of the owner's 
 - BmMT: all 159 problems without one (2012 to 2025). Six corrected answers (2012 Problem 7; 2014 Problems 11, 13, 18; 2017 Problems 2, 19) should still be compared with the official papers.
 - MBMT: all 197 problems without one, 2016 to 2026 (254 with their copies in the other division). 2019 Upper Algebra 6 (answer), 2024 Upper Geometry 5 (answer) and 7 (statement) should still be compared with the official papers.
 - Calgary Junior: all 126 problems without one (2004 to 2025), 2026-12-27.
-- Lehigh: 2012 to 2026 (228 problems), 2026-12-27; 1999 to 2011 are next. 2018 Problem 20 (answer) and 2019 Problem 31 (statement) should still be compared with the official papers.
+- Lehigh: 2008 to 2026 (300 problems), 2026-12-27; 1999 to 2007 are next. 2018 Problem 20 (answer) and 2019 Problem 31 (statement) should still be compared with the official papers.
 - AHSME 1993 to 1999: 60 problems.
 - PUMaC: 366 of 366 problems (2008 to 2025), finished by the table.
 - Utah State: 2009 to 2018 (324 problems), 2026-12-27.
