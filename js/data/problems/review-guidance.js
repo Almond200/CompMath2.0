@@ -29283,27 +29283,23 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-bmmt-individual-4": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "2021 is just below 45², so look for a difference of squares.",
-    "check": "45² − 2² = 43 · 47.",
+    "insight": "2021 is a little less than the square 2025.",
+    "check": "43 times 47 = 2021.",
     "diagnostic": {
       "question": "Which step in finding the prime factors needs practice?",
       "choices": {
         "starting": {
-          "label": "Finding a factor",
-          "task": "Write 2021 as 2025 − 4."
-        },
-        "concept": {
-          "label": "Knowing when to stop",
-          "task": "Say why 43 and 47 are prime.",
-          "card": "fundamental-theorem-arithmetic"
+          "label": "A near square",
+          "task": "Which square is close to 2021?"
         },
         "carelessness": {
-          "label": "Adding the factors",
-          "task": "Check whether the question asks for the sum or for the factors."
+          "label": "Factor",
+          "task": "Use the difference of two squares.",
+          "card": "fundamental-theorem-arithmetic"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Divide 2021 by the primes up to 44."
+          "task": "Factor 2024 and 2025 too."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -126164,6 +126160,2016 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "What kind of triangle is UAE in the mixed cases?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-1": {
+    "practiceCard": "linear-elimination",
+    "insight": "Take away the rooms that already have a purpose.",
+    "check": "50 + 5 + 45 = 100.",
+    "diagnostic": {
+      "question": "Which step in counting the rooms left needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Testing",
+          "task": "How many rooms are used for testing?"
+        },
+        "carelessness": {
+          "label": "The rest",
+          "task": "Take both kinds away from 100.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if a quarter of the rooms were for testing?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-3": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Kiran's sum is 5 larger, so Kiran must erase 5 more.",
+    "check": "For example B = 1 and K = 6 leave 24 on both sides.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two sums",
+          "task": "Add both lists.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Write that the rests are equal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which pairs of erased numbers are possible?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-5": {
+    "practiceCard": "averages-to-totals",
+    "insight": "The average of evenly spaced numbers lies in the middle.",
+    "check": "-7 - 5 - 3 - 1 = -16.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The middle",
+          "task": "What is the average of the four numbers?",
+          "card": "averages-to-totals"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Write the numbers and find the sign of the product."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can four consecutive odd integers have the sum 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-6": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "One small triangle is a unit that measures everything.",
+    "check": "The white part is 2 of 14.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A unit",
+          "task": "Into how many equal triangles can a regular hexagon be cut?",
+          "card": "regular-hexagon-area"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the triangles in both areas.",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio with three hexagons in a row?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-9": {
+    "practiceCard": "circle-basics",
+    "insight": "The shaded region is five sixths of a circle and a half circle.",
+    "check": "138 divided by 23 is 6, and 6 times 24 is 144.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The big circle",
+          "task": "Which part of it is shaded?",
+          "card": "circle-basics"
+        },
+        "recognition": {
+          "label": "The half circle",
+          "task": "Write its area with the side s."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Add and find s.",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length of the border of the whole shape?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-15": {
+    "practiceCard": "casework-method",
+    "insight": "Sort the pairs by the size of their rectangle.",
+    "check": "The numbers of pairs are 12 + 6 + 8 + 8 + 2 = 36.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All choices",
+          "task": "Choose the pair first and then the third cell. How many ways are there?"
+        },
+        "recognition": {
+          "label": "Sizes",
+          "task": "How many pairs belong to each size of rectangle?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Multiply by the number of other cells and add.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a 2 by 3 grid."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-16": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "The top of the ratio must have a cube that divides the last term.",
+    "check": "The values of phi over all divisors of 45 add up to 45, and p = 1 is left out.",
+    "diagnostic": {
+      "question": "Which step in counting the values of a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The ratio",
+          "task": "Write the first term with the last one and the ratio p/q."
+        },
+        "recognition": {
+          "label": "Cubes",
+          "task": "Which p are possible?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "carelessness": {
+          "label": "The bottom",
+          "task": "How many q belong to each p? Add.",
+          "card": "eulers-totient"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 3 terms in place of 4. [totient-divisor-sum]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-17": {
+    "practiceCard": "casework-method",
+    "insight": "The largest terms matter most, so choose e first, then d.",
+    "check": "4 - 12 + 60 - 120 + 720 = 652.",
+    "diagnostic": {
+      "question": "Which step in finding the largest value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The largest term",
+          "task": "Which term is always the same?"
+        },
+        "recognition": {
+          "label": "One after the other",
+          "task": "Choose e, then d.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The rest",
+          "task": "Choose a and b among the three numbers left."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible value?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-18": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "A perpendicular from Q to BF makes a triangle similar to PCB.",
+    "check": "PQ is about 2.81, and PF is about 5.2.",
+    "diagnostic": {
+      "question": "Which step in finding PQ needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right angle",
+          "task": "What is the angle between BF and BC? Find CP.",
+          "card": "regular-hexagon-area"
+        },
+        "recognition": {
+          "label": "The foot of Q",
+          "task": "Draw the perpendicular from Q to BF. Which triangles are similar?",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "Two parts",
+          "task": "Write PF as a sum of two parts and solve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which P is Q the vertex A?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-20": {
+    "practiceCard": "vietas-general",
+    "insight": "Vieta turns the condition into an equation for d^2, which must be positive.",
+    "check": "18, 103.5, 189 have the difference 85.5.",
+    "diagnostic": {
+      "question": "Which step in finding the least sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Middle terms",
+          "task": "Write the three roots with q and a difference d."
+        },
+        "recognition": {
+          "label": "Vieta",
+          "task": "Write a, b and c with q and d.",
+          "card": "vietas-general"
+        },
+        "concept": {
+          "label": "The condition",
+          "task": "Use that a, b, c is an arithmetic sequence.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Positive",
+          "task": "For which q is d^2 positive?",
+          "card": "bounding-diophantine"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the sequence for q = 7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-1": {
+    "practiceCard": "linear-elimination",
+    "insight": "Take away the rooms that already have a purpose.",
+    "check": "50 + 4 + 46 = 100.",
+    "diagnostic": {
+      "question": "Which step in counting the rooms left needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Testing",
+          "task": "How many rooms are used for testing?"
+        },
+        "carelessness": {
+          "label": "The rest",
+          "task": "Take both kinds away from 100.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many rooms are for activities if 10 rooms are for grading?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-2": {
+    "practiceCard": "casework-method",
+    "insight": "Draw A in the middle and place C on both sides.",
+    "check": "The sum is twice the longer distance: 2 times 15.",
+    "diagnostic": {
+      "question": "Which step in finding all distances needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two pictures",
+          "task": "Where can C be if A and B are fixed?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Find both distances and add."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why does the number 7 not matter for the sum?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-3": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Only the two sums are needed, not the erased numbers themselves.",
+    "check": "6 + 9 + 10 = 25 is erased and 7 + 8 = 15 stays.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the erased numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two sums",
+          "task": "Add both lists.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "How much must be erased? Show that it is possible."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is there another choice of numbers that stay?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-4": {
+    "practiceCard": "pigeonhole",
+    "insight": "Think of the worst case: one marble of each color first.",
+    "check": "With 4 marbles red, blue, green, yellow there is no pair.",
+    "diagnostic": {
+      "question": "Which step in finding the least number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Worst case",
+          "task": "How many marbles can he take without a pair?"
+        },
+        "carelessness": {
+          "label": "One more",
+          "task": "Why does the next one always make a pair?",
+          "card": "pigeonhole"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many marbles guarantee two different colors?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-5": {
+    "practiceCard": "averages-to-totals",
+    "insight": "The average of evenly spaced numbers lies in the middle.",
+    "check": "-8 - 6 - 4 - 2 = -20.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The middle",
+          "task": "What is the average of the four numbers?",
+          "card": "averages-to-totals"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Write the numbers and find the sign of the product."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can four consecutive even integers have the sum 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-6": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "One small triangle is a unit that measures everything.",
+    "check": "The white part is 4 of 16.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A unit",
+          "task": "Into how many equal triangles can a regular hexagon be cut?",
+          "card": "regular-hexagon-area"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the triangles in both areas.",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the perimeter of the large hexagon in side lengths."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-7": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Take the factor 3 out and count the factors of what is left.",
+    "check": "3, 6, 12, 21, 42, 84.",
+    "diagnostic": {
+      "question": "Which step in counting the factors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Take out 3",
+          "task": "What is left of 84?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the factors of that number.",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many factors of 84 are not divisible by 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-8": {
+    "practiceCard": "casework-method",
+    "insight": "List the ways with one stop between.",
+    "check": "One step has probability 1/3, three steps have 1/6, and together all is 1.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ways",
+          "task": "Which ways to 4 have two steps?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Multiply and add",
+          "task": "Find the probability of each way.",
+          "card": "independent-events"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 5 lilypads."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-9": {
+    "practiceCard": "circle-basics",
+    "insight": "Two thirds of a circle and two half circles make the shaded region.",
+    "check": "2400 pi + 900 pi = 3300 pi.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The big circle",
+          "task": "Which part of it is shaded?",
+          "card": "circle-basics"
+        },
+        "recognition": {
+          "label": "Half circles",
+          "task": "Write their areas with the side s."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Add, find s and the perimeter.",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of the parallelogram."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-10": {
+    "practiceCard": "double-counting",
+    "insight": "Count how often each coin is used, not the single numbers.",
+    "check": "The list has 15 numbers from 1 to 1111; with 0 their average is 555.5, and 16 times 555.5 is 8888.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One coin",
+          "task": "In how many choices is a fixed coin used?",
+          "card": "double-counting"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Multiply by the values of the coins.",
+          "card": "subset-sum-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the coins were 1, 2, 4 and 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-11": {
+    "practiceCard": "thales-theorem",
+    "insight": "The right angle at C makes AB a diameter, and then the tangent gives a second right angle.",
+    "check": "Power of the point D: DA^2 = DC times DB, with DA^2 = 121 + DC^2, gives the same.",
+    "diagnostic": {
+      "question": "Which step in finding CD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The diameter",
+          "task": "What does the right angle at C say about AB?",
+          "card": "thales-theorem"
+        },
+        "recognition": {
+          "label": "The tangent",
+          "task": "Which angle does AD make with AB?"
+        },
+        "carelessness": {
+          "label": "The height",
+          "task": "Use the height in the right triangle BAD.",
+          "card": "altitude-hypotenuse"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the radius of the circle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-12": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "The smaller solution appears squared in the product.",
+    "check": "The pairs 4, 18 and 8, 9 do not count, since neither number divides the other.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of all n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Vieta",
+          "task": "What are the sum and the product of the solutions?",
+          "card": "vietas-quadratic"
+        },
+        "recognition": {
+          "label": "Multiples",
+          "task": "Write one solution as a multiple of the other."
+        },
+        "carelessness": {
+          "label": "List",
+          "task": "Find all cases and add the sums.",
+          "card": "factor-pair-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 100 in place of 72."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-13": {
+    "practiceCard": "terminating-decimals",
+    "insight": "Write the fraction with the denominator 1000 and look at the zeros at the end of 4n.",
+    "check": "The numbers with two digits are 5, 10, 15, 20, 30.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Thousandths",
+          "task": "Write n/250 with the denominator 1000.",
+          "card": "terminating-decimals"
+        },
+        "recognition": {
+          "label": "Three digits",
+          "task": "When is the last digit not zero?"
+        },
+        "carelessness": {
+          "label": "One digit",
+          "task": "When are there two zeros at the end? Add."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many numbers below 250 are two-cool?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-14": {
+    "practiceCard": "modular-basics",
+    "insight": "Mod 12 the factor 61 is 1, and the sequence is the triangular numbers.",
+    "check": "a_23 is 276 = 12 times 23 mod 12.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Mod 12",
+          "task": "What is 61 mod 12? Simplify the rule.",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Two in a row",
+          "task": "What follows for n if both terms are divisible by 12?"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Test the multiples of 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next such n? [crt]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-15": {
+    "practiceCard": "casework-method",
+    "insight": "With d = 1 two large terms cancel each other.",
+    "check": "5 - 15 + 105 - 105 + 945 = 935.",
+    "diagnostic": {
+      "question": "Which step in finding the largest value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The largest term",
+          "task": "Which term is always the same?"
+        },
+        "recognition": {
+          "label": "One after the other",
+          "task": "Choose e, then d.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The rest",
+          "task": "Choose a and b among 3, 5 and 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why does the value of e not matter if d = 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-16": {
+    "practiceCard": "casework-method",
+    "insight": "Sort the pairs by the size of their rectangle.",
+    "check": "The numbers of pairs are 30 + 30 + 6 = 66.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All choices",
+          "task": "Choose the pair first and then the third cell."
+        },
+        "recognition": {
+          "label": "Widths",
+          "task": "How many pairs are k columns wide, in one row and in two rows?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Multiply by the number of other cells and add.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a 1 by 6 strip."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-17": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "The sum of phi over all divisors of a number is the number itself.",
+    "check": "phi of 2, 3, 4, 6, 9, 12, 18, 27, 36, 54, 108: 1 + 2 + 2 + 2 + 6 + 4 + 6 + 18 + 12 + 18 + 36 = 107.",
+    "diagnostic": {
+      "question": "Which step in counting the values of a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The ratio",
+          "task": "Write the first term with the last one and the ratio p/q."
+        },
+        "recognition": {
+          "label": "Cubes",
+          "task": "Which p are possible?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "carelessness": {
+          "label": "The sum",
+          "task": "Add the numbers of q for all p.",
+          "card": "totient-divisor-sum"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the last term were 2025 times 6^8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-18": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "A perpendicular from Q to BF makes a triangle similar to PCB.",
+    "check": "PQ is about 5.30, and PF is about 9.90.",
+    "diagnostic": {
+      "question": "Which step in finding PQ needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right angle",
+          "task": "What is the angle between BF and BC? Find CP.",
+          "card": "regular-hexagon-area"
+        },
+        "recognition": {
+          "label": "The foot of Q",
+          "task": "Draw the perpendicular from Q to BF. Which triangles are similar?",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "Two parts",
+          "task": "Write PF as a sum of two parts and solve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the length FQ."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-19": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "From 4 on, the factorial makes every exponent a multiple of 4.",
+    "check": "The average digit is about 3.3, and 2048 times 3.3 is about 6760.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponents",
+          "task": "What do n! and the last digits of powers have to do with 4?",
+          "card": "last-digit-patterns"
+        },
+        "recognition": {
+          "label": "One block",
+          "task": "Find the sum for ten numbers in a row.",
+          "card": "eulers-theorem"
+        },
+        "concept": {
+          "label": "The end",
+          "task": "How many full blocks are there, and what is left?"
+        },
+        "carelessness": {
+          "label": "The start",
+          "task": "Correct the first three numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for the first 100 numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-online-20": {
+    "practiceCard": "vietas-general",
+    "insight": "The product is c, and it has a simple formula in q.",
+    "check": "d^2 = 4.5, so pqr = 6(36 - 4.5) = 189.",
+    "diagnostic": {
+      "question": "Which step in finding the least product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Middle terms",
+          "task": "Write the three roots with q and a difference d."
+        },
+        "recognition": {
+          "label": "Vieta",
+          "task": "Write a, b and c with q and d.",
+          "card": "vietas-general"
+        },
+        "concept": {
+          "label": "The condition",
+          "task": "Use that a, b, c is an arithmetic sequence.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Smallest product",
+          "task": "Which q are allowed? Compare the products.",
+          "card": "bounding-diophantine"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the product for q = 7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-1": {
+    "practiceCard": "linear-elimination",
+    "insight": "Add first, then halve twice.",
+    "check": "11 times 4 = 44.",
+    "diagnostic": {
+      "question": "Which step in counting the shirts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All shirts",
+          "task": "How many shirts are there at the start?"
+        },
+        "carelessness": {
+          "label": "Two halves",
+          "task": "Halve twice.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many shirts are left if Arjun gives half of his shirts back?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-2": {
+    "practiceCard": "working-backwards",
+    "insight": "Work from the bottom of the fraction to the top.",
+    "check": "The value is about 2.44.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The bottom",
+          "task": "Find the lowest sum as a fraction."
+        },
+        "carelessness": {
+          "label": "Upward",
+          "task": "Take the reciprocal and add 2.",
+          "card": "working-backwards"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What comes out with one more step 1/(2 + ...)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-3": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "506 is 22 times 23, so both sides become whole numbers.",
+    "check": "The area is the area of the garden, 506 times 506, divided by 506.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The garden",
+          "task": "Find its side and factor it."
+        },
+        "carelessness": {
+          "label": "The lawn",
+          "task": "Find both sides and multiply.",
+          "card": "setting-up-proportions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the perimeter of the lawn?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-4": {
+    "practiceCard": "double-counting",
+    "insight": "Every throw ends with a catch or a drop.",
+    "check": "21 + 4 = 25.",
+    "diagnostic": {
+      "question": "Which step in counting the drops needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One throw",
+          "task": "What can happen to a throw?"
+        },
+        "carelessness": {
+          "label": "All throws",
+          "task": "Compare the throws with the catches.",
+          "card": "double-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can you tell who dropped the frisbee?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-9": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Both sums have simple formulas, and the quotients cancel.",
+    "check": "For two factors: 1/2 times 4/6 = 1/3.",
+    "diagnostic": {
+      "question": "Which step in computing the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two sums",
+          "task": "Find formulas for both sums.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "Write some factors. What is left?",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "From which n on is the product smaller than 1/100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-10": {
+    "practiceCard": "parallel-by-angle-sum",
+    "insight": "Find the angle at A first; both wanted angles come from it.",
+    "check": "In triangle BEC: 80 + 85 + 15 = 180, and 55 - 40 = 15.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of two angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parallel lines",
+          "task": "Find the angle ABC.",
+          "card": "parallel-by-angle-sum"
+        },
+        "recognition": {
+          "label": "The angle at A",
+          "task": "Use the angle sum."
+        },
+        "carelessness": {
+          "label": "Equal sides",
+          "task": "Find the angles at E.",
+          "card": "isosceles-triangle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the angle DEB."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-14": {
+    "practiceCard": "divisibility-rules",
+    "insight": "The condition with 6 fixes A, and the one with 5 leaves two values for B.",
+    "check": "453 is divisible by 3, 532 by 4, 235 by 5 and 354 by 6.",
+    "diagnostic": {
+      "question": "Which step in finding the median needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First digits",
+          "task": "Which digits are possible for A and B?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "The third digit",
+          "task": "Use the divisibility by 3."
+        },
+        "concept": {
+          "label": "The last digit",
+          "task": "Use the divisibility by 4 and different digits.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The middle",
+          "task": "Order the list and find the median."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which of the numbers is divisible by 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-15": {
+    "practiceCard": "casework-method",
+    "insight": "The rule only matters for the first four numbers; after that the sum is large enough.",
+    "check": "The number 9 is allowed from the fifth place on.",
+    "diagnostic": {
+      "question": "Which step in counting the permutations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The start",
+          "task": "Which numbers can stand on the first and the second place?"
+        },
+        "recognition": {
+          "label": "The third place",
+          "task": "Treat both cases.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Free order",
+          "task": "From which place on is every order allowed?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the katamaris for n = 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-17": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Two steps in the sequence always add 1.",
+    "check": "2274 = 3 times 758 and 1773 = 3 times 591, and 758 + 591 + 1 = 1350.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two equations",
+          "task": "Compare the rule for i and for i + 1."
+        },
+        "recognition": {
+          "label": "The last term",
+          "task": "Write the 501st term with the first one."
+        },
+        "carelessness": {
+          "label": "Multiples of 3",
+          "task": "Find the first and the last one and add.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 500th term?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-18": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "One linear equation connects both radii, and the sum of squares is smallest at a right angle.",
+    "check": "r is about 0.173 and m about 0.058.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest sum of areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Along the height",
+          "task": "Add the pieces from a vertex to the center.",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "One equation",
+          "task": "Write the condition for both radii.",
+          "card": "tangent-circles"
+        },
+        "carelessness": {
+          "label": "Smallest squares",
+          "task": "Find the smallest sum of squares.",
+          "card": "cauchy-schwarz"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest sum of the areas of all four circles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-20": {
+    "practiceCard": "multiset-permutations",
+    "insight": "Fix the number of red balls and add over the number of blue ones.",
+    "check": "The sum is one less than 1 + 47 + 1128 + 18424 + 230300, which by the same rule is 51 choose 4 = 249900.",
+    "diagnostic": {
+      "question": "Which step in counting the sequences needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One case",
+          "task": "In how many orders can b blue and r red balls come?",
+          "card": "multiset-permutations"
+        },
+        "recognition": {
+          "label": "Add over b",
+          "task": "Which rule adds these binomials?",
+          "card": "hockey-stick"
+        },
+        "carelessness": {
+          "label": "Four cases",
+          "task": "Add the results for r = 0, 1, 2, 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many sequences are there if the last ball is the 50th?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-1": {
+    "practiceCard": "percent-change",
+    "insight": "a percent of b is the same as b percent of a.",
+    "check": "20 percent of 23 is 4.6.",
+    "diagnostic": {
+      "question": "Which step in finding the quotient needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Products",
+          "task": "Write both numbers as products."
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "What do you notice?",
+          "card": "percent-change"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find 48 percent of 25 without writing."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-5": {
+    "practiceCard": "cube-stack-views",
+    "insight": "The front view can't tell whether one or two cubes stand behind each other.",
+    "check": "The model has 5 or 6 cubes.",
+    "diagnostic": {
+      "question": "Which step in counting the models needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The lower layer",
+          "task": "What does the top view tell?",
+          "card": "cube-stack-views"
+        },
+        "carelessness": {
+          "label": "The upper layer",
+          "task": "Where can upper cubes be? List the cases.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which extra view would decide it?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-6": {
+    "practiceCard": "basic-probability",
+    "insight": "Every face is equally likely, so count faces and not objects.",
+    "check": "The prisms have 30 of 42 faces, 5/7.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Faces",
+          "task": "How many faces does each object have?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Divide the cube faces by all faces.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if she first chooses an object and then a face?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-7": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Go around the shape and add each piece of the border.",
+    "check": "The value is about 1.57 + 1 + 2.83 = 5.40.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The border",
+          "task": "Which pieces make the border?"
+        },
+        "recognition": {
+          "label": "Legs",
+          "task": "Find the legs of the right triangles.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "The arc",
+          "task": "Find the length of the half circle and add.",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of the shape."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-8": {
+    "practiceCard": "permutations-combinations",
+    "insight": "The sides of the small triangles are exactly the pairs with distance 15.",
+    "check": "The other pairs are AE, AD and BE, and they are farther apart.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The side",
+          "task": "How long are the sides of the triangles?"
+        },
+        "recognition": {
+          "label": "Good pairs",
+          "task": "Count the sides in the figure, each once."
+        },
+        "carelessness": {
+          "label": "All pairs",
+          "task": "Count all pairs of holes.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far apart are A and D?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-13": {
+    "practiceCard": "joined-shapes-perimeter",
+    "insight": "Each group of three hexagons adds the same number of border sides: 18 - 10 = 8.",
+    "check": "6 + 8 times 674 = 5398.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Shared sides",
+          "task": "What happens to the perimeter if two hexagons share a side?",
+          "card": "joined-shapes-perimeter"
+        },
+        "recognition": {
+          "label": "The pattern",
+          "task": "Which group of hexagons repeats? How many groups are there?",
+          "card": "periodic-sequences"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many new shared sides does each group bring?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the perimeter for the first 7 hexagons?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-14": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Both sums are arithmetic series; then a quadratic equation is left.",
+    "check": "25 numbers with the average 17 give 425, and 12 times 29 + 78 = 426.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First sum",
+          "task": "Write the sum from 5 to n.",
+          "card": "arithmetic-series"
+        },
+        "recognition": {
+          "label": "Second sum",
+          "task": "Write the sum of the next 12 numbers."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Set up the equation and solve it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the two sums should be equal?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-15": {
+    "practiceCard": "palindromes",
+    "insight": "Replacing every digit by 9 minus the digit gives another palindrome.",
+    "check": "2112 and 7887 add up to 9999.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The form",
+          "task": "What does a four-digit palindrome look like? How many are there?",
+          "card": "palindromes"
+        },
+        "carelessness": {
+          "label": "Pairs",
+          "task": "Find a partner with the sum 9999 for each.",
+          "card": "symmetry-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for five-digit strings."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-16": {
+    "practiceCard": "casework-method",
+    "insight": "Everything is a multiple of x; only P has two places.",
+    "check": "For x = 8, P is between D and E, 112 away from A.",
+    "diagnostic": {
+      "question": "Which step in finding the values of CD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Left part",
+          "task": "Find AC and MC with x."
+        },
+        "recognition": {
+          "label": "Right part",
+          "task": "Find CE, CD and DE."
+        },
+        "carelessness": {
+          "label": "Two places",
+          "task": "Where can P be? Solve both cases.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In which case is P between D and E?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-20": {
+    "practiceCard": "tangent-circles",
+    "insight": "The centers form an octagon, and C sits in its middle.",
+    "check": "R is about 2.61, so the radius is about 1.61.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Centers",
+          "task": "What figure do the eight centers form?",
+          "card": "tangent-circles"
+        },
+        "recognition": {
+          "label": "To the middle",
+          "task": "Find the distance from its center to a vertex.",
+          "card": "regular-polygon-area"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "What is the radius of the circle in the middle?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for six circles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-1": {
+    "practiceCard": "triangular-numbers",
+    "insight": "The five pairs 1 + 10, 2 + 9 and so on each give 11.",
+    "check": "55 divided by 5 is 11.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sum",
+          "task": "Add the numbers in pairs.",
+          "card": "triangular-numbers"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Is it a multiple of 5?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For the first 12 numbers, what is the remainder?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-3": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Both the base and the height double.",
+    "check": "24 divided by 6 is 4.",
+    "diagnostic": {
+      "question": "Which step in comparing the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first area",
+          "task": "What kind of triangle is it?"
+        },
+        "carelessness": {
+          "label": "Doubled",
+          "task": "Find the new area or use the factor.",
+          "card": "similar-figures-ratios"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the sides are tripled?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-4": {
+    "practiceCard": "averaging-principle",
+    "insight": "Pair a student with 2 shoes with one who has none.",
+    "check": "With 10 students wearing one shoe: 10 + 20 times 2 + 0 = 50.",
+    "diagnostic": {
+      "question": "Which step in counting the shoes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "How many shoes do a student with 2 and a student with 0 have together?"
+        },
+        "carelessness": {
+          "label": "Average",
+          "task": "What is the average number of shoes?",
+          "card": "averaging-principle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why must the number of students with one shoe be even?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-5": {
+    "practiceCard": "alternating-sum-grouping",
+    "insight": "Two neighbors always add up to 2.",
+    "check": "-2 + 4 - 6 + 8 = 4, half of 8.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "What is the sum of two neighbors?",
+          "card": "alternating-sum-grouping"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many pairs are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum if it stops at -8086?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-8": {
+    "practiceCard": "subtract-and-factor",
+    "insight": "Subtracting removes the square, and the rest factors.",
+    "check": "x^2 + 3x - 4 = (x - 1)(x + 4) and x^2 - 4x + 3 = (x - 1)(x - 3).",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract",
+          "task": "Subtract the two equations.",
+          "card": "subtract-and-factor"
+        },
+        "recognition": {
+          "label": "Two cases",
+          "task": "Which factor can be zero?"
+        },
+        "carelessness": {
+          "label": "Put in",
+          "task": "Find a from the common solution."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which solutions do the equations share for a = -4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-11": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "The ones don't change the product, so the list need not be written.",
+    "check": "The list is 5, 11, 31, 41, 61, 71.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Last digits",
+          "task": "For which digits does the square end in the same digit?",
+          "card": "last-digit-patterns"
+        },
+        "carelessness": {
+          "label": "Primes",
+          "task": "Which of them can be the last digit of a prime?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with cubes in place of squares."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-15": {
+    "practiceCard": "base-conversion",
+    "insight": "Count how often the digit 1 stands in each place.",
+    "check": "The first four are 1, 10, 11, 100 with the sum 122.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The order",
+          "task": "How are these numbers connected with binary numbers?",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "Up to four digits",
+          "task": "How often is there a 1 in each place?",
+          "card": "digit-occurrences"
+        },
+        "carelessness": {
+          "label": "The last one",
+          "task": "Add the 16th number."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the first 32?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-17": {
+    "practiceCard": "right-triangle-inradius",
+    "insight": "Points with equal distance from two lines lie on the angle bisector.",
+    "check": "The probability is about 0.414.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One quarter",
+          "task": "Cut the square along its diagonals."
+        },
+        "recognition": {
+          "label": "The border",
+          "task": "Where are the points with equal distances from the side and a diagonal?"
+        },
+        "carelessness": {
+          "label": "Heights",
+          "task": "Compare the heights of two triangles over the same side.",
+          "card": "right-triangle-inradius"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the points closer to the center than to every side. What shape is it?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-20": {
+    "practiceCard": "circumradius-area",
+    "insight": "Find the circle in the base plane first, then go up half of the perpendicular edge.",
+    "check": "With coordinates D = (0,0,0), the center has the distance root 5 from all four points.",
+    "diagnostic": {
+      "question": "Which step in finding the radius of the sphere needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The base",
+          "task": "Which edge is perpendicular to the plane BCD?"
+        },
+        "recognition": {
+          "label": "The circle",
+          "task": "Find the circumradius of triangle BCD.",
+          "card": "circumradius-area"
+        },
+        "carelessness": {
+          "label": "The height",
+          "task": "How high above the plane is the center?",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the volume of the tetrahedron."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-1": {
+    "practiceCard": "floor-basics",
+    "insight": "Round down, since he can't buy a part of a footlong.",
+    "check": "18 would cost 90 dollars.",
+    "diagnostic": {
+      "question": "Which step in counting the footlongs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "How often does 5 go into 88?"
+        },
+        "carelessness": {
+          "label": "Round",
+          "task": "Which way must you round?",
+          "card": "floor-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How much more money does he need for one more?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-5": {
+    "practiceCard": "sphere-formulas",
+    "insight": "The volume grows with the cube of the radius.",
+    "check": "36 pi is the volume for the radius 3, and 288 pi for the radius 6.",
+    "diagnostic": {
+      "question": "Which step in finding the increase needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Doubling",
+          "task": "What does 100 percent more mean for the radius?"
+        },
+        "carelessness": {
+          "label": "The volume",
+          "task": "By which factor does the volume grow? Subtract.",
+          "card": "sphere-formulas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "By how many percent does the surface grow?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-6": {
+    "practiceCard": "weighted-average",
+    "insight": "The average price turns the problem into one division.",
+    "check": "33 matinee tickets give 231 dollars and 77 others 770: together 1001.",
+    "diagnostic": {
+      "question": "Which step in counting the tickets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two prices",
+          "task": "What does a matinee ticket cost?"
+        },
+        "recognition": {
+          "label": "The average",
+          "task": "Find the average price of a ticket.",
+          "card": "weighted-average"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide the revenue by it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the revenue be with half matinee tickets?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-8": {
+    "practiceCard": "triangle-similarity",
+    "insight": "ABEF is triangle ABC without the small triangle CEF.",
+    "check": "The square: 15 + 3 + [AFD] 12 + [CFD] 6 = 36.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Similar triangles",
+          "task": "Which triangles at F are similar?",
+          "card": "triangle-similarity"
+        },
+        "recognition": {
+          "label": "Height",
+          "task": "How far is F from BC?"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Take the small triangle away from ABC.",
+          "card": "area-by-pieces"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In what ratio does F divide DE?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-11": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Cut the smaller region at the height of F and E into two trapezoids.",
+    "check": "5/8 + 7/8 = 12/8.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Unit squares",
+          "task": "Of how many unit squares does the figure consist?"
+        },
+        "recognition": {
+          "label": "The line",
+          "task": "Where does HM cross the height of F and E?"
+        },
+        "carelessness": {
+          "label": "Two trapezoids",
+          "task": "Find the area on the right side of HM.",
+          "card": "area-by-pieces"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where must M be so that the line cuts the figure in half?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-12": {
+    "practiceCard": "averaging-principle",
+    "insight": "Measure all scores from 60; then surplus and deficit must balance.",
+    "check": "100 + 59 + 58 + 57 + 56 + 55 + 54 + 53 + 52 = 544 and 9 times 60 = 540.",
+    "diagnostic": {
+      "question": "Which step in finding the largest ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "From 60",
+          "task": "Write each score as 60 plus or minus something.",
+          "card": "averaging-principle"
+        },
+        "recognition": {
+          "label": "One good test",
+          "task": "How many failed tests can one test with 100 points balance?",
+          "card": "triangular-numbers"
+        },
+        "carelessness": {
+          "label": "More good tests",
+          "task": "Why does the ratio not get larger?",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer if the same score may appear twice?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-14": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "The areas give the parts of BC, and the equilateral triangle gives AB and the angle.",
+    "check": "AC is about 3.6.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Areas",
+          "task": "In what ratio does D divide BC?"
+        },
+        "recognition": {
+          "label": "Lengths",
+          "task": "Choose DC = 1 and find AB and the angle at B.",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "The third side",
+          "task": "Find AC^2.",
+          "card": "law-of-cosines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the angle ADC and check with triangle ADC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-16": {
+    "practiceCard": "square-of-sum",
+    "insight": "The equation doesn't change if x and 20 - x are exchanged, so the solutions come in pairs with the sum 20.",
+    "check": "x = 0: root 20 on both sides.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Square both sides and simplify.",
+          "card": "square-of-sum"
+        },
+        "recognition": {
+          "label": "A new name",
+          "task": "Which root appears twice?",
+          "card": "name-the-whole-expression"
+        },
+        "carelessness": {
+          "label": "Back to x",
+          "task": "Find the sum of the solutions in both cases.",
+          "card": "vietas-quadratic"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the two solutions that are not whole numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-19": {
+    "practiceCard": "unfold-the-surface",
+    "insight": "On a surface the shortest way is a straight line in the right net.",
+    "check": "The distance is about 3.06.",
+    "diagnostic": {
+      "question": "Which step in finding the shortest path needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Neighbors",
+          "task": "How many faces must the ant cross between the two opposite faces?"
+        },
+        "recognition": {
+          "label": "The net",
+          "task": "Unfold these faces into a plane.",
+          "card": "unfold-the-surface"
+        },
+        "carelessness": {
+          "label": "Two centers",
+          "task": "Find both centers and their distance.",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is the shortest path to a face that shares only one vertex with the first?"
         },
         "none": {
           "label": "None of these describes my difficulty."
