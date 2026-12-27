@@ -75,7 +75,7 @@ Whether a contest is added is the owner's decision. Only individual rounds with 
 6. **Statements,** where the contest has given permission, come from `tools/statements/` ([its page](tools/statements/README.md) has the steps; `cemc-import.py` is for a year of the Pascal, Cayley and Fermat).
 7. **Rebuild the catalog, bump the versions,** and open a few of the new problems in Practice: a contest or year the app does not know shows only a link to its paper.
 
-`--followups-only` adds follow-ups to problems already in the archive. `--finish` completes problems in the archive that have no solution: the brief solution, corrected tags and rating where needed, the follow-up and the register.
+`--followups-only` adds follow-ups to problems already in the archive. `--finish` completes problems in the archive that have no solution: the brief solution, corrected tags and rating where needed, the follow-up and the register. A block must say what became of each part: `kept:` names the cards, topic or follow-up that were compared with the solution and stay, and an estimated rating needs an `elo:` line with its reason, also when it stays (`elo: keep ; why`).
 
 **An edited problem** gets a follow-up too, and which edits don't call for one is in CLAUDE.md, "Problems and answers". While you are there, solve the problem again and check its tags, rating and solution, and record the review in the register.
 

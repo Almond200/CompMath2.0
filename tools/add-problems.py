@@ -29,7 +29,9 @@ it copies cards, tree, rating, answer and solution, and adds the alias.
 --finish completes problems that are already in the archive: `s:` becomes their brief solution, and `cards:`, `main:`,
 `alt:`/`as:`, `tree:`, `elo:`, `ans:` and `note:` replace what is there when given (left out, they stay). The follow-up is
 added, or replaced when the block has steps; a problem that has one may leave it out. The register records the review,
-with the old rating beside a changed one. `also:` completes the same problem in other papers; its copies must end up
+with the old rating beside a changed one. The script fills in no judgment by itself: what stays is named in
+`kept: cards tree followup` once it has been compared with the solution, and a rating that is an author estimate takes
+`elo: 1400 ; why` or, where the number fits, `elo: keep ; why`. LIVE's ratings and official results take no line. `also:` completes the same problem in other papers; its copies must end up
 with the same cards, topics and rating, so give them where they differ now. A `tree:` takes a calculus problem back into the
 topic tree. It refuses a problem that has a solution already, unless `redo: yes`.
 
@@ -49,7 +51,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'js/data/problems'
 STEP = {'C': 'concept', 'S': 'starting', 'R': 'recognition', 'X': 'carelessness', 'T': 'timing', 'N': 'connect'}
 SUBJECT = {'alg': 'algebra', 'cp': 'combinatorics', 'geo': 'geometry', 'nt': 'number theory'}
-KEYS = 'redo cards main alt as tree elo ans fmt letter s i c q D v src same also note sub'.split() + list(STEP)
+KEYS = 'redo kept cards main alt as tree elo ans fmt letter s i c q D v src same also note sub'.split() + list(STEP)
 slug = lambda ref: re.sub(r'^-+|-+$', '', re.sub(r'[^a-z0-9]+', '-', re.sub(r',?\s*problem\s+', '-', ref.lower())))
 J = lambda v: json.dumps(v, ensure_ascii=False)
 
@@ -185,7 +187,15 @@ def finish(blocks, check):
         if 'main' not in b and set(ids(row, 'mainCards')) - set(b['have']): err(b, 'its main card is no longer among its cards: give main:')
         for n in b['nodes']:
             if n not in nodes: err(b, 'unknown topic ' + n)
-        b['level'] = b['elo'].split()[0] if 'elo' in b else str((manual['ratings'].get(b['ref']) or [''])[0])
+        old = manual['ratings'].get(b['ref']); kept = b.get('kept', '').split()
+        # Judged by an author, not taken from solve counts.
+        estimate = old and not re.match(r'Official results|Author estimate \(Lehigh posts', old[1])
+        if old and 'elo' in b: b['elo'] = re.sub(r'^keep(?= ; )', str(old[0]), b['elo'])
+        if estimate and 'elo' not in b: err(b, f'judge its rating, {old[0]}: elo: N ; why, or elo: keep ; why')
+        if set(kept) - {'cards', 'tree', 'followup'}: err(b, 'kept: names cards, tree or followup')
+        for k in ('cards', 'tree'):
+            if k not in b and k not in kept and (k == 'cards' or b['nodes']): err(b, f'give {k}: or, after comparing them with the solution, kept: {k}')
+        b['level'] = b['elo'].split()[0] if 'elo' in b else str((old or [''])[0])
         if 'twin' in b:
             lead = next(x for x in blocks if x['ref'] == b['twin'])
             for k in ('have', 'nodes', 'level'):
@@ -197,6 +207,7 @@ def finish(blocks, check):
         if 'v' not in b: err(b, 'missing v')
         if 'letter' in b and not re.fullmatch('[A-E]', b['letter']): err(b, 'letter: is one of A to E')
         guided = f'\n  "{aliases.get(s, s)}": {{' in guide
+        if guided and not b['steps'] and 'followup' not in kept: err(b, 'read its follow-up again: write new steps, or kept: followup')
         if b['steps'] or not guided:
             for k in 'icqD':
                 if k not in b: err(b, 'missing ' + k)
@@ -234,8 +245,6 @@ def finish(blocks, check):
             n, why = b['elo'].split(' ; ', 1); n = int(n)
             r['ratingReview'] = {'previous': old[0], 'elo': n, 'reason': f'{old[0]} to {n}: {why}.' if n != old[0] else f'Keep {n}: {why}.'}
             manual['ratings'][b['ref']] = [n, 'Author estimate: ' + why + '.']; new[s] = f'{{"elo":{n},"source":"manual"}}'
-        elif old and 'ratingReview' not in r:
-            r['ratingReview'] = {'previous': old[0], 'elo': old[0], 'reason': f'Keep {old[0]}. Solved again, and the level fits the route.'}
         # Copies of one question share one review and one follow-up, kept under the problem the others link to.
         if lead == s or lead not in {x['slug'] for x in blocks}: reg[lead] = r
         if 'letter' in b: letters[s] = J(b['letter'])
