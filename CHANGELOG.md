@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Two exercises for Disproof by Counterexample (Claude, 2026-12-27).** The checked tags of PUMaC took the last contest problems away from this card, which left it without practice and turned the Checks job red. It now has two exercises: a formula that gives primes until $n = 40$, and a false divisibility claim.
+
 **Brief solutions: Duke Math Meet (Claude, 2026-12-27; asked for by the owner).** Brief solutions and Mark your mistake follow-ups for the 66 Duke Math Meet problems that had no solution. No key was wrong; four solutions say what the paper leaves open.
 
 **Brief solutions for the AHSME, 1950 to 1957 (Claude, 2026-12-27; asked for by the owner).** 148 problems that had no solution on their page or in a lesson now have a brief solution and a Mark your mistake follow-up. Each was solved again and its key checked; no key was wrong. In 1951 Problem 14 the official answer (C) is kept, and the solution says that choice (D), read strictly, is wrong as well. With this, every AHSME problem has a solution.
