@@ -6783,7 +6783,7 @@
     ],
     "2023 SMT Algebra, Problem 10": [
       3000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): degrees and leading terms pin p and q."
+      "Author estimate: the behavior for large x and the test x = 2 leave few polynomials."
     ],
     "2023 SMT Discrete, Problem 1": [
       1600,
@@ -6791,7 +6791,7 @@
     ],
     "2023 SMT Discrete, Problem 2": [
       1900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): colour the corners first, then the edges and centre."
+      "Author estimate: two cases for the corners decide the grid."
     ],
     "2023 SMT Discrete, Problem 3": [
       2000,
@@ -6815,7 +6815,7 @@
     ],
     "2023 SMT Discrete, Problem 8": [
       2900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): expected maximum of two Fibonacci values over geometric waits."
+      "Author estimate: an expected value as a sum over tails and two power series."
     ],
     "2023 SMT Discrete, Problem 9": [
       3100,
@@ -6831,11 +6831,11 @@
     ],
     "2023 SMT Geometry, Problem 2": [
       1900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): a difference of two cones about BC."
+      "Author estimate: the difference of two cones."
     ],
     "2023 SMT Geometry, Problem 3": [
       2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): each new circle scales by a fixed ratio toward the corner."
+      "Author estimate: a chain of circles with a constant ratio."
     ],
     "2023 SMT Geometry, Problem 4": [
       2400,
@@ -6855,19 +6855,19 @@
     ],
     "2023 SMT Geometry, Problem 8": [
       2900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): RC parallel to AB; similar triangles and power of B."
+      "Author estimate: parallel lines, similar triangles and a cyclic trapezoid."
     ],
     "2023 SMT Geometry, Problem 9": [
       3000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the 36-72-72 triangle and its excircle tangent points."
+      "Author estimate: the line PQ is a radical axis, so ST = SB."
     ],
     "2023 SMT Geometry, Problem 10": [
       3100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): D, E, F are centres of circles through I."
+      "Author estimate: the hexagon is six triangles with a radius as height."
     ],
     "2025 SMT Algebra, Problem 1": [
       1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): track counts, then percentages of a fixed total."
+      "Author estimate: the change of a difference in percent."
     ],
     "2025 SMT Algebra, Problem 2": [
       1700,
@@ -6875,7 +6875,7 @@
     ],
     "2025 SMT Algebra, Problem 3": [
       1900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the roots sum to 0, so one prime is 2 up to sign."
+      "Author estimate: Vieta and the only even prime."
     ],
     "2025 SMT Algebra, Problem 4": [
       1800,
@@ -6891,11 +6891,11 @@
     ],
     "2025 SMT Algebra, Problem 7": [
       2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): log2 P is (sum of exponents)^2 log3 2; the Fibonacci sum telescopes."
+      "Author estimate: a double product becomes the square of a sum."
     ],
     "2025 SMT Algebra, Problem 8": [
       2700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): factor the polynomial into cyclotomic-like pieces on the unit circle."
+      "Author estimate: a factorization, and then the angles of the roots."
     ],
     "2025 SMT Algebra, Problem 9": [
       2800,
@@ -6903,7 +6903,7 @@
     ],
     "2025 SMT Algebra, Problem 10": [
       3100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): compositions of three linear maps; count distinct roots, no card fits."
+      "Author estimate: a set of roots that grows by at least two in each step."
     ],
     "2025 SMT Discrete, Problem 1": [
       1200,
@@ -6931,7 +6931,7 @@
     ],
     "2025 SMT Discrete, Problem 7": [
       2800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): order by the concatenation comparison and count those before 2025."
+      "Author estimate: compare repeated digits, and then count by length."
     ],
     "2025 SMT Discrete, Problem 8": [
       2600,
@@ -6939,27 +6939,27 @@
     ],
     "2025 SMT Discrete, Problem 9": [
       3000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the interpolating polynomial mod 13 by sums of x^k."
+      "Author estimate: coefficients of a polynomial modulo 13 from sums of powers."
     ],
     "2025 SMT Discrete, Problem 10": [
       3100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): each step multiplies by a random complex factor; average the factors."
+      "Author estimate: a random sum of complex numbers with a simple limit."
     ],
     "2025 SMT Geometry, Problem 1": [
       1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): four triangles of equal area, so DEF is a quarter."
+      "Author estimate: three equal corner triangles."
     ],
     "2025 SMT Geometry, Problem 2": [
       2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): transparent squares force whole lines transparent."
+      "Author estimate: count layer by layer which places are allowed."
     ],
     "2025 SMT Geometry, Problem 3": [
       2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): centres collinear with the tangency point; angle chase."
+      "Author estimate: a chain of angles from the center of the small circle."
     ],
     "2025 SMT Geometry, Problem 4": [
       2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): rotate L2 to make a symmetric rectangle in the circle."
+      "Author estimate: the same radius written with two corners."
     ],
     "2025 SMT Geometry, Problem 5": [
       2200,
@@ -6971,7 +6971,7 @@
     ],
     "2025 SMT Geometry, Problem 7": [
       2800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): congruent right triangles at the incircle tangency points."
+      "Author estimate: the center has the same distance from all three vertices."
     ],
     "2025 SMT Geometry, Problem 8": [
       2700,
@@ -6979,11 +6979,11 @@
     ],
     "2025 SMT Geometry, Problem 9": [
       2800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): parallel lines through the centre give equal ratios."
+      "Author estimate: a hidden right angle, and then Ptolemy's theorem."
     ],
     "2025 SMT Geometry, Problem 10": [
       3300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): foci of the inscribed ellipse; scale to a unit case."
+      "Author estimate: the shape of the ellipse, one tangent point and an area from two diagonals."
     ],
     "2024 SMT Algebra, Problem 1": [
       1600,
@@ -7023,7 +7023,7 @@
     ],
     "2024 SMT Algebra, Problem 10": [
       3000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): only negative roots; a real root exists exactly when a coefficient condition holds."
+      "Author estimate: the value at -1 decides, but this needs a proof."
     ],
     "2024 SMT Discrete, Problem 1": [
       1200,
@@ -7039,7 +7039,7 @@
     ],
     "2024 SMT Discrete, Problem 4": [
       1900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): choose the vertex labels; the edge labels must be distinct and new."
+      "Author estimate: a list of triples, and then one division."
     ],
     "2024 SMT Discrete, Problem 5": [
       2400,
@@ -7063,15 +7063,15 @@
     ],
     "2024 SMT Discrete, Problem 10": [
       3200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): each cycle is fixed in at most two rounds of swaps."
+      "Author estimate: two reflections for every cycle, and then a sum that becomes a power series."
     ],
     "2024 SMT Geometry, Problem 1": [
       1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): P is above the midpoint of BX; symmetry about AC."
+      "Author estimate: one right triangle and the diagonal."
     ],
     "2024 SMT Geometry, Problem 2": [
       1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): internal tangency: radius 6 minus the centre distance."
+      "Author estimate: the distance of the centers and one subtraction."
     ],
     "2024 SMT Geometry, Problem 3": [
       2000,
@@ -7095,7 +7095,7 @@
     ],
     "2024 SMT Geometry, Problem 8": [
       2700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the radius from AC and AB; ratio of areas on a common height."
+      "Author estimate: the radius, and then one ratio of areas."
     ],
     "2024 SMT Geometry, Problem 9": [
       2800,
@@ -7103,7 +7103,7 @@
     ],
     "2024 SMT Geometry, Problem 10": [
       3200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): CT is a symmedian, ACBD harmonic; the Simson line gives the ratio."
+      "Author estimate: a midpoint from a symmedian, and then coordinates or angles."
     ],
     "2009 ARML Local Individual, Problem 1": [
       800,
@@ -8859,11 +8859,11 @@
     ],
     "2023 SMT General, Problem 1": [
       1200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): annulus area minus a sector of it."
+      "Author estimate: two areas and one square root."
     ],
     "2023 SMT General, Problem 2": [
       1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): a two-by-two table of filling and shape."
+      "Author estimate: shares of the square chocolates."
     ],
     "2023 SMT General, Problem 3": [
       1200,
@@ -8887,7 +8887,7 @@
     ],
     "2023 SMT General, Problem 8": [
       2100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): count intersections inside the square."
+      "Author estimate: the points on the sides, and then a count of the crossings."
     ],
     "2023 SMT General, Problem 9": [
       1500,
@@ -8903,11 +8903,11 @@
     ],
     "2023 SMT General, Problem 12": [
       2000,
-      "Author estimate: the same problem as 2023 SMT Geometry, Problem 1; its rating is carried over."
+      "Author estimate: two distances from the center and their ratio."
     ],
     "2023 SMT General, Problem 13": [
       1900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): track the gap between the frogs."
+      "Author estimate: the distribution of three jumps, squared."
     ],
     "2023 SMT General, Problem 14": [
       2000,
@@ -8915,11 +8915,11 @@
     ],
     "2023 SMT General, Problem 15": [
       2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): areas of the pieces in the similarity ratio."
+      "Author estimate: the triangle in the middle has the area k when the outer ones have 1 and k^2."
     ],
     "2023 SMT General, Problem 16": [
       1800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the chance of a cancelled exam on each day."
+      "Author estimate: the chance for 8 hours, and then the complement."
     ],
     "2023 SMT General, Problem 17": [
       1900,
@@ -8947,7 +8947,7 @@
     ],
     "2023 SMT General, Problem 23": [
       2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): states by heading relative to east."
+      "Author estimate: a walk on six directions with three equations."
     ],
     "2023 SMT General, Problem 24": [
       2500,
@@ -8959,7 +8959,7 @@
     ],
     "2024 SMT General, Problem 1": [
       800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): a third of base times height."
+      "Author estimate: one use of the volume formula."
     ],
     "2024 SMT General, Problem 2": [
       900,
@@ -8975,7 +8975,7 @@
     ],
     "2024 SMT General, Problem 5": [
       1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the triangle bounded by the three lines."
+      "Author estimate: the incircle of a right triangle in coordinates."
     ],
     "2024 SMT General, Problem 6": [
       1100,
@@ -8983,7 +8983,7 @@
     ],
     "2024 SMT General, Problem 7": [
       1400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): compositions of 9 into four parts at most 6."
+      "Author estimate: one count with stars and bars, no die can be too large."
     ],
     "2024 SMT General, Problem 8": [
       1700,
@@ -8999,7 +8999,7 @@
     ],
     "2024 SMT General, Problem 11": [
       1500,
-      "Author estimate: the same problem as 2024 SMT Geometry, Problem 2; its rating is carried over."
+      "Author estimate: the distance of the centers and one subtraction."
     ],
     "2024 SMT General, Problem 12": [
       2200,
@@ -9015,11 +9015,11 @@
     ],
     "2024 SMT General, Problem 15": [
       2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): inclusion-exclusion on the overlapping dodecagons."
+      "Author estimate: the width of a dodecagon and a nested root."
     ],
     "2024 SMT General, Problem 16": [
       1600,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the sum is (x^(n+1) - 1)/(x - 1); a real root only at -1 for odd n."
+      "Author estimate: the sum is a geometric series, so only -1 is possible."
     ],
     "2024 SMT General, Problem 17": [
       2100,
@@ -9031,7 +9031,7 @@
     ],
     "2024 SMT General, Problem 19": [
       2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): build the least terms greedily."
+      "Author estimate: the smallest possible sequence and its period."
     ],
     "2024 SMT General, Problem 20": [
       2300,
@@ -9043,7 +9043,7 @@
     ],
     "2024 SMT General, Problem 22": [
       2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): Q's roots are the reciprocals of P's."
+      "Author estimate: reciprocal roots, and then an inequality that isn't reached."
     ],
     "2024 SMT General, Problem 23": [
       2400,
@@ -9059,11 +9059,11 @@
     ],
     "2025 SMT General, Problem 1": [
       900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): substitute and simplify."
+      "Author estimate: put in the numbers."
     ],
     "2025 SMT General, Problem 2": [
       1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): factor 8! from every length; the height by Pythagoras."
+      "Author estimate: take out 8! and use a right triangle."
     ],
     "2025 SMT General, Problem 3": [
       1800,
@@ -9071,7 +9071,7 @@
     ],
     "2025 SMT General, Problem 4": [
       1300,
-      "Author estimate: the same problem as 2025 SMT Algebra, Problem 1; its rating is carried over."
+      "Author estimate: the change of a difference in percent."
     ],
     "2025 SMT General, Problem 5": [
       1200,
@@ -9079,7 +9079,7 @@
     ],
     "2025 SMT General, Problem 6": [
       1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): union of two triangles: sum minus the overlap."
+      "Author estimate: two equal triangles minus their common part."
     ],
     "2025 SMT General, Problem 7": [
       1700,
@@ -9099,7 +9099,7 @@
     ],
     "2025 SMT General, Problem 11": [
       2000,
-      "Author estimate: the same problem as 2025 SMT Geometry, Problem 2; its rating is carried over."
+      "Author estimate: count layer by layer which places are allowed."
     ],
     "2025 SMT General, Problem 12": [
       1600,
@@ -9107,7 +9107,7 @@
     ],
     "2025 SMT General, Problem 13": [
       1700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): signs of a, b, c, then count."
+      "Author estimate: the signs first, and then a short list."
     ],
     "2025 SMT General, Problem 14": [
       1800,
@@ -9119,7 +9119,7 @@
     ],
     "2025 SMT General, Problem 16": [
       2200,
-      "Author estimate: the same problem as 2025 SMT Geometry, Problem 3; its rating is carried over."
+      "Author estimate: a chain of angles from the center of the small circle."
     ],
     "2025 SMT General, Problem 17": [
       1800,
@@ -9127,7 +9127,7 @@
     ],
     "2025 SMT General, Problem 18": [
       2300,
-      "Author estimate: the same problem as 2025 SMT Geometry, Problem 4; its rating is carried over."
+      "Author estimate: the same radius written with two corners."
     ],
     "2025 SMT General, Problem 19": [
       2400,
@@ -9151,11 +9151,11 @@
     ],
     "2025 SMT General, Problem 24": [
       2800,
-      "Author estimate: the same problem as 2025 SMT Discrete, Problem 7; its rating is carried over."
+      "Author estimate: compare repeated digits, and then count by length."
     ],
     "2025 SMT General, Problem 25": [
       2800,
-      "Author estimate: the same problem as 2025 SMT Geometry, Problem 9; its rating is carried over."
+      "Author estimate: a hidden right angle, and then Ptolemy's theorem."
     ],
     "2026 UMD HSMC Part I, Problem 1": [
       700,
@@ -35871,7 +35871,7 @@
     ],
     "2002 Fermat Contest, Problem 7": [
       950,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): opposite rectangles' products agree: shaded times 15 = 6 times 25, so 10. The same question is 2002 Pascal Contest, Problem 9; both now use one rating (this copy was 1030)."
+      "Author estimate: equal ratios in the two rows."
     ],
     "2002 Fermat Contest, Problem 8": [
       1030,
@@ -35883,7 +35883,7 @@
     ],
     "2002 Fermat Contest, Problem 10": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): x + 16 = 3x gives x = 8: side 24, perimeter 96."
+      "Author estimate: two sides of a square."
     ],
     "2002 Fermat Contest, Problem 11": [
       860,
@@ -35899,7 +35899,7 @@
     ],
     "2002 Fermat Contest, Problem 14": [
       1120,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 2002 = 7 times 286 is in column 7, row 286: 293. The same question is 2002 Pascal Contest, Problem 19; both now use one rating (this copy was 1200)."
+      "Author estimate: the last column holds the multiples of 7."
     ],
     "2002 Fermat Contest, Problem 15": [
       1200,
@@ -35939,7 +35939,7 @@
     ],
     "2002 Fermat Contest, Problem 24": [
       1750,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the large container ends full to its brim; the water above the small one's rim at 18 cm, pi times 36 times 2 = 72 pi, falls in: 72/25 = 2.88. The same question is 2002 Pascal Contest, Problem 25; both now use one rating (this copy was 1930)."
+      "Author estimate: follow the water in two steps."
     ],
     "2002 Fermat Contest, Problem 25": [
       2050,
@@ -35951,7 +35951,7 @@
     ],
     "2001 Fermat Contest, Problem 2": [
       600,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): with x = 1/4, 1/x = 4 is largest. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level. The same question is 2001 Cayley Contest, Problem 3, 2001 Pascal Contest, Problem 4; both now use one rating (this copy was 620)."
+      "Author estimate: five small values."
     ],
     "2001 Fermat Contest, Problem 3": [
       860,
@@ -36019,7 +36019,7 @@
     ],
     "2001 Fermat Contest, Problem 19": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the trip takes 45 minutes longer at 10 km/h than at 20: it is 15 km, 45 minutes at 20, so she leaves at 3:45 and needs 12 km/h to arrive at 5:00."
+      "Author estimate: find the distance and the start first."
     ],
     "2001 Fermat Contest, Problem 20": [
       1370,
@@ -36047,11 +36047,11 @@
     ],
     "2000 Fermat Contest, Problem 1": [
       570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 29 + 12 + 23 = 64 = 2^6. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level. The same question is 2000 Pascal Contest, Problem 2; both now use one rating (this copy was 620)."
+      "Author estimate: a sum and a list of powers."
     ],
     "2000 Fermat Contest, Problem 2": [
       560,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 48 is 3 mod 5: the third arrow. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level. The same question is 2000 Cayley Contest, Problem 2, 2000 Pascal Contest, Problem 4; both now use one rating (this copy was 590)."
+      "Author estimate: a remainder by 5."
     ],
     "2000 Fermat Contest, Problem 3": [
       860,
@@ -36079,7 +36079,7 @@
     ],
     "2000 Fermat Contest, Problem 9": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the seven sum to 91 and the known five to 56: x + y = 35."
+      "Author estimate: from a mean to a total."
     ],
     "2000 Fermat Contest, Problem 10": [
       1030,
@@ -36151,7 +36151,7 @@
     ],
     "1999 Fermat Contest, Problem 2": [
       630,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 100 days is 14 weeks and 2 days: Friday. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level. The same question is 1999 Cayley Contest, Problem 3, 1999 Pascal Contest, Problem 11; both now use one rating (this copy was 620)."
+      "Author estimate: a remainder by 7."
     ],
     "1999 Fermat Contest, Problem 3": [
       860,
@@ -36175,11 +36175,11 @@
     ],
     "1999 Fermat Contest, Problem 8": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the next time with identical digits is 11:11, 5 hours 16 minutes later: 316."
+      "Author estimate: the next time with equal digits."
     ],
     "1999 Fermat Contest, Problem 9": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 60% - 40% = 20% of the votes is 24: 120."
+      "Author estimate: the lead in percent."
     ],
     "1999 Fermat Contest, Problem 10": [
       1030,
@@ -36239,7 +36239,7 @@
     ],
     "1999 Fermat Contest, Problem 24": [
       2050,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): with l and m parallel, C1's diameter is their distance; placing the centres and requiring the tangencies with radii 9 and 4 gives r = 12."
+      "Author estimate: three tangent lengths and one right triangle."
     ],
     "1999 Fermat Contest, Problem 25": [
       2050,
@@ -36251,7 +36251,7 @@
     ],
     "1998 Fermat Contest, Problem 2": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): Sue has 100 - 20 - 45 = 35%: 350 votes. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level. The same question is 1998 Cayley Contest, Problem 2, 1998 Pascal Contest, Problem 3; both now use one rating (this copy was 620)."
+      "Author estimate: one missing percentage."
     ],
     "1998 Fermat Contest, Problem 3": [
       1030,
@@ -36271,19 +36271,19 @@
     ],
     "1998 Fermat Contest, Problem 7": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the twelve numbers sum to 60: average 5."
+      "Author estimate: the total stays easy because the average is 0."
     ],
     "1998 Fermat Contest, Problem 8": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the 45-degree path makes isosceles right triangles across the width 2; it bounces 5 times before reaching S."
+      "Author estimate: follow the ball in the figure."
     ],
     "1998 Fermat Contest, Problem 9": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the rows give 11, 6 + x, x + 7, then 17 + x and 2x + 13, then 3x + 30 = 60: x = 10."
+      "Author estimate: follow x through three rows."
     ],
     "1998 Fermat Contest, Problem 10": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): AB = 4, BC = 8, CD = 5: AB : BD = 4 : 13."
+      "Author estimate: two ratios with a common part."
     ],
     "1998 Fermat Contest, Problem 11": [
       1030,
@@ -36311,11 +36311,11 @@
     ],
     "1998 Fermat Contest, Problem 17": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): the blocks have lengths 1, 2, ..., 13 covering 91 terms; the 14th block (digit 4) contains term 100: 4."
+      "Author estimate: block lengths and a remainder."
     ],
     "1998 Fermat Contest, Problem 18": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): Q is 1 and 1 across and 2 up from R: sqrt(1 + 1 + 4) = sqrt 6."
+      "Author estimate: two right triangles in a cube."
     ],
     "1998 Fermat Contest, Problem 19": [
       1570,
@@ -36327,7 +36327,7 @@
     ],
     "1998 Fermat Contest, Problem 21": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): 123456789 times 999999999 = 123456789 times 10^9 - 123456789 = 123456788876543211: no 9s."
+      "Author estimate: replace 999999999 by a power of 10 minus 1."
     ],
     "1998 Fermat Contest, Problem 22": [
       1570,
@@ -38659,7 +38659,7 @@
     ],
     "2002 Cayley Contest, Problem 4": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): n = 200, and 2/5 of it is 80."
+      "Author estimate: two fractions of a number."
     ],
     "2002 Cayley Contest, Problem 5": [
       860,
@@ -38695,7 +38695,7 @@
     ],
     "2002 Cayley Contest, Problem 13": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): BC = 200, and 120 + (200 - x) = 160 + x: FB = 80."
+      "Author estimate: half of the perimeter."
     ],
     "2002 Cayley Contest, Problem 14": [
       860,
@@ -38747,7 +38747,7 @@
     ],
     "2001 Cayley Contest, Problem 1": [
       480,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): (30 - 12)/9 = 2. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level. The same question is 2001 Pascal Contest, Problem 1; both now use one rating (this copy was 520)."
+      "Author estimate: two products and a fraction."
     ],
     "2001 Cayley Contest, Problem 2": [
       560,
@@ -38755,7 +38755,7 @@
     ],
     "2001 Cayley Contest, Problem 3": [
       600,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): with x = 1/4, 1/x = 4 is largest. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level. The same question is 2001 Fermat Contest, Problem 2, 2001 Pascal Contest, Problem 4; both now use one rating (this copy was 620)."
+      "Author estimate: five small values."
     ],
     "2001 Cayley Contest, Problem 4": [
       860,
@@ -38767,7 +38767,7 @@
     ],
     "2001 Cayley Contest, Problem 6": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): Dean averages 9, so Ruth scores 9.5 in each of 18 games: 171."
+      "Author estimate: averages and totals for two players."
     ],
     "2001 Cayley Contest, Problem 7": [
       1030,
@@ -38799,7 +38799,7 @@
     ],
     "2001 Cayley Contest, Problem 14": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): opposite sides of a rectangle are translates: (5, 5) to (9, 2) is over 4 and down 3, so a = 11 and b = 10: 1."
+      "Author estimate: the same step along two parallel sides."
     ],
     "2001 Cayley Contest, Problem 15": [
       1030,
@@ -38851,7 +38851,7 @@
     ],
     "2000 Cayley Contest, Problem 2": [
       560,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 48 is 3 mod 5: the third arrow. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a remainder by 5."
     ],
     "2000 Cayley Contest, Problem 3": [
       860,
@@ -38887,7 +38887,7 @@
     ],
     "2000 Cayley Contest, Problem 11": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): twelve shirts are four groups of two at the regular price and one at a dollar: 8p + 4 = 120, p = 14.50."
+      "Author estimate: groups of three shirts."
     ],
     "2000 Cayley Contest, Problem 12": [
       1030,
@@ -38927,7 +38927,7 @@
     ],
     "2000 Cayley Contest, Problem 21": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): edge cubes off the corners number 4(4 + 3 + 2) = 36 and corners 8: 9 : 2."
+      "Author estimate: cubes along the edges."
     ],
     "2000 Cayley Contest, Problem 22": [
       1570,
@@ -38955,7 +38955,7 @@
     ],
     "1999 Cayley Contest, Problem 3": [
       630,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 100 days is 14 weeks and 2 days: Friday. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level. The same question is 1999 Fermat Contest, Problem 2, 1999 Pascal Contest, Problem 11; both now use one rating (this copy was 620)."
+      "Author estimate: a remainder by 7."
     ],
     "1999 Cayley Contest, Problem 4": [
       860,
@@ -38975,7 +38975,7 @@
     ],
     "1999 Cayley Contest, Problem 8": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the height 4 and slant side 5 give an overhang of 3: BC = 10 and the perimeter 26."
+      "Author estimate: one right triangle in a trapezoid."
     ],
     "1999 Cayley Contest, Problem 9": [
       860,
@@ -38983,15 +38983,15 @@
     ],
     "1999 Cayley Contest, Problem 10": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): 512 less the 4 by 4 by 8 hole: 384."
+      "Author estimate: two volumes and a subtraction."
     ],
     "1999 Cayley Contest, Problem 11": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the next time with identical digits is 11:11, 5 hours 16 minutes later: 316."
+      "Author estimate: the next time with equal digits."
     ],
     "1999 Cayley Contest, Problem 12": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): each pair sums to (9 + 53) = 62, so 15 pairs with 47."
+      "Author estimate: the largest number goes with the smallest."
     ],
     "1999 Cayley Contest, Problem 13": [
       1030,
@@ -39027,7 +39027,7 @@
     ],
     "1999 Cayley Contest, Problem 21": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): there are 9 times 8 = 72 ordered pairs, so at most 73 digits, and a trail using every pair exists: 73."
+      "Author estimate: every ordered pair once, and a path that uses all of them."
     ],
     "1999 Cayley Contest, Problem 22": [
       1570,
@@ -39051,7 +39051,7 @@
     ],
     "1998 Cayley Contest, Problem 2": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): Sue has 100 - 20 - 45 = 35%: 350 votes. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: one missing percentage."
     ],
     "1998 Cayley Contest, Problem 3": [
       560,
@@ -39079,7 +39079,7 @@
     ],
     "1998 Cayley Contest, Problem 9": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): the rows give 11, 6 + x, x + 7, then 17 + x and 2x + 13, then 3x + 30 = 60: x = 10."
+      "Author estimate: follow x through three rows."
     ],
     "1998 Cayley Contest, Problem 10": [
       860,
@@ -39115,7 +39115,7 @@
     ],
     "1998 Cayley Contest, Problem 18": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): Q is 1 and 1 across and 2 up from R: sqrt(1 + 1 + 4) = sqrt 6."
+      "Author estimate: two right triangles in a cube."
     ],
     "1998 Cayley Contest, Problem 19": [
       1030,
@@ -39143,7 +39143,7 @@
     ],
     "1998 Cayley Contest, Problem 25": [
       2050,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): equilateral rows sit sqrt 3/2 apart, so 1 + floor(99/(sqrt 3/2)) = 115 rows of 100 and 99 alternately: 58(100) + 57(99) = 11443, 1443 more."
+      "Author estimate: the distance of the rows and a careful count."
     ],
     "2025 Pascal Contest, Problem 1": [
       440,
@@ -42723,35 +42723,35 @@
     ],
     "2003 Pascal Contest, Problem 1": [
       440,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 13 - 5 = 8. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: two square roots."
     ],
     "2003 Pascal Contest, Problem 2": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): each term is 3 times the last: 3(54) = 162. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: one step of a geometric sequence."
     ],
     "2003 Pascal Contest, Problem 3": [
       480,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): (6 + 18 - 3)/3 = 7. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the order of operations."
     ],
     "2003 Pascal Contest, Problem 4": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the vertical angle is 40 and the supplement of 120 is 60: x = 80."
+      "Author estimate: two angles of a triangle from outside."
     ],
     "2003 Pascal Contest, Problem 5": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 2^8 / 2^6 = 4. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: powers of 2."
     ],
     "2003 Pascal Contest, Problem 6": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 19/6 is not 18/5."
+      "Author estimate: five forms of one number."
     ],
     "2003 Pascal Contest, Problem 7": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): from the bottom, F = 4, E = 5, D = 2, then A = 8, B = 1 and C = 6: 14."
+      "Author estimate: the numbers force each other."
     ],
     "2003 Pascal Contest, Problem 8": [
       640,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): A = (-1, 5), so the rectangle is 5 by 3: 15. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: side lengths from coordinates."
     ],
     "2003 Pascal Contest, Problem 9": [
       860,
@@ -42763,15 +42763,15 @@
     ],
     "2003 Pascal Contest, Problem 11": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 8 - 6k = 4: k = 2/3."
+      "Author estimate: put in two numbers."
     ],
     "2003 Pascal Contest, Problem 12": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 1 calculator = 100 rulers = 300 compasses = 600 protractors."
+      "Author estimate: a chain of exchange rates."
     ],
     "2003 Pascal Contest, Problem 13": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): four squares meeting at a corner need four colours, and repeating a 2 by 2 block of colours shows four suffice: 4."
+      "Author estimate: a 2 by 2 square needs four colors."
     ],
     "2003 Pascal Contest, Problem 14": [
       860,
@@ -42779,11 +42779,11 @@
     ],
     "2003 Pascal Contest, Problem 15": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the 6 by 6 square less four right triangles with legs 2 and 4: 36 - 16 = 20."
+      "Author estimate: subtract four corners from a square."
     ],
     "2003 Pascal Contest, Problem 16": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the order does not depend on n: n - 9, n - 4, n - 1, n + 3, n + 6, middle n - 1."
+      "Author estimate: compare what is added to n."
     ],
     "2003 Pascal Contest, Problem 17": [
       1030,
@@ -42791,11 +42791,11 @@
     ],
     "2003 Pascal Contest, Problem 18": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 7n - 11 = 6(n + 1): n = 17."
+      "Author estimate: totals before and after."
     ],
     "2003 Pascal Contest, Problem 19": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): AC^2 = 4^2 + 7^2 = 65, so with DC = 1, AD = 8: 14 + 4 = 18."
+      "Author estimate: two right triangles with a common side."
     ],
     "2003 Pascal Contest, Problem 20": [
       1370,
@@ -42803,15 +42803,15 @@
     ],
     "2003 Pascal Contest, Problem 21": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the lights turn green 10 s apart, so the eighth turns green at 70 s while the first stays green until 90 s: 20."
+      "Author estimate: the first and the last light decide."
     ],
     "2003 Pascal Contest, Problem 22": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the chord PQ equals A's radius (60 degrees) and is sqrt 2 times B's radius (90 degrees): 2 : 1."
+      "Author estimate: the common chord links the radii."
     ],
     "2003 Pascal Contest, Problem 23": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): with the escalator moving v steps in Jack's time, 29 + v = 11 + 2v gives v = 18: 47."
+      "Author estimate: own steps and steps of the escalator."
     ],
     "2003 Pascal Contest, Problem 24": [
       1570,
@@ -42819,71 +42819,71 @@
     ],
     "2003 Pascal Contest, Problem 25": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): with edge 2x, the foot from F is the midpoint of LK; Pythagoras in space gives FQ = 10 for an edge of about 6.86: volume about 323."
+      "Author estimate: the foot of the perpendicular is the midpoint of LK."
     ],
     "2002 Pascal Contest, Problem 1": [
       440,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 18/6 = 3. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a sum, a product and a division."
     ],
     "2002 Pascal Contest, Problem 2": [
       400,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): half of 2002 is 1001. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: half of a number."
     ],
     "2002 Pascal Contest, Problem 3": [
       640,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): x = 8 and y = 7: 15. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: two short equations."
     ],
     "2002 Pascal Contest, Problem 4": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): (9 - 3)^2 = 36. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a bracket and a square."
     ],
     "2002 Pascal Contest, Problem 5": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): work back from 20: 20 - 5 + 6 - 7 = 14. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the ride as one change."
     ],
     "2002 Pascal Contest, Problem 6": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): alternate angles put x in the triangle: x = 180 - 70 - 50 = 60."
+      "Author estimate: parallel lines cut by one line."
     ],
     "2002 Pascal Contest, Problem 7": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): n = 200, and 2/5 of it is 80."
+      "Author estimate: two fractions of a number."
     ],
     "2002 Pascal Contest, Problem 8": [
       560,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 1 - 1/25 = 24/25. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a negative exponent."
     ],
     "2002 Pascal Contest, Problem 9": [
       950,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the side lengths match up as 2 by 3, 5 by 3, 5 by 5, so the shaded one is 2 by 5: 10. The same question is 2002 Fermat Contest, Problem 7; both now use one rating (this copy was 860)."
+      "Author estimate: equal ratios in the two rows."
     ],
     "2002 Pascal Contest, Problem 10": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): each new square adds 3 toothpicks: 4 + 9(3) = 31."
+      "Author estimate: three more toothpicks each time."
     ],
     "2002 Pascal Contest, Problem 11": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): x + 16 = 3x gives x = 8, side 24: 96."
+      "Author estimate: two sides of a square."
     ],
     "2002 Pascal Contest, Problem 12": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 2a + 4a = 24 gives a = 4, and the sixth term is 4(2^5) = 128."
+      "Author estimate: one unknown and doubling."
     ],
     "2002 Pascal Contest, Problem 13": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): base AC = 6 on x = 1 and height 3: 9."
+      "Author estimate: a vertical base in the plane."
     ],
     "2002 Pascal Contest, Problem 14": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): (25(75) + 5(40))/30 = 69.2."
+      "Author estimate: a weighted average."
     ],
     "2002 Pascal Contest, Problem 15": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): BC = 200, and 120 + (200 - x) = 160 + x: FB = 80."
+      "Author estimate: half of the perimeter."
     ],
     "2002 Pascal Contest, Problem 16": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 5^3 ends in 5 and the product is odd: 5."
+      "Author estimate: an odd multiple of 5."
     ],
     "2002 Pascal Contest, Problem 17": [
       1030,
@@ -42891,11 +42891,11 @@
     ],
     "2002 Pascal Contest, Problem 18": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the three sums total 280, twice everyone, so Akira = 140 - 88 = 52."
+      "Author estimate: add three sums of pairs."
     ],
     "2002 Pascal Contest, Problem 19": [
       1120,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 2002 = 7(286): row 286, column 7, so 293. The same question is 2002 Fermat Contest, Problem 14; both now use one rating (this copy was 1030)."
+      "Author estimate: the last column holds the multiples of 7."
     ],
     "2002 Pascal Contest, Problem 20": [
       1030,
@@ -42903,7 +42903,7 @@
     ],
     "2002 Pascal Contest, Problem 21": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the largest cube inside is 4 by 4 by 4: 120 - 64 = 56."
+      "Author estimate: the largest cube inside a block."
     ],
     "2002 Pascal Contest, Problem 22": [
       1100,
@@ -42915,35 +42915,35 @@
     ],
     "2002 Pascal Contest, Problem 24": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the semicircle on AB (pi/4) less the segment of the quarter circle (pi/4 - 1/2): 1/2."
+      "Author estimate: a moon-shaped region by adding and subtracting."
     ],
     "2002 Pascal Contest, Problem 25": [
       1750,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): with the small container at the bottom the large one is full; the water above the small one's rim, pi(36)(2) = 72 pi, pours in: 72/25 = 2.88 cm. The same question is 2002 Fermat Contest, Problem 24; both now use one rating (this copy was 1570)."
+      "Author estimate: follow the water in two steps."
     ],
     "2001 Pascal Contest, Problem 1": [
       480,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): (30 - 12)/9 = 2. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level. The same question is 2001 Cayley Contest, Problem 1; both now use one rating (this copy was 440)."
+      "Author estimate: two products and a fraction."
     ],
     "2001 Pascal Contest, Problem 2": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the remainder on division by 10 is the units digit: 8. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the last digit."
     ],
     "2001 Pascal Contest, Problem 3": [
       480,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): (32 - 8)/4 = 6. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: small powers of 2."
     ],
     "2001 Pascal Contest, Problem 4": [
       600,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): with x = 1/4, 1/x = 4 is largest. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level. The same question is 2001 Cayley Contest, Problem 3, 2001 Fermat Contest, Problem 2; both now use one rating (this copy was 560)."
+      "Author estimate: five small values."
     ],
     "2001 Pascal Contest, Problem 5": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): angle ACB = 180 - 130 = 50 = angle BAC, so x = 180 - 100 = 80."
+      "Author estimate: a straight line and an isosceles triangle."
     ],
     "2001 Pascal Contest, Problem 6": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 0.7(80) + 0.3(90) = 83."
+      "Author estimate: a weighted average of two marks."
     ],
     "2001 Pascal Contest, Problem 7": [
       860,
@@ -42951,15 +42951,15 @@
     ],
     "2001 Pascal Contest, Problem 8": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the nth term is (n + 4)x^(n - 1): 54x^49."
+      "Author estimate: two patterns in one sequence."
     ],
     "2001 Pascal Contest, Problem 9": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): BC = sqrt(8^2 + 15^2) = 17: 40."
+      "Author estimate: one side of a right triangle."
     ],
     "2001 Pascal Contest, Problem 10": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): Dean averages 9, so Ruth scores 9.5 in each of 18 games: 171."
+      "Author estimate: averages and totals for two players."
     ],
     "2001 Pascal Contest, Problem 11": [
       860,
@@ -42983,11 +42983,11 @@
     ],
     "2001 Pascal Contest, Problem 16": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): count by size: small triangles, then those of side 2 (including the 2 across the halves) and side 3: 28."
+      "Author estimate: count by size, with the triangles across the middle."
     ],
     "2001 Pascal Contest, Problem 17": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): opposite sides of a rectangle are translates: (5, 5) to (9, 2) is over 4 and down 3, so a = 11 and b = 10: 1."
+      "Author estimate: the same step along two parallel sides."
     ],
     "2001 Pascal Contest, Problem 18": [
       1030,
@@ -42995,7 +42995,7 @@
     ],
     "2001 Pascal Contest, Problem 19": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the width x is a diameter, and the length 10 is two radii plus the centre distance: x + 2x/3 = 10, x = 6."
+      "Author estimate: the width of the rectangle in three parts."
     ],
     "2001 Pascal Contest, Problem 20": [
       1200,
@@ -43003,11 +43003,11 @@
     ],
     "2001 Pascal Contest, Problem 21": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the trip takes 45 minutes longer at 10 km/h than at 20: it is 15 km, 45 minutes at 20, so she leaves at 3:45 and needs 12 km/h to arrive at 5:00."
+      "Author estimate: find the distance and the start first."
     ],
     "2001 Pascal Contest, Problem 22": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the circle has area 16 pi, radius 4, so the sector less right triangle ABC (legs 2 sqrt 2 each) gives 2 pi - 4."
+      "Author estimate: a sector without a triangle."
     ],
     "2001 Pascal Contest, Problem 23": [
       1570,
@@ -43023,19 +43023,19 @@
     ],
     "2000 Pascal Contest, Problem 1": [
       440,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 25 + 6 = 31. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the order of operations."
     ],
     "2000 Pascal Contest, Problem 2": [
       570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 29 + 12 + 23 = 64 = 2^6. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level. The same question is 2000 Fermat Contest, Problem 1; both now use one rating (this copy was 520)."
+      "Author estimate: a sum and a list of powers."
     ],
     "2000 Pascal Contest, Problem 3": [
       480,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): (4 + 6)/(4 - 3) = 10. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: signs in a fraction."
     ],
     "2000 Pascal Contest, Problem 4": [
       560,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 48 is 3 mod 5: the third arrow. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level. The same question is 2000 Cayley Contest, Problem 2, 2000 Fermat Contest, Problem 2; both now use one rating (this copy was 520)."
+      "Author estimate: a remainder by 5."
     ],
     "2000 Pascal Contest, Problem 5": [
       860,
@@ -43043,19 +43043,19 @@
     ],
     "2000 Pascal Contest, Problem 6": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): as decimals 0.667, 0.767, 0.9, 0.733, 0.8: the middle is 23/30."
+      "Author estimate: five fractions with one denominator."
     ],
     "2000 Pascal Contest, Problem 7": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): each square is 6 smaller than the next: 22, 16, 10, perimeter 40."
+      "Author estimate: the same distance on both sides."
     ],
     "2000 Pascal Contest, Problem 8": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): alternate angles give y = x, and the triangle gives 2x + x + 60 = 180: 40."
+      "Author estimate: parallel lines and one equation."
     ],
     "2000 Pascal Contest, Problem 9": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the ages total 44 years 6 months: 14 years 10 months."
+      "Author estimate: an average of months."
     ],
     "2000 Pascal Contest, Problem 10": [
       860,
@@ -43063,19 +43063,19 @@
     ],
     "2000 Pascal Contest, Problem 11": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): twelve shirts are four groups of two at the regular price and one at a dollar: 8p + 4 = 120, p = 14.50."
+      "Author estimate: groups of three shirts."
     ],
     "2000 Pascal Contest, Problem 12": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 30 = 2(10 + a) gives a = 5, then b = 70 and c = 2(70 + 30) = 200."
+      "Author estimate: use the rule backwards once."
     ],
     "2000 Pascal Contest, Problem 13": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): largest numerators over smallest denominators: 6/1 + 5/2 + 4/3 = 59/6."
+      "Author estimate: large tops, small bottoms, and the best pairing."
     ],
     "2000 Pascal Contest, Problem 14": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the seven sum to 91 and the known five to 56: x + y = 35."
+      "Author estimate: from a mean to a total."
     ],
     "2000 Pascal Contest, Problem 15": [
       1030,
@@ -43083,15 +43083,15 @@
     ],
     "2000 Pascal Contest, Problem 16": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): each midpoint square has half the area of the one before: the shaded part is 3/8 of 64 = 24."
+      "Author estimate: halves and quarters of squares."
     ],
     "2000 Pascal Contest, Problem 17": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the missing leg is 15, and the area two ways gives 20(15) = 25h: h = 12."
+      "Author estimate: the area of a right triangle in two ways."
     ],
     "2000 Pascal Contest, Problem 18": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): with rectangles x by 3x, AB = 5x and BC = 3x: 5 : 3."
+      "Author estimate: compare the two kinds of rectangles."
     ],
     "2000 Pascal Contest, Problem 19": [
       1200,
@@ -43099,15 +43099,15 @@
     ],
     "2000 Pascal Contest, Problem 20": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): a line crosses at most 7 horizontal and 7 vertical grid lines, entering a new square each time: 15."
+      "Author estimate: count the crossings with the inner lines."
     ],
     "2000 Pascal Contest, Problem 21": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the semicircles make a circle of area 25 pi, so the rectangle has area 25 pi + 100 and AB = 2.5 pi + 10: the gap is 2.5 pi."
+      "Author estimate: an area equation with one unknown side."
     ],
     "2000 Pascal Contest, Problem 22": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): edge cubes off the corners number 4(4 + 3 + 2) = 36 and corners 8: 9 : 2."
+      "Author estimate: cubes along the edges."
     ],
     "2000 Pascal Contest, Problem 23": [
       1780,
@@ -43119,55 +43119,55 @@
     ],
     "2000 Pascal Contest, Problem 25": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): place B at the origin: SQ runs from (3, 0) to (9, 4), and the projections of P and R onto it differ by 20/sqrt 52 = 10/sqrt 13."
+      "Author estimate: coordinates and one projection."
     ],
     "1999 Pascal Contest, Problem 1": [
       440,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 20/2 = 10. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the order of operations."
     ],
     "1999 Pascal Contest, Problem 2": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): k^3 - 8 = 0 at k = 2, so the product is 0. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a factor that is 0."
     ],
     "1999 Pascal Contest, Problem 3": [
       560,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): heart^2 = 36: 6. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: one division and one root."
     ],
     "1999 Pascal Contest, Problem 4": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 15 + 7 = 22, divisible by 11. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: one root and one division."
     ],
     "1999 Pascal Contest, Problem 5": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 40 - 25 = 15. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a percentage and a subtraction."
     ],
     "1999 Pascal Contest, Problem 6": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the angles at the point sum to 360: a + b = 360 - 110 - 60 = 190."
+      "Author estimate: angles around a point."
     ],
     "1999 Pascal Contest, Problem 7": [
       670,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 2x = 6 and 3y = 15: 21. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the terms 2x and 3y are enough."
     ],
     "1999 Pascal Contest, Problem 8": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 240 - 30 - 55 - 65 = 90."
+      "Author estimate: from an average to a total."
     ],
     "1999 Pascal Contest, Problem 9": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the shaded triangle has base 2 and height 3: 3."
+      "Author estimate: base and height on a grid."
     ],
     "1999 Pascal Contest, Problem 10": [
       640,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 10 + 1000 = 1010 = 1.01 times 10^3. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a small sum in scientific notation."
     ],
     "1999 Pascal Contest, Problem 11": [
       630,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 100 days is 14 weeks and 2 days: Friday. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level. The same question is 1999 Cayley Contest, Problem 3, 1999 Fermat Contest, Problem 2; both now use one rating (this copy was 640)."
+      "Author estimate: a remainder by 7."
     ],
     "1999 Pascal Contest, Problem 12": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the next time with identical digits is 11:11, 5 hours 16 minutes later: 316."
+      "Author estimate: the next time with equal digits."
     ],
     "1999 Pascal Contest, Problem 13": [
       1030,
@@ -43175,7 +43175,7 @@
     ],
     "1999 Pascal Contest, Problem 14": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 512 less the 4 by 4 by 8 hole: 384."
+      "Author estimate: two volumes and a subtraction."
     ],
     "1999 Pascal Contest, Problem 15": [
       1030,
@@ -43183,23 +43183,23 @@
     ],
     "1999 Pascal Contest, Problem 16": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 60% - 40% = 20% of the votes is 24: 120."
+      "Author estimate: the lead in percent."
     ],
     "1999 Pascal Contest, Problem 17": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the opposite angle is 80 and the supplement of 150 is 30: x = 70."
+      "Author estimate: two facts about angles and one triangle."
     ],
     "1999 Pascal Contest, Problem 18": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the height 4 and slant side 5 give an overhang of 3: BC = 10 and the perimeter 26."
+      "Author estimate: one right triangle in a trapezoid."
     ],
     "1999 Pascal Contest, Problem 19": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): each pair sums to (9 + 53) = 62, so 15 pairs with 47."
+      "Author estimate: the largest number goes with the smallest."
     ],
     "1999 Pascal Contest, Problem 20": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): each factor ends in 6: 6."
+      "Author estimate: last digits only."
     ],
     "1999 Pascal Contest, Problem 21": [
       1370,
@@ -43211,31 +43211,31 @@
     ],
     "1999 Pascal Contest, Problem 23": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): equal times give x/8 + (22.5 - x)/5 = x/4 + (22.5 - x)/10, so Bert rides 10 km; the bike waits from 1.25 h to 2.5 h: 75 minutes."
+      "Author estimate: two people with the same total time."
     ],
     "1999 Pascal Contest, Problem 24": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): there are 9 times 8 = 72 ordered pairs, so at most 73 digits, and a trail using every pair exists: 73."
+      "Author estimate: every ordered pair once, and a path that uses all of them."
     ],
     "1999 Pascal Contest, Problem 25": [
       2050,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): with l and m parallel, C1's diameter is their distance; placing the centres and requiring the tangencies with radii 9 and 4 gives r = 12."
+      "Author estimate: three tangent lengths and one right triangle."
     ],
     "1998 Pascal Contest, Problem 1": [
       440,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 9/18 = 1/2. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: two short sums and a fraction."
     ],
     "1998 Pascal Contest, Problem 2": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): x - 5 = 13: x = 18. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: both sides have the same form."
     ],
     "1998 Pascal Contest, Problem 3": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): Sue has 100 - 20 - 45 = 35%: 350 votes. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level. The same question is 1998 Cayley Contest, Problem 2, 1998 Fermat Contest, Problem 2; both now use one rating (this copy was 560)."
+      "Author estimate: one missing percentage."
     ],
     "1998 Pascal Contest, Problem 4": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): (13 - 5)^2 = 64. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: two square roots and a square."
     ],
     "1998 Pascal Contest, Problem 5": [
       520,
@@ -43247,31 +43247,31 @@
     ],
     "1998 Pascal Contest, Problem 7": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the pairs 490 - 491, ..., 508 - 509 give -10, and 510 is left: 500."
+      "Author estimate: grouping in pairs."
     ],
     "1998 Pascal Contest, Problem 8": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the sum stays 0 + 60 over 12 numbers: 5."
+      "Author estimate: the total stays easy because the average is 0."
     ],
     "1998 Pascal Contest, Problem 9": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 0.6 times 10^30 = 6.0 times 10^29. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: half of a number in scientific notation."
     ],
     "1998 Pascal Contest, Problem 10": [
       640,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): x = 25 - 14 = 11. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: one subtraction."
     ],
     "1998 Pascal Contest, Problem 11": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the rows give 11, 6 + x, x + 7, then 17 + x and 2x + 13, then 3x + 30 = 60: x = 10."
+      "Author estimate: follow x through three rows."
     ],
     "1998 Pascal Contest, Problem 12": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): angle BAC = 55 = angle ABC, so AC = CB = DA; isosceles DAC has base angles 40: angle DAC = 100."
+      "Author estimate: two isosceles triangles."
     ],
     "1998 Pascal Contest, Problem 13": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 300 wheel-kilometres shared equally by 5 wheels: 60."
+      "Author estimate: share the total distance of the wheels."
     ],
     "1998 Pascal Contest, Problem 14": [
       860,
@@ -43279,11 +43279,11 @@
     ],
     "1998 Pascal Contest, Problem 15": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): AB = 4, BC = 8, CD = 5: AB : BD = 4 : 13."
+      "Author estimate: two ratios with a common part."
     ],
     "1998 Pascal Contest, Problem 16": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the 45-degree path makes isosceles right triangles across the width 2; it bounces 5 times before reaching S."
+      "Author estimate: follow the ball in the figure."
     ],
     "1998 Pascal Contest, Problem 17": [
       1030,
@@ -43291,19 +43291,19 @@
     ],
     "1998 Pascal Contest, Problem 18": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): AD : DC = 2 : 1 carries over to AG : GH, so GH = 3; the shaded area is 2 + 16 - 9 = 9."
+      "Author estimate: similar triangles and two areas."
     ],
     "1998 Pascal Contest, Problem 19": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the blocks have lengths 1, 2, ..., 13 covering 91 terms; the 14th block (digit 4) contains term 100: 4."
+      "Author estimate: block lengths and a remainder."
     ],
     "1998 Pascal Contest, Problem 20": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): d/100 - d/110 = 9/60 gives d = 165."
+      "Author estimate: the difference of two times."
     ],
     "1998 Pascal Contest, Problem 21": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): Q is 1 and 1 across and 2 up from R: sqrt(1 + 1 + 4) = sqrt 6."
+      "Author estimate: two right triangles in a cube."
     ],
     "1998 Pascal Contest, Problem 22": [
       1370,
@@ -43311,7 +43311,7 @@
     ],
     "1998 Pascal Contest, Problem 23": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 123456789 times 999999999 = 123456789 times 10^9 - 123456789 = 123456788876543211: no 9s."
+      "Author estimate: replace 999999999 by a power of 10 minus 1."
     ],
     "1998 Pascal Contest, Problem 24": [
       1570,
@@ -43319,7 +43319,7 @@
     ],
     "1998 Pascal Contest, Problem 25": [
       2050,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): equilateral rows sit sqrt 3/2 apart, so 1 + floor(99/(sqrt 3/2)) = 115 rows of 100 and 99 alternately: 58(100) + 57(99) = 11443, 1443 more."
+      "Author estimate: the distance of the rows and a careful count."
     ],
     "2025 UKMT SMC, Problem 1": [
       700,
