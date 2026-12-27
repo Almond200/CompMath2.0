@@ -118,6 +118,7 @@ LINE_GAP_ALLOW = {
     "parallel-exterior-angles#0", "body:angle-bisector-theorem/reflect",
     "body:perp-to-angle-bisector/external", "brocards-theorem#0",
     "plane-cross-section#0",      # the hidden cube edge from the origin, extended backward, passes R on screen only
+    "problem:1955-ahsme-48",      # HE is parallel to AC, so its line passes the midpoint D, which the statement does not use
 }
 LINE_GAP = 4
 

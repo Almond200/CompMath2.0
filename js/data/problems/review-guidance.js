@@ -39434,7 +39434,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-hmmt-february-algebra-and-number-theory-7": {
     "practiceCard": "pairwise-sum-product",
-    "insight": "The ratios x/y, y/z and z/x have known symmetric sums, so they are the roots of one cubic.",
+    "insight": "The ratios y/x, z/y and x/z have known symmetric sums, so they are the roots of one cubic.",
     "check": "x is about 0.568. The three ratios 3, 1.816 and 0.184 have product 1 and sum 5.",
     "diagnostic": {
       "question": "Which step in finding the smallest x needs practice?",

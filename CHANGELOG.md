@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**83 figures for AHSME geometry problems (Claude, 2026-12-27; asked for by the owner).** Geometry problems of 1950 to 1996 whose statement prints no figure now have one in Solution and topics, showing only what the statement gives. The other 92 without a figure need none. The solution of 2026 HMMT February Algebra 7 had two sums swapped and is repaired; its answer was right.
+
 **Brief solutions for PUMaC, 2013 to 2015 (Claude, 2026-12-27; asked for by the owner).** 71 problems (54 without the copies in the other division) have a brief solution, checked cards and topics, and a Mark your mistake follow-up. 15 geometry problems without a printed figure (19 with copies) have one in Solution and topics. Every key was solved again and holds. No rating changed.
 
 **The cards of the solved problems compared with their solutions (Claude, 2026-12-27; asked for by the owner).** The second missing step on the 1,253 HMMT, BMT, AHSME and Duke problems. A search listed every card whose words do not occur in the solution and every method a solution names without its card; the doubtful ones were read. 28 problems changed.
