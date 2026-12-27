@@ -9091,13 +9091,26 @@
   },
   "2012-bmmt-individual-1": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "(-9/4)*(4/9) = -1.",
+    "verification": "Checked by hand: the product of the slopes is -1.",
     "sources": [
-      "https://berkeley.mt/archives/bmmt-2012/IF2012S.pdf"
-    ]
+      "https://berkeley.mt/archives/bmmt-2012/IF2012S.pdf",
+      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 780,
+      "elo": 780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2012-chmmc-fall-individual-2": {
     "subject": "number theory",
@@ -9350,13 +9363,26 @@
   },
   "2013-bmmt-individual-20": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "A computer check of all nonempty subsets of 0 to 9 gives 44.",
+    "verification": "A computer tested all subsets of 0 to 9: 44 nonempty ones are admissible.",
     "sources": [
-      "https://berkeley.mt/archives/bmmt-2013/IF2013S.pdf"
-    ]
+      "https://berkeley.mt/archives/bmmt-2013/IF2013S.pdf",
+      "https://berkeley.mt/archives/bmmt-2013/IF2013.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2220,
+      "elo": 2220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2013-bmt-analysis-4": {
     "subject": "algebra",
@@ -12293,32 +12319,48 @@
   },
   "2013-bmmt-individual-4": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "195° − 180° = 15°.",
+    "verification": "Checked by hand: 6.5 times 30 = 195 and 30 times 6 = 180.",
     "sources": [
-      "https://berkeley.mt/archives/bmmt-2013/IF2013S.pdf"
+      "https://berkeley.mt/archives/bmmt-2013/IF2013S.pdf",
+      "https://berkeley.mt/archives/bmmt-2013/IF2013.pdf"
     ],
     "ratingReview": {
-      "previous": 200,
+      "judged": false,
+      "previous": 1000,
       "elo": 1000,
-      "reason": "200 to 1000. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2017-bmmt-individual-10": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "7¹ ends in 7.",
+    "verification": "A computer computed the power mod 10: 7.",
     "sources": [
-      "https://berkeley.mt/archives/bmmt-2017/IF2017S.pdf"
+      "https://berkeley.mt/archives/bmmt-2017/IF2017S.pdf",
+      "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf"
     ],
     "ratingReview": {
-      "previous": 400,
+      "judged": false,
+      "previous": 1150,
       "elo": 1150,
-      "reason": "400 to 1150. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2015-bmmt-individual-1": {
@@ -12338,17 +12380,25 @@
   },
   "2015-bmmt-individual-16": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "2/c = 1/20 + 1/30 gives c = 24. Same as 2013 AMC 10A #15 with doubled sides (1660).",
+    "verification": "Checked by hand: 1/20 + 1/30 = 1/12 = 2/24.",
     "sources": [
-      "https://berkeley.mt/archives/bmmt-2015/IF2015S.pdf"
+      "https://berkeley.mt/archives/bmmt-2015/IF2015S.pdf",
+      "https://berkeley.mt/archives/bmmt-2015/IF2015.pdf"
     ],
     "ratingReview": {
-      "previous": 600,
+      "judged": false,
+      "previous": 1660,
       "elo": 1660,
-      "reason": "600 to 1660. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: only the area formula is used three times"
     }
   },
   "2016-calgary-junior-math-contest-7": {
@@ -74682,6 +74732,1815 @@
       "previous": 2140,
       "elo": 2140,
       "reason": "Keep 2140: a quadratic with two known values."
+    }
+  },
+  "2019-bmmt-individual-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand by multiplying back.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2019/IFa2019.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmmt-individual-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 9 and 5 become 5 and 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2019/IFa2019.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 780,
+      "elo": 780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmmt-individual-5": {
+    "subject": "geometry",
+    "verification": "Checked by hand with three points on a line.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the best position is three points on one line, and a figure would give it away"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2019/IFa2019.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 940,
+      "elo": 940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmmt-individual-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand by adding all five terms.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2019/IFa2019.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmmt-individual-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand by comparing with a rectangle.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1080,
+      "elo": 1080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmmt-individual-12": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 3 + 9 = 12 = 4 times 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2019/IFa2019.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmmt-individual-13": {
+    "subject": "algebra",
+    "verification": "Checked by hand by putting 5/2 into the equation.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2019/IFa2019.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1290,
+      "elo": 1290,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmmt-individual-14": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand by placing L and A first: 5 times 4 = 20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2019/IFa2019.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1080,
+      "elo": 1080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 48 : 3 = 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2018/IF2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-2": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the angle sum.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the form 1 - (1 - a)(1 - b).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2018/IF2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-4": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 9/6 = 6/4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2018/IF2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 780,
+      "elo": 780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 26 = 2 times 13.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2018/IF2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-7": {
+    "subject": "algebra",
+    "verification": "Checked by hand by adding the legs.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2018/IF2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 780,
+      "elo": 780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-9": {
+    "subject": "combinatorics",
+    "verification": "Checked with a second count: 36/90 = 2/5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2018/IF2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1440,
+      "elo": 1440,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-11": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 4.8 times 10/3 = 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2018/IF2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-12": {
+    "subject": "algebra",
+    "verification": "A computer tried all whole costs: the largest is 156.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2018/IF2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1290,
+      "elo": 1290,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-13": {
+    "subject": "geometry",
+    "verification": "Checked with the difference of two cones: pi/3 times (81 times 9 - 64 times 8) = 217 pi/3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-1": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 96 + 4 = 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 780,
+      "elo": 780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 0.96 times 10 is 9.6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 780,
+      "elo": 780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 11 terms with the average 19.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 940,
+      "elo": 940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 120 meters at 5 meters per hour take 24 hours.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 780,
+      "elo": 780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the square of the diagonal is 27.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 940,
+      "elo": 940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-8": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all possible color counts: 6 is the least number.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1290,
+      "elo": 1290,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-14": {
+    "subject": "algebra",
+    "verification": "A computer tested all whole numbers from -200 to 200: the solutions are -10, -6, 6, 10, 22, 26.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-19": {
+    "subject": "algebra",
+    "verification": "A computer added 60 terms: 0.57735027, the value of root 3 over 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 35/50 = 0.7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2016/IF2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-2": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: 19 + 15 + 1 = 35.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2016/IF2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 940,
+      "elo": 940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 7 times 14 = 98.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2016/IF2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand by adding the ages.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2016/IF2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 780,
+      "elo": 780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand in a second way: 9 times 65.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2016/IF2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 256 : 16 = 16 and 64 + 16 = 80.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: two squares with given perimeters, a figure adds nothing"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2016/IF2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 940,
+      "elo": 940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-9": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 21/25 = 0.84.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2016/IF2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-12": {
+    "subject": "geometry",
+    "verification": "A computer tested all third sides from 5 to 35: 13 values.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the question is about all possible third sides"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2016/IF2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-13": {
+    "subject": "algebra",
+    "verification": "Checked by hand: both ways take 4.25 hours.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2016/IF2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1080,
+      "elo": 1080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-14": {
+    "subject": "geometry",
+    "verification": "A computer listed all of them: 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: a list of side lengths"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2016/IF2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1150,
+      "elo": 1150,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-15": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 500/7 + 200/7 = 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2016/IF2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1290,
+      "elo": 1290,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-20": {
+    "subject": "geometry",
+    "verification": "A computer tested all such polygons for the coordinates 0 to n with n = 2, 3, 4, 5. For n = 3, 4, 5 the largest area is (n-1)^2 + 1, as in the formula.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: a figure would show the best polygon"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2016/IF2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2060,
+      "elo": 2060,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmmt-individual-3": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 77 + 4 = 81.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the first step is to decide which side appears twice"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2015/IF2015.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmmt-individual-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the way of the Stanford student: 75 = 42.5 + 32.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2015/IF2015.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1440,
+      "elo": 1440,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmmt-individual-8": {
+    "subject": "combinatorics",
+    "verification": "Computed with exact fractions: 264/4165.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2015/IF2015.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1290,
+      "elo": 1290,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmmt-individual-10": {
+    "subject": "combinatorics",
+    "verification": "A computer used the recursion, and the count by the number of pairs gives 764 too.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2015/IF2015.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1760,
+      "elo": 1760,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmmt-individual-11": {
+    "subject": "geometry",
+    "verification": "Checked by hand with triangle and three segments: root 3/4 + 3(pi/6 - root 3/4) is the same area.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2015/IF2015.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmmt-individual-13": {
+    "subject": "geometry",
+    "verification": "Checked by hand: with BD = 8, PA^2 = 4^2 + 3^2 = 25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2015/IF2015.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmmt-individual-15": {
+    "subject": "algebra",
+    "verification": "A computer tested all whole a and c from -40 to 40: only a = b = c = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1760,
+      "elo": 1760,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmmt-individual-18": {
+    "subject": "geometry",
+    "verification": "A computer found the four corners as intersections of lines: the area is 0.4330127.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmmt-individual-19": {
+    "subject": "number theory",
+    "verification": "A computer tested all numbers up to 100: 37.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2015/IF2015.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1840,
+      "elo": 1840,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmmt-individual-20": {
+    "subject": "combinatorics",
+    "verification": "A computer moved the queen from all 64 squares: 91/4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2015/IF2015.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand by adding the three terms.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-2": {
+    "subject": "algebra",
+    "verification": "A computer tested all sets of coins worth 117 cents: the least number is 14, with 7 pennies, 1 nickel, 3 dimes and 3 quarters.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1150,
+      "elo": 1150,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-5": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand by testing all four people.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 30/40 = 3/4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand with coordinates: B = (0,4), C = (0,0), D = (4,0), E = (4 + 2 root 2, 2 root 2).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 180/11 times 11/60 = 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1080,
+      "elo": 1080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-9": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the shoelace formula: 64/2 = 32.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-10": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the sequence 1, -2, -5, -8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1080,
+      "elo": 1080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-11": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all 280 splits into three groups: 180 fit.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-13": {
+    "subject": "combinatorics",
+    "verification": "A computer went through all 216 rolls: 42 fit.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-14": {
+    "subject": "geometry",
+    "verification": "Checked by hand by adding the triangles ABO, AOE and DEO.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1080,
+      "elo": 1080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-17": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the difference of two cones: 80 pi - 20 pi.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1290,
+      "elo": 1290,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-18": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the products of the coordinate differences, 2 times 4 and -8 times 1, add up to 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1150,
+      "elo": 1150,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-19": {
+    "subject": "number theory",
+    "verification": "A computer built the sequence and read element 2014: 987.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmmt-individual-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: (15 + 41)/2 = 28.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2013/IF2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmmt-individual-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 16 + 16 + 32 = 64.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2013/IF2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 780,
+      "elo": 780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmmt-individual-3": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand by filling the whole grid.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 940,
+      "elo": 940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmmt-individual-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 81 + 144 = 225.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 940,
+      "elo": 940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmmt-individual-9": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand by testing all three people.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 940,
+      "elo": 940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmmt-individual-10": {
+    "subject": "combinatorics",
+    "verification": "A computer sorted all 12 words: the ninth is MTMB.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2013/IF2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1080,
+      "elo": 1080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmmt-individual-11": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 10 times 4.8 = 48 = 6 times 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2013/IF2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 940,
+      "elo": 940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmmt-individual-13": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 720 orders: ABDFCE, ACFBDE, ACFDBE, ADBFCE.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2013/IF2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmmt-individual-15": {
+    "subject": "number theory",
+    "verification": "A computer followed the process: 13 steps.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2013/IF2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1150,
+      "elo": 1150,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmmt-individual-16": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all sets with a quarter: only 47 pennies, 2 nickels and 1 quarter.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2013/IF2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1150,
+      "elo": 1150,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmmt-individual-17": {
+    "subject": "geometry",
+    "verification": "Checked by hand: twice the equilateral triangle ABM, 2 times root 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2013/IF2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1150,
+      "elo": 1150,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-3": {
+    "subject": "combinatorics",
+    "verification": "A computer went through all 216 rolls: 19/27.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 940,
+      "elo": 940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 30/50 = 60 percent.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-6": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 4 times 495 is 1980.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 940,
+      "elo": 940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-7": {
+    "subject": "algebra",
+    "verification": "A computer counted finished forms minute by minute: both jobs reach 105 for the first time at 35 minutes.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-8": {
+    "subject": "combinatorics",
+    "verification": "A computer listed the numbers in order: the seventh is 1073701.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-9": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 4.472 - 4 = 0.472.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-10": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all sets of 10 coins with 53 cents: only 3 pennies, 4 nickels, 3 dimes.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1440,
+      "elo": 1440,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-12": {
+    "subject": "geometry",
+    "verification": "Checked by hand: both are 64 pi for r = 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the two cylinder formulas are enough"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-14": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 1.331 times 0.751 is about 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1440,
+      "elo": 1440,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-17": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand with the bound: it equals the value of the example.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1760,
+      "elo": 1760,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-19": {
+    "subject": "geometry",
+    "verification": "Checked with coordinates for one angle: A = (0,0), AD at 60 degrees, E and F are 37 to the left and to the right of D.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1760,
+      "elo": 1760,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
     }
   }
 }

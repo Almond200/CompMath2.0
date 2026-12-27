@@ -22709,23 +22709,23 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-bmmt-individual-1": {
     "practiceCard": "line-forms",
-    "insight": "Find the slope of the given line first. The perpendicular slope is its negative reciprocal.",
-    "check": "The two slopes, −9/4 and 4/9, multiply to −1.",
+    "insight": "Turn the slope upside down and change its sign.",
+    "check": "-9/4 times 4/9 = -1.",
     "diagnostic": {
       "question": "Which step in finding the slope needs practice?",
       "choices": {
         "starting": {
-          "label": "Reading the intercepts",
-          "task": "Name the two points where the line meets the axes.",
+          "label": "The line",
+          "task": "Which points on the axes does it have?",
           "card": "line-forms"
         },
         "carelessness": {
-          "label": "Answering for the perpendicular",
-          "task": "Check which of the two lines the question asks about."
+          "label": "Perpendicular",
+          "task": "What is the slope of a perpendicular line?"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Rewrite the equation as y = mx + b and read the slope."
+          "task": "Write the equation of the perpendicular line."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -23124,27 +23124,27 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-bmmt-individual-20": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "A prime p divides every value exactly when the numbers in the set cover all remainders modulo p.",
-    "check": "With members below 10, only the primes 2, 3, 5 and 7 can matter.",
+    "insight": "A prime divides all values only if the set has every remainder mod this prime.",
+    "check": "{4, 9} has both remainders mod 2, and {1, 3, 5} has all three mod 3.",
     "diagnostic": {
       "question": "Which step in counting the admissible sets needs practice?",
       "choices": {
         "starting": {
-          "label": "Testing the examples",
-          "task": "Find the prime that rules out {4, 9} and {1, 3, 5}."
+          "label": "A prime",
+          "task": "When does a prime p divide every value of f?"
         },
-        "concept": {
-          "label": "Turning it into remainders",
-          "task": "Say which sets are ruled out by 2, by 3, by 5 and by 7."
+        "recognition": {
+          "label": "Two and three",
+          "task": "What do p = 2 and p = 3 require?"
         },
         "carelessness": {
-          "label": "Counting without repeats",
-          "task": "Count sets that several primes rule out only once.",
+          "label": "Count",
+          "task": "Use inclusion-exclusion for the remainders mod 3.",
           "card": "inclusion-exclusion"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Count the admissible sets with members below 5 by listing."
+          "task": "Which set has the most members?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -29309,23 +29309,23 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-bmmt-individual-4": {
     "practiceCard": "clock-angle",
-    "insight": "At half past six the hour hand has moved on. It stands halfway between 6 and 7.",
-    "check": "The hour hand moves 30° in an hour, so 15° in half an hour.",
+    "insight": "The hour hand moves too, 30 degrees in an hour.",
+    "check": "Half of 30 degrees is 15 degrees.",
     "diagnostic": {
       "question": "Which step in finding the angle needs practice?",
       "choices": {
-        "recognition": {
-          "label": "Moving the hour hand",
-          "task": "Say where the hour hand points at 6:30.",
-          "card": "clock-angle"
+        "starting": {
+          "label": "Minute hand",
+          "task": "Where does it point?"
         },
         "carelessness": {
-          "label": "Finding its speed",
-          "task": "Find how many degrees the hour hand moves in one hour."
+          "label": "Hour hand",
+          "task": "How far is it past the 6?",
+          "card": "clock-angle"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Measure both hands from 12 and subtract."
+          "task": "What is the angle at 7:30?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -29335,27 +29335,23 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-bmmt-individual-10": {
     "practiceCard": "last-digit-patterns",
-    "insight": "The last digits of powers of 7 repeat every four, so only the remainder of the exponent modulo 4 counts.",
-    "check": "2017 leaves 1 on division by 4, and so does its square.",
+    "insight": "Reduce the exponent mod 4, not mod 10.",
+    "check": "2017 is 1 more than 2016 = 4 times 504.",
     "diagnostic": {
       "question": "Which step in finding the units digit needs practice?",
       "choices": {
-        "concept": {
-          "label": "Finding the cycle",
-          "task": "Write the last digits of 7, 7², 7³ and so on.",
+        "starting": {
+          "label": "The base",
+          "task": "Which digit matters, and how do its powers repeat?",
           "card": "last-digit-patterns"
         },
-        "recognition": {
-          "label": "Handling a large exponent",
-          "task": "Find the remainder of 2017² on division by 4 without multiplying it out."
-        },
         "carelessness": {
-          "label": "Reading the cycle",
-          "task": "Say which entry remainder 1 gives."
+          "label": "The exponent",
+          "task": "Find the exponent mod 4."
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do the same for 3 to the power 5² and check by computing."
+          "task": "What if the exponent were 2018 squared?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -29395,27 +29391,23 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-bmmt-individual-16": {
     "practiceCard": "triangle-area-standard",
-    "insight": "All three altitudes come from one area, so each is twice the area over its side. The area cancels.",
-    "check": "1/c is the average of 1/20 and 1/30, which is 1/24.",
+    "insight": "The altitudes are proportional to 1 over the sides.",
+    "check": "24 is the harmonic mean of 20 and 30, and 20 + 24 > 30.",
     "diagnostic": {
       "question": "Which step in finding the third side needs practice?",
       "choices": {
         "starting": {
-          "label": "Writing the altitudes",
-          "task": "Write each altitude with the area K and its side.",
+          "label": "Altitudes",
+          "task": "Write each altitude with the area.",
           "card": "triangle-area-standard"
         },
-        "recognition": {
-          "label": "Letting the area cancel",
-          "task": "Divide the equation by 2K."
-        },
         "carelessness": {
-          "label": "Averaging the reciprocals",
-          "task": "Say why the answer is not 25."
+          "label": "The condition",
+          "task": "Put them in and cancel the area."
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Test the side 24: take K = 60 and compute the three altitudes."
+          "task": "What if the altitude were the sum of the other two?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -136870,6 +136862,2345 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "Do it for f(p + q) = 59."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmmt-individual-1": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Sharing equally means dividing.",
+    "check": "25 times 4 is 100.",
+    "diagnostic": {
+      "question": "Which step in sharing the pizzas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "Which number is divided by which?"
+        },
+        "carelessness": {
+          "label": "Check",
+          "task": "Multiply back.",
+          "card": "setting-up-proportions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pizzas does each of 40 people get?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmmt-individual-3": {
+    "practiceCard": "linear-elimination",
+    "insight": "Joey's number now is Dylan's number before.",
+    "check": "Before: 9 and 5. After: 5 and 9.",
+    "diagnostic": {
+      "question": "Which step in counting the costumes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Before",
+          "task": "Write both numbers with one letter."
+        },
+        "recognition": {
+          "label": "After",
+          "task": "What does Joey have after the gift?",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Answer",
+          "task": "Find the number that Dylan has now."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if Dylan gave away 3 costumes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmmt-individual-5": {
+    "practiceCard": "triangle-inequality",
+    "insight": "The shortest distance comes when all three stand on one line.",
+    "check": "18 + 12 = 30.",
+    "diagnostic": {
+      "question": "Which step in finding the least distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The inequality",
+          "task": "What does the triangle inequality say about the three distances?",
+          "card": "triangle-inequality"
+        },
+        "carelessness": {
+          "label": "Equality",
+          "task": "Where must they stand?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest possible distance?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmmt-individual-6": {
+    "practiceCard": "arithmetic-series",
+    "insight": "The middle term of an arithmetic sequence is its average.",
+    "check": "3 + 5.5 + 8 + 10.5 + 13 = 40.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The middle",
+          "task": "Which term is in the middle?",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "The sum",
+          "task": "Multiply by the number of terms."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Did you need the first term at all?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmmt-individual-7": {
+    "practiceCard": "cavalieris-principle",
+    "insight": "If all vertical slices are equally long, the areas are equal.",
+    "check": "A slanted parallelogram with the same height and width has the area 50 too.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Slices",
+          "task": "How long is each vertical slice?"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Which simple figure has the same slices?",
+          "card": "cavalieris-principle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area if the height grows from 0 to 5 evenly?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmmt-individual-12": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Twice as fast means twice as far in the same time.",
+    "check": "The sides are root 3, 3 and 2 root 3, a 30-60-90 triangle.",
+    "diagnostic": {
+      "question": "Which step in finding d needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two ways",
+          "task": "How far does Sylvia run if Druv runs d?"
+        },
+        "carelessness": {
+          "label": "A right triangle",
+          "task": "Use the Pythagorean theorem.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if she ran three times as fast?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmmt-individual-13": {
+    "practiceCard": "square-of-sum",
+    "insight": "Squaring once removes x from both sides.",
+    "check": "root 2.5 + root 10 = 1.581 + 3.162 = 4.743 = root 22.5.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Square both sides. What cancels?",
+          "card": "square-of-sum"
+        },
+        "carelessness": {
+          "label": "The rest",
+          "task": "Square once more and check."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the same equation with 10 replaced by 5 and 20 by 25."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmmt-individual-14": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Fixing the order of three letters keeps one sixth of all arrangements.",
+    "check": "Choose the two places for L and A in order: 5 times 4 = 20.",
+    "diagnostic": {
+      "question": "Which step in counting the arrangements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "How many orders of the five letters are there?",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Symmetry",
+          "task": "Which part has T, E, X in this order?",
+          "card": "symmetry-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if only T must come before X?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-1": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Multiply by x to get it out of the denominator.",
+    "check": "48 divided by 3 is 16.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Clear the fraction",
+          "task": "Multiply both sides by x.",
+          "card": "setting-up-proportions"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Find x and check."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve 48/x = 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-2": {
+    "practiceCard": "parallel-by-angle-sum",
+    "insight": "The two acute angles of a right triangle add up to 90 degrees.",
+    "check": "35 + 55 = 90.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The right angle",
+          "task": "At which vertex is it?"
+        },
+        "carelessness": {
+          "label": "Angle sum",
+          "task": "Subtract from 180 degrees.",
+          "card": "parallel-by-angle-sum"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the angles if one acute angle is twice the other?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-3": {
+    "practiceCard": "defined-operation",
+    "insight": "Put the numbers into the rule in the right places.",
+    "check": "1 - (1 - 4)(1 - 9) = 1 - 24 = -23.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Put in",
+          "task": "What are a and b?",
+          "card": "defined-operation"
+        },
+        "carelessness": {
+          "label": "Compute",
+          "task": "Multiply before you subtract."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which number a gives a △ b = a for all b?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-4": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Heights and shadows are in the same ratio at the same time.",
+    "check": "6 is one and a half times 4, and 9 is one and a half times 6.",
+    "diagnostic": {
+      "question": "Which step in finding the height needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Similar",
+          "task": "Why are the two triangles similar?",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "A proportion",
+          "task": "Set it up and solve.",
+          "card": "proportion-properties"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is the shadow of a 4 foot child?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-5": {
+    "practiceCard": "age-problems",
+    "insight": "Write both ages with one letter, and pay attention to which age is now and which is then.",
+    "check": "Jerry is 26, and Tom was 13.",
+    "diagnostic": {
+      "question": "Which step in finding Tom's age needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Now",
+          "task": "Write Jerry's age with Tom's.",
+          "card": "age-problems"
+        },
+        "recognition": {
+          "label": "Then",
+          "task": "How old was Tom 7 years ago?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Set up the equation and solve it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "When was Jerry twice as old as Tom?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-7": {
+    "practiceCard": "several-rates",
+    "insight": "Count all legs, then take away what he has.",
+    "check": "36 + 30 = 66.",
+    "diagnostic": {
+      "question": "Which step in counting the shoes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Legs",
+          "task": "How many legs do all animals have?",
+          "card": "several-rates"
+        },
+        "carelessness": {
+          "label": "Missing",
+          "task": "Subtract the shoes that he has."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many cows could he fit with the 36 shoes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-9": {
+    "practiceCard": "drawing-without-replacement",
+    "insight": "Go person by person; after a good draw the colors are balanced again.",
+    "check": "By counting: 3! times 3! = 36 good ways out of 15 times 6 = 90.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First person",
+          "task": "What is the probability of two different colors?",
+          "card": "drawing-without-replacement"
+        },
+        "carelessness": {
+          "label": "The others",
+          "task": "Repeat with fewer candies and multiply.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with four red and four green candies and four people."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-11": {
+    "practiceCard": "average-speed",
+    "insight": "Average speed is the whole distance divided by the whole time.",
+    "check": "It is below 5, since he spends more time at the slower speed.",
+    "diagnostic": {
+      "question": "Which step in finding the average speed needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Times",
+          "task": "How long does each part take?"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide the whole distance by the whole time.",
+          "card": "average-speed"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why does the distance of 8 miles not matter?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-12": {
+    "practiceCard": "linear-elimination",
+    "insight": "Write everything with b; the most expensive chips need the cheapest cookies.",
+    "check": "5 times 156 + 211 = 991, below 1000.",
+    "diagnostic": {
+      "question": "Which step in finding the largest cost needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The equation",
+          "task": "Write the cost of chips with the cost of cookies.",
+          "card": "linear-elimination"
+        },
+        "recognition": {
+          "label": "The inequality",
+          "task": "Which b are allowed?",
+          "card": "bounding-diophantine"
+        },
+        "carelessness": {
+          "label": "The best",
+          "task": "Take the smallest b."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What costs are possible right below 156?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-13": {
+    "practiceCard": "frustum-volume",
+    "insight": "Use the formula for a truncated cone, with radii and not diameters.",
+    "check": "The volume is between 64 pi and 81 pi: 217/3 is about 72.3.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Radii",
+          "task": "What are the two radii?"
+        },
+        "carelessness": {
+          "label": "The formula",
+          "task": "Put them into the volume formula.",
+          "card": "frustum-volume"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How can you get the volume as a difference of two cones?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-1": {
+    "practiceCard": "modular-basics",
+    "insight": "Only the remainder of 100 divided by 12 matters.",
+    "check": "After 96 hours it is 6:00 again.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Repeats",
+          "task": "After how many hours does the clock look the same?",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "The rest",
+          "task": "Find the remainder and add it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What does it show after 1000 hours?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-2": {
+    "practiceCard": "percent-change",
+    "insight": "The second 20 percent is taken from a larger amount.",
+    "check": "1.2 times 0.8 = 0.96, so 96 percent of 10 gallons are left.",
+    "diagnostic": {
+      "question": "Which step in finding the amount of water needs practice?",
+      "choices": {
+        "starting": {
+          "label": "More",
+          "task": "How much water is there after Alex?",
+          "card": "percent-change"
+        },
+        "carelessness": {
+          "label": "Less",
+          "task": "Take away 20 percent of the new amount."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "By what percent must Barbara reduce it to get back to 10 gallons?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-5": {
+    "practiceCard": "arithmetic-series",
+    "insight": "The sum of an arithmetic series is the number of terms times the average.",
+    "check": "11 times 19 = 209.",
+    "diagnostic": {
+      "question": "Which step in finding x and y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sum",
+          "task": "How many terms are there, and what is the average?",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Factors",
+          "task": "Which pairs have this product?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would happen for the sum 9 + 11 + ... + 31?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-6": {
+    "practiceCard": "several-rates",
+    "insight": "The way around the square is its perimeter.",
+    "check": "4 times 30 = 120.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distance",
+          "task": "How far does the cow walk in a day?",
+          "card": "several-rates"
+        },
+        "carelessness": {
+          "label": "The square",
+          "task": "Find the side and the area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long does it need for a square with twice the area?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-7": {
+    "practiceCard": "space-diagonal",
+    "insight": "The long diagonal of a cube is root 3 times its side.",
+    "check": "9 + 9 + 9 = 27 is the square of 3 root 3.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The diagonal",
+          "task": "Is AB a diagonal of a face or of the cube?",
+          "card": "space-diagonal"
+        },
+        "carelessness": {
+          "label": "The side",
+          "task": "Find the side and the volume."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if AB were the diagonal of a face?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-8": {
+    "practiceCard": "pigeonhole",
+    "insight": "Count how many socks can stay without a partner.",
+    "check": "3 + 3 socks of two colors make two pairs.",
+    "diagnostic": {
+      "question": "Which step in finding the least number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bad case",
+          "task": "How many socks can you take with only one pair?"
+        },
+        "carelessness": {
+          "label": "Six socks",
+          "task": "How many socks can stay single?",
+          "card": "pigeonhole"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many socks guarantee three pairs?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-14": {
+    "practiceCard": "absolute-value-rules",
+    "insight": "Undo one absolute value at a time and drop negative values.",
+    "check": "x = -10: 18, 10, 2.",
+    "diagnostic": {
+      "question": "Which step in finding p times q needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The outer step",
+          "task": "For which y is f(y) = 2?",
+          "card": "absolute-value-rules"
+        },
+        "recognition": {
+          "label": "The next step",
+          "task": "Repeat. Which value is impossible?"
+        },
+        "carelessness": {
+          "label": "The last step",
+          "task": "Find all x, their sum and the minimum."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many solutions has f(f(f(x))) = 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-19": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Each triangle is half as long as the one before, so its area is one quarter.",
+    "check": "The sum is a little more than the area of the first triangle: 0.577 and 0.433.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two circles",
+          "task": "How do the inner and outer radius of an equilateral triangle compare?",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "The factor",
+          "task": "By which factor do the areas shrink?"
+        },
+        "carelessness": {
+          "label": "The series",
+          "task": "Add the geometric series.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for squares."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-1": {
+    "practiceCard": "percent-change",
+    "insight": "Percent means hundredths, so 70 percent is 0.7.",
+    "check": "35/50 = 70/100.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Percent",
+          "task": "Write 70 percent as a decimal.",
+          "card": "percent-change"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Multiply it by 50."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the test had 45 questions?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-2": {
+    "practiceCard": "pigeonhole",
+    "insight": "Take the longest way without stopping and add one flip.",
+    "check": "19 heads and 15 tails are possible in any order.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number of flips needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Before stopping",
+          "task": "How many heads and tails can you have at most?"
+        },
+        "carelessness": {
+          "label": "The last flip",
+          "task": "What happens with the next one?",
+          "card": "pigeonhole"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest number of flips?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-3": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Two squares with the side w make the rectangle.",
+    "check": "7 times 14 = 98.",
+    "diagnostic": {
+      "question": "Which step in finding the length needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One letter",
+          "task": "Write both sides with the width.",
+          "card": "setting-up-proportions"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Find the width, then the length."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the width were a third of the length and the area 108?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-4": {
+    "practiceCard": "age-problems",
+    "insight": "Start with the youngest person, so no fractions appear.",
+    "check": "5 + 10 + 40 = 55.",
+    "diagnostic": {
+      "question": "Which step in finding the mother's age needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One letter",
+          "task": "Write all ages with the brother's age.",
+          "card": "age-problems"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Add and solve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In how many years is the mother three times as old as Carol?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-5": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Number of terms times average.",
+    "check": "9 times (2 + 3 + ... + 11) = 9 times 65 = 585.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The list",
+          "task": "What are the first and the last number, and how many are there?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Multiply the number of terms by the average.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the multiples of 7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-7": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Take the square root of the ratio of the areas.",
+    "check": "16 and 4: areas 256 and 16, perimeters 64 and 16.",
+    "diagnostic": {
+      "question": "Which step in finding the side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "What is the ratio of the sides?",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "The sum",
+          "task": "What is the sum of the sides? Divide it in this ratio."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the areas were in the ratio 9 : 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-9": {
+    "practiceCard": "averages-before-after",
+    "insight": "Both the hits and the attempts grow by k.",
+    "check": "21/25 = 0.84.",
+    "diagnostic": {
+      "question": "Which step in finding the number of throws needs practice?",
+      "choices": {
+        "starting": {
+          "label": "New numbers",
+          "task": "How many hits and attempts does he have after k more?",
+          "card": "averages-before-after"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Set the fraction to 0.84 and solve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many misses in a row bring him from 84 percent back to 70 percent?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-12": {
+    "practiceCard": "triangle-type-by-sides",
+    "insight": "Two conditions are needed, since either x or 20 can be the longest side.",
+    "check": "x = 12 gives the right triangle 12, 16, 20.",
+    "diagnostic": {
+      "question": "Which step in counting the third sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Acute",
+          "task": "Which condition on the squares makes a triangle acute?",
+          "card": "triangle-type-by-sides"
+        },
+        "recognition": {
+          "label": "Two bounds",
+          "task": "Use it for x and for 20 as the longest side."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the whole numbers between."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many values make the triangle obtuse?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-13": {
+    "practiceCard": "several-rates",
+    "insight": "The plane's shorter travel time must make up for 1.5 hours of extra waiting.",
+    "check": "2.25 + 2 = 4.25 and 3.75 + 0.5 = 4.25 hours.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two times",
+          "task": "Write both times with the distance.",
+          "card": "several-rates"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Set them equal and solve.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which distances is the train faster?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-14": {
+    "practiceCard": "integer-triangles-perimeter",
+    "insight": "List by the longest side.",
+    "check": "8 as the longest side would leave 8 for the other two, a flat triangle.",
+    "diagnostic": {
+      "question": "Which step in counting the triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The longest side",
+          "task": "Between which numbers must it be?",
+          "card": "integer-triangles-perimeter"
+        },
+        "carelessness": {
+          "label": "List",
+          "task": "List the other two sides for each value."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there for the perimeter 15?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-15": {
+    "practiceCard": "weighted-average",
+    "insight": "The average speed is a mix of both speeds, weighted by time.",
+    "check": "5/7 hour at 100 and 20/21 hour at 30: 71.4 + 28.6 = 100 miles.",
+    "diagnostic": {
+      "question": "Which step in finding the fraction of the time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The average",
+          "task": "What is his average speed?"
+        },
+        "carelessness": {
+          "label": "Weights",
+          "task": "Write it as a mix of both speeds.",
+          "card": "weighted-average"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What fraction of the way is paved?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-20": {
+    "practiceCard": "picks-theorem",
+    "insight": "Look at the corners that are cut off and use Pick's theorem for them.",
+    "check": "In the example each corner is a triangle with the legs 1 and 9 and the area 4.5; 100 - 18 = 82.",
+    "diagnostic": {
+      "question": "Which step in finding the largest area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The box",
+          "task": "How many vertices lie on each side of the smallest rectangle around the polygon?"
+        },
+        "recognition": {
+          "label": "A corner",
+          "task": "How small can the area of a cut-off corner be?",
+          "card": "picks-theorem"
+        },
+        "concept": {
+          "label": "Add",
+          "task": "Add the four corners."
+        },
+        "carelessness": {
+          "label": "An example",
+          "task": "Find a polygon that reaches the bound.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for coordinates from 0 to 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-3": {
+    "practiceCard": "triangle-inequality",
+    "insight": "Check first which triangle exists.",
+    "check": "The height is about 8.77 and the area about 17.5.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The third side",
+          "task": "Which length is possible?",
+          "card": "triangle-inequality"
+        },
+        "recognition": {
+          "label": "The height",
+          "task": "Where does the height meet the base?",
+          "card": "isosceles-triangle"
+        },
+        "carelessness": {
+          "label": "The area",
+          "task": "Find the height and the area.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the sides were 9 and 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-5": {
+    "practiceCard": "relative-motion",
+    "insight": "Compare the sum of both ways at the two meetings.",
+    "check": "The Stanford student rides 25 miles up to the first meeting and 75 = 42.5 + 32.5 up to the second.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First meeting",
+          "task": "How far have both ridden together?"
+        },
+        "recognition": {
+          "label": "Second meeting",
+          "task": "How far have they ridden together now?",
+          "card": "relative-motion"
+        },
+        "carelessness": {
+          "label": "One student",
+          "task": "How far has the Berkeley student ridden?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where do they meet the third time if they keep riding?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-8": {
+    "practiceCard": "drawing-without-replacement",
+    "insight": "After each card one rank and one suit are gone.",
+    "check": "The value is about 6.3 percent; four different suits alone have about 10.5 percent.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Second card",
+          "task": "How many cards have another rank and another suit?"
+        },
+        "recognition": {
+          "label": "Third and fourth",
+          "task": "Go on in the same way.",
+          "card": "drawing-without-replacement"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Multiply and reduce."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability of four different suits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-10": {
+    "practiceCard": "permutation-cycle-structure",
+    "insight": "Split the numbers into fixed ones and pairs.",
+    "check": "With pairs: 1 + 28 + 210 + 420 + 105 = 764.",
+    "diagnostic": {
+      "question": "Which step in counting the functions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The structure",
+          "task": "What does f do with x and f(x)?",
+          "card": "permutation-cycle-structure"
+        },
+        "recognition": {
+          "label": "A recursion",
+          "task": "What can happen to the last number?",
+          "card": "recursive-counting"
+        },
+        "carelessness": {
+          "label": "Compute",
+          "task": "Go up to 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of them have no fixed number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-11": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Add the three sectors and take away the triangle that is counted too often.",
+    "check": "The ratio is about 0.897, so the Reuleaux triangle is a little smaller.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sectors",
+          "task": "Which sectors make the Reuleaux triangle?"
+        },
+        "recognition": {
+          "label": "Counted twice",
+          "task": "How often is the inner triangle counted?",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "The ratio",
+          "task": "Divide by the area of the circle.",
+          "card": "circular-segment"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare the perimeters of the two shapes."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-13": {
+    "practiceCard": "british-flag-theorem",
+    "insight": "The sums of the squared distances to opposite corners are equal.",
+    "check": "PA = PC, so P lies on the diagonal BD, which has the length 1 + 7 = 8.",
+    "diagnostic": {
+      "question": "Which step in finding PC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Opposite corners",
+          "task": "Which corners are opposite each other?"
+        },
+        "carelessness": {
+          "label": "The theorem",
+          "task": "Put in the numbers.",
+          "card": "british-flag-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the square?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-15": {
+    "practiceCard": "useful-factorizations",
+    "insight": "One equation shows that c divides 8, so only a few cases are left.",
+    "check": "a = b = c = 2: 8 + 4 = 12, 8 = 8 and 2 - 4 = -2.",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Which equation can be written as a product?",
+          "card": "useful-factorizations"
+        },
+        "recognition": {
+          "label": "Cases",
+          "task": "Which values can c have?",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Find a and b for each c and test the first equation."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Are there other solutions if a, b, c are real numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-18": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Half of the kite is a 30-60-90 triangle with the hypotenuse 1.",
+    "check": "The kite is a third of the triangle ACE, whose area is 3 root 3/4.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The kite",
+          "task": "Which points are its vertices?"
+        },
+        "recognition": {
+          "label": "One half",
+          "task": "Find the angles of the triangle on OA.",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "The area",
+          "task": "Find the legs and double the area.",
+          "card": "special-right-triangles"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which part of the hexagon ABCDEF is the kite? [regular-hexagon-area]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-19": {
+    "practiceCard": "casework-method",
+    "insight": "The prime 2 can't be combined with anything, which leaves few cases.",
+    "check": "The products are 15, 33, 51, 69, 87, 35, 65, 85, 95, 77, 91.",
+    "diagnostic": {
+      "question": "Which step in counting the cyclic numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The prime 2",
+          "task": "Can 2 divide a cyclic number with another prime?"
+        },
+        "recognition": {
+          "label": "Two primes",
+          "task": "List the partners of 3, 5 and 7.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "All cases",
+          "task": "Add 1, the primes and the products."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest cyclic number with three primes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-20": {
+    "practiceCard": "casework-method",
+    "insight": "Rows and columns always give the same number; only the diagonals change.",
+    "check": "From a corner she reaches 21 squares, from the middle 27.",
+    "diagnostic": {
+      "question": "Which step in finding the average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Straight moves",
+          "task": "How many squares does she reach in her row and column?"
+        },
+        "recognition": {
+          "label": "Diagonals",
+          "task": "How does the number depend on the distance to the edge?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The average",
+          "task": "Weight each value with the number of squares."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average for a bishop on a 5 by 5 board?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-1": {
+    "practiceCard": "square-of-sum",
+    "insight": "One product 17 times 7 is missing for a perfect square.",
+    "check": "289 + 119 + 49 = 457.",
+    "diagnostic": {
+      "question": "Which step in computing the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A square",
+          "task": "Which square has these terms?",
+          "card": "square-of-sum"
+        },
+        "carelessness": {
+          "label": "Correct",
+          "task": "Subtract what is too much."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute 17^2 - 17 times 7 + 7^2 in the same way."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-2": {
+    "practiceCard": "coins-and-prices",
+    "insight": "The total fixes the pennies, and the small coins must fill the gap up to 24 cents.",
+    "check": "7 + 5 + 30 + 75 = 117.",
+    "diagnostic": {
+      "question": "Which step in counting the coins needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pennies",
+          "task": "Which numbers of pennies fit the total of 117?",
+          "card": "coins-and-prices"
+        },
+        "recognition": {
+          "label": "Quarters",
+          "task": "How many quarters can there be?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The rest",
+          "task": "Fill the rest with few coins and test all amounts.",
+          "card": "complete-subset-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many coins do you need for all amounts up to 99 cents?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-5": {
+    "practiceCard": "truth-tellers-logic",
+    "insight": "Carl's sentence contradicts itself if exactly one other person tells the truth.",
+    "check": "With Carl, two people tell the truth and two lie.",
+    "diagnostic": {
+      "question": "Which step in finding the person needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cases",
+          "task": "Who tells the truth if Alice has the coin?",
+          "card": "truth-tellers-logic"
+        },
+        "carelessness": {
+          "label": "Carl's sentence",
+          "task": "In which case does it fit?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What can you say if Carl's sentence is left out?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-6": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "The number of red marbles doesn't change.",
+    "check": "10 red and 5 blue, then 10 red and 30 blue.",
+    "diagnostic": {
+      "question": "Which step in counting the marbles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "What stays",
+          "task": "Which color keeps its number?",
+          "card": "setting-up-proportions"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Write this number in two ways and solve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many blue marbles would make it half and half?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-7": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "The diagonal BD turns 135 degrees into 45 and 90.",
+    "check": "BE is about 6.93.",
+    "diagnostic": {
+      "question": "Which step in finding BE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A diagonal",
+          "task": "What do you know about triangle BCD?",
+          "card": "isosceles-triangle"
+        },
+        "recognition": {
+          "label": "The angle at D",
+          "task": "Which angle is left in triangle BDE?"
+        },
+        "carelessness": {
+          "label": "Pythagoras",
+          "task": "Find BE.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why does the point A not matter?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-8": {
+    "practiceCard": "average-speed",
+    "insight": "Choose simple distances, since only their ratio matters.",
+    "check": "It is about 16.4, closer to 15, the speed on the longer part.",
+    "diagnostic": {
+      "question": "Which step in finding the average speed needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distances",
+          "task": "Choose numbers with the right ratio."
+        },
+        "carelessness": {
+          "label": "Total time",
+          "task": "Add the times and divide.",
+          "card": "average-speed"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if both parts were equally long?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-9": {
+    "practiceCard": "trapezoid-parallelogram-areas",
+    "insight": "Points with the same x lie on a vertical line, so two sides are parallel.",
+    "check": "The average width of 8 times 4 is 32.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parallel sides",
+          "task": "Which points have the same x? What are the lengths?"
+        },
+        "carelessness": {
+          "label": "The formula",
+          "task": "Use the area of a trapezoid.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check it with the shoelace formula. [shoelace-formula]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-10": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Write everything with the first term and the difference.",
+    "check": "For a = 1: 1, -2, -5, -8, and 2(1 - 5) = -8.",
+    "diagnostic": {
+      "question": "Which step in finding the quotient needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Terms",
+          "task": "Write the first four terms with a and d.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "The condition",
+          "task": "Find d with a, then the quotient."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the first four terms if a = 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-11": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Place the women first; after that the groups are different from each other.",
+    "check": "With names for the three groups it would be 180 times 6 = 1080.",
+    "diagnostic": {
+      "question": "Which step in counting the splits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Women",
+          "task": "How can the 4 women be split?"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "How many ways are there to choose the women who are together?",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Men",
+          "task": "Fill the groups with men and multiply.",
+          "card": "constructive-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many splits are there with no condition?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-13": {
+    "practiceCard": "casework-method",
+    "insight": "List by the step, and don't forget the step 0.",
+    "check": "Step 3 would need numbers from 1 to 7.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Steps",
+          "task": "Which steps are possible?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Orders",
+          "task": "In how many orders can each set appear?"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Add and divide by all rolls."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability with four dice?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-14": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "Take away the parts that don't belong to the pentagon.",
+    "check": "Another way: triangle ABO, triangle DEO and triangle AOE have 9 root 3 each.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small triangles",
+          "task": "What is the area of one of the six triangles?",
+          "card": "regular-hexagon-area"
+        },
+        "recognition": {
+          "label": "The pentagon",
+          "task": "Which parts of the hexagon are missing?"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Find the area of AEF and subtract."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the perimeter of the pentagon?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-17": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The slanted side is a ring sector, and its area uses the slant height and not the height.",
+    "check": "The full cone has the slant height 10: 80 pi - 20 pi = 60 pi for the side.",
+    "diagnostic": {
+      "question": "Which step in finding the surface area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Slant height",
+          "task": "Find it with a right triangle.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "The side",
+          "task": "Find the area of the slanted side.",
+          "card": "cone-formulas"
+        },
+        "carelessness": {
+          "label": "Two disks",
+          "task": "Add the top and the bottom."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the volume too. [frustum-volume]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-18": {
+    "practiceCard": "distance-midpoint",
+    "insight": "Only the slope of the shorter diagonal matters, not its midpoint.",
+    "check": "-4 times 1/4 = -1.",
+    "diagnostic": {
+      "question": "Which step in finding the slope needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Diagonals",
+          "task": "Which points do they join, and which one is shorter?",
+          "card": "distance-midpoint"
+        },
+        "carelessness": {
+          "label": "Slopes",
+          "task": "Find its slope and the slope of a perpendicular.",
+          "card": "line-forms"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the equation of the line l."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-19": {
+    "practiceCard": "organized-listing",
+    "insight": "Use the known sum of the first Fibonacci numbers.",
+    "check": "Blocks 1, 1, 2, 3, 5: 12 = 13 - 1 elements.",
+    "diagnostic": {
+      "question": "Which step in finding the element needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Block ends",
+          "task": "How many elements are there after the block of F_n?"
+        },
+        "carelessness": {
+          "label": "Find the block",
+          "task": "Between which block ends is 2014?",
+          "card": "organized-listing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 1000th element?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmmt-individual-1": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Turn averages into totals.",
+    "check": "28 is the average of 15 and 41.",
+    "diagnostic": {
+      "question": "Which step in finding the average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Totals",
+          "task": "What is the sum of all scores?",
+          "card": "averages-to-totals"
+        },
+        "carelessness": {
+          "label": "The others",
+          "task": "Subtract and divide by 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if only four students had the average 15?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmmt-individual-2": {
+    "practiceCard": "square-of-sum",
+    "insight": "The rule is a perfect square.",
+    "check": "25 + 49 - 70 = 4.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Simplify",
+          "task": "Which square is this rule?",
+          "card": "square-of-sum"
+        },
+        "carelessness": {
+          "label": "Two steps",
+          "task": "Do the bracket first.",
+          "card": "defined-operation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which numbers is the result 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmmt-individual-3": {
+    "practiceCard": "forced-entries",
+    "insight": "Look for squares whose neighbors already show two different numbers.",
+    "check": "The top row becomes 1321 too.",
+    "diagnostic": {
+      "question": "Which step in filling the grid needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Start",
+          "task": "Which empty square has two different neighbors?",
+          "card": "forced-entries"
+        },
+        "carelessness": {
+          "label": "Go on",
+          "task": "Fill the bottom row from left to right."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is the whole grid determined?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmmt-individual-7": {
+    "practiceCard": "pythagorean-triples",
+    "insight": "Both triangles share the leg BC.",
+    "check": "5, 12, 13 and 9, 12, 15 are Pythagorean triples.",
+    "diagnostic": {
+      "question": "Which step in finding AC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The shared side",
+          "task": "Which side belongs to both triangles?"
+        },
+        "carelessness": {
+          "label": "Twice Pythagoras",
+          "task": "Find it, then find AC.",
+          "card": "pythagorean-triples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "At what height do AC and BD cross? [pythagorean-theorem]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmmt-individual-9": {
+    "practiceCard": "truth-tellers-logic",
+    "insight": "Francis and Ted say opposite things, so one of them tells the truth and Fred must lie.",
+    "check": "Fred lies, so Ted did eat them.",
+    "diagnostic": {
+      "question": "Which step in finding the person needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Opposites",
+          "task": "Which two sentences contradict each other?",
+          "card": "truth-tellers-logic"
+        },
+        "carelessness": {
+          "label": "The third",
+          "task": "What must be true of Fred's sentence then?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can you tell who it was if exactly two told the truth?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmmt-individual-10": {
+    "practiceCard": "multiset-permutations",
+    "insight": "Count the words by their first letter.",
+    "check": "With T first there are 3 more words, together 12.",
+    "diagnostic": {
+      "question": "Which step in finding the ninth word needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First letter",
+          "task": "How many words start with B, and how many with M?",
+          "card": "multiset-permutations"
+        },
+        "carelessness": {
+          "label": "The place",
+          "task": "Which word of its group is the ninth one?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the seventh word?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmmt-individual-11": {
+    "practiceCard": "altitude-hypotenuse",
+    "insight": "Write the area in two ways.",
+    "check": "AD = 4.8 is shorter than both legs.",
+    "diagnostic": {
+      "question": "Which step in finding AD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The hypotenuse",
+          "task": "Find BC."
+        },
+        "carelessness": {
+          "label": "Two areas",
+          "task": "Write the area with the legs and with BC.",
+          "card": "altitude-hypotenuse"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find BD and DC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmmt-individual-13": {
+    "practiceCard": "casework-method",
+    "insight": "Start with Felicia, whose neighbors are the strongest condition.",
+    "check": "In ACFBDE, B is next to F and D, and D is next to B and E.",
+    "diagnostic": {
+      "question": "Which step in counting the lines needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Felicia",
+          "task": "Who can stand next to her?"
+        },
+        "recognition": {
+          "label": "Bob or Derek",
+          "task": "Who stands on the other side of a boy next to Felicia?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Order",
+          "task": "Use the order A, C, E and list the lines."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What changes without the condition on the order?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmmt-individual-15": {
+    "practiceCard": "exponent-tracking",
+    "insight": "Follow the prime factors and not the numbers.",
+    "check": "1458, 972, 648, 432, 288, 192, 128, 64, 32, 16, 8, 4, 2, 1.",
+    "diagnostic": {
+      "question": "Which step in counting the steps needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Write 1458 with prime factors."
+        },
+        "recognition": {
+          "label": "A third less",
+          "task": "What does this step do with the factors?",
+          "card": "exponent-tracking"
+        },
+        "carelessness": {
+          "label": "Halves",
+          "task": "How many halving steps follow?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many steps for 2 times 3^10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmmt-individual-16": {
+    "practiceCard": "coins-and-prices",
+    "insight": "Knowing one quarter leaves only one possible set of coins.",
+    "check": "25 + 10 + 47 = 82 and 1 + 2 + 47 = 50.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The rest",
+          "task": "How many coins are left without the quarter, and what are they worth?",
+          "card": "coins-and-prices"
+        },
+        "recognition": {
+          "label": "Pennies",
+          "task": "Which numbers of pennies are possible?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Probability",
+          "task": "Divide by the number of coins.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What sets of 50 coins with 82 cents have no quarter?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmmt-individual-17": {
+    "practiceCard": "thales-theorem",
+    "insight": "Equal distances to the midpoint of a side make a right angle.",
+    "check": "Triangle ABM is equilateral with the side 2, and it is half of the triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The circle",
+          "task": "On which circle are A, B and C?",
+          "card": "thales-theorem"
+        },
+        "carelessness": {
+          "label": "30-60-90",
+          "task": "Find the legs and the area.",
+          "card": "special-right-triangles"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area if the angle at C is 45 degrees?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-3": {
+    "practiceCard": "complementary-counting",
+    "insight": "\"At least one\" is easier from the other side.",
+    "check": "19/27 is about 70 percent.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The opposite",
+          "task": "When is the product not a multiple of 3?",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Find this probability and subtract it from 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for a multiple of 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-5": {
+    "practiceCard": "percent-change",
+    "insight": "Both the blue pens and all pens grow by 10.",
+    "check": "20 blue of 40, then 30 of 50 = 60 percent.",
+    "diagnostic": {
+      "question": "Which step in counting the green pens needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Blue at first",
+          "task": "What percent of the pens are blue at first?",
+          "card": "percent-change"
+        },
+        "carelessness": {
+          "label": "After",
+          "task": "Set up an equation for the time after adding pens.",
+          "card": "setting-up-proportions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many blue pens must be added to reach 75 percent?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-6": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "Look at the exponent mod 4.",
+    "check": "7 squared is 49.",
+    "diagnostic": {
+      "question": "Which step in finding the last digit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The pattern",
+          "task": "What are the last digits of 7, 49, 343 and so on?",
+          "card": "last-digit-patterns"
+        },
+        "carelessness": {
+          "label": "The exponent",
+          "task": "Find the remainder of 1982 mod 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the last digit of 1982^1867?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-7": {
+    "practiceCard": "work-rates",
+    "insight": "The slower of the two jobs decides the time.",
+    "check": "In 35 minutes Bacon finishes 58 forms and Meat 49, together 107.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two jobs",
+          "task": "Can both jobs go on at the same time?"
+        },
+        "recognition": {
+          "label": "Rates",
+          "task": "How many forms per minute are filled out, and how many are stapled?",
+          "card": "work-rates"
+        },
+        "carelessness": {
+          "label": "The slower job",
+          "task": "Which job needs more time?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long would it take if forms had to be filled out before stapling?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-8": {
+    "practiceCard": "palindromes",
+    "insight": "As long as c is not 7, the middle digit must be 7.",
+    "check": "The list is 1027201, 1037301, 1047401, 1057501, 1067601, 1072701, 1073701.",
+    "diagnostic": {
+      "question": "Which step in finding the 7th number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The form",
+          "task": "What does \"no three identical digits\" mean for a, b, c, d?",
+          "card": "palindromes"
+        },
+        "carelessness": {
+          "label": "In order",
+          "task": "List the numbers from the smallest on.",
+          "card": "organized-listing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 20th pretty number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-9": {
+    "practiceCard": "circle-basics",
+    "insight": "BP and BO are both radii of the new circle.",
+    "check": "CP is about 0.47, a small piece as in the figure.",
+    "diagnostic": {
+      "question": "Which step in finding CP needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The radius",
+          "task": "Find the radius of the semicircle and the side of the square.",
+          "card": "circle-basics"
+        },
+        "recognition": {
+          "label": "BO",
+          "task": "Find BO with a right triangle.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "What is BP? Find CP."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where does the new circle meet the line AB?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-10": {
+    "practiceCard": "coins-and-prices",
+    "insight": "Find the coins first; there is only one possible set.",
+    "check": "3 + 20 + 30 = 53.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pennies",
+          "task": "How many pennies are possible?",
+          "card": "coins-and-prices"
+        },
+        "recognition": {
+          "label": "The rest",
+          "task": "Which 7 coins make 50 cents?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Divide the good choices by all choices.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability of three equal coins? [basic-probability]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-12": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "Write both formulas with r only.",
+    "check": "Surface: 4 pi times 16 = 64 pi.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two formulas",
+          "task": "Write the volume and the surface area with r = h.",
+          "card": "prism-pyramid-volumes"
+        },
+        "carelessness": {
+          "label": "Equal",
+          "task": "Solve for r and find the volume."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the height is twice the radius?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-14": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write the area of the rectangle with s only; it grows with s.",
+    "check": "s is about 1.331 and r about 0.751, with the product 1.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest s needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal areas",
+          "task": "Write r with s."
+        },
+        "carelessness": {
+          "label": "The rectangle",
+          "task": "Which is the smallest possible area? Solve for s.",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next larger possible s?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-17": {
+    "practiceCard": "bound-and-construct",
+    "insight": "Hide all red cards in one full box.",
+    "check": "2011 times 2013 = 2012^2 - 1.",
+    "diagnostic": {
+      "question": "Which step in finding the largest probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "An idea",
+          "task": "How can most boxes give blue for sure?",
+          "card": "bound-and-construct"
+        },
+        "recognition": {
+          "label": "Compute",
+          "task": "Find the probability for this way.",
+          "card": "conditional-probability"
+        },
+        "carelessness": {
+          "label": "The bound",
+          "task": "How small can the probability of one red card be?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer with 2 blue cards, 2 red cards and 2 boxes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-19": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "D is the midpoint of the hypotenuse EF of a right triangle.",
+    "check": "The length 13 is not needed.",
+    "diagnostic": {
+      "question": "Which step in finding EF needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The point F",
+          "task": "Which triangle is isosceles?",
+          "card": "isosceles-triangle"
+        },
+        "recognition": {
+          "label": "The angle at A",
+          "task": "What is the angle between k and l?",
+          "card": "parallel-by-angle-sum"
+        },
+        "carelessness": {
+          "label": "The point E",
+          "task": "Find DE and add.",
+          "card": "median-to-hypotenuse"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where are E and F if the parallelogram is a rectangle?"
         },
         "none": {
           "label": "None of these describes my difficulty."
