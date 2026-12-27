@@ -668,6 +668,8 @@ check('2013-arml-individual-8', '2/27', 'Correct');
 check('2013-arml-individual-8', '1/54', 'Incorrect');
 check('2013-arml-local-individual-6', '-1/3', 'Correct');
 check('2013-arml-local-individual-6', '1/3', 'Correct');
+check('2019-mbmt-upper-algebra-6', '3018!/(1018!*2^1000)', 'Correct');
+check('2019-mbmt-upper-algebra-6', '3038!/(1018!*2^1000)', 'Incorrect');
 check('2024-mbmt-upper-geometry-5', '4pi/3+sqrt(3)/2', 'Correct');
 check('2024-mbmt-upper-geometry-5', '4pi/3-sqrt(3)/2', 'Incorrect');
 check('2017-bmmt-individual-2', '9.6', 'Correct');
