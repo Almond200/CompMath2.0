@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Brief solutions for Pascal 2022 to 2026 (Claude, 2026-12-27; asked for by the owner).** The last 95 Pascal problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, together with their copies on the Cayley and Fermat contests. Every Pascal problem has a solution now. Every answer key holds. 2024 Pascal 3 showed the same picture for all five choices; the pictures are now turned as printed. No rating changed.
+
 **Brief solutions for Pascal 2016 to 2021 (Claude, 2026-12-27; asked for by the owner).** 103 more Pascal problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11, together with their copies on the Cayley and Fermat contests. Every answer key holds. No rating changed.
 
 **Brief solutions for CHMMC 2010 to 2018 (Claude, 2026-12-27; asked for by the owner).** The 65 CHMMC Individual problems of these years that had no solution anywhere have one now. Each went through the table in CONVENTIONS §11: solved again and checked against the key, cards and topic compared with the solution, a Mark your mistake follow-up, and an entry in the register. 15 problems got a figure.

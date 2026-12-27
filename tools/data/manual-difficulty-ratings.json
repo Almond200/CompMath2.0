@@ -33563,7 +33563,7 @@
     ],
     "2024 Fermat Contest, Problem 4": [
       950,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): keep 3 of each colour: 7 + 4 + 0 = 11 eaten. The same question is 2024 Pascal Contest, Problem 7; both now use one rating (this copy was 1030)."
+      "Author estimate: as many as possible are left."
     ],
     "2024 Fermat Contest, Problem 5": [
       1030,
@@ -33631,7 +33631,7 @@
     ],
     "2024 Fermat Contest, Problem 21": [
       1930,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): each entry is a row count plus twice a column count; the differences give rows 1, 3, 2 and columns 3, 0, 2: a + b = 6 + 5 = 11."
+      "Author estimate: two sums from a table."
     ],
     "2024 Fermat Contest, Problem 22": [
       1930,
@@ -33663,7 +33663,7 @@
     ],
     "2025 Fermat Contest, Problem 4": [
       950,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): R + C = 36 with R = 2C: C = 12. The same question is 2025 Pascal Contest, Problem 8; both now use one rating (this copy was 1030)."
+      "Author estimate: three equal parts."
     ],
     "2025 Fermat Contest, Problem 5": [
       1200,
@@ -33791,7 +33791,7 @@
     ],
     "2023 Fermat Contest, Problem 11": [
       1120,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): Mathilde had 100/1.25 = 80 and Salah 100/0.8 = 125: 205. The same question is 2023 Pascal Contest, Problem 16; both now use one rating (this copy was 1200)."
+      "Author estimate: going back from percent changes."
     ],
     "2023 Fermat Contest, Problem 12": [
       1030,
@@ -33831,7 +33831,7 @@
     ],
     "2023 Fermat Contest, Problem 21": [
       1890,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 or mid AMC 12 one): each circle sums its neighbours, so the circles are the four largest sums; trying the arrangements gives at most x + y = 20. The same question is 2023 Cayley Contest, Problem 22, 2023 Pascal Contest, Problem 22; both now use one rating (this copy was 2050)."
+      "Author estimate: a total and a bound."
     ],
     "2023 Fermat Contest, Problem 22": [
       1930,
@@ -36527,7 +36527,7 @@
     ],
     "2024 Cayley Contest, Problem 21": [
       1930,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): each entry is a row count plus twice a column count; the differences give rows 1, 3, 2 and columns 3, 0, 2: a + b = 6 + 5 = 11."
+      "Author estimate: two sums from a table."
     ],
     "2024 Cayley Contest, Problem 22": [
       1570,
@@ -36631,7 +36631,7 @@
     ],
     "2023 Cayley Contest, Problem 22": [
       1890,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): each circle sums its neighbours, so the circles are the four largest sums; trying the arrangements gives at most x + y = 20. The same question is 2023 Fermat Contest, Problem 21, 2023 Pascal Contest, Problem 22; both now use one rating (this copy was 2050)."
+      "Author estimate: a total and a bound."
     ],
     "2023 Cayley Contest, Problem 23": [
       2050,
@@ -36703,7 +36703,7 @@
     ],
     "2022 Cayley Contest, Problem 15": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): c = b + 5 and a = b - 5, so b + b + 5 = b - 5: b = -10."
+      "Author estimate: three equations with one letter."
     ],
     "2022 Cayley Contest, Problem 16": [
       1570,
@@ -36731,7 +36731,7 @@
     ],
     "2022 Cayley Contest, Problem 22": [
       1470,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an early AMC 10 problem to a late AMC 10 one): adding the unshaded small sector to both regions, the big sector equals the small circle, pi = 9 pi times x/360: x = 40. The same question is 2022 Pascal Contest, Problem 23; both now use one rating (this copy was 1570)."
+      "Author estimate: two parts of circles set equal."
     ],
     "2022 Cayley Contest, Problem 23": [
       1780,
@@ -39147,15 +39147,15 @@
     ],
     "2025 Pascal Contest, Problem 1": [
       440,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 0 + 10 = 10. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: two products."
     ],
     "2025 Pascal Contest, Problem 2": [
       520,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): only -4 and -3.5 lie left of -3: 2. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: order of negative numbers."
     ],
     "2025 Pascal Contest, Problem 3": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 3x = 54: x = 18. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a sum of equal numbers."
     ],
     "2025 Pascal Contest, Problem 4": [
       520,
@@ -39163,19 +39163,19 @@
     ],
     "2025 Pascal Contest, Problem 5": [
       620,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): one more step of 1 right and 2 up from (-1, 4): (0, 6). Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: one more step."
     ],
     "2025 Pascal Contest, Problem 6": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 4^3 = 64 = 8^2: a = 2."
+      "Author estimate: two powers of 2."
     ],
     "2025 Pascal Contest, Problem 7": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): Grade 8 likes are 125 - 68 = 57 and Grade 9 dislikes 140 - 92 = 48: 68 + 48 = 116."
+      "Author estimate: one missing entry."
     ],
     "2025 Pascal Contest, Problem 8": [
       950,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): Rachel and Christophe share 36 as 2 : 1: 12. The same question is 2025 Fermat Contest, Problem 4; both now use one rating (this copy was 860)."
+      "Author estimate: three equal parts."
     ],
     "2025 Pascal Contest, Problem 9": [
       860,
@@ -39183,7 +39183,7 @@
     ],
     "2025 Pascal Contest, Problem 10": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the large square has area 18 + 18 = 36: side 6."
+      "Author estimate: two areas make a square."
     ],
     "2025 Pascal Contest, Problem 11": [
       1200,
@@ -39191,23 +39191,23 @@
     ],
     "2025 Pascal Contest, Problem 12": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): nine of the integers are at least 1, so the largest is at most 30 - 9 = 21."
+      "Author estimate: the others as small as possible."
     ],
     "2025 Pascal Contest, Problem 13": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): BC = sqrt(289 - 64) = 15: 225."
+      "Author estimate: the area of a square on a side."
     ],
     "2025 Pascal Contest, Problem 14": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 6 times 4 - 5 times 3 = 9."
+      "Author estimate: a total before and after."
     ],
     "2025 Pascal Contest, Problem 15": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): all three agree on question 3; if 24 were wrong each would have both others right, which the answers rule out, so 24 is right, then question 1 is 15 and question 2 is 38: 77."
+      "Author estimate: one answer that must be right."
     ],
     "2025 Pascal Contest, Problem 16": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): Pedro sits 24th from the left and Hwie-Lie 19th: 4 between."
+      "Author estimate: two places in a row."
     ],
     "2025 Pascal Contest, Problem 17": [
       1030,
@@ -39219,7 +39219,7 @@
     ],
     "2025 Pascal Contest, Problem 19": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the water is (3/4)(32 pi) = 24 pi of B's 128 pi: 3/16."
+      "Author estimate: two volumes compared."
     ],
     "2025 Pascal Contest, Problem 20": [
       1200,
@@ -39231,47 +39231,47 @@
     ],
     "2025 Pascal Contest, Problem 22": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): four rounds bring the robot back to the start, so 26 rounds act as 2: it ends at (-6, -2) from the start: 40."
+      "Author estimate: a walk that closes after four rounds."
     ],
     "2025 Pascal Contest, Problem 23": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the face touching -20, -56 and 0 is -76; the other three faces give v + y = 20, x + y = 76, v + x = 56: x = 56."
+      "Author estimate: folding a net and a small system."
     ],
     "2025 Pascal Contest, Problem 24": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the figure is a hexagon of area 16 plus semicircles on AB, CD, EF, GH less those on BC, DE, FG, HA: 16 + pi/4, y = 1679, digit sum 23."
+      "Author estimate: a polygon with half circles added and removed."
     ],
     "2025 Pascal Contest, Problem 25": [
       1930,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the digit sum 48 + 3(A + B + C) and last two digits 160 + (A + B + C) force A + B + C = 8 or 20: 45 + 36 = 81."
+      "Author estimate: a sum that depends on A + B + C only."
     ],
     "2024 Pascal Contest, Problem 1": [
       440,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 2 - 0 + 2 - 4 = 0. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: adding and subtracting from left to right."
     ],
     "2024 Pascal Contest, Problem 2": [
       480,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 6 - (-5) = 11. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a distance across zero."
     ],
     "2024 Pascal Contest, Problem 3": [
       560,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): a half turn turns the word upside down and reverses it. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: half a turn."
     ],
     "2024 Pascal Contest, Problem 4": [
       560,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 16 days on is 2 weeks and 2 days: Friday. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: two weeks and two days."
     ],
     "2024 Pascal Contest, Problem 5": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the end rhombi give 3 outside edges each and the four inner ones 2: 14."
+      "Author estimate: six rhombi with shared sides."
     ],
     "2024 Pascal Contest, Problem 6": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 4 + 12 + 8 + 0 + 6 = 30 eaten: 15 left. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a bar graph with one empty day."
     ],
     "2024 Pascal Contest, Problem 7": [
       950,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): keep 3 of each colour: 20 - 9 = 11. The same question is 2024 Fermat Contest, Problem 4; both now use one rating (this copy was 860)."
+      "Author estimate: as many as possible are left."
     ],
     "2024 Pascal Contest, Problem 8": [
       860,
@@ -39279,15 +39279,15 @@
     ],
     "2024 Pascal Contest, Problem 9": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 1 - 1/4 - 5/8 = 1/8 of the trail is 3 km: 24."
+      "Author estimate: the last part of a whole."
     ],
     "2024 Pascal Contest, Problem 10": [
       670,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 5 nabla 2 = 22 and 22 nabla 2 = 90. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: a rule used twice."
     ],
     "2024 Pascal Contest, Problem 11": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 20 points for ten 2s, so 6 extra points: six 3-point baskets."
+      "Author estimate: two kinds of baskets."
     ],
     "2024 Pascal Contest, Problem 12": [
       860,
@@ -39299,11 +39299,11 @@
     ],
     "2024 Pascal Contest, Problem 14": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 170 - 144 = 26."
+      "Author estimate: a total before and after."
     ],
     "2024 Pascal Contest, Problem 15": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): CDE is equilateral, so angle CEB = 120 and isosceles CEB has base angles 30."
+      "Author estimate: an equilateral triangle and its neighbour."
     ],
     "2024 Pascal Contest, Problem 16": [
       1030,
@@ -39311,7 +39311,7 @@
     ],
     "2024 Pascal Contest, Problem 17": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 200 km in 2 h and 200 km in 2.5 h: 400/4.5, about 89."
+      "Author estimate: the whole distance over the whole time."
     ],
     "2024 Pascal Contest, Problem 18": [
       1200,
@@ -39319,15 +39319,15 @@
     ],
     "2024 Pascal Contest, Problem 19": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): equal perimeters give 8x + 8 = 10x - 6, x = 7: the 25-25-14 triangle has height 24 and area 168."
+      "Author estimate: equal perimeters and a height."
     ],
     "2024 Pascal Contest, Problem 20": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): a multiple of 25 up to 250 000 000 ends 75 at best, with 999 9 before it: 199 999 975 = 25 times 7 999 999, digit sum 67."
+      "Author estimate: the largest digit sum of a multiple of 25."
     ],
     "2024 Pascal Contest, Problem 21": [
       1930,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): each entry is a row count plus twice a column count; the differences give rows 1, 3, 2 and columns 3, 0, 2: a + b = 6 + 5 = 11."
+      "Author estimate: two sums from a table."
     ],
     "2024 Pascal Contest, Problem 22": [
       1370,
@@ -39339,7 +39339,7 @@
     ],
     "2024 Pascal Contest, Problem 24": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): y - x is the large quarter circle less the small one less the rectangle: 225 pi - 225 pi/4 - 450, about 80.1: 80."
+      "Author estimate: adding the same part to both areas."
     ],
     "2024 Pascal Contest, Problem 25": [
       1780,
@@ -39347,19 +39347,19 @@
     ],
     "2023 Pascal Contest, Problem 1": [
       400,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 110 003 has the largest ten-thousands digit. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: comparing six-digit integers."
     ],
     "2023 Pascal Contest, Problem 2": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the columns hold 1, 3, 5, 4 and 2 shaded squares: 15. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: every other square."
     ],
     "2023 Pascal Contest, Problem 3": [
       480,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 8 - 2 + 3 = 9. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: the order of operations."
     ],
     "2023 Pascal Contest, Problem 4": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the first equation gives the square 2 and the second the triangle 5: 3(2) + 2(5) = 16."
+      "Author estimate: two unknowns, one after the other."
     ],
     "2023 Pascal Contest, Problem 5": [
       520,
@@ -39367,15 +39367,15 @@
     ],
     "2023 Pascal Contest, Problem 6": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): x = 12, and a sixth of it is 2. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: half of a third."
     ],
     "2023 Pascal Contest, Problem 7": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): work back 60 + 35 + 25 = 120 minutes from 6:45: 4:45."
+      "Author estimate: going back in time."
     ],
     "2023 Pascal Contest, Problem 8": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 24 empty spaces, 12 on each side: R goes in space 13."
+      "Author estimate: empty spaces on both sides."
     ],
     "2023 Pascal Contest, Problem 9": [
       860,
@@ -39383,11 +39383,11 @@
     ],
     "2023 Pascal Contest, Problem 10": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): AB = 5 and BC = 8 meet at a right angle, so CA = sqrt 89: 13 + sqrt 89."
+      "Author estimate: one right triangle on a grid."
     ],
     "2023 Pascal Contest, Problem 11": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the volume scales by 2 times 2 times 3 = 12: 144."
+      "Author estimate: three factors."
     ],
     "2023 Pascal Contest, Problem 12": [
       860,
@@ -39395,11 +39395,11 @@
     ],
     "2023 Pascal Contest, Problem 13": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the temperature falls 19.8 degrees over 11 hours: 1.8 per hour."
+      "Author estimate: a difference with a negative number."
     ],
     "2023 Pascal Contest, Problem 14": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): C(4, 2) = 6 of the 16 equally likely patterns: 3/8."
+      "Author estimate: two of four."
     ],
     "2023 Pascal Contest, Problem 15": [
       1030,
@@ -39407,7 +39407,7 @@
     ],
     "2023 Pascal Contest, Problem 16": [
       1120,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): Mathilde had 100/1.25 = 80 and Salah 100/0.8 = 125: 205. The same question is 2023 Fermat Contest, Problem 11; both now use one rating (this copy was 1030)."
+      "Author estimate: going back from percent changes."
     ],
     "2023 Pascal Contest, Problem 17": [
       860,
@@ -39423,15 +39423,15 @@
     ],
     "2023 Pascal Contest, Problem 20": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the diagonal of the square of side 10 is 10 sqrt 2 = 2(5 + r): r = 5 sqrt 2 - 5, about 2.07."
+      "Author estimate: the diagonal of a square through three circles."
     ],
     "2023 Pascal Contest, Problem 21": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 3, 8, 13, 28, 43: 43."
+      "Author estimate: following an algorithm."
     ],
     "2023 Pascal Contest, Problem 22": [
       1890,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): each circle is the sum of its neighbouring squares; trying the placements, the largest end sum is 20. The same question is 2023 Cayley Contest, Problem 22, 2023 Fermat Contest, Problem 21; both now use one rating (this copy was 1570)."
+      "Author estimate: a total and a bound."
     ],
     "2023 Pascal Contest, Problem 23": [
       1350,
@@ -39439,43 +39439,43 @@
     ],
     "2023 Pascal Contest, Problem 24": [
       1570,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the pyramid has volume (x + 1)^2/12, which must lie between 400 and 800: (x + 1)^2 from 4900 to 9409, x + 1 = 70 to 97: 28."
+      "Author estimate: a volume that becomes a square."
     ],
     "2023 Pascal Contest, Problem 25": [
       1930,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the 2023s number 5, 3 or 2: 1 + 2022 + (2021)(1011) + (1010)(1011) = 3 066 364, digit sum 28."
+      "Author estimate: cases by which neighbour equals 2023."
     ],
     "2022 Pascal Contest, Problem 1": [
       440,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 42/2 = 21. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: one fraction."
     ],
     "2022 Pascal Contest, Problem 2": [
       480,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): 2 + 6 + 2 + 8 = 18. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: four bars added."
     ],
     "2022 Pascal Contest, Problem 3": [
       480,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): each fraction is 1/2: 2. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: four equal fractions."
     ],
     "2022 Pascal Contest, Problem 4": [
       440,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): -3.4 is 0.4 from -3. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: distances on a number line."
     ],
     "2022 Pascal Contest, Problem 5": [
       700,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): PR = 10 - 3 = 7 and QS = 17 - 5 = 12: 7 : 12."
+      "Author estimate: two lengths on a number line."
     ],
     "2022 Pascal Contest, Problem 6": [
       590,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): they have 18 tasks, 9 each: Robyn takes 5 of Sasha's. Rated below 100 (owner, 2026-11-20: a very easy problem may go below 100, never below 10), by the steps its solution takes and the contest's level."
+      "Author estimate: sharing tasks equally."
     ],
     "2022 Pascal Contest, Problem 7": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the right-angled figure has the perimeter of its 3x by 2x bounding rectangle: 10x."
+      "Author estimate: the perimeter of an L."
     ],
     "2022 Pascal Contest, Problem 8": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): Green and Blue take half the circle, so Red and Yellow have the other half: 1/2."
+      "Author estimate: the rest of a circle."
     ],
     "2022 Pascal Contest, Problem 9": [
       860,
@@ -39487,7 +39487,7 @@
     ],
     "2022 Pascal Contest, Problem 11": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): QR = PS = 3 and QS = 4 is perpendicular to them, so the slanted sides are 5: 16."
+      "Author estimate: two lengths in a grid."
     ],
     "2022 Pascal Contest, Problem 12": [
       1030,
@@ -39495,7 +39495,7 @@
     ],
     "2022 Pascal Contest, Problem 13": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): Mayar covers 2/3 of the 90 m: 60."
+      "Author estimate: two speeds and one distance."
     ],
     "2022 Pascal Contest, Problem 14": [
       950,
@@ -39507,23 +39507,23 @@
     ],
     "2022 Pascal Contest, Problem 16": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): each pair played 20 games; Bingyi won 16 against Alvin and 12 against Cheska: 28."
+      "Author estimate: wins in two pairs."
     ],
     "2022 Pascal Contest, Problem 17": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): c = b + 5 and a = b - 5, so b + b + 5 = b - 5: b = -10."
+      "Author estimate: three equations with one letter."
     ],
     "2022 Pascal Contest, Problem 18": [
       1200,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): tracking the steps, the order repeats every 10 and is reversed after step 5: N = 2025."
+      "Author estimate: following steps until they repeat."
     ],
     "2022 Pascal Contest, Problem 19": [
       1030,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the two 3s take any 2 of the 6 places around 2, 0, 2, 2: C(6, 2) = 15."
+      "Author estimate: choosing two places."
     ],
     "2022 Pascal Contest, Problem 20": [
       1370,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the two sixths cap the share at 1/6, ruling out n = 7 to 10, and no split into fifths exists; n = 2, 3, 4 and 6 work: 5 + 34 = 39."
+      "Author estimate: sizes in 24ths and a check for each number."
     ],
     "2022 Pascal Contest, Problem 21": [
       1030,
@@ -39535,7 +39535,7 @@
     ],
     "2022 Pascal Contest, Problem 23": [
       1470,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): adding the small circle's unshaded part to both regions, the large sector equals the small circle, 1/9 of the large one: 40. The same question is 2022 Cayley Contest, Problem 22; both now use one rating (this copy was 1370)."
+      "Author estimate: two parts of circles set equal."
     ],
     "2022 Pascal Contest, Problem 24": [
       1570,
@@ -39543,7 +39543,7 @@
     ],
     "2022 Pascal Contest, Problem 25": [
       1780,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the fly flies sqrt(60^2 + 165^2); unrolled, the ant crawls sqrt((30(6n + 3))^2 + 165^2), which first beats 20 times the fly at n = 19."
+      "Author estimate: a path in space and a path on an unrolled side."
     ],
     "2021 Pascal Contest, Problem 1": [
       440,
@@ -41367,7 +41367,7 @@
     ],
     "2017 Pascal Contest, Problem 12": [
       860,
-      "Author estimate (the CEMC publishes no solve counts by question; placed on the collection’s scale by its route, its 25 questions running from an easy AMC 8 problem to a mid AMC 10 one): the large square has area 18 + 18 = 36: side 6."
+      "Author estimate: two areas make a square."
     ],
     "2017 Pascal Contest, Problem 13": [
       860,
@@ -52315,27 +52315,27 @@
     ],
     "2026 Pascal Contest, Problem 1": [
       480,
-      "Author estimate: a short alternating sum."
+      "Author estimate: pairs in a sum."
     ],
     "2026 Pascal Contest, Problem 2": [
       560,
-      "Author estimate: compare 37 with nearby squares."
+      "Author estimate: a root between two integers."
     ],
     "2026 Pascal Contest, Problem 3": [
       590,
-      "Author estimate: write 8 as a power of 2."
+      "Author estimate: one power of 2."
     ],
     "2026 Pascal Contest, Problem 4": [
       640,
-      "Author estimate: write the mixed numbers as decimals and order five numbers."
+      "Author estimate: ordering mixed numbers and decimals."
     ],
     "2026 Pascal Contest, Problem 5": [
       640,
-      "Author estimate: subtract from the 12 edges of a cube."
+      "Author estimate: the edges of a cube."
     ],
     "2026 Pascal Contest, Problem 6": [
       780,
-      "Author estimate: compare a diagonal shortcut with equal grid paths."
+      "Author estimate: comparing five paths."
     ],
     "2026 Pascal Contest, Problem 7": [
       860,
@@ -52343,59 +52343,59 @@
     ],
     "2026 Pascal Contest, Problem 8": [
       860,
-      "Author estimate: test five numbers."
+      "Author estimate: remainders of five numbers."
     ],
     "2026 Pascal Contest, Problem 9": [
       940,
-      "Author estimate: add three angles at one vertex."
+      "Author estimate: angles in three triangles."
     ],
     "2026 Pascal Contest, Problem 10": [
       940,
-      "Author estimate: find the shaded part of six small squares."
+      "Author estimate: six small areas."
     ],
     "2026 Pascal Contest, Problem 11": [
       940,
-      "Author estimate: fill a number pyramid."
+      "Author estimate: a number wall with one gap."
     ],
     "2026 Pascal Contest, Problem 12": [
       860,
-      "Author estimate: one reflection and one shift."
+      "Author estimate: a reflection and a shift."
     ],
     "2026 Pascal Contest, Problem 13": [
       1030,
-      "Author estimate: a fraction of an unknown total."
+      "Author estimate: a fraction of the books and a rest."
     ],
     "2026 Pascal Contest, Problem 14": [
       1030,
-      "Author estimate: a Pythagorean triple and one subtraction."
+      "Author estimate: one right triangle and a trapezoid."
     ],
     "2026 Pascal Contest, Problem 15": [
       1030,
-      "Author estimate: unit rates and one difference."
+      "Author estimate: a difference of two costs."
     ],
     "2026 Pascal Contest, Problem 16": [
       1120,
-      "Author estimate: express the whole length with the overlap."
+      "Author estimate: an overlap and a bound."
     ],
     "2026 Pascal Contest, Problem 17": [
       1200,
-      "Author estimate: match tabs with holes around a square."
+      "Author estimate: matching tabs and notches."
     ],
     "2026 Pascal Contest, Problem 18": [
       1200,
-      "Author estimate: shift every term by the same amount."
+      "Author estimate: 336 terms, each 3 larger."
     ],
     "2026 Pascal Contest, Problem 19": [
       1280,
-      "Author estimate: count squares by size in an irregular shape."
+      "Author estimate: counting squares in two overlapping rectangles."
     ],
     "2026 Pascal Contest, Problem 20": [
       1280,
-      "Author estimate: list the pairs of coins."
+      "Author estimate: pairs of coins."
     ],
     "2026 Pascal Contest, Problem 21": [
       1370,
-      "Author estimate: an organized list."
+      "Author estimate: a short list by the first digit."
     ],
     "2026 Pascal Contest, Problem 22": [
       1570,
@@ -52403,15 +52403,15 @@
     ],
     "2026 Pascal Contest, Problem 23": [
       1780,
-      "Author estimate: the flower is made of eight circular segments."
+      "Author estimate: an overlap counted twice."
     ],
     "2026 Pascal Contest, Problem 24": [
       1860,
-      "Author estimate: find how many blocks fit in 2026 digits."
+      "Author estimate: blocks of growing length."
     ],
     "2026 Pascal Contest, Problem 25": [
       1930,
-      "Author estimate: areas in unit triangles, then decide which larger tiles fit."
+      "Author estimate: eight hexagons and one larger tile."
     ],
     "2026 Cayley Contest, Problem 1": [
       520,
@@ -52439,7 +52439,7 @@
     ],
     "2026 Cayley Contest, Problem 7": [
       860,
-      "Author estimate: test five numbers (shared with 2026 Pascal Contest, Problem 8)."
+      "Author estimate: remainders of five numbers."
     ],
     "2026 Cayley Contest, Problem 8": [
       860,
@@ -52459,7 +52459,7 @@
     ],
     "2026 Cayley Contest, Problem 12": [
       1030,
-      "Author estimate: a fraction of an unknown total (shared with 2026 Pascal Contest, Problem 13)."
+      "Author estimate: a fraction of the books and a rest."
     ],
     "2026 Cayley Contest, Problem 13": [
       1030,
@@ -52603,7 +52603,7 @@
     ],
     "2026 Fermat Contest, Problem 23": [
       1860,
-      "Author estimate: find how many blocks fit in 2026 digits (shared with 2026 Pascal Contest, Problem 24)."
+      "Author estimate: blocks of growing length."
     ],
     "2026 Fermat Contest, Problem 24": [
       2100,
