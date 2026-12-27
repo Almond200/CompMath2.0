@@ -50,7 +50,7 @@ Notes and drafts that are not in the repository are in the files of the owner's 
 - MMATHS: all 57 problems without one (2014 to 2025).
 - AHSME 1993 to 1999: 60 problems.
 - PUMaC: 366 of 366 problems (2008 to 2025), finished by the table.
-- Cayley: 1998 to 2003 (81 problems), 2026-12-27.
+- Cayley: 1998 to 2008 (155 problems), 2026-12-27.
 - Pascal: all 527 problems (1998 to 2026), done 2026-12-27.
 - SMT: all 176 problems, 2026-12-27.
 - HMMT: all 525 problems (February 1998 to 2026 and November 2011 to 2025).
