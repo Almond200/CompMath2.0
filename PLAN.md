@@ -53,7 +53,7 @@ Notes and drafts that are not in the repository are in the files of the owner's 
 - BmMT: 70 problems of 2021 to 2025; the 89 of 2012 to 2019 are next.
 - AHSME 1993 to 1999: 60 problems.
 - PUMaC: 366 of 366 problems (2008 to 2025), finished by the table.
-- Fermat: 1998 to 2018 (255 problems, the shared ones came with Pascal and Cayley), 2026-12-27.
+- Fermat: 1998 to 2022 (305 problems, the shared ones came with Pascal and Cayley), 2026-12-27.
 - Cayley: all of it, 1998 to 2026 (437 problems), 2026-12-27.
 - Pascal: all 527 problems (1998 to 2026), done 2026-12-27.
 - SMT: all 176 problems, 2026-12-27.
