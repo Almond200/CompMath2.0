@@ -345,7 +345,7 @@ Start with one cevian. Let $D$ be a point of side $BC$, and suppose we know the 
 
 Triangles $ABD$ and $ACD$ have the same height from $A$, so their areas are in the ratio $BD:DC$. Each area is also given by the {{ref:thm-sinarea}}, with the common side $AD$:
 $$\begin{aligned}\frac{BD}{DC}=\frac{[ABD]}{[ACD]}&=\frac{\frac12\,AB\cdot AD\sin\angle BAD}{\frac12\,AC\cdot AD\sin\angle DAC}\\&=\frac{c\,\sin\angle BAD}{b\,\sin\angle DAC}.\end{aligned}$$
-This __ratio lemma__ is worth checking on cases you know. For the angle bisector the two sines are equal, and the ratio is $\frac cb$, the angle bisector theorem. For the median the ratio is $1$, so $c\sin\angle BAM=b\sin\angle MAC$: the median leans toward the shorter side.
+This __ratio lemma__ is worth checking on cases you know. For the angle bisector the two sines are equal, and the ratio is $\frac cb$, the angle bisector theorem. For the median the ratio is $1$, so $c\sin\angle BAM=b\sin\angle MAC$: the median makes the smaller angle with the longer side.
 
 {{item:c-ratio}}
 

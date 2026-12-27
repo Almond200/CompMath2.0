@@ -9,16 +9,18 @@ One block per problem:
 cards: linear-elimination            the cards the solution uses (`main:` is optional; `alt:` with `as:`, a second
                                      route opening "Alternatively, ", too; `cards: none` where no card fits)
 tree: alg.eq.linear.system
-elo: 900 ; why this level            left out with --followups-only
+elo: 900 ; why this level            left out with --followups-only; the rule is at the top of DIFFICULTY-RATINGS.md
 ans: 9/4                             a typed answer, or `letter: C` for a multiple-choice paper
-s: a brief solution                  optional; may run over several lines and paragraphs
+s: a brief solution                  may run over several lines and paragraphs
+figure: drawn                        for a geometry problem printed without a figure: `drawn` (it is in problem-diagrams.js),
+                                     `not needed ; why`, or `not done ; why`. The script says so when a block needs this line
 i: the insight shown after an attempt
 c: a check on the work
 q: using the intersection point      completes "Which step in ... needs practice?"
 C: label :: task [card]              one line per step that may need practice: C concept, S starting,
                                      R recognition, X carelessness, T timing, N connect
 D: a task for a reader who used another route
-v: how the answer was verified (goes to the review register)
+v: how the answer was verified       what was really done, by computer or by hand (goes to the review register)
 sub: algebra                         the subject, where the problem has no topic
 also: REF | REF                      the same follow-up for the same problem in other papers
 src: https://...                     sources for the register, if not the paper itself
@@ -26,12 +28,17 @@ src: https://...                     sources for the register, if not the paper 
 `same: 2024 PUMaC Division A Algebra, Problem 1` makes the block a second appearance of that problem:
 it copies cards, tree, rating, answer and solution, and adds the alias.
 
+What a problem needs is the table in CONVENTIONS §11, "Finishing a problem". The register's `steps` get one answer for each
+step: done, not done, or not needed and why. With --followups-only, `kept: cards tree` says that these were compared with
+the solution; what a block doesn't say is recorded as not done.
+
 --finish completes problems that are already in the archive: `s:` becomes their brief solution, and `cards:`, `main:`,
 `alt:`/`as:`, `tree:`, `elo:`, `ans:` and `note:` replace what is there when given (left out, they stay). The follow-up is
 added, or replaced when the block has steps; a problem that has one may leave it out. The register records the review,
 with the old rating beside a changed one. The script fills in no judgment by itself: what stays is named in
 `kept: cards tree followup` once it has been compared with the solution, and a rating that is an author estimate takes
-`elo: 1400 ; why` or, where the number fits, `elo: keep ; why`. LIVE's ratings and official results take no line. `also:` completes the same problem in other papers; its copies must end up
+`elo: 1400 ; why` or, where the number fits, `elo: keep ; why`; `elo: open ; why` says that nobody has judged it yet.
+LIVE's ratings and official results are not changed, so they take no line (DIFFICULTY-RATINGS.md). `also:` completes the same problem in other papers; its copies must end up
 with the same cards, topics and rating, so give them where they differ now. A `tree:` takes a calculus problem back into the
 topic tree. It refuses a problem that has a solution already, unless `redo: yes`.
 
@@ -42,7 +49,7 @@ papers.json: {"2026 BMT Algebra": {"url": ..., "solUrl": ..., "place": "before 2
 The script writes problem-db.js, manual-difficulty-ratings.json, difficulty-ratings.js (its manual rows only; the
 LIVE snapshot is untouched), the answer keys, contest-papers.js, problem-aliases.json, review-guidance.js and
 diagnostic-reviews.json. Then run tools/build-problem-catalog.cjs, tools/check-twins.cjs (is a new problem already here
-in another paper?) and the tests in CHECKS.md. --check only validates; with --finish it also puts every file together and
+in another paper?) and tools/check-problems.sh. --check only validates; with --finish it also puts every file together and
 writes none of them.
 """
 import copy, json, re, sys, argparse
@@ -51,9 +58,31 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'js/data/problems'
 STEP = {'C': 'concept', 'S': 'starting', 'R': 'recognition', 'X': 'carelessness', 'T': 'timing', 'N': 'connect'}
 SUBJECT = {'alg': 'algebra', 'cp': 'combinatorics', 'geo': 'geometry', 'nt': 'number theory'}
-KEYS = 'redo kept cards main alt as tree elo ans fmt letter s i c q D v src same also note sub'.split() + list(STEP)
+KEYS = 'redo kept cards main alt as tree elo ans fmt letter s i c q D v src same also note sub figure'.split() + list(STEP)
 slug = lambda ref: re.sub(r'^-+|-+$', '', re.sub(r'[^a-z0-9]+', '-', re.sub(r',?\s*problem\s+', '-', ref.lower())))
 J = lambda v: json.dumps(v, ensure_ascii=False)
+
+
+OFFICIAL = re.compile(r'Official results|Author estimate \(Lehigh posts')   # ratings from solve counts
+
+
+def figures():
+    """The problems with a figure of their own, printed or drawn for the app."""
+    drawn = set(re.findall(r'PROB\["([^"]+)"\] =', (ROOT / 'js/data/diagrams/problem-diagrams.js').read_text()))
+    printed = {m.group(1) for f in (DATA / 'statements').rglob('*.js')
+               for m in re.finditer(r'^"?([a-z0-9-]+)"?: \{ ?s: String\.raw`([^`]*)`', f.read_text(), re.M) if '@@fig:' in m.group(2)}
+    return drawn, printed
+
+
+def figure_step(b, s, nodes, drawn, printed, err):
+    """The figure's answer for the register; a geometry problem without a printed figure has to give one."""
+    if s in printed: return 'not needed: the statement prints one'
+    if s in drawn: return 'done'
+    if not any(n.startswith('geo') for n in nodes): return 'not needed: not geometry'
+    said, _, why = b.get('figure', '').partition(' ; ')
+    if said == 'drawn': err(b, 'figure: drawn, but problem-diagrams.js has none')
+    elif said not in ('not needed', 'not done') or not why: err(b, 'geometry without a figure: draw one, or figure: not needed ; why, or figure: not done ; why')
+    return f'{said}: {why}' if said == 'not needed' else 'not done'
 
 
 def parse(path):
@@ -168,7 +197,7 @@ def finish(blocks, check):
             if m: urls[b['ref']] = m.group(1)
     ids = lambda have, k: json.loads(have.get(k, '[]'))
     aliases = json.loads((DATA / 'problem-aliases.json').read_text())
-    new, short, notes, letters = {}, {}, {}, {}
+    new, short, notes, letters = {}, {}, {}, {}; drawn, printed = figures()
     if len({b['ref'] for b in blocks}) < len(blocks): raise SystemExit('a problem has two blocks')
     for b in blocks:
         s = b['slug'] = slug(b['ref'])
@@ -189,9 +218,11 @@ def finish(blocks, check):
             if n not in nodes: err(b, 'unknown topic ' + n)
         old = manual['ratings'].get(b['ref']); kept = b.get('kept', '').split()
         # Judged by an author, not taken from solve counts.
-        estimate = old and not re.match(r'Official results|Author estimate \(Lehigh posts', old[1])
-        if old and 'elo' in b: b['elo'] = re.sub(r'^keep(?= ; )', str(old[0]), b['elo'])
-        if estimate and 'elo' not in b: err(b, f'judge its rating, {old[0]}: elo: N ; why, or elo: keep ; why')
+        estimate = old and not OFFICIAL.match(old[1])
+        b['open'] = b.get('elo', '').startswith('open ; ')
+        if old and 'elo' in b: b['elo'] = re.sub(r'^(keep|open)(?= ; )', str(old[0]), b['elo'])
+        if estimate and 'elo' not in b: err(b, f'judge its rating, {old[0]}: elo: N ; why, elo: keep ; why, or elo: open ; why')
+        if old and not estimate and 'elo' in b: err(b, 'its rating comes from official solve counts and is not changed: leave elo: out')
         if set(kept) - {'cards', 'tree', 'followup'}: err(b, 'kept: names cards, tree or followup')
         for k in ('cards', 'tree'):
             if k not in b and k not in kept and (k == 'cards' or b['nodes']): err(b, f'give {k}: or, after comparing them with the solution, kept: {k}')
@@ -202,6 +233,7 @@ def finish(blocks, check):
                 if b[k] != lead.get(k): err(b, f'differs from {b["twin"]} in {k}: {lead.get(k)} and {b[k]}')
         if ('alt' in b) != ('as' in b): err(b, 'alt: and as: go together')
         if not b['nodes'] and 'sub' not in b: err(b, 'has no topic: give sub:')
+        b['fig'] = figure_step(b, s, b['nodes'], drawn, printed, err)
         for k in ('s', 'as'):
             if k in b: b[k] = re.sub(r'\$[^$]*\$', lambda m: re.sub(r'<\s*', r'\\lt ', m.group(0)), b[k])
         if 'v' not in b: err(b, 'missing v')
@@ -237,14 +269,18 @@ def finish(blocks, check):
             if set(ids(f, 'alternateMainCards')) - set(b['second']): f.pop('alternateMainCards')
         db = db.replace(row, '  { ' + ', '.join(f'{k}: {v}' for k, v in f.items()) + ' ' + b['tail'])
         old = manual['ratings'].get(b['ref']); lead = aliases.get(s, s); r = copy.deepcopy(reg.get(lead, {}))
-        r.update(subject=b.get('sub') or (SUBJECT[b['nodes'][0].split('.')[0]] if b['nodes'] else r['subject']), mathVerified=True,
-                 cardsReviewed=True, followUpsReviewed=True, verification=b['v'],
+        r.update(subject=b.get('sub') or (SUBJECT[b['nodes'][0].split('.')[0]] if b['nodes'] else r['subject']), verification=b['v'],
+                 steps={'solved': 'done', 'solution': 'done', 'cards': 'done', 'topic': 'done' if b['nodes'] else 'not needed: outside the topic tree',
+                        'rating': 'not needed: from LIVE or official results' if 'elo' not in b else 'not done' if b['open'] else 'done',
+                        'followup': 'done', 'figure': b['fig']},
                  sources=list(dict.fromkeys(b['src'].split() if 'src' in b else r.get('sources', []) + [u for u in [urls.get(b['ref'])] if u])))
+        for k in ('mathVerified', 'cardsReviewed', 'followUpsReviewed'): r.pop(k, None)   # `steps` says it
         if not r['sources']: del r['sources']
         if 'elo' in b:
             n, why = b['elo'].split(' ; ', 1); n = int(n)
-            r['ratingReview'] = {'previous': old[0], 'elo': n, 'reason': f'{old[0]} to {n}: {why}.' if n != old[0] else f'Keep {n}: {why}.'}
-            manual['ratings'][b['ref']] = [n, 'Author estimate: ' + why + '.']; new[s] = f'{{"elo":{n},"source":"manual"}}'
+            if b['open']: r['ratingReview'] = {'judged': False, 'previous': old[0], 'elo': n, 'reason': f'Not judged yet: {why}.'}
+            else: r['ratingReview'] = {'previous': old[0], 'elo': n, 'reason': f'{old[0]} to {n}: {why}.' if n != old[0] else f'Keep {n}: {why}.'}
+            if not b['open']: manual['ratings'][b['ref']] = [n, 'Author estimate: ' + why + '.']; new[s] = f'{{"elo":{n},"source":"manual"}}'
         # Copies of one question share one review and one follow-up, kept under the problem the others link to.
         if lead == s or lead not in {x['slug'] for x in blocks}: reg[lead] = r
         if 'letter' in b: letters[s] = J(b['letter'])
@@ -295,7 +331,7 @@ def main():
     existing = {}
     for m in re.finditer(r'^\s*\{ ref: "([^"]+)", (.*)\},?\s*$', db, re.M):
         if m.group(1) in byref or a.followups_only: existing[m.group(1)] = m.group(2)
-    err = lambda b, t: problems.append(f'{b["ref"]}: {t}')
+    err = lambda b, t: problems.append(f'{b["ref"]}: {t}'); drawn, printed = figures()
     for b in blocks:
         if b.get('cards') == 'none': b['cards'] = ''
         if 'same' in b:
@@ -313,7 +349,7 @@ def main():
             b['have'] = re.findall(r'"([^"]+)"', re.search(r'cards: \[([^\]]*)\]', row).group(1))
         else:
             if b['ref'] in existing: err(b, 'already in the database')
-            for k in ('cards', 'tree', 'elo'):
+            for k in ('cards', 'tree', 'elo', 's'):
                 if k not in b: err(b, 'missing ' + k); b[k] = 'x ; x'
             have = set(b['cards'].split()) | set(b.get('alt', '').split()); b['nodes'] = b['tree'].split(); b['have'] = b['cards'].split()
             for c in have | set(b.get('main', '').split()):
@@ -326,6 +362,10 @@ def main():
             if ('ans' in b) == ('letter' in b): err(b, 'needs ans or letter')
             if not re.match(r'\d+ ; .', b['elo']): err(b, 'elo needs a number and a reason')
         if 'same' in b: continue
+        kept = b.get('kept', '').split(); full = not a.followups_only; asked = lambda k: 'done' if full or k in kept else 'not done'
+        if set(kept) - {'cards', 'tree'}: err(b, 'kept: names cards or tree')
+        b['answers'] = {'solved': 'done', 'solution': asked('s'), 'cards': asked('cards'), 'topic': asked('tree'), 'rating': asked('elo'), 'followup': 'done',
+                        'figure': figure_step(b, slug(b['ref']), b['nodes'], drawn, printed, err) if full or 'figure' in b else 'not done'}
         for k in 'icqDv':
             if k not in b: err(b, 'missing ' + k)
         if len(b['steps']) < 2: err(b, 'needs at least two steps')
@@ -416,7 +456,7 @@ def main():
                  'diagnostic': {'question': f'Which step in {b["q"]} needs practice?', 'choices': choices}}
         t += f',\n  "{s}": ' + json.dumps(entry, indent=2, ensure_ascii=False).replace('\n', '\n  ')
         P = papers.get(paper(b), {})
-        r = {'subject': b.get('sub') or SUBJECT[b['nodes'][0].split('.')[0]], 'mathVerified': True, 'cardsReviewed': True, 'followUpsReviewed': True,
+        r = {'subject': b.get('sub') or SUBJECT[b['nodes'][0].split('.')[0]], 'steps': b['answers'],
              'verification': b['v'], 'sources': b['src'].split() if 'src' in b else [u for u in (P.get('url'), P.get('solUrl')) if u] or keyed(s)}
         if 'elo' in b and not a.followups_only:
             n, why = b['elo'].split(' ; ', 1); r['ratingReview'] = {'elo': int(n), 'reason': f'First rating, {n}: {why}.'}

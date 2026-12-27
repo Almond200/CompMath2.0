@@ -772,6 +772,8 @@ The proof below, Eisenstein's, counts lattice points. Its key fact is Eisenstein
 
 Apply it with $a = q$ and with $a = p$. The sum $\sum_{u=1}^{(p-1)/2}\left\lfloor \frac{qu}{p} \right\rfloor$ counts lattice points $(u, v)$ in the rectangle $1 \le u \le \frac{p-1}{2}$, $1 \le v \le \frac{q-1}{2}$ lying below the line $v = \frac qp u$, and the other sum counts those above it; none lies on it, since $p \nmid qu$. So the two exponents add to $\frac{p-1}{2}\cdot\frac{q-1}{2}$, the number of points in the rectangle.
 
+The values for $-1$ and $2$ come from counting remainders, in [[gauss-lemma-qr|Gauss's Lemma]].
+
 ## Useful observations
 - Flipping and reducing settle a symbol in a few steps, with no list of squares: $\left(\frac{3}{11}\right) = -\left(\frac{11}{3}\right) = -\left(\frac23\right) = 1$, and indeed $5^2 \equiv 3 \pmod{11}$.
 - Factoring the top splits a symbol into prime pieces, each settled by a supplement or a flip: $\left(\frac{30}{53}\right) = \left(\frac{2}{53}\right)\left(\frac{3}{53}\right)\left(\frac{5}{53}\right) = (-1)(-1)(-1) = -1$, since $53 \equiv 5 \pmod 8$ and $53 \equiv 1 \pmod 4$.

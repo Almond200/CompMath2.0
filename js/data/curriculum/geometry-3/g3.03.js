@@ -50,7 +50,7 @@ $$p_1-p_2=2d\,(x-h).$$
 So the points of equal power form the line $x=h$, perpendicular to the line of centers. This line is the __radical axis__ of the two circles, whether or not they meet.
 :::
 
-The formula carries more than the line. Its sign says which side of the axis a point is on: $p_1<p_2$ on the side of the first center. Its size gives the distance to the axis, because $|p_1-p_2|=2d\cdot|x-h|$. One subtraction therefore locates a point relative to the axis without finding any intersection.
+The formula carries more than the line. Its sign says which side of the axis a point is on: $p_1<p_2$ exactly when $x<h$, which is the side of the first center when the axis passes between the centers. Its size gives the distance to the axis, because $|p_1-p_2|=2d\cdot|x-h|$. One subtraction therefore locates a point relative to the axis without finding any intersection.
 
 {{item:c-sign}}
 

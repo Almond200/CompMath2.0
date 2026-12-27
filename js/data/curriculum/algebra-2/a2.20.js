@@ -61,7 +61,7 @@ __Proof.__ By {{ref:thm-conj}}, conjugation respects sums and products and leave
 
 {{item:c-pairs}}
 
-Section A2.13.3 promised that a polynomial of degree $n$ has exactly $n$ roots among the complex numbers. That is the following theorem, which we state without proof; its proofs use ideas beyond this course.
+Section A2.13.6 said that a polynomial of degree $n$ has exactly $n$ roots among the complex numbers, counted with multiplicity. That is the following theorem, which we state without proof; its proofs use ideas beyond this course.
 
 :::theorem thm-fta | The fundamental theorem of algebra | the fundamental theorem of algebra
 Every polynomial of degree $n\ge1$ with complex coefficients has a complex root. Hence it factors as $c(x-z_1)(x-z_2)\cdots(x-z_n)$, with $n$ roots counted with multiplicity.
@@ -164,10 +164,10 @@ Roots come from reading de Moivre's formula backwards.
 :::theorem thm-roots | The $n$th roots of a complex number | ; nth roots of a complex number
 Let $w=R(\cos\varphi+i\sin\varphi)\ne0$ and $n\ge1$. The equation $z^n=w$ has exactly $n$ solutions,
 $$z_k=\sqrt[n]R\left(\cos\frac{\varphi+2k\pi}n+i\sin\frac{\varphi+2k\pi}n\right),$$
-for $k=0,1,\dots,n-1$. They lie on the circle $|z|=\sqrt[n]R$, a fraction $\frac{2\pi}n$ of a turn apart: for $n\ge3$, at the vertices of a regular $n$-gon centered at $0$.
+for $k=0,1,\dots,n-1$. They lie on the circle $|z|=\sqrt[n]R$, an angle of $\frac{2\pi}n$ apart: for $n\ge3$, at the vertices of a regular $n$-gon centered at $0$.
 :::
 
-__Proof.__ Write $z=r(\cos\theta+i\sin\theta)$ with $r>0$. By {{ref:thm-dm}}, $z^n=w$ says $r^n=R$ and $n\theta=\varphi+2k\pi$ for some integer $k$, that is $r=\sqrt[n]R$ and $\theta=\frac{\varphi+2k\pi}n$. Values of $k$ that differ by a multiple of $n$ give the same angle up to $2\pi$, so the solutions are the $z_k$ with $0\le k\le n-1$, and these are $n$ different points, a fraction $\frac{2\pi}n$ of a turn apart. $\square$
+__Proof.__ Write $z=r(\cos\theta+i\sin\theta)$ with $r>0$. By {{ref:thm-dm}}, $z^n=w$ says $r^n=R$ and $n\theta=\varphi+2k\pi$ for some integer $k$, that is $r=\sqrt[n]R$ and $\theta=\frac{\varphi+2k\pi}n$. Values of $k$ that differ by a multiple of $n$ give the same angle up to $2\pi$, so the solutions are the $z_k$ with $0\le k\le n-1$, and these are $n$ different points, an angle of $\frac{2\pi}n$ apart. $\square$
 
 For example, $8i=8\left(\cos90^\circ+i\sin90^\circ\right)$, so its cube roots have modulus $2$ and arguments $30^\circ$, $150^\circ$, $270^\circ$: they are $\sqrt3+i$, $-\sqrt3+i$ and $-2i$ ({{ref:fig:roots}}). Square roots can also be found from real and imaginary parts: $(p+qi)^2=w$ says $p^2-q^2=\operatorname{Re}w$ and $2pq=\operatorname{Im}w$, with $p^2+q^2=|w|$ as a check.
 

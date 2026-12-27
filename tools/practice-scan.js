@@ -1,9 +1,9 @@
 // The practice pass (PLAN 2.7a): one line per problem citing a card: VAGUE when the strategy still says
 // "Carried through" or only names relations, and whether the problem has a figure (statement or app-drawn).
 // usage: node tools/practice-scan.js <card-id> [--full]
-global.window=global;const fs=require('fs'),vm=require('vm'),R='/home/user/CompMath2.0/js/data/';
+global.window=global;const fs=require('fs'),vm=require('vm'),R=require('path').join(__dirname,'..','js','data')+'/';
 vm.runInThisContext(fs.readFileSync(R+'problems/problem-db.js','utf8'));
-fs.readdirSync(R+'problems/statements').forEach(f=>vm.runInThisContext(fs.readFileSync(R+'problems/statements/'+f,'utf8')));
+fs.readdirSync(R+'problems/statements').filter(f=>f.endsWith('.js')).forEach(f=>vm.runInThisContext(fs.readFileSync(R+'problems/statements/'+f,'utf8')));
 const pd=fs.readFileSync(R+'diagrams/problem-diagrams.js','utf8');
 const slug=r=>r.toLowerCase().replace(/,? problem /,'-').replace(/[^a-z0-9]+/g,'-').replace(/-+$/,'');
 const id=process.argv[2], full=process.argv[3]==='--full';

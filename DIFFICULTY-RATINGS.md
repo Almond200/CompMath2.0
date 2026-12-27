@@ -2,15 +2,40 @@
 
 Every problem has an Elo rating. Practice, the random problem, mocks, Arena, contest profiles and the textbooks' order of problems use it. Practice offers Any and five levels: Very easy, Easy, Medium, Hard and Very hard. A level is one of **five intervals of similar Elo width within the pool the reader chose** ("Selection" below), so the same problem can be Hard in one pool and Medium in another.
 
+## How a rating is judged
+
+This is the whole rule (owner, 2026-12-27). It replaces every other method described in this file or in the audits.
+
+1. **There is one scale, the app's current one.** It began with LIVE's ratings of AMC and AIME problems, and every estimate and formula was fitted to it. A single LIVE number can still be wrong. A rating stays unless it is way off beside others in its contest and beside modern problems of the same kind.
+2. **Solve the problem first.** Then compare it with problems whose routes ask for about as much: what must be known, the hardest step to find, and the work after it. A loose description of a range (the table below) helps when a comparison is vague. It never decides alone.
+3. **A change needs two separate judgments** that agree on the direction and are both far from the old number. The second is made without seeing the first. One judgment of a middle or hard problem can be off by several hundred points, so a smaller difference is no reason to move a rating. Record the old number, the new one and why, on every copy of the problem.
+4. **Ratings from LIVE or from official solve counts are not changed** (HMMT from 2010 on, and Lehigh's years with counts). One that looks wrong goes on a list for the owner. LIVE's values are refreshed only when the owner asks, and what would change is shown first.
+5. **Moving a whole contest is the owner's decision.**
+
+A new problem has no old number: place it by step 2, with a one-line reason. A rating that nobody has judged is recorded as not judged (CONVENTIONS §11, "Finishing a problem").
+
+**What the current ratings look like.** Medians of the papers of 2020 to 2026, taken on 2026-12-27. Compare with recent papers, since the AIME and most contests have become harder.
+
+| Contest | First fifth of the paper | Second | Middle | Fourth | Last fifth |
+|---|---:|---:|---:|---:|---:|
+| AMC 8 | 720 | 970 | 1160 | 1420 | 1700 |
+| AMC 10 | 1000 | 1300 | 1540 | 1800 | 2140 |
+| AMC 12 | 1080 | 1480 | 1690 | 2010 | 2380 |
+| AIME | 2110 | 2390 | 2780 | 2990 | 3320 |
+
 ## Data and provenance
 
 `js/data/problems/difficulty-ratings.js` is the app's generated backend rating file. Every record has a numeric `elo` and a `source` (`live` or `manual`); all sources use the same selection code. The app shows a problem's rating on its page, under Difficulty.
 
-**On 2026-12-26 all 19,677 problems are rated: 6,600 with LIVE's values and 13,077 with manual ones** (official results or author estimates, by the rules below). The paragraphs below record how each contest was rated, in order of date; their counts are of that date.
+**On 2026-12-26 all 19,677 problems are rated: 6,600 with LIVE's values and 13,077 with manual ones** (official results or author estimates, by the rules below). The history below records how each contest was rated.
+
+## How each contest was rated (history)
+
+These paragraphs are in order of date, and their counts are of that date. They explain old numbers. The rule for judging a rating today is at the top.
 
 The first snapshot (2026-11-08) held 4,725 problems, 4,665 of them with LIVE values. The importer checked all 6,500 records published across the 18 bands of [LIVE's difficulty archive](https://live.poshenloh.com/past-contests/difficulty), then matched exact contest, year/sitting and problem-number keys. AJHSME maps to AMC 8; Spring 2021 A/B and Fall 2021 C/D are mapped separately for both AMC 10 and AMC 12. Ratings are a dated snapshot of LIVE's evolving estimates, not a network request made while choosing a problem.
 
-The ten 2019 HMMT February Geometry problems and fifty 2026 AMC 10A/12A problems have no LIVE difficulty values in that snapshot. At the owner's explicit request, their statements and solution requirements were reviewed and assigned estimates on the same numerical scale. `tools/data/manual-difficulty-ratings.json` records each estimate, a short rationale and the paper sources (the local 2026 statements retain their per-problem Random Math source URLs). Shared 2026 AMC 10/12 questions have identical estimates. Ratings do not simply increase with question number: for example, AMC 10A #24 is below #23, and HMMT #5 is below #4. These are author judgments, not empirical LIVE measurements. Both kinds of rating live in the same app file, and a later LIVE value automatically takes precedence on refresh.
+The ten 2019 HMMT February Geometry problems and fifty 2026 AMC 10A/12A problems have no LIVE difficulty values in that snapshot. At the owner's explicit request, their statements and solution requirements were reviewed and assigned estimates on the same numerical scale. `tools/data/manual-difficulty-ratings.json` records each estimate, a short rationale and the paper sources (the local 2026 statements retain their per-problem Random Math source URLs). Shared 2026 AMC 10/12 questions have identical estimates. Ratings do not simply increase with question number: for example, AMC 10A #24 is below #23, and HMMT #5 is below #4. These are author judgments, not empirical LIVE measurements. Both kinds of rating live in the same app file. A refresh puts a later LIVE value in place of an estimate, which is why it is run only when the owner asks (rule 4 above).
 
 **2026 AMC 10A review (2026-11-11).** After the owner sat the paper, all 25 estimates were checked against a worked solution of each problem. Six changed: #25 from 2450 to 1900 (far easier than a usual last question), #8 up to 1500, #18 up to 1700, and #16, #20 and #21 down to 1800, 2000 and 1950, with the 12A twins of #16 and #21. LIVE's archive, fetched again that day, still had no values for the paper.
 
@@ -34,7 +59,11 @@ The ten 2019 HMMT February Geometry problems and fifty 2026 AMC 10A/12A problems
 
 **Lehigh (2026-11-13).** Lehigh posts how many students solved each problem in most years, so these ratings come from the counts: 1500 + 300 ln((N - s + 1/2)/(s + 1/2)) for the whole field of N students with s solvers, with intercept 1700 when only the top students are counted; rounded to 10 and kept between 500 (600) and 2900. Years without counts get author estimates.
 
-The diagnostics register records previous and reviewed estimates alongside the shortest verified route. At the PR #515 checkpoint, 157 of 178 post-pilot estimates changed and 21 were retained (PR #515 alone: 105 of 114, 84 down and 21 up). The pilot rows serve as examples and have no before-and-after rating entry. [Initial anchors](tools/data/initial-rating-anchors.json) · [Audit register](tools/data/diagnostic-reviews.json)
+**PUMaC and BMT (November 2026).** Their author estimates were lowered by about 550 on average on 2026-11-20 (PR #374, the owner's review). On 2026-11-26 and 27 the audits of all PUMaC and BMT papers (PRs #455 to #481) changed about 840 of them again, almost all downward, by 200 to 680 on average in a pull request; most have no entry in the register. The reviews after that (PRs #500 to #522 and #608) changed about 400 more in SMT, BMT and PUMaC. PUMaC publishes solve counts for some years, and the audit used those of 2016 to 2018 as a cross-check ([the audit](docs/history/audits/problems.md)). Many of these ratings may now be too low. Whether they are put right, and how, waits for the owner.
+
+**Ten reference problems (2026-11-28, no longer used).** Ten problems were placed without looking at existing ratings, as a trial of a new scale (PR #486). Their own file says provisional. The owner dropped this method on 2026-12-27.
+
+The diagnostics register records previous and reviewed estimates alongside the shortest verified route. At the PR #515 checkpoint, 157 of 178 post-pilot estimates changed and 21 were retained (PR #515 alone: 105 of 114, 84 down and 21 up). The pilot rows serve as examples and have no before-and-after rating entry. [The ten reference problems](tools/data/initial-rating-anchors.json) · [Audit register](tools/data/diagnostic-reviews.json)
 
 ## Ten contests moved onto the AMC scale (2026-12-24)
 
@@ -99,4 +128,4 @@ For a solver rating $R$ and an individual problem rating $D$, expected success i
 
 After placement, each problem updates each tagged subject using $K(s-p)$. On a typed-answer question a first-try solve has $s=1$, a second-try solve has $s=0.5$, and an incorrect or blank answer has $s=0$. A multiple-choice question allows for guessing (owner, 2026-12-11): a first-try solve changes the rating by $0.5K(1-p)$, half the usual gain; a second-try solve by $-0.4Kp$, a loss of 40% of a miss's $-Kp$; and a miss by $-Kp$ as usual. A pure guesser on five choices gains only on problems with $p$ below about $0.13$. Placement fits the same signed results. Placement estimates and subject Elo updates have a floor of 0. A subject uses $K=64$ for its first 18 rated problems and $K=40$ thereafter. After six correctly answered rated problems, that subject leaves provisional status, which the app calls an early estimate. Overall Elo is the rounded average of the three lowest subject ratings. It stays provisional until all four subjects leave provisional status.
 
-Easier subtracts 200 Elo and rounds down to a multiple of 50. At your level rounds to the next higher multiple of 50. Harder adds 150 to that. The Easier target bottoms out at 0. (In the code and in saved sets these are Warm-up, Matched and Stretch.) For example, at 350 Elo the targets are 150, 400 and 550. A subject set uses its subject rating. The draw favors problems within 100 Elo of the target and adjusts later selections to bring the average closer. Within the band, typed-answer questions come before multiple-choice ones, which are served only when no typed-answer question fits. When available within that band, one problem targets a topic with recent misses or second-try solves in Arena and Practice. It uses the nearest available problems when the band runs short. Mixed sets also favor subjects with fewer attempts. The rated-set timer sums the minutes for each problem and keeps running when you leave the set. Below 1000 Elo a problem adds 2 minutes. At 1000, 1600, 2200 and 2800 Elo it adds 3, 5, 7 and 9 minutes respectively. Results are applied in set order. Arena submits when the timer reaches zero or three seconds after the last question is resolved, whichever comes first.
+Easier subtracts 200 Elo and rounds down to a multiple of 50. At your level rounds to the next higher multiple of 50. Harder adds 150 to that. The Easier target bottoms out at 0. (In the code and in saved sets these are Warm-up, Matched and Stretch.) For example, at 350 Elo the targets are 150, 400 and 550. A subject set uses its subject rating. The draw favors problems within 100 Elo of the target and adjusts later selections to bring the average closer. Within the band, typed-answer questions come before multiple-choice ones, which are served only when no typed-answer question fits. When available within that band, one problem targets a topic with recent misses or second-try solves in Arena and Practice. It uses the nearest available problems when the band runs short. Only the placement mixes the subjects, and it also favors those with fewer attempts; a set after it is of one subject. The rated-set timer sums the minutes for each problem and keeps running when you leave the set. Below 1000 Elo a problem adds 3 minutes. From 1000, 1600, 2200, 2800 and 3400 Elo it adds 4, 6, 10, 15 and 20 minutes. Results are applied in set order. Arena submits when the timer reaches zero or three seconds after the last question is resolved, whichever comes first.

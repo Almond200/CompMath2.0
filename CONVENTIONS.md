@@ -401,7 +401,9 @@ browsing; the figures stay. `profileParts` in `js/app.js` builds the shared part
 The owner's note on Lucas' Theorem and Odd Entries in a Row of Pascal's Triangle: the cards were
 "cool" but did not prove every idea they mentioned. The standard from now on: each Key form and
 each named corollary has an argument in Why it works (a lemma, the steps, the conclusion), or it
-is a cited theorem whose own card proves it. A long argument goes in a Full proof section. Short
+is a cited theorem whose own card proves it. A result whose proof is beyond contest level (Poncelet's
+closure theorem, the Descartes Circle Theorem, Zsigmondy's Theorem) may be quoted: Why it
+works then says that it is quoted, not proved, and names a source. A long argument goes in a Full proof section. Short
 paragraphs stay under 500 characters, so a proof is written as a sequence of short steps. The
 proof-depth pass over every card was done in step E (finished 2026-10-25).
 
@@ -700,9 +702,9 @@ Every batch of new cards adds one entry to `js/data/new-cards.js` (a label, the 
 
 ---
 
-## 7. Verify, in this order
+## 7. The checks, and what each covers
 
-**When to run these.** CLAUDE.md, "Publish a change", decides: you don't run the whole list before a push, and GitHub runs the gates on `main`. This list says which check covers what in the card and problem data, for finding the cause of a red check, or for when the owner asks. [CHECKS.md](CHECKS.md) has the browser checks and how to run them in a cloud session.
+**When to run these.** CLAUDE.md, "Publish a change", decides: you don't run this list before a push, and GitHub runs the gates on `main`. Only a change to problem data has quick checks of its own before a merge, `tools/check-problems.sh`. This list says which check covers what in the card and problem data, for finding the cause of a red check, or for when the owner asks. [CHECKS.md](CHECKS.md) has the browser checks and how to run them in a cloud session.
 
 ```bash
 jsc js/data/<file>.js                    # a `window` ReferenceError means the parse SUCCEEDED
@@ -817,7 +819,7 @@ A route is a complete syllabus for one contest tier and one subject, but each is
 Arena and the shared study activity log use the `competition-math-study` IndexedDB database.
 Each graded or recognized Arena problem has one record keyed by canonical problem ID. Recording the outcome and advancing the session share one transaction. Draft edits update only the current session. Learn appends individual activity records. Previously stored `mq-arena` and `mq-learning-activity` values migrate on first use and are removed after the migration commits. Browsers without IndexedDB use the previous storage format.
 
-Settings, lists, recent items, Learn chapter progress, and saved Practice sets use `localStorage`. Settings → Your progress exports both storage systems in the version 1 JSON format. Imports merge lists, saved Practice sets, Arena records and shared activity. The portable keys live in `PROGRESS_KEYS` in `js/settings-page.js`. Local conveniences such as `mq-recent-labels` stay on the device.
+Settings, lists, recent items, Learn chapter progress, and saved Practice sets use `localStorage`. Settings → Your progress exports both storage systems in the version 1 JSON format. Imports merge lists, saved Practice sets, Arena records and shared activity; for textbook answers and notes, settings, recent items and the Practice and mock choices, the file's version takes the place of the current one. The reader picks which parts to import (`chooseProgress` in `js/settings-page.js`), and a backup is downloaded first. The portable keys live in `PROGRESS_KEYS` in `js/settings-page.js`. Local conveniences such as `mq-recent-labels` stay on the device.
 
 - **A draft shown is the draft that is graded** (2026-12-26). When another tab saves an answer of the open Arena set, this tab shows it, at the latest when the reader comes back to it or presses Submit set (`draftsChanged` in `js/arena-view.js`). It never saves such an answer again, which could undo what is being typed in the other tab, and it never replaces an answer that could not be saved.
 - **The study database may fail** (2026-12-25). Every use of it goes through `run()` in `js/study-storage.js`, which opens a new connection when the browser has dropped the old one and does the work again, once, so the work of a transaction must be safe to run twice. Export and Import go on without it when it won't open, and say so.
@@ -842,13 +844,37 @@ are untouched.
 
 ---
 
-## 11. Tagging a problem
+## 11. Working on a problem
 
-`{ ref, cards, strategy }`, optionally `alternateStrategy` and `alternateCards`, and `tree`, its one to three topic-tree nodes (§15). The entry holds no statement. An AMC or AIME statement is fetched from LIVE by Po-Shen Loh into `js/data/problems/statements/<year>.js` by `tools/fetch-live-statements.py` (statements and answer choices only, never solutions or hints), keyed by the problem's slug, with its figures as SVG files under `js/data/problems/figures/`; Settings → Credits and attribution carries the shared MAA copyright, CC BY-NC-SA 4.0 license, LIVE/AoPS/PDF attribution and source links. Do not repeat credit paragraphs under statements or in previews. Preserve source metadata and credit headers in data files. Never import a solution. A statement is never added by hand, with one exception (owner, 2026-11-06): a paper so new that LIVE has not published it may be entered from another credited copy (the 2026 AMC 10A and 12A, from the Random Math wiki), with its answer key checked against a second published key and by computation, its source allowed for that paper alone in `check-statements.py` and `tests/answer-keys.cjs`, and LIVE's copy swapped in once it exists. For the owner-requested mixed-source mocks (2026-11-08), `mock-extras.js` separately supplies author-restated HMMT 2019 Geometry prompts and answer values verified against the official paper/solutions; no solution prose is imported. These are separately attributed in Settings, outside the MAA importer and license. Imported displays are unwrapped: LIVE cuts long equations by hand for a phone, and the importer joins a cut that only continues the line above (`unwrap_display` in `tools/fetch-live-statements.py`), keeping real systems, cases, and matrices. `tools/check-statements.py` is the gate: every key a known problem, every figure an SVG that exists, the credit header present.
+### Finishing a problem
+
+This table is the one list of what a problem needs when it is added or edited (owner, 2026-12-27). Other files link here and list no steps of their own. A problem is done when every line that says yes has an answer, even if the answer is "not needed, because…".
+
+| Step | New problem, or one getting its first solution | Key, statement or solution corrected | Only cards or topic changed | Only the rating changed |
+|---|---|---|---|---|
+| Solve it again and check the key and the statement | yes | yes | read the solution | yes |
+| Brief solution | yes | check that it still fits | check that it still fits | no |
+| Cards and topic compared with the solution | yes | yes | yes | no |
+| Rating looked at, by the rule at the top of [DIFFICULTY-RATINGS.md](DIFFICULTY-RATINGS.md) | yes | yes | no | yes |
+| Mark your mistake follow-up | yes | yes, if it has none | yes, if it has none | no |
+| Figure, for a geometry problem printed without one ("A geometry problem printed without a figure" below) | yes | yes | no | no |
+| The same change on every copy (`node tools/check-twins.cjs`) | yes | yes | yes | yes |
+| Grading note | no | yes, if the key changed | no | no |
+| Register entry that says what was really done | yes | yes | yes | yes |
+| The quick checks (`tools/check-problems.sh`) | yes | yes | yes | yes |
+
+- **What needs none of this:** a bulk move or renaming of many problems, topics or cards (check that the move is right), a spelling fix, a voided problem, and placing a problem in a textbook.
+- **The register** is `tools/data/diagnostic-reviews.json`. In an entry, `steps` names each step with one of three answers: `done`, `not done`, or `not needed: why`. Never write `done` for a step nobody took; an honest `not done` passes the checks. `verification` says what was really checked and how, by computer or by hand.
+- **Entries without `steps`** are from before 2026-12-27. The tool set their three flags (`mathVerified`, `cardsReviewed`, `followUpsReviewed`) by itself in most of them, so such an entry shows that the problem was solved and has a follow-up, not that its cards, topic, rating or figure were looked at. `ratingReview.judged: false` marks a rating that nobody has judged yet.
+- **The tool:** `tools/add-problems.py` adds a problem or finishes one, and refuses a block with an unanswered step.
+
+### Tagging a problem
+
+`{ ref, cards, strategy }`, optionally `alternateStrategy` and `alternateCards`, and `tree`, its one to three topic-tree nodes (§15). The entry holds no statement. An AMC or AIME statement is fetched from LIVE by Po-Shen Loh into `js/data/problems/statements/<year>.js` by `tools/fetch-live-statements.py` (statements and answer choices only, never solutions or hints), keyed by the problem's slug, with its figures as SVG files under `js/data/problems/figures/`; Settings → Credits and attribution carries the shared MAA copyright, CC BY-NC-SA 4.0 license, LIVE/AoPS/PDF attribution and source links. Do not repeat credit paragraphs under statements or in previews. Preserve source metadata and credit headers in data files. Never import a solution. An AMC or AIME statement is never added by hand, with two exceptions: the texts in `MANUAL_STATEMENTS` ("Problem text and the Contests box" below), and (owner, 2026-11-06) a paper so new that LIVE has not published it may be entered from another credited copy (the 2026 AMC 10A and 12A, from the Random Math wiki), with its answer key checked against a second published key and by computation, its source allowed for that paper alone in `check-statements.py` and `tests/answer-keys.cjs`, and LIVE's copy swapped in once it exists. The statements of the other contests are typed from their papers with `tools/statements/` ([its page](tools/statements/README.md)). For the owner-requested mixed-source mocks (2026-11-08), `mock-extras.js` separately supplies author-restated HMMT 2019 Geometry prompts and answer values verified against the official paper/solutions; no solution prose is imported. These are separately attributed in Settings, outside the MAA importer and license. Imported displays are unwrapped: LIVE cuts long equations by hand for a phone, and the importer joins a cut that only continues the line above (`unwrap_display` in `tools/fetch-live-statements.py`), keeping real systems, cases, and matrices. `tools/check-statements.py` is the gate: every key a known problem, every figure an SVG that exists, the credit header present.
 
 - `cards` lists the substantive tools used in `strategy`. Mark the ideas that drive the solution in `mainCards`; there may be several, and each must also be in `cards`.
 - Record a second useful route with `alternateStrategy` and `alternateCards` together. Its prose opens with “Alternatively, ...”. Use `alternateMainCards` for its central ideas, each also in `alternateCards`. A card may occur on both routes.
-- Write a short optional follow-up when the answer distinguishes actual mathematical bottlenecks and changes what a student can practice. Allow different approaches, difficulty connecting steps, and an unmatched response. Record verification in `tools/data/diagnostic-reviews.json` by canonical problem identity. See the Practice authoring workflow in CONTRIBUTING.md.
+- The Mark your mistake follow-up (the table above says when a problem needs one) asks about the steps where students really get stuck, and each answer leads to something different to practice. Answering it is optional for the student. Allow different approaches, difficulty connecting steps, and an unmatched response. See "Cards, solution routes and follow-up questions" in CONTRIBUTING.md.
 
 - **Tag the specific card, not the fact under it.** A step that is exactly a chord at a known
   distance from the center cites Length of a Chord, not the Pythagorean Theorem; a cone's volume
@@ -887,9 +913,8 @@ are untouched.
 
 - A problem page gets a strategy paragraph, plus "Alternatively, ..." when a second good route exists. The page shows it under Brief solution(s). Full written solutions are deferred (2026-10-16).
 - Problem figures fit one 420 by 280 box (thin strips up to 600 px wide).
-- The routine for one problem, all in one edit: re-solve it and check its statement and figures; tag the best route's specific cards; write the strategy with its intermediate values and a written-out last step (AMC: name the choice letter); check every number, intermediate ones too, with a Python/sympy script (a fresh container needs `pip install sympy scipy`); draw a figure if this section asks for one.
-- Tools: `node tools/practice-scan.js <card>` lists a card's problems (VAGUE = unchecked, or a bare final answer); `node tools/practice-card.js <card>` prints them in full; `node tools/practice-file.js <file>` gives a card file's counts; `node tools/practice-set.js <edits.json>` writes entries (built from Python raw strings) and keeps every field it is not given.
-- Citation decisions from the practice pass: a distance in space cites `distance-3d`; a 13-14-15 triangle cites `triangle-13-14-15`; a hexagonal row offset cites `equilateral-triangle-facts`; a fold cites `folded-paper`; a 45-45-90 diagonal cites `special-right-triangles`; grid distances cite `distance-midpoint`; lattice points on a circle cite `lattice-points-circle`; a product of chord pieces cites `power-of-a-point`; a dihedral angle cites `dihedral-angle`; an isosceles trapezoid cut by its altitudes cites the `isosceles-trapezoid` pattern; touching spheres cite `triangle-of-centers` (join the centers), with `cross-section-method` only where one plane holds the whole picture.
+- The steps are in "Finishing a problem" above, all in one edit. The strategy gives its intermediate values and a written-out last step (AMC: name the choice letter). Check every number, intermediate ones too, with a Python/sympy script where one can be written (a fresh container needs `pip install sympy scipy`), and say in the register what was checked by hand.
+- Tools: `node tools/practice-scan.js <card>` lists a card's problems (VAGUE = unchecked, or a bare final answer); `node tools/practice-card.js <card>` prints them in full; `node tools/practice-file.js <file>` gives a card file's counts; `node tools/practice-set.js <edits.json>` writes entries (built from Python raw strings) and keeps every field it is not given. It changes only the database, so the other steps of the table above are still yours.
 - A statement only about a triangle's angles or a trigonometric identity, with no construction, gets no figure (2013 AIME II #15, 2014 AIME II #12).
 - Before drawing a figure, check `PROB["<slug>"]` does not exist (`check-statements.py` fails on a duplicate). A new helper used in `problem-diagrams.js` goes into its `GEO_KIT` import list (a missing `rotv` once made the whole file fail to load). `check-diagrams.py` fails when an `ok` self-check prints MISMATCH.
 - **On a card's page,** practice problems (owner, 2026-11-07) are grouped by contest, and within a contest run newest year first, then by problem number.
@@ -905,6 +930,10 @@ are untouched.
 - **Answer choices are blocks.** Each `(A)` to `(E)` line renders as its own block with vertical padding so a fraction can never touch its neighbor; a choice that is a picture is marked `@@ci:file|height@@` and shown small beside its letter.
 - **A statement unavailable during an import** can be added by hand in `MANUAL_STATEMENTS` in the importer and credited to the source it came from, never to LIVE: Fall 2021 AMC 10B #11 (the AoPS Wiki), and the Fall 2021 AMC 10A and 10B papers typed from the owner's PDFs (`tools/manual_statements.py`, credited to the MAA). The Fall 2021 AMC 12A and 12B come from LIVE, filed there as its 2021 C and D papers.
 
+### Single decisions, for looking up
+
+- Citation decisions from the practice pass: a distance in space cites `distance-3d`; a 13-14-15 triangle cites `triangle-13-14-15`; a hexagonal row offset cites `equilateral-triangle-facts`; a fold cites `folded-paper`; a 45-45-90 diagonal cites `special-right-triangles`; grid distances cite `distance-midpoint`; lattice points on a circle cite `lattice-points-circle`; a product of chord pieces cites `power-of-a-point`; a dihedral angle cites `dihedral-angle`; an isosceles trapezoid cut by its altitudes cites the `isosceles-trapezoid` pattern; touching spheres cite `triangle-of-centers` (join the centers), with `cross-section-method` only where one plane holds the whole picture.
+
 ---
 
 ## 12. Connected formulas
@@ -916,7 +945,7 @@ nothing is listed, as blue card links that open the hover preview (owner, 2026-1
 hand-written and means "these belong to this card". 18 hubs carry 96 links (2026-10-23).
 
 - **Only broad cards get one**: a card whose topic is an umbrella over other cards
-  (`auxiliary-lines` over the construction cards, `p-adic-valuation` over LTE, Legendre and
+  (`p-adic-valuation` over LTE, Legendre and
   Kummer, `telescoping` over its special forms). A specific result never gets one, and a hub lists
   the cards that are instances or direct parts of it, not every neighbour.
 - Each entry is `{ id, note }`. The note says in one line how the card connects. It is not
@@ -971,7 +1000,7 @@ An address of an old textbook opens the new book of the same subject: AMC books 
 
 **The shelf** shows one cover per volume, a subject's three volumes side by side. The covers do not say how many chapters and sections a book has; only the large cover on the book's own page does (owner, 2026-12-23). On a phone they are small, still three to a row; no title may run past its cover. The line above the shelf says which contests each volume fits and where a newcomer starts, and a book's contents page repeats the level for that book (owner, 2026-12-24).
 
-**Progress** is `localStorage` key `mq-learn2`: `read` (page to time), `checks` (answers), `problems` (contest problems met in a book, slug to time) and `tocDetail`. `mq-learn` is the record of the thirteen old books. The app never writes it, but reads which contest problems it holds, so that Arena does not give a problem the student has already met, and Export and Import carry both.
+**Progress** is `localStorage` key `mq-learn2`: `read` (page to time), `checks` (answers), `problems` (contest problems met in a book, slug to time), `notes` (the reader's proofs and notes) and `tocDetail`. `mq-learn` is the record of the thirteen old books. The app never writes it, but reads which contest problems it holds, so that Arena does not give a problem the student has already met, and Export and Import carry both.
 
 **What stays out of the books:** Mark your mistake, and any link from a page to a textbook that is not one of the twelve.
 

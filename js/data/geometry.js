@@ -2034,7 +2034,7 @@ window.MATH_SECTIONS.push({
         {
           id: "conic-reflective-property",
           name: "The Reflective Property of the Conics",
-          latex: String.raw`\text{ellipse: } F_1 \to F_2, \qquad \text{parabola: } F \to \text{parallel to the axis}, \qquad \text{hyperbola: } \text{toward } F_2 \to \text{away from } F_1`,
+          latex: String.raw`\text{ellipse: } F_1 \to F_2, \qquad \text{parabola: } F \to \text{parallel to the axis}, \qquad \text{hyperbola: } \text{toward } F_1 \to \text{toward } F_2`,
           description: String.raw`The tangent at a point makes equal angles with the two focal radii (to the foci $F_1$ and $F_2$, or to the single focus $F$ of a parabola), so a ray from one focus of an ellipse reflects to the other, and on a parabola, whose second focus is at infinity, a ray from the focus leaves parallel to the axis. This is a statement about tangency, and its usual contest form is an optimization: the tangent line is where a sum of focal distances is least, because every other point of that line lies on a larger member of the same family.`,
           keywords: ["reflective property", "focal property", "ray from one focus to the other", "parabolic mirror", "tangent makes equal angles", "whispering gallery", "tangent minimizes focal sum", "equal angles with focal radii"],
           importance: "low",

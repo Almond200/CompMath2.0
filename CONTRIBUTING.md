@@ -39,7 +39,7 @@ Claude and Codex both work on the repository. Who is doing what is recorded only
 | a script or stylesheet | its `?v=` in `index.html`, the same number in the lab pages and, for `css/styles.css`, in `reference/index.html` | tool |
 | a chapter, its figures or `section-links.json` | `textbook-summary.js`, `lesson-index.js`, `lesson-links.js`; a new file also needs its line in the `on-demand-scripts` template of `index.html` | tool; the template line by hand |
 | `problem-db.js`, ratings, twins or papers | the problem catalog and its solution files, versioned by their content | tool |
-| answer keys, grading notes or follow-ups | their `?v=`; for a grading note also `node tools/build-problem-catalog.cjs`, since the note comes with the solution | tool; the catalog by hand |
+| answer keys, grading notes or follow-ups | their `?v=`, and the problem catalog, since a grading note comes with the solution | tool |
 | a statement file | `STATEMENTS_V` in `js/contest-pages.js` and `problem-text-index.js` | the version by hand (`fetch-live-statements.py` raises it itself, and says so if it can't); the index by the tool |
 | a card's text or keywords | the search index, once at the end of a step (CONVENTIONS) | by hand |
 
@@ -59,9 +59,9 @@ problem is best solved**, so it has to be earned.
 
 Use `cards` for the substantive tools in the primary solution and `mainCards` for the ideas that drive it. Several ideas may be central at different stages. Pair a second solution in `alternateStrategy` with its own `alternateCards` and optional `alternateMainCards`. Both main-card fields are lists of distinct IDs from the corresponding route. Cards on either route link to the practice problem.
 
-After solving, identify a decision where a student's account changes the next learning activity. Author the optional question and concrete exercises in `js/data/problems/review-guidance.js`. For example, recognizing when to draw a right triangle calls for a different exercise from solving the quadratic after the diagram is complete. Provide a way to report a different route and a way to decline the suggested explanations. An unselected answer supplies no evidence of mastery. Feedback informs study recommendations independently of Elo. Practice contributes to Arena according to the student's settings.
+After solving, identify a decision where a student's account changes the next learning activity. Write the Mark your mistake question and its concrete exercises in `js/data/problems/review-guidance.js`. For example, recognizing when to draw a right triangle calls for a different exercise from solving the quadratic after the diagram is complete. Provide a way to report a different route and a way to decline the suggested explanations. An unselected answer supplies no evidence of mastery. Feedback informs study recommendations independently of Elo. Practice contributes to Arena according to the student's settings.
 
-Check the answer, tags and guidance for duplicate appearances. Record the derivation and each completed review in `tools/data/diagnostic-reviews.json`. Rebuild with `node tools/build-problem-catalog.cjs` after changing problem data. The tests run on GitHub (CLAUDE.md, "Publish a change").
+All the steps of an added or edited problem are in CONVENTIONS §11, "Finishing a problem". After changing problem data, rebuild with `node tools/build-problem-catalog.cjs` (or the version tool, which runs it) and run `tools/check-problems.sh` (CLAUDE.md, "Publish a change").
 
 ### Adding a contest, or a follow-up for an edited problem
 
@@ -69,21 +69,22 @@ Whether a contest is added is the owner's decision. Only individual rounds with 
 
 1. **Read the official paper and its solutions,** from the organizer's own archive. Where a PDF's text comes out garbled, read the page images.
 2. **A contest that the app doesn't know** gets its row in `js/contest-facts.js` (the opening comment lists the fields), a color for each theme in `css/styles.css`, its credits paragraph in `js/settings-page.js`, and the addresses of its papers in `js/contest-sources.js`.
-3. **Write one block per problem** for `tools/add-problems.py` (its opening comment has the format): topic, cards, rating, answer, brief solution and follow-up. Solve each problem yourself and check every number by computation. The script checks the blocks and writes the database, ratings, keys, paper links, twins, follow-ups and the review register.
-4. **Ratings** are on the AMC scale, each with a one-line reason (DIFFICULTY-RATINGS.md). An HMMT round from 2010 on is rated from the official results instead: `python3 tools/hmmt-results.py`, then `python3 tools/import-live-ratings.py`.
+3. **Write one block per problem** for `tools/add-problems.py` (its opening comment has the format). What each problem needs is in CONVENTIONS §11, "Finishing a problem". Solve each problem yourself and check every number by computation. The script checks the blocks and writes the database, ratings, keys, paper links, twins, follow-ups and the review register.
+4. **Ratings** follow the rule at the top of DIFFICULTY-RATINGS.md, each with a one-line reason. An HMMT round from 2010 on is rated from the official results instead: `python3 tools/hmmt-results.py`, then `python3 tools/import-live-ratings.py`.
 5. **Copies:** `node tools/check-twins.cjs` lists the questions that the same organizer has used in another paper (CONVENTIONS §11).
 6. **Statements,** where the contest has given permission, come from `tools/statements/` ([its page](tools/statements/README.md) has the steps; `cemc-import.py` is for a year of the Pascal, Cayley and Fermat).
 7. **Rebuild the catalog, bump the versions,** and open a few of the new problems in Practice: a contest or year the app does not know shows only a link to its paper.
 
-`--followups-only` adds follow-ups to problems already in the archive. `--finish` completes problems in the archive that have no solution: the brief solution, corrected tags and rating where needed, the follow-up and the register. A block must say what became of each part: `kept:` names the cards, topic or follow-up that were compared with the solution and stay, and an estimated rating needs an `elo:` line with its reason, also when it stays (`elo: keep ; why`).
+`--followups-only` adds follow-ups to problems already in the archive. `--finish` completes problems in the archive that have no solution: the brief solution, corrected tags and rating where needed, the follow-up and the register. A block must say what became of each part: `kept:` names the cards, topic or follow-up that were compared with the solution and stay, and an estimated rating needs an `elo:` line with its reason, also when it stays (`elo: keep ; why`, or `elo: open ; why` when nobody has judged it yet). A geometry problem printed without a figure needs a `figure:` line.
 
-**An edited problem** gets a follow-up too, and which edits don't call for one is in CLAUDE.md, "Problems and answers". While you are there, solve the problem again and check its tags, rating and solution, and record the review in the register.
+**An edited problem** has its own columns in the same table (CONVENTIONS §11, "Finishing a problem").
 
 ### The rule, in order
 
-1. **Re-solve the problem, and read every solution you can find, not just Solution 1.** On AoPS
-   (in a browser: scripts cannot fetch it) Solution 1 is frequently not the best one, and the good
-   idea often sits in Solution 3.
+1. **Re-solve the problem, and read the official solution and other solutions where they can be
+   reached.** Where they can't (scripts cannot fetch AoPS, and some organizers' sites are blocked
+   in a cloud session), say so in the register. On AoPS, Solution 1 is frequently not the best
+   one, and the good idea often sits in Solution 3.
 2. **Decide which single solution is the best route** for a solver working under time — short,
    findable, and not dependent on a trick you would only spot in hindsight. Do this *before*
    touching the tags.

@@ -1251,7 +1251,7 @@ AIME problems have asked for $OI$ outright; learn the formula together with the 
 - $N$ = the midpoint of $OH$ — its center, so $N$ is on the Euler line, with $NG = \tfrac16OH$
 
 ## Conditions
-$ABC$ is any triangle, with circumcenter $O$, orthocenter $H$, centroid $G$, and circumradius $R$. For a right triangle two of the nine points coincide and the circle still has radius $\frac R2$.
+$ABC$ is any triangle, with circumcenter $O$, orthocenter $H$, centroid $G$, and circumradius $R$. For a right triangle only five of the nine points are different (four when it is also isosceles), since the right-angle vertex is also the orthocenter; the circle still has radius $\frac R2$.
 
 ## Why it works
 Two homotheties give the same circle. The [[homothety-monge|homothety]] centered at $H$ with ratio $\frac12$ sends the circumcircle to a circle of radius $\frac R2$ through the midpoints of $HA$, $HB$, $HC$, with center the midpoint of $HO$. The homothety centered at the centroid $G$ with ratio $-\frac12$ sends the circumcircle to the circumcircle of the [[medial-triangle|medial triangle]], a circle through the three side midpoints, also of radius $\frac R2$, and it sends $O$ to $\frac12H$ (with $O$ as the origin), the midpoint of $OH$ again. The two circles have the same center and radius, so they are one circle, through six of the nine points.
@@ -2065,7 +2065,7 @@ Use position vectors $A$, $B$, $C$, $D$ for the vertices. The midpoints of the d
 In a parallelogram with sides $a$ and $b$ and an angle $\theta$ between them, the other angle is $180^\circ - \theta$, so the Law of Cosines gives the diagonals $p^2 = a^2 + b^2 - 2ab\cos\theta$ and $q^2 = a^2 + b^2 + 2ab\cos\theta$. Adding them cancels the cosines and leaves $$p^2 + q^2 = 2(a^2 + b^2),$$ which is the identity above with $c = a$, $d = b$, and $m = 0$, now seen from the angles instead of from the vectors.
 
 ## Useful observations
-- The identity relates the four sides, the two diagonals, and the segment $m$: given any five of the seven lengths in a configuration it allows, the remaining one follows.
+- The identity relates the four sides, the two diagonals, and the segment $m$: given any six of the seven lengths, the last one follows.
 - The corollary $a^2 + b^2 + c^2 + d^2 \ge p^2 + q^2$ is the quadrilateral form of the inequality behind the parallelogram law.
 - The parallelogram law is [[apollonius-theorem|Apollonius's Theorem]] for the median $\frac p2$ of the triangle formed by two adjacent sides and the diagonal $q$, doubled: $p^2 = 2a^2 + 2b^2 - q^2$.
 
@@ -4125,7 +4125,7 @@ Object.assign(window.MATH_DETAILS, {
 "cayley-menger": String.raw`
 ## Key forms
 - $288\,V^2 = \det\begin{pmatrix} 0 & 1 & 1 & 1 & 1 \\ 1 & 0 & a^2 & b^2 & c^2 \\ 1 & a^2 & 0 & d^2 & e^2 \\ 1 & b^2 & d^2 & 0 & f^2 \\ 1 & c^2 & e^2 & f^2 & 0 \end{pmatrix}$ for a tetrahedron $P_1P_2P_3P_4$ with $a, b, c = P_1P_2, P_1P_3, P_1P_4$ the edges at one vertex and $d, e, f = P_2P_3, P_2P_4, P_3P_4$ the remaining three edges
-- the determinant is $0$ exactly when the four points are coplanar, and negative when no such tetrahedron exists
+- the determinant is $0$ exactly when the four points are coplanar, and negative when the four faces are real triangles that do not close up into a tetrahedron
 
 ## Conditions
 Entry $(i, j)$ is the squared distance between vertices $i$ and $j$. The edge lengths must satisfy the triangle inequalities on every face and the solid inequality.
@@ -4136,6 +4136,8 @@ It is Heron's Formula lifted one dimension. In the plane a triangle's area is fi
 To see it, put $P_1$ at the origin and let $u_2$, $u_3$, $u_4$ be the vectors to the other vertices. In the determinant, subtract the row of $P_1$ from the three rows below it, then the column of $P_1$ from the three columns to its right. The top row and left column become $0$ there, and the entry for vertices $i$ and $j$ becomes $d_{ij}^2 - d_{1i}^2 - d_{1j}^2 = -2\,u_i \cdot u_j$, since $d_{ij}^2 = |u_i|^2 + |u_j|^2 - 2u_i \cdot u_j$.
 
 Expanding along the top row, whose only nonzero entry is the $1$ above the $P_1$ column, and then down the left column, leaves $-\det(-2G) = 8\det G$, where $G$ is the $3 \times 3$ table of dot products $u_i \cdot u_j$. That table's determinant is the squared volume of the parallelepiped on $u_2$, $u_3$, $u_4$, as on [[gram-determinant-volume|the Gram determinant card]], which is $(6V)^2$. So the determinant is $8 \cdot 36V^2 = 288V^2$. The triangle case is the same computation with a $2 \times 2$ table: $-\det(-2G) = -4(2[\triangle])^2 = -16[\triangle]^2$.
+
+The sign tests whether six lengths belong to a tetrahedron, once each face satisfies the triangle inequality. The table $G$ can be written down from the lengths alone, and it comes from real vectors exactly when none of its eigenvalues is negative. The three faces at $P_1$ are real triangles, so $G$ is positive on each plane spanned by two of the three basis vectors, which leaves room for one negative eigenvalue at most. So $\det G \lt 0$ exactly when the tetrahedron does not exist. If a face already fails, the sign says nothing: two eigenvalues can be negative, and then the determinant is positive again.
 
 ## Useful observations
 - It gives the volume from the edge lengths alone, which is useful when placing coordinates is awkward.
@@ -5103,7 +5105,7 @@ The bisector of angle $A$ cuts arc $BC$ in half, so it meets the circumcircle at
 ## Common traps
 - Taking $D$ on the arc containing $A$; the internal bisector meets the opposite arc, the external one the arc containing $A$.
 - Using $AD$ where $LD$ is asked, or the reverse.
-- Forgetting that $AB \cdot AC = AL \cdot AD$ holds for the internal bisector only.
+- Using $AB \cdot AC = AL \cdot AD$ with points of two different bisectors; it also holds for the external bisector, with $L$ where that line meets line $BC$ and $D$ the midpoint of the arc containing $A$.
 
 ## Contest profile
 A recurring AIME configuration: the answer usually falls out of $AB \cdot AC = AL \cdot AD$ together with the bisector length or power of a point.
@@ -5512,7 +5514,7 @@ An early AMC favorite: a dodecagon inscribed in a circle, where the area $3R^2$ 
 All twelve edges are equal and four faces meet at each vertex.
 
 ## Why it works
-The four vertices that are not at the top or the bottom form a square of side $s$, since their diagonals are a pair of opposite octahedron edges. Above and below it sit two congruent pyramids with apex over the center of the square, at height $\frac{s}{\sqrt2}$, half a face diagonal of the square, so $$V = 2 \cdot \frac13 \cdot s^2 \cdot \frac{s}{\sqrt2} = \frac{s^3\sqrt2}{3}.$$ The surface is eight equilateral triangles, $8 \cdot \frac{\sqrt3}{4}s^2 = 2s^2\sqrt3$. The center is at distance $\frac{s}{\sqrt2}$ from every vertex, so $R = \frac{s\sqrt2}{2}$, and $r = \frac{3V}{S} = \frac{s\sqrt6}{6}$.
+The four vertices that are not at the top or the bottom form a square of side $s$, since its four sides are octahedron edges. Above and below it sit two congruent pyramids with apex over the center of the square, at height $\frac{s}{\sqrt2}$, half a face diagonal of the square, so $$V = 2 \cdot \frac13 \cdot s^2 \cdot \frac{s}{\sqrt2} = \frac{s^3\sqrt2}{3}.$$ The surface is eight equilateral triangles, $8 \cdot \frac{\sqrt3}{4}s^2 = 2s^2\sqrt3$. The center is at distance $\frac{s}{\sqrt2}$ from every vertex, so $R = \frac{s\sqrt2}{2}$, and $r = \frac{3V}{S} = \frac{s\sqrt6}{6}$.
 
 For the dihedral angle, put the vertices at $(\pm1, 0, 0)$, $(0, \pm1, 0)$, $(0, 0, \pm1)$. Two faces sharing the edge from $(1, 0, 0)$ to $(0, 1, 0)$ have outward normals $(1, 1, 1)$ and $(1, 1, -1)$, at an angle with cosine $\frac13$. The angle between the faces themselves is the supplement, $\arccos\left(-\frac13\right)$.
 
@@ -5634,9 +5636,8 @@ Standard at AIME and olympiad level for incircle-tangency lengths and Gergonne-p
 $I_A$, $I_B$, $I_C$ are the centers of the excircles opposite $A$, $B$, $C$ of triangle $ABC$, with circumradius $R$, inradius $r$, and semiperimeter $s$.
 
 ## Why it works
-At each vertex the internal and external bisectors are perpendicular. The line $I_BI_C$ is the external bisector at $A$, and $AI$ is the internal bisector, so $AI \perp I_BI_C$: $A$ is the foot of the altitude from $I_A$. The same holds at $B$ and $C$, so $I$ is the orthocenter of $I_AI_BI_C$ and $ABC$ is its orthic triangle. By the [[incenter-excenter-lemma|incenter-excenter lemma]], the arc midpoints of $ABC$ are the midpoints of the sides of $I_AI_BI_C$.
-
-The circle through the three altitude feet $A$, $B$, $C$ of a triangle is its nine-point circle, so the circumcircle of $ABC$, of radius $R$, is the nine-point circle of the excentral triangle, whose radius is half its circumradius. Hence $R_{\text{ex}} = 2R$. The external bisectors at $B$ and $C$ meet at $I_A$ with angle $180^\circ - \left(90^\circ - \frac B2\right) - \left(90^\circ - \frac C2\right) = 90^\circ - \frac A2$, so the Law of Sines gives $I_BI_C = 2(2R)\sin\left(90^\circ - \frac A2\right) = 4R\cos\frac A2$.
+At each vertex the internal and external bisectors are perpendicular. The line $I_BI_C$ is the external bisector at $A$, and $AI$ is the internal bisector, so $AI \perp I_BI_C$: $A$ is the foot of the altitude from $I_A$. The same holds at $B$ and $C$, so $I$ is the orthocenter of $I_AI_BI_C$ and $ABC$ is its orthic triangle.
+The circle through the three altitude feet $A$, $B$, $C$ of a triangle is its nine-point circle, so the circumcircle of $ABC$, of radius $R$, is the nine-point circle of the excentral triangle, whose radius is half its circumradius. Hence $R_{\text{ex}} = 2R$. The nine-point circle also passes through the midpoint of each side of $I_AI_BI_C$. The one on $I_BI_C$ lies on the external bisector at $A$, so it is the midpoint of the arc $BC$ that contains $A$. The midpoints of the other three arcs are the midpoints of $II_A$, $II_B$, and $II_C$, by the [[incenter-excenter-lemma|incenter-excenter lemma]]. The external bisectors at $B$ and $C$ meet at $I_A$ with angle $180^\circ - \left(90^\circ - \frac B2\right) - \left(90^\circ - \frac C2\right) = 90^\circ - \frac A2$, so the Law of Sines gives $I_BI_C = 2(2R)\sin\left(90^\circ - \frac A2\right) = 4R\cos\frac A2$.
 
 ## Useful observations
 - Treating $ABC$ as the orthic triangle of the excenters imports the whole orthocentric toolkit: reflections of the orthocenter, the nine-point circle, and every orthic-triangle fact, by renaming.
@@ -6467,7 +6468,7 @@ This is a recognition tool more than a computation. A combination of two conic e
 ## Key forms
 - ellipse: a ray from one focus reflects through the other focus
 - parabola: a ray from the focus leaves parallel to the axis, since the second focus is at infinity
-- hyperbola: a ray aimed at the far focus reflects away from the near focus
+- hyperbola: a ray aimed at one focus reflects toward the other
 - the tangent at a point makes equal angles with the two focal radii
 
 ## Conditions
@@ -6476,7 +6477,7 @@ The reflection is off the curve, that is, off its tangent line at the point. The
 ## Why it works
 Take a point $T$ on an ellipse and move slightly along the tangent. To first order the sum $PF_1 + PF_2$ must not change, since $T$ already sits on the level curve where that sum is $2a$. The rate at which each focal distance changes is the cosine of the angle between the tangent direction and that focal radius, so the two cosines must cancel, which says the tangent makes equal angles with the two radii. That is the reflection law.
 
-On a hyperbola the difference $PF_1 - PF_2$ is the constant, so the two cosines must be equal instead of opposite: the tangent bisects the angle between the two focal radii, and a ray aimed at one focus reflects as if it came from the other.
+On a hyperbola the difference $PF_1 - PF_2$ is the constant, so the two cosines must be equal instead of opposite: the tangent bisects the angle between the two focal radii $TF_1$ and $TF_2$, so reflecting in it swaps the two directions. A ray that arrives heading for one focus leaves heading for the other, and a ray sent out from one focus leaves as if it came from the other.
 
 On a parabola the second focus is at infinity, so the second radius points along the axis and a ray from the focus leaves parallel to it.
 
@@ -6784,7 +6785,7 @@ $$\text{closes from one point after } n \text{ steps} \iff n\theta \in 2\pi\math
 ## Useful observations
 - Told that a bicentric $n$-gon exists, one gets a relation among $R$, $r$, and $d$ for free.
 - Told that two circles satisfy such a relation, the polygon may be placed wherever is most convenient, since closure does not depend on the starting point.
-- The triangle case is the same statement as Euler's Inequality $R \ge 2r$ with its equality case read as a closure condition.
+- The triangle case is Euler's Distance Formula $d^2 = R^2 - 2Rr$ read as a closure condition. Euler's Inequality $R \ge 2r$ follows from it, since $d^2 \ge 0$.
 
 ## Applications
 Relations among the circumradius, inradius, and center distance of triangles and quadrilaterals, and rotating a bicentric polygon around its two circles.
@@ -7018,7 +7019,7 @@ Now extend sides $b$, $d$, and $f$ until they meet. Because the directions repea
 
 ## Useful observations
 - Given five sides, the sixth follows from $a - d = e - b = c - f$ directly, with no system to solve.
-- The regular hexagon is the check on the labeling: if the formula does not return $\frac{3\sqrt3}{2}$ for side $1$, the wrong three sides were squared.
+- The hexagon with sides $1, 2, 1, 2, 1, 2$ checks the labeling: $a = 1$ gives $\frac{\sqrt3}{4}(16 - 3) = \frac{13\sqrt3}{4}$ and $a = 2$ gives the same, $\frac{\sqrt3}{4}(25 - 12)$, while squaring the wrong three sides gives $\frac{\sqrt3}{4}(16 - 12)$. A regular hexagon cannot show this slip, since all its sides are equal.
 - On a triangular grid the same triangle-minus-corners picture counts unit triangles, the count that [[picks-theorem-general|Pick's Theorem on Any Lattice]] reproduces by counting dots.
 
 ## Applications
@@ -9573,7 +9574,7 @@ The chosen direction does not matter for the quantities theorems use. Reversing 
 
 That lost sign is why unsigned converses fail. The three midpoints of the sides give unsigned Menelaus ratios $1$, $1$, $1$ with product $1$, but all three points are inside their sides, the directed product is $+1$ rather than $-1$, and the points are not collinear. With directed lengths the converse needs no extra hypothesis.
 
-The same thing happens along an altitude. With $BC$ directed from $B$ to $C$, the foot $D$ of the altitude from $A$ has $\overline{BD} = AB\cos B$, which is negative when $B$ is obtuse, and $\overline{DC} = \overline{DB} + \overline{BC}$ still holds. Statements such as "the orthocenter is two thirds of the way down the altitude" compare unsigned lengths and hold only for acute triangles; written with signed heights they hold for all triangles.
+The same thing happens along an altitude. With $BC$ directed from $B$ to $C$, the foot $D$ of the altitude from $A$ has $\overline{BD} = AB\cos B$, which is negative when $B$ is obtuse, and $\overline{DC} = \overline{DB} + \overline{BC}$ still holds. For the orthocenter $H$ on that altitude, $AH + HD = AD$ holds with unsigned lengths only when $H$ lies between $A$ and $D$, which fails in an obtuse triangle; $\overline{AH} + \overline{HD} = \overline{AD}$ holds in every triangle.
 
 The method has a limit: a sign is defined only along one line, or along parallel lines given one common direction. A ratio of segments on two lines that are not parallel has no sign.
 

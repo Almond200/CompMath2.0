@@ -1,5 +1,7 @@
 <!-- nav --> [Curriculum](../README.md) · Research-based gap audit, second-pass audit, contest stress test and refinements
 
+*This is the plan of November 2026, kept as it was adopted. Where it differs from [AUTHORING-STANDARD.md](../AUTHORING-STANDARD.md) or from the finished books (138 chapters), those are right.*
+
 ## Research-based gap audit
 
 AoPS public curricula provide an external coverage benchmark, not a prescribed order. In particular, its intermediate algebra and precalculus courses cover a broader toolkit than the uploaded 22 lessons alone. The revised CompMath progression deliberately incorporates that breadth in Volume II and reserves Volume III for advanced use.

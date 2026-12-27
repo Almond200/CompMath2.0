@@ -1,6 +1,6 @@
 # Topic tree
 
-**Status (2026-12-26): finished and in use.** The tree has 457 nodes in 28 areas, 314 of them leaves. Every problem of the archive is filed in it except 77 outside it on purpose (calculus, physics and trivia questions of mixed rounds). 756 of the 794 cards have a home node; the other 38 are general methods. Practice, the problem pages, the topic pages and the contest profiles all use it.
+**Status (2026-12-27): finished and in use.** The tree has 457 nodes in 28 areas, 314 of them leaves. Every problem of the archive is filed in it except 76 outside it on purpose (calculus, physics and trivia questions of mixed rounds). 757 of the 795 cards have a home node; the other 38 are general methods. Practice, the problem pages, the topic pages and the contest profiles all use it.
 
 - *How a problem is filed:* "How problems get their nodes" below.
 - *The app keeps no calculus* (owner, 2026-11-17). The few calculus questions of a mixed round stay outside the tree (CONVENTIONS §15).

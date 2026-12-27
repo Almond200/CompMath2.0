@@ -1,5 +1,7 @@
 <!-- nav --> [Curriculum](../README.md) · Archive-wide coverage and teaching validation
 
+*This is the plan of November 2026, kept as it was adopted. Where it differs from [AUTHORING-STANDARD.md](../AUTHORING-STANDARD.md) or from the finished books (138 chapters), those are right.*
+
 # Archive-wide coverage and teaching validation
 
 ## What was measured

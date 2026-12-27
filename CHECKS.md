@@ -6,10 +6,11 @@ Moved from [CLAUDE.md](CLAUDE.md) on 2026-12-26. The rule at the top is the one 
 
 **Whether to run anything is in [CLAUDE.md](CLAUDE.md), "Publish a change", and that comes first:** you don't run the test suites, you don't wait for GitHub's, and you look at GitHub's results on `main` now and then. Code that the whole app shares, and a significant change to the architecture, have a check of their own there. Where an entry below says "after changing" something, it names the check that covers that change. It is not a step to do before a push.
 
-- **What a change needs before a push** is only what it is built with: the version bump, and any file that another is generated from, such as `node tools/curriculum/build-summary.cjs` for a chapter, or `node tools/build-problem-catalog.cjs` for problem data (the bump tool runs both).
+- **A change to problem data** is the one exception: run `tools/check-problems.sh` (about ten seconds) and merge only when it passes.
+- **What any other change needs before a push** is only what it is built with: the version bump, and any file that another is generated from, such as `node tools/curriculum/build-summary.cjs` for a chapter, or `node tools/build-problem-catalog.cjs` for problem data (the bump tool runs both).
 - The lists below say which check covers what. Use them to find the one that GitHub reports failing, or when the owner asks for checks:
   - *A chapter or matter page:* its own verify script, `check-chapters.cjs` or `check-matter.cjs`, `check-display-width.cjs`, its figure script if a figure changed, and `check-pages.cjs` with `PART=pages` and `CHAPTERS` naming only those pages (about ten seconds; the other part, `PART=app`, tests answering, saving and the links to the books, and belongs to changes of `js/textbooks.js` or `js/app.js`). A changed chapter also needs `node tools/curriculum/build-summary.cjs` and `node tools/build-problem-catalog.cjs` (the bump tool runs both).
-  - *An answer key, tag or statement:* `tests/problem-catalog.cjs`, `tests/answer-keys.cjs`, `tools/validate-problem-db.js`, and the verify scripts of the chapters that place the problem (none if no chapter does).
+  - *An answer key, tag, rating or statement:* `tools/check-problems.sh`, which runs `tests/problem-catalog.cjs`, `tests/answer-keys.cjs`, `tools/validate-problem-db.js`, and the verify scripts of the chapters that place the problem (none if no chapter does).
   - *App code:* the browser checks and tests of the feature you touched.
   - *Markdown only:* nothing, except `build-topic-tree.py --check` after `TOPIC-TREE.md` and `check-spec.py` after a chapter specification.
 

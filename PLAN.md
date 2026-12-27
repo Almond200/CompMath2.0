@@ -10,7 +10,7 @@
 
 How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand over". A finished entry moves to `docs/history/PLAN-HISTORY.md`, so that this file stays about two pages.
 
-## Current state (updated 2026-12-26)
+## Current state (updated 2026-12-27)
 
 **Start here.** The app is complete in its main parts, and everything on `main` is live:
 - **The cards** are all written, on the template of their kind, with proofs read and completed. No card rewriting is planned (CONVENTIONS, opening).
@@ -22,19 +22,19 @@ How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand 
 
 **Clear instructions (2026-12-26):** every point of the instructions audit is fixed (CHANGELOG, "Clearer words across the app"); CONVENTIONS §16, "One name for each thing", has the names to use.
 
-**Running:** brief solutions for the problems that have none on their page or in a lesson ("Asked for" below). Other chats' work is in WHO-DOES-WHAT.md. Only Safari itself is still untried.
+**Nothing is running.** The owner stopped the brief solutions and all rating work on 2026-12-27, until the owner says to go on; no usage limit or schedule restarts them. First the rules for working on a problem were put straight: one table of steps (CONVENTIONS §11, "Finishing a problem"), one rule for ratings (top of DIFFICULTY-RATINGS.md) and quick checks for problem data (CLAUDE.md, "Publish a change"). Other chats' work is in WHO-DOES-WHAT.md. Only Safari itself is still untried.
 
 **Finished audits:** every audit and review of December 2026 is worked through, the friend's latest included, and nothing from them is open. What each found and what was done is in [PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md#the-audits-of-december-26-as-recorded-in-the-plan-2026-12-26). The owner's decision on the scan of the textbooks stands: every section stays as it is (2026-12-26).
 
 ## What is left
 
-### Asked for
+### Asked for, stopped until the owner says to go on (2026-12-27)
 
-**Brief solutions for the problems with none anywhere** (owner, 2026-12-26). 7,549 problems had none on their page or in a textbook lesson, not counting voided ones. The owner's order: HMMT, PUMaC, SMT and BMT, then the rest of the AHSME; the other contests after that. Each gets a solution, checked cards and topic, a Mark your mistake follow-up and a register entry (`tools/add-problems.py --finish`). Done so far:
+**Brief solutions for the problems with none anywhere** (owner, 2026-12-26). 7,549 problems had none on their page or in a textbook lesson, not counting voided ones. The owner's order: HMMT, PUMaC, SMT and BMT, then the rest of the AHSME; the other contests after that. Each gets everything in the table of CONVENTIONS §11, "Finishing a problem" (`tools/add-problems.py --finish`). The problems below have their solution, follow-up and register entry. **They are not finished yet:** most of the estimated ratings were never judged (`"judged": false` in the register), and outside PUMaC the topics and missing figures were not gone through. That comes before any new contest. Solutions written so far:
 - AHSME 1993 to 1999: 60 problems.
-- PUMaC: 157 of 366 problems (2016 to 2025), with figures; the ratings are still to be judged.
-- HMMT: done, all 525 problems (February 1998 to 2026 and November 2011 to 2025).
-- BMT: 83 of 83 problems (2013 to 2025), done.
+- PUMaC: 157 of 366 problems (2016 to 2025), with topics and figures checked.
+- HMMT: all 525 problems (February 1998 to 2026 and November 2011 to 2025).
+- BMT: 83 of 83 problems (2013 to 2025).
 - AHSME 1950 to 1992: all 519 problems, 2026-12-27.
 - Duke Math Meet: all 66 problems, 2026-12-27.
 
@@ -42,10 +42,10 @@ The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior an
 
 ### Long term, when the owner asks
 
-1. **Brief solutions for the rest of the archive.** AMC 8, AMC 10, AMC 12 and AIME are complete; about 14,300 problems, mostly of the other contests and the AHSME, have an answer key and no brief solution (2026-12-25); those without a textbook solution either are running ("Asked for"). Full written solutions are deferred (owner, 2026-10-16).
-2. **The problem diagnostics** (re-solving problems and writing Mark your mistake follow-ups), paused at 840 reviewed problems (PR #515; with those done since for other reasons, the register has 1,068 on 2026-12-26) ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
+1. **Brief solutions for the rest of the archive.** AMC 8, AMC 10, AMC 12 and AIME are complete; about 12,500 problems, mostly of the other contests, have an answer key and no brief solution (2026-12-27); those without a textbook solution either are under "Asked for". Full written solutions are deferred (owner, 2026-10-16).
+2. **The problem diagnostics** (re-solving problems and writing Mark your mistake follow-ups), paused at 840 reviewed problems (PR #515). The brief solutions do the same work for their problems, so together the register has 2,364 entries on 2026-12-27 ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
 
-3. **The Elo of every problem**, audited on the existing scale (DIFFICULTY-RATINGS.md): asked for by the owner on 2026-12-27, to start after the missing brief solutions are finished.
+3. **The ratings.** Asked for by the owner on 2026-12-27 and on hold until the owner says so, separately from the brief solutions: put right the ratings that the November audits of PUMaC, BMT and SMT moved down too far, then go through the others, by the rule at the top of DIFFICULTY-RATINGS.md.
 
 ### Not wanted (owner)
 
