@@ -8680,4 +8680,10 @@
     const pts = { A: [0, 0], B: [150, 0], C: [150, 18], D: [0, 18], X: [0, 6], P: [12, 18], Q: [30, 0], R: [48, 18], S: [60, 6], M: [150, 9] };
     return planeFig({ pts, quiet: ["A", "B", "C", "D", "P", "Q", "R", "S"], polys: [["A B C D", FNT, "none", 1.8]], segs: [["X", "P", ACC, 2], ["P", "Q", ACC, 2], ["Q", "R", ACC, 2], ["R", "S", ACC, 2, "5 5"]], mark: ["X", "M"], place: { X: [-12, 4], M: [12, 4] }, lens: [["C", "B", "18", 1, 14], ["A", "B", "150", 1, 16]], cap: "The start of a possible path. The ant is to arrive at the midpoint M of the right side.", ok: eq(pts.P[0], 18 - pts.X[1]) && eq(pts.M[1], 9) }, 520, 130, 34);
   })();
+
+  // ---- Cayley 2004 to 2008 ----------------------------------------------------------------------
+  PROB["2008-cayley-contest-24"] = (() => {
+    const pts = { A: [0, 0], B: [1, 0], C: [1, 1], D: [0, 1], T: [0.5, 1], G: [-0.6, 0], H: [5.4, 0], P: [1.35, 0.5], Q: [2.1, 0.5], U: [1.96, 0.58], V: [1.96, 0.42] };
+    return planeFig({ pts, quiet: ["A", "B", "C", "D", "T", "G", "H", "P", "Q", "U", "V"], polys: [["A B C D", ACC, ACCS, 2]], segs: [["G", "H", FNT, 1.8], ["P", "Q", GLD, 2], ["Q", "U", GLD, 2], ["Q", "V", GLD, 2]], circles: [[[0.5, 1], 0.05, GLD, 2, GLD]], lens: [["D", "A", "1", -1, 12]], cap: "The cube from the side, with the dot on top. It rolls to the right along the table.", ok: eq(dist(pts.T, pts.C), 0.5) }, 460, 170, 26);
+  })();
 })();
