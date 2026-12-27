@@ -310,9 +310,7 @@ Chapter G3.5 handles configurations where no single map fits all the pieces, and
 - [[composing-rotations]] Composing rotations about different centers.
 - [[reflection-composition]] Products of reflections are rotations or translations.
 - [[rotation-reflection-matrices]] The matrices of rotations, reflections and scalings.
-- [[homothety-monge]] Centers of similarity of two circles.
-- [[point-in-equilateral]] Rotating a point inside an equilateral triangle.
-- [[determinant-geometric]] The determinant as signed area and orientation.`
+- [[homothety-monge]] Centers of similarity of two circles.`
   },
   items: {
     "c-open": {

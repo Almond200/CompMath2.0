@@ -434,7 +434,7 @@ Volume III's Section A3.9.5 compares matrices with complex multiplication for re
 - [[determinant-geometric]] The determinant as the factor by which areas change.
 - [[matrix-inverse]] The inverse of a matrix, which exists exactly when the determinant is not $0$.
 - [[rotation-reflection-matrices]] The matrices of rotations and reflections, which keep lengths.
-- [[matrix-power-diagonalizing]] Powers of a matrix, through its eigenvalues.
+- [[cayley-hamilton]] The equation a matrix satisfies, which reduces its powers.
 - [[linear-elimination]] Solving and classifying a linear system by elimination.`
   },
   items: {

@@ -217,7 +217,6 @@ Chapter N2.3 uses inverse pairs to prove Wilson's theorem and studies residues w
 - [[fermats-little-theorem]] $a^{p-1}\equiv1\pmod p$ for $p\nmid a$.
 - [[multiplicative-order]] The length of a unit's cycle, which divides every exponent that returns to $1$.
 - [[eulers-theorem]] $\varphi(m)$ as an exponent that returns every unit to $1$.
-- [[last-digit-patterns]] Last digits of powers, read from their cycles.
 - [[power-minus-self]] The primes that divide $n^k-n$ for every $n$.
 - [[carmichael-function]] The shortest exponent that returns every unit to $1$.`
   },

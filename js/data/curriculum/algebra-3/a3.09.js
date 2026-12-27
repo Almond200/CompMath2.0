@@ -353,7 +353,6 @@ Chapter A3.10 closes the book. It starts from the last point of Section A3.9.3: 
 - [[roots-of-unity]] The roots, their sum and their factorization.
 - [[cyclotomic-polynomials]] Factoring $x^n-1$ by the orders of its roots.
 - [[roots-of-unity-filter]] Selecting terms by residue class.
-- [[roots-unity-distance-product]] Distances from a point to the vertices of a regular polygon.
 - [[complex-modulus-argument]] Products of moduli and sums of arguments.` },
   items: {
     "c-open": {

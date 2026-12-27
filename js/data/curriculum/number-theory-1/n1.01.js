@@ -576,9 +576,8 @@ We have often written numbers as products, for example $105=3\cdot5\cdot7$ or $2
 
 - [[divisibility-rules]] The tests that replace a large number by its last digits, its digit sum or its alternating sum.
 - [[subtract-equal-remainders]] Equal remainders turned into a multiple of the difference.
-- [[consecutive-product-factorial]] Why a product of consecutive integers always has certain divisors.
 - [[floor-multiples]] The number of multiples of $d$ in a range, counted in full groups.
-- [[inclusion-exclusion]] "Divisible by $a$ or $b$": the common multiples are subtracted once.
+- [[pie]] "Divisible by $a$ or $b$": the common multiples are subtracted once.
 - [[reduce-divisibility-constant]] Splitting off the whole part, so that only a fixed number must be divisible.`
   },
   items: {

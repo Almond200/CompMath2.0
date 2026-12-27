@@ -446,7 +446,7 @@ Chapter G3.12 mixes the problems of the whole volume, solids among them, with no
 - [[isosceles-tetrahedron]] Tetrahedra with equal opposite edges.
 - [[insphere-radius]] The inradius from volume and surface area.
 - [[dihedral-angle]] Angles between faces.
-- [[de-guas-theorem]] The squared areas at a right corner.
+- [[projected-area-cosine]] The area of a face projected onto another plane.
 - [[cavalieris-principle]] Equal sections give equal volumes.`
   },
   items: {

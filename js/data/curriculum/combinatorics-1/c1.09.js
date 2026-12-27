@@ -309,7 +309,7 @@ In all these problems the conditions were clear, and we counted what fits. In Ch
 
 - [[permutations-combinations]] Words, sets and splits into named groups, chosen by what one outcome is.
 - [[complementary-counting]] The forbidden outcomes, counted in the same universe as the total.
-- [[inclusion-exclusion]] Outcomes with two faults, subtracted once and not twice.
+- [[pie]] Outcomes with two faults, subtracted once and not twice.
 - [[uniform-overcount]] Dividing by $k$, correct only when every object was counted $k$ times.
 - [[symmetry-probability]] Events that have the same probability for a good reason.`
   },

@@ -274,7 +274,7 @@ Chapter A2.20 writes the point at angle $\theta$ on the unit circle as the compl
 
 - [[inverse-trig-identities]] The principal ranges, and the identities between the inverse functions.
 - [[arctan-telescoping]] Sums of arctangents that telescope.
-- [[reduction-identities]] The relations that give every angle with a given sine, cosine or tangent.`
+- [[common-angle-values]] The special angles that an inverse function gives back.`
   },
   items: {
     "open-first": {

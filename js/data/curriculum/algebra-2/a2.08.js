@@ -245,7 +245,7 @@ Chapter A2.9 turns the question around: given an equation that a function satisf
 ### Reference cards
 
 - [[inverse-function-properties]] When an inverse exists, and how its graph and values match the function's.
-- [[functional-substitution]] Choosing inputs to recover a function from an equation it satisfies.
+- [[working-backwards]] Undoing the last step first, as in the inverse of a composite.
 - [[cycle-hunting]] An iterate that cycles, which turns a huge iterate into a small one.`
   },
   items: {
