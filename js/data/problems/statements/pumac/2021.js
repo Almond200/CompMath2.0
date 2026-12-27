@@ -16,7 +16,7 @@ and suppose that it's double attractors are $a_1,a_2,\ldots,a_n$. If the sum $\s
 "2021-pumac-division-a-algebra-7": { s: String.raw`Consider the following expression
 $$S=\log_2\left(\left|\sum_{k=1}^{2019}\sum_{j=2}^{2020}\log_{2^{1/k}}(j)\log_{j^2}\left(\sin\frac{\pi k}{2020}\right)\right|\right).$$
 Find the smallest integer $n$ which is bigger than $S$ (i.e. find $\lceil S\rceil$).`, u: "https://pumac.princeton.edu/s/PUMaC_2021_Algebra_A.pdf" },
-"2021-pumac-division-a-algebra-8": { s: String.raw`Consider the sequence of Fibonacci numbers $F_0,F_1,F_2,\ldots$, given by $F_0=F_1=1$ and $F_{n+1}=F_n+F_{n-1}$ for $n\ge1$. Define the sequence $x_0,x_1,x_2,\ldots$ by $x_0=1$ and $x_{k+1}=x_k^2+F_{2^k}^2$ for $k\ge0$. Define the sequence $y_0,y_1,y_2,\ldots$ by $y_0=1$ and $y_{k+1}=2x_ky_k-y_k^2$ for $k\ge0$. If
+"2021-pumac-division-a-algebra-8": { s: String.raw`Consider the sequence of Fibonacci numbers $F_0,F_1,F_2,\ldots$, given by $F_0=0$, $F_1=1$ and $F_{n+1}=F_n+F_{n-1}$ for $n\ge1$. Define the sequence $x_0,x_1,x_2,\ldots$ by $x_0=1$ and $x_{k+1}=x_k^2+F_{2^k}^2$ for $k\ge0$. Define the sequence $y_0,y_1,y_2,\ldots$ by $y_0=1$ and $y_{k+1}=2x_ky_k-y_k^2$ for $k\ge0$. If
 $$\sum_{k=0}^\infty\frac1{y_k}=\frac{a-\sqrt b}c$$
 for positive integers $a,b,c$ with $\gcd(a,c)=1$, find $a+b+c$.`, u: "https://pumac.princeton.edu/s/PUMaC_2021_Algebra_A.pdf" },
 "2021-pumac-division-b-algebra-1": { s: String.raw`Let $x,y$ be distinct positive real numbers satisfying

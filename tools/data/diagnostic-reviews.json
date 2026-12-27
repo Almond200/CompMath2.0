@@ -8785,21 +8785,33 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "With k values seen, the next draw after a new value is new with chance (2016-k)/2016; summing k = 1 to 2015 gives 2015/2.",
+    "verification": "For N = 2 the formula gives 1/2 and for N = 3 it gives 1, both checked with the states of the process.",
     "sources": [
       "https://pumac.princeton.edu/s/PUMaC2016_CombinatoricsASol.pdf",
-      "https://pumac.princeton.edu/s/PUMaC2016_CombinatoricsBSol.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2016_CombinatoricsBSol.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2016_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2750,
+      "elo": 2750,
+      "reason": "Keep 2750. Solved again, and the level fits the route."
+    }
   },
   "2016-pumac-division-a-combinatorics-7": {
     "subject": "combinatorics",
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "For independent trains y = 35 and z = 15, with product 525.",
+    "verification": "The integrals were computed exactly: 7/12 and 1/4.",
     "sources": [
-      "https://pumac.princeton.edu/s/PUMaC2016_CombinatoricsASol.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2016_CombinatoricsASol.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2016_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3270,
+      "elo": 3270,
+      "reason": "Keep 3270. Solved again, and the level fits the route."
+    }
   },
   "2016-pumac-division-a-number-theory-3": {
     "subject": "number theory",
@@ -8864,43 +8876,66 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "sum k(k-1) / (99 sum k) = 2*C(101,3)/(99*C(101,2)) = 2/3.",
+    "verification": "Both averages were computed exactly: 2/3 and 1/2.",
     "sources": [
       "https://pumac.princeton.edu/s/PUMaC2017_Combo_A_Solutions.pdf",
-      "https://pumac.princeton.edu/s/PUMaC2017_Combo_B_Solutions.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2017_Combo_B_Solutions.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2017_Combo_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460. Solved again, and the level fits the route."
+    }
   },
   "2017-pumac-division-a-geometry-8": {
     "subject": "geometry",
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "The audit computes 16 for the printed sides AB, BC and 33 for the sides AB, AC of the worked solution.",
+    "verification": "R^2 = 64/7 from abc/(4K); the vector formula gives 1/8 for the vertex B; YZ^2 = 16.",
     "sources": [
       "https://pumac.princeton.edu/s/PUMaC2017_Geo_A_Solutions.pdf"
-    ]
+    ],
+    "ratingReview": {
+      "previous": 2830,
+      "elo": 2830,
+      "reason": "Keep 2830. Solved again, and the level fits the route."
+    }
   },
   "2017-pumac-division-a-number-theory-2": {
     "subject": "number theory",
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "6 + 10 + 12 + 14 = 42; each extends with new primes for the later neighbors.",
+    "verification": "6 + 10 + 12 + 14 = 42; the sequence 2, 6, 15, 35, 77, ... shows how to continue.",
     "sources": [
       "https://pumac.princeton.edu/s/PUMaC_2017_NT_A_SolRevised.pdf",
-      "https://pumac.princeton.edu/s/PUMaC2017_NT_B_Solutions.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2017_NT_B_Solutions.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2017_NT_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050. Solved again, and the level fits the route."
+    }
   },
   "2017-pumac-division-a-number-theory-6": {
     "subject": "number theory",
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "For n = 1 to 11 the factors are 3, 5, 3, 7, 3, 5, 3, 13, 3, 5, 3, repeating with period 12; n = 12 gives the prime 2277377. The audit ruled out smaller N.",
+    "verification": "The four congruences and the four classes were checked by computer. That no smaller coefficient works comes from the primality search recorded with the key.",
     "sources": [
       "https://pumac.princeton.edu/s/PUMaC_2017_NT_A_SolRevised.pdf",
-      "https://pumac.princeton.edu/s/PUMaC2017_NT_B_Solutions.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2017_NT_B_Solutions.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2017_NT_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3650,
+      "elo": 3650,
+      "reason": "Keep 3650. Solved again, and the level fits the route."
+    }
   },
   "2017-pumac-division-a-number-theory-7": {
     "subject": "number theory",
@@ -8917,10 +8952,16 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "x^(x^x) = x^3 gives x^x = 3 and 3^3 = 27; x = 1 gives 1.",
+    "verification": "Solving x^x = 3 numerically gives x = 1.8255, and both sides of the equation agree there.",
     "sources": [
-      "https://pumac.princeton.edu/s/PUMaC2017_Algebra_B_Solutions.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2017_Algebra_B_Solutions.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2017_Algebra_B.pdf"
+    ],
+    "ratingReview": {
+      "previous": 990,
+      "elo": 990,
+      "reason": "Keep 990. Solved again, and the level fits the route."
+    }
   },
   "2018-bmt-discrete-math-1": {
     "subject": "combinatorics",
@@ -8959,21 +9000,33 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "(6*2^2018 - 6)/6^2018 = (2^2018 - 1)/6^2017, and 2 + 1 + 6 + 2018 + 2017 = 4044.",
+    "verification": "For 2 and 3 moves the count 6 * 2^n - 6 gives 18 and 42 walks, checked by listing.",
     "sources": [
       "https://pumac.princeton.edu/s/Combinatorics-A-Solutions.pdf",
-      "https://pumac.princeton.edu/s/Combinatorics-B-Solutions.pdf"
-    ]
+      "https://pumac.princeton.edu/s/Combinatorics-B-Solutions.pdf",
+      "https://pumac.princeton.edu/s/Combinatorics-A-Test.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200. Solved again, and the level fits the route."
+    }
   },
   "2018-pumac-division-b-geometry-5": {
     "subject": "geometry",
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "E = (30, 15) with AB along x and tangent length 15 from E; F = (10, 0) gives EF = 25 = 10 + 15 and area 10*15/2 = 75.",
+    "verification": "The distances from (0, 30) to the lines through E and (10, 0) and through E and (30, 0) are both 30.",
     "sources": [
-      "https://pumac.princeton.edu/s/Geometry-B-Solutions.pdf"
-    ]
+      "https://pumac.princeton.edu/s/Geometry-B-Solutions.pdf",
+      "https://pumac.princeton.edu/s/GeoBTest.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1950,
+      "elo": 1950,
+      "reason": "Keep 1950. Solved again, and the level fits the route."
+    }
   },
   "2019-bmt-algebra-9": {
     "subject": "algebra",
@@ -25791,5 +25844,962 @@
     "cardsReviewed": true,
     "followUpsReviewed": true,
     "verification": "Both ends were checked: 3 + 5 = 8 = 17 - 9 and 4 + 1 = 5 = 17 - 12."
+  },
+  "2021-pumac-division-a-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact terms added by computer: with F_0 = 0 the sum is 2.3819660112501 = (7 - sqrt(5))/2; with F_0 = 1 it is 2.35915884127.",
+    "ratingReview": {
+      "previous": 3080,
+      "elo": 3080,
+      "reason": "Keep 3080. Solved again, and the level fits the route."
+    }
+  },
+  "2021-pumac-division-b-algebra-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "4^(1/3) = 1.5874 and 5^(1/4) = 1.4953 computed.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2021_Algebra_B.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570. Solved again, and the level fits the route."
+    }
+  },
+  "2021-pumac-division-a-combinatorics-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The recurrence gives 2, 10, 42, ... for even n and 2730 for n = 12, which is the position of 1...1 in the reflected Gray code (binary 101010101010).",
+    "ratingReview": {
+      "previous": 2990,
+      "elo": 2990,
+      "reason": "Keep 2990. Solved again, and the level fits the route."
+    }
+  },
+  "2021-pumac-division-a-combinatorics-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The graph on 64 atoms was built by computer and all 635376 quadruplets were tested: 350976 are odd, the same as the recursion. The stored key 354476 was wrong.",
+    "ratingReview": {
+      "previous": 3360,
+      "elo": 3360,
+      "reason": "Keep 3360. Solved again, and the level fits the route."
+    }
+  },
+  "2021-pumac-division-a-number-theory-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The three polynomials were expanded again and tested on small integers; 40 + 100 + 150 = 290.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2021-1.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3550,
+      "elo": 3550,
+      "reason": "Keep 3550. Solved again, and the level fits the route."
+    }
+  },
+  "2020-pumac-division-a-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked by hand: p(x) = x^2 with f = 1 except f(0) = 0 satisfies the printed equation, so the printed problem has no unique lowest-degree p. The official value was reproduced for the intended reading.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2020AlgebraAQuestions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3360,
+      "elo": 3360,
+      "reason": "Keep 3360. Solved again, and the level fits the route."
+    }
+  },
+  "2020-pumac-division-a-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The product over k = 1 to 6 was computed: -0.109375 = -7/64.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2020AlgebraAQuestions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3270,
+      "elo": 3270,
+      "reason": "Keep 3270. Solved again, and the level fits the route."
+    }
+  },
+  "2020-pumac-division-a-algebra-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The recurrence was computed exactly; a_4 to a_8 are 4, 20, 180, 875 and 6685.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2020AlgebraAQuestions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3500,
+      "elo": 3500,
+      "reason": "Keep 3500. Solved again, and the level fits the route."
+    }
+  },
+  "2020-pumac-division-a-combinatorics-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The sums 113 and 545 were computed again; 32 times 658 is 21056.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2020__PUMaC_Combinatorics_A-2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2450,
+      "elo": 2450,
+      "reason": "Keep 2450. Solved again, and the level fits the route."
+    }
+  },
+  "2020-pumac-division-a-combinatorics-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The process was run by computer for every n from 1 to 2020: exactly 19 values, 1 and 3(2^j - 1), 3(2^j - 1) + 1 for j = 1 to 9.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2020__PUMaC_Combinatorics_A-2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3500,
+      "elo": 3500,
+      "reason": "Keep 3500. Solved again, and the level fits the route."
+    }
+  },
+  "2020-pumac-division-a-combinatorics-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The exact binomial probability gives 17.93393.",
+    "ratingReview": {
+      "previous": 3180,
+      "elo": 3180,
+      "reason": "Keep 3180. Solved again, and the level fits the route."
+    }
+  },
+  "2020-pumac-division-a-combinatorics-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "f(k) was counted directly for k = 3 to 20: the remainders modulo k + 1 are 0 only for k = 4, 9 and 10.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2020__PUMaC_Combinatorics_A-2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3500,
+      "elo": 3500,
+      "reason": "Keep 3500. Solved again, and the level fits the route."
+    }
+  },
+  "2020-pumac-division-b-combinatorics-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "10 + 10^2 + 10^3 + 10^4 + 10^5 = 111110.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2020__PUMaC_Combinatorics_B.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1070,
+      "elo": 1070,
+      "reason": "Keep 1070. Solved again, and the level fits the route."
+    }
+  },
+  "2020-pumac-division-a-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With R = 28 the four central angles add up to 360 degrees when the largest is taken as a reflex pair; area 220 sqrt(3) and product 880 sqrt(3) computed.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2020GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3450,
+      "elo": 3450,
+      "reason": "Keep 3450. Solved again, and the level fits the route."
+    }
+  },
+  "2020-pumac-division-b-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact: the saving w * theta equals 2w at theta = 2.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2020GeometryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1240,
+      "elo": 1240,
+      "reason": "Keep 1240. Solved again, and the level fits the route."
+    }
+  },
+  "2020-pumac-division-b-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The angle 360/7 is 51.4 degrees, below 60, so the two students are closer than the radius.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2020GeometryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Keep 1520. Solved again, and the level fits the route."
+    }
+  },
+  "2020-pumac-division-a-number-theory-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "781249 and 7 were tested by computer: 7^781249 ends in 07 and 781249^7 ends in 0781249. For n = 2 no partner below 300000 exists for 2 to 6, and 625 works for 7. For n = 1 the smallest number would be 51.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2020.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3500,
+      "elo": 3500,
+      "reason": "Keep 3500. Solved again, and the level fits the route."
+    }
+  },
+  "2019-pumac-division-a-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The four values of c were compared symbolically; 100(1/2 + sqrt(2)/2) = 120.71.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Algebra_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3270,
+      "elo": 3270,
+      "reason": "Keep 3270. Solved again, and the level fits the route."
+    }
+  },
+  "2019-pumac-division-a-combinatorics-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "462/1024 = 231/512; 231 + 512 = 743.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Combo_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570. Solved again, and the level fits the route."
+    }
+  },
+  "2019-pumac-division-a-combinatorics-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All players were counted by computer: 32008 of 48006.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Combo_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2680,
+      "elo": 2680,
+      "reason": "Keep 2680. Solved again, and the level fits the route."
+    }
+  },
+  "2019-pumac-division-a-combinatorics-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2018^2 = 4072324, plus 1.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Combo_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2820,
+      "elo": 2820,
+      "reason": "Keep 2820. Solved again, and the level fits the route."
+    }
+  },
+  "2019-pumac-division-a-combinatorics-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 32768 graphs for n = 3 were tested against the three conditions: 18368, as the product says. The digits were computed for n up to 499; the 100th is 396, not 399.",
+    "ratingReview": {
+      "previous": 3450,
+      "elo": 3450,
+      "reason": "Keep 3450. Solved again, and the level fits the route."
+    }
+  },
+  "2019-pumac-division-a-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "13 and 30 computed; 225 * 13 / 3 = 975.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Geometry_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1410,
+      "elo": 1410,
+      "reason": "Keep 1410. Solved again, and the level fits the route."
+    }
+  },
+  "2019-pumac-division-a-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "QY^2 = 20 and YZ = 16/QY computed: QZ = 8.0498 = 18 sqrt(5)/5.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Geometry_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3600,
+      "elo": 3600,
+      "reason": "Keep 3600. Solved again, and the level fits the route."
+    }
+  },
+  "2019-pumac-division-a-number-theory-7": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "g was computed for all needed arguments by computer: the sum is 2557.",
+    "ratingReview": {
+      "previous": 3500,
+      "elo": 3500,
+      "reason": "Keep 3500. Solved again, and the level fits the route."
+    }
+  },
+  "2019-pumac-division-a-number-theory-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All b were tested by computer for p = 107: 2783.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019NT_A_Div.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3450,
+      "elo": 3450,
+      "reason": "Keep 3450. Solved again, and the level fits the route."
+    }
+  },
+  "2019-pumac-division-b-number-theory-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both polynomials were tested by computer: each satisfies (b), and f(101) is 203 for one and 1 for the other.",
+    "ratingReview": {
+      "previous": 3500,
+      "elo": 3500,
+      "reason": "Keep 3500. Solved again, and the level fits the route."
+    }
+  },
+  "2018-pumac-division-a-algebra-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "n = 4035 gives n(4036 - n) = 4035, not below 2018; n = 4036 gives 0.",
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680. Solved again, and the level fits the route."
+    }
+  },
+  "2018-pumac-division-a-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exponent 2018 + v_2(2018!) = 2018 + 2011 = 4029; the first terms 1, 3/2, 15/8 satisfy the recursion.",
+    "ratingReview": {
+      "previous": 3060,
+      "elo": 3060,
+      "reason": "Keep 3060. Solved again, and the level fits the route."
+    }
+  },
+  "2018-pumac-division-a-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical sum 0.010416666666667 = 1/96.",
+    "ratingReview": {
+      "previous": 3500,
+      "elo": 3500,
+      "reason": "Keep 3500. Solved again, and the level fits the route."
+    }
+  },
+  "2018-pumac-division-a-combinatorics-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "4608/1024 + 511/1024 = 5119/1024, in lowest terms since 5119 is odd; for numbers 0 to 3 the same rule gives 11/8, checked by listing.",
+    "sources": [
+      "https://pumac.princeton.edu/s/Combinatorics-A-Test.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400. Solved again, and the level fits the route."
+    }
+  },
+  "2018-pumac-division-a-combinatorics-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Counted by computer for sizes 1 to 6: 1, 3, 9, 27, 83, 263.",
+    "sources": [
+      "https://pumac.princeton.edu/s/Combinatorics-A-Test.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3360,
+      "elo": 3360,
+      "reason": "Keep 3360. Solved again, and the level fits the route."
+    }
+  },
+  "2018-pumac-division-a-combinatorics-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The ranges and parities were counted again: 500 and 496; 250000 + 246016 = 496016.",
+    "ratingReview": {
+      "previous": 3080,
+      "elo": 3080,
+      "reason": "Keep 3080. Solved again, and the level fits the route."
+    }
+  },
+  "2018-pumac-division-a-combinatorics-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "120 - 240 + 150 - 30 = 0, as Euler's formula asks for a solid in four dimensions.",
+    "ratingReview": {
+      "previous": 3370,
+      "elo": 3370,
+      "reason": "Keep 3370. Solved again, and the level fits the route."
+    }
+  },
+  "2018-pumac-division-a-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical integration of the region gives 18.6350 = 25 pi/4 - 1.",
+    "sources": [
+      "https://pumac.princeton.edu/s/Geometry-A-Test.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1410,
+      "elo": 1410,
+      "reason": "Keep 1410. Solved again, and the level fits the route."
+    }
+  },
+  "2018-pumac-division-a-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "R = 10 gives MI^2 = 100(2 - sqrt(2)) = 58.58 and TM^2 = 29.29 = 100 - 50 sqrt(2).",
+    "sources": [
+      "https://pumac.princeton.edu/s/Geometry-A-Test.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3080,
+      "elo": 3080,
+      "reason": "Keep 3080. Solved again, and the level fits the route."
+    }
+  },
+  "2018-pumac-division-a-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "In a computed example, IA/SA equals the ratio of the two circumradii to 14 digits; 18 * 10/14 = 90/7.",
+    "sources": [
+      "https://pumac.princeton.edu/s/Geometry-A-Test.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3450,
+      "elo": 3450,
+      "reason": "Keep 3450. Solved again, and the level fits the route."
+    }
+  },
+  "2018-pumac-division-a-number-theory-3": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The digits of 1365 were computed in all bases; the most 1s is six, in bases 2 and 4.",
+    "sources": [
+      "https://pumac.princeton.edu/s/Number-Theory-A-Test.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200. Solved again, and the level fits the route."
+    }
+  },
+  "2018-pumac-division-a-number-theory-7": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1/660 + 1/60 = 1/55, 1/660 + 1/165 = 1/132, 1/60 + 1/165 = 1/44; gcds 60, 165, 15 add up to 240 = 16 * 15.",
+    "ratingReview": {
+      "previous": 3270,
+      "elo": 3270,
+      "reason": "Keep 3270. Solved again, and the level fits the route."
+    }
+  },
+  "2017-pumac-division-a-combinatorics-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Added by computer: 400185.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_Combo_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1290,
+      "elo": 1290,
+      "reason": "Keep 1290. Solved again, and the level fits the route."
+    }
+  },
+  "2017-pumac-division-a-combinatorics-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Repeating p -> (1 + p + p^2 + p^3)/4 from 0 leads to 0.41421.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_Combo_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1730,
+      "elo": 1730,
+      "reason": "Keep 1730. Solved again, and the level fits the route."
+    }
+  },
+  "2017-pumac-division-a-combinatorics-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "3 * 7 * 15 * 31 = 9765; the sum over the 120 permutations was formed by computer as well.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_Combo_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1660,
+      "elo": 1660,
+      "reason": "Keep 1660. Solved again, and the level fits the route."
+    }
+  },
+  "2017-pumac-division-b-combinatorics-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(128 + 8 + 8)/3 = 48.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_Combo_B.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1250,
+      "elo": 1250,
+      "reason": "Keep 1250. Solved again, and the level fits the route."
+    }
+  },
+  "2017-pumac-division-a-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "6-8-10 right triangle; area 24.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_Geo_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030. Solved again, and the level fits the route."
+    }
+  },
+  "2017-pumac-division-a-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All four values of x tested: only 17 gives a square.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_Geo_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1420,
+      "elo": 1420,
+      "reason": "Keep 1420. Solved again, and the level fits the route."
+    }
+  },
+  "2017-pumac-division-a-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both radii are 7/sqrt(3); the centers are 7/(2 sqrt(3)) from BC on different sides.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_Geo_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1510,
+      "elo": 1510,
+      "reason": "Keep 1510. Solved again, and the level fits the route."
+    }
+  },
+  "2017-pumac-division-a-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates: E = (3.2, 1.6), M = (0.4, 1.2), Z = (2.4, 7.2), K = (-2.4, 0.8); the shoelace formula gives 20.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_Geo_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1880,
+      "elo": 1880,
+      "reason": "Keep 1880. Solved again, and the level fits the route."
+    }
+  },
+  "2017-pumac-division-b-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates B = (0, 0), C = (4, 0), A = (2, 4): the trapezoid has area 2.5 of 8, which is 5/16.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_Geo_B.pdf"
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 900,
+      "reason": "Keep 900. Solved again, and the level fits the route."
+    }
+  },
+  "2017-pumac-division-b-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "3600 - 59^2 = 119; 120 + 119 = 239.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_Geo_B.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1210,
+      "elo": 1210,
+      "reason": "Keep 1210. Solved again, and the level fits the route."
+    }
+  },
+  "2017-pumac-division-a-number-theory-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All M from 1746 to 2017 were computed: the minimum is 680, first at M = 1749.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_NT_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2630,
+      "elo": 2630,
+      "reason": "Keep 2630. Solved again, and the level fits the route."
+    }
+  },
+  "2017-pumac-division-b-number-theory-2": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 36 pairs tested by computer: 14.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_NT_B.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1310,
+      "elo": 1310,
+      "reason": "Keep 1310. Solved again, and the level fits the route."
+    }
+  },
+  "2016-pumac-division-a-algebra-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The cubes were computed: 8000, 4096, -12093, 8001, 4097, -12092, 8002, 4098, -12091, 8003; the sum is 8021.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1040,
+      "elo": 1040,
+      "reason": "Keep 1040. Solved again, and the level fits the route."
+    }
+  },
+  "2016-pumac-division-a-algebra-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "15^5 is not 15, so the linear equation has the single solution 144.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1060,
+      "elo": 1060,
+      "reason": "Keep 1060. Solved again, and the level fits the route."
+    }
+  },
+  "2016-pumac-division-a-algebra-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1 + 3 - 4 = 0 and all three values satisfy L^3 - 13L + 12 = 0; 2 + 8 + 1/16 = 161/16.",
+    "ratingReview": {
+      "previous": 1470,
+      "elo": 1470,
+      "reason": "Keep 1470. Solved again, and the level fits the route."
+    }
+  },
+  "2016-pumac-division-a-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The sequence was run by computer: a_105 = 0 is the first zero.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1590,
+      "elo": 1590,
+      "reason": "Keep 1590. Solved again, and the level fits the route."
+    }
+  },
+  "2016-pumac-division-a-combinatorics-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 64 colorings tested by computer: 3 + 3 + 12 = 18 are allowed, by the kind of the third pair, and each kind is one painting up to rotation.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Keep 1220. Solved again, and the level fits the route."
+    }
+  },
+  "2016-pumac-division-a-combinatorics-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All rolls and directions tested by computer: every solution has the product 1440.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1720,
+      "elo": 1720,
+      "reason": "Keep 1720. Solved again, and the level fits the route."
+    }
+  },
+  "2016-pumac-division-a-combinatorics-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1008^2 - 2^2 = 1016064 - 4 = 1016060.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Keep 1600. Solved again, and the level fits the route."
+    }
+  },
+  "2016-pumac-division-a-combinatorics-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 14400 pairs of results were tested by computer: 4830.",
+    "ratingReview": {
+      "previous": 2890,
+      "elo": 2890,
+      "reason": "Keep 2890. Solved again, and the level fits the route."
+    }
+  },
+  "2016-pumac-division-b-combinatorics-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "6 of 36 results.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_CombinatoricsB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 880,
+      "elo": 880,
+      "reason": "Keep 880. Solved again, and the level fits the route."
+    }
+  },
+  "2016-pumac-division-a-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "x = 1/2: the small circle has diameter 0.57735, equal to AO minus the radius of the large circle.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1350,
+      "elo": 1350,
+      "reason": "Keep 1350. Solved again, and the level fits the route."
+    }
+  },
+  "2016-pumac-division-a-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The figure was solved numerically: with an angle of 135 degrees the ratio is 4.6458 = 2 + sqrt(7).",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2070,
+      "elo": 2070,
+      "reason": "Keep 2070. Solved again, and the level fits the route."
+    }
+  },
+  "2016-pumac-division-a-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates with BD as an axis: the area is 19.047619 = 400/21.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2030,
+      "elo": 2030,
+      "reason": "Keep 2030. Solved again, and the level fits the route."
+    }
+  },
+  "2016-pumac-division-a-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Decimals: P = (2.0455, 3.2469) lies on the circumcircle and has a right angle; X = 9, Y = 1.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2370,
+      "elo": 2370,
+      "reason": "Keep 2370. Solved again, and the level fits the route."
+    }
+  },
+  "2016-pumac-division-b-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "s = 0.41421, r = 0.17157 = 3 - sqrt(8).",
+    "ratingReview": {
+      "previous": 1140,
+      "elo": 1140,
+      "reason": "Keep 1140. Solved again, and the level fits the route."
+    }
+  },
+  "2016-pumac-division-b-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "99 + 70 = 169, 70 + 126 = 196, 99 + 126 = 225; 99 * 70 * 126 = 126^2 * 55.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_GeometryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1870,
+      "elo": 1870,
+      "reason": "Keep 1870. Solved again, and the level fits the route."
+    }
+  },
+  "2016-pumac-division-a-number-theory-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The table was computed: d(3, 2016) = 8124481.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_NumberTheoryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1120,
+      "elo": 1120,
+      "reason": "Keep 1120. Solved again, and the level fits the route."
+    }
   }
 }
