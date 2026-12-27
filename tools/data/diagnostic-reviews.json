@@ -23179,5 +23179,819 @@
       "elo": 1920,
       "reason": "Keep 1920. Solved again, and the level fits the route."
     }
+  },
+  "1992-ahsme-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "0.8 * 0.6 = 0.48."
+  },
+  "1992-ahsme-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2 * 51 - 1 = 101 and 51^2 = 2601."
+  },
+  "1992-ahsme-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "15 - 3 = 12, in units of sqrt(3)."
+  },
+  "1992-ahsme-13": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All pairs with a + b at most 100 were checked by computer: 7.",
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1992"
+    ]
+  },
+  "1992-ahsme-15": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The sequence was computed: it has period 2 from z_3 on."
+  },
+  "1992-ahsme-19": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1 - 8/48 = 5/6 = 0.8333."
+  },
+  "1992-ahsme-20": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The formula n(B - A) = 360 was tested on the regular five-pointed star."
+  },
+  "1992-ahsme-26": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed numerically: pi/2 + pi/2 - 1 + pi(2 - sqrt 2)^2/4 - pi/2 = 0.8403."
+  },
+  "1992-ahsme-28": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(3-i)^2 - (3-i) = 5 - 5i and (-2+i)^2 - (-2+i) = 5 - 5i."
+  },
+  "1992-ahsme-30": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With x^2 = 1679: MD^2 = 46^2 - 1679 = 437, and MD^2 = 9.5^2 + 1679 - 36.5^2 = 437."
+  },
+  "1991-ahsme-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: (-2)/(-1) = 2."
+  },
+  "1991-ahsme-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked: pi - 3 = 0.14159."
+  },
+  "1991-ahsme-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1/4 - 1/3 = -1/12."
+  },
+  "1991-ahsme-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with i = j = 10 and with i = j = 100, where the increase is 300%."
+  },
+  "1991-ahsme-12": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All sequences were checked by computer: the largest angle is 175."
+  },
+  "1990-ahsme-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "75 + 85 + 95 + 105 = 360."
+  },
+  "1990-ahsme-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Two pairs of similar triangles give the same value, 2."
+  },
+  "1990-ahsme-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All sets of 2 and 3 edges were checked by computer: none of 2 works, and some of 3 do."
+  },
+  "1990-ahsme-18": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 10000 pairs were counted by computer: 1875, which is 3/16."
+  },
+  "1990-ahsme-20": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates A = (0,0), C = (10,0), D = (3,-5), B = (7, 4.2): both angles are right."
+  },
+  "1990-ahsme-21": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For theta = 30 degrees the formula gives sqrt(2)/6, the volume of a pyramid with all edges 1."
+  },
+  "1990-ahsme-26": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All five values were put back into the equations."
+  },
+  "1990-ahsme-27": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The inequality was tested for all five triples with decimals."
+  },
+  "1989-ahsme-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: -1 + 1 = 0."
+  },
+  "1989-ahsme-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2(9 + 3) = 24 and 9^2 = 81."
+  },
+  "1989-ahsme-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates D = (0,0), B = (7,4), E = (14,8), F = (14,0), C = (10,0)."
+  },
+  "1989-ahsme-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Also counted as (4 * 200 + 60)/2 = 430."
+  },
+  "1989-ahsme-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All n from 1 to 100 were tested by computer: 9 values."
+  },
+  "1989-ahsme-12": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: 120 / 12 = 10 miles, 20 cars, so 200 per 100 miles."
+  },
+  "1989-ahsme-13": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For alpha = 30 degrees: side 2, height 1, area 2 = 1/sin(30)."
+  },
+  "1989-ahsme-19": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically: r = 1.90986, area = 4.3151 from both formulas."
+  },
+  "1989-ahsme-21": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Two bands of area 0.19 each, less the blue 0.02, give 0.36."
+  },
+  "1989-ahsme-23": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The path was simulated by computer: (44, 35) after 1989 minutes."
+  },
+  "1989-ahsme-25": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 252 choices of five places were listed by computer: 13 sums below 27.5."
+  },
+  "1989-ahsme-26": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both routes, the two pyramids and the formula with the edge, give 1/6."
+  },
+  "1988-ahsme-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "From (3,0) and (0,2): slope -2/3."
+  },
+  "1988-ahsme-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "60 * 512 / 120 = 256."
+  },
+  "1988-ahsme-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with a = 1 and a = 5."
+  },
+  "1988-ahsme-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "144 < 164 < 169."
+  },
+  "1988-ahsme-11": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Values read from the figure again: 1.25, 1.4, 1.43, 1.3, 1.33."
+  },
+  "1988-ahsme-16": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: (1/3 - 1/6)/(1/3) = 1/2."
+  },
+  "1988-ahsme-20": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "AG = 1 * 2/sqrt(5) is the same width, and 2 sqrt(5) * 2/sqrt(5) = 4."
+  },
+  "1988-ahsme-22": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All integers x from 1 to 40 were tested: 22, 23, 24, 25."
+  },
+  "1988-ahsme-26": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With t = ln(1.618034)/ln(4/3) = 1.67272: 9^t + 12^t - 16^t is 0 to 10 digits."
+  },
+  "1988-ahsme-27": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The area formula was evaluated for all five cases: only the fourth gives an integer, 78."
+  },
+  "1988-ahsme-29": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Compared with the least squares formula on several random triples by computer: the slopes agree."
+  },
+  "1987-ahsme-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with k = 0."
+  },
+  "1987-ahsme-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "100 < 116 < 121, so the sum is between 15 and 16."
+  },
+  "1987-ahsme-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 8 sign choices were tested: 4 work."
+  },
+  "1987-ahsme-14": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The lines from A have slopes 2 and 1/2, so tan(theta) = 3/4 and sin(theta) = 3/5."
+  },
+  "1987-ahsme-21": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "42^2/2 = 882, and 882 * 4/9 = 392."
+  },
+  "1987-ahsme-23": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The discriminant was tested for all primes below 1000: only p = 37 gives integer roots."
+  },
+  "1987-ahsme-27": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Random points in the cube fall into exactly 6 sign patterns."
+  },
+  "1987-ahsme-30": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With d = 0.53728 the area of ADE is 0.0915, half of 0.1830."
+  },
+  "1986-ahsme-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The exact quotient is about 444,950 square feet."
+  },
+  "1986-ahsme-14": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with b, c, d, e, f, g = 1, 2, 1, 3, 1, 5: one meter is 1/5 jump = 3/5 hop = 6/5 skips."
+  },
+  "1986-ahsme-18": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: 1.5 * 2 = 3."
+  },
+  "1986-ahsme-24": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both polynomials were divided: the quotients are x^2 + 2x + 5 and 3x^2 + 6x + 1."
+  },
+  "1986-ahsme-25": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The sum was computed directly: 8204.",
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1986"
+    ]
+  },
+  "1986-ahsme-27": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates for arc AD = 40 degrees: alpha = 40 degrees and CD^2/AB^2 = cos^2(40)."
+  },
+  "1986-ahsme-28": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With cosines: AO = 1/cos(36), AQ = 2 tan(36) sin(72), and the sum is 4.000."
+  },
+  "1986-ahsme-30": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Iterating x -> (x + 17/x)/2 from several starts always tends to plus or minus sqrt(17), so there is no other cycle of length 4."
+  },
+  "1985-ahsme-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "12 - (13 - 5) = 4."
+  },
+  "1985-ahsme-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2/5 divided by 3/5 is 2/3."
+  },
+  "1985-ahsme-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with a = 12, b = 10, c = 3, d = 1."
+  },
+  "1985-ahsme-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The table was filled by computer: 1985 is in column 2.",
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1985"
+    ]
+  },
+  "1985-ahsme-14": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With interior angles: (n - 2) * 180 < 3 * 180 + (n - 3) * 90 gives n < 7."
+  },
+  "1985-ahsme-15": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically a = 1.31607, b = 11.8447: a^b = b^a = 25.86."
+  },
+  "1985-ahsme-17": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "sqrt(3) * sqrt(6) = 4.2426."
+  },
+  "1985-ahsme-22": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "AC = 15 and AB = 10, so BC = 5."
+  },
+  "1985-ahsme-23": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The sums were computed numerically: -1, -1, 2, -1, -1."
+  },
+  "1985-ahsme-24": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The quotients (n+1)/m for the five sets are 2, 5/3, 9/4, 2, 5/2."
+  },
+  "1985-ahsme-25": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With 2, 5.23607, 0.76393: volume 8, surface 32, edges 32."
+  },
+  "1984-ahsme-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The number was computed exactly: 28 digits."
+  },
+  "1984-ahsme-14": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both roots were put back into the equation."
+  },
+  "1984-ahsme-25": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with the box 1, 2, 3."
+  },
+  "1984-ahsme-26": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates B = (0,0), C = (4,0), A = (5,12): M = (2.5, 6), E = (4, 9.6), D = (2.5, 0): areas 24 and 12."
+  },
+  "1983-ahsme-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both equations checked with x = 128, y = 8."
+  },
+  "1983-ahsme-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Argument checked by hand; the example has two points."
+  },
+  "1983-ahsme-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Shoelace formula with coordinates: 1.7320508."
+  },
+  "1983-ahsme-23": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With sin(half angle) = (18-14.6969)/(18+14.6969) the other neighbors give the same value."
+  },
+  "1983-ahsme-24": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with legs 4 + 2 sqrt(2) each: perimeter and area are both 23.314."
+  },
+  "1983-ahsme-25": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically 12^(0.27894) = 2.0000."
+  },
+  "1983-ahsme-27": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The distance from the center (10, 2.36068) to the line with slope 1/2 through the end of the shadow is 2.36068."
+  },
+  "1983-ahsme-28": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates with A = (0,0), B = (5,0), C = (0,4), E = 3/5 of the way from B to C: both areas are 6 for several F."
+  },
+  "1982-ahsme-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with x = 1."
+  },
+  "1982-ahsme-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With r = 3.27324: perimeter 16.8297 and area 16.8297."
+  },
+  "1982-ahsme-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with a = 1, b = 2, c = 9."
+  },
+  "1982-ahsme-13": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with b = 2, a = 16."
+  },
+  "1982-ahsme-14": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The line through A with slope 15/sqrt(75^2 - 15^2) is 9 away from N."
+  },
+  "1982-ahsme-16": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The unit faces of the 20 cubes that are left were counted by computer: 72."
+  },
+  "1982-ahsme-18": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Law of cosines: BD^2 = 1 + 1/3, and (2 + 4/3 - 4/3)/(2 * sqrt 2 * 2/sqrt 3) = 0.61237."
+  },
+  "1982-ahsme-22": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "cos(45) + cos(75) = sin(75) = 0.9659258."
+  },
+  "1982-ahsme-23": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The triangle 4, 5, 6 satisfies 6^2 = 4(4 + 5), so the largest angle is twice the smallest."
+  },
+  "1982-ahsme-27": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With z = iw the equation becomes real in w, so w and its conjugate are roots, which gives z and -conj(z)."
+  },
+  "1981-ahsme-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "4 - 1 = 3."
+  },
+  "1981-ahsme-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Angle CDB = 180 - 110 - 30 = 40 = angle ABD, which agrees."
+  },
+  "1981-ahsme-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For (1, 1, 2): (1/4)(5/2)(1/5)(2) = 1/4 = 1/(1*1*2)^2."
+  },
+  "1981-ahsme-11": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "81^2 + 108^2 = 135^2."
+  },
+  "1981-ahsme-12": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For q = 50 the bound is 100, and for q = 20 it is 25: 1.25 * 0.8 = 1."
+  },
+  "1981-ahsme-13": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "0.9^21 = 0.10942 and 0.9^22 = 0.09848."
+  },
+  "1981-ahsme-15": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerically with b = 10: (1/3)^0.30103 = (1/2)^0.47712 = 0.7184."
+  },
+  "1981-ahsme-17": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "f(x) + 2f(1/x) = 2/x - x + 4x - 2/x = 3x."
+  },
+  "1981-ahsme-20": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Backwards from B the angles are 82, 74, ..., which stay positive for ten reflections: 90 - 8*11 = 2."
+  },
+  "1981-ahsme-22": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Counted by computer: 76."
+  },
+  "1981-ahsme-23": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates: the distance between the centers is R - rho = 2.3094 and AP = 8."
+  },
+  "1981-ahsme-27": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computed with points on the unit circle: 0.1243557, equal to 7 sqrt(3) - 12."
+  },
+  "1981-ahsme-28": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The root of x^3 - 2x^2 - 2x - 2 is 2.91964."
+  },
+  "1981-ahsme-30": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For b = 2, x = -1 is a root of x^4 - 2x - 3, and y = 1 is a root of 3y^4 - 2y^3 - 1."
+  },
+  "1980-ahsme-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "98 < 100 < 105."
+  },
+  "1980-ahsme-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with x = 5, y = 4."
+  },
+  "1980-ahsme-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "360 - 240 = 120."
+  },
+  "1980-ahsme-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For 10, 20, 40 teeth the speeds are 4 : 2 : 1, and yz : xz : xy = 800 : 400 : 200."
+  },
+  "1980-ahsme-19": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "d = 6.12372, h = 2.44949: d^2 + 100 = (d+h)^2 + 64 = (d+2h)^2 + 16 = 137.5."
+  },
+  "1980-ahsme-21": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates B = (0,0), C = (3,0), A = (0,4): F = (0.75, 1), areas 0.5 and 2.5."
   }
 }
