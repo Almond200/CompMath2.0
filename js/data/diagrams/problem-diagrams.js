@@ -9336,4 +9336,26 @@
     const pts = { A: [0, 9], B: [3, 9], C: [6.75, 0], D: [0, 0] };
     return planeFig({ pts, polys: [["A B C D", ACC, "none", 2]], right: [["A", "D", "B"], ["D", "A", "C"]], lens: [["A", "D", "9", 1, 14]], cap: "The trapezoid ABCD with right angles at A and D.", ok: eq(Math.hypot(3.75, 9), 9.75) }, 300, 330, 34);
   })();
+
+  // ---- Utah State 2011 and 2012 -----------------------------------------------------------------
+  PROB["2011-utah-state-math-contest-junior-13"] = (() => {
+    const pts = { A: [-2.6, 1], B: [2.6, 1], C: [-2.6, -1], D: [2.6, -1] };
+    return planeFig({ pts, quiet: Object.keys(pts), segs: [["A", "B", GLD, 2], ["C", "D", GLD, 2]], circles: [[[0, 0], 1, ACC, 2]], cap: "The circle between its two parallel tangent lines.", ok: true }, 340, 180, 20);
+  })();
+  PROB["2011-utah-state-math-contest-junior-17"] = (() => {
+    const pts = { O: [0, 0], T: [0, 24], B: [7, 0], W: [0, 27], G: [18, 0], S: [0, 20], E: [Math.sqrt(625 - 400), 0] };
+    return planeFig({ pts, quiet: Object.keys(pts), segs: [["O", "W", FNT, 2], ["O", "G", FNT, 2], ["T", "B", ACC, 2.4], ["S", "E", ACC, 1.6, "5 5"]], lens: [["O", "B", "7", 1, 13], ["T", "S", "4", 1, 13]], cap: "The ladder before (solid) and after the slide (dashed).", ok: eq(Math.hypot(7, 24), 25) }, 280, 340, 30);
+  })();
+  PROB["2011-utah-state-math-contest-senior-11"] = (() => {
+    const h = Math.sqrt(3) / 2, pts = { A: [0, 1], B: [-h, -0.5], C: [h, -0.5] };
+    return planeFig({ pts, quiet: ["A", "B", "C"], polys: [["A B C", ACC, "none", 2]], circles: [[[0, 0], 1, FNT, 2]], cap: "The equilateral triangle and its circumscribed circle.", ok: eq(Math.hypot(h, 1.5), 2 * h) }, 280, 290, 22);
+  })();
+  PROB["2011-utah-state-math-contest-senior-29"] = (() => {
+    const r = 30 / 11, pts = { V: [0, 12], A: [-5, 0], B: [5, 0], P: [-r, 0], Q: [r, 0], R: [r, 2 * r], S: [-r, 2 * r] };
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["V A B", FNT, "none", 2], ["P Q R S", ACC, "none", 2]], lens: [["A", "B", "10", 1, 14]], cap: "The cone and the cylinder cut through their common axis.", ok: eq((12 - 2 * r) / r, 12 / 5) }, 280, 340, 30);
+  })();
+  PROB["2012-utah-state-math-contest-senior-7"] = (() => {
+    const s = Math.SQRT1_2, pts = { O: [0, 0], A: [-s, s], B: [s, s] };
+    return planeFig({ pts, quiet: ["O", "A", "B"], segs: [["O", "A", FNT, 1.6], ["O", "B", FNT, 1.6], ["A", "B", ACC, 2.4]], circles: [[[0, 0], 1, ACC, 2]], cap: "A circle with a chord and the arc above it.", ok: eq(Math.hypot(s, s), 1) }, 280, 290, 22);
+  })();
 })();
