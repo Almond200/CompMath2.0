@@ -12569,17 +12569,24 @@
   },
   "2019-mbmt-upper-algebra-8": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The cycle 2, 1, 2, 3 has sum 8; 2019 = 4 · 504 + 3, so 4032 + 5 = 4037.",
+    "verification": "A computer followed all 2019 steps with exact fractions: 4037.",
     "sources": [
       "https://mbmt.mbhs.edu/archive/2019/leibniz/algebra/solutions.pdf"
     ],
     "ratingReview": {
-      "previous": 1700,
+      "judged": false,
+      "previous": 2250,
       "elo": 2250,
-      "reason": "1700 to 2250. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2015-mbmt-lower-number-theory-5": {
@@ -82261,6 +82268,2016 @@
       "previous": 1610,
       "elo": 1610,
       "reason": "Keep 1610: the shortest way through the states."
+    }
+  },
+  "2019-mbmt-lower-algebra-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand by going forward again.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/descartes/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 540,
+      "elo": 540,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-lower-algebra-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand in a second way: 15 + 4 = 19 meals.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/descartes/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1060,
+      "elo": 1060,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-lower-algebra-3": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 3 + 6 = 9 and 2 + 6 = 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/descartes/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-lower-algebra-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 3 times 15 = 45.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/descartes/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1140,
+      "elo": 1140,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-lower-algebra-6": {
+    "subject": "algebra",
+    "verification": "A computer solved it as a linear program: the minimum is 27.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-lower-algebra-8": {
+    "subject": "algebra",
+    "verification": "A computer found the roots: the only real sums of two roots are 2 and -2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/descartes/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-lower-geometry-1": {
+    "subject": "geometry",
+    "verification": "Checked by hand: half of 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: one right triangle with given legs"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/descartes/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 440,
+      "elo": 440,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-lower-geometry-2": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 2 times 2.5 = 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/descartes/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 850,
+      "elo": 850,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-lower-geometry-4": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the hour hand is at 262.5 and 277.5 degrees, the minute hand sweeps from 270 to 90 degrees.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/descartes/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1310,
+      "elo": 1310,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-lower-geometry-5": {
+    "subject": "geometry",
+    "verification": "Computed the radius of the circle in the gap: 9.91, larger than 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the radii 1, 10 and 100 can't be drawn well, and the outer circle is the answer"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/descartes/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-lower-geometry-6": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the vertices of the square have the heights 0, 1/root 5, 2/root 5 and 3/root 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/descartes/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1550,
+      "elo": 1550,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-lower-geometry-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 4 + 12 = 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/descartes/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-lower-counting-3": {
+    "subject": "number theory",
+    "verification": "A computer tested all of them: 2 of 13.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/descartes/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1140,
+      "elo": 1140,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-lower-counting-6": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 63 ways to break at least one friendship: 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/descartes/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-lower-counting-7": {
+    "subject": "combinatorics",
+    "verification": "A computer compared all 90 colorings under the 24 symmetries: 6 classes, and 9 with rotations only.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-lower-counting-8": {
+    "subject": "combinatorics",
+    "verification": "A computer did 501 steps: the probability is 0.44444444.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/descartes/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-lower-number-theory-3": {
+    "subject": "number theory",
+    "verification": "Checked by hand with all six squares.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/descartes/nt/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1060,
+      "elo": 1060,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-lower-number-theory-5": {
+    "subject": "number theory",
+    "verification": "A computer tested the years from 2019 on: 2044 is the first.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/descartes/nt/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-lower-number-theory-8": {
+    "subject": "number theory",
+    "verification": "A computer tested all a below 2310: the smallest sum is 215 with b - a = 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/descartes/nt/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-upper-algebra-6": {
+    "subject": "combinatorics",
+    "verification": "Compared as logarithms: both sides give 14438.411443.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2010,
+      "elo": 2010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-upper-algebra-7": {
+    "subject": "algebra",
+    "verification": "A computer computed nine nested roots: 5.23596, close to 5.23607.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-upper-geometry-7": {
+    "subject": "geometry",
+    "verification": "Computed with numbers: the areas are 7.8904 and 24.1096, together 32.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/leibniz/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2010,
+      "elo": 2010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-upper-geometry-8": {
+    "subject": "geometry",
+    "verification": "Checked by hand for f^2: the height y goes to (4y^2 - 1)/(8y), and the only points that return are the two equilateral ones.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the problem becomes a calculation with one angle"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/leibniz/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2260,
+      "elo": 2260,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-upper-counting-8": {
+    "subject": "combinatorics",
+    "verification": "A computer simulated one million roads: 6.3315 on average.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/leibniz/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2180,
+      "elo": 2180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-mbmt-upper-number-theory-8": {
+    "subject": "number theory",
+    "verification": "A computer tested shifts in steps of 1/60 for the 3-4-5 rotation: the largest gap is 0.3162278.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/leibniz/nt/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2260,
+      "elo": 2260,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-lower-algebra-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the list 4, 7, 10, 13.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/cantor/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 850,
+      "elo": 850,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-lower-algebra-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the differences: 24 - 10 + 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/cantor/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 850,
+      "elo": 850,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-lower-algebra-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 50 + 5 = 55.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/cantor/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 970,
+      "elo": 970,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-lower-algebra-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand: a cake of 200 grams has 60 grams of frosting, 50 + 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/cantor/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-lower-algebra-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 70 + 385 = 455.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/cantor/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1550,
+      "elo": 1550,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-lower-algebra-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 25/6 + 17/6 = 7, twice the average 3.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1310,
+      "elo": 1310,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-lower-algebra-7": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 36 seconds per hour times 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/cantor/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1550,
+      "elo": 1550,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-lower-geometry-1": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 2 pi times 3 = 6 pi.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: two formulas for one circle"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/cantor/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 850,
+      "elo": 850,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-lower-geometry-2": {
+    "subject": "geometry",
+    "verification": "Checked by hand with B = 0, A = -6 and C = 11 or -11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the two orders of the points are the answer"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/cantor/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 850,
+      "elo": 850,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-lower-geometry-3": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 7 times 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/cantor/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 970,
+      "elo": 970,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-lower-geometry-4": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 12 + 6 + 1 = 19.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: only the number of corners matters"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/cantor/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1060,
+      "elo": 1060,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-lower-geometry-5": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 300/60 = 50/10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/cantor/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-lower-geometry-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand: (1 + root 2) times root 2 = 2 + root 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/cantor/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-lower-counting-2": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand by listing the faces.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/cantor/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 970,
+      "elo": 970,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-lower-counting-3": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand with the four cases.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/cantor/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-lower-number-theory-2": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 9 - 8 = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 970,
+      "elo": 970,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-lower-number-theory-3": {
+    "subject": "number theory",
+    "verification": "Checked by hand with the squares 0, 1, 4, 9, 16: 23 - s and 24 - s are never squares.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/cantor/nt/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1060,
+      "elo": 1060,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-lower-number-theory-8": {
+    "subject": "number theory",
+    "verification": "A computer tested the numbers in order: 500 is the first.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/cantor/nt/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-upper-algebra-5": {
+    "subject": "geometry",
+    "verification": "A computer found the roots 6.3117, 2 and 1.1882.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/gauss/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-upper-geometry-7": {
+    "subject": "geometry",
+    "verification": "Computed with coordinates: 0.1297565.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/gauss/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-upper-geometry-8": {
+    "subject": "geometry",
+    "verification": "Computed with numbers: a^2 = 1533, and OH = 4.0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-upper-counting-7": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all orders: 288.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2010,
+      "elo": 2010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-upper-counting-8": {
+    "subject": "combinatorics",
+    "verification": "A computer searched all tilings: the least number of pieces is 28, with 12 strips of three and 16 of four.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-upper-number-theory-1": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 24 + 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2018/gauss/nt/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-mbmt-upper-number-theory-8": {
+    "subject": "number theory",
+    "verification": "A computer found the gcd of all 99 numbers: 4686.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-lower-algebra-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 7/8 + 1/8 = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 440,
+      "elo": 440,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-lower-algebra-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 30/6 = 20/4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 440,
+      "elo": 440,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-lower-algebra-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 1000/5 times 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1140,
+      "elo": 1140,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-lower-algebra-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 140 + 54 = 194.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-lower-algebra-7": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 25 miles at 30 miles per hour take 50 minutes.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-lower-algebra-8": {
+    "subject": "algebra",
+    "verification": "A computer followed the lengths: 1024 on day 10, then 1638.4 and 2048 on day 11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1550,
+      "elo": 1550,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-lower-geometry-1": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 6 + 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: two points on the x-axis"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 500,
+      "elo": 500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-lower-geometry-3": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 81 times 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: one cube with a given volume"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 850,
+      "elo": 850,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-lower-geometry-6": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 3 times 2/9 = 2/3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: one square"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1140,
+      "elo": 1140,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-lower-geometry-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 3 times 4 = 5 times 2.4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1140,
+      "elo": 1140,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-lower-geometry-8": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: the distances of the example are root 2, 2 and 2 root 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1740,
+      "elo": 1740,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-lower-counting-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 303 + 297.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 440,
+      "elo": 440,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-lower-counting-2": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: 1 - 3/10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 850,
+      "elo": 850,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-lower-counting-5": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand in a second way: 3/4 times 2/3 = 1/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1060,
+      "elo": 1060,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-lower-counting-7": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: 9 choices for a times 10 for b.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1310,
+      "elo": 1310,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-lower-counting-8": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand with the plan and the bound: both are 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1550,
+      "elo": 1550,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-lower-number-theory-1": {
+    "subject": "number theory",
+    "verification": "Checked by hand by testing 11, 12, 13.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/nt/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 500,
+      "elo": 500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-lower-number-theory-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 5, 7, 11, 19, 35, 67 minus 3 are 2, 4, 8, 16, 32, 64.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/nt/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 970,
+      "elo": 970,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-upper-algebra-6": {
+    "subject": "geometry",
+    "verification": "A computer added all points: 2117.5 pi.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: there are 120 circles, and only a sum is needed"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2010,
+      "elo": 2010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-upper-algebra-8": {
+    "subject": "algebra",
+    "verification": "A computer found the roots and multiplied: -67.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-upper-geometry-3": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the triangle 3, 174, 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/pascal/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-upper-geometry-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 9 + 27 = 36.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the picture that helps is the unfolded cone, which is the first step of the solution"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/pascal/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-upper-geometry-8": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: the area of the square is 4 and that of the circle pi.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/pascal/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-upper-counting-4": {
+    "subject": "combinatorics",
+    "verification": "A computer went through all 1330 choices: 73/95.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/pascal/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-upper-counting-6": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 1024 rows: 55/64.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/pascal/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1830,
+      "elo": 1830,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-upper-counting-7": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand for one set: 2 choices for each element.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/pascal/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-upper-counting-8": {
+    "subject": "combinatorics",
+    "verification": "A computer counted column by column: 720.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/pascal/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-upper-number-theory-4": {
+    "subject": "number theory",
+    "verification": "A computer searched all ways from 1 on: 16 steps.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/pascal/nt/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1830,
+      "elo": 1830,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-mbmt-upper-number-theory-6": {
+    "subject": "number theory",
+    "verification": "A computer tested all 10000 pairs: 1/2000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/pascal/nt/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-mbmt-lower-algebra-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 4 + 4 + 2 + 2 + 2 + 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/euclid/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 440,
+      "elo": 440,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-mbmt-lower-algebra-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand from left to right.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/euclid/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 850,
+      "elo": 850,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-mbmt-lower-algebra-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 40 + 48 = 88.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/euclid/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 970,
+      "elo": 970,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-mbmt-lower-algebra-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 305/32 - 113/32 = 192/32 = 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/euclid/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1740,
+      "elo": 1740,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-mbmt-lower-geometry-1": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 6 times 4 = 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: one rectangle"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/euclid/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 500,
+      "elo": 500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-mbmt-lower-geometry-2": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 16 + 9 = 25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/euclid/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 850,
+      "elo": 850,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-mbmt-lower-counting-2": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand with both ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/euclid/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 850,
+      "elo": 850,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-mbmt-upper-algebra-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the whole list.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/lobachevsky/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1310,
+      "elo": 1310,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-mbmt-upper-algebra-4": {
+    "subject": "number theory",
+    "verification": "Checked by hand with the four sequences.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/lobachevsky/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-mbmt-upper-algebra-7": {
+    "subject": "algebra",
+    "verification": "A computer added one million terms: 1.041665, close to 1.041667.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/lobachevsky/algebra/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-mbmt-upper-geometry-8": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 144/2 = 72 = 8 times 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/lobachevsky/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-mbmt-upper-counting-1": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: 9 + 4 = 13 of 25 pairs.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/lobachevsky/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-mbmt-upper-counting-4": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand by the kinds of repeats: 210 + 360 + 45 + 90 + 10 = 715.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/lobachevsky/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-mbmt-upper-counting-8": {
+    "subject": "combinatorics",
+    "verification": "A computer simulated three million rounds: 0.3245, close to 0.3241.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/lobachevsky/counting/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
     }
   }
 }

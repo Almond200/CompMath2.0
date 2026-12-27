@@ -8296,6 +8296,85 @@
     return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C", DIM, ACCS]], segs: [["B", "D", ACC, 1.8], ["D", "E", GLD, 1.8]], right: [["D", "B", "E"]], lens: [["A", "B", "3", 1, 12], ["B", "D", "3", 1, 11]], cap: "BC = 4 and AC = 5.", ok: eq(dist(B, D), 3) && eq(inner(sub(B, D), sub(E, D)), 0) }, 450, 350);
   })();
 
+  // ---- MBMT 2016 to 2019 ------------------------------------------------------------------------
+
+  PROB["2019-mbmt-lower-geometry-2"] = PROB["2019-mbmt-upper-geometry-1"] = (() => {
+    const v = k => onC([0, 0], 2.5, 120 - 60 * k), A = v(0), B = v(1), C = v(2), D = v(3), E = v(4), F = v(5);
+    return planeFig({ pts: { A, B, C, D, E, F }, polys: [["A B C D E F", DIM, ACCS]], segs: [["A", "D", GLD, 1.9]], lens: [["A", "D", "5", 1, 12]], cap: "", ok: eq(dist(A, D), 5) }, 400, 380);
+  })();
+
+  PROB["2019-mbmt-lower-geometry-4"] = PROB["2019-mbmt-upper-geometry-3"] = (() => {
+    const O = [0, 0], num = [12, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], h = m => onC(O, 6, 90 - m / 2), sec = (r, a, b, n) => [O, ...Array.from({ length: n + 1 }, (_, i) => onC(O, r, a + (b - a) * i / n))];
+    return planeFig({ pts: { O, x: [-11.6, -11.6], y: [11.6, 11.6] }, quiet: ["O", "x", "y"], circles: [[O, 11.5, FNT, 1.6]], more: at => [poly(sec(10, 0, 180, 48).map(at), ACC, 1.7, ACCS), poly(sec(6, 90 - 262.5, 90 - 277.5, 8).map(at), GLD, 1.7, GLDS), ...num.map((n, i) => txt(add(at(onC(O, 10.7, 90 - 30 * i)), [0, 4]), String(n), FNT, 12))], cap: "Blue: the minute hand. Gold: the hour hand.", ok: eq(dist(O, h(525)), 6) }, 400, 420);
+  })();
+
+  PROB["2019-mbmt-lower-geometry-6"] = (() => {
+    const d = 1 / Math.sqrt(5), A = [0, 0], B = [2 * d, d], C = [d, 3 * d], D = [-d, 2 * d], L = [0, 1, 2, 3];
+    const pts = { a: A, b: B, c: C, d: D }; L.forEach(k => { pts["l" + k] = [-0.85, k * d]; pts["r" + k] = [1.3, k * d]; });
+    return planeFig({ pts, quiet: Object.keys(pts), segs: L.map(k => ["l" + k, "r" + k, FNT, 1.6]), polys: [["a b c d", ACC, ACCS]], lens: [["a", "b", "1", 1, 12]], cap: "The four lines are equally spaced.", ok: eq(dist(A, B), 1) && eq(dist(B, C), 1) }, 440, 330);
+  })();
+
+  PROB["2019-mbmt-lower-geometry-7"] = PROB["2019-mbmt-upper-geometry-4"] = (() => {
+    const w = 2 * Math.sqrt(3), A = [0, 2], B = [0, 0], C = [w, 0], D = [w, 2], q = (O, a) => [O, ...Array.from({ length: 25 }, (_, i) => onC(O, 2, a + 90 * i / 24))];
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C D", DIM, GLDS]], more: at => [poly(q(A, -90).map(at), ACC, 1.8, ACCS), poly(q(C, 90).map(at), ACC, 1.8, ACCS)], lens: [["A", "B", "2", -1, 12]], cap: "The two quarter circles touch each other.", ok: eq(dist(A, C), 4) }, 470, 320);
+  })();
+
+  PROB["2019-mbmt-upper-geometry-7"] = (() => {
+    const D = [0, 0], A = [-3.4, 3.1], C = [6.5, -1.8], B = [-1.6, -2.7];
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C", DIM], ["A D C", ACC, ACCS]], segs: [["B", "D", GLD, 1.8]], lens: [["A", "D", "6", 1, 11], ["B", "D", "4", 1, 11], ["C", "D", "16", 1, 12]], cap: "The blue triangle has area 48. Not to scale.", ok: true }, 500, 340);
+  })();
+
+  PROB["2018-mbmt-lower-geometry-3"] = (() => {
+    const A = [0, 0], B = [9, 0], C = [7.2, 6], D = [2.2, 6], H = [2.2, 0];
+    return planeFig({ pts: { a: A, b: B, c: C, d: D, h: H }, quiet: ["a", "b", "c", "d", "h"], polys: [["a b c d", DIM, ACCS]], segs: [["d", "h", GLD, 1.7]], right: [["h", "b", "d"]], lens: [["c", "d", "5", 1, 12], ["d", "h", "12", 1, 14], ["a", "b", "?", 1, 13]], cap: "Not to scale", ok: eq(dist(C, D), 5) }, 420, 320);
+  })();
+
+  PROB["2018-mbmt-lower-geometry-5"] = (() => {
+    const T = [0, 300], b = [0, 0], W = [100, 90], w = [100, 0], X = [100 + 100 * 90 / 210, 0], g = [-15, 0], G = [185, 0];
+    return planeFig({ pts: { t: T, b, W, w, X, g, G }, quiet: ["t", "b", "W", "w", "g", "G"], names: { X: "X" }, segs: [["g", "G", FNT, 1.6], ["b", "t", DIM, 3], ["w", "W", DIM, 3], ["t", "X", GLD, 1.8]], lens: [["b", "w", "50 ft", 1, 14], ["w", "X", "a", 1, 14], ["b", "t", "300 ft", -1, 24], ["w", "W", "50 ft", -1, 20]], cap: "The line of sight just clears the wall. Not to scale.", ok: true }, 400, 420);
+  })();
+
+  PROB["2018-mbmt-lower-geometry-7"] = PROB["2018-mbmt-upper-geometry-3"] = (() => {
+    const x = 2.7, A = [0, 1], B = [0, 0], C = [x, 0], D = [x, 1], E = [1, 0], F = [x, 1 - x];
+    return planeFig({ pts: { A, B, C, D, E, F }, polys: [["A B C D", DIM, ACCS]], segs: [["A", "F", GLD, 1.8], ["D", "F", FNT, 1.6]], lens: [["A", "B", "1", -1, 12]], place: { E: [-8, 14], C: [14, 4] }, cap: "AF cuts the angle at A in half. Not to scale.", ok: eq(dist(D, F), x) }, 400, 400);
+  })();
+
+  PROB["2018-mbmt-upper-algebra-5"] = (() => {
+    const W = 10, H = 9, x = 1.7, c = [[0, 0], [W - x, 0], [W - x, H - x], [0, H - x]];
+    return planeFig({ pts: { a: [0, 0], b: [W, 0], c: [W, H], d: [0, H], p: [0, x], q: [x, 0], r: [W - x, 0], s: [W, x] }, quiet: ["a", "b", "c", "d", "p", "q", "r", "s"], more: at => [poly([[0, 0], [W, 0], [W, H], [0, H]].map(at), DIM, 1.8, ACCS), ...c.map(([u, v]) => poly([[u, v], [u + x, v], [u + x, v + x], [u, v + x]].map(at), GLD, 1.6, "var(--bg-card)")), ...[[[x, x], [W - x, x]], [[x, H - x], [W - x, H - x]], [[x, x], [x, H - x]], [[W - x, x], [W - x, H - x]]].map(([u, v]) => seg(at(u), at(v), FNT, 1.4, "5 4"))], lens: [["a", "b", "10", 1, 14], ["d", "a", "9", 1, 13], ["r", "b", "x", -1, 11]], cap: "Cut out the gold squares and fold along the dashed lines.", ok: true }, 420, 420);
+  })();
+
+  PROB["2018-mbmt-upper-geometry-7"] = (() => {
+    const A = [-1, 0], B = [1, 0], C = [0, Math.sqrt(3)], y = 1 / Math.sqrt(3), D = [-Math.sqrt(1 - y * y), y];
+    return planeFig({ pts: { A, B, C, D }, circles: [[[0, 0], 1, DIM, 1.8]], polys: [["A B C", DIM], ["C A D", ACC, ACCS]], place: { D: [-14, -4], A: [-12, 4] }, cap: "CD touches the circle at D. The triangle has side 2.", ok: eq(dist(C, D), Math.sqrt(2)) }, 380, 430);
+  })();
+
+  PROB["2018-mbmt-upper-geometry-8"] = (() => {
+    const A = [0, 0], B = [37, 0], C = [20.5, 20.5 * Math.sqrt(3)], O = circumcenterOf(A, B, C), H = sub(add(add(A, B), C), mul(O, 2)), hb = foot(B, A, C), hc = foot(C, A, B);
+    return planeFig({ pts: { A, B, C, H, O, p: hb, q: hc }, quiet: ["p", "q"], polys: [["A B C", DIM, ACCS]], segs: [["B", "p", FNT, 1.5], ["C", "q", FNT, 1.5], ["O", "H", GLD, 2.2]], right: [["p", "B", "A"], ["q", "C", "A"]], arcs: [["A", "B", "C", 24, "60°"]], lens: [["A", "B", "37", 1, 13], ["A", "C", "41", 1, 14]], place: { H: [12, -8], O: [-10, 16] }, cap: "", ok: eq(dist(A, C), 41) }, 420, 420);
+  })();
+
+  PROB["2017-mbmt-lower-geometry-7"] = (() => {
+    const A = [0, 0], C = [5, 0], B = [1.8, 2.4], H = [1.8, 0];
+    return planeFig({ pts: { A, B, C, H }, polys: [["A B C", DIM, ACCS]], segs: [["B", "H", GLD, 1.8]], right: [["H", "B", "C"]], lens: [["A", "B", "3", 1, 12], ["B", "C", "4", 1, 12]], cap: "AC = 5.", ok: eq(dist(A, B), 3) && eq(dist(B, C), 4) }, 470, 290);
+  })();
+
+  PROB["2017-mbmt-upper-geometry-3"] = (() => {
+    const t = Math.PI / 180, B = [0, 2.2], A = [-2.2 / Math.tan(33 * t), 0], C = [2.2 / Math.tan(33 * t), 0], D = [-2.2 * Math.tan(19 * t), 0], E = [2.2 * Math.tan(19 * t), 0];
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C", DIM, ACCS]], segs: [["B", "D", ACC, 1.8], ["B", "E", GLD, 1.8]], cap: "AB = BC. BD and BE cut the angle at B into three equal parts.", ok: eq(dist(A, B), dist(C, B)) }, 480, 280);
+  })();
+
+  PROB["2016-mbmt-lower-geometry-2"] = (() => {
+    const p = [[0, 0], [0, -3], [-2, -3], [-2, 4], [3, 4]];
+    return planeFig({ pts: { a: p[0], b: p[1], c: p[2], d: p[3], e: p[4] }, quiet: ["a", "b", "c", "d", "e"], segs: [["a", "b", ACC, 2], ["b", "c", ACC, 2], ["c", "d", ACC, 2], ["d", "e", ACC, 2], ["a", "e", GLD, 2]], more: at => [dot(at(p[0])), dot(at(p[4])), txt(add(at(p[0]), [22, 5]), "start", DIM, 13), txt(add(at(p[4]), [18, 5]), "end", DIM, 13)], lens: [["a", "b", "3", 1, 11], ["b", "c", "2", -1, 12], ["c", "d", "7", 1, 12], ["d", "e", "5", 1, 12]], cap: "", ok: true }, 360, 430, 40);
+  })();
+
+  PROB["2016-mbmt-upper-geometry-8"] = (() => {
+    const w = 9, h = 3.5, q = Math.sqrt(2 * w * h), A = [0, 0], D = [w, 0], C = [w, -h], B = [0, -h], G = [w - Math.sqrt(q * q - h * h), -h], u = mul(sub(G, D), 1 / q), n = [u[1], -u[0]], z = inner(sub(A, D), n) > 0 ? 1 : -1;
+    const E = add(D, add(mul(n, z * q / 2), mul(u, q * Math.cos(Math.PI / 6)))), F = add(E, sub(G, D));
+    return planeFig({ pts: { A, B, C, D, E, F, G }, polys: [["A B C D", DIM], ["D E F G", ACC, ACCS]], lens: [["C", "D", "8", 1, 13], ["B", "C", "9", 1, 13]], arcs: [["F", "E", "G", 26, "30°"]], place: { G: [4, 17], B: [-12, 0] }, cap: "A lies on EF, and G lies on BC. Not to scale.", ok: eq(dist(D, E), dist(D, G)) && eq((A[0] - E[0]) * (F[1] - E[1]) - (A[1] - E[1]) * (F[0] - E[0]), 0) }, 520, 330);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
