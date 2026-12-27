@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Brief solutions for the AHSME from 1980 to 1992 (Claude, 2026-12-27; asked for by the owner).** The 115 AHSME problems of these years that had a solution neither on their page nor in a lesson now have a brief one, with a Mark your mistake follow-up. Every answer was solved again and checked; no key changed. Cards were changed where the solution uses others.
+
 **Brief solutions for BMT (Claude, 2026-12-27; asked for by the owner).** All 83 BMT problems that had a solution neither on their page nor in a lesson now have a brief one, with a Mark your mistake follow-up. Every answer was solved again and checked, most by computation; no key changed. The official solutions could not be opened from here, so these are solved without them. For the problems with two accepted answers, the solution explains both. Two stay without a settled answer, and their solutions say why: 2025 Algebra 10 and 2022 Geometry 9. Cards were changed on 15 problems where the solution uses others.
 
 **Brief solutions for HMMT November 2011 to 2020; HMMT is done (Claude, 2026-12-26; asked for by the owner).** 66 problems have a brief solution, a Mark your mistake follow-up and a register entry; every key was checked by computation and none was wrong. With this, every HMMT problem that had no solution anywhere has one, 525 in all. The five 2014 November Theme problems about townspeople and goons now print the rules of the game, which were missing, and problem 5 no longer shows a drawing of a parabola that belongs to the next problem.
