@@ -26016,26 +26016,25 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2019-calgary-junior-math-contest-8": {
-    "insight": "The three conditions force N to be divisible by small numbers. Search only among those.",
-    "check": "36 works, since 37, 19 and 13 are primes. Any valid N earns credit.",
+    "practiceCard": "divisibility-rules",
+    "insight": "First find out by which number N must be divisible, then test few numbers.",
+    "check": "12 itself is a multiple of 12.",
     "diagnostic": {
-      "question": "Which step in finding N needs practice?",
+      "question": "Which step in finding a number N needs practice?",
       "choices": {
         "starting": {
-          "label": "Finding what N is divisible by",
-          "task": "Decide what N + 2 and N + 3 say about N."
-        },
-        "concept": {
-          "label": "Using remainders modulo 4",
-          "task": "The number half of N + 2 is an odd prime. Find what that means for N."
+          "label": "Divisible",
+          "task": "By which numbers must N be divisible?",
+          "card": "divisibility-rules"
         },
         "carelessness": {
-          "label": "Testing all three conditions",
-          "task": "Check each candidate completely before you stop."
+          "label": "Test",
+          "task": "Test the multiples in order.",
+          "card": "layer-by-layer-search"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find another N below 200."
+          "task": "Find the next one after 540."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -29407,23 +29406,23 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-calgary-junior-math-contest-7": {
     "practiceCard": "percent-change",
-    "insight": "The second change is taken from a smaller number, so the two changes do not cancel.",
-    "check": "100 becomes 80, and 80 becomes 96.",
+    "insight": "The second 20 percent is taken from a smaller number.",
+    "check": "100, 80, 96.",
     "diagnostic": {
       "question": "Which step in finding the percentage needs practice?",
       "choices": {
         "starting": {
-          "label": "Starting from 100",
-          "task": "Do both changes to the number 100.",
+          "label": "Factors",
+          "task": "Write both changes as factors.",
           "card": "percent-change"
         },
-        "recognition": {
-          "label": "Seeing why it is not 100%",
-          "task": "Compare 20% of 100 with 20% of 80."
+        "carelessness": {
+          "label": "Multiply",
+          "task": "What is the product as a percentage?"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Multiply the two factors 0.8 and 1.2."
+          "task": "Does the order of the two changes matter?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -29459,23 +29458,23 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-calgary-junior-math-contest-2": {
     "practiceCard": "percent-change",
-    "insight": "The price goes from 110% to 90% of the original, so the 10 dollars are 20% of it.",
-    "check": "50 becomes 55, then 45, which is 90% of 50.",
+    "insight": "10 dollars are the difference between 110 and 90 percent.",
+    "check": "50, 55, 45, and 45 is 90 percent of 50.",
     "diagnostic": {
       "question": "Which step in finding the original price needs practice?",
       "choices": {
         "starting": {
-          "label": "Naming the original price",
-          "task": "Write the price after each step with p.",
+          "label": "The changes",
+          "task": "Write the new price with p.",
           "card": "percent-change"
         },
-        "recognition": {
-          "label": "Comparing percentages of one number",
-          "task": "Say what percentage of the original the 10 dollars are."
+        "carelessness": {
+          "label": "Compare",
+          "task": "How many percent are 10 dollars?"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Start from 100 dollars, see what happens, and adjust."
+          "task": "What if the final price were the original price?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -149838,6 +149837,3320 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "What is the probability if all three choose from 0 to 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-calgary-junior-math-contest-1": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "The second fraction must fill up what is missing to 1.",
+    "check": "2/3 + 3/9 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Missing",
+          "task": "What is missing to 1 after 2/3?"
+        },
+        "carelessness": {
+          "label": "Equal fractions",
+          "task": "Write it with the top number 3.",
+          "card": "setting-up-proportions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is N in 3/4 + 4/N = 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-calgary-junior-math-contest-2": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Add the angles of both triangles together.",
+    "check": "50 + 60 + 70 = 180 and 80 + 90 + 10 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the sixth angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both triangles",
+          "task": "What do all six angles add up to?",
+          "card": "polygon-angle-sums"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Add the known angles and subtract."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the sixth angle be with three triangles and eight angles of 65 degrees?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-calgary-junior-math-contest-3": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Count full groups and the keys left over.",
+    "check": "On Earth there are 52 white keys, and 52 = 7 times 7 + 3.",
+    "diagnostic": {
+      "question": "Which step in finding the number of keys needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Groups",
+          "task": "How many keys repeat?",
+          "card": "periodic-sequences"
+        },
+        "carelessness": {
+          "label": "The end",
+          "task": "How many keys are left over at the end? Which number fits?",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the highest key were E?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-calgary-junior-math-contest-4": {
+    "practiceCard": "digit-occurrences",
+    "insight": "The digit 1 is used up first, since all ages from 10 to 19 need it.",
+    "check": "The 12 uses are 1, 10, 11, 11, 12, ..., 19.",
+    "diagnostic": {
+      "question": "Which step in finding the birthday needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One digit",
+          "task": "How many times can each digit be used in all?"
+        },
+        "recognition": {
+          "label": "The digit 1",
+          "task": "Count its uses birthday by birthday.",
+          "card": "digit-occurrences"
+        },
+        "carelessness": {
+          "label": "Used up",
+          "task": "At which age is a 1 missing?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "At which age would it happen with 8 uses per candle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-calgary-junior-math-contest-5": {
+    "practiceCard": "percent-change",
+    "insight": "Multiply the factors; three times as large means 200 percent more.",
+    "check": "A 1 by 2 rectangle becomes 2 by 3: from 2 to 6.",
+    "diagnostic": {
+      "question": "Which step in finding the increase needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors",
+          "task": "By which factor does each side grow?",
+          "card": "percent-change"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Multiply, then turn the factor into an increase."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if both sides grow by 50 percent?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-calgary-junior-math-contest-6": {
+    "practiceCard": "weighted-average",
+    "insight": "Average cost is all the money divided by all the oranges.",
+    "check": "It is closer to 25 cents, since more oranges were bought at that price.",
+    "diagnostic": {
+      "question": "Which step in finding the average cost needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Oranges",
+          "task": "How many oranges does she get each day?"
+        },
+        "carelessness": {
+          "label": "Average",
+          "task": "Divide all the money by all oranges.",
+          "card": "weighted-average"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if she had bought 12 oranges on each day?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-calgary-junior-math-contest-8": {
+    "practiceCard": "simulate-the-process",
+    "insight": "Only the coffee needs to be followed, since it is never refilled.",
+    "check": "3/8 + 5/8 = 1 full cup.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First step",
+          "task": "How much coffee is left after the first drink?"
+        },
+        "recognition": {
+          "label": "Second drink",
+          "task": "Which part of the coffee does he drink now?",
+          "card": "simulate-the-process"
+        },
+        "carelessness": {
+          "label": "Milk",
+          "task": "How much milk is in the full cup at the end?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio if he does the last step once more?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-calgary-junior-math-contest-9": {
+    "practiceCard": "trapezoid-parallelogram-areas",
+    "insight": "The height cuts off a 6-8-10 triangle.",
+    "check": "The diagonals are 2 root 10 and 6 root 10, half of their product is 60.",
+    "diagnostic": {
+      "question": "Which step in finding AC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Height",
+          "task": "Find the height from the area.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "recognition": {
+          "label": "The foot",
+          "task": "Where does the height from A meet DC?"
+        },
+        "carelessness": {
+          "label": "The diagonal",
+          "task": "Find AC with a right triangle.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is the other diagonal?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-calgary-junior-math-contest-1": {
+    "practiceCard": "coins-and-prices",
+    "insight": "Start with the amount 4 cents, which needs four coins.",
+    "check": "6, 7, 8, 9 are 5 + 1, ..., 5 + 4 and 10 = 5 + 5.",
+    "diagnostic": {
+      "question": "Which step in counting the coins needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small amounts",
+          "task": "Which coins do you need for 4 cents?",
+          "card": "coins-and-prices"
+        },
+        "recognition": {
+          "label": "Five coins",
+          "task": "Why are five coins not enough?"
+        },
+        "carelessness": {
+          "label": "Six coins",
+          "task": "Which sixth coin helps? Test all amounts.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many coins do you need for all amounts up to 25 cents?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-calgary-junior-math-contest-3": {
+    "practiceCard": "tangent-circles",
+    "insight": "Sort the circles by whether the given circle is outside or inside.",
+    "check": "In general two lines and a circle inside one angle, touching neither line, have 4 such circles.",
+    "diagnostic": {
+      "question": "Which step in counting the circles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One angle",
+          "task": "In which of the four angles can the circles be?"
+        },
+        "recognition": {
+          "label": "Outside",
+          "task": "How many circles touch the given one from outside?",
+          "card": "tangent-circles"
+        },
+        "carelessness": {
+          "label": "Around it",
+          "task": "How many contain it and touch it?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the given circle touches one of the lines?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-calgary-junior-math-contest-5": {
+    "practiceCard": "circle-basics",
+    "insight": "Read the diameter of the circle from the height of the rectangle.",
+    "check": "5 pi is about 15.7, a little less than the diameter.",
+    "diagnostic": {
+      "question": "Which step in finding l needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The circle",
+          "task": "What is its radius?",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Equal areas",
+          "task": "Write the area of the rectangle with l and solve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio of the perimeters?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-calgary-junior-math-contest-6": {
+    "practiceCard": "linear-elimination",
+    "insight": "What he gains must be equal to what he loses.",
+    "check": "6 days give 24 dollars and 24 days cost 24 dollars.",
+    "diagnostic": {
+      "question": "Which step in counting the days needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two kinds",
+          "task": "How many days are there without homework?"
+        },
+        "carelessness": {
+          "label": "Balance",
+          "task": "Set gain and loss equal.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if he had 10 dollars more in the end?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-calgary-junior-math-contest-7": {
+    "practiceCard": "joined-shapes-perimeter",
+    "insight": "Every new square makes the perimeter 2 cm longer.",
+    "check": "From 9 to 15 squares: 20 + 6 times 2 = 32.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One more square",
+          "task": "How does the perimeter change?"
+        },
+        "carelessness": {
+          "label": "Count on",
+          "task": "Go from 9 squares to 15.",
+          "card": "joined-shapes-perimeter"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many squares have a perimeter of 100 cm?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-calgary-junior-math-contest-8": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Find the length of the pattern, then the remainder.",
+    "check": "The 2001st finger is a thumb again.",
+    "diagnostic": {
+      "question": "Which step in finding the finger needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The pattern",
+          "task": "After how many fingers are you back at the thumb and go up again?",
+          "card": "periodic-sequences"
+        },
+        "carelessness": {
+          "label": "Remainder",
+          "task": "Divide 2005 by this number.",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which finger is number 1000?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-calgary-junior-math-contest-9": {
+    "practiceCard": "incircle-tangent-lengths",
+    "insight": "Each side is a sum of two tangent lengths, and every length appears once in each pair of opposite sides.",
+    "check": "4 + 16 = 20 = 9 + 11.",
+    "diagnostic": {
+      "question": "Which step in finding the fourth side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tangents",
+          "task": "What do you know about the two tangents from one corner?",
+          "card": "incircle-tangent-lengths"
+        },
+        "carelessness": {
+          "label": "Opposite sides",
+          "task": "Compare the sums of opposite sides."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can a rectangle that is not a square have such a circle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-calgary-junior-math-contest-2": {
+    "practiceCard": "percent-change",
+    "insight": "Only the difference of the two taxes matters.",
+    "check": "125 times 1.15 = 143.75 and 125 times 1.07 = 133.75.",
+    "diagnostic": {
+      "question": "Which step in finding the price needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Difference",
+          "task": "How many percent more tax is paid in BC?"
+        },
+        "carelessness": {
+          "label": "The price",
+          "task": "10 dollars are this percentage. Find the whole.",
+          "card": "percent-change"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the difference were 6 dollars?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-calgary-junior-math-contest-3": {
+    "practiceCard": "triangle-inequality",
+    "insight": "The shortest way between two corners is the straight side.",
+    "check": "With 19 the quadrilateral is very flat, and with 1 it is almost a triangle.",
+    "diagnostic": {
+      "question": "Which step in counting the lengths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Too long",
+          "task": "When can the four sides not close?",
+          "card": "triangle-inequality"
+        },
+        "carelessness": {
+          "label": "Too short",
+          "task": "Is there a lower bound? Count."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many lengths are possible for a triangle with the sides 5.5 and 7.5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-calgary-junior-math-contest-5": {
+    "practiceCard": "several-rates",
+    "insight": "The ratio of the distances stays the same at constant speeds.",
+    "check": "600/800 = 750/1000.",
+    "diagnostic": {
+      "question": "Which step in finding the lead needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ratio",
+          "task": "Which part of Bob's distance does Carol run?",
+          "card": "several-rates"
+        },
+        "carelessness": {
+          "label": "The finish",
+          "task": "Use it for Bob's 1000 m."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where is Carol when Bob is at 900 m?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-calgary-junior-math-contest-6": {
+    "practiceCard": "averages-before-after",
+    "insight": "A score above or below the average would change the average.",
+    "check": "31 times 85 = 2635, and 2635 - 85 = 2550 = 30 times 85.",
+    "diagnostic": {
+      "question": "Which step in finding the score needs practice?",
+      "choices": {
+        "starting": {
+          "label": "No change",
+          "task": "Which score can be removed without changing the average?",
+          "card": "averages-before-after"
+        },
+        "carelessness": {
+          "label": "The average",
+          "task": "Find the average of evenly spaced numbers.",
+          "card": "averages-to-totals"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which score must be removed so that the average becomes 85.5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-calgary-junior-math-contest-7": {
+    "practiceCard": "digit-occurrences",
+    "insight": "Count up to 99 at once, then go page by page.",
+    "check": "20 + 1 + 2 + 1 = 24.",
+    "diagnostic": {
+      "question": "Which step in counting the pages needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Up to 99",
+          "task": "How many ones are there?",
+          "card": "digit-occurrences"
+        },
+        "carelessness": {
+          "label": "Page by page",
+          "task": "Go on until 24. Is the answer unique?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ones are there in a book with 200 pages?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-calgary-junior-math-contest-8": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Skip whole blocks of codes with the same first letter.",
+    "check": "The 6th code is ATMH.",
+    "diagnostic": {
+      "question": "Which step in finding the 7th code needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Blocks",
+          "task": "How many codes start with A?",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "The next block",
+          "task": "What is the first code after them?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 20th code?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-calgary-junior-math-contest-1": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Look at the sum of what was removed.",
+    "check": "9 + 9 is not allowed, and 7 would need 11.",
+    "diagnostic": {
+      "question": "Which step in finding the two numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The full sum",
+          "task": "What is the sum of all ten numbers?",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "The difference",
+          "task": "Which two numbers have this sum?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many answers are there if the sum of the rest is 40?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-calgary-junior-math-contest-2": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Divide by the length of the word.",
+    "check": "The digit sum of 2007 is 9, so it is divisible by 9.",
+    "diagnostic": {
+      "question": "Which step in finding the letter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Length",
+          "task": "How many letters repeat?",
+          "card": "periodic-sequences"
+        },
+        "carelessness": {
+          "label": "Remainder",
+          "task": "What does the remainder 0 mean?",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which letter is number 2024?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-calgary-junior-math-contest-3": {
+    "practiceCard": "calendar-problems",
+    "insight": "Go through the year, the month and the day in this order.",
+    "check": "The day 00 doesn't exist, so 02 is the first day.",
+    "diagnostic": {
+      "question": "Which step in finding the date needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The rest of 2006",
+          "task": "Are there any more such days?",
+          "card": "calendar-problems"
+        },
+        "carelessness": {
+          "label": "The next year",
+          "task": "Which year is next, and which month and day come first?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many such dates are there in 2008?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-calgary-junior-math-contest-5": {
+    "practiceCard": "circle-basics",
+    "insight": "Find the radius from the point where the arcs touch.",
+    "check": "16 - 12.57 = 3.43.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The radius",
+          "task": "Where do the two arcs touch?",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Take both quarter circles away from the square.",
+          "card": "area-by-pieces"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the radius were 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-calgary-junior-math-contest-6": {
+    "practiceCard": "small-cases-pattern",
+    "insight": "In an odd checkerboard with shaded corners the shaded squares are one more than half.",
+    "check": "The first figures have 1, 5, 13, 25 shaded squares.",
+    "diagnostic": {
+      "question": "Which step in counting the shaded squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Size",
+          "task": "What is the side of the 8th figure?",
+          "card": "small-cases-pattern"
+        },
+        "carelessness": {
+          "label": "Shaded",
+          "task": "How many of its squares are shaded?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the formula for the nth figure?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-calgary-junior-math-contest-7": {
+    "practiceCard": "small-cases-pattern",
+    "insight": "Find the pattern in A, then test it.",
+    "check": "B = 400 = 5 squared times 4 squared, as 144 = 4 squared times 3 squared.",
+    "diagnostic": {
+      "question": "Which step in finding A needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The pattern",
+          "task": "How do 4, 18, 48 come from 2, 3, 4?",
+          "card": "small-cases-pattern"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Does the next number of the pattern work?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why is the pattern always right?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-calgary-junior-math-contest-9": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The radius to C is the hypotenuse of a right triangle.",
+    "check": "7.5^2 + 16 = 72.25 = 8.5^2.",
+    "diagnostic": {
+      "question": "Which step in finding BD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The center",
+          "task": "Where is it, and what is the distance to C?"
+        },
+        "carelessness": {
+          "label": "A right triangle",
+          "task": "Write the horizontal distance with r.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is the part of AC extended that lies inside the semicircle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-calgary-junior-math-contest-6": {
+    "practiceCard": "bounded-diophantine-count",
+    "insight": "Only whole numbers of flowers count, so one equation is enough.",
+    "check": "52 + 48 = 100 petals.",
+    "diagnostic": {
+      "question": "Which step in counting the leaves needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Petals",
+          "task": "Write an equation for the petals."
+        },
+        "recognition": {
+          "label": "Whole numbers",
+          "task": "Which numbers of flowers are possible?",
+          "card": "bounded-diophantine-count"
+        },
+        "carelessness": {
+          "label": "Leaves",
+          "task": "Count the leaves."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if there were 105 petals?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-calgary-junior-math-contest-7": {
+    "practiceCard": "same-base-area-ratio",
+    "insight": "With the same height the areas are in the ratio of the bases.",
+    "check": "The other parts are 16 and 32, together 56.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lengths",
+          "task": "Which part of BE is BC?"
+        },
+        "carelessness": {
+          "label": "Areas",
+          "task": "Compare the two triangles with the same height.",
+          "card": "same-base-area-ratio"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of triangle ACE?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-calgary-junior-math-contest-9": {
+    "practiceCard": "right-triangle-inradius",
+    "insight": "The tangents from the right angle have the length 1, equal to the radius.",
+    "check": "Area = r times half of the perimeter: L^2/2 = 3 + 2 root 2, and half of the perimeter is 3 + 2 root 2.",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The radius",
+          "task": "How is it connected with the sides of a right triangle?",
+          "card": "right-triangle-inradius"
+        },
+        "recognition": {
+          "label": "The legs",
+          "task": "Find the length of a leg."
+        },
+        "carelessness": {
+          "label": "The perimeter",
+          "task": "Add the sides and read off a."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-calgary-junior-math-contest-2": {
+    "practiceCard": "weighted-average",
+    "insight": "The average lies in the middle only if the groups are equally large.",
+    "check": "(36 times 80 + 36 times 200)/72 = 140.",
+    "diagnostic": {
+      "question": "Which step in counting the ogres needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Position",
+          "task": "Where does 140 lie between the two averages?",
+          "card": "weighted-average"
+        },
+        "carelessness": {
+          "label": "Balance",
+          "task": "What does this say about the numbers?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ogres are there if the average is 120?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-calgary-junior-math-contest-3": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Full laps don't change the position.",
+    "check": "4 lies between 3 and 6.",
+    "diagnostic": {
+      "question": "Which step in finding the color needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Laps",
+          "task": "How many full laps does the mouse run?",
+          "card": "periodic-sequences"
+        },
+        "carelessness": {
+          "label": "The rest",
+          "task": "In which section does it stop?",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where does it stop after 200 cm?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-calgary-junior-math-contest-4": {
+    "practiceCard": "triangle-inequality",
+    "insight": "A side can't reach half of the perimeter.",
+    "check": "1 + 8 > 8.",
+    "diagnostic": {
+      "question": "Which step in finding the longest side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The inequality",
+          "task": "Compare a side with the rest of the perimeter.",
+          "card": "triangle-inequality"
+        },
+        "carelessness": {
+          "label": "Example",
+          "task": "Find a triangle with this side."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is it for the perimeter 18?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-calgary-junior-math-contest-5": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "The difference stays the same: one part before is one part after.",
+    "check": "300 : 400 = 3 : 4.",
+    "diagnostic": {
+      "question": "Which step in finding A needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One letter",
+          "task": "Write both numbers with one letter."
+        },
+        "carelessness": {
+          "label": "The new ratio",
+          "task": "Set up the equation and solve.",
+          "card": "setting-up-proportions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What must be added to get the ratio 4 : 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-calgary-junior-math-contest-7": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "A quarter of the area means half of the diameter.",
+    "check": "25 pi is a quarter of 100 pi.",
+    "diagnostic": {
+      "question": "Which step in finding the diameter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Area",
+          "task": "Which part of the whole area is the inner disk?"
+        },
+        "carelessness": {
+          "label": "Length",
+          "task": "What does this mean for the diameters?",
+          "card": "similar-figures-ratios"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the diameter of the second circle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-calgary-junior-math-contest-9": {
+    "practiceCard": "tethered-animal",
+    "insight": "The leash bends around one corner of the house.",
+    "check": "15, 36, 39 is three times 5, 12, 13.",
+    "diagnostic": {
+      "question": "Which step in finding the length of the leash needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The farthest point",
+          "task": "Which corner of the yard is the hardest to reach?"
+        },
+        "recognition": {
+          "label": "The way",
+          "task": "Along which wall does the leash run?",
+          "card": "tethered-animal"
+        },
+        "carelessness": {
+          "label": "The last part",
+          "task": "Find the straight distance to the corner.",
+          "card": "pythagorean-triples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long must the leash be if it is tied to the middle of a wall?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-calgary-junior-math-contest-2": {
+    "practiceCard": "double-counting",
+    "insight": "Count all medals first.",
+    "check": "4 times 6 = 24.",
+    "diagnostic": {
+      "question": "Which step in counting the medals needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All medals",
+          "task": "How many medals are there?",
+          "card": "double-counting"
+        },
+        "carelessness": {
+          "label": "Share",
+          "task": "Divide them equally."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In how many events does each athlete win no medal?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-calgary-junior-math-contest-3": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "The height is never longer than the other side.",
+    "check": "Legs 5 and 6: area 15.",
+    "diagnostic": {
+      "question": "Which step in finding the largest area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Height",
+          "task": "How large can the height on the side 6 be?"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Find the area for this height.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many different integer areas are possible?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-calgary-junior-math-contest-4": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Turn the average into a total.",
+    "check": "The fifth test is 20 above 80, spread over 5 tests: 4 points more.",
+    "diagnostic": {
+      "question": "Which step in finding the largest average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The total",
+          "task": "How many points does she have after four tests?",
+          "card": "averages-to-totals"
+        },
+        "carelessness": {
+          "label": "The best case",
+          "task": "Add 100 and divide by 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What must she score for an average of 82?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-calgary-junior-math-contest-5": {
+    "practiceCard": "alternating-sum-grouping",
+    "insight": "A minus in front of a bracket changes every sign inside.",
+    "check": "1 - (2 - (3 - 4)) = 1 - 2 + 3 - 4 = -2.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Brackets",
+          "task": "What signs do the numbers get without brackets?"
+        },
+        "carelessness": {
+          "label": "Pairs",
+          "task": "Group the numbers in pairs.",
+          "card": "alternating-sum-grouping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value if it ends at 99?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-calgary-junior-math-contest-7": {
+    "practiceCard": "unfold-the-bounces",
+    "insight": "Equal angles at a bounce mean a straight line in the reflected table.",
+    "check": "Each of the three parts is 5 feet, with 3 feet to the right and 4 feet across.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reflect",
+          "task": "What happens to the path if you mirror the table at BC?",
+          "card": "unfold-the-bounces"
+        },
+        "carelessness": {
+          "label": "One line",
+          "task": "How far does it go up and to the right?",
+          "card": "pythagorean-triples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the distance with five crossings?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-calgary-junior-math-contest-9": {
+    "practiceCard": "simulate-the-process",
+    "insight": "After each round the numbers divisible by the next power of 2 are left.",
+    "check": "The number of numbers left: 50, 25, 12, 6, 3, 1.",
+    "diagnostic": {
+      "question": "Which step in finding the last number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First round",
+          "task": "Which numbers are left?"
+        },
+        "recognition": {
+          "label": "Next rounds",
+          "task": "And after the second and third round?",
+          "card": "simulate-the-process"
+        },
+        "carelessness": {
+          "label": "The end",
+          "task": "Which power of 2 is the last one up to 100?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the last number for 1 to 1000? [p-adic-valuation]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-calgary-junior-math-contest-1": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Find the price of one pie.",
+    "check": "8 + 4 = 12.",
+    "diagnostic": {
+      "question": "Which step in finding the price needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One pie",
+          "task": "What does one pie cost?"
+        },
+        "carelessness": {
+          "label": "Three pies",
+          "task": "Multiply.",
+          "card": "setting-up-proportions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pies do you get for 28 dollars?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-calgary-junior-math-contest-2": {
+    "practiceCard": "area-by-pieces",
+    "insight": "One cut makes two rectangles.",
+    "check": "Full rectangle 8 by 6 minus 5 by 2: 48 - 10 = 38.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cut",
+          "task": "Where can you cut the room into rectangles?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Find both areas and add them.",
+          "card": "area-by-pieces"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the perimeter of the room?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-calgary-junior-math-contest-3": {
+    "practiceCard": "weighted-average",
+    "insight": "Add the fat and the milk separately.",
+    "check": "21 parts in 7 litres.",
+    "diagnostic": {
+      "question": "Which step in finding the percentage needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fat",
+          "task": "How much butterfat is in each part?",
+          "card": "weighted-average"
+        },
+        "carelessness": {
+          "label": "Mix",
+          "task": "Divide all the fat by all the milk."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How much 4 percent milk must be added to 1 litre of 1 percent milk to get 3 percent?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-calgary-junior-math-contest-5": {
+    "practiceCard": "small-cases-pattern",
+    "insight": "Try short numbers first.",
+    "check": "889 + 222 = 1111.",
+    "diagnostic": {
+      "question": "Which step in finding the digit sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small cases",
+          "task": "Compute 111 - 22 and 1111 - 222.",
+          "card": "small-cases-pattern"
+        },
+        "carelessness": {
+          "label": "The pattern",
+          "task": "How many eights are there in the end?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the digit sum of 111...1 (102 ones) minus 333...3 (101 threes)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-calgary-junior-math-contest-6": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Follow the lines of the star; they form two closed figures.",
+    "check": "For a star made of two squares each angle is 90 degrees: 8 times 90 = 720.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Follow the lines",
+          "task": "Which closed figures do you find?"
+        },
+        "carelessness": {
+          "label": "Angle sums",
+          "task": "Add their angle sums.",
+          "card": "polygon-angle-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for the star made of two triangles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-calgary-junior-math-contest-8": {
+    "practiceCard": "circle-basics",
+    "insight": "The lengths are proportional to the diameters, so only their sum counts.",
+    "check": "One large semicircle over AE has the length 5 pi too.",
+    "diagnostic": {
+      "question": "Which step in finding k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One semicircle",
+          "task": "Write its length with the diameter.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "The sum",
+          "task": "What do the diameters add up to?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is the same true for the areas?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-calgary-junior-math-contest-2": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Multiply the fractions that stay.",
+    "check": "He eats 1/2 + 1/6 = 2/3.",
+    "diagnostic": {
+      "question": "Which step in finding the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First day",
+          "task": "What is left?"
+        },
+        "carelessness": {
+          "label": "Second day",
+          "task": "Which part of the rest stays?",
+          "card": "setting-up-proportions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is left if he eats a third of the rest once more?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-calgary-junior-math-contest-4": {
+    "practiceCard": "circle-basics",
+    "insight": "Full turns bring the dot back to the top.",
+    "check": "3 times 4 pi + pi = 13 pi.",
+    "diagnostic": {
+      "question": "Which step in finding the height needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One turn",
+          "task": "How far does the ball roll in one turn?",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "The rest",
+          "task": "Which part of a turn is left, and where is the dot?",
+          "card": "rolling-without-slipping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How high is the dot after 14 pi metres?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-calgary-junior-math-contest-6": {
+    "practiceCard": "space-diagonal",
+    "insight": "A and B are opposite corners of a box.",
+    "check": "The box is a cube with the side 4 and the diagonal 4 root 3.",
+    "diagnostic": {
+      "question": "Which step in finding N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Directions",
+          "task": "How far is B from A to the right, back and up?"
+        },
+        "carelessness": {
+          "label": "The diagonal",
+          "task": "Use the formula for the diagonal of a box.",
+          "card": "space-diagonal"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is N if the cube on top is moved to the front?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-calgary-junior-math-contest-8": {
+    "practiceCard": "linear-elimination",
+    "insight": "Fill the boxes from the bottom to the top with x in them.",
+    "check": "3, 2, 7, 1; 5, 9, 8; 14, 17; 31.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fill in",
+          "task": "Write each box with x."
+        },
+        "carelessness": {
+          "label": "The top",
+          "task": "Set the top box equal to 31.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How often does each number of the bottom row count in the top box?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-calgary-junior-math-contest-9": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "The turn at X replaces the four turns at B, C, D and E.",
+    "check": "In triangle XBE the angles at B and E are 48 degrees each: 48 + 48 + 84 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Outer angle",
+          "task": "How large is it in a regular 15-gon?",
+          "card": "polygon-angle-sums"
+        },
+        "recognition": {
+          "label": "Turns",
+          "task": "How much do you turn from AB to EF?"
+        },
+        "carelessness": {
+          "label": "At X",
+          "task": "What is the angle there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle if AB and ED are extended?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-calgary-junior-math-contest-1": {
+    "practiceCard": "modular-basics",
+    "insight": "Removing the odd numbers leaves the even ones.",
+    "check": "5 odd and 4 even numbers make 9.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "What stays",
+          "task": "Which numbers are not odd?",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are left if the multiples of 3 go too?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-calgary-junior-math-contest-2": {
+    "practiceCard": "complementary-counting",
+    "insight": "Turn \"not red\" into \"red\".",
+    "check": "Green is 5/12, and 4 + 3 + 5 = 12.",
+    "diagnostic": {
+      "question": "Which step in finding the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Red and blue",
+          "task": "Which fractions are red and blue?",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Not green",
+          "task": "Which colors are not green? Add."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible number of marbles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-calgary-junior-math-contest-3": {
+    "practiceCard": "average-speed",
+    "insight": "All distance divided by all time.",
+    "check": "It lies between 4 and 9, closer to 9, since the biking took longer.",
+    "diagnostic": {
+      "question": "Which step in finding the average speed needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Missing numbers",
+          "task": "How long did she walk, and how far did she bike?"
+        },
+        "carelessness": {
+          "label": "Average",
+          "task": "Divide the whole distance by the whole time.",
+          "card": "average-speed"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long must she bike to reach an average of 8 km per hour?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-calgary-junior-math-contest-5": {
+    "practiceCard": "incircle-tangent-lengths",
+    "insight": "Tangents from the same corner are equally long.",
+    "check": "Each sloping side is 4 + 9 = 13.",
+    "diagnostic": {
+      "question": "Which step in finding L needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tangents",
+          "task": "What do you know about the tangents from a corner?",
+          "card": "incircle-tangent-lengths"
+        },
+        "carelessness": {
+          "label": "One side",
+          "task": "Write L as a sum of two tangent lengths."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius of the circle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-calgary-junior-math-contest-7": {
+    "practiceCard": "weighted-average",
+    "insight": "Add the acid and the volumes separately.",
+    "check": "16 is closer to 10, since there is more of the weak solution.",
+    "diagnostic": {
+      "question": "Which step in finding the percentage needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Acid",
+          "task": "How much acid is in each solution?",
+          "card": "weighted-average"
+        },
+        "carelessness": {
+          "label": "Mix",
+          "task": "Divide all the acid by the whole volume."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How much of the weak solution gives exactly 20 percent?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-calgary-junior-math-contest-2": {
+    "practiceCard": "working-backwards",
+    "insight": "Start from the end, where all are equal.",
+    "check": "Alex had 26, Betty 25 and Chi 36: together 87.",
+    "diagnostic": {
+      "question": "Which step in counting Chi's candies needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The end",
+          "task": "How many candies does each have at the end?"
+        },
+        "carelessness": {
+          "label": "Back",
+          "task": "Give the candies back to Chi.",
+          "card": "working-backwards"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many did Betty have at first?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-calgary-junior-math-contest-4": {
+    "practiceCard": "unfold-the-surface",
+    "insight": "Unroll the side of the glass.",
+    "check": "1 percent of 150 is 1.5.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the logo needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Unroll",
+          "task": "What shape is the curved side? What is its area?",
+          "card": "unfold-the-surface"
+        },
+        "carelessness": {
+          "label": "Percent",
+          "task": "Take 2 percent of it.",
+          "card": "percent-change"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius of the glass?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-calgary-junior-math-contest-5": {
+    "practiceCard": "digit-occurrences",
+    "insight": "Count the two places separately; then 55 is counted twice, as it should be.",
+    "check": "From 1 to 100 the digit 5 appears 20 times.",
+    "diagnostic": {
+      "question": "Which step in counting the digit 5 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ones place",
+          "task": "How often is there a 5?",
+          "card": "digit-occurrences"
+        },
+        "carelessness": {
+          "label": "Tens place",
+          "task": "And here? Add."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How often does the digit 1 appear?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-calgary-junior-math-contest-6": {
+    "practiceCard": "linear-elimination",
+    "insight": "The legs decide the birds and cats, the heads the rest.",
+    "check": "6 + 8 = 14 legs and 10 + 3 + 2 = 15 heads.",
+    "diagnostic": {
+      "question": "Which step in counting the fish needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Legs",
+          "task": "Which animals have legs? Write an equation.",
+          "card": "linear-elimination"
+        },
+        "recognition": {
+          "label": "Cases",
+          "task": "Which numbers of cats are possible?"
+        },
+        "carelessness": {
+          "label": "Heads",
+          "task": "Find the number of fish."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many answers are there without the condition \"more than one\"?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-calgary-junior-math-contest-7": {
+    "practiceCard": "circle-basics",
+    "insight": "Speed is the distance in one second.",
+    "check": "240 pi is about 754 cm, 7.5 metres, in a second.",
+    "diagnostic": {
+      "question": "Which step in finding N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One turn",
+          "task": "How far does the end of the blade move?",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "One second",
+          "task": "How many turns are there?",
+          "card": "several-rates"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the speed of the middle of a blade?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-calgary-junior-math-contest-8": {
+    "practiceCard": "pythagorean-triples",
+    "insight": "The slanted side gives the difference of the bottom and the top.",
+    "check": "b = 11/3: 2/3 + 22/3 = 8.",
+    "diagnostic": {
+      "question": "Which step in finding PQ needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two lengths",
+          "task": "Name the two marked lengths."
+        },
+        "recognition": {
+          "label": "The slanted side",
+          "task": "How far does it go to the right?",
+          "card": "pythagorean-triples"
+        },
+        "carelessness": {
+          "label": "Two equations",
+          "task": "Compare top and bottom and solve.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the trapezoid?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-calgary-junior-math-contest-9": {
+    "practiceCard": "tangent-circles",
+    "insight": "Compare the diameters along a line through three cookies.",
+    "check": "1 - 7/9 = 2/9.",
+    "diagnostic": {
+      "question": "Which step in finding the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Diameters",
+          "task": "How many cookies fit across the dough?",
+          "card": "tangent-circles"
+        },
+        "carelessness": {
+          "label": "Areas",
+          "task": "How many cookie areas has the dough?",
+          "card": "similar-figures-ratios"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is enough dough left for two more cookies?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-calgary-junior-math-contest-1": {
+    "practiceCard": "round-up-whole-items",
+    "insight": "Count the minutes from 8:00.",
+    "check": "56 minutes is 8:56, the bus before.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiples",
+          "task": "Which multiples of 7 are near 60?"
+        },
+        "carelessness": {
+          "label": "After 9:00",
+          "task": "Which one is the first above 60?",
+          "card": "round-up-whole-items"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "When is the first bus after noon?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-calgary-junior-math-contest-2": {
+    "practiceCard": "weighted-average",
+    "insight": "Add the lemon and the litres separately.",
+    "check": "8 is twice as close to 10 as to 4.",
+    "diagnostic": {
+      "question": "Which step in finding the percentage needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lemon",
+          "task": "How much lemon is in each part?",
+          "card": "weighted-average"
+        },
+        "carelessness": {
+          "label": "Mix",
+          "task": "Divide by 3 litres."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What mixture gives 7 percent?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-calgary-junior-math-contest-4": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Radii make isosceles triangles, and the diameter makes a right angle.",
+    "check": "Triangle OLP: the angle at P is 90 - 70 = 20 as well.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Radii",
+          "task": "Which sides of the triangles are equal?",
+          "card": "isosceles-triangle"
+        },
+        "recognition": {
+          "label": "The diameter",
+          "task": "What is the whole angle at P?",
+          "card": "thales-theorem"
+        },
+        "carelessness": {
+          "label": "Angle sum",
+          "task": "Find x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x in general if the given angle is a?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-calgary-junior-math-contest-5": {
+    "practiceCard": "linear-elimination",
+    "insight": "Compare only the differences.",
+    "check": "17 + 21 = 38 = 5 + 33.",
+    "diagnostic": {
+      "question": "Which step in counting the boxes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Differences",
+          "task": "How many more hard or soft ones are in each box?",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Balance",
+          "task": "How many boxes make up the difference?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if you buy two Firmamint boxes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-calgary-junior-math-contest-6": {
+    "practiceCard": "time-per-leg",
+    "insight": "Find the time for each part of the way.",
+    "check": "Xi walks 2 km more at the slow speed, which costs 2 - 1 = 1 hour.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sagal",
+          "task": "How long does Sagal walk?",
+          "card": "time-per-leg"
+        },
+        "carelessness": {
+          "label": "Xi",
+          "task": "How long does Xi walk? Compare.",
+          "card": "several-rates"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "When did they leave home?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-calgary-junior-math-contest-7": {
+    "practiceCard": "tangent-facts",
+    "insight": "The side of the square is a radius.",
+    "check": "The square is a little larger than a quarter of the circle: pi/4 is less than 1.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The side",
+          "task": "How long is the side of the square?",
+          "card": "tangent-facts"
+        },
+        "carelessness": {
+          "label": "Areas",
+          "task": "Divide the two areas.",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the square had its corners on the circle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-calgary-junior-math-contest-8": {
+    "practiceCard": "averaging-principle",
+    "insight": "The total 45 forces every row and column to be exactly 15.",
+    "check": "Rows 4, 9, 2 and 3, 5, 7 and 8, 1, 6 work.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The total",
+          "task": "What do all nine numbers add up to?",
+          "card": "averaging-principle"
+        },
+        "recognition": {
+          "label": "Exact sums",
+          "task": "What follows for each row and column?"
+        },
+        "carelessness": {
+          "label": "The 9",
+          "task": "In which squares can the 9 not be?",
+          "card": "magic-squares"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there to fill the other squares?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-calgary-junior-math-contest-9": {
+    "practiceCard": "complementary-counting",
+    "insight": "Count all choices, then take away the flat ones.",
+    "check": "Two points in one row and one in the other: 3 times 3 times 2 = 18.",
+    "diagnostic": {
+      "question": "Which step in counting the triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All choices",
+          "task": "How many ways are there to choose three points?"
+        },
+        "carelessness": {
+          "label": "Flat ones",
+          "task": "Which three points are on a line?",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many triangles are there in a 3 by 3 grid?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-calgary-junior-math-contest-1": {
+    "practiceCard": "factor-pair-counting",
+    "insight": "A prime has only one factor pair.",
+    "check": "1 times 13 = 13.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "Which whole numbers have the product 13?",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "Around",
+          "task": "Add the four sides."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What perimeters are possible for the area 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-calgary-junior-math-contest-2": {
+    "practiceCard": "triangular-numbers",
+    "insight": "Go back one step at a time from the known sum.",
+    "check": "62 times 63 over 2 = 1953.",
+    "diagnostic": {
+      "question": "Which step in finding the year needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One step back",
+          "task": "What is the sum up to 62?",
+          "card": "triangular-numbers"
+        },
+        "carelessness": {
+          "label": "Which one",
+          "task": "Which of these years are possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next year with this property after 2016?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-calgary-junior-math-contest-6": {
+    "practiceCard": "counting-shapes",
+    "insight": "Sort the triangles by their side length.",
+    "check": "6 of the 9 small ones point up and 3 point down.",
+    "diagnostic": {
+      "question": "Which step in counting the triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small ones",
+          "task": "How many triangles with side 1 are there?"
+        },
+        "carelessness": {
+          "label": "Larger ones",
+          "task": "Count those with side 2 and 3.",
+          "card": "counting-shapes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there if the large triangle has side 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-calgary-junior-math-contest-9": {
+    "practiceCard": "space-diagonal",
+    "insight": "You need the square of the edge, not the edge itself.",
+    "check": "The edge is 3 root 3, about 5.2 cm.",
+    "diagnostic": {
+      "question": "Which step in finding the area of a face needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The diagonal",
+          "task": "Write its square with the edge.",
+          "card": "space-diagonal"
+        },
+        "carelessness": {
+          "label": "The face",
+          "task": "What is the area of a face?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the volume of the cube?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-calgary-junior-math-contest-1": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Each new die adds four visible faces.",
+    "check": "5, 9, 13 for one, two and three dice.",
+    "diagnostic": {
+      "question": "Which step in counting the dice needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One more die",
+          "task": "How many more faces are visible?",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "The formula",
+          "task": "Write the number for n dice and solve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many faces are hidden in this stack (the bottom one too)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-calgary-junior-math-contest-2": {
+    "practiceCard": "joined-shapes-perimeter",
+    "insight": "An inner corner doesn't change the perimeter.",
+    "check": "The horizontal sides below add up to 8, the vertical ones on the right to 6.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Missing sides",
+          "task": "What do the unknown horizontal sides add up to?"
+        },
+        "carelessness": {
+          "label": "A rectangle",
+          "task": "Compare with a full rectangle.",
+          "card": "joined-shapes-perimeter"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can you find the area too?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-calgary-junior-math-contest-4": {
+    "practiceCard": "assume-all-one-kind",
+    "insight": "Suppose one kind of weather, then correct.",
+    "check": "0.5 times 10 + 2.5 times 6 = 20.",
+    "diagnostic": {
+      "question": "Which step in finding the time in the rain needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All sunny",
+          "task": "How far would she run in 3 hours of sun?",
+          "card": "assume-all-one-kind"
+        },
+        "carelessness": {
+          "label": "Correct",
+          "task": "How many kilometres does an hour of rain cost?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if she had run 25 km? [linear-elimination]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-calgary-junior-math-contest-7": {
+    "practiceCard": "age-problems",
+    "insight": "The difference of the ages is always the same.",
+    "check": "Six years ago Mary was 18 and Ann 12, and 24 = 2 times 12.",
+    "diagnostic": {
+      "question": "Which step in finding Ann's age needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Then",
+          "task": "How many years ago was Mary as old as Ann is now?",
+          "card": "age-problems"
+        },
+        "recognition": {
+          "label": "Ann then",
+          "task": "How old was Ann at that time?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Use that 24 is twice this age."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "When will the sum of their ages be 60?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-calgary-junior-math-contest-8": {
+    "practiceCard": "pythagorean-triples",
+    "insight": "The straight parts are the sides of the triangle of centers, and the arcs make one circle.",
+    "check": "It is about 365.7 cm.",
+    "diagnostic": {
+      "question": "Which step in finding the length of the belt needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Straight parts",
+          "task": "Compare them with the distances of the centers.",
+          "card": "pythagorean-triples"
+        },
+        "carelessness": {
+          "label": "Arcs",
+          "task": "What do the three arcs make together?",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length for pulleys with the diameter 20 cm?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-calgary-junior-math-contest-9": {
+    "practiceCard": "drawing-without-replacement",
+    "insight": "Only the second ball matters.",
+    "check": "The same color has 9/29.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first ball",
+          "task": "Does its color matter?"
+        },
+        "carelessness": {
+          "label": "The second ball",
+          "task": "How many balls have a different color?",
+          "card": "drawing-without-replacement"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that three balls have three different colors?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-calgary-junior-math-contest-5": {
+    "practiceCard": "fencepost-counting",
+    "insight": "Count the years with both ends.",
+    "check": "2018 - 2010 + 1 = 9.",
+    "diagnostic": {
+      "question": "Which step in finding the amount needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Years",
+          "task": "How many years are there, with both ends?",
+          "card": "fencepost-counting"
+        },
+        "recognition": {
+          "label": "Days",
+          "task": "How many days do they have?"
+        },
+        "carelessness": {
+          "label": "Toothpaste",
+          "task": "Change millilitres into litres."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "When does he use the 1000th millilitre?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-calgary-junior-math-contest-6": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Two radii make an isosceles triangle.",
+    "check": "It is half of the central angle 36 degrees.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "At O",
+          "task": "What is the angle POB?"
+        },
+        "carelessness": {
+          "label": "Isosceles",
+          "task": "Which angles are equal?",
+          "card": "isosceles-triangle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle OPA? [inscribed-angle-theorem]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-calgary-junior-math-contest-7": {
+    "practiceCard": "pythagorean-triples",
+    "insight": "Every part is the hypotenuse of the same right triangle.",
+    "check": "7 parts of 3 m along the path make 21 = 3 + 3 times 6 m.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One part",
+          "task": "How far does the dog run between two streetlights?",
+          "card": "pythagorean-triples"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many parts are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far does it run past 20 streetlights?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-calgary-junior-math-contest-9": {
+    "practiceCard": "area-by-pieces",
+    "insight": "The two corners fit together to a square, and the band is as large as a straight strip.",
+    "check": "The whole box has 20, so 12 are white.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corners",
+          "task": "Find the areas of the two corner pieces.",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "The band",
+          "task": "How wide is it at each height?",
+          "card": "cavalieris-principle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area if the radius of all arcs is 3 and the band stays 1 cm wide?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-calgary-junior-math-contest-1": {
+    "practiceCard": "max-product-fixed-sum",
+    "insight": "The closer the sides, the larger the area.",
+    "check": "2 + 3 + 2 + 3 = 10.",
+    "diagnostic": {
+      "question": "Which step in finding the largest area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Half of the perimeter",
+          "task": "What do length and width add up to?"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "List the possible rectangles.",
+          "card": "max-product-fixed-sum"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the edges need not be whole numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-calgary-junior-math-contest-3": {
+    "practiceCard": "work-rates",
+    "insight": "Find out how much he does in one hour.",
+    "check": "He started at 11 AM and needs 6 hours.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One hour",
+          "task": "How much does he do in an hour?",
+          "card": "work-rates"
+        },
+        "carelessness": {
+          "label": "The rest",
+          "task": "How many hours does the rest take?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "When did he start?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-calgary-junior-math-contest-5": {
+    "practiceCard": "circle-basics",
+    "insight": "Compare areas, then check that the holes fit.",
+    "check": "16 pi is about 50.3 and 15 pi about 47.1.",
+    "diagnostic": {
+      "question": "Which step in finding the least number of holes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Area",
+          "task": "How many holes have more than half of the area?",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Room",
+          "task": "Do so many holes fit without overlapping?",
+          "card": "fit-copies"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many holes are needed to remove 70 percent, and do they fit?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-calgary-junior-math-contest-6": {
+    "practiceCard": "reflection-coordinates",
+    "insight": "Use the symmetry and look only at the upper half.",
+    "check": "The 7 corners are (0,0), (3,5), (3,3), (5,5), (5,-5), (3,-3), (3,-5).",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Draw",
+          "task": "Which triangles make the pentagon, and where do they go when reflected?",
+          "card": "reflection-coordinates"
+        },
+        "recognition": {
+          "label": "Upper half",
+          "task": "Which line is on top for each x?"
+        },
+        "carelessness": {
+          "label": "Areas",
+          "task": "Find the area of the upper half and double it.",
+          "card": "area-by-pieces"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the perimeter of the figure?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-calgary-junior-math-contest-7": {
+    "practiceCard": "exponent-laws",
+    "insight": "Use millimetres for all three edges and add the exponents.",
+    "check": "One billion raindrops: 1 cubic metre has 10^9 cubic mm, and 100 square metres times 0.01 m is 1 cubic metre.",
+    "diagnostic": {
+      "question": "Which step in counting the zeros needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Millimetres",
+          "task": "Write all three edges in millimetres as powers of 10."
+        },
+        "carelessness": {
+          "label": "Volume",
+          "task": "Multiply.",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many raindrops of 1 cubic mm are in a litre?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-calgary-junior-math-contest-1": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "The six pay for all nine meals.",
+    "check": "Each pays for 1.5 meals.",
+    "diagnostic": {
+      "question": "Which step in finding the amount needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The bill",
+          "task": "What do all meals cost?"
+        },
+        "carelessness": {
+          "label": "Share",
+          "task": "Divide by the number of people who pay.",
+          "card": "setting-up-proportions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if only four people pay?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-calgary-junior-math-contest-2": {
+    "practiceCard": "layer-by-layer-search",
+    "insight": "The farthest house gives a lower bound.",
+    "check": "By numbers alone 3 days could be enough, 1, 3, 9, 27, but the distance needs 4.",
+    "diagnostic": {
+      "question": "Which step in finding the least number of days needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distance",
+          "task": "How far is the farthest house?",
+          "card": "layer-by-layer-search"
+        },
+        "recognition": {
+          "label": "One day",
+          "task": "How many new houses can one infected house infect?"
+        },
+        "carelessness": {
+          "label": "A plan",
+          "task": "Is it possible in this number of days?",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many days would it take without the diagonal lines?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-calgary-junior-math-contest-3": {
+    "practiceCard": "work-rates",
+    "insight": "Add the parts that they mow in one minute.",
+    "check": "The whole lawn takes 100/9, about 11.1 minutes.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One minute",
+          "task": "Which part of the lawn do they mow in a minute?",
+          "card": "work-rates"
+        },
+        "carelessness": {
+          "label": "40 percent",
+          "task": "Divide."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How much of the 40 percent does Dimitri mow?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-calgary-junior-math-contest-4": {
+    "practiceCard": "trapezoid-parallelogram-areas",
+    "insight": "Take the half circle away from the trapezoid.",
+    "check": "It is about 7.43.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The trapezoid",
+          "task": "What is its area?",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "carelessness": {
+          "label": "The cut",
+          "task": "What is the radius of the half circle? Subtract."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the half circle were added on top?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-calgary-junior-math-contest-7": {
+    "practiceCard": "parallelogram-vertices",
+    "insight": "Opposite corners have the same sum of depths.",
+    "check": "From A to B the depth grows by 40, and from D to C too: 90 + 40 = 130.",
+    "diagnostic": {
+      "question": "Which step in finding the depth needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The middle",
+          "task": "What is the depth where the diagonals meet?",
+          "card": "parallelogram-vertices"
+        },
+        "carelessness": {
+          "label": "Two ways",
+          "task": "Write it with A and C and with B and D."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How much water is in the pool if it is 5 m by 10 m?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-calgary-junior-math-contest-9": {
+    "practiceCard": "organized-listing",
+    "insight": "Differences other than 0 come in two orders.",
+    "check": "11 + 20 + 18 + ... + 2 = 121.",
+    "diagnostic": {
+      "question": "Which step in finding the most likely difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Count",
+          "task": "How many pairs have the difference 0?",
+          "card": "organized-listing"
+        },
+        "carelessness": {
+          "label": "Others",
+          "task": "How many have the difference d? When is it the largest?",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average difference?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-calgary-junior-math-contest-1": {
+    "practiceCard": "fencepost-counting",
+    "insight": "Both the first and the last day count.",
+    "check": "The scarves are ready on May 3, 6, 9, 12, 15, 18.",
+    "diagnostic": {
+      "question": "Which step in counting the scarves needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Days",
+          "task": "How many days does she knit?",
+          "card": "fencepost-counting"
+        },
+        "carelessness": {
+          "label": "Scarves",
+          "task": "Divide by 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "When is the tenth scarf ready?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-calgary-junior-math-contest-2": {
+    "practiceCard": "percent-change",
+    "insight": "Look at what is left and not at what was removed.",
+    "check": "99.9 mg were removed.",
+    "diagnostic": {
+      "question": "Which step in finding the amount of caffeine needs practice?",
+      "choices": {
+        "starting": {
+          "label": "What is left",
+          "task": "How many percent are left?",
+          "card": "percent-change"
+        },
+        "carelessness": {
+          "label": "The whole",
+          "task": "Go from this part to 100 percent."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if 99 percent had been removed?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-calgary-junior-math-contest-3": {
+    "practiceCard": "assume-all-one-kind",
+    "insight": "Suppose all are squares, then correct.",
+    "check": "20 times 3 + 5 times 4 = 80.",
+    "diagnostic": {
+      "question": "Which step in counting the triangle cookies needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All squares",
+          "task": "How many edges would there be?",
+          "card": "assume-all-one-kind"
+        },
+        "carelessness": {
+          "label": "Correct",
+          "task": "How many edges does a triangle save?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if there were 90 edges? [linear-elimination]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-calgary-junior-math-contest-4": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Divide by the length of the word and look at the remainder.",
+    "check": "F, L, A, M, I, N.",
+    "diagnostic": {
+      "question": "Which step in finding the letter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Length",
+          "task": "How many letters repeat?",
+          "card": "periodic-sequences"
+        },
+        "carelessness": {
+          "label": "Remainder",
+          "task": "Which letter belongs to the remainder?",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 1000th letter?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-calgary-junior-math-contest-5": {
+    "practiceCard": "circle-basics",
+    "insight": "Solve for the square of the diameter.",
+    "check": "d = 3 has the area 7.07 and d = 12 has 113.1.",
+    "diagnostic": {
+      "question": "Which step in counting the circles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Area",
+          "task": "Write the area with the diameter.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Limits",
+          "task": "Which whole numbers fit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the radius must be a whole number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-calgary-junior-math-contest-6": {
+    "practiceCard": "calendar-problems",
+    "insight": "The year decides which two digits are allowed.",
+    "check": "Years like 2111, 2112, 2121 have only the digits 1 and 2.",
+    "diagnostic": {
+      "question": "Which step in finding the date needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Years with 20",
+          "task": "Which digits are allowed, and which dates are left?",
+          "card": "calendar-problems"
+        },
+        "recognition": {
+          "label": "The next years",
+          "task": "Which year is the next with only two different digits that also fit a month?"
+        },
+        "carelessness": {
+          "label": "Month and day",
+          "task": "What are the first month and day?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What was the last such date before 2022?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-calgary-junior-math-contest-8": {
+    "practiceCard": "shared-angle-area-ratio",
+    "insight": "Write both legs as parts of the sides of the rectangle.",
+    "check": "With AB = 14 and BC = 10: legs 6 and 4.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parts",
+          "task": "Which part of AB is EB, and which part of BC is BF?"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Multiply the parts and take half.",
+          "card": "shared-angle-area-ratio"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of triangle EDF?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-calgary-junior-math-contest-1": {
+    "practiceCard": "age-problems",
+    "insight": "Go from one person to the next.",
+    "check": "10, 5, 11.",
+    "diagnostic": {
+      "question": "Which step in finding Carla's age needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Brittany",
+          "task": "How old is she?",
+          "card": "age-problems"
+        },
+        "carelessness": {
+          "label": "Carla",
+          "task": "Add 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How old will Brittany be when Ashley is 15?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-calgary-junior-math-contest-2": {
+    "practiceCard": "arithmetic-series",
+    "insight": "In an evenly growing list the middle number is the average.",
+    "check": "10 + 13 + 16 + 19 + 22 = 80.",
+    "diagnostic": {
+      "question": "Which step in finding the money on the fourth day needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The third day",
+          "task": "How much is the average?",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "One more day",
+          "task": "Add 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if she worked 6 days for 81 dollars?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-calgary-junior-math-contest-4": {
+    "practiceCard": "circle-basics",
+    "insight": "Compare the areas, not the side with the root.",
+    "check": "The root of 314.2 is about 17.7.",
+    "diagnostic": {
+      "question": "Which step in finding the side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The circle",
+          "task": "What is its area?",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Squares",
+          "task": "Which square number is the closest?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the radius is 20 cm?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-calgary-junior-math-contest-5": {
+    "practiceCard": "averages-to-totals",
+    "insight": "For the lowest mark all others must be as high as possible.",
+    "check": "20 students are 3 points below 100 on average: 60 points missing.",
+    "diagnostic": {
+      "question": "Which step in finding the lowest mark needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The total",
+          "task": "What is the sum of all scores?",
+          "card": "averages-to-totals"
+        },
+        "carelessness": {
+          "label": "The others",
+          "task": "How many points can they have at most?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the marks must all be different whole numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-calgary-junior-math-contest-6": {
+    "practiceCard": "same-base-area-ratio",
+    "insight": "Both pairs of triangles share the parts of the diagonal BD.",
+    "check": "12 times 25 = 300 = 15 times 20.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One diagonal",
+          "task": "In what ratio does P cut BD?",
+          "card": "same-base-area-ratio"
+        },
+        "carelessness": {
+          "label": "The other side",
+          "task": "Use the same ratio for the triangles at C."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "When are all four areas equal?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-calgary-junior-math-contest-7": {
+    "practiceCard": "small-cases-pattern",
+    "insight": "The product of the two denominators tells which line of the pattern it is.",
+    "check": "The numbers on top of the results are 1, 3, 5, 7.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The pattern",
+          "task": "How do the fractions go on?",
+          "card": "small-cases-pattern"
+        },
+        "carelessness": {
+          "label": "99",
+          "task": "Which line has the denominator 99? Compute it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the line with the denominator 195?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-calgary-junior-math-contest-9": {
+    "practiceCard": "painted-cubes",
+    "insight": "The sides always give 14, so only the top and the bottom can be chosen.",
+    "check": "The minimum is 140 + 1 + 1 = 142.",
+    "diagnostic": {
+      "question": "Which step in finding the largest sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "What do the side faces of one die add up to?"
+        },
+        "carelessness": {
+          "label": "Ends",
+          "task": "What can the top and the bottom show?",
+          "card": "painted-cubes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the maximum for a single die on its own?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-calgary-junior-math-contest-1": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Turn the average into a sum.",
+    "check": "1 + 1 + 1 + 5 = 8.",
+    "diagnostic": {
+      "question": "Which step in finding N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sum",
+          "task": "What do the four numbers add up to?",
+          "card": "averages-to-totals"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Take the three ones away."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is N for the average 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-calgary-junior-math-contest-2": {
+    "practiceCard": "working-backwards",
+    "insight": "Undo the steps from the last to the first.",
+    "check": "23, 18, 9, 6, 4.",
+    "diagnostic": {
+      "question": "Which step in counting the candies needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The last steps",
+          "task": "How many candies were there before she ate two?"
+        },
+        "recognition": {
+          "label": "Daniel",
+          "task": "Which part is left after giving away a third?",
+          "card": "working-backwards"
+        },
+        "carelessness": {
+          "label": "To the start",
+          "task": "Undo the other two steps."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if she saves 6 candies?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-calgary-junior-math-contest-8": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "The radii cut the trapezoid into three equal triangles.",
+    "check": "It is three quarters of the triangle ABC with the area 4 root 3.",
+    "diagnostic": {
+      "question": "Which step in finding N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Radii",
+          "task": "Draw OD and OE. What kind of triangles do you get?",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Add the three triangles and write the sum as a root."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area between the half-circle and the trapezoid? [thales-theorem]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-calgary-junior-math-contest-9": {
+    "practiceCard": "calendar-problems",
+    "insight": "The year fixes two of the three digits.",
+    "check": "03|10|31: a = 0, b = 3, c = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the date needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "Which digits does the year fix?"
+        },
+        "recognition": {
+          "label": "Years in the twenties",
+          "task": "Why is no day possible?",
+          "card": "calendar-problems"
+        },
+        "carelessness": {
+          "label": "The thirties",
+          "task": "Test 2030 and 2031."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next date after this one?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-calgary-junior-math-contest-1": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Compare the fractions; the 454 grams are not needed.",
+    "check": "Half of the cheese is left.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The rest",
+          "task": "What is left after Bob?"
+        },
+        "carelessness": {
+          "label": "Alice",
+          "task": "Which part of the whole does she get?",
+          "card": "setting-up-proportions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which part of the rest gives a third person the same amount?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-calgary-junior-math-contest-3": {
+    "practiceCard": "several-rates",
+    "insight": "Bring everything to centimetres and minutes.",
+    "check": "14.4 m a day, and 288000/14.4 = 20000.",
+    "diagnostic": {
+      "question": "Which step in counting the days needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Units",
+          "task": "How many centimetres is the way?"
+        },
+        "carelessness": {
+          "label": "Days",
+          "task": "How many minutes does a day have? Divide.",
+          "card": "several-rates"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "About how many years is that?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-calgary-junior-math-contest-4": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "The point C can also lie outside of the segment AB.",
+    "check": "AC = 5 and BC = 20.",
+    "diagnostic": {
+      "question": "Which step in finding the largest length needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Between",
+          "task": "Find AC if C lies between A and B.",
+          "card": "setting-up-proportions"
+        },
+        "carelessness": {
+          "label": "Outside",
+          "task": "Where else can C be? Compare.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the two lengths for the ratio 1 : 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-calgary-junior-math-contest-6": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Two isosceles triangles, one after the other.",
+    "check": "Angles of ABC: 52, 26 and 76 + 26 = 102, together 180.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangle ABD",
+          "task": "Which angles are equal?",
+          "card": "isosceles-triangle"
+        },
+        "carelessness": {
+          "label": "Triangle ADC",
+          "task": "Use the outer angle at D."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which angle BAD is triangle ABC isosceles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-calgary-junior-math-contest-8": {
+    "practiceCard": "age-problems",
+    "insight": "Move all three ages by the same number of years.",
+    "check": "For example Penny 2, Jooni 5, Isaac 10: in 3 years 5 + 8 = 13.",
+    "diagnostic": {
+      "question": "Which step in finding Penny's age needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Later",
+          "task": "How many years must pass, and how old are all three then?",
+          "card": "age-problems"
+        },
+        "carelessness": {
+          "label": "The equation",
+          "task": "Write that the sum is Isaac's age and simplify."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can you find out how old Jooni is?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-calgary-junior-math-contest-9": {
+    "practiceCard": "shared-angle-area-ratio",
+    "insight": "Take away the three corner triangles.",
+    "check": "9 + 6 + 4 + 6 = 25.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corners",
+          "task": "Which part of ABC is each corner triangle?",
+          "card": "shared-angle-area-ratio"
+        },
+        "recognition": {
+          "label": "The middle",
+          "task": "Which part is left for DEF?"
+        },
+        "carelessness": {
+          "label": "The whole",
+          "task": "Go from 18 to the whole area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which two of the sides of DEF and ABC are parallel?"
         },
         "none": {
           "label": "None of these describes my difficulty."

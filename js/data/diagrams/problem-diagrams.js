@@ -8375,6 +8375,35 @@
     return planeFig({ pts: { A, B, C, D, E, F, G }, polys: [["A B C D", DIM], ["D E F G", ACC, ACCS]], lens: [["C", "D", "8", 1, 13], ["B", "C", "9", 1, 13]], arcs: [["F", "E", "G", 26, "30°"]], place: { G: [4, 17], B: [-12, 0] }, cap: "A lies on EF, and G lies on BC. Not to scale.", ok: eq(dist(D, E), dist(D, G)) && eq((A[0] - E[0]) * (F[1] - E[1]) - (A[1] - E[1]) * (F[0] - E[0]), 0) }, 520, 330);
   })();
 
+  // ---- Calgary Junior ------------------------------------------------------------------------------
+
+  PROB["2012-calgary-junior-math-contest-4"] = (() => {
+    const O = [0, 2], P = [0, 4], T = onC(O, 2, 145);
+    return planeFig({ pts: { O, P, T, l: [-2.6, 0], r: [7.4, 0], a: [2.9, 2], b: [6.6, 2], c: [6.2, 2.2], d: [6.2, 1.8] }, quiet: ["O", "P", "T", "l", "r", "a", "b", "c", "d"], circles: [[O, 2, ACC, 1.9, ACCS]], segs: [["l", "r", DIM, 1.9], ["O", "T", FNT, 1.6], ["a", "b", GLD, 1.8], ["c", "b", GLD, 1.8], ["d", "b", GLD, 1.8]], lens: [["O", "T", "2", 1, 12], ["a", "b", "north", 1, 12]], more: at => [`<circle cx="${at(P)[0]}" cy="${at(P)[1]}" r="6" fill="var(--text-danger, #d9534f)"/>`], cap: "The ball before it rolls: the red dot is on top.", ok: eq(dist(O, P), 2) }, 480, 270);
+  })();
+
+  PROB["2016-calgary-junior-math-contest-9"] = (() => {
+    const k = 0.42, q = ([x, y, z]) => [x + k * y, z + k * y * 0.8], v = {};
+    [0, 1].forEach(x => [0, 1].forEach(y => [0, 1].forEach(z => { v["p" + x + y + z] = q([x, y, z]); })));
+    const s = (a, b, c, w) => ["p" + a, "p" + b, c || DIM, w || 1.8], h = (a, b) => ["p" + a, "p" + b, FNT, 1.3, "5 4"];
+    return planeFig({ pts: v, quiet: Object.keys(v), polys: [["p000 p100 p101 p001", DIM, ACCS]], segs: [s("001", "011"), s("011", "111"), s("111", "101"), s("111", "110"), s("110", "100"), h("000", "010"), h("010", "110"), h("010", "011"), s("000", "111", GLD, 2.1)], lens: [["p000", "p111", "9", 1, 12]], cap: "The long diagonal of the cube. Blue: a face.", ok: eq(3 * 27, 81) }, 400, 380);
+  })();
+
+  PROB["2019-calgary-junior-math-contest-6"] = (() => {
+    const A = [0, 0], B = [3, 5], C = [3, 0], D = [5, 0], E = [5, -5];
+    return planeFig({ pts: { A, B, C, D, E, l: [-1, 0], r: [6.6, 0], u: [0, 5.8], d: [0, -5.6] }, quiet: ["l", "r", "u", "d"], segs: [["l", "r", FNT, 1.3], ["d", "u", FNT, 1.3]], polys: [["A B C D E", ACC, ACCS]], names: { A: "A (0, 0)", B: "B (3, 5)", C: "C (3, 0)", D: "D (5, 0)", E: "E (5, −5)" }, place: { A: [-34, 16], B: [36, -2], C: [28, 18], D: [32, -10], E: [38, 6] }, cap: "The pentagon ABCDE before the reflection", ok: eq(dist(C, D), 2) }, 420, 480);
+  })();
+
+  PROB["2021-calgary-junior-math-contest-7"] = (() => {
+    const A = [0, 0], B = [6, 0], C = [8.6, 2.2], D = [2.6, 2.2], k = 0.034, dn = (P, h) => [P[0], P[1] - k * h], a = dn(A, 60), b = dn(B, 100), c = dn(C, 130), d = dn(D, 90);
+    return planeFig({ pts: { A, B, C, D, a, b, c, d, m: dn(B, 55) }, quiet: ["a", "b", "c", "d", "m"], polys: [["A B C D", ACC, ACCS]], segs: [["A", "a"], ["B", "b"], ["C", "c"], ["a", "b"], ["b", "c"], ["D", "d", FNT, 1.4, "5 4"], ["a", "d", FNT, 1.4, "5 4"], ["d", "c", FNT, 1.4, "5 4"]], lens: [["A", "a", "60", 1, 14], ["B", "m", "100", -1, 16], ["C", "c", "130", -1, 16]], place: { A: [-12, -4], B: [4, -12], C: [12, -6], D: [-6, -10] }, cap: "Blue: the surface of the water. Not to scale.", ok: true }, 500, 340);
+  })();
+
+  PROB["2025-calgary-junior-math-contest-6"] = (() => {
+    const t = Math.PI / 180, B = [0, 0], A = [5 * Math.cos(52 * t), 5 * Math.sin(52 * t)], D = [2 * A[0], 0], C = [D[0] + 5, 0];
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C", "none", ACCS]], segs: [["B", "D"], ["A", "C"], ["A", "B", GLD, 2.2], ["A", "D", GLD, 2.2], ["D", "C", GLD, 2.2]], arcs: [["A", "B", "D", 26, "76°"]], place: { D: [0, 18], B: [-10, 14], C: [12, 14] }, cap: "The three gold segments have the same length.", ok: eq(dist(A, D), 5) }, 500, 300);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
