@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Solutions for the MBMT problems of 2022 to 2026 (Claude, 2026-12-27; asked for by the owner).** The 103 MBMT problems of 2022 to 2026 that had no solution (135 with their copies in the other division) now have a brief one, with a Mark your mistake follow-up and a review register entry. 2024 Upper Geometry 5 now grades 4π/3 + √3/2 (the stored answer had a minus sign). The statement of 2024 Upper Geometry 7 said AB where only PA fits the answer 500, so it was changed. The official paper could not be opened from here, so both are still to be compared with it. 30 new figures. No rating was changed.
+
 **Solutions for the BmMT problems of 2012 to 2019 (Claude, 2026-12-27; asked for by the owner).** The 89 problems of the BmMT Individual rounds of 2012 to 2019 that had no solution now have a brief one, with a Mark your mistake follow-up and a review register entry. Six stored answers did not agree with a second solving and were corrected, each with a note: 2012 Problem 7 (35), 2014 Problems 11 (180), 13 (7/36) and 18 (1/4), 2017 Problems 2 (9.6) and 19 (√3/3). The official papers could not be opened from here, so these six are still to be compared with them. 12 new figures. No rating was changed.
 
 **Brief solutions for Fermat 2019 to 2022 (Claude, 2026-12-27; asked for by the owner).** 50 Fermat problems that had no solution anywhere have one now, each finished by the table in CONVENTIONS §11. Every answer key holds. No rating changed.

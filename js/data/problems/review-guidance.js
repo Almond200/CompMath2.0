@@ -26172,26 +26172,22 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2023-mbmt-lower-number-theory-5": {
-    "insight": "Divisible by 3 but not by 6 means an odd multiple of 3. Then read which integers are allowed.",
-    "check": "There are 17 positive ones, but \"integers\" includes negative numbers too.",
+    "insight": "Read the condition on the integers carefully: nothing says that they are positive.",
+    "check": "-3 is divisible by 3 and not by 6.",
     "diagnostic": {
       "question": "Which step in counting the integers needs practice?",
       "choices": {
-        "recognition": {
-          "label": "Describing the numbers",
-          "task": "Say what odd multiples of 3 look like."
+        "starting": {
+          "label": "The condition",
+          "task": "What is special about multiples of 3 that are not multiples of 6?"
         },
         "carelessness": {
-          "label": "Reading \"integers\"",
-          "task": "Decide whether negative numbers and zero are allowed."
-        },
-        "starting": {
-          "label": "Counting the positive ones",
-          "task": "Count the multiples of 3 and of 6 below 100 and subtract."
+          "label": "Which integers",
+          "task": "Are negative numbers allowed?"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Count the odd multiples of 3 between −100 and 100."
+          "task": "How many are there between 0 and 1000?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -26235,26 +26231,28 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2025-mbmt-lower-geometry-6": {
-    "insight": "The two arcs have the same radius. A piece cut off on one side fits exactly on the other side.",
-    "check": "Moving the quarter circle turns the region into the unit square.",
+    "practiceCard": "area-by-pieces",
+    "insight": "The piece missing on the left has the same shape as the piece on the right.",
+    "check": "Move the quarter disk to the left and you get a full unit square.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
       "choices": {
         "starting": {
-          "label": "Drawing the figure",
-          "task": "Draw both quarter circles and shade the region."
+          "label": "Two squares",
+          "task": "Cut the rectangle along EF."
         },
         "recognition": {
-          "label": "Moving a piece",
-          "task": "Look for a part of the region that is congruent to the missing part of a square."
+          "label": "Left and right",
+          "task": "Which part of each square belongs to the region?"
         },
         "carelessness": {
-          "label": "Reading the boundary",
-          "task": "Check which four pieces bound the region."
+          "label": "Add",
+          "task": "Add both areas.",
+          "card": "area-by-pieces"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the area by adding and subtracting quarter circles."
+          "task": "Find the perimeter of the region."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -26264,27 +26262,27 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mbmt-lower-geometry-7": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "The line of centers cuts the common chord in half at a right angle. The first circle gives the distance from its center to the chord.",
-    "check": "The chord is 15 from the origin, on either side. So there are two answers.",
+    "insight": "Half of the chord belongs to two right triangles, one for each circle.",
+    "check": "8, 15, 17 and 6, 8, 10 are Pythagorean triples.",
     "diagnostic": {
       "question": "Which step in finding the radius needs practice?",
       "choices": {
-        "concept": {
-          "label": "Finding the distance to the chord",
-          "task": "Use the right triangle with 17 and 8.",
+        "starting": {
+          "label": "The chord",
+          "task": "How far is it from the origin?",
           "card": "pythagorean-theorem"
         },
-        "starting": {
-          "label": "Finding the second distance",
-          "task": "Subtract from or add to the distance 21 between the centers."
+        "recognition": {
+          "label": "Two sides",
+          "task": "On which sides of the origin can it lie?"
         },
         "carelessness": {
-          "label": "Finding both cases",
-          "task": "Decide whether the chord can lie on the far side of the origin."
+          "label": "The second circle",
+          "task": "Find its radius in both cases."
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Write both circle equations and subtract them."
+          "task": "How long is the common chord if the second radius is 17? [power-of-a-point]"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -29048,32 +29046,28 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mbmt-upper-algebra-6": {
     "practiceCard": "change-of-base",
-    "insight": "Everything can be written with t = log₂ x. A product of solutions becomes a sum of values of t.",
-    "check": "The equation is t² − 17t − 30 = 0, and the two values of t add to 17.",
+    "insight": "The product of the x is the sum of the logarithms.",
+    "check": "Both roots of the quadratic are real, since 289 + 120 > 0, and neither is -2.",
     "diagnostic": {
-      "question": "Which step in finding log₂ y needs practice?",
+      "question": "Which step in finding the logarithm of the product needs practice?",
       "choices": {
-        "concept": {
-          "label": "Changing the base",
-          "task": "Write log of 2 to the base 4x with t.",
+        "starting": {
+          "label": "One logarithm",
+          "task": "Write both terms with t.",
           "card": "change-of-base"
         },
-        "starting": {
-          "label": "Writing the equation in t",
-          "task": "Write log₂ (2x) with t.",
-          "card": "log-rules"
-        },
         "recognition": {
-          "label": "Using the sum of the roots",
-          "task": "Say why you need not solve the quadratic."
+          "label": "A quadratic",
+          "task": "Multiply out."
         },
         "carelessness": {
-          "label": "Clearing the fraction",
-          "task": "Multiply every term by t + 2."
+          "label": "Vieta",
+          "task": "How is the product of the x connected with the sum of the t?",
+          "card": "log-rules"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Solve for both values of t and add them."
+          "task": "What if 20 is replaced by 10?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -139201,6 +139195,2740 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "Where are E and F if the parallelogram is a rectangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-algebra-1": {
+    "practiceCard": "round-up-whole-items",
+    "insight": "He can't buy half a pack, so round up.",
+    "check": "8 packs have 64 cans.",
+    "diagnostic": {
+      "question": "Which step in counting the packs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "How often does 8 go into 60?"
+        },
+        "carelessness": {
+          "label": "Round",
+          "task": "Which way must you round?",
+          "card": "round-up-whole-items"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many cans are too many?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-algebra-3": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Take the known parts away from the whole.",
+    "check": "4 is one sixth of 24, and 1/2 + 1/3 + 1/6 = 1.",
+    "diagnostic": {
+      "question": "Which step in counting the books needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two parts",
+          "task": "How many books are about math, and how many about physics?",
+          "card": "setting-up-proportions"
+        },
+        "carelessness": {
+          "label": "The rest",
+          "task": "Subtract both from 24."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if a quarter of the books were about physics?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-algebra-4": {
+    "practiceCard": "add-all-equations",
+    "insight": "Add the two orders; then burgers and fries appear equally often.",
+    "check": "A burger costs 7 and a fry 5 dollars: 14 + 15 = 29 and 21 + 10 = 31.",
+    "diagnostic": {
+      "question": "Which step in finding the cost needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add",
+          "task": "What do both orders have together?",
+          "card": "add-all-equations"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide by the number of pairs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What does a burger cost alone? [linear-elimination]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-algebra-5": {
+    "practiceCard": "weighted-average",
+    "insight": "Average speed is the whole distance divided by the whole time.",
+    "check": "120 is closer to 102, since more days were at 102.",
+    "diagnostic": {
+      "question": "Which step in finding the average speed needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distance",
+          "task": "How far does he travel in each part?"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide by all days.",
+          "card": "weighted-average"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the average be with 40 days at each speed?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-algebra-6": {
+    "practiceCard": "factor-pair-counting",
+    "insight": "The rest is always a rectangle, so its sides are factors of 455.",
+    "check": "13 times 35 = 455.",
+    "diagnostic": {
+      "question": "Which step in counting the days needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The shape",
+          "task": "What does the rest look like after some days?"
+        },
+        "recognition": {
+          "label": "Factors",
+          "task": "Which side lengths are possible?",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many rows and columns are gone?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if 420 squares were left? Is the number of days clear?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-geometry-1": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Half the length needs double the width.",
+    "check": "4 times 16 = 64.",
+    "diagnostic": {
+      "question": "Which step in finding the width needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Area",
+          "task": "What is the area of Alice's cookie?"
+        },
+        "carelessness": {
+          "label": "The width",
+          "task": "Divide by the length of Bill's cookie.",
+          "card": "setting-up-proportions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which cookie has the longer edge around it?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-geometry-2": {
+    "practiceCard": "circle-basics",
+    "insight": "One lap is the circumference.",
+    "check": "24 pi is about 75.4.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One lap",
+          "task": "What is the circumference?",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "All laps",
+          "task": "Multiply by 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many laps are needed for a distance of 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-geometry-4": {
+    "practiceCard": "area-by-pieces",
+    "insight": "The triangle is what is left of the square after cutting off three corners.",
+    "check": "The base EF is root 2 and the height is 5/root 2, half of the product is 5/2.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corners",
+          "task": "Which triangles are around AEF?"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Find their areas and subtract.",
+          "card": "area-by-pieces"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if CE = CF = 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-geometry-5": {
+    "practiceCard": "thales-theorem",
+    "insight": "An angle over a diameter is a right angle.",
+    "check": "5, 12, 13 is a Pythagorean triple.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The angle at S",
+          "task": "What does the diameter tell you?",
+          "card": "thales-theorem"
+        },
+        "carelessness": {
+          "label": "The way",
+          "task": "Find BS and add SD.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far is S from the line BD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-geometry-6": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Only the arcs outside the hexagon are on the border of the flower.",
+    "check": "Six circles have 12 pi together, and two thirds of it are 8 pi.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The border",
+          "task": "Which part of each circle belongs to it?"
+        },
+        "recognition": {
+          "label": "Angles",
+          "task": "How large is the angle of this arc?",
+          "card": "polygon-angle-sums"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Find the length of all six arcs.",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the flower with the hexagon?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-geometry-7": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "All sides are equal, so there are two thin isosceles triangles at the sides.",
+    "check": "The angle 48 is smaller than the angle BAC of 60 degrees.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles at B and C",
+          "task": "Add the angles of the triangle and the pentagon.",
+          "card": "polygon-angle-sums"
+        },
+        "recognition": {
+          "label": "Thin triangles",
+          "task": "What kind of triangle is ABF?",
+          "card": "isosceles-triangle"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Take both small angles away from 60 degrees."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with a square in place of the pentagon."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-geometry-8": {
+    "practiceCard": "perpendicular-bisector-locus",
+    "insight": "P is the reflection of B across AC.",
+    "check": "8, 15, 17 is a Pythagorean triple.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The line AC",
+          "task": "How does it lie to the segment PB?",
+          "card": "perpendicular-bisector-locus"
+        },
+        "recognition": {
+          "label": "The third side",
+          "task": "How long is BC?"
+        },
+        "carelessness": {
+          "label": "The area",
+          "task": "Find the area of ABC and double it.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is PB?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-counting-1": {
+    "practiceCard": "independent-events",
+    "insight": "Earlier flips don't change the next one.",
+    "check": "Six heads in a row have 1/64, five have 1/32, and the quotient is 1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Independent",
+          "task": "Does the coin remember earlier flips?",
+          "card": "independent-events"
+        },
+        "carelessness": {
+          "label": "Answer",
+          "task": "What is the probability of one flip?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What was the probability of five heads in a row?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-counting-4": {
+    "practiceCard": "organized-listing",
+    "insight": "Bill's number fixes David's number.",
+    "check": "The ends are 4 + 20 and 20 + 4.",
+    "diagnostic": {
+      "question": "Which step in counting the rolls needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One die",
+          "task": "If Bill's number is known, what must David roll?"
+        },
+        "carelessness": {
+          "label": "Limits",
+          "task": "Which numbers are possible for Bill?",
+          "card": "organized-listing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which sum has the most ways?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-counting-5": {
+    "practiceCard": "organized-listing",
+    "insight": "Think of the digits that stay, and look at the last one.",
+    "check": "The number is even only if 6 stays last, so 7 is erased.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "List",
+          "task": "Which two-digit numbers can be left?",
+          "card": "organized-listing"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many of them are even?",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for a multiple of 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-counting-6": {
+    "practiceCard": "multiset-permutations",
+    "insight": "Once a right-handed student sits, everyone further to the right is right-handed too.",
+    "check": "8 choose 3 = 56.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The rule",
+          "task": "What can follow after a right-handed student?"
+        },
+        "carelessness": {
+          "label": "Patterns",
+          "task": "How many patterns of L and R are there?",
+          "card": "multiset-permutations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if exactly one such pair were allowed?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-number-theory-1": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "Even and a multiple of 11 means a multiple of 22.",
+    "check": "22 = 2 times 11.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiples",
+          "task": "What are the first multiples of 11?"
+        },
+        "carelessness": {
+          "label": "Even",
+          "task": "Which is the first even one?",
+          "card": "lcm-common-multiples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest multiple of 11 that is divisible by 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-upper-algebra-8": {
+    "practiceCard": "name-the-whole-expression",
+    "insight": "Make the left sides equal and look for the same shape on the right.",
+    "check": "a = 2/45, b = 1/90, c = 1/45: 2026ab = 2026/2025 = 1/2025 + 1.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Same left sides",
+          "task": "What must you multiply by?"
+        },
+        "recognition": {
+          "label": "One function",
+          "task": "Which function appears three times?",
+          "card": "name-the-whole-expression"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Write everything with one letter."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if 2026 is replaced by 101?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-upper-geometry-3": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Side and diagonal are equal, so equilateral triangles appear.",
+    "check": "The other diagonal is 6 root 3, and 6 times 6 root 3 over 2 is 18 root 3.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cut",
+          "task": "Which triangles do you get along the diagonal?",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Find the area of one and double it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is the other diagonal?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-upper-geometry-7": {
+    "practiceCard": "pythagorean-triples",
+    "insight": "Three tangent lines make a triangle, and the circle is its incircle.",
+    "check": "The center is 4/3 from the lines AD and CD, and its distance to 3x - 4y = 0 is 4/3 too.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the circle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A triangle",
+          "task": "Which triangle do the three lines make?"
+        },
+        "recognition": {
+          "label": "Its sides",
+          "task": "Find them with similar triangles.",
+          "card": "pythagorean-triples"
+        },
+        "carelessness": {
+          "label": "The incircle",
+          "task": "Find the radius of its incircle.",
+          "card": "incircle-tangent-lengths"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius if M is the midpoint of BC? [tangent-facts]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-upper-geometry-8": {
+    "practiceCard": "midsegment-theorem",
+    "insight": "B and C are midpoints, so distances and areas can be averaged.",
+    "check": "The answer is the same for both angles.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Midpoints",
+          "task": "What are B and C in triangle OO1O2?",
+          "card": "midsegment-theorem"
+        },
+        "recognition": {
+          "label": "The angle",
+          "task": "How far is O from BC, and what is angle BOC?"
+        },
+        "concept": {
+          "label": "Areas",
+          "task": "Compare the areas over the side AC.",
+          "card": "trig-area"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Replace [AO2C] and add."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is BC in both cases? [law-of-cosines]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-upper-counting-7": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Only the difference matters, and it has three states.",
+    "check": "It is about 5.3 turns; at least two are needed.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number of turns needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The state",
+          "task": "Which number tells you all you need?"
+        },
+        "recognition": {
+          "label": "One turn",
+          "task": "How does it change, and with which probabilities?"
+        },
+        "carelessness": {
+          "label": "Equations",
+          "task": "Write an equation for each state and solve.",
+          "card": "states-recursion-prob"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that Bo wins? [expected-value]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-algebra-1": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Every 2 apples make one liter.",
+    "check": "5 liters need 10 apples.",
+    "diagnostic": {
+      "question": "Which step in finding the liters needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Groups",
+          "task": "How many groups of 2 apples are there?"
+        },
+        "carelessness": {
+          "label": "Answer",
+          "task": "Each group makes one liter.",
+          "card": "setting-up-proportions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many apples are needed for 12 liters?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-algebra-3": {
+    "practiceCard": "averages-before-after",
+    "insight": "The average grows by the extra points divided by all students.",
+    "check": "Half the class gains 3, so the average gains half of 3.",
+    "diagnostic": {
+      "question": "Which step in finding the increase needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Extra points",
+          "task": "How many points does the class gain together?"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide by the number of students.",
+          "card": "averages-before-after"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if a third of the class had gained 6 points each?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-algebra-4": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Find the fraction of the marbles that you know the number of.",
+    "check": "36 + 24 + 6 + 6 = 72.",
+    "diagnostic": {
+      "question": "Which step in counting the marbles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fractions",
+          "task": "Which fraction is yellow?"
+        },
+        "carelessness": {
+          "label": "The whole",
+          "task": "Six marbles are this fraction. How many are there in all?",
+          "card": "setting-up-proportions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the yellow marbles were 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-algebra-5": {
+    "practiceCard": "linear-elimination",
+    "insight": "Halve the second equation, then subtract.",
+    "check": "Heads: 125 + 75 = 200. Legs: 250 + 100 = 350.",
+    "diagnostic": {
+      "question": "Which step in counting the animals needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two equations",
+          "task": "Write one for the heads and one for the legs."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Get rid of one letter.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if there were 400 legs?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-geometry-1": {
+    "practiceCard": "circle-basics",
+    "insight": "Area divided by circumference is always half of the radius.",
+    "check": "pi r^2 over 2 pi r is r/2.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two formulas",
+          "task": "Find the area and the circumference.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "What cancels?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which radius are both numbers equal?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-geometry-2": {
+    "practiceCard": "thales-theorem",
+    "insight": "Every angle over a diameter is a right angle.",
+    "check": "Triangle ATW has the angles 90, 45 and 45.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The diameter",
+          "task": "Which theorem speaks of angles over a diameter?"
+        },
+        "carelessness": {
+          "label": "Apply",
+          "task": "What is the angle?",
+          "card": "thales-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the other two angles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-geometry-3": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "Turn one side around; the height is largest at a right angle.",
+    "check": "For the angle 30 degrees the area is only 7.5.",
+    "diagnostic": {
+      "question": "Which step in finding the largest area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base and height",
+          "task": "Choose one side as the base. How large can the height be?"
+        },
+        "carelessness": {
+          "label": "The best angle",
+          "task": "When is it that large?",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is the third side then?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-geometry-4": {
+    "practiceCard": "area-by-pieces",
+    "insight": "The four triangles come in two pairs, one pair for each diagonal.",
+    "check": "A rectangle 3 by 4 has four triangles with the area 6.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One diagonal",
+          "task": "Which triangles does it make?"
+        },
+        "carelessness": {
+          "label": "Both diagonals",
+          "task": "What is the sum of all four areas?",
+          "card": "area-by-pieces"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is this true for a quadrilateral that is not convex?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-geometry-5": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "Cut the octahedron in half; the base is a rhombus.",
+    "check": "This is one sixth of the volume of the box, 24.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two pyramids",
+          "task": "What is their common base?"
+        },
+        "recognition": {
+          "label": "The base",
+          "task": "Find its area with the diagonals."
+        },
+        "carelessness": {
+          "label": "The volume",
+          "task": "Find the height and add both pyramids.",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is it always one sixth of the box?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-geometry-8": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The diameter of the circle in a rhombus is the height of the rhombus.",
+    "check": "The radius is about 2.24, a little less than half of the short diagonal 2.5.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "C and D",
+          "task": "Of which rectangles are they the centers?"
+        },
+        "recognition": {
+          "label": "The rhombus",
+          "task": "Find its diagonals, area and side.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "The circle",
+          "task": "How is the radius connected with the height?",
+          "card": "area-by-pieces"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where does the circle touch the sides?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-counting-4": {
+    "practiceCard": "independent-events",
+    "insight": "The arm is random, so Sam's strategy doesn't matter.",
+    "check": "0.2/3 + 0.3/3 + 0.5/3 = 1/3.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One choice",
+          "task": "If Sam picks rock, how likely does he win?"
+        },
+        "carelessness": {
+          "label": "All choices",
+          "task": "Does the answer depend on his choice?",
+          "card": "independent-events"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the best choice against an arm that picks rock half of the time?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-number-theory-3": {
+    "practiceCard": "floor-basics",
+    "insight": "Count only full bags, so round down.",
+    "check": "11 bags hold 66 cookies, and 4 cookies are left.",
+    "diagnostic": {
+      "question": "Which step in counting the bags needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two sizes",
+          "task": "How many full bags are there for each size?",
+          "card": "floor-basics"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Subtract."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many cookies are left with bags of eight?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-number-theory-7": {
+    "practiceCard": "digit-occurrences",
+    "insight": "Every digit appears equally often in each place.",
+    "check": "123 + 132 + 213 + 231 + 312 + 321 = 1332 = 2 times 666.",
+    "diagnostic": {
+      "question": "Which step in finding the largest divisor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Places",
+          "task": "How often does each digit stand in the ones place?",
+          "card": "digit-occurrences"
+        },
+        "recognition": {
+          "label": "The sum",
+          "task": "Write the sum with the middle digit."
+        },
+        "carelessness": {
+          "label": "Always",
+          "task": "Which number divides all these sums? Why no larger one?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is it for any three different digits? [divisibility-rules]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-upper-algebra-8": {
+    "practiceCard": "small-cases-pattern",
+    "insight": "Undo the absolute values from outside; only the plus sign is possible each time.",
+    "check": "x_0 + x_1 + x_2 = 11 = 2^4 - 2 - 3.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small n",
+          "task": "Find the first roots.",
+          "card": "small-cases-pattern"
+        },
+        "recognition": {
+          "label": "One step back",
+          "task": "Why is only one sign possible?",
+          "card": "absolute-value-rules"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the geometric series and the ones.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many roots does f_n have in all?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-upper-geometry-2": {
+    "practiceCard": "median-to-hypotenuse",
+    "insight": "The midpoint of the hypotenuse has the same distance from all three corners.",
+    "check": "5 is half of 10.",
+    "diagnostic": {
+      "question": "Which step in finding BP needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The right angle",
+          "task": "Where is it?"
+        },
+        "carelessness": {
+          "label": "A special point",
+          "task": "Which point of AC makes both triangles isosceles?",
+          "card": "median-to-hypotenuse"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which triangle has two such points on one side? [isosceles-triangle]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-upper-number-theory-2": {
+    "practiceCard": "only-even-prime",
+    "insight": "One wrong number at the start pushes the last prime out of the list.",
+    "check": "210 - 30 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Stephen",
+          "task": "What are the first four primes?",
+          "card": "only-even-prime"
+        },
+        "carelessness": {
+          "label": "Ricky",
+          "task": "Which four numbers does he take?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if Ricky only replaced the 2 by a 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-algebra-2": {
+    "practiceCard": "working-backwards",
+    "insight": "Undo the last step first.",
+    "check": "15 times 3 = 45, and 45 divided by 5 is 9.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Back",
+          "task": "What was the number before the division?",
+          "card": "working-backwards"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Which n makes 45 from 15?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What n would give 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-algebra-5": {
+    "practiceCard": "simulate-the-process",
+    "insight": "After a start phase the two numbers take turns.",
+    "check": "45 on the left and 44 + 11 = 55 on the right: 100 days.",
+    "diagnostic": {
+      "question": "Which step in counting the changes on the left needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The start",
+          "task": "How long is the right number the smaller one?",
+          "card": "simulate-the-process"
+        },
+        "recognition": {
+          "label": "Turns",
+          "task": "What happens after that?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many of the other days belong to the left number?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the numbers after 100 days?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-algebra-7": {
+    "practiceCard": "vietas-general",
+    "insight": "Square the sum of the roots and take away the mixed products.",
+    "check": "Dividing by 2 gives x^3 + 2x^2 + x/2 + 3/2.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Vieta",
+          "task": "What are the sum and the sum of the products of two roots?",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "Squares",
+          "task": "Write the sum of the squares with them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the reciprocals of the roots?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-geometry-1": {
+    "practiceCard": "area-by-pieces",
+    "insight": "The area of a rectangle is length times width.",
+    "check": "4 rows of 5 unit squares.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The formula",
+          "task": "How do you find the area of a rectangle?",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Put in the numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the perimeter?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-geometry-2": {
+    "practiceCard": "pythagorean-triples",
+    "insight": "The straight way is the hypotenuse of a right triangle.",
+    "check": "6, 8, 10 is twice 3, 4, 5.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Betty",
+          "task": "How far does she travel?"
+        },
+        "carelessness": {
+          "label": "August",
+          "task": "Find the straight distance and subtract.",
+          "card": "pythagorean-triples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if she went 5 north and 12 west?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-geometry-3": {
+    "practiceCard": "joined-shapes-perimeter",
+    "insight": "A fence between two pens is needed only once.",
+    "check": "Four separate pens would have 32 meters, and 4 shared sides of 2 meters are saved.",
+    "diagnostic": {
+      "question": "Which step in finding the length of the fence needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One pen",
+          "task": "What is the side of a pen?"
+        },
+        "recognition": {
+          "label": "Outside",
+          "task": "How long is the fence around the land?"
+        },
+        "carelessness": {
+          "label": "Inside",
+          "task": "Which fences are inside? Add.",
+          "card": "joined-shapes-perimeter"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the four pens stood in a row?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-geometry-6": {
+    "practiceCard": "trig-area",
+    "insight": "Two sides and the angle between them give the area.",
+    "check": "The side 5 is half of 10 and the angle is 60 degrees, so the triangle has a right angle: legs 5 and 5 root 3.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Height",
+          "task": "What is the height on the side 10?"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Use the formula with the sine or with the height.",
+          "card": "trig-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is the third side?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-counting-1": {
+    "practiceCard": "basic-probability",
+    "insight": "Count the good digits and all digits.",
+    "check": "The digit 2 has 1/2 and the digit 0 has 1/4.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All digits",
+          "task": "How many digits are there?"
+        },
+        "carelessness": {
+          "label": "Good digits",
+          "task": "How many of them are 4?",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for an even digit?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-number-theory-1": {
+    "practiceCard": "relative-motion",
+    "insight": "Use the difference of the speeds.",
+    "check": "The car falls 300 meters and the bus 450.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One second",
+          "task": "How much does the difference grow in one second?",
+          "card": "relative-motion"
+        },
+        "carelessness": {
+          "label": "One minute",
+          "task": "Multiply by 60."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "After how many seconds is the difference 100 meters?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-number-theory-7": {
+    "practiceCard": "bound-and-construct",
+    "insight": "Start with the cheapest beans, then test if a smaller package saves money at the end.",
+    "check": "95 dollars for 800 beans.",
+    "diagnostic": {
+      "question": "Which step in finding the lowest cost needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Price per bean",
+          "task": "Which package is the cheapest per bean?"
+        },
+        "recognition": {
+          "label": "A first plan",
+          "task": "What do five large packages cost?",
+          "card": "bound-and-construct"
+        },
+        "carelessness": {
+          "label": "Other plans",
+          "task": "Can four or fewer large packages be cheaper?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum for 650 beans?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-upper-geometry-5": {
+    "practiceCard": "circular-segment",
+    "insight": "\"Or\" means both disks together, so subtract the shared part only once.",
+    "check": "The value is about 5.05, between pi and 2 pi.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The region",
+          "task": "Which two figures make it?"
+        },
+        "recognition": {
+          "label": "The shared part",
+          "task": "Find the angle at a center and the area of a segment.",
+          "card": "circular-segment"
+        },
+        "carelessness": {
+          "label": "Together",
+          "task": "Subtract the shared part once from both disks."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area for the distance at most 1 from both points?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-upper-geometry-7": {
+    "practiceCard": "power-of-a-point",
+    "insight": "Power of a point gives PC, and a right angle gives the largest area.",
+    "check": "10^2 = 1 times 100.",
+    "diagnostic": {
+      "question": "Which step in finding the largest area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The tangent",
+          "task": "Which equation connects PA, PB and PC?",
+          "card": "power-of-a-point"
+        },
+        "recognition": {
+          "label": "Integers",
+          "task": "Which values are possible?"
+        },
+        "carelessness": {
+          "label": "The angle",
+          "task": "When is the area largest? Is this possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius of the circle in the second case with a right angle at P?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-upper-geometry-8": {
+    "practiceCard": "thales-theorem",
+    "insight": "A diameter gives a right triangle with the side BC.",
+    "check": "B'C = 7 cot A with cos A = 1/5: 7/(2 root 6), the same number.",
+    "diagnostic": {
+      "question": "Which step in finding B'C needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The diameter",
+          "task": "What is the angle BCB'?",
+          "card": "thales-theorem"
+        },
+        "recognition": {
+          "label": "The radius",
+          "task": "Find the area and the circumradius.",
+          "card": "herons-formula"
+        },
+        "carelessness": {
+          "label": "Pythagoras",
+          "task": "Find B'C.",
+          "card": "circumradius-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find B'A in the same way."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-upper-number-theory-8": {
+    "practiceCard": "multiplicative-order",
+    "insight": "Work from the bottom up: first the order of 13, then the exponent mod 4.",
+    "check": "13 times 4 = 52 = 3 times 17 + 1, so 13^3 times 13 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers of 13",
+          "task": "After how many steps do they repeat?",
+          "card": "multiplicative-order"
+        },
+        "recognition": {
+          "label": "The exponent",
+          "task": "What is 11 to an odd power mod 4?",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "The end",
+          "task": "Find 13^3 mod 17."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if 11 is replaced by 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-algebra-1": {
+    "practiceCard": "several-rates",
+    "insight": "Distance is speed times time.",
+    "check": "300 miles in 5 hours are 60 miles in each hour.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One hour",
+          "task": "How far does the car go in one hour?"
+        },
+        "carelessness": {
+          "label": "Five hours",
+          "task": "Multiply.",
+          "card": "several-rates"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long does it need for 210 miles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-algebra-2": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Group one ice flower with three fire flowers.",
+    "check": "4 ice and 12 fire flowers.",
+    "diagnostic": {
+      "question": "Which step in counting the ice flowers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Groups",
+          "task": "How many flowers are in one group?",
+          "card": "setting-up-proportions"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many groups are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many fire flowers are there out of 28?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-algebra-3": {
+    "practiceCard": "linear-elimination",
+    "insight": "Doubling a number is the same as adding it to itself.",
+    "check": "2 times 5 = 10 = 5 + 5.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "An equation",
+          "task": "Write both results with x."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Subtract x from both sides.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if tripling gives the same as adding 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-algebra-5": {
+    "practiceCard": "factor-pair-counting",
+    "insight": "The two factors should be as close as possible.",
+    "check": "6 cuts one way and 8 the other way.",
+    "diagnostic": {
+      "question": "Which step in finding the least number of cuts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cuts",
+          "task": "How many cuts make m rows and n columns?"
+        },
+        "carelessness": {
+          "label": "Factors",
+          "task": "Compare the factor pairs of 63.",
+          "card": "factor-pair-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pieces can you get at most with 14 cuts?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-algebra-8": {
+    "practiceCard": "small-cases-pattern",
+    "insight": "Add a number so that only a multiplication is left.",
+    "check": "0, 2, 8, 26 are 1, 3, 9, 27 minus 1.",
+    "diagnostic": {
+      "question": "Which step in finding x_20 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small n",
+          "task": "Compute the first terms. What do they remind you of?",
+          "card": "small-cases-pattern"
+        },
+        "carelessness": {
+          "label": "Why",
+          "task": "Add 1 to both sides of the rule.",
+          "card": "first-order-recurrence"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for x_n = 3x_(n-1) + 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-geometry-1": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "The angles of a triangle add up to 180 degrees.",
+    "check": "60 + 75 + 45 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle sum",
+          "task": "What do the three angles add up to?",
+          "card": "polygon-angle-sums"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Take the two known angles away."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can a triangle have the angles 95 and 85?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-geometry-2": {
+    "practiceCard": "area-by-pieces",
+    "insight": "A diagonal halves a square.",
+    "check": "Legs 1 and 1: 1/2 times 1 times 1.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The diagonal",
+          "task": "Into which pieces does AC cut the square?",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "Half",
+          "task": "What is the area of one piece?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the triangle with the vertices A, B and the center?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-geometry-3": {
+    "practiceCard": "isoperimetric-facts",
+    "insight": "Go over the common perimeter.",
+    "check": "4 times 6 = 24.",
+    "diagnostic": {
+      "question": "Which step in finding the side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The triangle",
+          "task": "What is its perimeter?"
+        },
+        "carelessness": {
+          "label": "The square",
+          "task": "Divide by the number of its sides."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which of the two figures has the larger area? [isoperimetric-facts]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-geometry-4": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Two equilateral triangles with a common side have five equal segments.",
+    "check": "The other diagonal is root 3 times as long.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All six",
+          "task": "Can four points in the plane all have the same distance?"
+        },
+        "carelessness": {
+          "label": "Five",
+          "task": "Find an example with five equal segments.",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer in space? [bound-and-construct]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-geometry-5": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The diagonal of the square is the diameter of the circle.",
+    "check": "The diameter is about 5.66.",
+    "diagnostic": {
+      "question": "Which step in finding the diameter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The center",
+          "task": "Where is the center of the circle?"
+        },
+        "carelessness": {
+          "label": "The diagonal",
+          "task": "Find its length.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the diameter of the circle inside the square?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-geometry-6": {
+    "practiceCard": "pythagorean-triples",
+    "insight": "Both movements happen at the same time and at a right angle.",
+    "check": "5, 12, 13 times 4 is 20, 48, 52.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Time",
+          "task": "How long does he need to cross?"
+        },
+        "recognition": {
+          "label": "Downstream",
+          "task": "How far does the river carry him?"
+        },
+        "carelessness": {
+          "label": "The way",
+          "task": "Find the hypotenuse.",
+          "card": "pythagorean-triples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find it in a second way with his total speed."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-counting-1": {
+    "practiceCard": "basic-probability",
+    "insight": "Count the good faces.",
+    "check": "The other four faces have 2/3.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Good faces",
+          "task": "How many faces are good?"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide by all faces.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for a prime number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-counting-7": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Twelve keys in a row have eleven neighbor pairs.",
+    "check": "In a circle there would be 12 pairs, 2/11.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All pairs",
+          "task": "How many pairs of keys are there?",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Neighbors",
+          "task": "How many pairs are next to each other?",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the formula for n keys?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-counting-8": {
+    "practiceCard": "casework-method",
+    "insight": "Count the results, not the words.",
+    "check": "1 + 2 + ... + 64 = 2^7 - 1.",
+    "diagnostic": {
+      "question": "Which step in counting the pronunciations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "What is left",
+          "task": "What does a word look like without its Ts?"
+        },
+        "recognition": {
+          "label": "By length",
+          "task": "How many strings with k letters are there?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add from 0 to 6 letters.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the word may use the letters M, B, C and T?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-number-theory-2": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Few squares are below 36, so just test them.",
+    "check": "The digit sums are 1, 4, 9, 7, 7.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "Which positive squares are below 36?"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Which one has the digit sum 9?",
+          "card": "divisibility-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next such square after 36?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-upper-algebra-6": {
+    "practiceCard": "infinite-nest",
+    "insight": "The whole tower appears again in its own exponent.",
+    "check": "The towers with 1, 2, 3 numbers are 0.25, 0.707, 0.375 and get closer to 0.5.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The same again",
+          "task": "Where does the whole tower appear in itself?",
+          "card": "infinite-nest"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Find x with x = 0.25^x. Why is there only one?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which number gives a tower with the value 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-upper-geometry-6": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Cut off three small triangles, each a third as long as the large one.",
+    "check": "The hexagon is regular with the side s/3 = root 3, area 6 times 3 root 3/4 = 9 root 3/2.",
+    "diagnostic": {
+      "question": "Which step in finding s needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The height",
+          "task": "What part of the height is the radius of the incircle?",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "Small triangles",
+          "task": "How large are the triangles that are cut off?",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "The hexagon",
+          "task": "Write its area with s and solve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the circle? [inradius-area]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-upper-geometry-7": {
+    "practiceCard": "special-right-triangles",
+    "insight": "AB is exactly the mean between AM and AC, which gives similar triangles.",
+    "check": "In triangle MBC: 15 + 30 + 135 = 180, and angle AMB = 45.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lengths",
+          "task": "Draw the height from A and find all lengths.",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "How are AB, AM and AC connected?"
+        },
+        "carelessness": {
+          "label": "Similar",
+          "task": "Which triangles are similar? Subtract.",
+          "card": "triangle-similarity"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show it with the law of sines too. [law-of-sines]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-upper-geometry-8": {
+    "practiceCard": "perpendicular-bisector-locus",
+    "insight": "P moves on a fixed line, so ask for the distance from a point to a line.",
+    "check": "B is on the other side of O, since 16 is more than 10 root 2.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest PB needs practice?",
+      "choices": {
+        "starting": {
+          "label": "What moves",
+          "task": "On which line does P lie?",
+          "card": "perpendicular-bisector-locus"
+        },
+        "recognition": {
+          "label": "Coordinates",
+          "task": "Find the position of B.",
+          "card": "law-of-cosines"
+        },
+        "carelessness": {
+          "label": "Distance",
+          "task": "Find the distance from B to the line.",
+          "card": "point-line-distance"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for AB = 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-upper-counting-7": {
+    "practiceCard": "palindromes",
+    "insight": "Two-digit numbers show a clear pattern; among the three-digit ones only one fails.",
+    "check": "21, 32, 43, 54, 65, 76, 87, 98, 201.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two digits",
+          "task": "Which numbers are reached with 11k and a single digit?",
+          "card": "palindromes"
+        },
+        "recognition": {
+          "label": "Three digits",
+          "task": "Which palindromes come close to the number?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The exception",
+          "task": "Why is 201 not possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write 200 and 202 as sums."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-upper-counting-8": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Compare \"exactly on 2017\" with \"on 2017 or beyond\".",
+    "check": "The first step already shows it: 1 is reached with the probability 1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The jump over 2017",
+          "task": "From which numbers can he land on it?"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "How likely is a jump to 2017, and how likely a jump to 2017 or beyond?"
+        },
+        "carelessness": {
+          "label": "Quotient",
+          "task": "Why does k not matter?",
+          "card": "states-recursion-prob"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that he visits both 2016 and 2017?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-upper-number-theory-6": {
+    "practiceCard": "max-product-fixed-sum",
+    "insight": "Break large numbers into threes.",
+    "check": "For the sum 8: 3 times 3 times 2 = 18.",
+    "diagnostic": {
+      "question": "Which step in finding the largest product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Large numbers",
+          "task": "Can a number like 6 be replaced by smaller ones?"
+        },
+        "recognition": {
+          "label": "Twos and threes",
+          "task": "How many twos can there be?",
+          "card": "max-product-fixed-sum"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Write 200 with threes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for the sum 199?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-algebra-1": {
+    "practiceCard": "several-rates",
+    "insight": "Seven loaves are one loaf for each day of the week.",
+    "check": "175 days divided by 7.",
+    "diagnostic": {
+      "question": "Which step in counting the weeks needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One loaf",
+          "task": "How many days does it last?"
+        },
+        "carelessness": {
+          "label": "Weeks",
+          "task": "Change the days for 7 loaves into weeks.",
+          "card": "several-rates"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long would they last with 2 slices a day?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-algebra-2": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Two thirds of the way up means two thirds of the height.",
+    "check": "5 feet are left to the top.",
+    "diagnostic": {
+      "question": "Which step in finding the height needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A third",
+          "task": "What is a third of 15?"
+        },
+        "carelessness": {
+          "label": "Two thirds",
+          "task": "Double it.",
+          "card": "setting-up-proportions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far is he from the top?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-algebra-3": {
+    "practiceCard": "linear-elimination",
+    "insight": "The ten new books are twice the old collection.",
+    "check": "5, then 15 after 10 days, then 25.",
+    "diagnostic": {
+      "question": "Which step in counting the textbooks needs practice?",
+      "choices": {
+        "starting": {
+          "label": "At first",
+          "task": "How many books does she have at the beginning?",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "After 20 days",
+          "task": "Add the new books."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "After how many days does she have ten times as many as at first?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-geometry-1": {
+    "practiceCard": "several-rates",
+    "insight": "Divide the distance by the length of a hop.",
+    "check": "4 times 50 = 200.",
+    "diagnostic": {
+      "question": "Which step in counting the hops needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One hop",
+          "task": "How far does it get with one hop?"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "How many hops make 200 meters?",
+          "card": "several-rates"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many hops for 230 meters?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-geometry-2": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "The rope is the perimeter.",
+    "check": "2 + 2 + 2 = 6.",
+    "diagnostic": {
+      "question": "Which step in finding the side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The rope",
+          "task": "What does its length tell about the triangle?"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide by 3.",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-geometry-3": {
+    "practiceCard": "same-base-area-ratio",
+    "insight": "Moving E along AB doesn't change the height.",
+    "check": "For E = A the triangle is half of the rectangle.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base and height",
+          "task": "What are they for triangle ECD?",
+          "card": "same-base-area-ratio"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Compare with the area of the rectangle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of triangle EAD plus the area of triangle EBC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-geometry-4": {
+    "practiceCard": "factor-pair-counting",
+    "insight": "Find the other side from the area first.",
+    "check": "The rectangle closer to a square has the smaller perimeter.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Other sides",
+          "task": "Find the missing sides.",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "Perimeters",
+          "task": "Find both and subtract."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which rectangle with the area 30 and whole sides has the largest perimeter?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-geometry-5": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "The two radii are the legs of a right triangle.",
+    "check": "It is half of a 6 by 6 square.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two radii",
+          "task": "How long are OA and OB?"
+        },
+        "carelessness": {
+          "label": "The area",
+          "task": "Use them as base and height.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is AB?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-geometry-7": {
+    "practiceCard": "parallel-lines-distance",
+    "insight": "E lies on one of two lines parallel to AB.",
+    "check": "The two distances are 6 - 3 and 6 + 3, so their sum is 12 for any height below 6.",
+    "diagnostic": {
+      "question": "Which step in finding all distances needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The height",
+          "task": "How far is E from the line AB?"
+        },
+        "carelessness": {
+          "label": "Two sides",
+          "task": "On which sides of AB can E be? Find the distances.",
+          "card": "parallel-lines-distance"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the area is 27?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-geometry-8": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Write all sides of the right triangle with x; the squares cancel.",
+    "check": "The sides are 2, 1.5 and 2.5, a 3-4-5 triangle.",
+    "diagnostic": {
+      "question": "Which step in finding BE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One letter",
+          "task": "Write AE and DE with BE."
+        },
+        "carelessness": {
+          "label": "Pythagoras",
+          "task": "Use the right triangle DAE.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if DE = BC + 2BE?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-counting-1": {
+    "practiceCard": "independent-events",
+    "insight": "Only the second coin is asked for.",
+    "check": "Two of the four results HH, HT, TH, TT have tails at the end.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Influence",
+          "task": "Does the first coin matter?",
+          "card": "independent-events"
+        },
+        "carelessness": {
+          "label": "List",
+          "task": "Check it with all four results."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that at least one coin lands tails?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-counting-2": {
+    "practiceCard": "basic-probability",
+    "insight": "Go through the three coins that he can lose.",
+    "check": "30 cents counts, since \"at least\" includes 30.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cases",
+          "task": "What is left if he loses each coin?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "In how many cases are at least 30 cents left?",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if he loses two coins?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-counting-3": {
+    "practiceCard": "exponent-laws",
+    "insight": "Multiplying powers of 2 means adding the exponents.",
+    "check": "1, 2, 4, 8, 16, 32, 64.",
+    "diagnostic": {
+      "question": "Which step in counting the values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers",
+          "task": "Write the numbers as powers of 2."
+        },
+        "carelessness": {
+          "label": "Exponents",
+          "task": "Which sums of exponents are possible?",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the slips also had 16?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-counting-5": {
+    "practiceCard": "basic-probability",
+    "insight": "Fix the first throw and look at the second.",
+    "check": "3 of the 9 pairs are ties.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first girl",
+          "task": "Does her choice matter?"
+        },
+        "carelessness": {
+          "label": "The second girl",
+          "task": "How likely does she throw the same?",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that they tie twice in a row?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-counting-6": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Count pairs inside each figure.",
+    "check": "Pairs from different figures: 12 + 15 + 20 = 47, and 19 + 47 = 66.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Good pairs",
+          "task": "When do two sides have the same length?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the pairs in each figure and all pairs.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the lengths add up to 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-counting-7": {
+    "practiceCard": "divisibility-rules",
+    "insight": "The only multiple of 5 on a die is 5 itself.",
+    "check": "The products are 10, 20 and 30.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The last digit",
+          "task": "When does a product end in 0?",
+          "card": "divisibility-rules"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Which rolls fit?",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability with three dice?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-counting-8": {
+    "practiceCard": "drawing-without-replacement",
+    "insight": "Find out which cards help, then count what is left in the deck.",
+    "check": "13 + 9 = 22 is more than 21, but 13 + 8 = 21 is not.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "What is needed",
+          "task": "How much must the fourth card be worth?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many such cards are there, and how many cards are left?",
+          "card": "drawing-without-replacement"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for exactly 21?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-number-theory-2": {
+    "practiceCard": "modular-basics",
+    "insight": "Take away as many full groups as possible.",
+    "check": "45 sheep are in 5 groups.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Groups",
+          "task": "What is the largest multiple of 9 up to 47?"
+        },
+        "carelessness": {
+          "label": "The rest",
+          "task": "How many sheep are left?",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many sheep are missing for one more group?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-number-theory-7": {
+    "practiceCard": "divisibility-rules",
+    "insight": "The step 15 keeps the remainders mod 3 and mod 5.",
+    "check": "30 times 45 times 60 = 81000 = 120 times 675.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "What does divisible by 120 mean for 3, 5 and 8?"
+        },
+        "recognition": {
+          "label": "Remainders",
+          "task": "Compare the three numbers mod 3 and mod 5.",
+          "card": "divisibility-rules"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Test the first possible middle numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the difference is 14?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-upper-algebra-5": {
+    "practiceCard": "floor-basics",
+    "insight": "Both sides are equal exactly when an integer sits in the small window around x.",
+    "check": "The window has the length 4/15, and that is the answer.",
+    "diagnostic": {
+      "question": "Which step in finding the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A window",
+          "task": "Between which two numbers does x lie?"
+        },
+        "recognition": {
+          "label": "Rounding",
+          "task": "When do rounding up and rounding down meet?",
+          "card": "floor-basics"
+        },
+        "carelessness": {
+          "label": "Measure",
+          "task": "Add the lengths of the good intervals."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if 2/15 is replaced by 3/5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-upper-algebra-6": {
+    "practiceCard": "abs-value-graphing",
+    "insight": "Compare the lines on which the rays lie, then check that the rays overlap.",
+    "check": "For c = -24 the corner (-20, 4) lies on the second graph; for c = -16 too.",
+    "diagnostic": {
+      "question": "Which step in finding all c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two graphs",
+          "task": "Draw both. Where are the corners?",
+          "card": "abs-value-graphing"
+        },
+        "recognition": {
+          "label": "Same line",
+          "task": "For which c do two rays lie on one line?"
+        },
+        "carelessness": {
+          "label": "Overlap",
+          "task": "Do the rays have a common part? Add the values."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many common points are there for c = -20?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-upper-geometry-5": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "The angles at E give an equilateral triangle.",
+    "check": "The rectangle has four triangles with the area root 3/4.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles at E",
+          "task": "What are the two angles?"
+        },
+        "recognition": {
+          "label": "A triangle",
+          "task": "What kind of triangle is BEC?",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "The other side",
+          "task": "Find AB and the area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if angle AEB is five times angle BEC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-upper-geometry-6": {
+    "practiceCard": "angle-bisector-theorem",
+    "insight": "The bisector in the right triangle ADC connects XD with DC.",
+    "check": "3.6, 4.8, 6 is a 3-4-5 triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The bisector",
+          "task": "In which triangle can you use it?",
+          "card": "angle-bisector-theorem"
+        },
+        "recognition": {
+          "label": "One letter",
+          "task": "Write AD with DC and use Pythagoras."
+        },
+        "carelessness": {
+          "label": "The area",
+          "task": "Find BC and the area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is AB?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-upper-geometry-8": {
+    "practiceCard": "angle-chasing",
+    "insight": "The angles show that ED = EC.",
+    "check": "BE = 25/8, and 3^2 + (7/8)^2 = 625/64.",
+    "diagnostic": {
+      "question": "Which step in finding EC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal angles",
+          "task": "Which angle is as large as the angle at A?"
+        },
+        "recognition": {
+          "label": "Angle at D",
+          "task": "Find the angle EDC.",
+          "card": "angle-chasing"
+        },
+        "carelessness": {
+          "label": "One letter",
+          "task": "Write the right triangle BDE with EC.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is AD? [isosceles-triangle]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-upper-counting-5": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Three utensils have either more spoons or more forks.",
+    "check": "Two forks and one spoon: 3 ways, and 7 + 3 = 10.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All ways",
+          "task": "How many ways are there to take three?",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Good ways",
+          "task": "Count two or three spoons.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that both forks stay in the bag?"
         },
         "none": {
           "label": "None of these describes my difficulty."
