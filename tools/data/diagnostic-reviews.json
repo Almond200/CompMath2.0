@@ -8270,10 +8270,16 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "z = 0, 1 and 1/2 - i/2 satisfy the equation, with moduli 0, 1 and sqrt(2)/2.",
+    "verification": "For z = (1 - i)/2: z^2 - z = -i/2 - 1/2 + i/2 = -1/2, which is Im(z).",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2013/AnaS2013S.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2013/AnaS2013S.pdf",
+      "https://berkeley.mt/archives/bmt-2013/AnaS2013.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1740,
+      "elo": 1740,
+      "reason": "Keep 1740. Solved again, and the level fits the route."
+    }
   },
   "2013-bmt-discrete-math-10": {
     "subject": "combinatorics",
@@ -8300,20 +8306,32 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "2013 - 2*10*60 = 813, and conjugate pairs give the unit product 1, so 2^813; k = 0 selects all roots and gives 2^2013.",
+    "verification": "phi(2013) = 1200 and the products of the roots of unity were recomputed by hand.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2013/DisS2013S.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2013/DisS2013S.pdf",
+      "https://berkeley.mt/archives/bmt-2013/DisS2013.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2780,
+      "elo": 2780,
+      "reason": "Keep 2780. Solved again, and the level fits the route."
+    }
   },
   "2013-bmt-geometry-1": {
     "subject": "geometry",
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "121 + 48 = 169 = 13^2, so the perimeter is 26.",
+    "verification": "Recomputed: 121 + 2 * 24 = 169.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf",
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1330,
+      "elo": 1330,
+      "reason": "Keep 1330. Solved again, and the level fits the route."
+    }
   },
   "2013-bmt-geometry-2": {
     "subject": "geometry",
@@ -8340,40 +8358,64 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "2(pi/9 - sqrt(3)/12) = 2 pi/9 - sqrt(3)/6 = 0.409.",
+    "verification": "Recomputed: the segment of radius 1/sqrt(3) and angle 120 degrees has area pi/9 - sqrt(3)/12.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf",
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2190,
+      "elo": 2190,
+      "reason": "Keep 2190. Solved again, and the level fits the route."
+    }
   },
   "2013-bmt-geometry-6": {
     "subject": "geometry",
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "14/7 = 18/9 = 2 = 8/4, and sqrt(10*1*3*6) = 6 sqrt(5).",
+    "verification": "Recomputed: 2 * 9 = 7 + 11 and 2 * 7 = 9 + 5; Heron gives sqrt(180).",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf",
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300. Solved again, and the level fits the route."
+    }
   },
   "2013-bmt-geometry-7": {
     "subject": "geometry",
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "With p = AP in [2,4] and AQ = 6/p, the expression p + 9/p runs from 6 at p = 3 to 13/2 at p = 2.",
+    "verification": "Recomputed the values of p + 9/p at 2, 3 and 4: 6.5, 6, 6.25.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf",
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2220,
+      "elo": 2220,
+      "reason": "Keep 2220. Solved again, and the level fits the route."
+    }
   },
   "2013-bmt-geometry-8": {
     "subject": "geometry",
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "The audit's coordinates for E, F and P give the area 1 + sqrt(2).",
+    "verification": "The area was computed from the coordinates of E, F and P: 2.414214 = 1 + sqrt(2).",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf",
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2710,
+      "elo": 2710,
+      "reason": "Keep 2710. Solved again, and the level fits the route."
+    }
   },
   "2014-bmt-geometry-4": {
     "subject": "geometry",
@@ -8604,10 +8646,15 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "The sum is less than n^2, so the expression lies between 0 and 1/n.",
+    "verification": "The bound 1/n was checked by hand; the note about the exponent agrees with the earlier review.",
     "sources": [
       "https://berkeley.mt/archives/bmt-2015/AnaS2015S.pdf"
-    ]
+    ],
+    "ratingReview": {
+      "previous": 1250,
+      "elo": 1250,
+      "reason": "Keep 1250. Solved again, and the level fits the route."
+    }
   },
   "2015-duke-math-meet-individual-3": {
     "subject": "combinatorics",
@@ -8880,20 +8927,32 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "11^3 = 1331 and 11*10*9 = 990.",
+    "verification": "Both counts recomputed: 11^3 = 1331 and 11 * 10 * 9 = 990.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2018/COSP18A.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2018/COSP18A.pdf",
+      "https://berkeley.mt/archives/bmt-2018/COSP18.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1230,
+      "elo": 1230,
+      "reason": "Keep 1230. Solved again, and the level fits the route."
+    }
   },
   "2018-bmt-geometry-10": {
     "subject": "geometry",
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "d = 1/2 gives 3 pi/4; with flat faces 2 pi (1+d) + A = 3(2 pi (1-d) + A), A = pi(1-d^2), gives (4 sqrt 7 - 10) pi.",
+    "verification": "Recomputed: d = 1/2 gives 3 pi/4, and d = sqrt(7) - 2 gives 1 - d^2 = 4 sqrt(7) - 10.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2018/GEOSP18A.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2018/GEOSP18A.pdf",
+      "https://berkeley.mt/archives/bmt-2018/GEOSP18.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1920,
+      "elo": 1920,
+      "reason": "Keep 1920. Solved again, and the level fits the route."
+    }
   },
   "2018-pumac-division-a-combinatorics-3": {
     "subject": "combinatorics",
@@ -8921,10 +8980,16 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "The angles add to 3403/1260 of a full turn, in lowest terms, so the order is 1260.",
+    "verification": "The sum 3403/630 and the order 1260 were computed with exact fractions.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2019/algebra-solutions.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2019/algebra-solutions.pdf",
+      "https://berkeley.mt/archives/bmt-2019/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2160,
+      "elo": 2160,
+      "reason": "Keep 2160. Solved again, and the level fits the route."
+    }
   },
   "2019-bmt-algebra-10": {
     "subject": "number theory",
@@ -8961,10 +9026,16 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "The audit bounds the area directly and checks numerically that valid slices approach the published limit, 330.",
+    "verification": "The formula was evaluated for u from 0.3 to 0.99999: the ratio grows from 0.115 toward 1.34949, which is sqrt(225 - 96 sqrt 2)/7.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2019/geometry-solutions.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2019/geometry-solutions.pdf",
+      "https://berkeley.mt/archives/bmt-2019/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3580,
+      "elo": 3580,
+      "reason": "Keep 3580. Solved again, and the level fits the route."
+    }
   },
   "2019-bmt-geometry-10": {
     "subject": "geometry",
@@ -8981,20 +9052,32 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "r^2 + (1-r)^2 = 2(r-1/2)^2 + 1/2, so the least area is pi/2 and m + n = 3.",
+    "verification": "Checked by hand: 1/4 + 1/4 = 1/2 at equal radii.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2020/geometry-solutions.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2020/geometry-solutions.pdf",
+      "https://berkeley.mt/archives/bmt-2020/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Keep 1360. Solved again, and the level fits the route."
+    }
   },
   "2020-bmt-geometry-9": {
     "subject": "geometry",
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "The audit confirms the triangular minimizer and the least parameter sum, 2029.",
+    "verification": "The factors are odd with sum T, so 1 * 1 * (T-2) is the least product; the earlier review also confirmed that no other form of this number has a smaller sum.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2020/geometry-solutions.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2020/geometry-solutions.pdf",
+      "https://berkeley.mt/archives/bmt-2020/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3580,
+      "elo": 3580,
+      "reason": "Keep 3580. Solved again, and the level fits the route."
+    }
   },
   "2020-duke-math-meet-individual-7": {
     "subject": "combinatorics",
@@ -9031,10 +9114,15 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "41 = 16 + 25; the audit checks straight unfoldings and routes through vertices.",
+    "verification": "A computer search over all sequences of unfolded unit faces from A to B gives the least squared length 41, reached with B at (5, 4).",
     "sources": [
       "https://berkeley.mt/archives/bmt-2021/geometry-solutions.pdf"
-    ]
+    ],
+    "ratingReview": {
+      "previous": 3210,
+      "elo": 3210,
+      "reason": "Keep 3210. Solved again, and the level fits the route."
+    }
   },
   "2022-bmt-geometry-7": {
     "subject": "geometry",
@@ -9051,60 +9139,95 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "The value stays open: a valid configuration gives 725, below the published 735, so the problem uses self-check.",
+    "verification": "Recounted: 3 * 35 = 105 four-cycles and 35 * 18 = 630 triangles with another edge; the note about parallel planes agrees with the earlier review, which found a configuration with 725.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2022/geometry-solutions.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2022/geometry-solutions.pdf",
+      "https://berkeley.mt/archives/bmt-2022/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3100,
+      "elo": 3100,
+      "reason": "Keep 3100. Solved again, and the level fits the route."
+    }
   },
   "2022-bmt-geometry-10": {
     "subject": "geometry",
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "The audit's coordinates give 2 sqrt 21 for an acute angle at A and 2 sqrt 21/7 for an obtuse one.",
+    "verification": "Both positions of A were built in coordinates: EF = 4 sqrt(3) in each, with XY = 9.1652 and 1.3093.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2022/geometry-solutions.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2022/geometry-solutions.pdf",
+      "https://berkeley.mt/archives/bmt-2022/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2870,
+      "elo": 2870,
+      "reason": "Keep 2870. Solved again, and the level fits the route."
+    }
   },
   "2023-bmt-geometry-1": {
     "subject": "geometry",
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "sqrt(16 + 4) = 2 sqrt 5.",
+    "verification": "Checked by hand: a 4 by 2 rectangle.",
     "sources": [
       "https://berkeley.mt/archives/bmt-2023/geometry-solutions.pdf"
-    ]
+    ],
+    "ratingReview": {
+      "previous": 830,
+      "elo": 830,
+      "reason": "Keep 830. Solved again, and the level fits the route."
+    }
   },
   "2023-bmt-geometry-8": {
     "subject": "geometry",
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "A numerical example gives the ratio 4 sqrt 3 between the two differences, and 192/(4 sqrt 3) = 16 sqrt 3.",
+    "verification": "A numerical example with a circle meeting all three sides gives the ratio 4 sqrt(3) between the two differences, and 192/(4 sqrt 3) = 16 sqrt(3).",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2023/geometry-solutions.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2023/geometry-solutions.pdf",
+      "https://berkeley.mt/archives/bmt-2023/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2440,
+      "elo": 2440,
+      "reason": "Keep 2440. Solved again, and the level fits the route."
+    }
   },
   "2023-bmt-geometry-9": {
     "subject": "geometry",
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "b^2 + c^2 = 162 + a^2/2 and a^2 = b^2 + c^2 - 2*126*2/7 = b^2 + c^2 - 72, so a^2 = 180.",
+    "verification": "A numerical construction with BC = 6 sqrt(5) and AB = AC = sqrt(126) gives AT = 14, AM = 9, both angle conditions and cos A = 2/7.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2023/geometry-solutions.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2023/geometry-solutions.pdf",
+      "https://berkeley.mt/archives/bmt-2023/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3050,
+      "elo": 3050,
+      "reason": "Keep 3050. Solved again, and the level fits the route."
+    }
   },
   "2023-bmt-geometry-10": {
     "subject": "geometry",
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "The audit computes 156/25 for both triangles that fit the data.",
+    "verification": "Both shapes, with A acute and with A obtuse, were built in coordinates: AF = 2.6 and AF * EG = 6.24.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2023/geometry-solutions.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2023/geometry-solutions.pdf",
+      "https://berkeley.mt/archives/bmt-2023/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2480,
+      "elo": 2480,
+      "reason": "Keep 2480. Solved again, and the level fits the route."
+    }
   },
   "2024-bmt-discrete-math-5": {
     "subject": "combinatorics",
@@ -9121,10 +9244,15 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "With distinct numbers the sum of the ninth powers is -10^-9 and the product -(512*10^9 - 1)/10^10, which gives the digit sum 89; the case of repeated numbers is open, so the problem uses self-check.",
+    "verification": "Newton's sums and the digit sum of 521999999999 were recomputed; the case of repeated numbers stays open, as the page says.",
     "sources": [
       "https://berkeley.mt/archives/bmt-2025/algebra-solutions.pdf"
-    ]
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400. Solved again, and the level fits the route."
+    }
   },
   "2025-bmt-geometry-8": {
     "subject": "geometry",
@@ -22207,6 +22335,849 @@
       "previous": 2210,
       "elo": 2210,
       "reason": "Keep 2210. Solved again, and the level fits the route."
+    }
+  },
+  "2025-bmt-algebra-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked by hand: (15 + 20*12)/17 = 15.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1120,
+      "elo": 1120,
+      "reason": "Keep 1120. Solved again, and the level fits the route."
+    }
+  },
+  "2025-bmt-algebra-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked by hand with the sequence 2, 8, 14, 20.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1150,
+      "elo": 1150,
+      "reason": "Keep 1150. Solved again, and the level fits the route."
+    }
+  },
+  "2025-bmt-algebra-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The products ±1000 + r^3 for even r from -40 to 40 were listed by computer: the smallest positive ones are 488, 728, 784, then 936.",
+    "ratingReview": {
+      "previous": 2520,
+      "elo": 2520,
+      "reason": "Keep 2520. Solved again, and the level fits the route."
+    }
+  },
+  "2025-bmt-discrete-math-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 6 pairs listed: 2 match.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 810,
+      "elo": 810,
+      "reason": "Keep 810. Solved again, and the level fits the route."
+    }
+  },
+  "2025-bmt-discrete-math-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All numbers from 1000 to 9999 were checked by computer: 354.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Keep 1520. Solved again, and the level fits the route."
+    }
+  },
+  "2025-bmt-discrete-math-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The construction was checked by computer: 51 matches, and no two players of equal degree meet.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2550,
+      "elo": 2550,
+      "reason": "Keep 2550. Solved again, and the level fits the route."
+    }
+  },
+  "2025-bmt-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed from the figure: a half disk of radius 4 and a quarter disk of radius 2.",
+    "ratingReview": {
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Keep 1220. Solved again, and the level fits the route."
+    }
+  },
+  "2025-bmt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked numerically: t = 2 - sqrt(3) satisfies 1 + t = sqrt(3)(1 - t).",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1530,
+      "elo": 1530,
+      "reason": "Keep 1530. Solved again, and the level fits the route."
+    }
+  },
+  "2025-bmt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Shoelace formula with A = (7, 24), D = (35, 20): 850.",
+    "ratingReview": {
+      "previous": 1630,
+      "elo": 1630,
+      "reason": "Keep 1630. Solved again, and the level fits the route."
+    }
+  },
+  "2025-bmt-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A computer search over b, i and k finds only (8, 21, 6), with volume 168.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1910,
+      "elo": 1910,
+      "reason": "Keep 1910. Solved again, and the level fits the route."
+    }
+  },
+  "2025-bmt-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A numerical construction in coordinates, varying BC until X and Y are at the same height, gives XY = 3.3636, and 2^(7/4) = 3.3636.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2880,
+      "elo": 2880,
+      "reason": "Keep 2880. Solved again, and the level fits the route."
+    }
+  },
+  "2024-bmt-algebra-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked by hand with 21 and 18 apples.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 870,
+      "elo": 870,
+      "reason": "Keep 870. Solved again, and the level fits the route."
+    }
+  },
+  "2024-bmt-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked against the figure: the outline is three semicircular arcs of radius 3.",
+    "ratingReview": {
+      "previous": 850,
+      "elo": 850,
+      "reason": "Keep 850. Solved again, and the level fits the route."
+    }
+  },
+  "2024-bmt-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The points (±3, ±1) and (±1, ±3) are all at distance sqrt(10).",
+    "ratingReview": {
+      "previous": 1140,
+      "elo": 1140,
+      "reason": "Keep 1140. Solved again, and the level fits the route."
+    }
+  },
+  "2024-bmt-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A simulation with 4 million random points gives 18.328; the formula gives 18.3279.",
+    "ratingReview": {
+      "previous": 1770,
+      "elo": 1770,
+      "reason": "Keep 1770. Solved again, and the level fits the route."
+    }
+  },
+  "2024-bmt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with P = (6, 2 sqrt 3): AP^2/BP^2 = 48/28 = 12/7 and OP^2 = 37.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1620,
+      "elo": 1620,
+      "reason": "Keep 1620. Solved again, and the level fits the route."
+    }
+  },
+  "2024-bmt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: (p+q)^2 = 66, r^2 = 225/66, 9/r^2 = 2.64 = 66/25.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1850,
+      "elo": 1850,
+      "reason": "Keep 1850. Solved again, and the level fits the route."
+    }
+  },
+  "2023-bmt-algebra-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: 40 * 3.5^2 = 490.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300. Solved again, and the level fits the route."
+    }
+  },
+  "2023-bmt-discrete-math-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 5040 orderings were checked by computer: 544.",
+    "ratingReview": {
+      "previous": 2450,
+      "elo": 2450,
+      "reason": "Keep 2450. Solved again, and the level fits the route."
+    }
+  },
+  "2023-bmt-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: 27/4 + 9/4 = 9.",
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200. Solved again, and the level fits the route."
+    }
+  },
+  "2023-bmt-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed with R = 1: BX = 5 sqrt(2)/4 and sin(BOX) = 0.82680 = 5 sqrt(7)/16.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1810,
+      "elo": 1810,
+      "reason": "Keep 1810. Solved again, and the level fits the route."
+    }
+  },
+  "2022-bmt-algebra-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computed by hand: 240 - 220 = 20 at each step.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 690,
+      "elo": 690,
+      "reason": "Keep 690. Solved again, and the level fits the route."
+    }
+  },
+  "2022-bmt-algebra-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with 16, 4, 1, -2 and with the vertex of 2r^2 - r.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1390,
+      "elo": 1390,
+      "reason": "Keep 1390. Solved again, and the level fits the route."
+    }
+  },
+  "2022-bmt-algebra-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: for positive x only n = 45 works, and for negative x the products miss the range from 1980 to 2025.",
+    "ratingReview": {
+      "previous": 1550,
+      "elo": 1550,
+      "reason": "Keep 1550. Solved again, and the level fits the route."
+    }
+  },
+  "2022-bmt-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Two routes agree: the width 30/sqrt(5) and 100 + 4 * 20.",
+    "ratingReview": {
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Keep 1430. Solved again, and the level fits the route."
+    }
+  },
+  "2022-bmt-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed both regions directly: 8 sqrt(3) + 16 pi/3 minus 2 sqrt(3) + 4 pi/3.",
+    "ratingReview": {
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Keep 1650. Solved again, and the level fits the route."
+    }
+  },
+  "2022-bmt-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Built in coordinates with ratio 9/5: the incenter of BAY lies on line MT, and AY = 14.4.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1770,
+      "elo": 1770,
+      "reason": "Keep 1770. Solved again, and the level fits the route."
+    }
+  },
+  "2021-bmt-algebra-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "x = 3 checked in both equations.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 780,
+      "elo": 780,
+      "reason": "Keep 780. Solved again, and the level fits the route."
+    }
+  },
+  "2021-bmt-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The circles were computed in coordinates: X = (9, 8.925), Y = (9, 1.4583), XY = 7.46667.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2480,
+      "elo": 2480,
+      "reason": "Keep 2480. Solved again, and the level fits the route."
+    }
+  },
+  "2021-bmt-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates with P = (0, 0), B = (3, 0), C = (0, 2) give CD = 3, angle PCD = 30 degrees and area 1.29127.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2740,
+      "elo": 2740,
+      "reason": "Keep 2740. Solved again, and the level fits the route."
+    }
+  },
+  "2021-bmt-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The triangle was built in coordinates and all four sums minimized numerically: each is 8.485281 = 6 sqrt(2).",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3180,
+      "elo": 3180,
+      "reason": "Keep 3180. Solved again, and the level fits the route."
+    }
+  },
+  "2020-bmt-algebra-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A direct count over the 60 seconds by computer: 390.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 880,
+      "elo": 880,
+      "reason": "Keep 880. Solved again, and the level fits the route."
+    }
+  },
+  "2020-bmt-algebra-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The small case of degree 3 was checked by hand, and 2020! * 2021/2 = 2021!/2.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Keep 1650. Solved again, and the level fits the route."
+    }
+  },
+  "2020-bmt-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: (1/2)(1)(sqrt 3)(sqrt 3) = 3/2.",
+    "ratingReview": {
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Keep 1520. Solved again, and the level fits the route."
+    }
+  },
+  "2020-bmt-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "B and Q were computed in coordinates: the perimeter is 150.691127, equal to 78 + sqrt(5284).",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3050,
+      "elo": 3050,
+      "reason": "Keep 3050. Solved again, and the level fits the route."
+    }
+  },
+  "2019-bmt-discrete-math-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computed directly: pow(2, 1110, 1111) = 1024.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1740,
+      "elo": 1740,
+      "reason": "Keep 1740. Solved again, and the level fits the route."
+    }
+  },
+  "2019-bmt-discrete-math-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The flux of all numbers from 1 to 999 was computed: the average is 175/333.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1870,
+      "elo": 1870,
+      "reason": "Keep 1870. Solved again, and the level fits the route."
+    }
+  },
+  "2019-bmt-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed with coordinates from the figure: A = (0, 0), S = (4, 0), K = (3, 2 sqrt 3), E = (2, 2 sqrt 3).",
+    "ratingReview": {
+      "previous": 1130,
+      "elo": 1130,
+      "reason": "Keep 1130. Solved again, and the level fits the route."
+    }
+  },
+  "2019-bmt-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With vectors: N = M + A - D = M + B - C, so NC = 17 + 8.5.",
+    "ratingReview": {
+      "previous": 1210,
+      "elo": 1210,
+      "reason": "Keep 1210. Solved again, and the level fits the route."
+    }
+  },
+  "2019-bmt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: 144 + 2 * 8 = 160.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Keep 1520. Solved again, and the level fits the route."
+    }
+  },
+  "2019-bmt-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates: A = (0, 3), P = (1.5, 0), D = (8, -3), so M = (3, -3) and PM = 1.5 sqrt(5).",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1920,
+      "elo": 1920,
+      "reason": "Keep 1920. Solved again, and the level fits the route."
+    }
+  },
+  "2018-bmt-algebra-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: 90 * 18/3600 + 90 * 12/3600 = 0.45 + 0.3.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/ALSP18.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460. Solved again, and the level fits the route."
+    }
+  },
+  "2018-bmt-algebra-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The sum was computed directly: its remainder modulo 2018 is 0.",
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460. Solved again, and the level fits the route."
+    }
+  },
+  "2018-bmt-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "h_0 to h_1 checked by hand, and the partial sums tend to e^3 - e, about 17.367.",
+    "ratingReview": {
+      "previous": 2260,
+      "elo": 2260,
+      "reason": "Keep 2260. Solved again, and the level fits the route."
+    }
+  },
+  "2018-bmt-algebra-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The power sums were computed exactly, and the condition tested for q up to 14: the first pair is (2, 3).",
+    "ratingReview": {
+      "previous": 2470,
+      "elo": 2470,
+      "reason": "Keep 2470. Solved again, and the level fits the route."
+    }
+  },
+  "2018-bmt-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: pi/4 - (pi/4 - 1/2) = 1/2.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/GEOSP18.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1620,
+      "elo": 1620,
+      "reason": "Keep 1620. Solved again, and the level fits the route."
+    }
+  },
+  "2018-bmt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The bound and the example (triangle with medians, no two lines parallel) checked by hand.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/GEOSP18.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050. Solved again, and the level fits the route."
+    }
+  },
+  "2018-bmt-geometry-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Two routes agree: pi/2 - 1, and four petals of area 2(pi/16 - 1/8) each.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/GEOSP18.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2130,
+      "elo": 2130,
+      "reason": "Keep 2130. Solved again, and the level fits the route."
+    }
+  },
+  "2015-bmt-analysis-1": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked by hand: 195 = 128 + 64 + 2 + 1, and 195/8 = 24.375.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2015/AnaS2015.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1860,
+      "elo": 1860,
+      "reason": "Keep 1860. Solved again, and the level fits the route."
+    }
+  },
+  "2015-bmt-analysis-3": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All integers from -9 to 9 were tested by computer: only these two solutions.",
+    "ratingReview": {
+      "previous": 1980,
+      "elo": 1980,
+      "reason": "Keep 1980. Solved again, and the level fits the route."
+    }
+  },
+  "2015-bmt-analysis-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with x^2 + y^2 = 4x - 3 for x from 1 to 3: values from 1 to 9.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2015/AnaS2015.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Keep 1600. Solved again, and the level fits the route."
+    }
+  },
+  "2015-bmt-analysis-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical integration gives 1.0887930, equal to pi ln(2)/2.",
+    "ratingReview": {
+      "previous": 2650,
+      "elo": 2650,
+      "reason": "Keep 2650. Solved again, and the level fits the route."
+    }
+  },
+  "2013-bmt-analysis-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked in all three equations with b = -23.5, c = 34.5.",
+    "ratingReview": {
+      "previous": 980,
+      "elo": 980,
+      "reason": "Keep 980. Solved again, and the level fits the route."
+    }
+  },
+  "2013-bmt-analysis-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Evaluated numerically at x = 0.001: 0.33333.",
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Keep 1500. Solved again, and the level fits the route."
+    }
+  },
+  "2013-bmt-analysis-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The product with (1 + x)^2 was checked by hand, and 1/(1 + x)^2 at x = 0.999 is 0.2502.",
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300. Solved again, and the level fits the route."
+    }
+  },
+  "2013-bmt-analysis-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For 20000 values of x the equation was solved for y: the least is 0.88027, equal to the cube root divided by 3.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/AnaS2013.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3280,
+      "elo": 3280,
+      "reason": "Keep 3280. Solved again, and the level fits the route."
+    }
+  },
+  "2013-bmt-analysis-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed: sqrt(8/13)/sqrt(5/2) = 0.49614 = 4/sqrt(65).",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/AnaS2013.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200. Solved again, and the level fits the route."
+    }
+  },
+  "2013-bmt-analysis-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical integration of the whole expression gives 0.2000000.",
+    "ratingReview": {
+      "previous": 2850,
+      "elo": 2850,
+      "reason": "Keep 2850. Solved again, and the level fits the route."
+    }
+  },
+  "2013-bmt-analysis-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The corners and values of f_1 to f_4 were worked out by hand and follow the pattern.",
+    "ratingReview": {
+      "previous": 3400,
+      "elo": 3400,
+      "reason": "Keep 3400. Solved again, and the level fits the route."
+    }
+  },
+  "2013-bmt-discrete-math-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The distances from one seat to all 2013 were computed by breadth-first search: the largest is 23, for example at distance 983.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/DisS2013.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3220,
+      "elo": 3220,
+      "reason": "Keep 3220. Solved again, and the level fits the route."
+    }
+  },
+  "2013-bmt-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed with the cube's corners: cos = -1/3.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1920,
+      "elo": 1920,
+      "reason": "Keep 1920. Solved again, and the level fits the route."
     }
   }
 }

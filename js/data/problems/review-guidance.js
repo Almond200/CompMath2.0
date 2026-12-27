@@ -56225,5 +56225,1904 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2025-bmt-algebra-2": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Turn each average into a sum: the sum is the average times the number of slips.",
+    "check": "The sum is 15 + 240 = 255, and 255 / 17 = 15.",
+    "diagnostic": {
+      "question": "Which step in finding the number of slips needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the first sum",
+          "task": "Find the sum and the average of the first five numbers.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "Writing the equation",
+          "task": "Write the sum and the number of slips after k minutes, and set the average to 15.",
+          "card": "averages-to-totals"
+        },
+        "recognition": {
+          "label": "Answering the question asked",
+          "task": "Say whether k is the number of slips or the number of minutes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Measure each slip from 15: the first five are 60 short in all, and each 20 makes up 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmt-algebra-3": {
+    "practiceCard": "arithmetic-series",
+    "insight": "The ratio of the first two terms gives the common difference in terms of the first term.",
+    "check": "The sequence is 2, 8, 14, 20, and 14 + 20 = 34.",
+    "diagnostic": {
+      "question": "Which step in finding the second term needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the difference",
+          "task": "Write the common difference in terms of the first term.",
+          "card": "arithmetic-series"
+        },
+        "concept": {
+          "label": "Using the sum",
+          "task": "Write the third and fourth terms and solve for the first term.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the ratio and the sum with the terms 2, 8, 14, 20."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmt-algebra-9": {
+    "practiceCard": "antisymmetric-factorization",
+    "insight": "Three numbers with sum 0 whose fifth powers also sum to 0 force an equilateral triangle in the complex plane.",
+    "check": "For g = 10 and r = -8 the numbers are 2 and 14 ± 4i√3, with product 2 · 244 = 488.",
+    "diagnostic": {
+      "question": "Which step in finding the possible products needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factoring the fifth powers",
+          "task": "Factor x^5 + y^5 + z^5 when x + y + z = 0.",
+          "card": "antisymmetric-factorization"
+        },
+        "concept": {
+          "label": "Seeing the triangle",
+          "task": "Show that a^2 + b^2 + c^2 = ab + bc + ca makes the three numbers the vertices of an equilateral triangle.",
+          "card": "roots-of-unity"
+        },
+        "recognition": {
+          "label": "Using the center",
+          "task": "Write the numbers as g + r, g + rω, g + rω², and find ab + bc + ca and abc.",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "Using the integer real parts",
+          "task": "Find which real r give integer real parts, and list the smallest positive products for both signs of g."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test g = -10, r = 12: find the three numbers and their product."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmt-discrete-math-1": {
+    "practiceCard": "drawing-without-replacement",
+    "insight": "The first sock's color does not matter; look only at the second one.",
+    "check": "Of the 6 pairs of socks, 2 have one color, and 2/6 = 1/3.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Taking the first sock",
+          "task": "Say why the color of the first sock does not matter.",
+          "card": "drawing-without-replacement"
+        },
+        "concept": {
+          "label": "Taking the second sock",
+          "task": "Count the socks that are left, and those that match.",
+          "card": "drawing-without-replacement"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all 6 pairs of socks and mark those of one color."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmt-discrete-math-4": {
+    "practiceCard": "divisibility-rules",
+    "insight": "The first digit's remainder on division by 3 fixes the remainders of all the others.",
+    "check": "The remainder 0 has four digits (0, 3, 6, 9), but the other two remainders have three each.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using divisibility by 3",
+          "task": "Turn the three conditions into conditions on sums of neighboring digits.",
+          "card": "divisibility-rules"
+        },
+        "concept": {
+          "label": "Following the remainders",
+          "task": "Find the remainders of b, c and d for each remainder of a."
+        },
+        "recognition": {
+          "label": "Counting each case",
+          "task": "Count the digits with each remainder, with care for the digit 0.",
+          "card": "constructive-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the two-digit numbers divisible by 3 in the same way, and compare with 30."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmt-discrete-math-9": {
+    "practiceCard": "bound-and-construct",
+    "insight": "Players with the same number of matches never meet, so a high degree can be shared by only a few players.",
+    "check": "The degrees 11, 10 twice, 9 three times, 7 four times and 8 twice add to 102 = 2 · 51.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number of matches needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bounding a group",
+          "task": "Say how many players can have degree d.",
+          "card": "bound-and-construct"
+        },
+        "concept": {
+          "label": "Adding the degrees",
+          "task": "Fill the largest degrees first, and turn the sum into a number of matches.",
+          "card": "handshake-lemma"
+        },
+        "recognition": {
+          "label": "Ruling out 52",
+          "task": "Show that the last two players cannot have degree 7 when all the other groups are full."
+        },
+        "carelessness": {
+          "label": "Building 51 matches",
+          "task": "Start from groups of 1, 2, 3, 4, 2 with all matches between them, and remove four matches.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it for 6 players in the same way."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmt-geometry-2": {
+    "practiceCard": "tethered-animal",
+    "insight": "When the rope reaches a corner, it starts a new circle there with what is left of its length.",
+    "check": "The rope stretched straight along the wall reaches 2 meters past the corner, the radius of the small quarter circle.",
+    "diagnostic": {
+      "question": "Which step in finding the grazing area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the large part",
+          "task": "Find the area that the rope sweeps without touching the corner.",
+          "card": "tethered-animal"
+        },
+        "concept": {
+          "label": "Turning at the corner",
+          "task": "Find how much rope is left at the corner and which angle it can sweep there.",
+          "card": "tethered-animal"
+        },
+        "recognition": {
+          "label": "Adding the sectors",
+          "task": "Find both areas from their radii and angles.",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a rope of 5 meters."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmt-geometry-4": {
+    "practiceCard": "special-right-triangles",
+    "insight": "The distance between the parallel lines can be found in two ways: through the crossing point, and from the large triangle.",
+    "check": "With t = 0.268, both forms of the distance give 0.634.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the symmetry",
+          "task": "Say which triangles at the crossing point are isosceles right triangles.",
+          "card": "special-right-triangles"
+        },
+        "concept": {
+          "label": "Finding the distance through the crossing",
+          "task": "Write the distance from DE to BC with the heights of those two triangles."
+        },
+        "recognition": {
+          "label": "Finding the distance from the altitude",
+          "task": "Use the similar triangles ADE and ABC.",
+          "card": "triangle-similarity"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put B at (-1, 0), C at (1, 0), D at (-t, h), and set the slopes of CD and BE to multiply to -1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmt-geometry-5": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "Both distances start from an end of BC, so each gives the sine of the angle at the other end.",
+    "check": "The right triangles 7, 24, 25 and 15, 20, 25 appear at B and C.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the sines",
+          "task": "Use the right triangle with hypotenuse BC for each distance.",
+          "card": "triangle-area-standard"
+        },
+        "concept": {
+          "label": "Placing A and D",
+          "task": "Find the horizontal and vertical parts of BA and CD.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Adding the pieces",
+          "task": "Cut the quadrilateral by the heights from A and D.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of ABC as half of 25 · 48, and add the area of triangle ACD."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmt-geometry-7": {
+    "practiceCard": "picks-theorem",
+    "insight": "Every layer of the prism is a copy of the base triangle, so all the counts come from its boundary points, its inner points and the height.",
+    "check": "With b = 8, i = 21 and height 7: edges 16 + 18, faces 42 + 30, interior 126.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting by layers",
+          "task": "Write the three given counts with b, i and the number of inner layers.",
+          "card": "picks-theorem"
+        },
+        "concept": {
+          "label": "Solving the equations",
+          "task": "Use that the number of inner layers is even and divides 126."
+        },
+        "recognition": {
+          "label": "Finding the base area",
+          "task": "Use Pick's theorem for the base triangle.",
+          "card": "picks-theorem"
+        },
+        "carelessness": {
+          "label": "Finding the height",
+          "task": "Say how the height differs from the number of inner layers.",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the three kinds of lattice points for the base (0,0), (1,0), (0,1) and height 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmt-geometry-10": {
+    "practiceCard": "angle-bisector-circumcircle",
+    "insight": "The given lengths matter only through the sums AB + AD = 5 and AC + AD = 3.",
+    "check": "XY is about 3.364, so BC is about 6.727, less than AB + AC, which is about 6.828.",
+    "diagnostic": {
+      "question": "Which step in finding XY needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing X and Y",
+          "task": "Show that X and Y are over the midpoints of BD and DC, and compare XY with BC.",
+          "card": "angle-bisector-circumcircle"
+        },
+        "concept": {
+          "label": "Finding similar triangles",
+          "task": "Let AD meet XY at M, and show that M is the midpoint of XY.",
+          "card": "triangle-similarity"
+        },
+        "recognition": {
+          "label": "Using Ptolemy's theorem",
+          "task": "Write BD and CD with the sums AB + AD and AC + AD.",
+          "card": "ptolemys-theorem"
+        },
+        "carelessness": {
+          "label": "Finding MA",
+          "task": "Compare BD + CD with 2 · XY."
+        },
+        "timing": {
+          "label": "Finishing",
+          "task": "Use MX² = MD · MA.",
+          "card": "power-of-a-point"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find BD and CD, and test them with Stewart's theorem in triangle ABC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-algebra-1": {
+    "practiceCard": "linear-elimination",
+    "insight": "Write both later amounts with one unknown, then use the factor of 2.",
+    "check": "At first 21 and 18, a difference of 3; now 30 and 15.",
+    "diagnostic": {
+      "question": "Which step in finding the total needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing one unknown",
+          "task": "Write Nikhil's first number with Brian's.",
+          "card": "linear-elimination"
+        },
+        "concept": {
+          "label": "Making the changes",
+          "task": "Write both numbers after Theo's changes, and use that one is twice the other."
+        },
+        "recognition": {
+          "label": "Answering the question asked",
+          "task": "Add the numbers that they have now, not at first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "The difference is now 3 + 9 + 3 = 15. Say why this is Brian's number."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-geometry-1": {
+    "practiceCard": "circle-basics",
+    "insight": "Only the arcs are on the outside.",
+    "check": "Three half circles make one and a half circles: 1.5 · 6π = 9π.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading the outline",
+          "task": "Say which parts of the half circles are on the boundary of the shape."
+        },
+        "concept": {
+          "label": "Finding one arc",
+          "task": "Find the length of a half circle of radius 3.",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare the answer with the perimeter of three separate half disks."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-geometry-2": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The center of the square is as far from every one of the eight points.",
+    "check": "The radius √10 is about 3.16, between 3 (touching the sides) and 3√2 (through the corners).",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the center",
+          "task": "Say why the center of the circle is the center of the square."
+        },
+        "concept": {
+          "label": "Finding the radius",
+          "task": "Use a right triangle from the center to the middle of a side and to a point.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Finding the area",
+          "task": "Use the square of the radius.",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put the center at (0, 0) and write down the coordinates of all eight points."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-geometry-3": {
+    "practiceCard": "tangent-facts",
+    "insight": "The two tangents from P separate what he sees fully from what the circle hides.",
+    "check": "The area is about 18.3, about half of the square's 36.",
+    "diagnostic": {
+      "question": "Which step in finding the visible area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing the tangents",
+          "task": "Find the angle between a tangent from P and the line to the center.",
+          "card": "tangent-facts"
+        },
+        "concept": {
+          "label": "Finding the outer parts",
+          "task": "Find where the tangent lines leave the square, and the areas beyond them.",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "Finding the part in front of the circle",
+          "task": "Subtract a sector from the kite.",
+          "card": "area-by-pieces"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the hidden area behind the circle, and subtract it and the disk from 36."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-geometry-4": {
+    "practiceCard": "circle-equation",
+    "insight": "On the circle, x² + y² equals 8x, so every squared distance from P to a point on the axis is linear in x.",
+    "check": "P = (6, 2√3): AP² = 48, BP² = 28, OP² = 25 + 12 = 37.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing the circles",
+          "task": "Put A at the origin and the centers on the x-axis.",
+          "card": "circle-equation"
+        },
+        "concept": {
+          "label": "Writing the distances",
+          "task": "Write AP² and BP² with x alone.",
+          "card": "distance-midpoint"
+        },
+        "recognition": {
+          "label": "Solving for P",
+          "task": "Square the given ratio before using it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use Stewart's theorem in triangle ABP: O is the midpoint of AB, so OP is a median."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-geometry-5": {
+    "practiceCard": "quadrilateral-diagonal-area",
+    "insight": "A kite in a circle has a diameter as its axis, so it consists of two congruent right triangles.",
+    "check": "r² = 225/66 is about 3.41, so r is about 1.85, less than 5/2 and less than 3.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio of the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the large circle",
+          "task": "Say why one diagonal is a diameter, and which one."
+        },
+        "concept": {
+          "label": "Finding the area and the sides",
+          "task": "Find the area from the diagonals, and then the sum of two different sides.",
+          "card": "quadrilateral-diagonal-area"
+        },
+        "recognition": {
+          "label": "Finding the small radius",
+          "task": "Compare the area with half of the perimeter times the radius.",
+          "card": "area-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find p and q, and check that the shorter diagonal, 2pq/6, is 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmt-algebra-3": {
+    "practiceCard": "geometric-series",
+    "insight": "Only the cube of the ratio is needed, because the sixth power is its square.",
+    "check": "a_6 = 16 · 12.25 = 196 and b_6 = 56 · 12.25 = 686.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the terms",
+          "task": "Write a_n and b_n with the ratio, with care for the index.",
+          "card": "geometric-series"
+        },
+        "concept": {
+          "label": "Finding the cube of the ratio",
+          "task": "Divide the equation by the smaller power.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Using the sixth power",
+          "task": "Write the difference with the cube of the ratio.",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that a_3 = b_0 = 56, and shift both sequences."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmt-discrete-math-9": {
+    "practiceCard": "counting-functions",
+    "insight": "Sorting the books into three sections is easy to count; then divide by how often each ordering is counted.",
+    "check": "For 2 books: 9 choices, the increasing order arises 5 times, and (9 - 5)/4 + 1 = 2.",
+    "diagnostic": {
+      "question": "Which step in counting the orderings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting the sections first",
+          "task": "Count the ways to give each book a section.",
+          "card": "counting-functions"
+        },
+        "concept": {
+          "label": "Finding the overcount",
+          "task": "Say which books of a rising, falling, rising order can belong to two sections.",
+          "card": "uniform-overcount"
+        },
+        "recognition": {
+          "label": "Treating the increasing order",
+          "task": "Count how often 1, 2, ..., 7 arises."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the count for 3 books, and compare with all 6 orderings."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmt-geometry-2": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "The center of the triangle is as far from every one of the six points.",
+    "check": "The six points are the vertices of a regular hexagon with side 3, whose circumradius is 3.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the center",
+          "task": "Find the distance from the center of the triangle to a side.",
+          "card": "equilateral-triangle-facts"
+        },
+        "concept": {
+          "label": "Finding the radius",
+          "task": "Use a right triangle with the middle of a side.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Finding the area",
+          "task": "Use the square of the radius.",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Cut off the three small corner triangles and say what is left."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmt-geometry-6": {
+    "practiceCard": "power-of-a-point",
+    "insight": "The two chords through M are related by the power of the point, and chord AC is known from the angle at B.",
+    "check": "The sine 5√7/16 is about 0.827, less than 1.",
+    "diagnostic": {
+      "question": "Which step in finding the sine needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the power of M",
+          "task": "Find AC in terms of MX.",
+          "card": "power-of-a-point"
+        },
+        "concept": {
+          "label": "Using the angle at B",
+          "task": "Write AC with the circumradius.",
+          "card": "inscribed-angle-theorem"
+        },
+        "recognition": {
+          "label": "Finding the central angle",
+          "task": "Write BX with half of the central angle, and double that angle.",
+          "card": "double-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the law of cosines in triangle BOX to find the cosine, then the sine."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmt-algebra-1": {
+    "practiceCard": "first-order-recurrence",
+    "insight": "The first step gives back 20, so all the later steps do too.",
+    "check": "12a - 220 = a has the solution a = 20, so 20 does not change.",
+    "diagnostic": {
+      "question": "Which step in evaluating the expression needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading the operation",
+          "task": "Compute 20 ◇ 22 from the definition.",
+          "card": "first-order-recurrence"
+        },
+        "concept": {
+          "label": "Repeating the step",
+          "task": "Compare the result with the number you started from.",
+          "card": "first-order-recurrence"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Start from 21 in place of 20 and compute two steps."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmt-algebra-3": {
+    "practiceCard": "quadratic-forms",
+    "insight": "Everything divided by a depends only on the ratio r.",
+    "check": "16, 4, 1, -2: the first three have ratio 1/4, the last three fall by 3, and -2/16 = -1/8.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the geometric sequence",
+          "task": "Write b and c with a and the ratio r."
+        },
+        "concept": {
+          "label": "Using the arithmetic sequence",
+          "task": "Write d with b and c."
+        },
+        "recognition": {
+          "label": "Minimizing",
+          "task": "Find the smallest value of the quadratic in r.",
+          "card": "quadratic-forms"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try r = 0, 1/2 and 1/4, and compare d/a."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmt-algebra-4": {
+    "practiceCard": "floor-basics",
+    "insight": "Between two whole numbers the ceiling is constant, so the product is linear there.",
+    "check": "45 · 44.95 = 2022.75, which has floor 2022.",
+    "diagnostic": {
+      "question": "Which step in solving the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Removing the floor",
+          "task": "Write the equation as a double inequality.",
+          "card": "floor-basics"
+        },
+        "concept": {
+          "label": "Fixing the ceiling",
+          "task": "Let the ceiling be n, and find which n can work.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Checking negative numbers",
+          "task": "Do the same for x below 0.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Writing the interval",
+          "task": "Decide which end belongs to it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve floor(x · ceil(x)) = 5 in the same way."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmt-geometry-2": {
+    "practiceCard": "vector-dot-product",
+    "insight": "The side of the outer square is the width of the inner square in the direction of BO.",
+    "check": "Each of the four corner triangles is right with hypotenuse 10 and legs 2√5 and 4√5, so area 20, and 100 + 4 · 20 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the direction",
+          "task": "Find the slope of BO from the coordinates."
+        },
+        "concept": {
+          "label": "Finding the width",
+          "task": "Measure the square BERK in that direction.",
+          "card": "vector-dot-product"
+        },
+        "recognition": {
+          "label": "Using similar triangles instead",
+          "task": "Compare a corner triangle with triangle BEO.",
+          "card": "triangle-similarity"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the legs of one corner triangle and add the four areas to 100."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmt-geometry-3": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "The white part at A is a half-size copy of the whole region between the two sides and the large arc.",
+    "check": "The answer is about 22.96, less than half of the large disk's area, about 50.3.",
+    "diagnostic": {
+      "question": "Which step in finding the shaded area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the large region",
+          "task": "Add the triangle and one of the three equal segments.",
+          "card": "triangle-area-standard"
+        },
+        "concept": {
+          "label": "Seeing the smaller copy",
+          "task": "Say which scaling takes the large circle to the small one.",
+          "card": "similar-figures-ratios"
+        },
+        "recognition": {
+          "label": "Finding the part that is left",
+          "task": "Use the ratio of the areas, 1 to 4.",
+          "card": "similar-figures-ratios"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of triangle ADE and one segment of the small circle, and subtract."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmt-geometry-6": {
+    "practiceCard": "triangle-similarity",
+    "insight": "The incenter cuts every altitude direction in a fixed ratio, so the position of MT gives the ratio of the two triangles.",
+    "check": "Triangle BAY has sides 7.2, 10.8 and 14.4; 14.4 is more than 8, as the incenter lies on MT inside it.",
+    "diagnostic": {
+      "question": "Which step in finding AY needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the parallel lines",
+          "task": "Compare triangles BAY and BMT.",
+          "card": "triangle-similarity"
+        },
+        "concept": {
+          "label": "Placing the incenter",
+          "task": "Write the distances from B to AY, to the incenter's line and to MT."
+        },
+        "recognition": {
+          "label": "Finding the ratio",
+          "task": "Write the height and the inradius with the same area.",
+          "card": "inradius-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Let I be the incenter. Show that MA = MI and TY = TI, and use this to find the perimeter of BAY."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-algebra-1": {
+    "practiceCard": "linear-elimination",
+    "insight": "The two left sides differ only by 2x.",
+    "check": "Adding the equations gives 2x² + 2 = 20, so x² = 9 and x⁴ = 81.",
+    "diagnostic": {
+      "question": "Which step in finding x⁴ needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Combining the equations",
+          "task": "Subtract them so that x² cancels.",
+          "card": "linear-elimination"
+        },
+        "concept": {
+          "label": "Finding the power",
+          "task": "Check x in both equations and compute x⁴."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add the equations and find x² directly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-geometry-8": {
+    "practiceCard": "triangle-13-14-15",
+    "insight": "From O, the two points are seen at known angles to the altitude line, and O is only 2 away from that line.",
+    "check": "With B = (0, 0), the circumcenter is (7, 33/8), X = (9, 8.925) and Y = (9, 1.458), so XY = 7.467 = 112/15.",
+    "diagnostic": {
+      "question": "Which step in finding XY needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the distance to the altitude line",
+          "task": "Compare the foot of the altitude with the midpoint of BC.",
+          "card": "triangle-13-14-15"
+        },
+        "concept": {
+          "label": "Finding the angles at X and Y",
+          "task": "Use the circles AOB and AOC with the isosceles triangles at O.",
+          "card": "inscribed-angle-theorem"
+        },
+        "recognition": {
+          "label": "Finding the base angles",
+          "task": "Write angle OBA with angle C, and angle OCA with angle B.",
+          "card": "isosceles-triangle"
+        },
+        "carelessness": {
+          "label": "Adding or subtracting",
+          "task": "Decide whether X and Y are on the same side of the level of O."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put B at the origin and find the two circles from their equations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-geometry-9": {
+    "practiceCard": "rotation-trick",
+    "insight": "Two equilateral triangles with a common vertex mean a rotation by 60 degrees.",
+    "check": "The area is about 1.291, a bit less than (1/2)(13/4) = 1.625, its largest possible value for these two sides.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the rotation",
+          "task": "Say where the 60 degree rotation about A takes B and P.",
+          "card": "rotation-trick"
+        },
+        "concept": {
+          "label": "Finding the right angle",
+          "task": "Find the angle between BP and CP from the directions of BP and CD."
+        },
+        "recognition": {
+          "label": "Finding two sides of the triangle",
+          "task": "Find the distances from the midpoint of BC to P and to the midpoint of AB.",
+          "card": "median-to-hypotenuse"
+        },
+        "carelessness": {
+          "label": "Finding the angle between them",
+          "task": "Write it with the angle PBC, and use the double angle.",
+          "card": "trig-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put P at (0, 0), B at (3, 0) and C at (0, 2), and find A."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-geometry-10": {
+    "practiceCard": "incircle-tangent-lengths",
+    "insight": "The smallest sum of distances to a point on a line depends only on PQ and the product of the two distances to the line.",
+    "check": "PQ² = 152/3 and 4pq = 64/3 for every line, and they add to 72.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum of the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the side condition",
+          "task": "Find AE from the semiperimeter.",
+          "card": "incircle-tangent-lengths"
+        },
+        "concept": {
+          "label": "Finding the angle at A",
+          "task": "Find tan(A/2), then sin²(A/2).",
+          "card": "half-angle-tangent-identity"
+        },
+        "recognition": {
+          "label": "Minimizing on one line",
+          "task": "Reflect Q and use the Pythagorean theorem with the two distances.",
+          "card": "reflect-across-the-line"
+        },
+        "carelessness": {
+          "label": "Finding the distances",
+          "task": "Find the distances of P and Q from AC, from EF and from BC."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the minimum for the line EF alone, where both distances are equal."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-bmt-algebra-1": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Count the tosses of each ball instead of the tosses in each second.",
+    "check": "In each block of five seconds she makes 5, 10, ..., 60 tosses, the same sum.",
+    "diagnostic": {
+      "question": "Which step in counting the tosses needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Following one ball",
+          "task": "Find when each ball starts, and how often it is tossed."
+        },
+        "concept": {
+          "label": "Counting the balls",
+          "task": "Find the last ball that is tossed within the minute."
+        },
+        "recognition": {
+          "label": "Adding",
+          "task": "Add the arithmetic series.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the count for the first 15 seconds and check it second by second."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-bmt-algebra-3": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "One of the roots 1 to 2020 must be a double root.",
+    "check": "For degree 3 and roots 1, 2: P(3) is 4 or 2, with mean 3 = 3!/2.",
+    "diagnostic": {
+      "question": "Which step in finding the mean value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the missing factor",
+          "task": "Compare the degree with the number of roots.",
+          "card": "factor-remainder-theorem"
+        },
+        "concept": {
+          "label": "Finding its root",
+          "task": "Say why the last root is real and is already on the list."
+        },
+        "recognition": {
+          "label": "Taking the mean",
+          "task": "Write P(2021) for each choice and average.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for degree 4 with the points (1, 0), (2, 0), (3, 0)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-bmt-geometry-3": {
+    "practiceCard": "special-right-triangles",
+    "insight": "AB is the short leg of two right triangles with angles 30, 60 and 90 degrees.",
+    "check": "AC = 2 = AE, as the two triangles are congruent.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the right triangle on the side face",
+          "task": "Say why angle ABE is a right angle."
+        },
+        "concept": {
+          "label": "Finding the lengths",
+          "task": "Use both triangles that have a 60 degree angle at A.",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "Finding the volume",
+          "task": "Multiply the area of the base by the height BE.",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the lengths if AE = 4, and compare the volume."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-bmt-geometry-10": {
+    "practiceCard": "ellipse-properties",
+    "insight": "The two paths from R to S through P and through Q have the same length, as do those through A and B.",
+    "check": "In coordinates B is about (3.39, -11.58), and the perimeter is about 150.69 = 78 + √5284.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the foci and A",
+          "task": "Find the coordinates of R, S and A from the axes.",
+          "card": "ellipse-properties"
+        },
+        "concept": {
+          "label": "Finding P",
+          "task": "Extend RA by AP, and find RP and PS.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Comparing the two paths",
+          "task": "Use a circle that touches the four side lines to show that RP + PS = RQ + QS.",
+          "card": "tangent-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find B as the second point of line PS on the lower half of the ellipse, then Q, and add the four sides."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmt-discrete-math-5": {
+    "practiceCard": "fermats-little-theorem",
+    "insight": "The exponent can be reduced to 10 for both prime factors.",
+    "check": "1024 = 93 · 11 + 1 and 1024 = 10 · 101 + 14, and 2^10 leaves the same remainders.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factoring the modulus",
+          "task": "Factor 1111 into primes."
+        },
+        "concept": {
+          "label": "Reducing the exponent",
+          "task": "Use Fermat's little theorem for each prime.",
+          "card": "fermats-little-theorem"
+        },
+        "recognition": {
+          "label": "Putting the remainders together",
+          "task": "Find one number that fits both.",
+          "card": "crt"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find 2^1110 modulo 1111 with 100 as the period of 2, since 10 divides 100."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmt-discrete-math-7": {
+    "practiceCard": "casework-method",
+    "insight": "With three digits, the flux is 1 exactly when the middle digit is a peak or a valley.",
+    "check": "The peaks are fewer than the valleys, since the first digit cannot be 0.",
+    "diagnostic": {
+      "question": "Which step in finding the average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding which numbers count",
+          "task": "Describe the numbers with flux 1.",
+          "card": "casework-method"
+        },
+        "concept": {
+          "label": "Counting peaks and valleys",
+          "task": "Count the outer digits for each middle digit, with care for a leading 0."
+        },
+        "recognition": {
+          "label": "Adding and dividing",
+          "task": "Add the sums of squares, and divide by the right number of integers.",
+          "card": "power-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the numbers from 100 to 130 with flux 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmt-geometry-1": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Two sides of the polygon lie along the horizontal lines of the grid.",
+    "check": "The area is that of 20 small triangles: 20 · √3/4 = 5√3.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading the figure",
+          "task": "Find the lengths of EK and AS, and the rows on which they lie."
+        },
+        "concept": {
+          "label": "Finding the height",
+          "task": "Find the height of one small triangle.",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "Finding the area",
+          "task": "Use the formula for a trapezoid.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the small triangles inside the polygon."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmt-geometry-3": {
+    "practiceCard": "parallelogram-vertices",
+    "insight": "Both parallelograms copy side DA, so N lies on line BC.",
+    "check": "B is the midpoint between N and M, since MB = 17/2 is half of 17.",
+    "diagnostic": {
+      "question": "Which step in finding NC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the second parallelogram",
+          "task": "Find the length and direction of MN.",
+          "card": "parallelogram-vertices"
+        },
+        "concept": {
+          "label": "Placing N",
+          "task": "Say why N is on line BC, and on which side of M.",
+          "card": "parallelogram-vertices"
+        },
+        "recognition": {
+          "label": "Adding the parts",
+          "task": "Add MN and MC."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put D at the origin and use coordinates for all the points."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmt-geometry-4": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The perimeter needs only the sum of the legs, not each leg.",
+    "check": "(a - b)² = 144 - 16 = 128 is positive, so such a triangle exists.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the two equations",
+          "task": "Use the area and the hypotenuse.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Finding the sum of the legs",
+          "task": "Square a + b.",
+          "card": "two-variable-identities"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find both legs and check the area."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmt-geometry-6": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The parallel lines through E and D make P the midpoint of AM.",
+    "check": "PM is about 3.35, and 3.35 / 12 is about 0.28 = √5/8.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Seeing the right triangle",
+          "task": "Use the side lengths 3, 4, 5.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Finding AP",
+          "task": "Find BP with the bisector, then AP.",
+          "card": "angle-bisector-theorem"
+        },
+        "recognition": {
+          "label": "Comparing PM with AP",
+          "task": "Use that E is the midpoint of AD and BE is parallel to CD."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put B at (0, 0), A at (0, 3), E at (4, 0), and find D, C and M."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmt-algebra-1": {
+    "practiceCard": "average-speed",
+    "insight": "While the speed changes evenly, the average speed is half of the top speed.",
+    "check": "Speeding up takes 0.45 mile and braking 0.3 mile.",
+    "diagnostic": {
+      "question": "Which step in finding the length of the runway needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the worst case",
+          "task": "Say from which speed the plane must be able to stop."
+        },
+        "concept": {
+          "label": "Finding the times",
+          "task": "Find the time for speeding up and for braking."
+        },
+        "recognition": {
+          "label": "Finding the distance",
+          "task": "Use the average speed, and change seconds into hours.",
+          "card": "average-speed"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the speed against the time and find the area under the graph."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmt-algebra-4": {
+    "practiceCard": "telescoping",
+    "insight": "A product of consecutive numbers is a difference of longer products of consecutive numbers.",
+    "check": "For the first two terms: 6 + 24 = 30, and 2 · 3 · 4 · 5 / 4 = 30.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing a difference",
+          "task": "Write i(i+1)(i+2) as a difference of two products of four factors.",
+          "card": "telescoping"
+        },
+        "concept": {
+          "label": "Adding",
+          "task": "Find what is left of the sum.",
+          "card": "telescoping"
+        },
+        "recognition": {
+          "label": "Reducing",
+          "task": "Divide by 4 first, then look for the factor 2018.",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Pair the term i with the term 2016 - i, whose middle factors add to 2018."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmt-algebra-7": {
+    "practiceCard": "binomial-theorem",
+    "insight": "The factor 1/(k+1) moves each binomial coefficient up to the next row.",
+    "check": "h_0 = 2 and h_1 = 2 + 2 = 4, and the formula gives (3 - 1)/1 = 2 and (9 - 1)/2 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Absorbing the fraction",
+          "task": "Write the binomial coefficient over k + 1 with row n + 1."
+        },
+        "concept": {
+          "label": "Finding h_n",
+          "task": "Use the binomial theorem for (1 + 2)^(n+1), with care for the first term.",
+          "card": "binomial-theorem"
+        },
+        "recognition": {
+          "label": "Adding the series",
+          "task": "Compare both parts with the series for e^3 and e.",
+          "card": "exponential-generating-functions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write h_n as the integral of (1 + x)^n from 0 to 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmt-algebra-10": {
+    "practiceCard": "newtons-sums",
+    "insight": "The sums of powers follow a short recurrence, so only a few small cases are needed.",
+    "check": "The formula S_5/5 = (S_2/2)(S_3/3) holds for any three numbers with sum 0.",
+    "diagnostic": {
+      "question": "Which step in finding p and q needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the first power sums",
+          "task": "Find S_1 and S_2 from the coefficients.",
+          "card": "newtons-sums"
+        },
+        "concept": {
+          "label": "Continuing",
+          "task": "Use the equation of the roots to find S_3, S_4 and S_5.",
+          "card": "newtons-sums"
+        },
+        "recognition": {
+          "label": "Testing small cases",
+          "task": "Try q = 1, 2 and 3 with each p."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show S_5/5 = (S_2/2)(S_3/3) for a + b + c = 0 in general."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmt-geometry-2": {
+    "practiceCard": "circular-segment",
+    "insight": "The two circles cross at B and D, so S is a lune on the chord BD.",
+    "check": "The area of S equals the area of the triangle ABD, with no π left.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding where the circles cross",
+          "task": "Say why both circles pass through B and D."
+        },
+        "concept": {
+          "label": "Describing the lune",
+          "task": "Write S as a half disk without a circular segment."
+        },
+        "recognition": {
+          "label": "Finding the segment",
+          "task": "Subtract a right triangle from a quarter of a disk.",
+          "card": "circular-segment"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the four half circles on the sides of the square, and compare with circle m."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmt-geometry-4": {
+    "practiceCard": "uniform-overcount",
+    "insight": "Each triple point saves two points compared with fifteen separate crossings.",
+    "check": "For the triangle with medians: 4 · 3 + 3 = 15 pairs and 4 + 3 = 7 points.",
+    "diagnostic": {
+      "question": "Which step in finding the least number of points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting the pairs",
+          "task": "Count the pairs of lines by their crossing points.",
+          "card": "uniform-overcount"
+        },
+        "concept": {
+          "label": "Bounding the triple points",
+          "task": "Find how many triple points one line can have."
+        },
+        "recognition": {
+          "label": "Finding an example",
+          "task": "Draw six lines with four triple points.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it for five lines."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmt-geometry-5": {
+    "practiceCard": "inscribed-angle-theorem",
+    "insight": "Each triangle is obtuse exactly inside a half circle on its side, so count how often the half disks cover each point.",
+    "check": "The probability is about 0.571, and it is less than 1.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the obtuse triangles",
+          "task": "Say where P must be for the angle over one side to be obtuse.",
+          "card": "inscribed-angle-theorem"
+        },
+        "concept": {
+          "label": "Counting the covering",
+          "task": "Show that every point is in one or two of the four half disks."
+        },
+        "recognition": {
+          "label": "Finding the overlap",
+          "task": "Compare the total area of the half disks with the area of the square.",
+          "card": "geometric-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of one petal shared by two neighboring half disks, and multiply by 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmt-analysis-1": {
+    "practiceCard": "base-conversion",
+    "insight": "The binary form of the number is a sum of four powers of 2, and it is unique.",
+    "check": "16 + 8 + 0.25 + 0.125 = 24.375.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the number in binary",
+          "task": "Split the whole part and the fraction into powers of 2.",
+          "card": "base-conversion"
+        },
+        "concept": {
+          "label": "Checking that it is the only way",
+          "task": "Say what happens if two of the four powers are equal.",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "Multiplying the exponents",
+          "task": "Use the negative exponents of 1/4 and 1/8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Multiply the number by 8 and write 195 in binary."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmt-analysis-3": {
+    "practiceCard": "difference-of-squares-rep",
+    "insight": "The first two equations fix the squares, and the third chooses the signs.",
+    "check": "25 + 8 + 3 = 36 and 75 + 8 + 1 = 84.",
+    "diagnostic": {
+      "question": "Which step in solving the system needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Combining the first two equations",
+          "task": "Find x² - z² and x² + y² + z²."
+        },
+        "concept": {
+          "label": "Finding the squares",
+          "task": "List the squares that differ by 24.",
+          "card": "difference-of-squares-rep"
+        },
+        "recognition": {
+          "label": "Choosing the signs",
+          "task": "Test the signs in the third equation.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find (x + y + z)² from the sum of the squares and the third equation."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmt-analysis-5": {
+    "practiceCard": "completing-the-square",
+    "insight": "The expression is the square of the distance from the origin to a point on a circle.",
+    "check": "The extreme points are (1, 0) and (3, 0), and both satisfy the equation.",
+    "diagnostic": {
+      "question": "Which step in finding M - m needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the circle",
+          "task": "Complete the square in x.",
+          "card": "completing-the-square"
+        },
+        "concept": {
+          "label": "Reading the expression",
+          "task": "Say what x² + y² means in the plane.",
+          "card": "circle-equation"
+        },
+        "recognition": {
+          "label": "Finding the extreme distances",
+          "task": "Use the line through the origin and the center."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the equation to write x² + y² = 4x - 3, and find the range of x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmt-analysis-10": {
+    "insight": "The integral of ln(sin x) returns after x and π/2 - x are combined.",
+    "check": "Numerically it is about 1.0888.",
+    "diagnostic": {
+      "question": "Which step in evaluating the integral needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Splitting the logarithm",
+          "task": "Write ln(4 sin x) as a sum."
+        },
+        "concept": {
+          "label": "Using the symmetry",
+          "task": "Compare the integrals of ln(sin x) and ln(cos x), and add them."
+        },
+        "recognition": {
+          "label": "Substituting",
+          "task": "Put u = 2x and recognize the first integral again."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the integral of ln(sin x) from 0 to π by the same method."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmt-analysis-1": {
+    "practiceCard": "linear-elimination",
+    "insight": "The sum of the three equations contains every unknown twice.",
+    "check": "b = 3 - 26.5 = -23.5 and c = 34.5, and b + c = 11, c + a = 61.",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Adding the equations",
+          "task": "Find a + b + c.",
+          "card": "linear-elimination"
+        },
+        "concept": {
+          "label": "Isolating a",
+          "task": "Subtract the equation without a.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write b and c with a, and use the second equation."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmt-analysis-3": {
+    "insight": "Near 0 both parts are nearly multiples of x, so only their slopes at 0 matter.",
+    "check": "At x = 0.01 the quotient is about 0.3333.",
+    "diagnostic": {
+      "question": "Which step in finding the limit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Comparing with x",
+          "task": "Divide both parts by x."
+        },
+        "concept": {
+          "label": "Finding the slopes",
+          "task": "Find the derivatives of both parts at 0."
+        },
+        "recognition": {
+          "label": "Dividing",
+          "task": "Take the quotient of the two slopes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Replace sin 2x and the exponentials by the first terms of their series."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmt-analysis-5": {
+    "insight": "The coefficients n + 1 come from differentiating the geometric series.",
+    "check": "1 - 2x + 3x² - 4x³ + ... times (1 + x)² leaves 1.",
+    "diagnostic": {
+      "question": "Which step in finding the Abel sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the power series",
+          "task": "Put c_n into the definition."
+        },
+        "concept": {
+          "label": "Finding its sum",
+          "task": "Differentiate the geometric series with ratio -x."
+        },
+        "recognition": {
+          "label": "Taking the limit",
+          "task": "Let x tend to 1 in the closed form."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Multiply the series by 1 + x, and recognize a geometric series."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmt-analysis-7": {
+    "practiceCard": "am-gm",
+    "insight": "For a fixed y, the term x³ - xy has a smallest value, which AM-GM finds.",
+    "check": "y is about 0.880 at x about 0.541, where 3x² = y.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fixing y",
+          "task": "Find the smallest value of x³ - xy for positive x.",
+          "card": "am-gm"
+        },
+        "concept": {
+          "label": "Finding an inequality for y",
+          "task": "Put that value into the equation."
+        },
+        "recognition": {
+          "label": "Solving it",
+          "task": "Write y with u so that the inequality becomes quadratic.",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Differentiate the equation with y as a function of x, and set y' = 0."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmt-analysis-8": {
+    "insight": "The turning rate is the part of the velocity across the line of sight, divided by the distance.",
+    "check": "The rate is about 0.496 radians per second.",
+    "diagnostic": {
+      "question": "Which step in finding the turning rate needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing her at x = 1",
+          "task": "Find her position, and the direction in which Billy looks."
+        },
+        "concept": {
+          "label": "Splitting the velocity",
+          "task": "Use the slope of the curve and the speed 1 to find dx/dt."
+        },
+        "recognition": {
+          "label": "Finding the rate",
+          "task": "Divide the part across the line of sight by the distance."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the angle as an arctangent and differentiate it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmt-analysis-9": {
+    "insight": "Two of the terms are inverse functions of each other, up to a reflection, so their areas are related.",
+    "check": "The two easy integrals are 3/5 and 2/5.",
+    "diagnostic": {
+      "question": "Which step in evaluating the integral needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Looking for an inverse function",
+          "task": "Solve y = √((x-1)³ + 1) for x."
+        },
+        "concept": {
+          "label": "Comparing the areas",
+          "task": "Write the area under the curve with the area to its left in the unit square."
+        },
+        "recognition": {
+          "label": "Integrating the powers",
+          "task": "Integrate the other two terms."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the cancellation by substituting x = 1 - ∛(1 - y²) and integrating by parts."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmt-analysis-10": {
+    "insight": "Each step adds one corner at x = 1/k, and the old corners switch between 0 and x³.",
+    "check": "S_2 = 1 (the point (1, 1)) and S_3 = 1/8 (the point (1/2, 1/8)).",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Computing the first functions",
+          "task": "Find f_1, f_2 and f_3 and their sharp points."
+        },
+        "concept": {
+          "label": "Following one corner",
+          "task": "Find the value at x = 1/j in the later steps."
+        },
+        "recognition": {
+          "label": "Adding the values",
+          "task": "Write the sums for odd and for even steps."
+        },
+        "carelessness": {
+          "label": "Comparing the two series",
+          "task": "Take the terms with even j out of the sum of all 1/j³."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find S_4 and S_5 and compare them with the pattern."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmt-discrete-math-9": {
+    "practiceCard": "bound-and-construct",
+    "insight": "Use the large passes to get close, then look at the small distances that are left.",
+    "check": "The distances 983, 997 and 1005 are all 976 plus 7, 21 or 29.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number of passes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the longest pass",
+          "task": "Write every distance as 61a + r with small a and r."
+        },
+        "concept": {
+          "label": "Making the remainders",
+          "task": "Find the fewest passes of 3 and 11 for each r from 0 to 30."
+        },
+        "recognition": {
+          "label": "Finding a worst distance",
+          "task": "Choose a and r so that both parts are as costly as possible.",
+          "card": "bound-and-construct"
+        },
+        "carelessness": {
+          "label": "Proving that it is needed",
+          "task": "Use that all three distances are odd."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it for 61 people and passes of 3 and 11 only."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmt-geometry-3": {
+    "practiceCard": "regular-tetrahedron",
+    "insight": "Four corners of a cube form a regular tetrahedron with the same center.",
+    "check": "The angle is about 109.5 degrees, with sine about 0.943.",
+    "diagnostic": {
+      "question": "Which step in finding the sine needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing the tetrahedron",
+          "task": "Choose four corners of a cube, or find the distance from the center to a vertex.",
+          "card": "regular-tetrahedron"
+        },
+        "concept": {
+          "label": "Finding the cosine",
+          "task": "Use triangle AOB with its three sides.",
+          "card": "law-of-cosines"
+        },
+        "recognition": {
+          "label": "Finding the sine",
+          "task": "Use the cosine, and the sign of the sine for an obtuse angle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "The four vectors from O to the vertices add to 0. Multiply this sum by one of them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

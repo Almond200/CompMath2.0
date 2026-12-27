@@ -34,6 +34,7 @@ How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand 
 - AHSME 1993 to 1999: 60 problems.
 - PUMaC: 46 of 366 problems (2022 to 2025; every 2024 problem already had one).
 - HMMT: done, all 525 problems (February 1998 to 2026 and November 2011 to 2025).
+- BMT: 83 of 83 problems (2013 to 2025), done.
 
 The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior and MATHCOUNTS National; the 2026 BMT, BmMT and MMATHS have no official solutions yet.
 
