@@ -9305,4 +9305,17 @@
     const pts = { P: [3, -2], Q: [3, 1], R: [7, 1], G: [-1, 0], H: [8.6, 0], J: [0, -3], K: [0, 2.6] };
     return planeFig({ pts, quiet: ["G", "H", "J", "K"], names: { P: "P(3, -2)", Q: "Q(3, 1)", R: "R(7, 1)" }, segs: [["G", "H", FNT, 1.6], ["J", "K", FNT, 1.6], ["P", "Q", ACC, 2], ["Q", "R", ACC, 2]], mark: ["P", "Q", "R"], place: { P: [0, 18], Q: [0, -12], R: [0, -12] }, cap: "Three corners of the rectangle.", ok: eq(dist(pts.P, pts.Q), 3) && eq(dist(pts.Q, pts.R), 4) }, 360, 260, 22);
   })();
+
+  // ---- Fermat 2023 to 2026 ----------------------------------------------------------------------
+  PROB["2025-fermat-contest-19"] = (() => {
+    const pts = { G: [-4, 0], H: [1.6, 0], J: [0, -1], K: [0, 8], L: [-4, 2], M: [1.6, 2], A: [-3.5, -0.7], B: [0.35, 7.77] };
+    return planeFig({ pts, quiet: Object.keys(pts), segs: [["G", "H", FNT, 1.8], ["J", "K", FNT, 1.8], ["L", "M", GLD, 2], ["A", "B", ACC, 2]], cap: "The axes, the line y = 2 and a line y = mx + 7 (not to scale).", ok: eq((pts.B[1] - pts.A[1]) / (pts.B[0] - pts.A[0]), 2.2) }, 320, 360, 20);
+  })();
+  PROB["2023-fermat-contest-25"] = (() => {
+    const o = ([x, y, z]) => [x + 0.45 * y, z + 0.4 * y];
+    const at = { A: [0, 0, 0], B: [4, 0, 0], C: [4, 0, 4], D: [0, 0, 4], E: [4, 4, 0], F: [4, 4, 4], G: [0, 4, 4], M: [2, 2, 4], N: [2.4, 0, 4], K: [2.99, 0, 1.08] };
+    const pts = {}; for (const k in at) pts[k] = o(at[k]);
+    const d = (p, q) => Math.hypot(...p.map((v, i) => v - q[i]));
+    return planeFig({ pts, quiet: Object.keys(pts).filter(k => k !== "M"), names: { M: "" }, polys: [["A B C D", FNT, "none", 1.8], ["B E F C", FNT, "none", 1.8], ["D C F G", FNT, "none", 1.8]], segs: [["M", "N", ACC, 2.4], ["N", "K", ACC, 2.4]], mark: ["M"], cap: "The cube with the rope tied to the centre of its top face.", ok: Math.abs(d(at.M, at.N) + d(at.N, at.K) - 5) < 0.05 }, 340, 340, 26);
+  })();
 })();

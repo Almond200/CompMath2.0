@@ -139202,6 +139202,939 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     }
   },
+  "2023-fermat-contest-1": {
+    "insight": "Write both with two places.",
+    "check": "30 hundredths and 3 hundredths.",
+    "diagnostic": {
+      "question": "Which step in adding the decimals needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Places",
+          "task": "0.3 is 0.30."
+        },
+        "carelessness": {
+          "label": "0.6",
+          "task": "Tenths and hundredths are not added."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add 0.003 too."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-2": {
+    "insight": "Add both equations: the 3s cancel.",
+    "check": "5 + 5 = 10.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "x and y",
+          "task": "One from each equation."
+        },
+        "concept": {
+          "label": "Or add",
+          "task": "3 and -3 cancel."
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "y is 5 plus 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 7 on the right in both."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-3": {
+    "insight": "Add the terms first.",
+    "check": "8 + 12 = 20.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Like terms",
+          "task": "5 times x^2."
+        },
+        "concept": {
+          "label": "The square",
+          "task": "4."
+        },
+        "carelessness": {
+          "label": "5x^4",
+          "task": "The exponents are not added in a sum."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for x = -2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-4": {
+    "practiceCard": "estimating-answers",
+    "insight": "Go from days to hours to minutes.",
+    "check": "One day has 1440 minutes, and 7 * 1440 = 10080.",
+    "diagnostic": {
+      "question": "Which step in estimating the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The factors",
+          "task": "7, 24 and 60."
+        },
+        "concept": {
+          "label": "The size",
+          "task": "Count the zeros.",
+          "card": "estimating-answers"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the seconds in a day."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-8": {
+    "practiceCard": "time-per-leg",
+    "insight": "Find both times.",
+    "check": "90 and 120 minutes.",
+    "diagnostic": {
+      "question": "Which step in finding the times needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both times",
+          "task": "Distance over speed.",
+          "card": "time-per-leg"
+        },
+        "concept": {
+          "label": "The difference",
+          "task": "Change to minutes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a trip of 50 km."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-9": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Find the equal amount first.",
+    "check": "800 L come from Tank C, and 1600 + 600 + 800 = 3000.",
+    "diagnostic": {
+      "question": "Which step in finding the equal amount needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The total",
+          "task": "9000 L in three tanks.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "Tank A",
+          "task": "From 3600 to 3000."
+        },
+        "carelessness": {
+          "label": "800",
+          "task": "This comes from Tank C."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with a fourth empty tank."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-12": {
+    "practiceCard": "circle-basics",
+    "insight": "Set both areas equal; pi cancels.",
+    "check": "1/2 * 16 * pi = 8 pi.",
+    "diagnostic": {
+      "question": "Which step in setting up the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The areas",
+          "task": "8 pi and half of pi r^2.",
+          "card": "circle-basics"
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "Double, then take the root."
+        },
+        "carelessness": {
+          "label": "A whole circle",
+          "task": "That gives 2 root 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a quarter of a circle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-15": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Write the first terms.",
+    "check": "9 is odd: 10/2 = 5. 5: 6/2 = 3. 3: 4/2 = 2.",
+    "diagnostic": {
+      "question": "Which step in writing the terms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The rules",
+          "task": "Look whether the term is even or odd."
+        },
+        "concept": {
+          "label": "The end",
+          "task": "2 stays 2.",
+          "card": "periodic-sequences"
+        },
+        "carelessness": {
+          "label": "1",
+          "task": "Even terms get 1 added."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find which first terms lead to 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-16": {
+    "insight": "Compare the number of 1s before and after.",
+    "check": "12:13 needs 2 more ones, 3:2 one less and 16:9 two less.",
+    "diagnostic": {
+      "question": "Which step in comparing the counts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Now",
+          "task": "14 zeros and 11 ones."
+        },
+        "recognition": {
+          "label": "One flip",
+          "task": "At most five cards change."
+        },
+        "concept": {
+          "label": "Each ratio",
+          "task": "How many ones does it need?"
+        },
+        "carelessness": {
+          "label": "Four zeros",
+          "task": "The last column allows 15 ones, not 16."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find all ratios that are possible."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-25": {
+    "practiceCard": "circle-basics",
+    "insight": "Unfold a side face into the plane of the top.",
+    "check": "4 * 11.45307 = 45.8123.",
+    "diagnostic": {
+      "question": "Which step in finding the area on one side face needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Unfolding",
+          "task": "The rope becomes a straight line."
+        },
+        "starting": {
+          "label": "The region",
+          "task": "A piece of a circle over a strip of width 4.",
+          "card": "circle-basics"
+        },
+        "concept": {
+          "label": "Its pieces",
+          "task": "Two triangles and a sector, minus a rectangle.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Radians",
+          "task": "The area of the sector needs them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a rope of 4 m."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-1": {
+    "insight": "Subtract first.",
+    "check": "5 - 1 = 4.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The bracket",
+          "task": "4/3."
+        },
+        "concept": {
+          "label": "Or multiply out",
+          "task": "5 minus 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with a plus sign."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-2": {
+    "insight": "Subtract the terms first.",
+    "check": "16 - 12 = 4.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Like terms",
+          "task": "One x^2 is left."
+        },
+        "concept": {
+          "label": "The square",
+          "task": "2 times 2."
+        },
+        "carelessness": {
+          "label": "1",
+          "task": "The factor x^2 stays."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for x = -3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-3": {
+    "insight": "Compare the volumes.",
+    "check": "2 * 2 * 2 = 8.",
+    "diagnostic": {
+      "question": "Which step in counting the cubes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One layer",
+          "task": "2 times 2."
+        },
+        "concept": {
+          "label": "Two layers",
+          "task": "Double it."
+        },
+        "carelessness": {
+          "label": "7",
+          "task": "One cube is hidden from sight."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a cube with the edge 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-5": {
+    "insight": "Put two halves together.",
+    "check": "6/16 = 3/8.",
+    "diagnostic": {
+      "question": "Which step in counting the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Whole ones",
+          "task": "Two."
+        },
+        "concept": {
+          "label": "Halves",
+          "task": "Eight halves are four."
+        },
+        "carelessness": {
+          "label": "10 of 16",
+          "task": "The halves don't count fully."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Shade more so that half of PQRS is shaded."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-7": {
+    "practiceCard": "reflection-coordinates",
+    "insight": "Reflect the x-intercept itself.",
+    "check": "The new line is y = -3x + 6, and -6 + 6 = 0.",
+    "diagnostic": {
+      "question": "Which step in reflecting the line needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The x-intercept",
+          "task": "Put y = 0."
+        },
+        "concept": {
+          "label": "The mirror",
+          "task": "x changes its sign.",
+          "card": "reflection-coordinates"
+        },
+        "carelessness": {
+          "label": "6",
+          "task": "This is the y-intercept, which stays."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the reflection in the x-axis."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-8": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write 1000 as a power of 10.",
+    "check": "1000 has 3 zeros, 20 times.",
+    "diagnostic": {
+      "question": "Which step in finding the exponent needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The base",
+          "task": "10 to the third."
+        },
+        "concept": {
+          "label": "The exponents",
+          "task": "Multiply 3 by 20.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "23",
+          "task": "Adding the exponents is wrong here."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 100^15."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-12": {
+    "insight": "Without the middle number there are two equal pairs.",
+    "check": "6, 21, 5, 10, 17: 32 and 32.",
+    "diagnostic": {
+      "question": "Which step in finding the pairs needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The middle",
+          "task": "It belongs to both sums."
+        },
+        "starting": {
+          "label": "The sum",
+          "task": "59 minus m must be even."
+        },
+        "concept": {
+          "label": "Three cases",
+          "task": "Look for the partner of the largest number."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 3, 4, 8, 12 and 13."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-14": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Go from triangle to triangle.",
+    "check": "Triangles ABC and CDE are congruent.",
+    "diagnostic": {
+      "question": "Which step in finding the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangle ABC",
+          "task": "1, root 3, 2.",
+          "card": "special-right-triangles"
+        },
+        "concept": {
+          "label": "Triangle ACE",
+          "task": "Half of a square."
+        },
+        "recognition": {
+          "label": "The angle at C",
+          "task": "Three angles on a line."
+        },
+        "carelessness": {
+          "label": "AC and CE",
+          "task": "They are not on the perimeter."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of ABDE."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-15": {
+    "practiceCard": "calendar-problems",
+    "insight": "Take the full days out.",
+    "check": "8 * 24 = 192.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Full days",
+          "task": "The routine repeats.",
+          "card": "calendar-problems"
+        },
+        "concept": {
+          "label": "The rest",
+          "task": "5 hours and 5 minutes."
+        },
+        "carelessness": {
+          "label": "5 minutes",
+          "task": "They must lie inside the 30 minutes of yoga."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find what she does in 220 hours."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-19": {
+    "practiceCard": "complementary-counting",
+    "insight": "Count the opposite event.",
+    "check": "10/216 is about 0.046.",
+    "diagnostic": {
+      "question": "Which step in counting the small sums needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The opposite",
+          "task": "Sums of 3, 4 and 5.",
+          "card": "complementary-counting"
+        },
+        "concept": {
+          "label": "Orders",
+          "task": "Count all orders."
+        },
+        "carelessness": {
+          "label": "Sum 5",
+          "task": "It belongs to the opposite event."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a sum above 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-22": {
+    "insight": "Factor the expression first.",
+    "check": "a = 10, b = 2, c = 9, d = 1: 90 + 2 - 10 - 18 = 64.",
+    "diagnostic": {
+      "question": "Which step in factoring needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Group a with c - d and b with c - d."
+        },
+        "recognition": {
+          "label": "The largest product",
+          "task": "The sum of both factors is at most 16."
+        },
+        "concept": {
+          "label": "Equal factors",
+          "task": "8 and 8."
+        },
+        "carelessness": {
+          "label": "81",
+          "task": "The four integers are distinct."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the numbers up to 11."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-25": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Find the ratio of neighbouring terms.",
+    "check": "4 + 16 = 20 and 5/2 * root 64 = 20.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "By the root of the product."
+        },
+        "recognition": {
+          "label": "Two ratios",
+          "task": "4 and 1/4."
+        },
+        "concept": {
+          "label": "The steps",
+          "task": "7 up and 3 down.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "11 terms",
+          "task": "They have only 10 steps between them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a_11 = 64."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-1": {
+    "insight": "Multiply first.",
+    "check": "2 + 10 = 12.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The product",
+          "task": "10."
+        },
+        "carelessness": {
+          "label": "20",
+          "task": "Don't add 2 and 2 first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 2 - 5 in place of 2 - 0."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-2": {
+    "practiceCard": "reading-graphs",
+    "insight": "Read the percent first.",
+    "check": "15 + 5 + 10 + 0 + 20 + 25 + 25 = 100.",
+    "diagnostic": {
+      "question": "Which step in reading the graph needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The bar",
+          "task": "20%.",
+          "card": "reading-graphs"
+        },
+        "concept": {
+          "label": "The number",
+          "task": "A fifth of 3000."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how many more chose Saturday than Monday."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-5": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Both sides run along diagonals.",
+    "check": "The rectangle covers 2 whole squares and 4 halves.",
+    "diagnostic": {
+      "question": "Which step in finding the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sides",
+          "task": "Root 2 and 2 root 2.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "The area",
+          "task": "Multiply."
+        },
+        "carelessness": {
+          "label": "2",
+          "task": "The sides are not 1 and 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the perimeter."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-8": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Turn averages into totals.",
+    "check": "Five numbers are 6 below 18, which is 30, so ten are 3 above.",
+    "diagnostic": {
+      "question": "Which step in comparing the totals needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Totals",
+          "task": "270 and 60.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "The rest",
+          "task": "210 over 10."
+        },
+        "carelessness": {
+          "label": "24",
+          "task": "The groups are not equally large."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if ten integers had the average 12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-9": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Factor the left side.",
+    "check": "x = 9, y = -3: 81 - 9 = 72.",
+    "diagnostic": {
+      "question": "Which step in factoring needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Difference times sum.",
+          "card": "difference-of-squares"
+        },
+        "concept": {
+          "label": "Divide",
+          "task": "72 over 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find x and y."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-10": {
+    "practiceCard": "linear-elimination",
+    "insight": "Start with 3 students in each group.",
+    "check": "14 * 3 + 36 * 4 = 42 + 144 = 186.",
+    "diagnostic": {
+      "question": "Which step in finding the groups needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All with 3",
+          "task": "150 students."
+        },
+        "concept": {
+          "label": "The rest",
+          "task": "One more in each larger group.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "m is smaller than n."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 170 students."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-16": {
+    "practiceCard": "circle-basics",
+    "insight": "Write both sides with the radius.",
+    "check": "14 * 16 = 224.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sides",
+          "task": "2r and 2r + 2."
+        },
+        "concept": {
+          "label": "The equation",
+          "task": "Two neighbours with the product 56."
+        },
+        "recognition": {
+          "label": "The area",
+          "task": "Rectangle minus a circle.",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the area 80 and the gap 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-18": {
+    "insight": "Compare Morgan and Henri in the same time.",
+    "check": "90 m on 1800 m is 5%, and 5% of 2000 m is 100 m.",
+    "diagnostic": {
+      "question": "Which step in comparing the runners needs practice?",
+      "choices": {
+        "starting": {
+          "label": "At Arturo's finish",
+          "task": "1800 and 1710."
+        },
+        "concept": {
+          "label": "The ratio",
+          "task": "Use it for 2000 m."
+        },
+        "carelessness": {
+          "label": "90",
+          "task": "The distance between them still grows."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a race of 3000 m with the same speeds."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-19": {
+    "practiceCard": "trapezoid-parallelogram-areas",
+    "insight": "Find where the line meets both level lines.",
+    "check": "7/4 + 5/4 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two points",
+          "task": "Put y = 0 and y = 2."
+        },
+        "concept": {
+          "label": "The area",
+          "task": "Mean of the parallel sides times the height.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "carelessness": {
+          "label": "Negative x",
+          "task": "Lengths are positive."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for y = 3 in place of y = 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-20": {
+    "practiceCard": "multiset-permutations",
+    "insight": "Start with the prime factors of 200.",
+    "check": "45 + 72 + 10 = 127.",
+    "diagnostic": {
+      "question": "Which step in finding the digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The factor 5",
+          "task": "Two digits are 5."
+        },
+        "recognition": {
+          "label": "The product 8",
+          "task": "Three ways without 1s."
+        },
+        "concept": {
+          "label": "Orders",
+          "task": "Divide by the orders of equal digits.",
+          "card": "multiset-permutations"
+        },
+        "carelessness": {
+          "label": "The digit 1",
+          "task": "It does not change the product."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the product 100."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2026-mbmt-lower-algebra-1": {
     "practiceCard": "round-up-whole-items",
     "insight": "He can't buy half a pack, so round up.",
