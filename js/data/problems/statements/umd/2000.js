@@ -3,7 +3,7 @@
 Object.assign(window.MATH_STATEMENTS = window.MATH_STATEMENTS || {}, {
 "2000-umd-hsmc-part-i-1": { s: String.raw`Which of the following is the largest?
 
-(A) $2^{3^4}$  (B) $4^{3^2}$  (C) $8^{4^2}$  (D) $16^{8^2}$  (E) $8^{4^2}$`, u: "https://mathcomp.math.umd.edu/files/2021/12/PartI2000.pdf" },
+(A) $2^{3^4}$  (B) $4^{3^2}$  (C) $(8^4)^2$  (D) $(16^8)^2$  (E) $8^{4^2}$`, u: "https://mathcomp.math.umd.edu/files/2021/12/PartI2000.pdf" },
 "2000-umd-hsmc-part-i-2": { s: String.raw`Rank the following collections of round pizzas in increasing order of area: (A) five $10$-inch pizzas; (B) three $14$-inch pizzas; (C) two $16$-inch pizzas.
 
 (A) BAC  (B) CAB  (C) CBA  (D) ABC  (E) ACB`, u: "https://mathcomp.math.umd.edu/files/2021/12/PartI2000.pdf" },

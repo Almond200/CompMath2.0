@@ -1,7 +1,7 @@
 === 1
 Which of the following is the largest?
 
-(A) $2^{3^4}$  (B) $4^{3^2}$  (C) $8^{4^2}$  (D) $16^{8^2}$  (E) $8^{4^2}$
+(A) $2^{3^4}$  (B) $4^{3^2}$  (C) $(8^4)^2$  (D) $(16^8)^2$  (E) $8^{4^2}$
 === 2
 Rank the following collections of round pizzas in increasing order of area: (A) five $10$-inch pizzas; (B) three $14$-inch pizzas; (C) two $16$-inch pizzas.
 

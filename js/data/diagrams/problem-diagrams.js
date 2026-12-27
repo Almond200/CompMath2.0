@@ -8953,6 +8953,113 @@
     return planeFig({ pts: { A, B, C, D: m(C, 1 / 6), E: m(C, 0.5), F: m(B, 1 / 6), G: m(B, 0.5) }, polys: [["E G B C", "none", ACCS], ["A B C", DIM]], segs: [["D", "F", ACC, 1.8], ["E", "G", ACC, 1.8]], place: { A: [-10, 13], B: [0, -12], C: [10, 13], D: [0, 18], E: [0, 18], F: [-12, -3], G: [-12, -3] }, cap: "AD : DE : EC = 1 : 2 : 3", ok: true }, 420, 370);
   })();
 
+  // ---- UMD Part I, 2004 to 2017 --------------------------------------------------------------------
+
+  PROB["2017-umd-hsmc-part-i-16"] = (() => {
+    const t = Math.asin(0.6) * 180 / Math.PI, B = onC([0, 0], 1, 90), A = onC([0, 0], 1, 90 + 2 * t), C = onC([0, 0], 1, 90 - 2 * t);
+    return planeFig({ pts: { A, B, C, O: [0, 0] }, circles: [[[0, 0], 1, DIM, 1.8]], polys: [["A B C", ACC, ACCS]], segs: [["O", "A", GLD, 1.6], ["O", "B", GLD, 1.6], ["O", "C", GLD, 1.6]], arcs: [["O", "A", "B", 20, "2θ"], ["O", "B", "C", 24, "2θ"]], lens: [["A", "B", "1.2", -1, 15], ["B", "C", "1.2", -1, 15]], place: { A: [-13, 2], B: [0, -12], C: [13, 2], O: [0, 18] }, cap: "The circle has radius 1.", ok: eq(dist(A, B), 1.2) }, 380, 390);
+  })();
+
+  PROB["2017-umd-hsmc-part-i-17"] = (() => {
+    const B = [0, 0], A = [-7, 5], C = [-5, -7], D = add(A, C), P = [-7, 0], Q = [-5, 0], l = -15, r = 3;
+    return planeFig({ pts: { A, B, C, D, P, Q, a: [l, 5], b: [r, 5], c: [l, 0], d: [r, 0], e: [l, -7], f: [r, -7] }, quiet: ["a", "b", "c", "d", "e", "f"], polys: [["A B C D", DIM, ACCS]], segs: [["a", "b", ACC, 1.7], ["c", "d", ACC, 1.7], ["e", "f", ACC, 1.7], ["A", "P", GLD, 1.8], ["C", "Q", GLD, 1.8]], right: [["P", "B", "A"], ["Q", "B", "C"]], lens: [["A", "P", "5", 1, 11], ["Q", "C", "7", -1, 11]], place: { A: [0, -12], B: [8, -10], C: [4, 17], D: [-12, 5], P: [-9, 15], Q: [9, -10] }, cap: "The three blue lines are parallel.", ok: eq(dist(A, B), dist(B, C)) }, 460, 340);
+  })();
+
+  PROB["2017-umd-hsmc-part-i-19"] = (() => {
+    const h = Math.sqrt(3), a = [-1, 0], b = [1, 0], c = [0, h], s = 1 + h, y = -1;
+    return planeFig({ pts: { A: [-s, y], B: [s, y], C: [0, y + s * h], a, b, c, p: [-1, y], q: [1, y] }, quiet: ["A", "B", "C", "a", "b", "c", "p", "q"], polys: [["A B C", DIM], ["a b c", ACC, ACCS]], circles: [[a, 1, DIM, 1.7], [b, 1, DIM, 1.7], [c, 1, DIM, 1.7]], segs: [["a", "p", GLD, 1.7], ["b", "q", GLD, 1.7]], lens: [["a", "p", "1", -1, 10]], right: [["p", "A", "a"], ["q", "B", "b"]], cap: "", ok: eq(y + s * h - h, 2) }, 430, 400);
+  })();
+
+  PROB["2017-umd-hsmc-part-i-21"] = (() => {
+    const t = Math.PI / 180, B = [0, 0], C = [10, 0], A = [5, 5 * Math.tan(40 * t)], bd = 10 * Math.sin(40 * t) / Math.sin(120 * t), D = [bd * Math.cos(20 * t), bd * Math.sin(20 * t)], E = [bd, 0];
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C", DIM, ACCS]], segs: [["B", "D", ACC, 2], ["D", "E", GLD, 1.8]], arcs: [["B", "C", "D", 46, "β"], ["B", "D", "A", 38, "β"]], place: { A: [0, -12], B: [-10, 13], C: [10, 13], D: [8, -9], E: [0, 18] }, cap: "BE = BD and EC = AD", ok: eq(10 - bd, dist(A, D)) }, 480, 280);
+  })();
+
+  PROB["2016-umd-hsmc-part-i-22"] = (() => {
+    const t = Math.PI / 180, A = [0, 0], at1 = (r, a) => [r * Math.cos(a * t), r * Math.sin(a * t)], C = at1(1, 0), B = at1(1, 100), D = at1(2 * Math.cos(40 * t), 100);
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C", DIM, ACCS]], segs: [["A", "D"], ["C", "D", ACC, 1.8]], arcs: [["C", "B", "A", 30, "40°"], ["B", "A", "C", 24, "40°"]], place: { A: [-8, 14], B: [-12, 4], C: [11, 13], D: [-4, -11] }, cap: "AD = BC", ok: eq(dist(A, D), dist(B, C)) }, 340, 420);
+  })();
+
+  PROB["2013-umd-hsmc-part-i-2"] = PROB["2010-lehigh-math-contest-11"];
+
+  PROB["2013-umd-hsmc-part-i-18"] = (() => {
+    const A = [0, 0], B = [6, -0.6], C = [7, 3.6], D = [1.4, 4.4], P = [3, 1];
+    return planeFig({ pts: { A, B, C, D, P }, polys: [["A B C D", DIM, ACCS]], segs: [["P", "A", ACC, 1.9], ["P", "C", ACC, 1.9], ["P", "B", GLD, 1.9], ["P", "D", GLD, 1.9]], place: { A: [-10, 13], B: [10, 13], C: [11, -4], D: [-6, -10], P: [2, 18] }, cap: "Some point P. It is not the best one.", ok: true }, 420, 330);
+  })();
+
+  PROB["2011-umd-hsmc-part-i-16"] = (() => {
+    const h = Math.sqrt(3) / 2, A = [0, 0], B = [1, 0], C = [0.5, h], s = Math.sin(Math.PI / 3), n1 = [0, -1], n2 = [s, 0.5], n3 = [-s, 0.5];
+    return planeFig({ pts: { A, B, C, p: add(A, n1), q: add(B, n1), r: add(B, n2), u: add(C, n2), v: add(C, n3), w: add(A, n3) }, quiet: ["p", "q", "r", "u", "v", "w"], polys: [["p q r u v w", DIM, ACCS], ["A B C", ACC]], segs: [["A", "p", GLD, 1.7], ["A", "w", GLD, 1.7], ["B", "q", GLD, 1.7], ["B", "r", GLD, 1.7], ["C", "u", GLD, 1.7], ["C", "v", GLD, 1.7]], right: [["A", "B", "p"], ["B", "C", "r"], ["C", "A", "v"]], place: { A: [-14, 5], B: [14, 5], C: [0, -14] }, cap: "The triangle ABC has area 1.", ok: eq(dist(add(A, n1), add(A, n3)), Math.sqrt(3)) }, 400, 410);
+  })();
+
+  PROB["2010-umd-hsmc-part-i-3"] = (() => planeFig({ pts: { O: [0, 0], A: [4, 0], B: [0, 3], a: [-0.8, 0], b: [5, 0], c: [0, -0.7], d: [0, 3.8] }, quiet: ["a", "b", "c", "d"], segs: [["a", "b", FNT, 1.4], ["c", "d", FNT, 1.4]], polys: [["O A B", ACC, ACCS]], place: { O: [-10, 14], A: [4, 17], B: [-13, 0] }, cap: "The line 3x + 4y = 1 and the axes.", ok: true }, 400, 320))();
+
+  PROB["2010-umd-hsmc-part-i-19"] = (() => {
+    const a = onC([0, 0], 2, 210), b = onC([0, 0], 2, 330), arc = Array.from({ length: 41 }, (_, i) => onC([0, 0], 2, 210 + 3 * i));
+    return planeFig({ pts: { a, b, o: [0, 0], m: [0, -1], n: [0, -2] }, quiet: ["a", "b", "o", "m", "n"], circles: [[[0, 0], 2, DIM, 1.8]], more: at => [poly(arc.map(at), ACC, 1.8, ACCS), dot(at([0, 0]))], segs: [["o", "a", GLD, 1.7], ["o", "b", GLD, 1.7], ["o", "n", GLD, 1.4, "5 4"]], right: [["m", "o", "b"]], lens: [["o", "b", "2", 1, 11], ["m", "n", "1", 1, 10], ["o", "m", "1", 1, 10]], cap: "The cross section of the tube.", ok: eq(a[1], -1) }, 370, 390);
+  })();
+
+  PROB["2009-umd-hsmc-part-i-11"] = (() => {
+    const t = Math.PI / 180, B = [0, 0], C = [10, 0], b = 48 * t, c = 62 * t, x = 10 * Math.tan(c) / (Math.tan(b) + Math.tan(c)), A = [x, x * Math.tan(b)], D = incenterOf(A, B, C);
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C", DIM, ACCS]], segs: [["B", "D", GLD, 1.9], ["C", "D", GLD, 1.9]], arcs: [["A", "B", "C", 26, "70°"]], place: { A: [0, -12], B: [-10, 13], C: [10, 13], D: [0, -12] }, cap: "BD and CD halve the angles at B and C.", ok: true }, 420, 350);
+  })();
+
+  PROB["2009-umd-hsmc-part-i-18"] = PROB["2023-umd-hsmc-part-i-11"];
+
+  PROB["2009-umd-hsmc-part-i-21"] = (() => {
+    const a = (5 + Math.sqrt(5)) / 2, b = 5 - a;
+    return planeFig({ pts: { o: [0, 0], a: [a, 0], b: [0, b], P: [1, 1], x: [1, 0], y: [0, 1] }, quiet: ["o", "a", "b", "x", "y"], polys: [["o a b", DIM], ["o x P y", GLD, GLDS]], right: [["o", "a", "b"]], lens: [["x", "P", "1", 1, 10], ["y", "P", "1", -1, 10]], place: { P: [9, -9] }, cap: "The ladder has length √15.", ok: eq(a * a + b * b, 15) && eq((a - 1) * (b - 1), 1) }, 460, 260);
+  })();
+
+  PROB["2008-umd-hsmc-part-i-7"] = (() => planeFig({ pts: { D: [0, 0], A: [-15, 0], B: [0, 8], C: [6, 8] }, polys: [["A B C D", DIM, ACCS]], segs: [["B", "D", GLD, 1.9]], right: [["D", "A", "B"], ["B", "C", "D"]], lens: [["A", "B", "17", -1, 13], ["C", "D", "10", -1, 13], ["B", "D", "8", 1, 11]], place: { A: [-10, 13], B: [-4, -11], C: [10, -5], D: [4, 17] }, cap: "", ok: eq(dist([-15, 0], [0, 8]), 17) }, 470, 260))();
+
+  PROB["2007-umd-hsmc-part-i-19"] = (() => {
+    const h = Math.sqrt(3);
+    return planeFig({ pts: { a: [0, 0], b: [2, 0], c: [2, h], d: [0, h], m: [1, 0] }, quiet: ["a", "b", "c", "d", "m"], polys: [["a b c d", DIM], ["m c d", ACC, ACCS]], more: at => [dot(at([1, 0]))], cap: "The blue triangle T is equilateral.", ok: eq(dist([1, 0], [2, h]), 2) }, 360, 330);
+  })();
+
+  PROB["2006-umd-hsmc-part-i-8"] = (() => {
+    const B = [0, 0], A = [0, 4], C = [3, 0], D = [12 * 0.8, 4 + 12 * 0.6];
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C D", DIM, ACCS]], segs: [["A", "C", GLD, 1.9]], right: [["B", "A", "C"], ["A", "C", "D"]], lens: [["A", "B", "4", 1, 12], ["B", "C", "3", 1, 13], ["A", "D", "12", -1, 13]], place: { A: [-12, -4], B: [-9, 13], C: [8, 14], D: [10, -5] }, cap: "", ok: eq(dist(A, D), 12) }, 380, 420);
+  })();
+
+  PROB["2006-umd-hsmc-part-i-21"] = (() => {
+    const A = [0, 0], B = [10, 0], x = (100 + 25 - 49) / 20, P = [x, Math.sqrt(25 - x * x)], u = [Math.cos(0.32), Math.sin(0.32)], M = foot(A, P, add(P, u)), N = foot(B, P, add(P, u)), E = add(M, sub(M, P)), F = add(N, sub(N, P));
+    return planeFig({ pts: { A, B, P, E, F, M, N }, circles: [[A, 5, DIM, 1.8], [B, 7, DIM, 1.8]], segs: [["A", "B"], ["E", "F", ACC, 2], ["A", "M", GLD, 1.7], ["B", "N", GLD, 1.7]], right: [["M", "P", "A"], ["N", "P", "B"]], place: { A: [-6, 16], B: [8, 14], P: [0, -13], E: [-13, 2], F: [13, 0], M: [0, -12], N: [-4, -12] }, cap: "Some line L through P. It is not the best one.", ok: eq(dist(E, F), 2 * dist(M, N)) }, 480, 390);
+  })();
+
+  PROB["2005-umd-hsmc-part-i-15"] = (() => {
+    const h = Math.sqrt(3) / 2, A = [0, 0], B = [1, 0], C = [0.5, h], X = [2, 0], Y = sub(mul(C, 2), B), Z = mul(C, -1);
+    return planeFig({ pts: { A, B, C, X, Y, Z }, polys: [["X Y Z", DIM], ["A B C", ACC, ACCS]], segs: [["A", "X", GLD, 1.8], ["B", "Y", GLD, 1.8], ["C", "Z", GLD, 1.8]], place: { A: [-12, 0], B: [6, 16], C: [12, -4], X: [12, 4], Y: [0, -12], Z: [-6, 17] }, cap: "The triangle ABC has area 1.", ok: eq(dist(X, Y), Math.sqrt(7)) }, 400, 400);
+  })();
+
+  PROB["2004-umd-hsmc-part-i-18"] = (() => {
+    const v = i => onC([0, 0], 1, 22.5 + 45 * i), o = { o: [0, 0] }; for (let i = 0; i < 8; i++) o["v" + i] = v(i);
+    return planeFig({ pts: o, quiet: Object.keys(o), circles: [[[0, 0], 1, DIM, 1.7]], polys: [["v0 v1 v2 v3 v4 v5 v6 v7", DIM, ACCS]], segs: [["o", "v0", GLD, 1.8], ["o", "v1", GLD, 1.8]], arcs: [["o", "v0", "v1", 26, "45°"]], lens: [["o", "v0", "1", 1, 11]], more: at => [dot(at([0, 0]))], cap: "", ok: eq(dist(v(0), v(4)), 2) }, 360, 370);
+  })();
+
+  // ---- UMD Part I, 1998 to 2003 --------------------------------------------------------------------
+
+  PROB["2001-umd-hsmc-part-i-9"] = (() => {
+    const A = [0, 0], B = [20, 0], C = [15, 8], D = [5, 8];
+    return planeFig({ pts: { A, B, C, D, H: [15, 0] }, quiet: ["A", "B", "C", "D", "H"], polys: [["A B C D", DIM, ACCS]], segs: [["C", "H", GLD, 1.8, "5 4"], ["A", "C", ACC, 2]], right: [["H", "A", "C"]], lens: [["A", "B", "20", 1, 14], ["D", "C", "10", -1, 12], ["B", "C", "√89", -1, 17], ["A", "D", "√89", 1, -17]], cap: "", ok: eq(Math.hypot(5, 8) ** 2, 89) }, 460, 260);
+  })();
+
+  PROB["2001-umd-hsmc-part-i-16"] = (() => {
+    const a = Math.sqrt(0.8), k = Math.SQRT1_2, x = 2.4, arc = Array.from({ length: 61 }, (_, i) => onC([0, 0], 1, 3 * i));
+    return planeFig({ pts: { a: [-a / 2, 0], b: [a / 2, 0], c: [a / 2, a], d: [-a / 2, a], o: [0, 0], l: [-1, 0], r: [1, 0], p: [x - k, -k], q: [x + k, -k], s: [x + k, k], t: [x - k, k], z: [x, 0] }, quiet: ["a", "b", "c", "d", "o", "l", "r", "p", "q", "s", "t", "z"], circles: [[[x, 0], 1, DIM, 1.8]], polys: [["a b c d", ACC, ACCS], ["p q s t", ACC, ACCS]], more: at => [poly(arc.map(at), DIM, 1.8, "none"), dot(at([0, 0])), dot(at([x, 0]))], segs: [["o", "c", GLD, 1.7], ["z", "s", GLD, 1.7]], lens: [["o", "c", "1", 1, 10], ["z", "s", "1", 1, 10]], cap: "Both circles have radius 1.", ok: eq(Math.hypot(a / 2, a), 1) }, 480, 300);
+  })();
+
+  PROB["1999-umd-hsmc-part-i-23"] = (() => {
+    const t = Math.PI / 180, b = 5, c = 7.5, w = 38 * t, B = [0, 0], a = Math.sqrt(b * b + c * c - 2 * b * c * Math.cos(2 * w)), C = [a, 0], x = (c * c + a * a - b * b) / (2 * a), A = [x, Math.sqrt(c * c - x * x)], D = [a * c / (b + c), 0];
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C", DIM, ACCS]], segs: [["A", "D", ACC, 2]], arcs: [["A", "B", "D", 30, "w"], ["A", "D", "C", 24, "w"]], lens: [["A", "B", "c", 1, 13], ["A", "C", "b", -1, 13]], place: { A: [0, -12], B: [-10, 13], C: [10, 13], D: [0, 18] }, cap: "", ok: eq(dist(A, D), 2 * b * c * Math.cos(w) / (b + c)) }, 440, 330);
+  })();
+
+  PROB["1999-umd-hsmc-part-i-25"] = (() => {
+    const q = ([x, y, z]) => [x + 0.35 * y, z + 0.22 * y], h = Math.sqrt(3), P = q([-1, 0, 1]), Q = q([1, 0, 1]), R = q([0, h, 1]), g = [0, h / 3, 1], T = q([0, h / 3, 1 + 2 * Math.SQRT2 / h]), G = q(g), F = q([0, h / 3, 0]);
+    return planeFig({ pts: { P, Q, R, T, G, F, a: q([-2, -0.6, 0]), b: q([2, -0.6, 0]), c: q([2, 2.6, 0]), d: q([-2, 2.6, 0]) }, quiet: ["P", "Q", "R", "T", "G", "F", "a", "b", "c", "d"], polys: [["a b c d", FNT, ACCS]], segs: [["P", "Q", ACC, 1.9], ["P", "T", ACC, 1.9], ["Q", "T", ACC, 1.9], ["P", "R", ACC, 1.4, "5 4"], ["Q", "R", ACC, 1.4, "5 4"], ["R", "T", ACC, 1.4, "5 4"], ["T", "G", GLD, 1.8], ["G", "F", GLD, 1.8, "5 4"]], more: at => [P, Q, R, T].map(p => dot(at(p))), lens: [["P", "T", "2", -1, 11], ["Q", "T", "2", 1, 11]], cap: "Only the centers of the four spheres, above the table.", ok: eq(Math.hypot(1, h / 3, 2 * Math.SQRT2 / h), 2) }, 420, 400);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {

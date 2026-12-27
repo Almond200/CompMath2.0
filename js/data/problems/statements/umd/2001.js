@@ -16,7 +16,7 @@ Object.assign(window.MATH_STATEMENTS = window.MATH_STATEMENTS || {}, {
 "2001-umd-hsmc-part-i-5": { s: String.raw`The mathematician Augustus DeMorgan lived his entire life during the 1800's. In the last year of his life he announced "Once I was $x$ years old in the year $x^2$." In which year was he born?
 
 (A) $1806$  (B) $1822$  (C) $1849$  (D) $1851$  (E) $1853$`, u: "https://mathcomp.math.umd.edu/files/2021/12/PartI2001.pdf" },
-"2001-umd-hsmc-part-i-6": { s: String.raw`Suppose that there are some blabs, some blibs, and some blubs. Suppose also that all blabs are blibs and some blibs are blabs. On the basis of this information, which of the statements X, Y, Z must be true? X: All blabs are blubs; Y: Some blabs are not blubs; Z: Some blibs are blubs.
+"2001-umd-hsmc-part-i-6": { s: String.raw`Suppose that there are some blabs, some blibs, and some blubs. Suppose also that all blabs are blibs and some blubs are blabs. On the basis of this information, which of the statements X, Y, Z must be true? X: All blabs are blubs; Y: Some blabs are not blubs; Z: Some blibs are blubs.
 
 (A) X only  (B) Y only  (C) Z only  (D) X and Y only  (E) Y and Z only`, u: "https://mathcomp.math.umd.edu/files/2021/12/PartI2001.pdf" },
 "2001-umd-hsmc-part-i-7": { s: String.raw`A Dog and Cat club found it could achieve a membership ratio of $2$ dogs to one cat either by inducting $24$ dogs or by expelling $x$ cats. What is $x$?
