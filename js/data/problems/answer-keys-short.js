@@ -696,8 +696,10 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2024-duke-math-meet-individual-3": "Organizer ruling. The organizers voided the question because the given numbers contradict each other. The three lengths make the area about 23.9, not 12.",
   },
   notes: {
+    "2000-umd-hsmc-part-i-1": "In the stored statement the choices C and D had lost their parentheses. Then C and E were the same number, and D would have been the largest. With the parentheses, as in the same question of 2001, the official answer A is right.",
     "2001-hmmt-february-geometry-1": "The published solution writes the area of the circle as 9π². A circle of radius 3 has area 9π, so the difference is 9π − 4.",
     "2001-hmmt-february-geometry-7": "The answer here used to have √3 in the numerator, a copying mistake. The published answer is 3/(4(√3+1)), which is the same as 3(√3−1)/8.",
+    "2001-umd-hsmc-part-i-6": "The stored statement said \"some blibs are blabs\". That says nothing about blubs, so no answer would fit. With \"some blubs are blabs\" the official answer C is right, and the statement was corrected to this.",
     "2006-lehigh-math-contest-34": "The stored answer was 4/5, which can't be the length of BC in a figure with the sides 4 and 5. The computation gives 4 times the root of 5.",
     "2008-columbus-state-tournament-32": "The key prints B, but its own solution finds 2/3, which is choice A.",
     "2010-chmmc-fall-individual-9": "The official answer reads (√2 + 1)/(√2 − 1). That is the ratio of two neighboring radii. The ratio r0/r100 is the 100th power of this number, so its 200th root is only the square root of it, which is √2 + 1.",

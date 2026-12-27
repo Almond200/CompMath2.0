@@ -19,7 +19,7 @@ The mathematician Augustus DeMorgan lived his entire life during the 1800's. In 
 
 (A) $1806$  (B) $1822$  (C) $1849$  (D) $1851$  (E) $1853$
 === 6
-Suppose that there are some blabs, some blibs, and some blubs. Suppose also that all blabs are blibs and some blibs are blabs. On the basis of this information, which of the statements X, Y, Z must be true? X: All blabs are blubs; Y: Some blabs are not blubs; Z: Some blibs are blubs.
+Suppose that there are some blabs, some blibs, and some blubs. Suppose also that all blabs are blibs and some blubs are blabs. On the basis of this information, which of the statements X, Y, Z must be true? X: All blabs are blubs; Y: Some blabs are not blubs; Z: Some blibs are blubs.
 
 (A) X only  (B) Y only  (C) Z only  (D) X and Y only  (E) Y and Z only
 === 7
