@@ -101912,6 +101912,7202 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     }
   },
+  "2016-pascal-contest-1": {
+    "insight": "In each column at most one number has a digit that is not 0, so nothing is carried.",
+    "check": "The digits from the left are 1, 2, 3, 2, 1.",
+    "diagnostic": {
+      "question": "Which step in adding the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The columns",
+          "task": "Line up the last digits."
+        },
+        "carelessness": {
+          "label": "Empty places",
+          "task": "300 has no thousands."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add 300 to 2020 first, then 10001."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pascal-contest-2": {
+    "practiceCard": "exponent-laws",
+    "insight": "Work out all five.",
+    "check": "4 * 4 is more than 4 * 2.",
+    "diagnostic": {
+      "question": "Which step in comparing the values needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Each value",
+          "task": "Work them out one by one.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "The power",
+          "task": "4 squared is 4 * 4, not 4 * 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 5 and 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pascal-contest-3": {
+    "insight": "Two segments that follow each other fill one full width.",
+    "check": "5 + 1 + 4 + 2 + 3 + 3 = 18.",
+    "diagnostic": {
+      "question": "Which step in adding the lengths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Put two segments together to one width."
+        },
+        "concept": {
+          "label": "The total",
+          "task": "There are three such widths."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count each segment on its own and add."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pascal-contest-4": {
+    "insight": "Count the squares, then write the fraction with 100 below.",
+    "check": "One square is 20%.",
+    "diagnostic": {
+      "question": "Which step in finding the percent needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The fraction",
+          "task": "Shaded squares over all squares."
+        },
+        "concept": {
+          "label": "The percent",
+          "task": "One square is a fifth."
+        },
+        "carelessness": {
+          "label": "All five",
+          "task": "Don't compare with the three white squares."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Shade one more half square and find the percent."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pascal-contest-5": {
+    "insight": "Find the size of one step first.",
+    "check": "From m to n there are 11 steps, and 11 * 5 = 55.",
+    "diagnostic": {
+      "question": "Which step in reading the scale needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One step",
+          "task": "Divide 30 by the number of steps."
+        },
+        "concept": {
+          "label": "Both numbers",
+          "task": "Count the steps from 0 and from 60."
+        },
+        "carelessness": {
+          "label": "The step",
+          "task": "It is 5, not 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the steps between m and n directly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pascal-contest-6": {
+    "practiceCard": "defined-operation",
+    "insight": "Match each letter with its place.",
+    "check": "Multiply along the two diagonals, 4 and 3, and 5 and 2.",
+    "diagnostic": {
+      "question": "Which step in using the rule needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The places",
+          "task": "Find p, q, r and s in the table.",
+          "card": "defined-operation"
+        },
+        "concept": {
+          "label": "The value",
+          "task": "Multiply twice, then subtract."
+        },
+        "carelessness": {
+          "label": "The order",
+          "task": "Take away q times r."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Swap the two columns and see how the value changes."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pascal-contest-8": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Find y, then z, then the average.",
+    "check": "9 is 3 times x, since the numbers are x, 2x and 6x.",
+    "diagnostic": {
+      "question": "Which step in finding the average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The numbers",
+          "task": "z comes from y, not from x."
+        },
+        "concept": {
+          "label": "The average",
+          "task": "Divide the sum by 3.",
+          "card": "averages-to-totals"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the average with x only."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pascal-contest-9": {
+    "practiceCard": "casework-method",
+    "insight": "Without a win a team can't score more goals than its opponents.",
+    "check": "For 1 win and 2 losses: 5 to 0, 0 to 1 and 0 to 1 give 5 to 2.",
+    "diagnostic": {
+      "question": "Which step in ruling out choices needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Goals per game",
+          "task": "Compare them for a win, a loss and a tie."
+        },
+        "starting": {
+          "label": "Each choice",
+          "task": "Look for one without a win.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Number of wins",
+          "task": "More losses than wins are possible with a high win."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find scores for each of the other four choices."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pascal-contest-10": {
+    "insight": "Count in faces. The size of the cube doesn't matter.",
+    "check": "The surface is 6 * 4 = 24 and the shaded area is 3 * 2 = 6.",
+    "diagnostic": {
+      "question": "Which step in finding the fraction needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "One face",
+          "task": "A diagonal cuts it into two halves."
+        },
+        "starting": {
+          "label": "All faces",
+          "task": "The cube has six, not three."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with square units for the 2 by 2 by 2 cube."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pascal-contest-11": {
+    "insight": "The place in the list is the number of columns.",
+    "check": "The steps are 4, 6, 8, 10, 12, 14: 2 + 4 + 6 + 8 + 10 + 12 + 14 = 56.",
+    "diagnostic": {
+      "question": "Which step in finding the pattern needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The grids",
+          "task": "Compare columns and rows with the place."
+        },
+        "concept": {
+          "label": "The 7th",
+          "task": "Multiply 7 by one more."
+        },
+        "carelessness": {
+          "label": "Rows",
+          "task": "There is one more row than column."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the first oblong number above 200."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pascal-contest-12": {
+    "insight": "The side of the square gives every length.",
+    "check": "9 + 6 + 9 + 6 = 30.",
+    "diagnostic": {
+      "question": "Which step in finding the lengths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The side",
+          "task": "Take the root of 36."
+        },
+        "concept": {
+          "label": "The rectangle",
+          "task": "It is 3 + 6 long and 6 high."
+        },
+        "carelessness": {
+          "label": "QT",
+          "task": "This inner line does not belong to the perimeter."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if PQ were as long as QR."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pascal-contest-13": {
+    "insight": "Write both sides as an equation.",
+    "check": "200/9 = 20/9 + 180/9.",
+    "diagnostic": {
+      "question": "Which step in solving for x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The equation",
+          "task": "Write both results with x."
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "Take away x on both sides."
+        },
+        "carelessness": {
+          "label": "Which way up",
+          "task": "Divide 20 by 9, not 9 by 20."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that choice (E) fails."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pascal-contest-14": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Add the horizontal steps and the vertical steps separately.",
+    "check": "5, 12, 13 is a right triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Across and down",
+          "task": "Add up the steps in each direction."
+        },
+        "concept": {
+          "label": "The distance",
+          "task": "Use the Pythagorean theorem.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "The step up",
+          "task": "ST goes back up, so subtract it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the distance if ST were 2 instead of 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pascal-contest-19": {
+    "insight": "Write the number of right answers in two ways.",
+    "check": "13 + 3 = 16 right answers of 32.",
+    "diagnostic": {
+      "question": "Which step in finding the number of questions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The equation",
+          "task": "Write the right answers with n."
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "Bring the terms with n to one side."
+        },
+        "carelessness": {
+          "label": "The rest",
+          "task": "25% belongs to n - 20 questions, not to n."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare with 50% of the first 20: 3 more there, and 25% fewer on the rest."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pascal-contest-22": {
+    "insight": "Write n with the number of groups in all three ways.",
+    "check": "31 has 7 groups of 4, 10 groups of 3 and 15 groups of 2.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The groups",
+          "task": "Write all three counts with a."
+        },
+        "concept": {
+          "label": "Two cases",
+          "task": "One or two students are left in groups of 3."
+        },
+        "timing": {
+          "label": "Groups of 4",
+          "task": "Test both values there."
+        },
+        "carelessness": {
+          "label": "What is left",
+          "task": "It must be less than a full group."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the numbers 29, 31 and 33 directly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pascal-contest-24": {
+    "insight": "Bumping balls trade places, so we may let them pass through each other.",
+    "check": "No ball needs more than 50 seconds.",
+    "diagnostic": {
+      "question": "Which step in finding the times needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "A bump",
+          "task": "Look only at the places of the balls, not at which ball it is."
+        },
+        "starting": {
+          "label": "One time per ball",
+          "task": "Use the distance to the end it moves to."
+        },
+        "concept": {
+          "label": "The 6th time",
+          "task": "Sort the ten times for each picture."
+        },
+        "carelessness": {
+          "label": "Half",
+          "task": "Five balls are exactly half, so six are needed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the 5th ball. See whether (C) is still the fastest."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pascal-contest-1": {
+    "insight": "Work out the top and the bottom first.",
+    "check": "3 * 4 = 12.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Top and bottom",
+          "task": "Multiply above and add below."
+        },
+        "concept": {
+          "label": "Divide",
+          "task": "12 by 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Cancel the 3 instead."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pascal-contest-2": {
+    "practiceCard": "complementary-counting",
+    "insight": "Count the few white squares.",
+    "check": "Each of the 6 rows has 5 shaded squares.",
+    "diagnostic": {
+      "question": "Which step in counting the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The other way",
+          "task": "Count what is not shaded.",
+          "card": "complementary-counting"
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "Take it from 36."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the shaded squares by columns."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pascal-contest-3": {
+    "insight": "Count both kinds, and keep the order.",
+    "check": "5 + 3 = 8 triangles in all.",
+    "diagnostic": {
+      "question": "Which step in counting the triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both kinds",
+          "task": "Count shaded and unshaded ones."
+        },
+        "carelessness": {
+          "label": "Not the total",
+          "task": "5 to 8 would compare with all triangles."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the ratio of the unshaded ones to all."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pascal-contest-5": {
+    "insight": "Take off one full day first.",
+    "check": "From 2 p.m. to midnight are 10 hours, then 20 more to 8 p.m.",
+    "diagnostic": {
+      "question": "Which step in adding the hours needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One day",
+          "task": "24 hours later it is the same time."
+        },
+        "concept": {
+          "label": "The rest",
+          "task": "Add 6 hours."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the time after 50 hours."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pascal-contest-6": {
+    "practiceCard": "reading-graphs",
+    "insight": "Compare how much two neighbouring bars differ, not how high they are.",
+    "check": "All other steps are about 100 or less.",
+    "diagnostic": {
+      "question": "Which step in reading the graph needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "An increase",
+          "task": "Look at the step between two bars.",
+          "card": "reading-graphs"
+        },
+        "carelessness": {
+          "label": "The highest bar",
+          "task": "The largest number of people is not the question."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Estimate all five steps."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pascal-contest-7": {
+    "insight": "You don't need x itself.",
+    "check": "x = 6.5 gives 13 - 3 = 10.",
+    "diagnostic": {
+      "question": "Which step in finding 4x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Find 2x",
+          "task": "Add 3 on both sides."
+        },
+        "concept": {
+          "label": "Double it",
+          "task": "4x is twice 2x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find 6x - 1 in the same way."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pascal-contest-9": {
+    "insight": "Write all parts in twelfths.",
+    "check": "4 + 2 + 3 + 3 = 12.",
+    "diagnostic": {
+      "question": "Which step in adding the parts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Twelfths",
+          "task": "Change all three fractions."
+        },
+        "concept": {
+          "label": "What is left",
+          "task": "Subtract from 12/12."
+        },
+        "carelessness": {
+          "label": "The question",
+          "task": "3/4 is what the friends take."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find another set of three fractions that leaves 1/4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pascal-contest-11": {
+    "practiceCard": "time-per-leg",
+    "insight": "The one hour is a difference of times, so find the times.",
+    "check": "15 * 2 = 30.",
+    "diagnostic": {
+      "question": "Which step in finding the speed needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The times",
+          "task": "Divide the distance by the speed.",
+          "card": "time-per-leg"
+        },
+        "concept": {
+          "label": "His speed",
+          "task": "Divide 30 by his time."
+        },
+        "carelessness": {
+          "label": "Hours and speeds",
+          "task": "1 hour less does not mean 1 km/h more."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find his speed if he needed 30 minutes less."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pascal-contest-13": {
+    "practiceCard": "working-backwards",
+    "insight": "Undo the steps in the opposite order.",
+    "check": "(9 + 7) * 2 - 4 = 28.",
+    "diagnostic": {
+      "question": "Which step in going back needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The order",
+          "task": "Undo the last step first.",
+          "card": "working-backwards"
+        },
+        "concept": {
+          "label": "Each step",
+          "task": "Add 4, halve, subtract 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write one equation for the number and solve it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pascal-contest-14": {
+    "insight": "Find the full price of one app first.",
+    "check": "24 apps cost 48 dollars, and the tax is 4.80.",
+    "diagnostic": {
+      "question": "Which step in finding m needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One app",
+          "task": "Add 10% of 2 dollars."
+        },
+        "concept": {
+          "label": "Divide",
+          "task": "528 by 22."
+        },
+        "carelessness": {
+          "label": "The tax",
+          "task": "It is not 10% of 52.80."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take the tax off the total first, by dividing by 1.1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pascal-contest-15": {
+    "insight": "The same line is measured from both sides.",
+    "check": "1 + 6 + 4 = 3 + 8.",
+    "diagnostic": {
+      "question": "Which step in finding the side needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The middle line",
+          "task": "All five squares touch it."
+        },
+        "starting": {
+          "label": "Two sums",
+          "task": "Add the sides on the left and on the right."
+        },
+        "carelessness": {
+          "label": "Area or side",
+          "task": "k is the area, 6 squared."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find k if the square of side 8 had the side 9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pascal-contest-16": {
+    "practiceCard": "basic-probability",
+    "insight": "On a spinner the chance is the shaded angle out of 360 degrees.",
+    "check": "The white regions have 50 + 50 + 20 = 120 degrees.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The angle x",
+          "task": "All six angles add up to 360."
+        },
+        "concept": {
+          "label": "The shaded part",
+          "task": "Add its angles.",
+          "card": "basic-probability"
+        },
+        "carelessness": {
+          "label": "Counting regions",
+          "task": "3 of 6 regions is wrong, since they differ in size."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the chance for the region of 20 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pascal-contest-17": {
+    "insight": "The tallest person is never the shorter one in a sentence.",
+    "check": "Igor, Goa, Faye and Han are each shorter than someone.",
+    "diagnostic": {
+      "question": "Which step in putting them in order needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One direction",
+          "task": "Turn every sentence into \"is taller than\"."
+        },
+        "concept": {
+          "label": "Chain them",
+          "task": "Jie, Faye, Goa, Han."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say what is not known about Igor."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pascal-contest-18": {
+    "insight": "Between -1 and 0 the cube is closer to 0, and the square is positive.",
+    "check": "-0.4, -0.064, 0.16 are in increasing order.",
+    "diagnostic": {
+      "question": "Which step in testing the choices needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The picture",
+          "task": "Write the order with two signs."
+        },
+        "starting": {
+          "label": "The ranges",
+          "task": "Look below -1, from -1 to 0, from 0 to 1 and above 1."
+        },
+        "concept": {
+          "label": "The cube",
+          "task": "Compare it with x for negative numbers."
+        },
+        "carelessness": {
+          "label": "Distances",
+          "task": "Only the order on the line matters."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a number for which the order is x^3, x, x^2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pascal-contest-20": {
+    "practiceCard": "painted-cubes",
+    "insight": "Divide both counts by (n - 2)^2.",
+    "check": "n = 8 gives 216 and 216, which are equal. n = 9 gives 343 and 294.",
+    "diagnostic": {
+      "question": "Which step in comparing the counts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "No gold face",
+          "task": "Take off one layer on every side.",
+          "card": "painted-cubes"
+        },
+        "concept": {
+          "label": "One gold face",
+          "task": "Take the inner square of each face."
+        },
+        "carelessness": {
+          "label": "Strictly greater",
+          "task": "Equal counts for n = 8 are not enough."
+        },
+        "timing": {
+          "label": "Compare",
+          "task": "Divide by the common factor."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the n for which the cubes with 1 and with 2 gold faces are equally many."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pascal-contest-21": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Equal averages of three numbers mean equal sums.",
+    "check": "The other groups can be 1, 14, 22 and 5, 6, 26, both with the sum 37.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal sums",
+          "task": "Turn the averages into sums.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "One group",
+          "task": "Divide the total by 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show that the other six numbers can be split in only one way."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pascal-contest-22": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Go from V to the point right below Z, and then up.",
+    "check": "VZ is a little more than VW = 30, as it must be.",
+    "diagnostic": {
+      "question": "Which step in finding VZ needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Below Z",
+          "task": "Use the midpoint of XW."
+        },
+        "starting": {
+          "label": "On the floor",
+          "task": "Find VM in a right triangle.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Upwards",
+          "task": "Use the height 10.",
+          "card": "distance-3d"
+        },
+        "carelessness": {
+          "label": "The radius",
+          "task": "The diameter is 20, so Z is 10 high."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find VZ in one step from 30, 10 and 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pascal-contest-1": {
+    "insight": "Compare the ones, then the tenths.",
+    "check": "In order: 1.2, 1.4, 1.5, 2.0, 2.1.",
+    "diagnostic": {
+      "question": "Which step in comparing the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The ones",
+          "task": "Leave out the numbers with 2 in front."
+        },
+        "concept": {
+          "label": "The tenths",
+          "task": "Compare the rest."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a number between the two smallest."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pascal-contest-2": {
+    "insight": "Subtract 18 first, which gives a round number.",
+    "check": "2 * 1010 = 2020.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The top",
+          "task": "Go from left to right."
+        },
+        "carelessness": {
+          "label": "The signs",
+          "task": "20 is added, not subtracted."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute it as 2018 + 2 and halve."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pascal-contest-4": {
+    "insight": "Count the charges first.",
+    "check": "156 * 0.80 = 124.80, minus 156 * 0.02 = 3.12, gives 121.68.",
+    "diagnostic": {
+      "question": "Which step in finding the cost needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The number of times",
+          "task": "Multiply 3 by 52."
+        },
+        "concept": {
+          "label": "The cost",
+          "task": "Multiply by 0.78."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Estimate with 150 * 0.80 and compare with the choices."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pascal-contest-6": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "Each triangle is half of the rectangle around it.",
+    "check": "6 + 12 = 18.",
+    "diagnostic": {
+      "question": "Which step in finding the shaded area needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Two rectangles",
+          "task": "Cut the square along the vertical line between the triangles."
+        },
+        "starting": {
+          "label": "Half of each",
+          "task": "Compare each triangle with its rectangle.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Move the line between the triangles. The answer stays 50%."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pascal-contest-7": {
+    "practiceCard": "basic-probability",
+    "insight": "Pink ties over all ties.",
+    "check": "5/20 + 7/20 + 8/20 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All ties",
+          "task": "Add the three kinds.",
+          "card": "basic-probability"
+        },
+        "concept": {
+          "label": "Reduce",
+          "task": "Divide by 4."
+        },
+        "carelessness": {
+          "label": "Not 8 to 12",
+          "task": "Compare with all ties, not with the others."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the chance that the tie is not black."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pascal-contest-8": {
+    "insight": "S and T are equally far from the two ends.",
+    "check": "S = 1.25 and T = 3.75.",
+    "diagnostic": {
+      "question": "Which step in reading the scale needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One part",
+          "task": "Divide 5 by 20."
+        },
+        "recognition": {
+          "label": "Both points",
+          "task": "Count the parts from the nearer end."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say what the sum is if both move one part towards the middle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pascal-contest-9": {
+    "insight": "List the cubes: 1, 8, 27.",
+    "check": "2 * 2 * 2 = 8, and 2 is not 8.",
+    "diagnostic": {
+      "question": "Which step in finding the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cubes",
+          "task": "Try 1, 2 and 3 for the heart."
+        },
+        "carelessness": {
+          "label": "Different numbers",
+          "task": "This rules out 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with numbers less than 100. See how many pairs there are."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pascal-contest-10": {
+    "practiceCard": "line-forms",
+    "insight": "The point with x = 0 is the midpoint of the two given points.",
+    "check": "The slope is 4/4 = 1, and y = x + 3 fits all three points.",
+    "diagnostic": {
+      "question": "Which step in finding the point needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The choices",
+          "task": "All have x = 0."
+        },
+        "starting": {
+          "label": "Halfway",
+          "task": "Take the middle of the y values."
+        },
+        "timing": {
+          "label": "The line",
+          "task": "Check with its equation.",
+          "card": "line-forms"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the point with x = 10 on this line."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pascal-contest-11": {
+    "practiceCard": "reading-graphs",
+    "insight": "The whole circle stands for 24 hours.",
+    "check": "One hour is 15 degrees, and 120/15 = 8.",
+    "diagnostic": {
+      "question": "Which step in reading the graph needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The missing angle",
+          "task": "Subtract the two others from 360.",
+          "card": "reading-graphs"
+        },
+        "concept": {
+          "label": "The hours",
+          "task": "Take the same part of 24."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the hours for sleeping and eating, and add all three."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pascal-contest-12": {
+    "insight": "Start with the clues that leave no choice.",
+    "check": "15 is odd, not prime and not a square.",
+    "diagnostic": {
+      "question": "Which step in matching the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The primes",
+          "task": "There are exactly two."
+        },
+        "concept": {
+          "label": "The square",
+          "task": "It takes one of the three even numbers."
+        },
+        "carelessness": {
+          "label": "Who has which",
+          "task": "Karl and Liu can't be told apart, and need not be."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say in how many ways the six numbers can be given out."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pascal-contest-13": {
+    "insight": "The perimeters give x, and x gives the area.",
+    "check": "5 + 10 + 5 + 10 = 30.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both perimeters",
+          "task": "Set them equal."
+        },
+        "concept": {
+          "label": "The area",
+          "task": "Multiply the sides 5 and 10."
+        },
+        "carelessness": {
+          "label": "All four sides",
+          "task": "3x is only half of the perimeter."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with a square instead of the triangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pascal-contest-14": {
+    "practiceCard": "averages-to-totals",
+    "insight": "The number we look for is the average of the whole list.",
+    "check": "(7 + 9 + 10 + 18)/4 = 44/4 = 11.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "What it means",
+          "task": "Leaving out the average keeps the average."
+        },
+        "starting": {
+          "label": "All five",
+          "task": "Divide the sum by 5.",
+          "card": "averages-to-totals"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test choice (E) in the same way."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pascal-contest-15": {
+    "practiceCard": "organized-listing",
+    "insight": "Times with four digits count too.",
+    "check": "12:34 is 754 minutes after midnight and 4:56 is 296, and 754 - 296 = 458.",
+    "diagnostic": {
+      "question": "Which step in finding the next time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "List the times",
+          "task": "Minutes go up to 59.",
+          "card": "organized-listing"
+        },
+        "concept": {
+          "label": "The minutes",
+          "task": "Count the full hours first."
+        },
+        "carelessness": {
+          "label": "Four digits",
+          "task": "12:34 comes before 1:23."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the longest wait between two such times."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pascal-contest-16": {
+    "practiceCard": "casework-method",
+    "insight": "In each part one of the two numbers stays fixed.",
+    "check": "In all four cases n is divisible by 3, as it must be with 1 to 2.",
+    "diagnostic": {
+      "question": "Which step in finding the four values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The part with Y's",
+          "task": "X stays at 6.",
+          "card": "casework-method"
+        },
+        "concept": {
+          "label": "The last part",
+          "task": "Y stays at 24."
+        },
+        "carelessness": {
+          "label": "Both ways",
+          "task": "Either letter can be the one that occurs twice as often."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say how many X's would be needed for three times as many."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pascal-contest-19": {
+    "practiceCard": "time-per-leg",
+    "insight": "Write both times with x.",
+    "check": "96/90 hours are 64 minutes and 96/120 hours are 48 minutes.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both times",
+          "task": "Divide the distance by the speed.",
+          "card": "time-per-leg"
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "Use the denominator 360."
+        },
+        "carelessness": {
+          "label": "Minutes",
+          "task": "16 minutes are 16/60 of an hour."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it with the ratio of the times, 4 to 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pascal-contest-20": {
+    "practiceCard": "area-by-pieces",
+    "insight": "The line TR cuts the pentagon into two shapes that are easy.",
+    "check": "5, 12, 13 and 6, 8, 10 are right triangles.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cut along TR",
+          "task": "A trapezoid and a triangle appear.",
+          "card": "area-by-pieces"
+        },
+        "concept": {
+          "label": "The length TR",
+          "task": "Use a right triangle.",
+          "card": "pythagorean-theorem"
+        },
+        "timing": {
+          "label": "The triangle",
+          "task": "Its height meets TR in the middle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the trapezoid as an 8 by 8 square minus a triangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pascal-contest-22": {
+    "practiceCard": "handshakes-diagonals",
+    "insight": "Count the ends of the wires in two ways.",
+    "check": "The example has 8 nodes and 12 wires: 3 * 8 = 2 * 12.",
+    "diagnostic": {
+      "question": "Which step in counting the nodes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ends of wires",
+          "task": "Count them from the nodes.",
+          "card": "handshakes-diagonals"
+        },
+        "recognition": {
+          "label": "Two per wire",
+          "task": "Count them from the wires."
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "Divide by 3."
+        },
+        "carelessness": {
+          "label": "Twice counted",
+          "task": "Each wire belongs to two nodes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say why the number of nodes must be even."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pascal-contest-23": {
+    "practiceCard": "circle-basics",
+    "insight": "The overlap is two sectors minus the rhombus that both contain.",
+    "check": "The overlap is less than half of a circle, 1.57.",
+    "diagnostic": {
+      "question": "Which step in finding the overlap needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The triangle",
+          "task": "All sides of PAQ are radii.",
+          "card": "circle-basics"
+        },
+        "starting": {
+          "label": "Two sectors",
+          "task": "Add them and take away the rhombus."
+        },
+        "concept": {
+          "label": "The small circle",
+          "task": "Its radius is one half."
+        },
+        "carelessness": {
+          "label": "The angle",
+          "task": "APB is 120 degrees, not 60."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of one of the two thin parts between arc and side."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pascal-contest-1": {
+    "insight": "Multiply first, then add.",
+    "check": "4 * 3 = 12.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The order",
+          "task": "Find both products first."
+        },
+        "carelessness": {
+          "label": "From left to right",
+          "task": "(6 + 2) * 3 is wrong."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put brackets around the products."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pascal-contest-2": {
+    "insight": "A square has four equal sides.",
+    "check": "4 * 7 = 28.",
+    "diagnostic": {
+      "question": "Which step in finding the side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Four sides",
+          "task": "Divide the perimeter by 4."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "The perimeter is not the side squared."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of this square."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pascal-contest-3": {
+    "insight": "Compare the shaded ones with all of them.",
+    "check": "4 are white, and 4 + 5 = 9.",
+    "diagnostic": {
+      "question": "Which step in counting the hexagons needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both numbers",
+          "task": "Count the shaded ones and all."
+        },
+        "carelessness": {
+          "label": "Not the white ones",
+          "task": "5/4 compares two parts."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say how many more must be shaded for 2/3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pascal-contest-4": {
+    "practiceCard": "complementary-counting",
+    "insight": "Take the muffins away from the whole.",
+    "check": "25 + 27 + 10 = 62.",
+    "diagnostic": {
+      "question": "Which step in reading the graph needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The rest",
+          "task": "Subtract from 100%.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "The question",
+          "task": "It asks for students without a muffin."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check by adding the other three parts."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pascal-contest-7": {
+    "insight": "Count the parts and multiply once.",
+    "check": "Only ST is missing, and 30 - 5 = 25.",
+    "diagnostic": {
+      "question": "Which step in finding the lengths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One part",
+          "task": "Divide 30 by 6."
+        },
+        "concept": {
+          "label": "Count parts",
+          "task": "Look at PS and TV."
+        },
+        "carelessness": {
+          "label": "The start",
+          "task": "The line begins at 3, not at 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the number at S and the number at T."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pascal-contest-8": {
+    "practiceCard": "mean-median-mode",
+    "insight": "The two large powers need not be compared with each other.",
+    "check": "Two numbers lie below 2019 and two above.",
+    "diagnostic": {
+      "question": "Which step in finding the median needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rough sizes",
+          "task": "Sort the numbers into small and very large.",
+          "card": "mean-median-mode"
+        },
+        "carelessness": {
+          "label": "The two powers",
+          "task": "Which one is larger does not matter."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the median if 2019 is replaced by 2019 squared."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pascal-contest-9": {
+    "practiceCard": "circle-basics",
+    "insight": "A right angle at the centre is a quarter of the circle.",
+    "check": "The white quarters make 3 full circles, and 12 - 3 = 9.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "One circle",
+          "task": "The right angle marks a quarter.",
+          "card": "circle-basics"
+        },
+        "starting": {
+          "label": "All circles",
+          "task": "Count them, three rows of four."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a radius of 2 cm."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pascal-contest-11": {
+    "practiceCard": "magic-squares",
+    "insight": "One full row gives the sum of every line.",
+    "check": "The number above the centre is 9 - 3 - 2.2 = 3.8, and the top right one is 2.9: 2.3 + 3.8 + 2.9 = 9.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sum",
+          "task": "Use the full row.",
+          "card": "magic-squares"
+        },
+        "concept": {
+          "label": "Two corners",
+          "task": "Find both corners of the bottom row."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use that two opposite numbers add up to twice the centre."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pascal-contest-12": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "The angle at X joins the two triangles.",
+    "check": "28 + 76 + 76 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first triangle",
+          "task": "Find the angle at X."
+        },
+        "recognition": {
+          "label": "Across X",
+          "task": "Vertically opposite angles are equal."
+        },
+        "concept": {
+          "label": "The second triangle",
+          "task": "It has two equal angles.",
+          "card": "isosceles-triangle"
+        },
+        "carelessness": {
+          "label": "Which angles are equal",
+          "task": "They lie opposite the equal sides."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the angle at P that would make triangle RXS equilateral."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pascal-contest-13": {
+    "insight": "Going inwards, one number grows by 1 and the other falls by 1.",
+    "check": "53, 54, 55, 56: 53 + 56 = 109 = 54 + 55.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Compare",
+          "task": "Write q and r with p and s."
+        },
+        "concept": {
+          "label": "The sum",
+          "task": "The changes +1 and -1 cancel."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the four numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pascal-contest-14": {
+    "insight": "The difference in parts gives the size of one part.",
+    "check": "28 skateboards and 16 bicycles: 28 - 16 = 12.",
+    "diagnostic": {
+      "question": "Which step in using the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One part",
+          "task": "Three parts are 12."
+        },
+        "concept": {
+          "label": "The total",
+          "task": "Take 11 parts."
+        },
+        "carelessness": {
+          "label": "The question",
+          "task": "28 is only the number of skateboards."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with the ratio 9 to 4 and a difference of 20."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pascal-contest-15": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Turn the goal into a sum for the last two tests.",
+    "check": "Her average so far is exactly 80, so the last two must have an average of at least 80.",
+    "diagnostic": {
+      "question": "Which step in testing the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The goal",
+          "task": "Turn the average into a total.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "The pairs",
+          "task": "Add each one."
+        },
+        "carelessness": {
+          "label": "Exactly 160",
+          "task": "This reaches the goal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the lowest mark that can still be made up with 100%."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pascal-contest-16": {
+    "insight": "Doubling a negative number makes it smaller.",
+    "check": "For x = -3 the values are -3, -1, -1.5, -5, -6.",
+    "diagnostic": {
+      "question": "Which step in comparing the expressions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Leave out the large ones",
+          "task": "Compare each with x."
+        },
+        "concept": {
+          "label": "The last two",
+          "task": "Look at the difference of 2x and x - 2."
+        },
+        "carelessness": {
+          "label": "One test number",
+          "task": "It shows the answer but does not prove it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find x for which 2x and x - 2 are equal."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pascal-contest-18": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Each triangle has twice the area of the one before.",
+    "check": "8 + 16 + 32 = 56.",
+    "diagnostic": {
+      "question": "Which step in finding k needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Shared sides",
+          "task": "The hypotenuse of one is a leg of the next."
+        },
+        "starting": {
+          "label": "The factor",
+          "task": "It is the root of 2 for the sides.",
+          "card": "special-right-triangles"
+        },
+        "concept": {
+          "label": "The areas",
+          "task": "Add them and solve for k."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with four triangles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pascal-contest-20": {
+    "practiceCard": "coordinate-bash",
+    "insight": "The sides of WXYZ are parallel to the diagonals, so its own diagonals are parallel to the sides of the square.",
+    "check": "The side WX is 10 times the root of 2, and its square is 200.",
+    "diagnostic": {
+      "question": "Which step in finding the square needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Put S at the origin.",
+          "card": "coordinate-bash"
+        },
+        "concept": {
+          "label": "The four lines",
+          "task": "Each has slope 1 or -1."
+        },
+        "timing": {
+          "label": "The corners",
+          "task": "Let neighbouring lines meet."
+        },
+        "carelessness": {
+          "label": "The area",
+          "task": "Use half the product of the diagonals."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area for JQ = 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pascal-contest-22": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Write every number with the smaller integer n.",
+    "check": "The average of the numbers is (2120 + 9998)/2 = 6059, and 79 * 6059 = 478661.",
+    "diagnostic": {
+      "question": "Which step in adding the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The formula",
+          "task": "The larger integer counts hundreds."
+        },
+        "recognition": {
+          "label": "The range",
+          "task": "Find the first and the last n."
+        },
+        "concept": {
+          "label": "The sum",
+          "task": "Use the average of the first and the last.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "How many",
+          "task": "From 20 to 98 there are 79 integers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the sum of those with increasing order, like 1920."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pascal-contest-23": {
+    "practiceCard": "rolling-without-slipping",
+    "insight": "Unroll the wheel: its quarters are stripes of length pi on the path.",
+    "check": "The speed is constant, so the part of the time equals the part of the way.",
+    "diagnostic": {
+      "question": "Which step in comparing the stripes needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Which quarter first",
+          "task": "The wheel turns so that its front comes down."
+        },
+        "starting": {
+          "label": "Unroll",
+          "task": "Mark the parts of the path that each quarter touches.",
+          "card": "rolling-without-slipping"
+        },
+        "concept": {
+          "label": "Overlap",
+          "task": "Add the pieces where both are shaded."
+        },
+        "carelessness": {
+          "label": "Decimals",
+          "task": "The quarters don't end at whole metres."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if the first quarter were unshaded."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pascal-contest-25": {
+    "practiceCard": "same-base-area-ratio",
+    "insight": "Each point where a line through W meets a side gives one ratio of areas.",
+    "check": "SV : QV = 45 : 90 and 36 : 72, both 1 to 2.",
+    "diagnostic": {
+      "question": "Which step in using the ratios needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Find x",
+          "task": "Compare the areas on both sides of QS.",
+          "card": "same-base-area-ratio"
+        },
+        "concept": {
+          "label": "All areas",
+          "task": "Put in x = 5."
+        },
+        "timing": {
+          "label": "The triangle PQW",
+          "task": "Use the point U.",
+          "card": "cevian-area-ratio"
+        },
+        "recognition": {
+          "label": "The last ratio",
+          "task": "Use the point T on PQ."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check with V: the areas PQW and PSW are in the ratio QV to SV."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pascal-contest-1": {
+    "insight": "Count one arm, then the arms.",
+    "check": "5 * 5 = 25.",
+    "diagnostic": {
+      "question": "Which step in counting the symbols needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One arm",
+          "task": "Count its symbols."
+        },
+        "concept": {
+          "label": "All arms",
+          "task": "Multiply by the number of arms."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the number for 6 arms with 7 symbols each."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pascal-contest-2": {
+    "insight": "Write both with two places.",
+    "check": "80 + 2 = 82 hundredths.",
+    "diagnostic": {
+      "question": "Which step in adding the decimals needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The places",
+          "task": "8 stands for tenths, 2 for hundredths."
+        },
+        "carelessness": {
+          "label": "Line up the points",
+          "task": "Don't add 8 and 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute 0.8 + 0.2 and 0.8 + 0.002 as well."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pascal-contest-3": {
+    "insight": "Solve for x, then answer the question.",
+    "check": "2 * 5 + 6 = 16.",
+    "diagnostic": {
+      "question": "Which step in solving for x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Solve",
+          "task": "Subtract 6, then halve."
+        },
+        "carelessness": {
+          "label": "The question",
+          "task": "It asks for x + 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Halve the equation first: x + 3 = 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pascal-contest-4": {
+    "practiceCard": "factor-pair-counting",
+    "insight": "List the pairs with the product 24.",
+    "check": "3 * 8 = 24 and 3 + 8 = 11.",
+    "diagnostic": {
+      "question": "Which step in finding the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs of factors",
+          "task": "List all with the product 24.",
+          "card": "factor-pair-counting"
+        },
+        "concept": {
+          "label": "The sum",
+          "task": "Find the pair with the sum 11."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the difference from (sum)^2 - 4 * product."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pascal-contest-5": {
+    "insight": "-1 and +1 cancel, so the perimeter is 2x + 7.",
+    "check": "2 * 10 + 7 = 27.",
+    "diagnostic": {
+      "question": "Which step in adding the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sides",
+          "task": "Put in x = 10."
+        },
+        "concept": {
+          "label": "Add",
+          "task": "Take all three sides."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find x for the perimeter 35."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pascal-contest-6": {
+    "practiceCard": "exponent-laws",
+    "insight": "The top is 2 times the bottom.",
+    "check": "2^4 - 2 = 2(2^3 - 1).",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The powers",
+          "task": "Work out both.",
+          "card": "exponent-laws"
+        },
+        "concept": {
+          "label": "Divide",
+          "task": "14 by 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find (2^11 - 2)/(2^10 - 1) without working out the powers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pascal-contest-8": {
+    "practiceCard": "reading-graphs",
+    "insight": "Read all three bars, since the total is needed.",
+    "check": "9 are 45% and 5 are 25%, and 30 + 45 + 25 = 100.",
+    "diagnostic": {
+      "question": "Which step in reading the graph needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The bars",
+          "task": "The lines are 1 apart.",
+          "card": "reading-graphs"
+        },
+        "starting": {
+          "label": "The total",
+          "task": "Add all three."
+        },
+        "concept": {
+          "label": "The percent",
+          "task": "Each bird is 5%."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how many more goldfinches would make 50%."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pascal-contest-10": {
+    "insight": "Go step by step from one time to the next.",
+    "check": "The total is 6 hours 55 minutes: 140 + 20 + 105 + 20 + 130 = 415 minutes.",
+    "diagnostic": {
+      "question": "Which step in adding the times needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Step by step",
+          "task": "Write the time after each part."
+        },
+        "carelessness": {
+          "label": "The breaks",
+          "task": "There are two of 20 minutes."
+        },
+        "concept": {
+          "label": "Past the hour",
+          "task": "60 minutes make one hour."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add all minutes first and change them to hours."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pascal-contest-12": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Turn the average into a total.",
+    "check": "Jiayin is 10 below the average, so the other two are 5 above.",
+    "diagnostic": {
+      "question": "Which step in finding the height needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The total",
+          "task": "Multiply by 3.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "Two equal heights",
+          "task": "Subtract, then halve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it only with the distances from 171."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pascal-contest-14": {
+    "insight": "Each new tile adds one side to the perimeter.",
+    "check": "The fourth figure has 4 tiles and 6 sides.",
+    "diagnostic": {
+      "question": "Which step in finding the pattern needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "A new tile",
+          "task": "See which sides it hides and which it adds."
+        },
+        "starting": {
+          "label": "The formula",
+          "task": "Write the sides with n."
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "Divide 91 by 7 first."
+        },
+        "carelessness": {
+          "label": "Tiles or sides",
+          "task": "13 is the number of sides."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with squares in a row."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pascal-contest-15": {
+    "insight": "A frame is the difference of two squares.",
+    "check": "The white part is 25 - 9 = 16, and 49 - 16 = 33.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The frame",
+          "task": "Subtract the medium square from the large one."
+        },
+        "carelessness": {
+          "label": "Areas are given",
+          "task": "49 is an area, not a side."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it by subtracting the white frame."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pascal-contest-17": {
+    "practiceCard": "basic-probability",
+    "insight": "List the pairs with the sum 50.",
+    "check": "If Ben gets 5, no sum is 50. If he gets 10 or 20, the chance is one half.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All pairs",
+          "task": "Multiply 3 by 2.",
+          "card": "basic-probability"
+        },
+        "concept": {
+          "label": "The good pairs",
+          "task": "Go through Ben's three prizes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the chance that the sum is at least 50."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pascal-contest-22": {
+    "practiceCard": "circle-basics",
+    "insight": "Start with a half circle, take one piece away and add one.",
+    "check": "The ratio is also QR : PR = 4 : 6.",
+    "diagnostic": {
+      "question": "Which step in finding the areas needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The shaded region",
+          "task": "See what is missing on the left and what is added on the right."
+        },
+        "starting": {
+          "label": "Three areas",
+          "task": "Use the radii 5, 3 and 2.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Diameters",
+          "task": "6 and 4 are diameters."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a case with the ratio 1 to 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pascal-contest-23": {
+    "practiceCard": "scoring-rules",
+    "insight": "A tie always belongs to two players.",
+    "check": "In the first table the points are 28 = 4 * 5 + 2 * 4, with 4 wins and 2 ties.",
+    "diagnostic": {
+      "question": "Which step in reading the scores needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Points to games",
+          "task": "Each score tells the wins and the ties.",
+          "card": "scoring-rules"
+        },
+        "starting": {
+          "label": "Ties",
+          "task": "Find a partner for every tie."
+        },
+        "carelessness": {
+          "label": "The example",
+          "task": "For the possible table, give a result for all six games."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find another possible table in which Ali has 15 points."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pascal-contest-24": {
+    "practiceCard": "zeckendorf-theorem",
+    "insight": "Leave out neighbours, because their sum is in the list already.",
+    "check": "14 = 2 + 5 + 7 is counted as 2 + 12.",
+    "diagnostic": {
+      "question": "Which step in counting the sums needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The list",
+          "task": "Each number is the sum of the two before."
+        },
+        "starting": {
+          "label": "No neighbours",
+          "task": "Every sum can be written without them.",
+          "card": "zeckendorf-theorem"
+        },
+        "concept": {
+          "label": "Count",
+          "task": "Go by how many numbers are chosen."
+        },
+        "carelessness": {
+          "label": "Up to 100",
+          "task": "Look at the sums with 81 on their own."
+        },
+        "timing": {
+          "label": "All different",
+          "task": "Show that no sum is counted twice."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the sums up to 50 and list them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pascal-contest-1": {
+    "insight": "The two parts add up to the whole.",
+    "check": "3 + 9 = 12.",
+    "diagnostic": {
+      "question": "Which step in finding the length needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The whole",
+          "task": "PR is made of PQ and QR."
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "12 - 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find PQ if QR were twice as long as PQ."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pascal-contest-2": {
+    "insight": "Multiply the top and the bottom by the same number.",
+    "check": "4 is half of 8.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The factor",
+          "task": "Compare 2 and 8."
+        },
+        "concept": {
+          "label": "The top",
+          "task": "Use the same factor."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 3/5 and the denominator 20."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pascal-contest-3": {
+    "insight": "Multiply 13 and 0.25 separately.",
+    "check": "Two hours give 26.50, and twice that is 53.",
+    "diagnostic": {
+      "question": "Which step in multiplying needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "4 * 13 and 4 * 0.25."
+        },
+        "concept": {
+          "label": "Add",
+          "task": "52 and 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find her pay for 6 hours."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pascal-contest-4": {
+    "practiceCard": "joined-shapes-perimeter",
+    "insight": "A common corner hides no side.",
+    "check": "Each square adds all of its 4 sides.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Where they touch",
+          "task": "At corners, not along sides.",
+          "card": "joined-shapes-perimeter"
+        },
+        "concept": {
+          "label": "Multiply",
+          "task": "Count the squares first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the perimeter if the 7 squares stood in a row."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pascal-contest-5": {
+    "practiceCard": "mean-median-mode",
+    "insight": "Change all times to seconds first.",
+    "check": "Two times are below 63 and two above.",
+    "diagnostic": {
+      "question": "Which step in finding the median needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One unit",
+          "task": "Change the minutes to seconds."
+        },
+        "concept": {
+          "label": "The middle",
+          "task": "Put the five times in order.",
+          "card": "mean-median-mode"
+        },
+        "carelessness": {
+          "label": "1.5 minutes",
+          "task": "This is 90 seconds, not 150."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the mean of the five times too."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pascal-contest-6": {
+    "insight": "Find both areas and subtract.",
+    "check": "The new parts are 2 * 13 + 2 * 10 + 2 * 2 = 50.",
+    "diagnostic": {
+      "question": "Which step in comparing the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The new sides",
+          "task": "Add 2 to both."
+        },
+        "concept": {
+          "label": "The difference",
+          "task": "Subtract the areas."
+        },
+        "carelessness": {
+          "label": "The corner",
+          "task": "It adds 2 * 2 more to the two strips."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the old rectangle inside the new one."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pascal-contest-7": {
+    "practiceCard": "percent-change",
+    "insight": "Split 110% into 100% and 10%.",
+    "check": "1.1 * 500 = 550.",
+    "diagnostic": {
+      "question": "Which step in finding the percent needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "Take 100% and 10%.",
+          "card": "percent-change"
+        },
+        "carelessness": {
+          "label": "Percent or number",
+          "task": "Don't add 110 to 500."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find 90% of 550. See that it is not 500."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pascal-contest-8": {
+    "practiceCard": "working-backwards",
+    "insight": "Undo the last step first.",
+    "check": "(19 - 2) * 5 = 85.",
+    "diagnostic": {
+      "question": "Which step in going back needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Undo",
+          "task": "Divide by 5, then add 2.",
+          "card": "working-backwards"
+        },
+        "carelessness": {
+          "label": "Not done yet",
+          "task": "17 is n - 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write one equation and solve it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pascal-contest-9": {
+    "insight": "The triangle is on both scales, so it joins them.",
+    "check": "Four circles are also two triangles, but no choice shows two triangles.",
+    "diagnostic": {
+      "question": "Which step in comparing the masses needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The scales",
+          "task": "Write what each one says."
+        },
+        "starting": {
+          "label": "Replace",
+          "task": "Use the triangle to go from circles to squares."
+        },
+        "concept": {
+          "label": "Double",
+          "task": "Four circles are twice two circles."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how many circles balance nine squares."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pascal-contest-11": {
+    "practiceCard": "defined-operation",
+    "insight": "Each number is once the base and once the exponent.",
+    "check": "72 = 2^3 * 3^2.",
+    "diagnostic": {
+      "question": "Which step in using the rule needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The rule",
+          "task": "Put in a = 2 and b = 3.",
+          "card": "defined-operation"
+        },
+        "concept": {
+          "label": "The powers",
+          "task": "Work out both, then multiply.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Bases",
+          "task": "Don't multiply 2 and 3 first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say whether a and b can be swapped."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pascal-contest-14": {
+    "practiceCard": "simulate-the-process",
+    "insight": "Keep the square and the direction after every step.",
+    "check": "Clockwise the directions are down, left, up, right.",
+    "diagnostic": {
+      "question": "Which step in following the robot needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The direction",
+          "task": "It changes once in each round.",
+          "card": "simulate-the-process"
+        },
+        "concept": {
+          "label": "The square",
+          "task": "Down adds 7, and left subtracts 1."
+        },
+        "carelessness": {
+          "label": "Where it faces",
+          "task": "In a new round it starts in the last direction."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do a fourth round and see where the robot ends."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pascal-contest-15": {
+    "practiceCard": "basic-probability",
+    "insight": "Equal numbers mean exactly two shaded squares around the point.",
+    "check": "The other 10 points have 0 or 1 shaded square.",
+    "diagnostic": {
+      "question": "Which step in counting the points needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The circle",
+          "task": "It touches only the four squares around its centre."
+        },
+        "starting": {
+          "label": "All points",
+          "task": "Count the inner meeting points.",
+          "card": "basic-probability"
+        },
+        "concept": {
+          "label": "Two and two",
+          "task": "Go through them row by row."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Colour one more square so that the probability grows."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pascal-contest-17": {
+    "practiceCard": "circle-basics",
+    "insight": "The straight parts add up to 8 in all three paths.",
+    "check": "Paths 1 and 2 differ only at the top, where the semicircle lies outside the two diagonals.",
+    "diagnostic": {
+      "question": "Which step in comparing the paths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Straight parts",
+          "task": "Count the sides of the grid."
+        },
+        "concept": {
+          "label": "The slanted parts",
+          "task": "Each diagonal of a square is the root of 2."
+        },
+        "timing": {
+          "label": "The arc",
+          "task": "A semicircle of radius 1 has the length pi.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "The drop",
+          "task": "The last part of path 3 is longer than that of path 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare the paths by the parts in which they differ."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pascal-contest-19": {
+    "practiceCard": "working-backwards",
+    "insight": "Look at what is left, not at what is eaten.",
+    "check": "720, 360, 120, 30, 6, 1.",
+    "diagnostic": {
+      "question": "Which step in going back needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "What is left",
+          "task": "Turn each eaten part into the rest."
+        },
+        "starting": {
+          "label": "Undo",
+          "task": "Multiply instead of divide.",
+          "card": "working-backwards"
+        },
+        "concept": {
+          "label": "The product",
+          "task": "6 * 5 * 4 * 3 * 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 5 candies left at the end."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pascal-contest-21": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Turn the average into a total.",
+    "check": "6.5 cubed is about 275 and 7.5 cubed about 422, so x is between them.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The total",
+          "task": "Multiply the average by 3.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "The third cube",
+          "task": "Subtract the two known volumes."
+        },
+        "timing": {
+          "label": "The edge",
+          "task": "Compare with the cubes of whole numbers."
+        },
+        "carelessness": {
+          "label": "Volumes, not edges",
+          "task": "The average of the edges is not given."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the average volume for x = 7 exactly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pascal-contest-22": {
+    "practiceCard": "casework-method",
+    "insight": "Start from the lowest tower and count what each block adds.",
+    "check": "19, 22 and 23 are missing between 8 and 24: 17 - 3 = 14.",
+    "diagnostic": {
+      "question": "Which step in counting the heights needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The lowest tower",
+          "task": "All blocks lie flat, with the height 2."
+        },
+        "concept": {
+          "label": "What is added",
+          "task": "Go by the number of upright blocks.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Counted twice",
+          "task": "The height 12 occurs in two cases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for five blocks."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pascal-contest-23": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Through the inside means a straight line, first across the bottom circle and then up.",
+    "check": "8 and 9 have no common factor, and the smallest c is 1.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The cylinder",
+          "task": "W is right above Z."
+        },
+        "starting": {
+          "label": "On the circle",
+          "task": "Z and V are a quarter circle apart."
+        },
+        "concept": {
+          "label": "The chord",
+          "task": "Use the right angle at the centre.",
+          "card": "pythagorean-theorem"
+        },
+        "timing": {
+          "label": "In space",
+          "task": "The chord and the height make a right triangle."
+        },
+        "carelessness": {
+          "label": "Along the wall",
+          "task": "The way on the paper is longer."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for ZV = 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pascal-contest-1": {
+    "insight": "21 is the average of 20 and 22.",
+    "check": "2 * 21 = 42.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The top",
+          "task": "Add first."
+        },
+        "carelessness": {
+          "label": "The whole sum",
+          "task": "Divide 42 by 2, not only 22."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Halve both numbers and add."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pascal-contest-2": {
+    "practiceCard": "reading-graphs",
+    "insight": "Read each bar at its top edge.",
+    "check": "2 + 8 = 10 and 6 + 2 = 8.",
+    "diagnostic": {
+      "question": "Which step in reading the graph needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The scale",
+          "task": "The numbers are 2 apart.",
+          "card": "reading-graphs"
+        },
+        "concept": {
+          "label": "Add",
+          "task": "Take all four bars."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how much more is needed for 25 dollars."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pascal-contest-3": {
+    "insight": "Reduce the fractions before adding.",
+    "check": "In 16ths: 8 + 8 + 8 + 8 = 32, and 32/16 = 2.",
+    "diagnostic": {
+      "question": "Which step in adding the fractions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reduce",
+          "task": "Look at each fraction alone."
+        },
+        "carelessness": {
+          "label": "Tops and bottoms",
+          "task": "They are not added separately."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Go on with 16/32 and find the new sum."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pascal-contest-4": {
+    "insight": "Look at the two neighbours only.",
+    "check": "The other choices are more than 3 away.",
+    "diagnostic": {
+      "question": "Which step in comparing distances needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The neighbours",
+          "task": "Place -3.4 on a number line."
+        },
+        "concept": {
+          "label": "The distances",
+          "task": "Compare both sides."
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "3 looks similar, but it is 6.4 away."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the integer closest to -3.6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pascal-contest-5": {
+    "insight": "A length is the difference of the two ends.",
+    "check": "7 and 12 have no common factor.",
+    "diagnostic": {
+      "question": "Which step in finding the lengths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both lengths",
+          "task": "Subtract the numbers at the ends."
+        },
+        "carelessness": {
+          "label": "Numbers or lengths",
+          "task": "10 to 17 compares the places R and S."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find PS and compare it with PR + QS."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pascal-contest-6": {
+    "insight": "Find the equal share first.",
+    "check": "4 + 5 = 9 = 14 - 5.",
+    "diagnostic": {
+      "question": "Which step in finding the equal share needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The share",
+          "task": "Halve the total."
+        },
+        "concept": {
+          "label": "What is missing",
+          "task": "Subtract Robyn's own tasks."
+        },
+        "carelessness": {
+          "label": "The difference",
+          "task": "It is 10, but only half of it moves."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 3 and 21 tasks."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pascal-contest-7": {
+    "insight": "Cutting a corner out of a rectangle does not change the perimeter.",
+    "check": "The other two sides are x and 2x: 3x + 2x + x + x + 2x + x = 10x.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The missing sides",
+          "task": "Use the full width and the full height."
+        },
+        "concept": {
+          "label": "Add",
+          "task": "Take all six sides."
+        },
+        "carelessness": {
+          "label": "Only the given ones",
+          "task": "They add up to 7x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area too."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pascal-contest-8": {
+    "practiceCard": "basic-probability",
+    "insight": "The angles of Red and Yellow alone are not needed.",
+    "check": "90 + 90 = 180 is half of 360.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The rest",
+          "task": "Subtract the two known angles.",
+          "card": "basic-probability"
+        },
+        "carelessness": {
+          "label": "Counting sections",
+          "task": "Two of four is only right by luck here."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if Blue had 60 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pascal-contest-11": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Only one slanted side has to be found.",
+    "check": "3, 4, 5 is a right triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The slanted side",
+          "task": "Count across and up.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "The perimeter",
+          "task": "Opposite sides are equal."
+        },
+        "carelessness": {
+          "label": "The height",
+          "task": "The slanted side is longer than 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area too."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pascal-contest-13": {
+    "insight": "In the same time, distances are in the ratio of the speeds.",
+    "check": "Rosie runs 30, and 60 + 30 = 90.",
+    "diagnostic": {
+      "question": "Which step in splitting the distance needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The same time",
+          "task": "Compare the distances through the speeds."
+        },
+        "starting": {
+          "label": "Three parts",
+          "task": "Two for Mayar and one for Rosie."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if Mayar runs 1.5 times as fast."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pascal-contest-16": {
+    "insight": "Bingyi plays in two of the three pairs.",
+    "check": "Alvin won 4 + 12 = 16 and Cheska 8 + 8 = 16, and 28 + 16 + 16 = 60.",
+    "diagnostic": {
+      "question": "Which step in counting the wins needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Games per pair",
+          "task": "Divide 60 by 3."
+        },
+        "concept": {
+          "label": "Both pairs",
+          "task": "Turn the percents into wins."
+        },
+        "carelessness": {
+          "label": "Who won",
+          "task": "Alvin won 20%, so Bingyi won the rest."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the wins of the other two players."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pascal-contest-17": {
+    "insight": "b appears in all three equations, so keep it.",
+    "check": "a = -15, b = -10, c = -5: -15 + 5 = -10, 5 - 10 = -5 and -10 - 5 = -15.",
+    "diagnostic": {
+      "question": "Which step in solving for b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One letter",
+          "task": "Write a and c with b."
+        },
+        "concept": {
+          "label": "The third equation",
+          "task": "It then has only b."
+        },
+        "carelessness": {
+          "label": "The question",
+          "task": "It asks for b, not for a."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it by writing all with a."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pascal-contest-18": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Do the steps until the start order comes back.",
+    "check": "After step 5, an odd number of steps, the next step takes the leftmost ball.",
+    "diagnostic": {
+      "question": "Which step in finding the pattern needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Do the steps",
+          "task": "Take the right and the left ball in turn.",
+          "card": "periodic-sequences"
+        },
+        "concept": {
+          "label": "The period",
+          "task": "Look for the start order after an even number of steps."
+        },
+        "timing": {
+          "label": "The reverse order",
+          "task": "See in which steps it appears."
+        },
+        "carelessness": {
+          "label": "Odd or even",
+          "task": "The order alone is not enough. The next step must be of the same kind."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 3 balls."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pascal-contest-19": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Choose where the two 3s stand. The rest is fixed.",
+    "check": "With the first 3 in place 1, 2, 3, 4, 5 there are 5, 4, 3, 2, 1 ways, 15 in all.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "What is fixed",
+          "task": "The order of 2, 0, 2, 2."
+        },
+        "starting": {
+          "label": "The places",
+          "task": "Choose two of six.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Equal digits",
+          "task": "The two 3s can't be told apart."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with one missing 3 and one missing 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pascal-contest-20": {
+    "insight": "Use the size of the smallest piece as the unit.",
+    "check": "2 + 3 + 4 + 6 = 15, and 15 + 39 = 54 = 2 + 3 + ... + 10.",
+    "diagnostic": {
+      "question": "Which step in testing the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The unit",
+          "task": "Write all pieces in 24ths."
+        },
+        "recognition": {
+          "label": "What is needed",
+          "task": "24/n must be an integer."
+        },
+        "concept": {
+          "label": "Each number",
+          "task": "Find a way to share, or a reason against it."
+        },
+        "carelessness": {
+          "label": "Divisors of 24",
+          "task": "8 divides 24, but the pieces don't fit."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test n = 12 as well."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pascal-contest-23": {
+    "practiceCard": "circle-basics",
+    "insight": "Both regions are parts of 360 degrees.",
+    "check": "40/360 of 8 pi and 320/360 of pi are both 8 pi/9.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The regions",
+          "task": "One lies in the ring, one in the small circle."
+        },
+        "starting": {
+          "label": "Fractions of a turn",
+          "task": "Write both areas with x.",
+          "card": "circle-basics"
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "Divide by pi and multiply by 360."
+        },
+        "carelessness": {
+          "label": "The ring",
+          "task": "Take the small circle away from the large one."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with the radii 1 and 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pascal-contest-25": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Constant slope means a straight line on the unrolled prism.",
+    "check": "For n = 18 the ant crawls about 3334 cm and for n = 19 about 3514 cm. The limit is about 3511 cm.",
+    "diagnostic": {
+      "question": "Which step in comparing the paths needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The fly",
+          "task": "X and Y are opposite, 60 cm apart sideways.",
+          "card": "pythagorean-theorem"
+        },
+        "starting": {
+          "label": "The ant",
+          "task": "Unroll the side faces to a long strip.",
+          "card": "unfold-the-surface"
+        },
+        "concept": {
+          "label": "The inequality",
+          "task": "Compare the squares."
+        },
+        "carelessness": {
+          "label": "Half a turn",
+          "task": "The ant goes n and a half times around."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the smallest n for 10 times the distance."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pascal-contest-1": {
+    "insight": "Compare digit by digit from the left.",
+    "check": "110 thousand is more than 102 thousand.",
+    "diagnostic": {
+      "question": "Which step in comparing the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "From the left",
+          "task": "Find the first place where they differ."
+        },
+        "carelessness": {
+          "label": "The last digits",
+          "task": "They count only if all others are equal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put all five integers in order."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pascal-contest-2": {
+    "insight": "Half of each row is shaded.",
+    "check": "Half of 30 is 15.",
+    "diagnostic": {
+      "question": "Which step in counting the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One row",
+          "task": "Count its shaded squares."
+        },
+        "concept": {
+          "label": "All rows",
+          "task": "Multiply by 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count along the shaded columns instead."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pascal-contest-3": {
+    "insight": "The power first, then from left to right.",
+    "check": "8 + 3 - 2 = 9.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The power",
+          "task": "2 * 2 * 2 is 8."
+        },
+        "carelessness": {
+          "label": "The order",
+          "task": "8 - (2 + 3) is not what is written."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put in brackets to get the value 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pascal-contest-4": {
+    "insight": "The first equation has only one unknown.",
+    "check": "The sum is also 7 + 7 + 2.",
+    "diagnostic": {
+      "question": "Which step in finding the values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The triangle",
+          "task": "Use the first equation."
+        },
+        "concept": {
+          "label": "The square",
+          "task": "Use the second one."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Group the five symbols into two pairs and one triangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pascal-contest-6": {
+    "insight": "Compare the two fractions. You don't need x.",
+    "check": "x = 12, and 12/6 = 2.",
+    "diagnostic": {
+      "question": "Which step in comparing the parts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The two fractions",
+          "task": "See how 1/6 comes from 1/3."
+        },
+        "carelessness": {
+          "label": "Larger bottom",
+          "task": "A sixth is smaller than a third."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find 2/3 of x and 5/6 of x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pascal-contest-7": {
+    "insight": "Add all minutes, then go back once.",
+    "check": "4:45, 5:10, 5:45, 6:45.",
+    "diagnostic": {
+      "question": "Which step in going back needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The whole time",
+          "task": "Add the three parts."
+        },
+        "concept": {
+          "label": "Go back",
+          "task": "120 minutes are 2 hours."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find when he left his home."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pascal-contest-8": {
+    "practiceCard": "fencepost-counting",
+    "insight": "The first letter comes after the 12 empty spaces.",
+    "check": "The word fills spaces 13 to 19, and 20 to 31 are 12 empty spaces.",
+    "diagnostic": {
+      "question": "Which step in placing the word needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Empty spaces",
+          "task": "Subtract the word and halve."
+        },
+        "concept": {
+          "label": "The first letter",
+          "task": "It takes the next space.",
+          "card": "fencepost-counting"
+        },
+        "carelessness": {
+          "label": "12 or 13",
+          "task": "Space 12 is still empty."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the space of the letter S."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pascal-contest-10": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Two sides lie on grid lines.",
+    "check": "The root of 89 is about 9.4, more than 8 and less than 13.",
+    "diagnostic": {
+      "question": "Which step in finding the lengths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The legs",
+          "task": "Count the squares along AB and BC."
+        },
+        "concept": {
+          "label": "The third side",
+          "task": "Use the Pythagorean theorem.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "The grid size",
+          "task": "7 and 10 are not the sides of the triangle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of the triangle too."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pascal-contest-11": {
+    "insight": "Each change multiplies the volume by its factor.",
+    "check": "A 1 by 3 by 4 prism becomes 2 by 6 by 12, with the volume 144.",
+    "diagnostic": {
+      "question": "Which step in finding the factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The factors",
+          "task": "Multiply them."
+        },
+        "carelessness": {
+          "label": "Adding them",
+          "task": "2 + 2 + 3 = 7 is wrong."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test it with a 2 by 2 by 3 prism."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pascal-contest-13": {
+    "insight": "Rate means change divided by time.",
+    "check": "11 * 1.8 = 19.8.",
+    "diagnostic": {
+      "question": "Which step in finding the rate needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The change",
+          "task": "Subtract the lower temperature from the higher one."
+        },
+        "concept": {
+          "label": "The time",
+          "task": "9 hours to midnight and 2 more."
+        },
+        "carelessness": {
+          "label": "The minus sign",
+          "task": "Subtracting -3.6 adds 3.6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the temperature at midnight."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pascal-contest-14": {
+    "practiceCard": "basic-probability",
+    "insight": "Count the ways to choose the two open doors.",
+    "check": "For 0, 1, 2, 3, 4 open doors there are 1, 4, 6, 4, 1 cases, 16 in all.",
+    "diagnostic": {
+      "question": "Which step in counting the cases needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All cases",
+          "task": "Each door is open or closed.",
+          "card": "basic-probability"
+        },
+        "concept": {
+          "label": "The good cases",
+          "task": "Choose two of four doors.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Two of four",
+          "task": "It is not 1/2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the chance for at least two open doors."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pascal-contest-16": {
+    "practiceCard": "percent-change",
+    "insight": "The percents belong to last month's numbers, so divide.",
+    "check": "80 + 20 = 100 and 125 - 25 = 100.",
+    "diagnostic": {
+      "question": "Which step in going back needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Of what",
+          "task": "The percents are of the old numbers."
+        },
+        "starting": {
+          "label": "Divide",
+          "task": "Use 1.25 and 0.8.",
+          "card": "percent-change"
+        },
+        "carelessness": {
+          "label": "Not 75 and 120",
+          "task": "These take the percents of 100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 60% more and 60% fewer."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pascal-contest-20": {
+    "practiceCard": "tangent-circles",
+    "insight": "The diagonal goes through the points where the circles touch.",
+    "check": "From a large centre to the small one it is 5 + r, about 7.07, half of the diagonal.",
+    "diagnostic": {
+      "question": "Which step in finding r needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The square",
+          "task": "Its side is two radii.",
+          "card": "tangent-circles"
+        },
+        "concept": {
+          "label": "The diagonal",
+          "task": "Use the Pythagorean theorem.",
+          "card": "pythagorean-theorem"
+        },
+        "timing": {
+          "label": "Cut it up",
+          "task": "Two radii of 5 and one small diameter."
+        },
+        "carelessness": {
+          "label": "Side or diagonal",
+          "task": "Opposite large circles don't touch."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for large circles with radius 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pascal-contest-21": {
+    "practiceCard": "simulate-the-process",
+    "insight": "Even and odd terms follow different rules.",
+    "check": "For odd m the next term is 2m + 2, and for even m it is 1.5m + 1.",
+    "diagnostic": {
+      "question": "Which step in following the steps needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even or odd",
+          "task": "Decide this before each step.",
+          "card": "simulate-the-process"
+        },
+        "concept": {
+          "label": "The next term",
+          "task": "Add m, n and 1."
+        },
+        "carelessness": {
+          "label": "The first term",
+          "task": "3 itself is the first of the five."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the rule with the example that starts with 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pascal-contest-22": {
+    "practiceCard": "extremal-principle",
+    "insight": "Add up all circles and see how often each square counts.",
+    "check": "9 + 1 = 10, 1 + 4 = 5, 4 + 2 = 6 and 2 + 11 = 13, and all nine numbers are used.",
+    "diagnostic": {
+      "question": "Which step in finding the largest sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The total",
+          "task": "Write the sum of the circles with the squares."
+        },
+        "concept": {
+          "label": "The smallest middle",
+          "task": "Use the three smallest numbers.",
+          "card": "extremal-principle"
+        },
+        "carelessness": {
+          "label": "An example",
+          "task": "Show that the bound can be reached."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the smallest possible value of x + y."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pascal-contest-24": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "The x in AP cancels the x in AR.",
+    "check": "x is then from 69 to 96, so P and Q lie on the edges of length 100.",
+    "diagnostic": {
+      "question": "Which step in finding the range needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The volume",
+          "task": "Three edges at right angles make it easy.",
+          "card": "prism-pyramid-volumes"
+        },
+        "concept": {
+          "label": "Percents",
+          "task": "0.04% of a million is 400."
+        },
+        "timing": {
+          "label": "Squares",
+          "task": "Find the first and the last square in the range."
+        },
+        "carelessness": {
+          "label": "Counting",
+          "task": "From 70 to 97 there are 28 integers, not 27."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 0.01% to 0.04%."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pascal-contest-25": {
+    "practiceCard": "mean-median-mode",
+    "insight": "Work with the distances from 2023. The mean says that both sides balance.",
+    "check": "The three cases don't overlap, because q and u are both 0 only in the first.",
+    "diagnostic": {
+      "question": "Which step in counting the lists needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The median",
+          "task": "It is c, so c = 2023.",
+          "card": "mean-median-mode"
+        },
+        "starting": {
+          "label": "Distances",
+          "task": "The two below and the two above have the same sum."
+        },
+        "concept": {
+          "label": "Three cases",
+          "task": "Go by which neighbours of c are equal to it.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The limits",
+          "task": "Below, the numbers can't go under 1. Above there is no limit."
+        },
+        "timing": {
+          "label": "Not equal",
+          "task": "In the last two cases the other two numbers must differ."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 5 instead of 2023 and list everything."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pascal-contest-1": {
+    "insight": "Go from left to right.",
+    "check": "2 + 2 = 4.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Step by step",
+          "task": "Keep the sign in front of each number."
+        },
+        "carelessness": {
+          "label": "Brackets",
+          "task": "2 - (0 + 2) is not what is written."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Change one sign to get 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pascal-contest-2": {
+    "insight": "Go through 0.",
+    "check": "6 - (-5) = 11.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Through 0",
+          "task": "Add both parts."
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "A distance is never negative."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the point halfway between them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pascal-contest-3": {
+    "insight": "Turn the page upside down and look at the picture.",
+    "check": "Another half turn brings the word back.",
+    "diagnostic": {
+      "question": "Which step in turning the picture needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Half a turn",
+          "task": "Left and right swap, and top and bottom swap."
+        },
+        "carelessness": {
+          "label": "A mirror",
+          "task": "The letters are turned, not mirrored."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say by how many degrees the picture is turned in each other choice."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pascal-contest-4": {
+    "practiceCard": "calendar-problems",
+    "insight": "Go by whole weeks first.",
+    "check": "17 - 1 = 16 = 2 * 7 + 2.",
+    "diagnostic": {
+      "question": "Which step in finding the weekday needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Whole weeks",
+          "task": "Add 14 days.",
+          "card": "calendar-problems"
+        },
+        "concept": {
+          "label": "The rest",
+          "task": "Two more days."
+        },
+        "carelessness": {
+          "label": "Days between",
+          "task": "From the 1st to the 17th there are 16 days."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the weekday of July 31."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pascal-contest-5": {
+    "practiceCard": "joined-shapes-perimeter",
+    "insight": "Take all sides and subtract two for each shared one.",
+    "check": "Each rhombus has 2 outer sides, and the two at the ends have one more each: 12 + 2 = 14.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Shared sides",
+          "task": "Count the lines between neighbours.",
+          "card": "joined-shapes-perimeter"
+        },
+        "concept": {
+          "label": "Subtract twice",
+          "task": "Each one belongs to two rhombi."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 10 rhombi."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pascal-contest-6": {
+    "practiceCard": "reading-graphs",
+    "insight": "Add what was eaten, then subtract once.",
+    "check": "45 - 4 - 12 - 8 - 6 = 15.",
+    "diagnostic": {
+      "question": "Which step in reading the graph needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The bars",
+          "task": "Thursday has none.",
+          "card": "reading-graphs"
+        },
+        "starting": {
+          "label": "Subtract",
+          "task": "Take the sum from 45."
+        },
+        "carelessness": {
+          "label": "The question",
+          "task": "30 is the number eaten."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find on which day half of the cookies were gone."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pascal-contest-7": {
+    "practiceCard": "extremal-principle",
+    "insight": "The smallest group sets the limit.",
+    "check": "7 red and 4 yellow candies are eaten: 7 + 4 = 11.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The limit",
+          "task": "Look at the color with the fewest candies.",
+          "card": "extremal-principle"
+        },
+        "starting": {
+          "label": "What is left",
+          "task": "Keep three of each."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if at least one candy of each color must be eaten."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pascal-contest-9": {
+    "insight": "Write both parts in eighths.",
+    "check": "6 + 15 + 3 = 24.",
+    "diagnostic": {
+      "question": "Which step in finding the length needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One unit",
+          "task": "Change the percent to a fraction."
+        },
+        "concept": {
+          "label": "The last part",
+          "task": "It is 1/8 of the trail."
+        },
+        "carelessness": {
+          "label": "Of what",
+          "task": "Both parts are of the whole trail."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if the second section were 1/2 of the trail."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pascal-contest-10": {
+    "practiceCard": "defined-operation",
+    "insight": "The first result becomes the new a.",
+    "check": "88 + 2 = 90.",
+    "diagnostic": {
+      "question": "Which step in using the rule needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The bracket",
+          "task": "Work it out first.",
+          "card": "defined-operation"
+        },
+        "concept": {
+          "label": "Again",
+          "task": "Put in a = 22 and b = 2."
+        },
+        "carelessness": {
+          "label": "The order",
+          "task": "a is multiplied by 4, not b."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Work out 5 with (2 with 2) in brackets and compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pascal-contest-11": {
+    "practiceCard": "assume-all-one-kind",
+    "insight": "Start with all baskets of the smaller kind.",
+    "check": "6 * 3 + 4 * 2 = 26.",
+    "diagnostic": {
+      "question": "Which step in counting the baskets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All of one kind",
+          "task": "Begin with 2 points each.",
+          "card": "assume-all-one-kind"
+        },
+        "concept": {
+          "label": "What is missing",
+          "task": "Each change adds 1 point."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it by starting with 3 points each."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pascal-contest-14": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Turn both averages into totals.",
+    "check": "(170 - 26)/9 = 16.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Before",
+          "task": "Multiply 17 by 10.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "After",
+          "task": "Multiply 16 by 9."
+        },
+        "carelessness": {
+          "label": "Nine numbers",
+          "task": "One is gone in the new average."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the number that changes the average to 18."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pascal-contest-15": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Look for three equal sides first.",
+    "check": "By symmetry the angle at A is 30 degrees, and the angle at C is 30 + 60 + 30 = 120.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangle CDE",
+          "task": "All its sides are equal.",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "The line AB",
+          "task": "Two angles at E add up to 180."
+        },
+        "concept": {
+          "label": "Triangle CEB",
+          "task": "Two of its sides are equal.",
+          "card": "isosceles-triangle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find AC : CB and the angle at C."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pascal-contest-17": {
+    "practiceCard": "average-speed",
+    "insight": "Average speed is the total distance over the total time.",
+    "check": "She drives longer at 80 than at 100, so the average is below 90.",
+    "diagnostic": {
+      "question": "Which step in finding the average speed needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The missing parts",
+          "task": "Find the first distance and the second time."
+        },
+        "concept": {
+          "label": "Divide",
+          "task": "Take the whole trip.",
+          "card": "average-speed"
+        },
+        "carelessness": {
+          "label": "The middle",
+          "task": "90 would need equal times."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the average speed if both parts took 2 hours."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pascal-contest-19": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The perimeters give x, then the height gives the area.",
+    "check": "Both perimeters are 64.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Find x",
+          "task": "Set the perimeters equal."
+        },
+        "concept": {
+          "label": "The height",
+          "task": "Cut the triangle in the middle.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Half of AC",
+          "task": "The leg is 7, not 14."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of the rectangle too."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pascal-contest-20": {
+    "practiceCard": "bound-and-construct",
+    "insight": "Look at the last two digits and the first digit. All others can be 9.",
+    "check": "25 * 7999999 = 199999975, and 1 + 6 * 9 + 7 + 5 = 67.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The end",
+          "task": "See how multiples of 25 end."
+        },
+        "starting": {
+          "label": "The range",
+          "task": "Find the possible first digits."
+        },
+        "concept": {
+          "label": "Cases",
+          "task": "Compare 8 digits, a first digit 1 and a first digit 2."
+        },
+        "timing": {
+          "label": "An example",
+          "task": "Check that N is in its range.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 4N."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pascal-contest-21": {
+    "insight": "One small entry shows how often its row and its column were used.",
+    "check": "The middle column 1, 3, 2 gives the uses of the rows: 1 + 3 + 2 = 6.",
+    "diagnostic": {
+      "question": "Which step in finding the numbers of steps needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The entry 1",
+          "task": "It allows one row step and no column step."
+        },
+        "concept": {
+          "label": "The first row",
+          "task": "Read off the column steps."
+        },
+        "recognition": {
+          "label": "The rows",
+          "task": "The middle column shows only row steps."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say whether every table of this kind has only one answer."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pascal-contest-24": {
+    "practiceCard": "circle-basics",
+    "insight": "The area w is hard to find, but it cancels.",
+    "check": "The small quarter circle lies fully to the left of FG and inside the large one.",
+    "diagnostic": {
+      "question": "Which step in comparing the areas needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The common part",
+          "task": "Give a name to what both shapes share."
+        },
+        "starting": {
+          "label": "The rectangle",
+          "task": "It is x and the common part."
+        },
+        "concept": {
+          "label": "The quarter circle",
+          "task": "It has three parts.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Finding x alone",
+          "task": "This is not needed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find d if the small circle had the radius 10 and the center on CE."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pascal-contest-1": {
+    "insight": "A product with 0 is 0.",
+    "check": "2 * (0 + 5) = 10.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The products",
+          "task": "Work out both brackets."
+        },
+        "carelessness": {
+          "label": "Times 0",
+          "task": "2 * 0 is 0, not 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take out the common factor 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pascal-contest-2": {
+    "insight": "Further left means smaller.",
+    "check": "-2 and -2.5 are between -3 and 0.",
+    "diagnostic": {
+      "question": "Which step in placing the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Less than -3",
+          "task": "Test each number."
+        },
+        "carelessness": {
+          "label": "The size without the sign",
+          "task": "2.5 is less than 3, but -2.5 is more than -3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put all five numbers in order."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pascal-contest-3": {
+    "insight": "Three equal numbers added are 3 times that number.",
+    "check": "54 = 3 * 18.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The left side",
+          "task": "Write it as a product."
+        },
+        "carelessness": {
+          "label": "The sum",
+          "task": "54 is 3x, not x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 18 + 18 + 18 + 18 = 6x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pascal-contest-5": {
+    "insight": "Add 1 to x and 2 to y.",
+    "check": "The y values 0, 2, 4, 6 grow by 2.",
+    "diagnostic": {
+      "question": "Which step in finding the next point needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The step",
+          "task": "Use it once from the third point."
+        },
+        "carelessness": {
+          "label": "The order",
+          "task": "x comes first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the 10th point."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pascal-contest-6": {
+    "practiceCard": "exponent-laws",
+    "insight": "Work out 64, then write it as a power of 8.",
+    "check": "With base 2: 2^6 = 2^(3a), so 3a = 6.",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The value",
+          "task": "Work out 4 * 4 * 4.",
+          "card": "exponent-laws"
+        },
+        "concept": {
+          "label": "Powers of 8",
+          "task": "8 squared is 64."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a for 9^3 = 27^a."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pascal-contest-7": {
+    "insight": "Only one of the two missing entries is needed.",
+    "check": "Grade 8 has 57 + 92 = 149 students, and 116 + 149 = 265 = 125 + 140.",
+    "diagnostic": {
+      "question": "Which step in filling the chart needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The column",
+          "task": "Subtract from its total."
+        },
+        "concept": {
+          "label": "The row",
+          "task": "Add both Grade 9 entries."
+        },
+        "carelessness": {
+          "label": "Totals of columns",
+          "task": "125 and 140 count both grades."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the part of all students who like puzzles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pascal-contest-8": {
+    "insight": "Twice as much means two parts and one part.",
+    "check": "24 + 12 + 14 = 50.",
+    "diagnostic": {
+      "question": "Which step in splitting the money needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Take off",
+          "task": "Subtract what Alfonzo gets."
+        },
+        "concept": {
+          "label": "Three parts",
+          "task": "Divide the rest by 3."
+        },
+        "carelessness": {
+          "label": "Who gets one part",
+          "task": "Christophe gets the smaller amount."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if Rachel got three times as much."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pascal-contest-12": {
+    "practiceCard": "extremal-principle",
+    "insight": "Give every other number its least value.",
+    "check": "9 * 1 + 21 = 30.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The others",
+          "task": "Make them all 1.",
+          "card": "extremal-principle"
+        },
+        "carelessness": {
+          "label": "Nine, not ten",
+          "task": "The large number is one of the ten."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if all ten numbers must be different and the sum is 60."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pascal-contest-13": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The area of the square is BC squared, so no root is needed.",
+    "check": "8, 15, 17 is a right triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The hypotenuse",
+          "task": "AC lies opposite the right angle."
+        },
+        "starting": {
+          "label": "Subtract",
+          "task": "BC squared is the difference of two squares.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Adding",
+          "task": "289 + 64 would make BC the longest side."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of the triangle too."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pascal-contest-14": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Turn both averages into totals.",
+    "check": "(15 + 9)/6 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding the goals needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Before",
+          "task": "Multiply 5 by 3.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "After",
+          "task": "Multiply 6 by 4."
+        },
+        "carelessness": {
+          "label": "Six games",
+          "task": "The new average counts the 6th game too."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the goals needed for an average of 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pascal-contest-15": {
+    "practiceCard": "casework-method",
+    "insight": "Start with the question that all three answered in the same way.",
+    "check": "A has 15 and 24 right, B has 38 and 24, and C has 15 and 24.",
+    "diagnostic": {
+      "question": "Which step in finding the right answers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Question 3",
+          "task": "Test what happens if 24 is wrong.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Question 2",
+          "task": "All answers are different."
+        },
+        "concept": {
+          "label": "Question 1",
+          "task": "Two students must agree with the right answer."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Change one entry so that no solution exists."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pascal-contest-16": {
+    "practiceCard": "fencepost-counting",
+    "insight": "Turn both counts into chair numbers from the left.",
+    "check": "18 + 1 + 4 + 1 + 10 = 34.",
+    "diagnostic": {
+      "question": "Which step in finding the chairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two numbers",
+          "task": "Number the chairs from the left."
+        },
+        "concept": {
+          "label": "Between",
+          "task": "Subtract, then take one off.",
+          "card": "fencepost-counting"
+        },
+        "carelessness": {
+          "label": "Whose left",
+          "task": "Hwie-Lie is to the left of Pedro."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it with 23 + 15 - 34."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pascal-contest-19": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "The water keeps its volume.",
+    "check": "Cylinder B is 4 times as large as cylinder A, and 3/4 of 1/4 is 3/16.",
+    "diagnostic": {
+      "question": "Which step in comparing the volumes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both volumes",
+          "task": "Use the given formula.",
+          "card": "prism-pyramid-volumes"
+        },
+        "concept": {
+          "label": "The water",
+          "task": "Take 3/4 of the first one."
+        },
+        "carelessness": {
+          "label": "Radius",
+          "task": "It is squared, the height is not."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how high the water stands in cylinder B."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pascal-contest-22": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Four left turns by 90 degrees give the first direction again.",
+    "check": "The robot ends 2 m south and 6 m west of the start.",
+    "diagnostic": {
+      "question": "Which step in following the robot needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Four rounds",
+          "task": "Add up the moves in each direction."
+        },
+        "concept": {
+          "label": "The rest",
+          "task": "Divide 26 by 4 and keep the remainder.",
+          "card": "periodic-sequences"
+        },
+        "carelessness": {
+          "label": "Where it faces",
+          "task": "The new round starts in the last direction."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find x squared after 27 rounds."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pascal-contest-23": {
+    "insight": "Find all three neighbours of each face. Then write the unknown ones with one letter.",
+    "check": "a = 0, c = 20 and f = -20 + 0 - 56 = -76. Then L = a + x + f = 0 + 56 - 76 = -20.",
+    "diagnostic": {
+      "question": "Which step in finding the neighbours needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Folding",
+          "task": "Where four triangles meet at a point, the gap closes."
+        },
+        "starting": {
+          "label": "Three neighbours",
+          "task": "List them for each face."
+        },
+        "concept": {
+          "label": "The equations",
+          "task": "Write x, a and c with b."
+        },
+        "carelessness": {
+          "label": "The net alone",
+          "task": "Some neighbours are apart in the net."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the rule on the faces with 0 and -56."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pascal-contest-24": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Start with the polygon through the eight points.",
+    "check": "Two inner and two outer semicircles of radius 1 cancel, and two inner ones are left.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The polygon",
+          "task": "Cut it into a rectangle and a trapezoid.",
+          "card": "area-by-pieces"
+        },
+        "recognition": {
+          "label": "In or out",
+          "task": "Decide this for each semicircle.",
+          "card": "circle-basics"
+        },
+        "concept": {
+          "label": "The slanted ones",
+          "task": "Find the diameter AB.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Rounding",
+          "task": "Round 100x, not x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the length of the boundary too."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pascal-contest-25": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Each letter stands once in each kind of place, so only A + B + C matters.",
+    "check": "36 = 4 * 9, and 4 and 9 have no common factor.",
+    "diagnostic": {
+      "question": "Which step in finding the condition needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Place by place",
+          "task": "Group the three letters and the three known digits."
+        },
+        "concept": {
+          "label": "Divisible by 36",
+          "task": "Use the rules for 4 and 9.",
+          "card": "divisibility-rules"
+        },
+        "timing": {
+          "label": "The values of t",
+          "task": "It goes from 0 to 27."
+        },
+        "recognition": {
+          "label": "Counting triples",
+          "task": "Share t among three digits.",
+          "card": "stars-and-bars"
+        },
+        "carelessness": {
+          "label": "Digits up to 9",
+          "task": "For 20 take the distance to 9 first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 72 instead of 36."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pascal-contest-12": {
+    "insight": "Add the two regions.",
+    "check": "6 * 6 = 36.",
+    "diagnostic": {
+      "question": "Which step in finding the side needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The two regions",
+          "task": "Together they fill the large square."
+        },
+        "concept": {
+          "label": "The side",
+          "task": "Take the root of 36."
+        },
+        "carelessness": {
+          "label": "Area or side",
+          "task": "Don't divide 36 by 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the side of the small square, rounded."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-cayley-contest-1": {
+    "insight": "Square first. Tenths times tenths are hundredths.",
+    "check": "9 hundredths and 10 hundredths make 19 hundredths.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The square",
+          "task": "0.3 * 0.3 has two places after the point."
+        },
+        "carelessness": {
+          "label": "The place",
+          "task": "It is 0.09, not 0.9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with fractions: 9/100 + 1/10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-cayley-contest-3": {
+    "practiceCard": "exponent-laws",
+    "insight": "Count the factors a.",
+    "check": "With a = 2 and small exponents, 2^2 * 2^3/2 = 16 = 2^4.",
+    "diagnostic": {
+      "question": "Which step in using the rules needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The product",
+          "task": "Add the exponents.",
+          "card": "exponent-laws"
+        },
+        "concept": {
+          "label": "The fraction",
+          "task": "Subtract the lower exponent."
+        },
+        "carelessness": {
+          "label": "Not multiplying",
+          "task": "9 * 15 would belong to a power of a power."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write a similar fraction with small exponents as single factors."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-cayley-contest-4": {
+    "practiceCard": "factor-pair-counting",
+    "insight": "The further apart the factors, the larger the sum.",
+    "check": "1 * 100 = 100 and 1 + 100 = 101.",
+    "diagnostic": {
+      "question": "Which step in finding the largest sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "List the pairs",
+          "task": "Go through the divisors up to 10.",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "1 counts",
+          "task": "The number 1 is a positive integer."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the smallest sum too."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-cayley-contest-5": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "The diagonal cuts the rectangle into two equal halves.",
+    "check": "1/2 * 12 * 5 = 30.",
+    "diagnostic": {
+      "question": "Which step in finding the other side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The area",
+          "task": "Double the triangle.",
+          "card": "triangle-area-standard"
+        },
+        "concept": {
+          "label": "The height",
+          "task": "Divide by 12."
+        },
+        "carelessness": {
+          "label": "Perimeter",
+          "task": "Add all four sides."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the length of BD."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-cayley-contest-6": {
+    "insight": "A solution makes the equation true.",
+    "check": "7 * 2 - 3 = 11.",
+    "diagnostic": {
+      "question": "Which step in finding q needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Put in x",
+          "task": "Replace x by 2."
+        },
+        "concept": {
+          "label": "Solve for q",
+          "task": "Add 3, then halve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find q if x = -2 were a solution."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-cayley-contest-8": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "Look for a side that is parallel to an axis.",
+    "check": "The 6 by 2 box around the triangle has the area 12, and the triangle is half of it.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The base",
+          "task": "Find two points with an equal coordinate.",
+          "card": "triangle-area-standard"
+        },
+        "concept": {
+          "label": "The height",
+          "task": "Use the y values only."
+        },
+        "carelessness": {
+          "label": "The x value 5",
+          "task": "It doesn't change the area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Move the third point to (100, 3) and find the area."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-cayley-contest-12": {
+    "insight": "Draw the missing line from the centre.",
+    "check": "The figure has angles of 144, 72 and 144 degrees at C, which add up to 360.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal angles",
+          "task": "Divide the full turn by 5."
+        },
+        "concept": {
+          "label": "How many",
+          "task": "See how many vertices the angle passes."
+        },
+        "carelessness": {
+          "label": "Angle at a vertex",
+          "task": "108 degrees is the angle of the pentagon itself."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a regular hexagon and three vertices on."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-cayley-contest-13": {
+    "insight": "Go through the edge.",
+    "check": "6 * 9 = 54.",
+    "diagnostic": {
+      "question": "Which step in finding the edge needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One face",
+          "task": "Divide the surface by 6."
+        },
+        "concept": {
+          "label": "The edge",
+          "task": "Take the root of 9."
+        },
+        "carelessness": {
+          "label": "The volume",
+          "task": "Cube the edge, not the face."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the surface of a cube with the volume 64."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-cayley-contest-15": {
+    "insight": "Solve both equations separately.",
+    "check": "The root of 25 is 5.",
+    "diagnostic": {
+      "question": "Which step in solving the equations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The root",
+          "task": "Square both sides."
+        },
+        "concept": {
+          "label": "The power",
+          "task": "Write 8 as a power of 2."
+        },
+        "carelessness": {
+          "label": "Adding 5",
+          "task": "y is 25 + 5, not 25 - 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Change the 5 on the right to 6 and solve again."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-cayley-contest-16": {
+    "practiceCard": "same-base-area-ratio",
+    "insight": "Cut the shaded parts along the diagonal.",
+    "check": "Each of the four triangles has the area 22.5/5 = 4.5.",
+    "diagnostic": {
+      "question": "Which step in finding the shaded area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cut along AC",
+          "task": "Four triangles appear."
+        },
+        "recognition": {
+          "label": "Equal heights",
+          "task": "Compare their bases with AC.",
+          "card": "same-base-area-ratio"
+        },
+        "concept": {
+          "label": "The part",
+          "task": "Two of five parts are shaded."
+        },
+        "carelessness": {
+          "label": "Lengths",
+          "task": "The length of AC is not needed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 7 equal parts and three shaded ones."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-cayley-contest-19": {
+    "insight": "Count the different sums, not the pairs.",
+    "check": "26 = 4 + 22 and 31 = 9 + 22.",
+    "diagnostic": {
+      "question": "Which step in counting the class sizes needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The limits",
+          "task": "\"More than\" and \"fewer than\" leave out the ends."
+        },
+        "starting": {
+          "label": "The largest sum",
+          "task": "Add both maximums."
+        },
+        "concept": {
+          "label": "Count",
+          "task": "List the sizes above 25."
+        },
+        "carelessness": {
+          "label": "Sizes, not pairs",
+          "task": "One size can come from several pairs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the pairs for each size."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-cayley-contest-20": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Write the distance from the centre to A with r only.",
+    "check": "3, 4, 5 is a right triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The centre",
+          "task": "It lies on the middle line of the square."
+        },
+        "starting": {
+          "label": "Two distances",
+          "task": "Both to BC and to A it is r.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "The square terms cancel."
+        },
+        "carelessness": {
+          "label": "Half the side",
+          "task": "The circle is wider than the square is high, so r is more than 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a square with the side 16."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-cayley-contest-22": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Look at the centre of the wheel at the moment of the bump.",
+    "check": "8, 15, 17 is a right triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the last place needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The bump",
+          "task": "The two centres and the touching point are on one line."
+        },
+        "starting": {
+          "label": "The right triangle",
+          "task": "Its sides are 17 and 8.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "What is left",
+          "task": "Subtract from the radius 25."
+        },
+        "carelessness": {
+          "label": "Both ends",
+          "task": "There is a part on each side."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a wheel of radius 5 in a semicircle of radius 18."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-cayley-contest-23": {
+    "insight": "a and c only occur together as a + c.",
+    "check": "For example a = 10, c = 12 gives N = 50 + 33 + 60 = 143 and 40 + 55 + 48 = 143.",
+    "diagnostic": {
+      "question": "Which step in finding b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both forms",
+          "task": "Subtract one from the other."
+        },
+        "concept": {
+          "label": "One letter",
+          "task": "Write N with b only."
+        },
+        "carelessness": {
+          "label": "The question",
+          "task": "It asks for the sum, not for b."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say how many choices of a and c there are."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-cayley-contest-1": {
+    "insight": "Square each number first.",
+    "check": "58 - 25 = 33.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The squares",
+          "task": "Work out 9, 49 and 25."
+        },
+        "carelessness": {
+          "label": "Squares",
+          "task": "3 squared is 9, not 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use 7^2 - 5^2 = 2 * 12 as a shortcut."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-cayley-contest-4": {
+    "insight": "Count in half squares.",
+    "check": "5 of 12 half squares.",
+    "diagnostic": {
+      "question": "Which step in counting the shaded part needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Half squares",
+          "task": "A diagonal cuts a square into halves."
+        },
+        "concept": {
+          "label": "The fraction",
+          "task": "Compare with 12 halves."
+        },
+        "carelessness": {
+          "label": "The white square",
+          "task": "It belongs to the rectangle too."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Shade more so that half of the rectangle is shaded."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-cayley-contest-5": {
+    "insight": "z comes from y.",
+    "check": "y + z = 3x + 6x = 9x = 36.",
+    "diagnostic": {
+      "question": "Which step in finding the values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "In order",
+          "task": "Find y, then z."
+        },
+        "carelessness": {
+          "label": "2y",
+          "task": "Double 12, not 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write y + z with x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-cayley-contest-6": {
+    "practiceCard": "angle-chasing",
+    "insight": "Angles around a point add up to 360 degrees.",
+    "check": "40 + 110 + 140 + 70 = 360.",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Once around",
+          "task": "Add all four angles.",
+          "card": "angle-chasing"
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "Put a and 2a together."
+        },
+        "carelessness": {
+          "label": "360, not 180",
+          "task": "No straight line is given."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if 2a were 4a."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-cayley-contest-7": {
+    "insight": "Go 8 down from A.",
+    "check": "From 5 down to -3 it is 8.",
+    "diagnostic": {
+      "question": "Which step in finding k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The length AB",
+          "task": "Subtract the x values."
+        },
+        "concept": {
+          "label": "Go down",
+          "task": "Subtract it from 5."
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "C lies below the x-axis."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the length of BC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-cayley-contest-9": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Turn both averages into totals.",
+    "check": "(45 + 19)/4 = 16.",
+    "diagnostic": {
+      "question": "Which step in finding the cost needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Before",
+          "task": "Multiply 3 by 15.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "After",
+          "task": "Multiply 4 by 16."
+        },
+        "carelessness": {
+          "label": "One dollar more",
+          "task": "The average grows by 1 for each of the four CDs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the cost that brings the average to 20."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-cayley-contest-15": {
+    "insight": "The amount of chocolate stays the same.",
+    "check": "5% of 60 is 3.",
+    "diagnostic": {
+      "question": "Which step in finding the new percent needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The chocolate",
+          "task": "Find its amount in litres."
+        },
+        "concept": {
+          "label": "The new drink",
+          "task": "Divide by 60 litres."
+        },
+        "carelessness": {
+          "label": "The new total",
+          "task": "Add the milk to the 50 litres."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how much milk makes it 4%."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-cayley-contest-16": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The area needs R squared, so no root has to be taken.",
+    "check": "R is about 31.6, a little more than 30.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The rectangle",
+          "task": "It is three diameters long."
+        },
+        "concept": {
+          "label": "To a corner",
+          "task": "Use half the length and half the height.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Radius",
+          "task": "30 is not the radius of the large circle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for five small circles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-cayley-contest-18": {
+    "practiceCard": "special-right-triangles",
+    "insight": "The lowest point of the pail decides.",
+    "check": "The height cuts the triangle into two right isosceles triangles with the legs 20.",
+    "diagnostic": {
+      "question": "Which step in finding the lowest point needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The triangle",
+          "task": "It lies between the top of the tub and the corner of the pail."
+        },
+        "starting": {
+          "label": "Its height",
+          "task": "Use the angles of 45 degrees.",
+          "card": "special-right-triangles"
+        },
+        "concept": {
+          "label": "The water",
+          "task": "Subtract from 50."
+        },
+        "carelessness": {
+          "label": "Which depth",
+          "task": "20 cm is the part that is not filled."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a tub that is 60 cm across."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-cayley-contest-20": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The diagonal cuts it into two isosceles triangles.",
+    "check": "The corners can be (0, 0), (1, 0), (2, 2) and (0, 1). The diagonals are perpendicular, the root of 2 and twice the root of 2, and half their product is 2.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The diagonal",
+          "task": "Cut off the right angle.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "The large triangle",
+          "task": "Its height goes to the middle of the diagonal."
+        },
+        "carelessness": {
+          "label": "Half of the diagonal",
+          "task": "Its square is 1/2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with the product of the two diagonals."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-cayley-contest-23": {
+    "insight": "Replace the numbers by 0 to 14.",
+    "check": "The sums go from 4 + 7 + 10 = 21 to 40 + 43 + 46 = 129 in steps of 3: 108/3 + 1 = 37.",
+    "diagnostic": {
+      "question": "Which step in counting the sums needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A simpler set",
+          "task": "Write each number as 4 + 3k."
+        },
+        "recognition": {
+          "label": "The ends",
+          "task": "Find the smallest and the largest sum."
+        },
+        "concept": {
+          "label": "Nothing missing",
+          "task": "Say why every value between occurs."
+        },
+        "carelessness": {
+          "label": "One more",
+          "task": "From 3 to 39 there are 37 integers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for sums of four numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-cayley-contest-25": {
+    "practiceCard": "exponent-laws",
+    "insight": "Three powers of 3 add up to a power of 3 only if they are equal.",
+    "check": "2 * 45 = 3 * 30 = 5 * 18 = 90 and 7 * 13 = 91.",
+    "diagnostic": {
+      "question": "Which step in finding the exponents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One base",
+          "task": "Write all terms as powers of 3.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Equal terms",
+          "task": "Divide by the smallest one and look at multiples of 3."
+        },
+        "concept": {
+          "label": "The exponent m",
+          "task": "It is a multiple of 30, and m + 1 is a multiple of 7."
+        },
+        "carelessness": {
+          "label": "Adding powers",
+          "task": "3 * 3^m is 3^(m + 1)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with a^2 + b^3 + c^4 = d^5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-cayley-contest-1": {
+    "insight": "Bracket and square first, then multiply, then subtract.",
+    "check": "-19 + 25 = 6.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The bracket",
+          "task": "Work out 5 - 2."
+        },
+        "concept": {
+          "label": "The square",
+          "task": "5 squared is 25."
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "25 is larger than 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 2(5 - 2)^2 - 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-cayley-contest-3": {
+    "insight": "The steps on the left add up to the full height and width.",
+    "check": "The sides are 2, 5, 6, 2, 4 and 3, together 22.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The missing sides",
+          "task": "Find them from the full width and height."
+        },
+        "concept": {
+          "label": "Add",
+          "task": "Take all six sides."
+        },
+        "carelessness": {
+          "label": "Only the given sides",
+          "task": "Two sides have no number."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area too."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-cayley-contest-4": {
+    "insight": "The other half is made of cows and sheep only.",
+    "check": "15 of 30 animals are goats then.",
+    "diagnostic": {
+      "question": "Which step in counting the goats needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "What stays",
+          "task": "Cows and sheep don't change."
+        },
+        "starting": {
+          "label": "Equal halves",
+          "task": "There must be as many goats as other animals."
+        },
+        "carelessness": {
+          "label": "Half of 21",
+          "task": "The total grows with each new goat."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it so that one quarter of the animals are goats after buying cows."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-cayley-contest-5": {
+    "practiceCard": "triangular-numbers",
+    "insight": "Each figure adds one row.",
+    "check": "10 + 5 + 6 + 7 + 8 + 9 + 10 = 55.",
+    "diagnostic": {
+      "question": "Which step in finding the pattern needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "One more row",
+          "task": "See how many dots are added.",
+          "card": "triangular-numbers"
+        },
+        "concept": {
+          "label": "The sum",
+          "task": "Pair the first and the last row."
+        },
+        "carelessness": {
+          "label": "Ten rows",
+          "task": "The tenth number ends with 10 dots, not 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the first triangular number above 100."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-cayley-contest-7": {
+    "practiceCard": "angle-chasing",
+    "insight": "AD is straight, so the angles add up to 180 degrees.",
+    "check": "20 + 118 + 42 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The straight line",
+          "task": "Add all three angles.",
+          "card": "angle-chasing"
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "Find x."
+        },
+        "carelessness": {
+          "label": "The question",
+          "task": "12 is x, not the angle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the angle BEC too."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-cayley-contest-8": {
+    "insight": "Add the fractions first.",
+    "check": "120 + 90 + 30 = 240.",
+    "diagnostic": {
+      "question": "Which step in finding the rest needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add",
+          "task": "Write both parts in eighths."
+        },
+        "concept": {
+          "label": "The rest",
+          "task": "Take 1/8 of 240."
+        },
+        "carelessness": {
+          "label": "Of what",
+          "task": "3/8 is of the total, not of the rest."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if 3/8 were of the remaining distance."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-cayley-contest-9": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Each negative number has its opposite in the sum.",
+    "check": "There are 54 terms with the average (-50 + 56)/2 = 3, and 54 * 3 = 162.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Opposites",
+          "task": "Pair -50 with 50, and so on."
+        },
+        "concept": {
+          "label": "What is left",
+          "task": "Add the last three terms."
+        },
+        "timing": {
+          "label": "Another way",
+          "task": "Number of terms times average.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find where the sum would have to stop to be 0."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-cayley-contest-10": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Average only what is above 15 years.",
+    "check": "9 + 13 + 8 = 30.",
+    "diagnostic": {
+      "question": "Which step in finding the average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A common start",
+          "task": "Subtract 15 years from each age."
+        },
+        "concept": {
+          "label": "The average",
+          "task": "Divide the sum of the months by 3.",
+          "card": "averages-to-totals"
+        },
+        "carelessness": {
+          "label": "12 months",
+          "task": "16 years, 1 month is 13 months above 15 years."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with all ages in months."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-cayley-contest-12": {
+    "insight": "Opposite means half of all steps.",
+    "check": "From 14 on to 18 and then 1 to 5 it is also 9 steps.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The steps",
+          "task": "Subtract 5 from 14."
+        },
+        "concept": {
+          "label": "The whole circle",
+          "task": "Double it."
+        },
+        "carelessness": {
+          "label": "Steps or numbers",
+          "task": "Between 5 and 14 there are 8 numbers but 9 steps."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the number opposite 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-cayley-contest-13": {
+    "practiceCard": "arithmetic-series",
+    "insight": "The average of consecutive integers is in the middle.",
+    "check": "The integers go from 90 to 108, which are 19.",
+    "diagnostic": {
+      "question": "Which step in finding the largest needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The middle",
+          "task": "The 10th of 19 is the average.",
+          "card": "arithmetic-series"
+        },
+        "concept": {
+          "label": "Go up",
+          "task": "There are 9 integers above it."
+        },
+        "carelessness": {
+          "label": "9 or 10",
+          "task": "19 = 9 + 1 + 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 20 consecutive integers with the average 99.5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-cayley-contest-14": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Two neighbouring groups of four share three boxes.",
+    "check": "The boxes are 5, 4, 2, 3, 5, 4, 2, 3, and so on: 5 * 4 * 2 * 3 = 120.",
+    "diagnostic": {
+      "question": "Which step in finding the pattern needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Overlapping groups",
+          "task": "Compare two groups that share three boxes."
+        },
+        "starting": {
+          "label": "The period",
+          "task": "Numbers repeat after 4 boxes.",
+          "card": "periodic-sequences"
+        },
+        "concept": {
+          "label": "The product",
+          "task": "The four given places are all different in the pattern."
+        },
+        "carelessness": {
+          "label": "Counting boxes",
+          "task": "Count from the first box, also the empty ones."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with groups of three and the product 60."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-cayley-contest-15": {
+    "insight": "One unit apart on every side means 2 less in the side.",
+    "check": "The sides are 24, 22, 20, 18, 16, 14, 12, 10.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The side",
+          "task": "Divide the perimeter by 4."
+        },
+        "recognition": {
+          "label": "One step",
+          "task": "The side loses 1 on both ends."
+        },
+        "carelessness": {
+          "label": "Seven steps",
+          "task": "Eight squares have seven gaps."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say how many squares there could be at most."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-cayley-contest-16": {
+    "practiceCard": "pythagorean-triples",
+    "insight": "Find the area of the triangle in two ways.",
+    "check": "The height is 60/13, about 4.6, less than 5.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The triangle",
+          "task": "Its sides are 5, 12 and 13.",
+          "card": "pythagorean-triples"
+        },
+        "starting": {
+          "label": "Its area",
+          "task": "Use the right angle at E.",
+          "card": "triangle-area-standard"
+        },
+        "concept": {
+          "label": "The rectangle",
+          "task": "It is twice as large."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find BE and EC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-cayley-contest-17": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Both shapes have the same height, so only lengths along FC count.",
+    "check": "With triangles of the size BCG, the lower half of the hexagon has 6: the trapezoid has 5 and triangle DCG has 1.",
+    "diagnostic": {
+      "question": "Which step in comparing the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lengths on FC",
+          "task": "Take the side 2.",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "Equal heights",
+          "task": "GB and GD are equal."
+        },
+        "concept": {
+          "label": "The trapezoid",
+          "task": "Use its two parallel sides.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Cut the lower half of the hexagon into triangles like DCG."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-cayley-contest-18": {
+    "practiceCard": "casework-method",
+    "insight": "Find the three numbers first. Then place the largest power.",
+    "check": "8 - 1 + 256 = 263.",
+    "diagnostic": {
+      "question": "Which step in testing the orders needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The numbers",
+          "task": "List products of three different divisors of 16."
+        },
+        "recognition": {
+          "label": "The large power",
+          "task": "2^8 is much larger than 8^2."
+        },
+        "concept": {
+          "label": "Two places",
+          "task": "It can be the first or the last term.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The term taken away",
+          "task": "It should be small."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the smallest possible value too."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-cayley-contest-19": {
+    "practiceCard": "rolling-without-slipping",
+    "insight": "The end of the roll is the mirror image of the start.",
+    "check": "The rod turns from a slope of 30 degrees one way to 30 degrees the other way, 60 degrees in all.",
+    "diagnostic": {
+      "question": "Which step in finding the turn needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The rod",
+          "task": "It turns together with the drum."
+        },
+        "starting": {
+          "label": "The angle",
+          "task": "The slope changes from 30 to -30 degrees."
+        },
+        "concept": {
+          "label": "The way",
+          "task": "Take this part of the circumference.",
+          "card": "rolling-without-slipping"
+        },
+        "carelessness": {
+          "label": "Diameter",
+          "task": "12 is the diameter, so the circumference is 12 pi."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for an angle of 45 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-cayley-contest-22": {
+    "practiceCard": "reflect-across-the-line",
+    "insight": "At 45 degrees the ways along and across are equally long.",
+    "check": "From the height 3: up 15, seven full widths of 18, and then 9: 15 + 126 + 9 = 150.",
+    "diagnostic": {
+      "question": "Which step in unfolding the path needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The angle",
+          "task": "Compare the way along with the way across."
+        },
+        "starting": {
+          "label": "Up and back",
+          "task": "Take off multiples of 36.",
+          "card": "reflect-across-the-line"
+        },
+        "concept": {
+          "label": "The rest",
+          "task": "6 cm lead to the middle."
+        },
+        "carelessness": {
+          "label": "One width",
+          "task": "After 18 cm across the ant moves the other way, so use 36."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a length of 160 cm."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-cayley-contest-24": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Move the equal sides so that the perimeter lies along AD and AE.",
+    "check": "With numbers: DF = 6.72, BD = 17.28, CB = 1.96, FC = 16.04, together 42.",
+    "diagnostic": {
+      "question": "Which step in finding equal sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The triangle ADE",
+          "task": "Its angle at D is a right angle.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "The circle",
+          "task": "AD is a diameter, so the angle at F is right."
+        },
+        "timing": {
+          "label": "Equal triangles",
+          "task": "Compare ABC and DFE.",
+          "card": "triangle-congruence"
+        },
+        "concept": {
+          "label": "The perimeter",
+          "task": "Replace CB and DF by their equal sides."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find all four sides with similar triangles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-cayley-contest-2": {
+    "insight": "Multiply first, then cancel.",
+    "check": "3.75 * 3.33 is about 12.5.",
+    "diagnostic": {
+      "question": "Which step in multiplying needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both parts",
+          "task": "Write them as fractions."
+        },
+        "concept": {
+          "label": "Cancel",
+          "task": "15 and 3 share the factor 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take 1/12 of 150."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-cayley-contest-4": {
+    "practiceCard": "weighted-average",
+    "insight": "Go back to numbers of students.",
+    "check": "The answer lies nearer to 10%, because there are more boys.",
+    "diagnostic": {
+      "question": "Which step in combining the groups needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Numbers",
+          "task": "Turn both percents into students."
+        },
+        "concept": {
+          "label": "The total",
+          "task": "Divide by all 50.",
+          "card": "weighted-average"
+        },
+        "carelessness": {
+          "label": "The middle",
+          "task": "15% would need equal groups."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 20 boys and 30 girls."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-cayley-contest-5": {
+    "practiceCard": "parallel-exterior-angles",
+    "insight": "Find the angle BAC through the parallel lines.",
+    "check": "The angle at B is 80 degrees too, equal to x between the parallels.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parallel lines",
+          "task": "Move the 50 degrees to C.",
+          "card": "parallel-exterior-angles"
+        },
+        "recognition": {
+          "label": "Equal sides",
+          "task": "The angles opposite AB and BC are equal."
+        },
+        "concept": {
+          "label": "The line KL",
+          "task": "Three angles at A add up to 180."
+        },
+        "carelessness": {
+          "label": "Which angles",
+          "task": "BC lies opposite A, and AB opposite C."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 65 instead of 50 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-cayley-contest-7": {
+    "insight": "The region is a large triangle without a small one.",
+    "check": "The small triangle is a quarter of the large one, so 3/4 of 2 is left.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two triangles",
+          "task": "Take BCD and remove MCN."
+        },
+        "concept": {
+          "label": "Their legs",
+          "task": "2 and 2, and 1 and 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area as a trapezoid with parallel sides BD and MN."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-cayley-contest-10": {
+    "insight": "The first and the last are equally far from the middle.",
+    "check": "13 + 14 + 15 + 16 + 17 = 75.",
+    "diagnostic": {
+      "question": "Which step in finding the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The middle",
+          "task": "Divide the sum by 5."
+        },
+        "concept": {
+          "label": "The ends",
+          "task": "Their sum is twice the middle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for seven consecutive integers with the sum 84."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-cayley-contest-12": {
+    "insight": "Add the members, the first calls and the second calls.",
+    "check": "258 = 6 * 43 = 6(1 + 6 + 36).",
+    "diagnostic": {
+      "question": "Which step in counting the people needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Each round",
+          "task": "Multiply by 6."
+        },
+        "concept": {
+          "label": "Add",
+          "task": "All three groups know about the meeting."
+        },
+        "carelessness": {
+          "label": "The members",
+          "task": "They know about it too."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the number after one more round."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-cayley-contest-15": {
+    "insight": "The quarter is of the remainder, not of the island.",
+    "check": "Forest 80, dunes 30 and farm land 90 make 200.",
+    "diagnostic": {
+      "question": "Which step in finding the farm part needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Of what",
+          "task": "1/4 is of what is left."
+        },
+        "starting": {
+          "label": "The farm part",
+          "task": "Multiply 3/4 by 3/5."
+        },
+        "concept": {
+          "label": "The whole",
+          "task": "Go through 1/20."
+        },
+        "carelessness": {
+          "label": "Adding 2/5 and 1/4",
+          "task": "These are parts of different areas."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if 1/4 were of the whole island."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-cayley-contest-19": {
+    "practiceCard": "add-all-equations",
+    "insight": "Add the three equations.",
+    "check": "The numbers are 25, 33 and 47: 25 + 40 = 65, 33 + 36 = 69 and 47 + 29 = 76.",
+    "diagnostic": {
+      "question": "Which step in finding the average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The equations",
+          "task": "Write the three sums with letters."
+        },
+        "recognition": {
+          "label": "Add them",
+          "task": "Count how often each number occurs.",
+          "card": "add-all-equations"
+        },
+        "concept": {
+          "label": "Divide",
+          "task": "First by 2, then by 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the three numbers from the average."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-cayley-contest-20": {
+    "practiceCard": "circle-basics",
+    "insight": "Find the whole figure and take the circle away.",
+    "check": "The shaded parts together are as large as the square.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The whole figure",
+          "task": "Add the square and four semicircles.",
+          "card": "circle-basics"
+        },
+        "concept": {
+          "label": "The circle",
+          "task": "Its diameter is the diagonal."
+        },
+        "carelessness": {
+          "label": "Radius of the semicircles",
+          "task": "It is 1, half of the side."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a rectangle with the sides 6 and 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-cayley-contest-22": {
+    "practiceCard": "distance-midpoint",
+    "insight": "Compare the distance of the centres with the radii first.",
+    "check": "On the other side the gap is 12 - (6 - 5) = 11, which is larger.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The centres",
+          "task": "Find how far apart they are.",
+          "card": "distance-midpoint"
+        },
+        "recognition": {
+          "label": "Inside or outside",
+          "task": "Compare 5 + 6 with 12."
+        },
+        "concept": {
+          "label": "The gap",
+          "task": "Look along the line through the centres."
+        },
+        "carelessness": {
+          "label": "Outside",
+          "task": "The circles don't lie next to each other."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if the second radius were 9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-cayley-contest-25": {
+    "practiceCard": "tangent-circles",
+    "insight": "The two tangents are mirror images in the line of centres.",
+    "check": "The distance from B = (3 + 2 * 1.732, 1) is (14.196 - 11.196 - 1)/2 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the line needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The centres",
+          "task": "Use the heights 3 and 1.",
+          "card": "tangent-circles"
+        },
+        "recognition": {
+          "label": "Symmetry",
+          "task": "Reflect the x-axis in the line of centres.",
+          "card": "common-tangent-lengths"
+        },
+        "concept": {
+          "label": "The intercept",
+          "task": "Use the distance from A to L.",
+          "card": "tangency-condition"
+        },
+        "carelessness": {
+          "label": "The angle",
+          "task": "L makes twice the angle of the line of centres."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for the radii 9 and 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-cayley-contest-1": {
+    "insight": "Multiply both terms in the bracket by 2.",
+    "check": "For x = 1: 5 + 10 = 15 = 7 + 8.",
+    "diagnostic": {
+      "question": "Which step in simplifying needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The bracket",
+          "task": "2 times 4 and 2 times x."
+        },
+        "concept": {
+          "label": "Like terms",
+          "task": "Add 5x and 2x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test two choices with x = 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-cayley-contest-2": {
+    "insight": "The square of a sum is not the sum of the squares.",
+    "check": "The difference is 2 * 2 * 3 = 12.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both parts",
+          "task": "Work out each bracket."
+        },
+        "carelessness": {
+          "label": "Not 0",
+          "task": "(2 + 3)^2 is 25, not 13."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find (4 + 7)^2 - (4^2 + 7^2) with the shortcut."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-cayley-contest-5": {
+    "practiceCard": "exponent-laws",
+    "insight": "Equal bases: add the exponents.",
+    "check": "1/4 * 1/2 * 1 * 2 * 4 = 1.",
+    "diagnostic": {
+      "question": "Which step in adding the exponents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One power",
+          "task": "Add all five exponents.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "The exponent 0",
+          "task": "2^0 is 1, not 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it from -3 to 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-cayley-contest-6": {
+    "practiceCard": "parallel-exterior-angles",
+    "insight": "An outer angle equals the sum of the two inner angles that are not next to it.",
+    "check": "The angle at E inside is 80 degrees, and 180 - 80 = 100.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parallel lines",
+          "task": "Move the 60 degrees down to D.",
+          "card": "parallel-exterior-angles"
+        },
+        "concept": {
+          "label": "The outer angle",
+          "task": "Add the angles at A and D."
+        },
+        "carelessness": {
+          "label": "Inside or outside",
+          "task": "80 is the inner angle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the angle BCE too."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-cayley-contest-8": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Turn both averages into totals.",
+    "check": "(54 + 14)/4 = 17.",
+    "diagnostic": {
+      "question": "Which step in finding the points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Before",
+          "task": "Multiply 3 by 18.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "After",
+          "task": "Multiply 4 by 17."
+        },
+        "carelessness": {
+          "label": "One less",
+          "task": "The average falls by 1 for all four games, so 18 - 4 = 14."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the points that would keep the average at 18."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-cayley-contest-9": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Go once around the point D.",
+    "check": "140 + 90 + 40 + 90 = 360.",
+    "diagnostic": {
+      "question": "Which step in finding y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The triangle",
+          "task": "Two sides are equal.",
+          "card": "isosceles-triangle"
+        },
+        "concept": {
+          "label": "Around D",
+          "task": "Subtract three angles from 360."
+        },
+        "carelessness": {
+          "label": "Right angles",
+          "task": "Each square has one at D."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the angle DCE for which y is 120."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-cayley-contest-10": {
+    "insight": "Write both results with n and set them equal.",
+    "check": "(9 - 5)/4 = 1 and (9 - 4)/5 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both results",
+          "task": "Subtract first, then divide."
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "Multiply across."
+        },
+        "carelessness": {
+          "label": "Brackets",
+          "task": "Multiply the 5 and the 4 as well."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 6 and 3 instead of 5 and 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-cayley-contest-12": {
+    "practiceCard": "percent-change",
+    "insight": "The second percent is of the new price.",
+    "check": "1.4 * 0.7 = 0.98.",
+    "diagnostic": {
+      "question": "Which step in finding the price needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Up",
+          "task": "Multiply by 1.4.",
+          "card": "percent-change"
+        },
+        "concept": {
+          "label": "Down",
+          "task": "Multiply by 0.7."
+        },
+        "carelessness": {
+          "label": "Not +10%",
+          "task": "40% and 30% are of different prices."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the changes in the other order."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-cayley-contest-18": {
+    "practiceCard": "midsegment-theorem",
+    "insight": "First the small triangle at the top, then half of it.",
+    "check": "AE is half of AG and EF is half of GC, so AEF is a quarter of AGC, which is half of ABC.",
+    "diagnostic": {
+      "question": "Which step in finding the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The midpoints",
+          "task": "Half the sides, a quarter of the area.",
+          "card": "midsegment-theorem"
+        },
+        "concept": {
+          "label": "Half of it",
+          "task": "AG is the axis of symmetry."
+        },
+        "carelessness": {
+          "label": "Half the area",
+          "task": "Half the sides do not give half the area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the fraction of the trapezoid EFCG."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-cayley-contest-20": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "With equal depths the two bases act like one base.",
+    "check": "40/13 is about 3.1, less than the height 8 of the second tank.",
+    "diagnostic": {
+      "question": "Which step in finding the depth needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The water",
+          "task": "Find its volume.",
+          "card": "prism-pyramid-volumes"
+        },
+        "concept": {
+          "label": "Both tanks",
+          "task": "Add the volumes with the same depth."
+        },
+        "carelessness": {
+          "label": "Radii",
+          "task": "They are squared before they are added."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if the second tank had the radius 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-cayley-contest-21": {
+    "practiceCard": "circle-basics",
+    "insight": "The arc gives the radius.",
+    "check": "Half of arc times radius: 1/2 * 2 pi * 4 = 4 pi.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The whole circle",
+          "task": "Multiply the arc by 4.",
+          "card": "circle-basics"
+        },
+        "concept": {
+          "label": "The sector",
+          "task": "Take a quarter of the area."
+        },
+        "carelessness": {
+          "label": "Arc or circumference",
+          "task": "2 pi is only a quarter of it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a sector of 60 degrees with the same arc."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-cayley-contest-24": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Look at the upright cut through both centres.",
+    "check": "9, 12, 15 is a right triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the height of the water needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The cut",
+          "task": "Find the distance of the centres sideways."
+        },
+        "starting": {
+          "label": "The right triangle",
+          "task": "The centres are 15 apart.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "The water",
+          "task": "Subtract both spheres.",
+          "card": "sphere-formulas"
+        },
+        "carelessness": {
+          "label": "The radius",
+          "task": "27 is the diameter of the cylinder."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with the smaller sphere at the bottom."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-cayley-contest-1": {
+    "insight": "Subtracting -3 adds 3.",
+    "check": "3 + 3 = 6.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The top",
+          "task": "Change the double sign."
+        },
+        "carelessness": {
+          "label": "Not 0",
+          "task": "3 - (-3) is not 3 - 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with -3 - 3 on top."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-cayley-contest-2": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Use the difference of two squares.",
+    "check": "289 - 225 = 64.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The factors",
+          "task": "Difference times sum.",
+          "card": "difference-of-squares"
+        },
+        "carelessness": {
+          "label": "Not (17 - 15)^2",
+          "task": "This would be 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a right triangle with these numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-cayley-contest-4": {
+    "insight": "You don't need the number itself.",
+    "check": "The number is 160, and a quarter of it is 40.",
+    "diagnostic": {
+      "question": "Which step in scaling the percent needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Compare",
+          "task": "See how 25% comes from 5%."
+        },
+        "concept": {
+          "label": "Multiply",
+          "task": "5 times 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find 15% of the number."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-cayley-contest-5": {
+    "insight": "Multiply first, then add.",
+    "check": "0.67 + 3.5 = 4.17.",
+    "diagnostic": {
+      "question": "Which step in computing the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The product",
+          "task": "Cancel before multiplying."
+        },
+        "concept": {
+          "label": "The sum",
+          "task": "Use sixths or decimals."
+        },
+        "carelessness": {
+          "label": "The order",
+          "task": "Don't add 7/2 to 4/9 first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how far the value is from 4.5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-cayley-contest-6": {
+    "practiceCard": "angle-chasing",
+    "insight": "All angles along the line ABC add up to 180 degrees.",
+    "check": "27 + 21 + 21 + 54 + 57 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The straight line",
+          "task": "Add all five angles.",
+          "card": "angle-chasing"
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "Subtract the known angles, then divide by 3."
+        },
+        "carelessness": {
+          "label": "3x or x",
+          "task": "81 is 3x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if 57 were 60."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-cayley-contest-7": {
+    "insight": "One quarter has no letter. It gives the common sum.",
+    "check": "3 * 75 - (69 + 66 + 36) = 225 - 171 = 54.",
+    "diagnostic": {
+      "question": "Which step in finding the letters needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The common sum",
+          "task": "Use the quarter with three numbers."
+        },
+        "concept": {
+          "label": "Each letter",
+          "task": "Subtract the two numbers next to it."
+        },
+        "carelessness": {
+          "label": "75",
+          "task": "This is the sum of a quarter, not the answer."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find x + y + z in one step."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-cayley-contest-8": {
+    "insight": "Go from the perimeter to the side, then to the area.",
+    "check": "4 * 15 = 60.",
+    "diagnostic": {
+      "question": "Which step in finding the side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The perimeter",
+          "task": "Three times 20."
+        },
+        "concept": {
+          "label": "The square",
+          "task": "Divide by 4, then square."
+        },
+        "carelessness": {
+          "label": "60",
+          "task": "This is the perimeter, not the area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a regular hexagon with the side 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-cayley-contest-10": {
+    "insight": "Work with the group that does not change.",
+    "check": "10/16 = 5/8.",
+    "diagnostic": {
+      "question": "Which step in finding the new number needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "What stays",
+          "task": "The number of boys."
+        },
+        "starting": {
+          "label": "Their part",
+          "task": "It is 3/8 of all."
+        },
+        "concept": {
+          "label": "The girls",
+          "task": "Subtract the two that are there already."
+        },
+        "carelessness": {
+          "label": "The total",
+          "task": "It grows, so 5/8 is not of 8 players."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 2/3 girls."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-cayley-contest-12": {
+    "insight": "Use the steps along the line.",
+    "check": "From C it is 3 down and 9 to the right: -3 + 9 = 6.",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The step",
+          "task": "Compare the two given points."
+        },
+        "concept": {
+          "label": "Go to height 1",
+          "task": "Start from the nearer point."
+        },
+        "carelessness": {
+          "label": "The direction",
+          "task": "Going up means going left here."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find where the line meets the y-axis."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-cayley-contest-13": {
+    "practiceCard": "trapezoid-parallelogram-areas",
+    "insight": "Subtract the two white triangles.",
+    "check": "DYBX is a parallelogram with the side 2 and the height 10: 2 * 10 = 20.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The white part",
+          "task": "Two equal right triangles."
+        },
+        "concept": {
+          "label": "Subtract",
+          "task": "From 100."
+        },
+        "timing": {
+          "label": "Another way",
+          "task": "Base DY and the distance to BX.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find AY so that the shaded area is 50."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-cayley-contest-14": {
+    "insight": "Find the length of 4 steps of Jim.",
+    "check": "One step of Jim is 0.375 m, and 24 * 0.375 = 9.",
+    "diagnostic": {
+      "question": "Which step in comparing the steps needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The common distance",
+          "task": "Three steps of Carly."
+        },
+        "concept": {
+          "label": "Jim's steps",
+          "task": "24 is 6 groups of 4."
+        },
+        "carelessness": {
+          "label": "Whose steps",
+          "task": "0.5 m belongs to Carly."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how many steps Carly needs for 9 metres."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-cayley-contest-17": {
+    "practiceCard": "circle-basics",
+    "insight": "A ring is the difference of two circles.",
+    "check": "The white rings have 3 pi and 7 pi, and 6 + 10 = 16.",
+    "diagnostic": {
+      "question": "Which step in finding the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The ring",
+          "task": "Subtract two circles.",
+          "card": "circle-basics"
+        },
+        "concept": {
+          "label": "The ratio",
+          "task": "Leave out pi and reduce."
+        },
+        "carelessness": {
+          "label": "Radii",
+          "task": "They are squared, so the rings differ in size."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the ratio if the two white rings were shaded."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-cayley-contest-20": {
+    "practiceCard": "break-even-plans",
+    "insight": "Find what is saved on each 100 km.",
+    "check": "238 * 1.68 = 399.84.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The saving",
+          "task": "Subtract the two rates and use the price."
+        },
+        "concept": {
+          "label": "How often",
+          "task": "Divide 400 by it.",
+          "card": "break-even-plans"
+        },
+        "carelessness": {
+          "label": "Per 100 km",
+          "task": "Multiply by 100 at the end."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the distance if gas costs 1.20 dollars per litre."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-cayley-contest-21": {
+    "practiceCard": "work-rates",
+    "insight": "From one meeting to the next they cover one lap together.",
+    "check": "24/56 + 24/42 = 3/7 + 4/7 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the lap time needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Between meetings",
+          "task": "Together they run one full lap."
+        },
+        "starting": {
+          "label": "Troye's part",
+          "task": "Divide 24 by 56."
+        },
+        "concept": {
+          "label": "The rest",
+          "task": "Daniella runs it in the same time.",
+          "card": "work-rates"
+        },
+        "carelessness": {
+          "label": "56 - 24",
+          "task": "Times can't be subtracted here."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it if they met every 21 seconds."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2022-chmmc-individual-1": {
     "practiceCard": "divisibility-rules",
     "insight": "X and Y(X) differ by a multiple of 98.",
