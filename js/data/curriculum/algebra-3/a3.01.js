@@ -70,7 +70,7 @@ In {{ref:e-same}} the two outer roots had product $1$, so they could never both 
 
 {{fig:nine}}
 
-The two breakpoints in {{ref:e-nine}} come from two different events, and a problem can hide either of them. At $t=6$ the two outer roots coincide, so two intermediate values merge into one. At $t=\frac{13}2$ an outer root reaches the edge $u=2$ of the range of the first dial, so its two preimages merge into one. Clearing denominators gives a quartic in $x$ in both cases, and only the second produces a repeated root in $x$.
+The two breakpoints in {{ref:e-nine}} come from two different events, and a problem can hide either of them. At $t=6$ the two outer roots coincide, so two intermediate values merge into one. At $t=\frac{13}2$ an outer root reaches the edge $u=2$ of the range of the first dial, so its two preimages merge into one. Clearing denominators gives a quartic in $x$, and in both cases it has repeated roots, but for different reasons: at $t=6$ the one remaining value of $u$ counts twice, and so do both roots $x$ that it gives, while at $t=\frac{13}2$ only the root at the edge is repeated.
 
 {{item:c-three}}
 

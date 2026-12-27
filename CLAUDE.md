@@ -50,7 +50,7 @@ The app is complete in its main parts: the cards, the twelve textbooks (live in 
 ## Cards, tags and topics
 
 - **One fact, one home.** A fact is written in full in one place; other places link to it.
-- **Before editing any card, reread CONVENTIONS §1 and §2.** A Key forms bullet is the maths, then ` — `, then a short lowercase gloss, never a paragraph. Every Key form is proved in Why it works.
+- **Before editing any card, reread CONVENTIONS §1 and §2.** A Key forms bullet is the maths, then ` — `, then a short lowercase gloss, never a paragraph. Every Key form is proved in Why it works, or quoted there with a source if its proof is beyond contest level.
 - **Every card has at least two practice problems:** linked contest problems, or else exercises in `extra-problems.js`. `gates.sh` fails otherwise. A new card follows the checklist in CONVENTIONS, "New cards are registered".
 - **A tag** on a problem is a formula, method or pattern card that it cites (`cards`, `alternateCards`). Tag a card only where the problem's route really uses it, never to give a new card a problem. A tag on a problem shared by an AMC 10 and an AMC 12 goes on both.
 - **Be critical, not passive.** When you tag or file a problem, look for errors and say so. If no card or topic really fits, or a strategy, tag, card or topic is wrong, fix it or add a row to `QUESTIONS.md`. Don't settle for the best-fitting tag.

@@ -143,10 +143,12 @@ A sign rule such as "replacing $\theta$ by $-\theta$ leaves the equation unchang
 
 Now intersect $r=\cos\theta$ and $r=\sin\theta$, two circles of diameter $1$ through the pole. Setting $\cos\theta=\sin\theta$ gives $\theta=\frac\pi4$, the point $\left(\frac{\sqrt2}2,\frac\pi4\right)$. But both circles also pass through the pole, the first at $\theta=\frac\pi2$ and the second at $\theta=0$. They meet there although no single $\theta$ puts both curves at the pole together. The pole is the extreme case of a point with many names.
 
-A point is on a polar curve when __some__ name of it satisfies the curve's equation. So the complete search for the common points of $r=f(\theta)$ and $r=g(\theta)$ has three parts:
+A point is on a polar curve when __some__ name of it satisfies the curve's equation. So when $f$ and $g$ repeat after a full turn, as sines and cosines of whole multiples of $\theta$ do, the complete search for the common points of $r=f(\theta)$ and $r=g(\theta)$ has three parts:
 - solve $f(\theta)=g(\theta)$: common points reached with the same name;
 - solve $f(\theta)=-g(\theta+\pi)$: common points that one curve reaches with the name $(r,\theta)$ and the other with $(-r,\theta+\pi)$;
 - check the pole: it is common exactly when each curve passes through it, at any angles.
+
+A curve that does not repeat, such as a spiral, needs $g(\theta+2k\pi)$ and $-g(\theta+\pi+2k\pi)$ for every whole number $k$ in the first two parts.
 
 {{item:ex-rose-meet}}
 
@@ -154,7 +156,7 @@ A point is on a polar curve when __some__ name of it satisfies the curve's equat
 
 The triangle with vertices $O$, $P=(r_1,\theta_1)$ and $Q=(r_2,\theta_2)$ (radii positive) has two sides $r_1$, $r_2$ and the included angle $|\theta_1-\theta_2|$, so by the area formula of Chapter G2.7
 $$[OPQ]=\tfrac12r_1r_2\left|\sin(\theta_1-\theta_2)\right|.$$
-A polygon that contains the pole is a fan of such triangles, one for each side, so its area is a sum of such terms. A regular $n$-gon with circumradius $R$ is $n$ congruent triangles: area $\frac12nR^2\sin\frac{2\pi}n$.
+A polygon around the pole is a fan of such triangles, one for each side, if every ray from the pole leaves it only once, as every convex polygon around the pole does. Then its area is a sum of such terms. A regular $n$-gon with circumradius $R$ is $n$ congruent triangles: area $\frac12nR^2\sin\frac{2\pi}n$.
 
 {{item:c-tri}}
 
@@ -194,7 +196,7 @@ The ellipse and the hyperbola were defined in Chapter G2.9 by two foci. That the
 
 A chord through the focus has its two pieces in the directions $\theta$ and $\theta+\pi$, of lengths $\frac{ed}{1+e\cos\theta}$ and $\frac{ed}{1-e\cos\theta}$. Their reciprocals add to a constant:
 $$\frac1{r(\theta)}+\frac1{r(\theta+\pi)}=\frac{1+e\cos\theta}{ed}+\frac{1-e\cos\theta}{ed}=\frac2{ed}.$$
-The constant $\ell=ed$ is the __semi-latus rectum__, the half-chord perpendicular to the axis at the focus ($\theta=\frac\pi2$). Every focal chord of a conic is cut by the focus into two pieces with harmonic mean $\ell$. In the Cartesian equation this fact is hidden; in polar form it takes one line.
+The constant $\ell=ed$ is the __semi-latus rectum__, the half-chord perpendicular to the axis at the focus ($\theta=\frac\pi2$). So the focus cuts every focal chord of an ellipse or a parabola into two pieces with harmonic mean $\ell$, and also every focal chord of a hyperbola with both ends on the same branch. (If the ends lie on different branches, one of the two radii is negative, and the statement holds only with that sign.) In the Cartesian equation this fact is hidden; in polar form it takes one line.
 
 Polar form is also the quickest way to find where a conic with a given focus and directrix meets a line through the focus, even when the conic is never written down.
 

@@ -248,7 +248,7 @@ tools/compare-pages.cjs        the app before and after a change, page by page: 
 tools/check-pages.js           browser check of pages: KaTeX errors, broken links, overflow, at 1280 and 375, light and dark
 tools/add-cards.py             inserts a batch of new cards with write-ups, examples and registrations
 tools/add-to-list.py           adds cards to a section of a built-in list and keeps its blurb's count true
-tools/add-problems.py          adds a contest round: tags, topics, ratings, answers, brief solutions and follow-ups
+tools/add-problems.py          adds a contest round, or finishes problems that are already in the app (--finish)
 tools/untagged.js              the next problems without a brief solution, newest paper first
 tools/curriculum/answer-rule.cjs  what a typed answer in a book must obey (check-chapters, check-matter)
 tools/check-twins.cjs          one question in two papers: unlinked copies, and copies filed differently
@@ -258,8 +258,25 @@ tools/practice-set.js          writes problem entries from a JSON file of edits
 tools/add-tag.js               adds a card to problems and to their AMC 10/12 twins
 tools/few-tags.js              problems by number of cards cited, with strategies and LIVE hints
 tools/practice-gaps.js         cards under two practice problems (--check is a gate)
+tools/check-problems.sh        the eleven quick problem-data checks; run it before merging problem data
+tools/import-live-ratings.py   takes LIVE's ratings for AMC, AIME and AHSME problems
+tools/hmmt-results.py          rates HMMT problems from the official solve counts
+tools/rescale-ratings.py       the one-time move of ten contests' estimates to the AMC scale (--undo puts them back)
+tools/fetch-live-statements.py fetches AMC and AIME statements and figures (with choice_layout.py and manual_statements.py)
+tools/fetch-answer-keys.py     imports the AMC and AIME answer keys, after matching the statements
+tools/statements/              turns contest papers into statements; see its README
+tools/build-problem-catalog.cjs builds the problem catalog and review guidance the app loads
+tools/build-problem-text-index.cjs builds the word index for finding a problem by its text
+tools/tree-audit.js            filings in the topic tree to look at by hand (also tree-risk-audit.cjs, tree-structure-report.cjs)
+tools/audit-problem-tags.py    tags whose card the problem's strategy never uses
+tools/live-gaps.js             problems whose LIVE concept names a card they don't cite
+tools/practice-card.js         the problems that cite a card (also practice-file.js, practice-scan.js)
+tools/build-cross-links.py     proposes links between cards inside the write-ups
+tools/sync-lab-versions.py     gives the lab pages the version numbers of index.html (bump-versions.py runs it)
 tools/live-cache/              LIVE's concept tags for every paper (hints only, never a source of tags)
 ```
+
+The other `tools/check-*.cjs` files each check one part of the app, most of them in a browser: the first lines of each file say what it covers, and `node tools/browser-checks.cjs` runs the browser ones.
 
 When to run a check is in CLAUDE.md, "Publish a change"; which check covers what is in CHECKS.md and CONVENTIONS §7. Each gate exits non-zero on a finding.
 

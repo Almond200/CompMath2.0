@@ -1445,7 +1445,7 @@ window.MATH_SECTIONS.push({
           when: String.raw`A sequence is given by consecutive values and is known or suspected to be polynomial, or a polynomial is pinned down by its values at equally spaced inputs and a further value is wanted.`,
           move: String.raw`Build the difference table, subtracting neighbors row after row until a row is constant; the number of rows is the degree, and extending the constant row and adding back up gives further values.`,
           uses: ["pascals-identity", "power-sums"],
-          latex: String.raw`\deg P = k \iff \Delta^k P \text{ is constant}`,
+          latex: String.raw`\deg P = k \iff \Delta^k P \text{ is a constant other than } 0`,
           description: String.raw`Finite differences are the discrete version of derivatives: the gaps $\Delta P(n) = P(n + 1) - P(n)$ between consecutive terms of a sequence, with $\Delta^k$ meaning $k$ rounds of differencing. Each round of differencing lowers the degree of a polynomial by one, so a polynomial is recognized, and evaluated anywhere, from a handful of consecutive values with no coefficients found.`,
           keywords: ["difference table", "constant differences", "extend sequence", "polynomial degree"],
           importance: "medium",

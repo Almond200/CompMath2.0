@@ -401,7 +401,9 @@ browsing; the figures stay. `profileParts` in `js/app.js` builds the shared part
 The owner's note on Lucas' Theorem and Odd Entries in a Row of Pascal's Triangle: the cards were
 "cool" but did not prove every idea they mentioned. The standard from now on: each Key form and
 each named corollary has an argument in Why it works (a lemma, the steps, the conclusion), or it
-is a cited theorem whose own card proves it. A long argument goes in a Full proof section. Short
+is a cited theorem whose own card proves it. A result whose proof is beyond contest level (Poncelet's
+closure theorem, the Descartes Circle Theorem, Zsigmondy's Theorem) may be quoted: Why it
+works then says that it is quoted, not proved, and names a source. A long argument goes in a Full proof section. Short
 paragraphs stay under 500 characters, so a proof is written as a sequence of short steps. The
 proof-depth pass over every card was done in step E (finished 2026-10-25).
 

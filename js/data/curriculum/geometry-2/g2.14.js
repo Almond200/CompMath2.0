@@ -211,7 +211,7 @@ using $A_2k=\sqrt{A_1A_2}$ and $A_2k^2=A_1$. For a circular frustum with radii $
 
 {{fig:frustum}}
 
-The formula needs only the two parallel faces and the distance between them, so it applies to any solid between two parallel planes whose faces are similar, also when the parallel planes are not the top and bottom.
+The formula needs only the two parallel faces and the distance between them, so it applies to any slice of a pyramid or a cone between two planes parallel to its base, also when the solid lies on its side and these faces are not its top and bottom. Two similar parallel faces are not enough by themselves: a slice of a ball has them too, and the formula fails there.
 
 {{item:ex-aime12}}
 

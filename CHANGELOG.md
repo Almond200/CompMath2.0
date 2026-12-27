@@ -2,6 +2,15 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**The rules for working on a problem put straight, and the mistakes of the rules audit repaired (Claude, 2026-12-27; asked for by the owner).** An audit of the documents, the textbooks, the cards and the answer keys found rules that disagreed and some wrong statements. No rating changed and no solution was written.
+- *One list of steps:* CONVENTIONS §11, "Finishing a problem", is the only list of what a new or edited problem needs, figures included. The other files link to it.
+- *One rule for ratings:* DIFFICULTY-RATINGS.md opens with it. A rating stays unless it is way off after two separate judgments. Ratings from LIVE and from official solve counts are never changed, only listed for the owner. The ten reference problems are gone.
+- *Checks:* `tools/check-problems.sh` runs eleven quick checks on the problem data (about ten seconds), before each merge of problem data.
+- *An honest register:* a finished problem records each step as done, not done or not needed, with the reason. 606 entries that called a rating reviewed, though nobody had judged it, now say "not judged yet". `tools/add-problems.py` asks for the figure and the rating by the same rule.
+- *Textbooks:* the Reflection Principle in C2.7.2 now asks for two points on the same side of the line, as its proof does. Wrong or incomplete sentences are repaired in A2.19.5, A2.20, A3.1.1, C3.6.3, G2.7.10, G2.8.1, G2.11.4, G2.11.5, G2.14.5, G3.3.1, G3.5.3 and N2.8.6. No answer changed.
+- *Cards:* wrong statements are repaired on 23 cards. The one in a formula box was the hyperbola on The Reflective Property of the Conics: a ray aimed at one focus reflects toward the other.
+- *Answers:* on 23 problems with two accepted answers, typing both is now right as well. Before, only one at a time was.
+
 **PUMaC 2016 to 2025: figures and topics reviewed (Claude, 2026-12-27; asked for by the owner).** The 157 problems with new brief solutions were compared with their solutions once more. 30 geometry problems without a printed figure (43 with copies) have one in Solution and topics. The ratings stay as they were: their judgment waits until the reference problems of the scale are settled, and the register says so. 20 problems (31 with copies) moved to better topics. All recorded computer checks were run again and hold; one side value in the record of 2020 A Algebra 8 is corrected. Follow-up tasks no longer show a card's internal name.
 
 **Every lesson lists only the cards it teaches (Claude, 2026-12-27; asked for by the owner).** Each of the 816 lessons was compared with the cards listed as taught there, and with cards it teaches but did not list.

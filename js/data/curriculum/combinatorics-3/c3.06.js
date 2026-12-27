@@ -139,7 +139,7 @@ A product formula can also be checked against a recursion. Section C3.4.2 drew a
 $$G_{a,b}(q)=\prod_{i=1}^a\frac{1-q^{b+i}}{1-q^i}.$$
 :::
 
-__Proof.__ Call the product $H_{a,b}$; then $H_{0,b}=1$ (an empty product) and $H_{a,0}=1$ (each factor is $1$). The factors $1-q^{b+i}$ with $2\le i\le a$ appear in both $H_{a,b}$ and $H_{a,b-1}$, so
+__Proof.__ Call the product $H_{a,b}$; then $H_{0,b}=1$ (an empty product) and $H_{a,0}=1$ (each factor is $1$). The factors $1-q^{b+i-1}$ with $2\le i\le a$ appear in both $H_{a,b}$ and $H_{a,b-1}$, so
 $$\begin{aligned}&H_{a,b}-H_{a,b-1}\\&\quad=\frac{\prod_{i=2}^a(1-q^{b+i-1})\cdot\bigl((1-q^{a+b})-(1-q^b)\bigr)}{\prod_{i=1}^a(1-q^i)}.\end{aligned}$$
 The last bracket is $q^b(1-q^a)$, and canceling $1-q^a$ leaves $q^b\prod_{i=1}^{a-1}\frac{1-q^{b+i}}{1-q^i}=q^bH_{a-1,b}$. So $H$ satisfies the recursion and the boundary values of $G$, and the two agree by induction on $a+b$. $\square$
 

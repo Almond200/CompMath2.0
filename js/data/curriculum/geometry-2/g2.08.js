@@ -53,7 +53,7 @@ The boundary case sits between the two. If $B=90^\circ$, the altitudes from $A$ 
 
 {{fig:center-angles}}
 
-The three angles are the quickest way to recognize a hidden center. A point inside a triangle that sees $BC$ under $90^\circ+\frac A2$ and lies on the bisector of $A$ is the incenter; four points such as $B$, $C$, $H$ and the reflection of $H$ in $BC$ lie on a circle because their angles are supplementary.
+The three angles are the quickest way to recognize a hidden center. A point inside a triangle that sees $BC$ under $90^\circ+\frac A2$ and lies on the bisector of $A$ is the incenter; the reflection of $H$ in $BC$ lies on the circle through $A$, $B$ and $C$, because it sees $BC$ under $180^\circ-A$ from the side opposite $A$.
 
 {{item:c-bhc}}
 

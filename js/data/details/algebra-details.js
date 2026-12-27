@@ -1148,7 +1148,7 @@ Minimization questions in two or three free variables usually end as a sum of sq
 "abs-triangle-inequality": String.raw`
 ## Key forms
 - $|a + b| \le |a| + |b|$ — the triangle inequality, with equality exactly when the terms point the same way
-- $|a - b| \ge \big||a| - |b|\big|$ — the reverse form, with equality when they point opposite ways
+- $|a - b| \ge \big||a| - |b|\big|$ — the reverse form, again with equality exactly when $a$ and $b$ point the same way
 - for $|z| = r$: $\big||w| - r\big| \le |z - w| \le |w| + r$ — the range of a distance from a fixed point to a point on a circle
 
 ## Conditions
@@ -1157,7 +1157,7 @@ It holds for real numbers, complex numbers, and vectors. "Pointing the same way"
 ## Why it works
 For real or complex numbers, square both sides: $|a + b|^2 = |a|^2 + 2\operatorname{Re}(a\bar b) + |b|^2 \le |a|^2 + 2|a||b| + |b|^2$, because $\operatorname{Re}(a\bar b) \le |a\bar b|$, with equality exactly when $a\bar b$ is a nonnegative real, that is, when $a$ and $b$ point the same way. For vectors the same expansion uses $u \cdot v \le |u||v|$.
 
-The reverse form comes from the first applied to $a = (a - b) + b$: $|a| \le |a - b| + |b|$, so $|a| - |b| \le |a - b|$, and swapping $a$ and $b$ gives $|b| - |a| \le |a - b|$. The circle bounds are both forms with $a = z$ and $b = w$.
+The reverse form comes from the first applied to $a = (a - b) + b$: $|a| \le |a - b| + |b|$, so $|a| - |b| \le |a - b|$, and swapping $a$ and $b$ gives $|b| - |a| \le |a - b|$. For equality, square again: $|a - b|^2 = |a|^2 - 2\operatorname{Re}(a\bar b) + |b|^2$ equals $(|a| - |b|)^2$ exactly when $\operatorname{Re}(a\bar b) = |a||b|$, the same condition as before. The circle bounds are both forms with $a = z$ and $b = w$.
 
 Geometrically it says that a detour through a third point cannot be shorter than the direct path: the side of a triangle is at most the sum of the other two, and at least their difference.
 
@@ -2111,7 +2111,7 @@ A constant pair sum means the graph of $f$ is symmetric about the point $\left(\
 
 ## Common traps
 - Miscounting the pairs when there is a middle term, or double-counting it.
-- Pairing about the wrong center, for example pairing $k$ with $n - k$ when the sum runs from $0$ to $n$.
+- Pairing about the wrong center, for example pairing $k$ with $n - k$ when the sum runs from $1$ to $n$, where $k$ belongs with $n + 1 - k$.
 - Assuming the pair sum is constant without computing $f(x) + f(1 - x)$ in general.
 - Missing a pairing that is multiplicative, such as $\tan k^\circ \tan(90 - k)^\circ = 1$, rather than additive.
 
@@ -3527,7 +3527,7 @@ An olympiad tool for symmetric inequalities in three variables; it settles where
 ## Key forms
 - $n = 3q + r$: the maximum product is $3^q$ for $r = 0$, $4 \cdot 3^{q-1}$ for $r = 1$, and $2 \cdot 3^q$ for $r = 2$ — the best integer split uses as many $3$'s as possible
 - never a $1$, and at most two $2$'s — the two local rules behind the formula
-- for real parts with a fixed sum $s$ and $k$ parts, the product is largest when all parts equal $\frac sk$, and the best $k$ makes the parts nearest to $e \approx 2.718$
+- for real parts with a fixed sum $s$ and $k$ parts, the product is largest when all parts equal $\frac sk$, and the best $k$ is one of the two whole numbers beside $\frac se$, which makes the parts close to $e \approx 2.718$
 
 ## Conditions
 The parts are positive integers adding to $n \ge 2$; for $n = 1$ the single part $1$ gives product $1$, and the $r = 1$ line, which needs $q \ge 1$, does not apply. For parts restricted to be at least $2$, or to a fixed count, the rule changes and the equal-parts principle is used directly.
@@ -3537,7 +3537,7 @@ Take a split with the largest product and look at its parts. A $1$ is wasteful: 
 
 Three $2$'s lose to two $3$'s, which have the same sum $6$ but $8 \lt 9$, so there are at most two $2$'s. The count of $2$'s is then forced by $n \bmod 3$: none when $r = 0$, two when $r = 1$ (that is, $4 \cdot 3^{q-1}$), and one when $r = 2$.
 
-For real parts, AM–GM makes $k$ parts with sum $s$ best when all equal $\frac sk$, giving $\left(\frac sk\right)^k$. As a function of a real $k$ this peaks where $\frac sk = e$, which explains why $3$, the integer nearest $e \approx 2.718$, is the best integer part.
+For real parts, AM–GM makes $k$ parts with sum $s$ best when all equal $\frac sk$, giving $\left(\frac sk\right)^k$. As a function of a real $k$ this rises until $\frac sk = e$ and falls afterward, so the best whole $k$ is one of the two beside $\frac se$; both have to be tried. It also explains why $3$, the integer nearest $e \approx 2.718$, is the best integer part.
 
 ## Useful observations
 - Writing $n = 3q + r$ gives the split at once: $r = 0$ gives $3^q$; $r = 1$ gives $4 \cdot 3^{q-1}$, since a leftover $1$ and a $3$ become a $4$ (or two $2$'s); $r = 2$ gives $2 \cdot 3^q$.
@@ -3837,7 +3837,7 @@ An AIME and olympiad trigonometry gem: recognizing the equal spacing turns an in
 - $\alt{\sum_{k=0}^{n-1}2^k\tan(2^k\theta) = \cot\theta - 2^n\cot(2^n\theta)}{\tan\theta + 2\tan2\theta + \cdots + 2^{n-1}\tan(2^{n-1}\theta) = \cot\theta - 2^n\cot(2^n\theta)}$
 
 ## Conditions
-The angles double at each term. For an infinite sum, a limit is taken, with $2^n\cot(2^n\theta) \to 0$ when $\theta$ is small enough.
+The angles double at each term, and no angle in the sum may be a multiple of $90^\circ$. The doubling sums have no limit as $n$ grows; an infinite sum converges when the angle halves instead, as in $\frac12\tan\frac\theta2 + \frac14\tan\frac\theta4 + \cdots = \frac1\theta - \cot\theta$ with $\theta$ in radians.
 
 ## Why it works
 Both identities fall out of the double-angle formulas. For the first,
@@ -3845,6 +3845,8 @@ $$\cot\theta - \cot 2\theta = \frac{\cos\theta}{\sin\theta} - \frac{\cos 2\theta
 For the second, $2\cot 2\theta = \frac{\cos^2\theta - \sin^2\theta}{\sin\theta\cos\theta} = \cot\theta - \tan\theta$.
 
 Multiplying the second by $2^k$ at the angle $2^k\theta$ gives $2^k\tan(2^k\theta) = 2^k\cot(2^k\theta) - 2^{k+1}\cot(2^{k+1}\theta)$, and summing over $k = 0, \ldots, n - 1$ cancels everything but $\cot\theta - 2^n\cot(2^n\theta)$.
+
+In the halving version the same step reads $\frac{1}{2^k}\tan\frac{\theta}{2^k} = \frac{1}{2^k}\cot\frac{\theta}{2^k} - \frac{1}{2^{k-1}}\cot\frac{\theta}{2^{k-1}}$, so the first $n$ terms add to $\frac{1}{2^n}\cot\frac{\theta}{2^n} - \cot\theta$. Since $x\cot x \to 1$ as $x \to 0$, the first part tends to $\frac1\theta$.
 
 ## Useful observations
 - When a sum has terms like $\csc 2^k\theta$ or $2^k\tan(2^k\theta)$, each is replaced by its cotangent difference and the sum telescopes.
@@ -4160,7 +4162,7 @@ The figure shows both bounds as lines. The upper bound is the tangent to $y = \s
 - Using the lower bound $a + \frac{b}{2a + 1}$ when $b > 2a + 1$, where $a$ was not the right integer.
 - Forgetting that $a + \frac{b}{2a}$ always overestimates, which decides close comparisons the wrong way.
 - Rounding intermediate results too early, which wastes the digits the refinement gains.
-- Choosing $a$ above the root, which makes $b$ negative and flips the direction of both bounds.
+- Choosing $a$ above the root, which makes $b$ negative: $a + \frac{b}{2a}$ is still too large, and $a + \frac{b}{2a + 1}$ is then too large as well, so it is no lower bound.
 
 ## Contest profile
 A MATHCOUNTS and AMC skill for nearest-integer and comparison questions, and a supporting step in AIME floor problems involving $\sqrt{n^2 + k}$.

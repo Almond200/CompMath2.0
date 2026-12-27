@@ -210,7 +210,7 @@ The first is zero exactly when $\frac{u-v}2=k\pi$ or $\frac{u+v}2=\frac\pi2+k\pi
     "A2.19.5": {
       body: String.raw`An angle is often known through a ratio: a slope, the components of a vector, a cosine from the dot product or the law of cosines, a sine from the law of sines. The inverse functions name it, but each names an angle in its own principal range, and the angle wanted may lie elsewhere.
 
-__Slopes.__ A line with slope $m$ makes the angle $\arctan m$, in $\left(-\frac\pi2,\frac\pi2\right)$, with the positive $x$-axis: its inclination.
+__Slopes.__ A line with slope $m$ makes the angle $\arctan m$, in $\left(-\frac\pi2,\frac\pi2\right)$, with the positive $x$-axis. For $m\ge0$ this is the inclination of A2.16.6; for $m<0$ the inclination is $\arctan m+\pi$, the same line named by its other direction.
 
 :::theorem thm-lines | The angle between two lines | ; angle between two lines
 Two lines with slopes $m_1\ne m_2$ and $m_1m_2\ne-1$ meet at an acute angle $\theta$ with
@@ -218,7 +218,7 @@ $$\tan\theta=\left|\frac{m_2-m_1}{1+m_1m_2}\right|.$$
 If $m_1m_2=-1$, they are perpendicular.
 :::
 
-__Proof.__ Let $\alpha=\arctan m_1$ and $\beta=\arctan m_2$ be the inclinations ({{ref:fig:lines}}). The angles between the lines are $|\beta-\alpha|$ and $\pi-|\beta-\alpha|$, whose tangents are $\pm\tan(\beta-\alpha)=\pm\frac{m_2-m_1}{1+m_1m_2}$ (A2.16.6); the acute one has the positive tangent. If $m_1m_2=-1$, then $\cos(\beta-\alpha)=\cos\alpha\cos\beta\,(1+m_1m_2)=0$, as in the proof of {{ref:thm-atan}}. $\square$
+__Proof.__ Let $\alpha=\arctan m_1$ and $\beta=\arctan m_2$ be the angles that the lines make with the positive $x$-axis ({{ref:fig:lines}}). The angles between the lines are $|\beta-\alpha|$ and $\pi-|\beta-\alpha|$, whose tangents are $\pm\tan(\beta-\alpha)=\pm\frac{m_2-m_1}{1+m_1m_2}$ (A2.16.6); the acute one has the positive tangent. If $m_1m_2=-1$, then $\cos(\beta-\alpha)=\cos\alpha\cos\beta\,(1+m_1m_2)=0$, as in the proof of {{ref:thm-atan}}. $\square$
 
 {{fig:lines}}
 
@@ -573,7 +573,7 @@ $$\tan\theta=\frac{\sin\varphi}{1+\cos\varphi}=\frac{\frac35}{\frac95}=\frac13.$
       kind: "practice",
       problem: String.raw`Find both slopes $m$ for which the line $y=mx$ makes an angle of $45^\circ$ with the line $y=2x$.`,
       answer: "-3,1/3", prompt: "Enter all values, separated by commas.",
-      solution: String.raw`By {{ref:thm-lines}}, $\left|\frac{m-2}{1+2m}\right|=1$ ({{ref:fig:p-slopes}}). Either $m-2=1+2m$, giving $m=-3$, or $m-2=-1-2m$, giving $m=\frac13$. Check with inclinations: $\arctan2\approx63.4^\circ$ and $\arctan\frac13\approx18.4^\circ$ differ by $45^\circ$, while $\arctan(-3)\approx-71.6^\circ$ differs from $63.4^\circ$ by $135^\circ$, so those lines also meet at $45^\circ$.
+      solution: String.raw`By {{ref:thm-lines}}, $\left|\frac{m-2}{1+2m}\right|=1$ ({{ref:fig:p-slopes}}). Either $m-2=1+2m$, giving $m=-3$, or $m-2=-1-2m$, giving $m=\frac13$. Check with the angles: $\arctan2\approx63.4^\circ$ and $\arctan\frac13\approx18.4^\circ$ differ by $45^\circ$, while $\arctan(-3)\approx-71.6^\circ$ differs from $63.4^\circ$ by $135^\circ$, so those lines also meet at $45^\circ$.
 
 {{fig:p-slopes}}`
     },

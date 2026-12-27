@@ -209,7 +209,7 @@ The same idea works for equations that are not linear in $x$ and $y$ separately,
       body: String.raw`This section reuses the shift of Section N2.8.1 for unequal numerators and for counting questions.
 
 For $\frac ax+\frac by=c$ with positive integers $a,b,c$, multiply by $xy$ and then by $c$:
-$$\begin{aligned}&cxy-bcx-acy=0\\&\quad\iff(cx-a)(cy-b)=ab.\end{aligned}$$
+$$\begin{aligned}&c^2xy-bcx-acy=0\\&\quad\iff(cx-a)(cy-b)=ab.\end{aligned}$$
 The new unknowns $cx-a$ and $cy-b$ must be divisors of $ab$, but not every divisor pair works: $cx-a\equiv-a\pmod c$ and $cy-b\equiv-b\pmod c$. So the method is the same as in {{ref:thm-recip}}, with two extra checks.
 
 1. __Signs.__ For positive $x,y$: $\frac ax<c$, so $cx-a>0$, and likewise $cy-b>0$. Only positive divisor pairs remain.
