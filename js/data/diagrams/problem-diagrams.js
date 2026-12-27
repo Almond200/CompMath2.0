@@ -10293,4 +10293,19 @@
     const pts = { X: [-4.4, 0], X2: [2.6, 0], Y: [0, -2.4], Y2: [0, 4.4], M: [-1, 1], O: [0, 0] };
     return planeFig({ pts, quiet: ["X", "X2", "Y", "Y2"], names: { M: "(-1, 1)" }, place: { M: [-26, -6], O: [12, 16] }, circles: [[[-1, 1], 2 * Math.SQRT2, ACC, 2.2]], segs: [["X", "X2", FNT, 1.4], ["Y", "Y2", FNT, 1.4]], cap: "The circle and the origin O.", ok: eq((1 + 1) ** 2 + (-1 - 1) ** 2, 8) }, 310, 310, 16);
   })();
+
+  // ---- Columbus State 2017 to 2021 --------------------------------------------------------------
+  PROB["2017-columbus-state-tournament-9"] = (() => {
+    const pts = { X: [-1.2, 0], X2: [4.6, 0], Y: [0, -5], Y2: [0, 1.6], P: [-0.6, -4.8], Q: [4.05, 1.4] };
+    return planeFig({ pts, quiet: Object.keys(pts), segs: [["X", "X2", FNT, 1.4], ["Y", "Y2", FNT, 1.4], ["P", "Q", ACC, 2.2]], cap: "The line x/3 − y/4 = 1 and the axes.", ok: eq(-0.6 / 3 + 4.8 / 4, 1) && eq(4.05 / 3 - 1.4 / 4, 1) }, 320, 320, 16);
+  })();
+  PROB["2017-columbus-state-tournament-17"] = (() => {
+    const pts = { X: [-3, 0], X2: [3, 0], Y: [0, -1.6], Y2: [0, 1.6] }, ring = [];
+    for (let i = 0; i < 72; i++) { const t = i * Math.PI / 36; pts["e" + i] = [Math.sqrt(5) * Math.cos(t), Math.sin(t)]; ring.push("e" + i); }
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [[ring.join(" "), ACC, "none", 2.2]], segs: [["X", "X2", FNT, 1.4], ["Y", "Y2", FNT, 1.4]], cap: "The ellipse x² + 5y² = 5.", ok: ring.every(k => eq(pts[k][0] ** 2 + 5 * pts[k][1] ** 2, 5)) }, 380, 220, 16);
+  })();
+  PROB["2020-columbus-state-tournament-8"] = (() => {
+    const pts = { X: [-5, 0], X2: [5, 0], Y: [0, -4], Y2: [0, 4], P: [4, 0], Q: [0, 3], R: [-4, 0], S: [0, -3] };
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["P Q R S", ACC, "none", 2.2]], segs: [["X", "X2", FNT, 1.4], ["Y", "Y2", FNT, 1.4]], cap: "The graph of |3x| + |4y| = 12.", ok: ["P", "Q", "R", "S"].every(k => eq(Math.abs(3 * pts[k][0]) + Math.abs(4 * pts[k][1]), 12)) }, 360, 300, 16);
+  })();
 })();

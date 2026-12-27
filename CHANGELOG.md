@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Columbus State 2017 to 2021 have solutions (Claude, 2026-12-27; asked for by the owner).** The last 103 problems of the Columbus State tournaments that had no solution now have a short one that a student can follow, a check, and a Mark your mistake follow-up. With them every Columbus State problem has a solution. One problem text was repaired, and three problems got a drawing.
+
 **Solutions for UMD Part I 1998 to 2017 (Claude, 2026-12-27; asked for by the owner).** All 214 problems of these years that had no solution now have a short solution with hints, a check and a next question. 23 of them have a figure. Two stored statements had lost a detail and were corrected: 2000 Problem 1 (parentheses in two choices) and 2001 Problem 6 (one word). No rating changed.
 
 **Columbus State 2014 to 2016 have solutions (Claude, 2026-12-27; asked for by the owner).** The 81 problems of the 2014, 2015 and 2016 Columbus State tournaments that had no solution now have a short one that a student can follow, a check, and a Mark your mistake follow-up. One problem without a right choice no longer counts in Practice, and four problems got a drawing.

@@ -29723,11 +29723,11 @@
     ],
     "2020 Columbus State Tournament, Problem 7": [
       1560,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): count the 2s place by place up to each candidate."
+      "Author estimate: count by hundreds."
     ],
     "2020 Columbus State Tournament, Problem 8": [
       1270,
-      "Solved again on 2026-12-24 and rated against AMC problems. Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): a rhombus with diagonals 8 and 6: 24."
+      "Author estimate: one rhombus."
     ],
     "2020 Columbus State Tournament, Problem 9": [
       1370,
@@ -29739,15 +29739,15 @@
     ],
     "2020 Columbus State Tournament, Problem 11": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): count triples in arithmetic progression among 1 to 8 over C(8, 3)."
+      "Author estimate: two outer numbers of one kind."
     ],
     "2020 Columbus State Tournament, Problem 12": [
       1790,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): f(n) = n^3 - (n - 1)^3 = 3n^2 - 3n + 1, so abc = -9."
+      "Author estimate: subtract neighboring sums."
     ],
     "2020 Columbus State Tournament, Problem 13": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): substitute u = x^2 + x - 1 and solve the radical equation."
+      "Author estimate: one common factor."
     ],
     "2020 Columbus State Tournament, Problem 14": [
       1990,
@@ -29755,7 +29755,7 @@
     ],
     "2020 Columbus State Tournament, Problem 15": [
       1790,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): log(x^2 + 1) starts above log_3 x, and log_3 x grows faster for large x, so the graphs cross; count the crossings."
+      "Author estimate: one falling function."
     ],
     "2020 Columbus State Tournament, Problem 16": [
       1790,
@@ -29767,11 +29767,11 @@
     ],
     "2020 Columbus State Tournament, Problem 18": [
       1560,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): square: 1 - sin 2x = 1/9, so sin 2x = 8/9."
+      "Author estimate: one square."
     ],
     "2020 Columbus State Tournament, Problem 19": [
       1460,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): odd numbers of eggs each day: the total is a square of the number of days."
+      "Author estimate: a sum of odd numbers."
     ],
     "2020 Columbus State Tournament, Problem 20": [
       1560,
@@ -29779,11 +29779,11 @@
     ],
     "2020 Columbus State Tournament, Problem 21": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the repeating continued fraction x = 1 + 1/(2 + 1/x) gives a quadratic."
+      "Author estimate: the fraction contains itself."
     ],
     "2020 Columbus State Tournament, Problem 22": [
       1460,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): f(0) = 1 and f(n) = 3^n: (3^10 - 1)/2 = 29524."
+      "Author estimate: powers of 3."
     ],
     "2020 Columbus State Tournament, Problem 23": [
       1560,
@@ -29807,7 +29807,7 @@
     ],
     "2020 Columbus State Tournament, Problem 28": [
       2200,
-      "Solved again on 2026-12-24 and rated against AMC problems. Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): each step needs sqrt(n^2 - x) inside the previous domain; follow the intervals until empty."
+      "Author estimate: one domain after another."
     ],
     "2020 Columbus State Tournament, Problem 29": [
       2100,
@@ -29831,11 +29831,11 @@
     ],
     "2020 Columbus State Tournament, Problem 35": [
       2170,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): f(1) and f(i) real fix the imaginary parts of alpha and beta; minimize the moduli."
+      "Author estimate: two conditions on the parts."
     ],
     "2020 Columbus State Tournament, Problem 37": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): multiply by 1 - 1/2: the product of (1 + 1/2^(2^n)) telescopes to 2(1 - 1/2^(2^11))."
+      "Author estimate: one extra factor."
     ],
     "2020 Columbus State Tournament, Problem 38": [
       2170,
@@ -29847,11 +29847,11 @@
     ],
     "2020 Columbus State Tournament, Problem 40": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): opposite pyramids on parallel faces sum to a third of the cube: pair the given volumes."
+      "Author estimate: opposite faces belong together."
     ],
     "2020 Columbus State Tournament, Problem 41": [
       1990,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): 1/x - 1/y = 1/2020 becomes (2020 - x)(2020 + y) = 2020^2; count factor pairs."
+      "Author estimate: one factoring trick."
     ],
     "2020 Columbus State Tournament, Problem 42": [
       2100,
@@ -29859,7 +29859,7 @@
     ],
     "2020 Columbus State Tournament, Problem 43": [
       2240,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): 1/(x + 1) = a/(a + b + c), so the three sum to 1; expand to get xyz."
+      "Author estimate: one hidden sum."
     ],
     "2020 Columbus State Tournament, Problem 44": [
       1790,
@@ -29867,7 +29867,7 @@
     ],
     "2020 Columbus State Tournament, Problem 45": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): ED = 9 times 5/12 = 15/4; the center's offsets from E give R^2."
+      "Author estimate: two chords."
     ],
     "2020 Columbus State Tournament, Problem 46": [
       2100,
@@ -29875,11 +29875,11 @@
     ],
     "2020 Columbus State Tournament, Problem 48": [
       2330,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the sum of cube roots vanishes when x is the average-like value forced by Vieta: M/N."
+      "Author estimate: three cube roots with the sum 0."
     ],
     "2020 Columbus State Tournament, Problem 50": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): they meet when their times differ by at most 5 minutes: 1 - (55/60)^2."
+      "Author estimate: the classic square."
     ],
     "2019 Columbus State Tournament, Problem 1": [
       1460,
@@ -29891,7 +29891,7 @@
     ],
     "2019 Columbus State Tournament, Problem 3": [
       1500,
-      "Solved again on 2026-12-24 and rated against AMC problems. Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): 2d + 5q = 400 needs q even, from 2 to 78: 39 ways."
+      "Author estimate: one equation in whole numbers."
     ],
     "2019 Columbus State Tournament, Problem 4": [
       1560,
@@ -29915,7 +29915,7 @@
     ],
     "2019 Columbus State Tournament, Problem 9": [
       1560,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the sum of absolute values is piecewise linear with its minimum 4 reached on an interval or at points."
+      "Author estimate: one smallest value."
     ],
     "2019 Columbus State Tournament, Problem 10": [
       1790,
@@ -29923,7 +29923,7 @@
     ],
     "2019 Columbus State Tournament, Problem 11": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): cos^2 k + cos^2(90 - k) = 1 pairs the terms."
+      "Author estimate: pairs that add to 1."
     ],
     "2019 Columbus State Tournament, Problem 13": [
       1790,
@@ -29931,7 +29931,7 @@
     ],
     "2019 Columbus State Tournament, Problem 14": [
       1560,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): six consecutive integers summing to 2019 give a1; evaluate the combination."
+      "Author estimate: differences only."
     ],
     "2019 Columbus State Tournament, Problem 15": [
       2100,
@@ -29959,15 +29959,15 @@
     ],
     "2019 Columbus State Tournament, Problem 21": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): x + 1/x is least when x = (a + b)/(a - b) is near 1: b as large as possible with a = b + 1."
+      "Author estimate: one ratio."
     ],
     "2019 Columbus State Tournament, Problem 22": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): count perfect powers up to the bound by inclusion-exclusion over exponents."
+      "Author estimate: a careful list."
     ],
     "2019 Columbus State Tournament, Problem 23": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the last ball drawn decides which color ran out first; by symmetry it is red with chance 5/8."
+      "Author estimate: look at the very last ball."
     ],
     "2019 Columbus State Tournament, Problem 24": [
       1990,
@@ -29987,7 +29987,7 @@
     ],
     "2019 Columbus State Tournament, Problem 28": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): replace x by -x and solve the pair of equations for f(x)."
+      "Author estimate: two equations for two values."
     ],
     "2019 Columbus State Tournament, Problem 29": [
       1890,
@@ -29999,11 +29999,11 @@
     ],
     "2019 Columbus State Tournament, Problem 31": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): eliminate alpha using the double-angle forms of the two equations."
+      "Author estimate: square and add."
     ],
     "2019 Columbus State Tournament, Problem 32": [
       1790,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): max(t, 1 - t) is uniform on [1/2, 1]: expectation 3/4."
+      "Author estimate: one average."
     ],
     "2019 Columbus State Tournament, Problem 35": [
       2100,
@@ -30011,7 +30011,7 @@
     ],
     "2019 Columbus State Tournament, Problem 37": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): cos x is a root of t^2 - t - 1, so cos 2x = 2 cos^2 x - 1 satisfies a matching quadratic."
+      "Author estimate: one new quadratic."
     ],
     "2019 Columbus State Tournament, Problem 38": [
       2100,
@@ -30019,7 +30019,7 @@
     ],
     "2019 Columbus State Tournament, Problem 41": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): write 2019 greedily as non-consecutive Fibonacci numbers."
+      "Author estimate: always the largest one."
     ],
     "2019 Columbus State Tournament, Problem 42": [
       2100,
@@ -30039,7 +30039,7 @@
     ],
     "2019 Columbus State Tournament, Problem 48": [
       2240,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the semicircles' chords and the given segments relate by power of a point at E and F."
+      "Author estimate: one radius from two circles."
     ],
     "2019 Columbus State Tournament, Problem 49": [
       2170,
@@ -30047,23 +30047,23 @@
     ],
     "2019 Columbus State Tournament, Problem 50": [
       2170,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the folds send A and D to a common point P; the right triangles from the folds fix the trapezoid."
+      "Author estimate: two right triangles."
     ],
     "2018 Columbus State Tournament, Problem 1": [
       980,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): 2018 = 2 times 1009: 4 divisors."
+      "Author estimate: two primes."
     ],
     "2018 Columbus State Tournament, Problem 2": [
       980,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): 44^2 = 1936 and 45^2 = 2025: 44."
+      "Author estimate: one square root."
     ],
     "2018 Columbus State Tournament, Problem 3": [
       1370,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): gcf times lcm equals the product of the two numbers."
+      "Author estimate: one identity."
     ],
     "2018 Columbus State Tournament, Problem 4": [
       1370,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): a volume growing by 1/7 shrinks back by (1/7)/(8/7) = 1/8."
+      "Author estimate: the base changes."
     ],
     "2018 Columbus State Tournament, Problem 5": [
       1460,
@@ -30099,7 +30099,7 @@
     ],
     "2018 Columbus State Tournament, Problem 13": [
       1260,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): 8^k cycles 8, 4, 2, 6 with period 4, and 2018 is 2 mod 4: 4."
+      "Author estimate: one cycle."
     ],
     "2018 Columbus State Tournament, Problem 14": [
       1690,
@@ -30119,7 +30119,7 @@
     ],
     "2018 Columbus State Tournament, Problem 18": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): ab = 351 - a - b gives (a + 1)(b + 1) = 352 with both at most 26."
+      "Author estimate: one factoring trick."
     ],
     "2018 Columbus State Tournament, Problem 19": [
       1690,
@@ -30127,7 +30127,7 @@
     ],
     "2018 Columbus State Tournament, Problem 20": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): substitute u, v for the cube roots; the equation becomes a quadratic in their ratio."
+      "Author estimate: one ratio."
     ],
     "2018 Columbus State Tournament, Problem 21": [
       1890,
@@ -30139,11 +30139,11 @@
     ],
     "2018 Columbus State Tournament, Problem 23": [
       1990,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): lcm 60 needs a 4, a 5, and a 3 or 6 among the three dice: count the ordered triples."
+      "Author estimate: two sets of numbers."
     ],
     "2018 Columbus State Tournament, Problem 24": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): walking speeds on still, up and down escalators give the times by adding speeds."
+      "Author estimate: average of two speeds."
     ],
     "2018 Columbus State Tournament, Problem 25": [
       1690,
@@ -30159,7 +30159,7 @@
     ],
     "2018 Columbus State Tournament, Problem 28": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): x1 + x2 = 1 and x1 x2 = m: express x1^5 + x2^5 in m and solve."
+      "Author estimate: a power sum."
     ],
     "2018 Columbus State Tournament, Problem 29": [
       1690,
@@ -30171,11 +30171,11 @@
     ],
     "2018 Columbus State Tournament, Problem 31": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the largest powers of 7 and 13 dividing the factorial."
+      "Author estimate: two counts."
     ],
     "2018 Columbus State Tournament, Problem 32": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): take log base 100 of both terms; the two terms turn out equal."
+      "Author estimate: two equal powers."
     ],
     "2018 Columbus State Tournament, Problem 33": [
       2100,
@@ -30187,7 +30187,7 @@
     ],
     "2018 Columbus State Tournament, Problem 35": [
       1790,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): (sec x - tan x)(sec x + tan x) = 1 gives sec x + tan x = 2; add to find sec x."
+      "Author estimate: one identity."
     ],
     "2018 Columbus State Tournament, Problem 36": [
       1790,
@@ -30207,11 +30207,11 @@
     ],
     "2018 Columbus State Tournament, Problem 40": [
       2170,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): BD = BC makes equal arcs; Ptolemy on ABCD with the given lengths gives AD."
+      "Author estimate: two triangles with one equation."
     ],
     "2018 Columbus State Tournament, Problem 41": [
       1990,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): each corner triangle takes (3/4)(1/4) of ABC: DEF is 1 - 9/16 = 7/16 of it."
+      "Author estimate: three equal corners."
     ],
     "2018 Columbus State Tournament, Problem 42": [
       2240,
@@ -30223,7 +30223,7 @@
     ],
     "2018 Columbus State Tournament, Problem 48": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the chord exceeds the radius when the central angle exceeds 60 degrees: 2/3."
+      "Author estimate: one arc."
     ],
     "2018 Columbus State Tournament, Problem 50": [
       2240,
@@ -30231,7 +30231,7 @@
     ],
     "2017 Columbus State Tournament, Problem 1": [
       1260,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): solve the two lines for the intersection in terms of a, then evaluate."
+      "Author estimate: one comparison of two equations."
     ],
     "2017 Columbus State Tournament, Problem 2": [
       980,
@@ -30243,11 +30243,11 @@
     ],
     "2017 Columbus State Tournament, Problem 4": [
       1260,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): (0.67)^(3H) = (1/2)^3 = 1/8."
+      "Author estimate: one power of a power."
     ],
     "2017 Columbus State Tournament, Problem 5": [
       1560,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the shared term 3/(x - 2)^4 cancels from both sides, leaving x = 2, which is excluded."
+      "Author estimate: one excluded value."
     ],
     "2017 Columbus State Tournament, Problem 6": [
       1690,
@@ -30255,7 +30255,7 @@
     ],
     "2017 Columbus State Tournament, Problem 7": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): a power equals 1 when the exponent is 0 or the base is 1 (or -1 with an even exponent)."
+      "Author estimate: three cases."
     ],
     "2017 Columbus State Tournament, Problem 8": [
       1130,
@@ -30263,7 +30263,7 @@
     ],
     "2017 Columbus State Tournament, Problem 9": [
       1260,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the intercepts are 3 and -4: a right triangle of area 6."
+      "Author estimate: two intercepts."
     ],
     "2017 Columbus State Tournament, Problem 10": [
       1370,
@@ -30275,11 +30275,11 @@
     ],
     "2017 Columbus State Tournament, Problem 12": [
       1370,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): rewrite in powers of 3 and substitute."
+      "Author estimate: everything as a power of 3."
     ],
     "2017 Columbus State Tournament, Problem 13": [
       1560,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): subtract the equations: y + x = 11; with xy known, solve for y - x."
+      "Author estimate: one subtraction and a quadratic."
     ],
     "2017 Columbus State Tournament, Problem 14": [
       1460,
@@ -30295,7 +30295,7 @@
     ],
     "2017 Columbus State Tournament, Problem 17": [
       1260,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): x^2/5 + y^2 = 1: minor axis 2."
+      "Author estimate: standard form."
     ],
     "2017 Columbus State Tournament, Problem 18": [
       1460,
@@ -30307,19 +30307,19 @@
     ],
     "2017 Columbus State Tournament, Problem 20": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): [F(xy)]^2 = x[F(y)]^2 with y = 2 gives F(x) proportional to sqrt x: F(50) = 5a."
+      "Author estimate: one substitution."
     ],
     "2017 Columbus State Tournament, Problem 21": [
       1260,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): log base 1/a is minus log base a: -4."
+      "Author estimate: one rule."
     ],
     "2017 Columbus State Tournament, Problem 22": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): r(10 - r)/90 = 4/15 gives the number of red chips."
+      "Author estimate: one equation is enough."
     ],
     "2017 Columbus State Tournament, Problem 23": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the small circles sit in the corners tangent to the big circle; the corner distance gives their radius."
+      "Author estimate: one diagonal."
     ],
     "2017 Columbus State Tournament, Problem 24": [
       1260,
@@ -30331,15 +30331,15 @@
     ],
     "2017 Columbus State Tournament, Problem 26": [
       1560,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): 1/2 + (sqrt 3/2) i = e^(i pi/3); the 300th power is 1."
+      "Author estimate: one use of De Moivre."
     ],
     "2017 Columbus State Tournament, Problem 27": [
       1790,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): w = a/b satisfies w + 1/w = sqrt 3, so w = e^(i pi/6) or its conjugate and w^6 = -1: a^6 + b^6 = 0."
+      "Author estimate: the ratio is a root of unity."
     ],
     "2017 Columbus State Tournament, Problem 28": [
       1260,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): x^3 = 64 gives x = 4: log_2 64 = 6."
+      "Author estimate: one step."
     ],
     "2017 Columbus State Tournament, Problem 29": [
       1790,
@@ -30347,7 +30347,7 @@
     ],
     "2017 Columbus State Tournament, Problem 30": [
       1560,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): a quadratic in log_3 x; the product of the solutions is 3 to the sum of the logs, 3^3."
+      "Author estimate: a quadratic in the logarithm."
     ],
     "2017 Columbus State Tournament, Problem 31": [
       1790,
@@ -30359,7 +30359,7 @@
     ],
     "2017 Columbus State Tournament, Problem 33": [
       1370,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the product of (k + 1)/k telescopes to 2018/2."
+      "Author estimate: a telescoping product."
     ],
     "2017 Columbus State Tournament, Problem 34": [
       1350,
@@ -30375,15 +30375,15 @@
     ],
     "2017 Columbus State Tournament, Problem 37": [
       1560,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): the value n first ends at position n(n + 1)/2: 63 ends at 2016, so the 2017th is 64."
+      "Author estimate: one triangular number."
     ],
     "2017 Columbus State Tournament, Problem 38": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): (cos - sin)^2 = 1 - 2 sin cos = 3/4, and cos < sin in the given range."
+      "Author estimate: one square and one sign."
     ],
     "2017 Columbus State Tournament, Problem 39": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): sin + 1/sin = 2 forces sin = 1, so the sum of cubes is 2."
+      "Author estimate: equality in one inequality."
     ],
     "2017 Columbus State Tournament, Problem 40": [
       1790,
@@ -30399,7 +30399,7 @@
     ],
     "2017 Columbus State Tournament, Problem 43": [
       2170,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): x_i^2017 = 2017^2016 x_i + 2, and the roots sum to 0: the average is 2."
+      "Author estimate: each root in its own equation."
     ],
     "2017 Columbus State Tournament, Problem 44": [
       1790,
@@ -30411,7 +30411,7 @@
     ],
     "2017 Columbus State Tournament, Problem 46": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): a/(b + c) = 9/(b + c) - 1: sum = 9(1/3) - 3 = 0."
+      "Author estimate: one sum of fractions."
     ],
     "2017 Columbus State Tournament, Problem 47": [
       1990,
@@ -30419,11 +30419,11 @@
     ],
     "2017 Columbus State Tournament, Problem 48": [
       2170,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): parametrize the two points on the perimeter by side and position; compute the region where the distance is at least the side."
+      "Author estimate: cases and a quarter circle."
     ],
     "2017 Columbus State Tournament, Problem 49": [
       2170,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 50 questions running from an early AMC 10 problem to an AIME one): BD = BC gives equal arcs; Ptolemy on ABCD with the given lengths gives AD."
+      "Author estimate: two triangles with one equation."
     ],
     "2017 Columbus State Tournament, Problem 50": [
       2240,
@@ -32959,7 +32959,7 @@
     ],
     "2021 Columbus State Tournament, Problem 1": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 30 questions running from an early AMC 10 problem to an AIME one): with a, b, c = 3, 5, 7 the relation is x^4 - 83x^2 + 1216 = 0, and its roots in x^2 multiply to 1216 = 64 times 19: d = 19."
+      "Author estimate: a quadratic in x^2."
     ],
     "2021 Columbus State Tournament, Problem 2": [
       1690,
@@ -32971,7 +32971,7 @@
     ],
     "2021 Columbus State Tournament, Problem 4": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 30 questions running from an early AMC 10 problem to an AIME one): f(1) = a gives f(a) = 1 and g(a) = a for g(x) = (3^x - 1)/2, whose only fixed points are 0 and 1 (it is convex); a = 1 contradicts f decreasing, so f(1) = 0."
+      "Author estimate: two fixed points."
     ],
     "2021 Columbus State Tournament, Problem 5": [
       1890,
@@ -32987,7 +32987,7 @@
     ],
     "2021 Columbus State Tournament, Problem 8": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 30 questions running from an early AMC 10 problem to an AIME one): the vertical moves 1 - 1/4 + 1/16 - ... = 4/5 and the horizontal 1/2 - 1/8 + ... = 2/5: m + p - n = 2 + 4 - 5 = 1."
+      "Author estimate: two geometric series."
     ],
     "2021 Columbus State Tournament, Problem 9": [
       1690,
@@ -32999,7 +32999,7 @@
     ],
     "2021 Columbus State Tournament, Problem 11": [
       1990,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 30 questions running from an early AMC 10 problem to an AIME one): the line y = mx meets AC at x = 1/(2m + 1) and AB at x = 1/m; setting [AML] = 1/2 gives m^2 - m - 1 = 0: alpha = 1."
+      "Author estimate: one area with m."
     ],
     "2021 Columbus State Tournament, Problem 12": [
       1690,
@@ -33007,11 +33007,11 @@
     ],
     "2021 Columbus State Tournament, Problem 13": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 30 questions running from an early AMC 10 problem to an AIME one): the coefficient of x^11 in (1 + x + ... + x^5)^4 is 140, so the probability is 140/1296 = 35/324: 324 - 35 = 289."
+      "Author estimate: one count of rolls."
     ],
     "2021 Columbus State Tournament, Problem 14": [
       1690,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 30 questions running from an early AMC 10 problem to an AIME one): greedily, 2021 = 1597 + 377 + 34 + 13 = F_17 + F_14 + F_9 + F_7: k = 4."
+      "Author estimate: always the largest one."
     ],
     "2021 Columbus State Tournament, Problem 15": [
       1890,
@@ -33027,11 +33027,11 @@
     ],
     "2021 Columbus State Tournament, Problem 19": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 30 questions running from an early AMC 10 problem to an AIME one): by symmetry the ratio is [OAB]/[OCF]; the medians of DCG give OB/OC = 2/3 and Ceva's corollary gives OA/OF = 4/5: 8/15."
+      "Author estimate: one of twelve equal triangles."
     ],
     "2021 Columbus State Tournament, Problem 20": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 30 questions running from an early AMC 10 problem to an AIME one): the medians AF and BI of triangle ABC meet a third of the way: [IHFC] = [AFC] - [AHI] = 1/2 - 1/6 of [ABC], so the ratio is 3."
+      "Author estimate: two small triangles away from a half."
     ],
     "2021 Columbus State Tournament, Problem 21": [
       1990,
@@ -33043,7 +33043,7 @@
     ],
     "2021 Columbus State Tournament, Problem 23": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 30 questions running from an early AMC 10 problem to an AIME one): 7(x^2 + y^2) - (3x^2 + 4xy + 6y^2) = (2x - y)^2 >= 0, so x^2 + y^2 >= 1, with equality on y = 2x."
+      "Author estimate: one square."
     ],
     "2021 Columbus State Tournament, Problem 24": [
       1890,
@@ -33051,11 +33051,11 @@
     ],
     "2021 Columbus State Tournament, Problem 25": [
       1890,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 30 questions running from an early AMC 10 problem to an AIME one): AE + 16 + sqrt(AE^2 + 256) = 48 gives AE = 12, and FC = 7 likewise; subtract the three corner triangles from 384: 150."
+      "Author estimate: two right triangles."
     ],
     "2021 Columbus State Tournament, Problem 26": [
       2100,
-      "Author estimate (the Columbus State tournament publishes no solve counts; placed on the collection’s scale by its route, its 30 questions running from an early AMC 10 problem to an AIME one): a = b = 1, c = 0 gives x(2 + y) = 15 and a = b = c = 1 gives x(1 + y) = 10: x = 5, y = 1, x - y = 4."
+      "Author estimate: two test values."
     ],
     "2021 Columbus State Tournament, Problem 28": [
       2100,
@@ -50567,23 +50567,23 @@
     ],
     "2018 Columbus State Tournament, Problem 44": [
       2100,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): a geometric probability whose region is bounded by a hyperbola, by an integral."
+      "Author estimate: one area under a curve."
     ],
     "2018 Columbus State Tournament, Problem 45": [
       1890,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): the limit of sin(pi * sqrt(4n^2 + 2n + 1)), by expanding the root."
+      "Author estimate: the root close to a half."
     ],
     "2018 Columbus State Tournament, Problem 46": [
       2100,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): the growth of the recursion x(n+1) = x(n) + 1/(2 x(n)), by comparing x^2 with n."
+      "Author estimate: square the rule."
     ],
     "2018 Columbus State Tournament, Problem 47": [
       2100,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): the parameters for which x + ln(ab) = ln(x + a) + ln(x + b) has one solution, by tangency."
+      "Author estimate: the solution x = 0 is always there."
     ],
     "2018 Columbus State Tournament, Problem 49": [
       2100,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): a geometric probability whose region is bounded by a hyperbola, by an integral (the same problem as #44)."
+      "Author estimate: one area under a curve."
     ],
     "2019 Columbus State Tournament, Problem 12": [
       1890,
@@ -50591,59 +50591,59 @@
     ],
     "2019 Columbus State Tournament, Problem 33": [
       2100,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): the parameter for which 9x^3 = a + ln x has exactly one solution, by tangency."
+      "Author estimate: one smallest value."
     ],
     "2019 Columbus State Tournament, Problem 34": [
       1890,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): the derivative of an inverse function."
+      "Author estimate: the slope of an inverse."
     ],
     "2019 Columbus State Tournament, Problem 36": [
       1790,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): the limit of a cube-root quotient at 0."
+      "Author estimate: one difference of cubes."
     ],
     "2019 Columbus State Tournament, Problem 39": [
       2100,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): the parameters for which x + ln(ab) = ln(x + a) + ln(x + b) has one solution, by tangency."
+      "Author estimate: the solution x = 0 is always there."
     ],
     "2019 Columbus State Tournament, Problem 40": [
       2100,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): the expected distance between two random points of a circle, by an integral."
+      "Author estimate: one average."
     ],
     "2019 Columbus State Tournament, Problem 45": [
       2240,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): a definite integral over [0, 1] with square roots and sin(pi x), by a substitution."
+      "Author estimate: replace x by 1 - x and add."
     ],
     "2019 Columbus State Tournament, Problem 47": [
       2100,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): a coefficient of a Taylor expansion at 0."
+      "Author estimate: one known series."
     ],
     "2020 Columbus State Tournament, Problem 33": [
       1890,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): the limit of sin(pi * sqrt(n^2 + 5))."
+      "Author estimate: the root is close to n."
     ],
     "2020 Columbus State Tournament, Problem 36": [
       2100,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): a limit at infinity fixing a + b + c."
+      "Author estimate: compare the squares."
     ],
     "2020 Columbus State Tournament, Problem 47": [
       2240,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): whether a piecewise function built on sin(1/x) has an antiderivative."
+      "Author estimate: one integral with a fast wave."
     ],
     "2020 Columbus State Tournament, Problem 49": [
       2100,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): the limit of a sum, as a Riemann sum."
+      "Author estimate: a sum that becomes an integral."
     ],
     "2021 Columbus State Tournament, Problem 18": [
       2100,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): the parameters for which a limit with cube roots equals 1."
+      "Author estimate: two terms of a series."
     ],
     "2021 Columbus State Tournament, Problem 27": [
       2100,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): a continuous function defined by an integral equation, by differentiating it twice."
+      "Author estimate: one derivative."
     ],
     "2021 Columbus State Tournament, Problem 30": [
       2100,
-      "Author estimate, 2026-11-21 (a calculus problem kept so its paper is complete): the limit of a sum, as a Riemann sum for a quarter disc."
+      "Author estimate: a sum that becomes an area."
     ],
     "2022 Columbus State Tournament, Problem 1": [
       1990,
