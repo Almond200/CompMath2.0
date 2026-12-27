@@ -56,7 +56,7 @@ Notes and drafts that are not in the repository are in the files of the owner's 
 - Lehigh: 2008 to 2026 (300 problems), 2026-12-27; 1999 to 2007 are next. 2018 Problem 20 (answer) and 2019 Problem 31 (statement) should still be compared with the official papers.
 - AHSME 1993 to 1999: 60 problems.
 - PUMaC: 366 of 366 problems (2008 to 2025), finished by the table.
-- Utah State: 2009 to 2018 (324 problems), 2026-12-27.
+- Utah State: all of it, 2009 to 2020 (419 problems), 2026-12-27.
 - Fermat: all of it, 1998 to 2026 (360 problems, the shared ones came with Pascal and Cayley), 2026-12-27.
 - Cayley: all of it, 1998 to 2026 (437 problems), 2026-12-27.
 - Pascal: all 527 problems (1998 to 2026), done 2026-12-27.

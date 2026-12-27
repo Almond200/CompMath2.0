@@ -9812,4 +9812,42 @@
     const d = 13, x = d * 6 / 15, pts = { A: [0, 0], B: [d, 0], P: [0, 10], Q: [d, 15], X: [x, 6], F: [x, 0] };
     return planeFig({ pts, quiet: Object.keys(pts), segs: [["A", "B", FNT, 2], ["A", "P", ACC, 2.6], ["B", "Q", ACC, 2.6], ["P", "B", GLD, 1.8], ["Q", "A", GLD, 1.8], ["X", "F", FNT, 1.6, "5 4"]], lens: [["A", "P", "10", -1, 14], ["B", "Q", "15", 1, 14], ["F", "X", "6", 1, 11]], cap: "The two poles and the two lines (distances not to scale).", ok: eq(10 * (d - x) / d, 6) }, 320, 330, 32);
   })();
+
+  // ---- Utah State 2019 and 2020 -----------------------------------------------------------------
+  PROB["2019-utah-state-math-contest-junior-39"] = (() => {
+    const t = 2.0, pts = { A: [-1, 0], B: [1, 0], C: [Math.cos(t), Math.sin(t)], O: [0, 0] };
+    return planeFig({ pts, quiet: ["A", "B", "C", "O"], polys: [["A B C", ACC, "none", 2]], circles: [[[0, 0], 1, FNT, 2]], right: [["C", "A", "B"]], mark: ["O"], cap: "A right triangle inscribed in a circle of radius r.", ok: eq(Math.hypot(...pts.C), 1) }, 290, 300, 22);
+  })();
+  PROB["2020-utah-state-math-contest-junior-30"] = (() => {
+    const pts = { A: [0, 6], B: [8, 0], C: [0, -6], D: [-8, 0] };
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["A B C D", ACC, "none", 2]], segs: [["A", "C", FNT, 1.7, "5 4"], ["B", "D", FNT, 1.7, "5 4"]], lens: [["A", "B", "10", 1, 14]], cap: "The rhombus with its two diagonals.", ok: eq(Math.hypot(6, 8), 10) }, 340, 290, 30);
+  })();
+  PROB["2020-utah-state-math-contest-junior-34"] = PROB["2020-utah-state-math-contest-junior-39"] = (() => {
+    const pts = { A: [0, 0], B: [3, 0], C: [3, 3], D: [0, 3], E: [4, 0], F: [3, 0.75] };
+    return planeFig({ pts, polys: [["A B C D", ACC, "none", 2]], segs: [["B", "E", ACC, 2], ["D", "E", GLD, 2]], place: { A: [-10, 14], B: [0, 18], C: [10, -8], D: [-10, -8], E: [10, 14], F: [14, -8] }, cap: "The square ABCD with AB extended to E.", ok: eq((3 - 0.75) / 3, 0.75) }, 360, 300, 34);
+  })();
+  PROB["2020-utah-state-math-contest-senior-12"] = (() => {
+    const s = Math.sqrt(3), pts = { A: [-s, -1], B: [s, -1], O: [0, 0], L: [0, -2], M: [0, -1] };
+    return planeFig({ pts, quiet: Object.keys(pts), circles: [[[0, 0], 2, FNT, 2.2]], segs: [["A", "B", ACC, 2.4], ["L", "M", GLD, 2]], mark: ["O"], lens: [["L", "M", "1 ft", -1, 18]], cap: "The end of the tank with the fuel level on day 20 (radius 2 ft).", ok: eq(s * s + 1, 4) }, 300, 310, 20);
+  })();
+  PROB["2020-utah-state-math-contest-senior-19"] = (() => {
+    const o = ([x, y, z]) => [x + 0.45 * y, z + 0.38 * y];
+    const at = { A: [0, 0, 0], B: [4, 0, 0], C: [4, 4, 0], D: [0, 4, 0], E: [0, 0, 4], F: [4, 0, 4], G: [4, 4, 4], H: [0, 4, 4], P: [2, 2, 0], Q: [2, 2, 4], R: [2, 0, 2], S: [2, 4, 2], T: [0, 2, 2], U: [4, 2, 2] };
+    const pts = {}; for (const k in at) pts[k] = o(at[k]);
+    const cube = [["A", "B"], ["B", "F"], ["F", "E"], ["E", "A"], ["B", "C"], ["C", "G"], ["G", "F"], ["G", "H"], ["H", "E"]].map(e => [...e, FNT, 1.8]), back = [["A", "D"], ["D", "C"], ["D", "H"]].map(e => [...e, FNT, 1.3, "4 4"]);
+    const oct = [["Q", "R"], ["Q", "T"], ["Q", "U"], ["P", "R"], ["P", "T"], ["P", "U"], ["R", "T"], ["R", "U"]].map(e => [...e, ACC, 2]), hid = [["S", "Q"], ["S", "P"], ["S", "T"], ["S", "U"]].map(e => [...e, ACC, 1.4, "4 4"]);
+    return planeFig({ pts, quiet: Object.keys(pts), segs: [...back, ...cube, ...hid, ...oct], cap: "The cube with the octahedron of its face centers.", ok: true }, 340, 330, 22);
+  })();
+  PROB["2020-utah-state-math-contest-senior-23"] = (() => {
+    const pts = {}, n = []; for (let k = 0; k < 8; k++) { pts["P" + k] = [10 * Math.cos(k * Math.PI / 4), 10 * Math.sin(k * Math.PI / 4)]; n.push("P" + k); }
+    return planeFig({ pts, quiet: n, polys: [[n.join(" "), ACC, "none", 2]], segs: [["P4", "P0", FNT, 1.8, "5 4"]], lens: [["P4", "P0", "20 ft", 1, 12]], cap: "The pool seen from above.", ok: eq(pts.P0[0] - pts.P4[0], 20) }, 300, 310, 20);
+  })();
+  PROB["2020-utah-state-math-contest-senior-25"] = (() => {
+    const x = 6 * 9 / 16, pts = { A: [0, 0], B: [4, 0], C: [x, Math.sqrt(36 - x * x)], D: [1, 0] };
+    return planeFig({ pts, polys: [["A B C", ACC, "none", 2]], segs: [["C", "D", GLD, 2]], place: { A: [-10, 12], B: [10, 12], C: [0, -12], D: [0, 18] }, lens: [["A", "C", "6", -1, 13], ["C", "B", "5", -1, 13], ["A", "D", "1", -1, 13], ["D", "B", "3", -1, 13]], cap: "Triangle ABC with the point D on AB.", ok: eq(Math.hypot(4 - x, pts.C[1]), 5) }, 290, 360, 34);
+  })();
+  PROB["2020-utah-state-math-contest-senior-32"] = (() => {
+    const w = Math.sqrt(3), pts = { S: [0, 0], M: [0, 1], A: [-w, 1], B: [w, 1] };
+    return planeFig({ pts, quiet: Object.keys(pts), segs: [["A", "B", ACC, 3], ["S", "A", FNT, 1.7], ["S", "B", FNT, 1.7], ["S", "M", GLD, 1.8, "5 4"]], mark: ["S"], lens: [["S", "M", "9130 m", 1, 26]], cap: "The ship (point) and the width of the island (thick), seen from above.", ok: eq(2 * Math.atan(w) * 180 / Math.PI, 120) }, 380, 180, 26);
+  })();
 })();
