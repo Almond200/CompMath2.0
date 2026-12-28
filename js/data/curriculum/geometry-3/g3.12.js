@@ -1210,8 +1210,8 @@ __The median.__ $4MA^2=2\cdot49+2\cdot25-a^2=148-a^2$, so $3(148-a^2)=a^2$ and $
       solution: String.raw`__The section.__ Let the box be $|x|\le a$, $|y|\le b$, $|z|\le c$, and the plane $n\cdot X=D$ with $n=(n_x,n_y,n_z)$ a unit vector with positive entries, so $D$ is the distance from the center. A hexagonal section visits the faces in the order $x,y,z,-x,-y,-z$, so opposite sides of the hexagon lie in opposite faces. The given sides in order are $45,66,63,55,54,77$, so the opposite pairs are $(45,55)$, $(66,54)$ and $(63,77)$ ({{ref:fig:hmmt25}}).
 
 __One pair.__ In the face $x=a$ the plane is the line $n_yy+n_zz=D-n_xa$, which cuts off a corner of the face rectangle. That side has length
-$$\frac{\sqrt{n_y^2+n_z^2}}{n_yn_z}\left(n_xa+n_yb+n_zc-D\right).$$
-In the face $x=-a$ the opposite corner is cut off, with $+D$ in place of $-D$. So the two sides have the average $\tfrac{\sqrt{n_y^2+n_z^2}}{n_yn_z}(n_xa+n_yb+n_zc)$ and the half-difference
+$$\frac{\sqrt{n_y^2+n_z^2}}{n_yn_z}\left(n_yb+n_zc-n_xa+D\right).$$
+In the face $x=-a$ the opposite corner is cut off, with $-D$ in place of $+D$. So the two sides have the average $\tfrac{\sqrt{n_y^2+n_z^2}}{n_yn_z}(n_yb+n_zc-n_xa)$ and the half-difference
 $$\delta_x=\frac{\sqrt{n_y^2+n_z^2}}{n_yn_z}\,D.$$
 At $D=0$ the section is centrally symmetric and the half-difference is $0$, as it must be.
 
@@ -1221,7 +1221,7 @@ giving $d_x^2=30$, $d_y^2=19$, $d_z^2=6$. Since $n_x^2+n_y^2+n_z^2=1$,
 $$\frac1{D^2}=\frac1{d_x^2}+\frac1{d_y^2}+\frac1{d_z^2}=\frac{19+30+95}{570}=\frac{24}{95}.$$
 So $D=\boxed{\sqrt{\dfrac{95}{24}}}$, about $1.99$.
 
-__A box with this section.__ The box with half-edges $\sqrt{600}$, $\sqrt{1{,}900}$, $\sqrt{3{,}000}$ and a plane at this distance has the six sides $45,66,63,55,54,77$ in order.
+__A box with this section.__ The box with half-edges $a=\sqrt{3{,}000}$, $b=\sqrt{1{,}900}$, $c=\sqrt{600}$ and a plane at this distance has the six sides $45,66,63,55,54,77$ in order.
 
 {{fig:hmmt25}}`
     }

@@ -42,6 +42,9 @@ What is next, in the owner's order:
 2. *SMT 2011 to 2025* (176 problems). PUMaC is complete.
 3. *New contests* (`claude/solutions-a`): CMIMC (done), CHMMC (done), MMATHS (done), Girls in Math at Yale (done), ARML and ARML Local (done), BmMT (done), MBMT (done), Calgary Junior (done), then the school contests (Pascal, Cayley, Fermat, Utah, Columbus, Lehigh (done), UMD (done) and others).
 
+**Then the problems solved only in a textbook** (started 2026-12-28; 6,409 of them): each gets a solution on its own page, taken from the textbook's own where that one is short and stands alone, plus the follow-up, a figure for geometry and the register entry. `claude/solutions-a` takes HMMT, BMT, AHSME, CMIMC, CHMMC, MMATHS, Girls in Math at Yale, Duke, ARML, BmMT, MBMT, Calgary Junior, Lehigh and UMD (3,784); `claude/solutions-b` takes PUMaC, SMT, Pascal, Cayley, Fermat, Utah and Columbus State, then the AMC and AIME review. Finished:
+- HMMT February: 2019 to 2026 and part of 2018 (126 problems), 2026-12-28.
+
 Ratings that look way off are listed in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md), for the owner; none is changed.
 
 Notes and drafts that are not in the repository are in the files of the owner's Claude project, in the folder `brief-solutions/`: `STATE.md` says what each one is (checked answers for PUMaC 2008 and 2009, coordinates for HMMT figures, the reasons why 92 AHSME problems need no figure, and the small tools). Solutions written so far:

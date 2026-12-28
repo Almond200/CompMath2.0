@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Solutions on their own page: HMMT February 2018 to 2026 (Claude, 2026-12-28; asked for by the owner).** 126 HMMT February problems that were solved only in a textbook now have a solution on their own page, with hints, a check, a next question and 22 new figures. The textbook solution of 2025 Geometry 10 had a wrong formula for one side of the hexagon and the box in the wrong order; both are corrected, the answer was right. The solution of 2021 Columbus State Problem 4 now says that no such function exists on the whole line. No rating changed.
+
 **Columbus State 2017 to 2021 have solutions (Claude, 2026-12-27; asked for by the owner).** The last 103 problems of the Columbus State tournaments that had no solution now have a short one that a student can follow, a check, and a Mark your mistake follow-up. With them every Columbus State problem has a solution. One problem text was repaired, and three problems got a drawing.
 
 **Solutions for UMD Part I 1998 to 2017 (Claude, 2026-12-27; asked for by the owner).** All 214 problems of these years that had no solution now have a short solution with hints, a check and a next question. 23 of them have a figure. Two stored statements had lost a detail and were corrected: 2000 Problem 1 (parentheses in two choices) and 2001 Problem 6 (one word). No rating changed.
