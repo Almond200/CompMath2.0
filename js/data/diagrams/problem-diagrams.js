@@ -9478,6 +9478,91 @@
     return planeFig({ pts: { A, B, C, D }, polys: [["B C D", ACC, ACCS]], segs: [["A", "B", FNT, 1.6, "5 4"], ["A", "C", FNT, 1.6, "5 4"], ["A", "D", FNT, 1.6, "5 4"]], place: { A: [-11, -4], B: [-11, 8], C: [13, 4], D: [0, -11] }, cap: "The three dashed edges are perpendicular to each other", ok: true }, 400, 340);
   })();
 
+  // ---- HMMT from the textbooks, part 10 ---------------------------------------------------------------
+
+  PROB["2004-hmmt-february-combinatorics-7"] = (() => {
+    const A = [0, 0], B = [6, -0.9], C = [3.6, 1.5], T = [3.2, 4.8], U = [3.2, -4.6];
+    return planeFig({ pts: { A, B, C, T, U }, polys: [["A B T", DIM, ACCS], ["A B U", DIM, "none"]], segs: [["A", "C", FNT, 1.4, "5 4"], ["B", "C", FNT, 1.4, "5 4"], ["T", "C", FNT, 1.4, "5 4"], ["C", "U", FNT, 1.4, "5 4"]], place: { A: [-13, 4], B: [13, 4], C: [12, -6], T: [0, -11], U: [0, 17] }, cap: "Two tetrahedra glued together at the face ABC", ok: true }, 340, 380);
+  })();
+
+  PROB["2004-hmmt-february-geometry-5"] = (() => {
+    const W = 340, H = 340, at = ([x, y]) => [160 + 210 * x, 150 - 210 * y], P = [[0.5, 0], [0, 0.5], [-0.5, 0.5], [-0.5, 0], [0, -0.5], [0.5, -0.5]].map(at), l = (a, b) => `<path d="M ${at(a)} L ${at(b)}" stroke="${FNT}" stroke-width="1.2"/>`;
+    return wrap(W, H, [poly(P, ACC, 1.9, ACCS), l([-0.68, 0], [0.68, 0]), l([0, 0.64], [0, -0.64]), txt(add(at([0.68, 0]), [10, 5]), "x", undefined, 14), txt(add(at([0, 0.64]), [12, 8]), "y", undefined, 14), txt(add(at([0.5, 0]), [10, -8]), "½", undefined, 14), txt(add(at([0, 0.5]), [13, 1]), "½", undefined, 14), cap(W, H, "The region |x| + |y| + |x + y| ≤ 1")]);
+  })();
+
+  PROB["2004-hmmt-february-geometry-8"] = (() => {
+    const A = [0, 0], B = [24, 0], C = [0, 18], I = [6, 6], O = [12, 9], G = [8, 6];
+    return planeFig({ pts: { A, B, C, I, O, G }, circles: [[I, 6, FNT, 1.4, "none"]], polys: [["A B C", DIM, "none"], ["I O G", ACC, ACCS]], right: [["A", "B", "C"]], lens: [["A", "B", "24", 1, 15], ["A", "C", "18", -1, 13]], place: { A: [-11, 10], B: [12, 8], C: [-6, -10], I: [-10, -5], O: [10, -8], G: [4, 17] }, cap: "BC = 30", ok: eq(dist(O, B), 15) && eq(G[0] * 3, 24) }, 420, 330);
+  })();
+
+  PROB["2004-hmmt-february-geometry-9"] = (() => {
+    const q = ([x, y, z]) => [y + 0.42 * -x, z - 0.3 * x], v = {}; [-1, 1].forEach(x => [-1, 1].forEach(y => [-1, 1].forEach(z => v[["p", x, y, z].join("")] = q([x, y, z]))));
+    const c = { X: q([1, 0, 0]), x: q([-1, 0, 0]), Y: q([0, 1, 0]), y: q([0, -1, 0]), Z: q([0, 0, 1]), z: q([0, 0, -1]) }, k = (...a) => ["p", ...a].join("");
+    const cube = [], P = [-1, 1]; P.forEach(a => P.forEach(b => { cube.push([k(-1, a, b), k(1, a, b), FNT, 1.1], [k(a, -1, b), k(a, 1, b), FNT, 1.1], [k(a, b, -1), k(a, b, 1), FNT, 1.1]); }));
+    const T = [[1, 1, 1], [1, -1, -1], [-1, 1, -1], [-1, -1, 1]], ed = (L, col) => L.flatMap((p, i) => L.slice(i + 1).map(r => [k(...p), k(...r), col, 1.8]));
+    return planeFig({ pts: { ...v, ...c }, quiet: [...Object.keys(v), ...Object.keys(c)], segs: [...cube, ...ed(T, ACC), ...ed(T.map(p => p.map(t => -t)), GLD)], more: at => Object.values(c).map(p => dot(at(p))), cap: "The corners of the octahedron are the marked points", ok: true }, 360, 360);
+  })();
+
+  PROB["2003-hmmt-february-geometry-6"] = (() => {
+    const O = [0, 0], y = 6, R = Math.sqrt(169 - y * y), a = [-5, 12], b = [5, 12], c = [5, -12], d = [-5, -12], P = [5, y], Q = [R, y], p = [-5, y], q = [-R, y];
+    return planeFig({ pts: { O, a, b, c, d, P, Q, p, q }, quiet: ["a", "b", "c", "d", "P", "Q", "p", "q"], circles: [[O, 13, DIM, 1.8, "none"]], polys: [["a b c d", ACC, ACCS]], segs: [["P", "Q", GRN, 2], ["p", "q", GRN, 2], ["O", "b", FNT, 1.5, "5 4"]], lens: [["O", "b", "13", 1, 12]], place: { O: [-10, 5] }, cap: "Side view: the hole, and the cut of the bead at a height y", ok: eq(dist(O, b), 13) }, 360, 380);
+  })();
+
+  PROB["2003-hmmt-february-geometry-9"] = (() => {
+    const g = Math.PI / 180, B = [0, 0], C = [10, 0], ab = 10 * Math.sin(70 * g) / Math.sin(60 * g), A = [ab * Math.cos(50 * g), ab * Math.sin(50 * g)], D = [5, 0], X = add(D, mul(norm(sub(A, D)), 5));
+    const t = Math.atan2(A[1], A[0] - 5), rB = 5 * Math.tan((Math.PI - t) / 2), rC = 5 * Math.tan(t / 2), U = [0, rB], V = [10, rC], P = sub(mul(foot(U, A, B), 2), B), Q = sub(mul(foot(V, A, C), 2), C);
+    return planeFig({ pts: { A, B, C, D, P, Q, X }, circles: [[U, rB, GLD, 1.6, "none"], [V, rC, GLD, 1.6, "none"]], polys: [["A B C", DIM, ACCS]], segs: [["A", "D", FNT, 1.6], ["P", "Q", ACC, 1.8]], arcs: [["B", "A", "C", 22, "50°"], ["C", "A", "B", 20, "70°"]], place: { A: [0, -12], B: [-6, 17], C: [8, 17], D: [0, 17], P: [-13, -4], Q: [13, -4], X: [11, 12] }, cap: "", ok: eq(dist(U, X), rB) && eq(dist(V, X), rC) && eq(dist(U, P), rB) }, 420, 330);
+  })();
+
+  // ---- HMMT from the textbooks, part 11 ---------------------------------------------------------------
+
+  PROB["2002-hmmt-february-advanced-topics-1"] = (() => {
+    const s = 34, o = [24, 20], parts = [], K = [[1, 1], [1, 8], [8, 1], [8, 8]], N = [[2, 3], [3, 2], [2, 6], [3, 7], [6, 2], [7, 3], [6, 7], [7, 6]], c = ([r, k]) => [o[0] + (k - 0.5) * s, o[1] + (r - 0.5) * s];
+    for (let r = 1; r <= 8; r++) for (let k = 1; k <= 8; k++) parts.push(`<rect x="${o[0] + (k - 1) * s}" y="${o[1] + (r - 1) * s}" width="${s}" height="${s}" fill="${K.some(q => q[0] === r && q[1] === k) ? GLDS : (r + k) % 2 ? ACCS : "none"}" stroke="${FNT}" stroke-width="1"/>`);
+    N.forEach(q => { const [x, y] = c(q); parts.push(`<circle cx="${x}" cy="${y}" r="8" fill="${ACC}"/>`); });
+    return wrap(320, 330, [...parts, cap(320, 330, "Each corner is attacked from two marked squares")]);
+  })();
+
+  PROB["2002-hmmt-february-geometry-6"] = (() => {
+    const A = [0, 0], B = [5, 0], C = [5, 5], D = [0, 5], P = [4.5, 0.5], a = [3.7, 0.3];
+    return planeFig({ pts: { A, B, C, D, P, a, b: [4.7, 0.3], c: [4.7, 1.3], d: [3.7, 1.3], e: [3.5, 0], f: [4, 0], g: [4, 0.5], h: [3.5, 0.5], i: [4, 4], j: [0, 4] }, quiet: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "A", "B", "C", "D"], polys: [["A B C D", DIM, "none"], ["A f i j", FNT, "none"], ["a b c d", ACC, ACCS], ["e f g h", GLD, GLDS]], more: at => [dot(at(a))], lens: [["A", "D", "5", -1, 13], ["A", "f", "4", 1, 15]], place: { P: [12, 16] }, cap: "The lower left corner must lie in the small gold square", ok: true }, 360, 370);
+  })();
+
+  PROB["2002-hmmt-february-geometry-9"] = (() => {
+    const O = [0, 9], A = [-12, 0], B = [12, 0], C = [40, 0], M = [0, 0];
+    return planeFig({ pts: { O, A, B, C, M }, circles: [[O, 15, DIM, 1.7, "none"]], segs: [["A", "C", DIM, 1.7], ["O", "C", ACC, 1.8], ["O", "M", GLD, 1.6, "5 4"], ["O", "A", GLD, 1.6]], right: [["M", "O", "C"]], lens: [["O", "A", "15", -1, 13], ["B", "C", "28", 1, 15]], place: { O: [0, -10], A: [-9, 14], B: [3, 17], C: [12, 5], M: [0, 17] }, cap: "AB = 24", ok: eq(dist(O, A), 15) }, 440, 290);
+  })();
+
+  PROB["2001-hmmt-february-geometry-8"] = (() => {
+    const s = Math.sqrt(229), B = [0, 0], C = [s, 0], A = [s / 2, s * Math.sqrt(3) / 2], x = (25 + 229 - 144) / (2 * s), E = [x, -Math.sqrt(25 - x * x)], D = lineInt(A, E, B, C), O = circumcenterOf(A, B, C);
+    return planeFig({ pts: { A, B, C, D, E }, circles: [[O, dist(O, A), FNT, 1.4, "none"]], polys: [["A B C", DIM, ACCS]], segs: [["A", "E", ACC, 1.8], ["B", "E", GLD, 1.8], ["C", "E", GLD, 1.8]], lens: [["B", "E", "5", 1, 12], ["C", "E", "12", -1, 13]], place: { A: [0, -11], B: [-12, 0], C: [12, 0], D: [11, -8], E: [-4, 17] }, cap: "", ok: eq(dist(O, E), dist(O, A)) && eq(dist(A, E), 17) }, 380, 400);
+  })();
+
+  PROB["1999-hmmt-february-geometry-3"] = (() => {
+    const q = ([x, y, z]) => [x + 0.42 * y, z + 0.32 * y], v = {}; [0, 6].forEach(x => [0, 6].forEach(y => [0, 6].forEach(z => v["p" + x + y + z] = q([x, y, z])))); const k = (a, b, c, w, d) => ["p" + a, "p" + b, c, w, d].filter(t => t !== undefined);
+    return planeFig({ pts: v, quiet: Object.keys(v), polys: [["p600 p000 p606", ACC, ACCS], ["p600 p660 p606", ACC, ACCS]], segs: [k("000", "600", DIM, 1.7), k("600", "606", DIM, 1.7), k("606", "006", DIM, 1.7), k("006", "000", DIM, 1.7), k("600", "660", DIM, 1.7), k("660", "666", DIM, 1.7), k("666", "606", DIM, 1.7), k("666", "066", DIM, 1.7), k("066", "006", DIM, 1.7), k("000", "060", FNT, 1.4, "5 4"), k("060", "660", FNT, 1.4, "5 4"), k("060", "066", FNT, 1.4, "5 4"), k("000", "660", ACC, 1.7, "5 4")], lens: [["p000", "p600", "6", 1, 15]], more: at => ["p600", "p000", "p660", "p606"].map(t => dot(at(v[t]))), cap: "One vertex and its three neighbors", ok: true }, 340, 330);
+  })();
+
+  PROB["1998-hmmt-february-geometry-3"] = (() => {
+    const O = [0, 0], M = onC(O, 1, 225), D = onC(O, 1, 315), L = [0, 1];
+    return planeFig({ pts: { O, M, D, L }, circles: [[O, 1, FNT, 1.6, "none"]], polys: [["M D L", DIM, ACCS]], segs: [["O", "M", GLD, 1.6], ["O", "D", GLD, 1.6]], lens: [["O", "M", "1", 1, 10], ["O", "D", "1", -1, 10], ["M", "D", "√2", 1, 15]], place: { O: [0, -10], M: [-10, 13], D: [10, 13], L: [0, -11] }, cap: "", ok: eq(dist(M, D), Math.SQRT2) }, 340, 350);
+  })();
+
+  PROB["1998-hmmt-february-geometry-7"] = (() => {
+    const q = ([x, y, z]) => [y + 0.5 * x, 2.2 * z - 0.45 * x], z = Math.sqrt(1 - 1 / 64 - 1 / 196), d3 = (p, r) => Math.hypot(...p.map((t, i) => t - r[i])), E3 = [0, 0, 0], A3 = [4, 0, 0], R3 = [4, 7, 0], L3 = [0, 7, 0], Y3 = [1 / 8, 1 / 14, z], E = q(E3), A = q(A3), R = q(R3), L = q(L3), Y = q(Y3);
+    return planeFig({ pts: { E, A, R, L, Y }, polys: [["E A R L", DIM, ACCS]], segs: [["Y", "E", GLD, 1.7], ["Y", "A", GLD, 1.7], ["Y", "R", GLD, 1.7], ["Y", "L", GLD, 1.7], ["E", "R", FNT, 1.4, "5 4"]], place: { E: [-13, 6], A: [-6, 16], R: [12, 10], L: [12, 0], Y: [0, -11] }, cap: "The flat pyramid EARLY (height drawn larger)", ok: eq(d3(Y3, R3), 8) && eq(d3(Y3, A3), 4) && eq(d3(Y3, L3), 7) }, 440, 250);
+  })();
+
+  PROB["2000-hmmt-february-geometry-6"] = (() => {
+    const A = [0, 0], B = [6, 0], C = [3, 3 * Math.sqrt(3)], O = [3, Math.sqrt(3)], M = [3, 0];
+    return planeFig({ pts: { A, B, C, O, M }, quiet: ["M"], circles: [[O, Math.sqrt(3), ACC, 1.8, ACCS]], polys: [["A B C", DIM, "none"]], segs: [["C", "O", FNT, 1.4, "5 4"], ["O", "M", GLD, 1.8]], lens: [["O", "M", "r", -1, 11]], place: { A: [-12, 6], B: [12, 6], C: [0, -11], O: [-11, 0] }, cap: "", ok: eq(foot(O, B, C)[0] ** 2 * 0 + dist(O, foot(O, B, C)), Math.sqrt(3)) }, 360, 320);
+  })();
+
+  PROB["2000-hmmt-february-geometry-7"] = (() => {
+    const t = 20, p = d => [2 * Math.cos(d * Math.PI / 180), 3 * Math.sin(d * Math.PI / 180)], A = p(t), B = p(t + 120), C = p(t + 240), O = [0, 0], e = Array.from({ length: 73 }, (_, i) => p(5 * i)), q = {}; [[2, 0], [-2, 0], [0, 3], [0, -3]].forEach((v, i) => q["q" + i] = v);
+    return planeFig({ pts: { A, B, C, O, ...q }, quiet: Object.keys(q), more: at => [poly(e.map(at), GLD, 1.8, "none")], polys: [["A B C", DIM, ACCS]], segs: [["q0", "q1", FNT, 1.1], ["q2", "q3", FNT, 1.1]], place: { A: [12, -4], B: [-12, -4], C: [-10, 14], O: [10, 14] }, cap: "O is the centroid of the triangle", ok: eq(A[0] + B[0] + C[0], 0) && eq(A[1] + B[1] + C[1], 0) }, 330, 440);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {

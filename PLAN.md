@@ -45,7 +45,7 @@ What is next, in the owner's order:
 3. *The contests that are only linked* (MATHCOUNTS, UKMT, Math Prize for Girls).
 
 **Then the problems solved only in a textbook** (started 2026-12-28; 6,409 of them): each gets a solution on its own page, taken from the textbook's own where that one is short and stands alone, plus the follow-up, a figure for geometry and the register entry. `claude/solutions-a` takes HMMT, BMT, AHSME, CMIMC, CHMMC, MMATHS, Girls in Math at Yale, Duke, ARML, BmMT, MBMT, Calgary Junior, Lehigh and UMD (3,784); `claude/solutions-b` takes PUMaC, SMT, Pascal, Cayley, Fermat, Utah and Columbus State, then the AMC and AIME review. Finished:
-- HMMT February: 2005 to 2026 and part of 2004 (363 problems), 2026-12-28.
+- HMMT February: all years, 1998 to 2026 (463 problems), 2026-12-28.
 
 Ratings that look way off are listed in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md), for the owner; none is changed.
 
