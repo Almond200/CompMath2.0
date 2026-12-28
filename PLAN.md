@@ -38,9 +38,11 @@ No rating changes: ratings that look odd are only listed for the owner. Other ch
 **Brief solutions for the problems with none anywhere** (owner, 2026-12-26). 7,549 problems had none on their page or in a textbook lesson, not counting voided ones. The owner's order: HMMT, PUMaC, SMT and BMT, then the rest of the AHSME; the other contests after that. Each gets everything in the table of CONVENTIONS §11, "Finishing a problem" (`tools/add-problems.py --finish`). The problems below have their solution, follow-up and register entry. PUMaC is finished by the table; the other contests in the list still miss some steps.
 
 What is next, in the owner's order:
-1. *The missing steps of the 1,253 HMMT, BMT, AHSME and Duke problems* (`claude/solutions-a`). Done. Every problem has its `steps` in the register, and every geometry problem has a figure or a reason why it needs none. The rating step of those with an author estimate says `not done`, since the ratings wait for the owner.
-2. *SMT 2011 to 2025* (176 problems). PUMaC is complete.
-3. *New contests* (`claude/solutions-a`): CMIMC (done), CHMMC (done), MMATHS (done), Girls in Math at Yale (done), ARML and ARML Local (done), BmMT (done), MBMT (done), Calgary Junior (done), then the school contests (Pascal, Cayley, Fermat, Utah, Columbus, Lehigh (done), UMD (done) and others).
+1. *Problems with no solution anywhere:* done (2026-12-27). Only the contests that are only linked are left, and they come last.
+2. *The other problems*, in two chats since 2026-12-28. A problem solved only in a textbook gets a solution on its own page.
+   - `claude/solutions-a`: HMMT, BMT, AHSME, CMIMC, CHMMC, MMATHS, Girls in Math at Yale, Duke, ARML, BmMT, MBMT, Calgary Junior, Lehigh, UMD.
+   - `claude/solutions-b`: first every AMC 8, AMC 10, AMC 12 (from 2000) and AIME solution read again (AMC 8 is done), then PUMaC, SMT, Pascal, Cayley, Fermat, Utah and Columbus State.
+3. *The contests that are only linked* (MATHCOUNTS, UKMT, Math Prize for Girls).
 
 Ratings that look way off are listed in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md), for the owner; none is changed.
 
