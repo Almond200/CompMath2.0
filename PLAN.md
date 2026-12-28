@@ -64,6 +64,7 @@ Notes and drafts that are not in the repository are in the files of the owner's 
 - UMD Part I: all 284 problems (1998 to 2026), 2026-12-27. The statements of 2000 Problem 1 and 2001 Problem 6 should still be compared with the official papers.
 - AHSME 1993 to 1999: 60 problems.
 - PUMaC: 366 of 366 problems (2008 to 2025), finished by the table.
+- PUMaC, solved only in a textbook: 2025, 2023 and most of 2022 (107 problems with their copies in the other division), 2026-12-28.
 - Columbus State: 2002 to 2021, complete (501 problems), 2026-12-27.
 - Utah State: all of it, 2009 to 2020 (419 problems), 2026-12-27.
 - Fermat: all of it, 1998 to 2026 (360 problems, the shared ones came with Pascal and Cayley), 2026-12-27.
