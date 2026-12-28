@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**HMMT November: solutions on the problem pages (Claude, 2026-12-28; asked for by the owner).** The 202 HMMT November problems (2011 to 2026) that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 45 geometry problems got a figure. No answer and no rating changed. One textbook solution was corrected: in 2021 General 10 (Algebra III, chapter 2) it said that all four values of the product belong to a solution, but the value 1 does not; the answer stays the same.
+
 **Solutions on their own page: HMMT February 1998 to 2004 (Claude, 2026-12-28; asked for by the owner).** The last 100 HMMT February problems that had a solution only in a textbook now have one on their own page, with a hint, a quick check and a follow-up. 15 of them have a new figure. No rating was changed.
 
 **Solutions on their own page: HMMT February 2004 to 2010 (Claude, 2026-12-28; asked for by the owner).** 115 more HMMT February problems that had a solution only in a textbook now have one on their own page, with a hint, a quick check and a follow-up. 27 of them have a new figure. No rating was changed.
