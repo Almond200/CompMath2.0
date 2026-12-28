@@ -243,6 +243,7 @@ f = F("stack", "Three cubes in a row, and five cubes in a corner arrangement", "
 n3 = [(x, y, z) for x in range(3) for y in range(3) for z in range(3)]
 f = F("paint", "A 3 by 3 by 3 cube with its corner cubes shaded and the face centers marked", "Corners with three painted faces are shaded.", (-3, 3, -3.4, 3.4), 220); cubes(f, n3, shade={c for c in n3 if all(v in (0, 2) for v in c)}); keep(f)
 f = F("noc97", "The 3 by 3 by 3 cube without its corner cubes", "Three faces lost, three faces gained at each corner.", (-3, 3, -3.4, 3.4), 220); q = [c for c in n3 if not all(v in (0, 2) for v in c)]; assert exposed(q) == 54; cubes(f, q); keep(f)
+f = F("notch84", "The 3 by 3 by 3 cube without its corner cubes", "At each removed corner, $9$ edges of the unit cube are edges of the solid.", (-3, 3, -3.4, 3.4), 220); cubes(f, q); keep(f)
 f = F("pyr89", "A pyramid of 14 cubes in three square layers of 1, 4 and 9 cubes", "Layers of $1$, $4$ and $9$ cubes.", (-3, 3, -3.4, 3.4), 220); q = [(x, y, z) for z in range(3) for x in range(3 - z) for y in range(3 - z)]; assert len(q) == 14 and exposed(q) - 9 == 33; cubes(f, q); keep(f)
 f = F("views03", "Four cubes that have the front view and the side view of the problem", "Four cubes are enough.", (-2, 2, -2.4, 2), 170); V4 = [(0, 0, 0), (0, 0, 1), (1, 0, 0), (0, 1, 0)]; cubes(f, V4, (0, 0)); keep(f)
 f = F("tun20", "A 5 by 5 by 5 cube with a hole in the middle of each face", "A tunnel through the middle of each face.", (-4.8, 4.8, -5.4, 5.4), 260); q = [(x, y, z) for x in range(5) for y in range(5) for z in range(5) if sum(v == 2 for v in (x, y, z)) < 2]; assert exposed(q) == 192; cubes(f, q); keep(f)
@@ -316,6 +317,8 @@ Z = {"A": (-1.0, 0.0), "B": (1.0, 0.0), "C": (1.0, 2.0), "D": (-1.0, 2.0), "T": 
 keep(draw("p-amc98", "A cylinder with an inscribed cone and sphere of the same radius and height", "The cone, the sphere and the cylinder with height $2r$, seen from the side.", Z, given="ABCDA", key="ATB", circ=[("O", 1, "key2")], lens="BC=2r", names={"O": "", "T": ""}, hide="A B C D"))
 Z = bx(6.0, 6.0, 6.0)
 keep(draw("p-cor6", "The corner of a cube with edge 6 cut off by the plane through the three neighbors", "The base is half a face, and the height is $6$.", Z, given=vis, aux=inv, key="001-100-110-001", key2="", fill="001-100-110", lens="000-100=6; 000-001=6", hide=hd(Z)))
+assert near(d3((1, 0, 0), (0, 0, 1)), r2) and near(d3((1, 0, 0), (1, 1, 1)), r2) and near(d3((0, 1, 0), (0, 0, 1)), r2)
+keep(draw("r-tetcube", "A cube with the regular tetrahedron on four of its corners, no two joined by an edge, and one of the four corner pieces outside it shaded", "The tetrahedron and one of the four corner pieces around it (shaded).", Z, given=vis, aux=inv + " 100-010 010-001 010-111", key="001-100-111-001", fill="001-100-101 101-111-100 101-001-111", hide=hd(Z)))
 Z = {"A": (0.0, 12.0), "L": (-5.0, 0.0), "R": (5.0, 0.0), "O": O}
 keep(draw("p-santa", "The cone with radius 5, height 12 and slant height 13", "The slant height is the hypotenuse, $13$.", Z, given="LA", key="AR", aux="AOR", curves=half(O, 5, g, .22), right="O:AR", lens="OR=5; AO!=12; AR=13", names={k: "" for k in "ALRO"}))
 Z = {**bx(3.0, 2.0, 1.0)}; cv = []

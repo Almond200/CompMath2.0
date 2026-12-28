@@ -573,7 +573,10 @@ That is $1+1+2+2+2=8$ patterns, (C), and the pairs add up to $4+4+6+6+16=36$, so
     "p-amc07b": {
       kind: "practice", slug: "2007-amc-12b-16",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Sort by the colors used on the four faces. Any two faces of a tetrahedron share an edge, and a rotation can carry any face to any other face ({{ref:fig:tetra-turn}}).
+      solution: String.raw`Sort by the colors used on the four faces. Any two faces of a tetrahedron share an edge, and a rotation can carry any face to any other face ({{ref:fig:tetra-colors}}).
+
+{{fig:tetra-colors}}
+
 - One color on all four faces: $3$ patterns.
 - One color on three faces and another on one: the odd face can be turned to the bottom, so the pattern depends only on the two colors, $3\cdot2=6$ patterns.
 - Two colors on two faces each: one pattern for each pair of colors, $3$.
@@ -682,7 +685,9 @@ $$\begin{aligned}&\frac{7!}6+\frac{7!}{3\cdot2\cdot2!}+\frac{7!}{3\cdot2^2\cdot2
     "r-amc07": {
       kind: "practice", slug: "2007-amc-10a-11",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Add the six face sums. Each vertex lies on $3$ faces ({{ref:fig:cube-vertex}}), so the total is $3(1+2+\cdots+8)=108$, and each face sum is $108/6=18$, (C).`
+      solution: String.raw`Add the six face sums. Each vertex lies on $3$ faces ({{ref:fig:cube-corner}}), so the total is $3(1+2+\cdots+8)=108$, and each face sum is $108/6=18$, (C).
+
+{{fig:cube-corner}}`
     },
     "r-amc09": {
       kind: "practice", slug: "2009-amc-8-21",

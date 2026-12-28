@@ -42,6 +42,17 @@ f.circle((2, 0), 1); cyc([P(z) for z in H], f, "key2")
 for z in H: f.seg((0, 0), P(z), "key"); f.dot(P(z))
 f.dot((0, 0)); f.dot((2, 0)); f.tag((0, 0), "0", at=180); f.tag((2, 0), "2", at=60); f.tag((3, 0), "3", at=0)
 keep(f)
+# ---- 2022 PUMaC Division A Geometry 3: the six points at distance 2 with the greatest product ----
+H6 = [e(pi * k / 3) for k in range(6)]; far = [2 * e(pi * (2 * k + 1) / 6) for k in range(6)]
+assert all(close(z ** 6, -64) and close(prod(abs(z - v) for v in H6), 65) for z in far)
+f = Fig("hexfar", "A regular hexagon in the unit circle with a vertex at 1, a dashed circle of radius 2 around the same center 0, and six points on it, each on the line from 0 through the middle of a side of the hexagon.",
+        r"The hexagon and the $6$ solutions of $P^6=-64$, on the circle $|P|=2$. Each is straight out from the middle of a side.",
+        (-2.4, 2.4, -2.4, 2.4), width=300)
+f.circle((0, 0), 2, "aux"); cyc([P(z) for z in H6], f, "key2")
+for z in far: f.seg((0, 0), P(z), "aux"); f.dot(P(z), r=5)
+for z in H6: f.dot(P(z))
+f.dot((0, 0)); f.tag((1, 0), "1", at=0)
+keep(f)
 
 # ---- 2020 CHMMC 11: which vertices are new ----
 f = Fig("polygons", "A circle with the point A and the triangle, square and hexagon that share the vertex A; the vertex opposite A belongs to the square and to the hexagon.",

@@ -93,6 +93,17 @@ f = Fig("checker5", "A 5 by 5 board colored like a chessboard. The 13 squares of
 for r, c in blk: cell(f, r, c, 5)
 board(f, 5, 5, "given")
 keep(f)
+# beetles5 (the beetles of C2.12.2): the same board, with the four moves from one white square.
+wsq = (1, 2); to4 = [(0, 2), (2, 2), (1, 1), (1, 3)]
+assert wsq not in blk and all(q in blk for q in to4)
+f = Fig("beetles5", "A 5 by 5 board colored like a chessboard. The 13 squares of the corners' color are shaded; the other 12 are white. Arrows from one white square lead to its four neighbors, which are all shaded",
+        "There are $13$ black squares (shaded) and $12$ white ones. A beetle on a white square can move only to a black one.",
+        (-0.3, 5.3, -0.3, 5.3), width=220)
+for r, c in blk: cell(f, r, c, 5)
+board(f, 5, 5, "given")
+f.dot(ctr(*wsq, 5), r=4)
+for q in to4: f.arrow(lerp(ctr(*wsq, 5), ctr(*q, 5), 0.2), ctr(*q, 5), "key", head=9)
+keep(f)
 
 # bugs (2019 Utah State Junior 20): nine squares of side 1/3; and ten points pairwise at least 1/3 apart.
 pts10 = [(i / 3, j / 2) for i in range(4) for j in range(3) if (i, j) not in ((1, 1), (2, 1))]

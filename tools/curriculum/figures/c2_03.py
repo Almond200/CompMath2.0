@@ -209,6 +209,16 @@ for u in Vc:
             f.seg(Pc(u), Pc(w), "key" if v0 in (u, w) else ("aux" if hidden in (u, w) else "given"))
 f.dot(Pc(v0), r=5)
 keep(f)
+# cube-corner (2007 AMC 10A 11): one vertex and its three faces.
+f = Fig("cube-corner", "A cube with one corner, the front top right, marked. The three faces that meet there, front, top and right, are shaded",
+        "The marked vertex lies on $3$ of the $6$ faces (shaded), and so does every other vertex.",
+        (-0.6, 4.6, -0.6, 4.3), width=230)
+f.poly([Pc(v) for v in order(faces[2])]); f.poly([Pc(v) for v in order(faces[1])], "ff2"); f.poly([Pc(v) for v in order(faces[0])], "ff2")
+for u in Vc:
+    for w in Vc:
+        if u < w and nb(u, w): f.seg(Pc(u), Pc(w), "aux" if hidden in (u, w) else "given")
+f.dot(Pc(v0), r=5)
+keep(f)
 
 # cube-labels (2016 AMC 10A 18): the names of the solution around the corner labeled 8.
 name = {(1, 1, 0): "8", (0, 1, 0): "x", (1, 0, 0): "y", (1, 1, 1): "z", (1, 0, 1): "p", (0, 1, 1): "q", (0, 0, 0): "r", (0, 0, 1): "w"}
@@ -241,6 +251,18 @@ for a, b in ((B1, B3), (B2, B3), (B3, Ap)): f.seg(a, b, "aux")
 f.seg(Ap, (G[0], G[1] - 0.25), "aux")
 arcp = [(G[0] + 0.55 * math.cos(math.radians(a)), 2.35 + 0.16 * math.sin(math.radians(a))) for a in range(200, 520, 8)]
 arcp = [(x_, y_ + 0) for x_, y_ in arcp]
+f.seg((Ap[0], Ap[1]), (Ap[0], 2.5), "aux")
+f.curve(arcp, "key"); f.arrow(arcp[-3], arcp[-1], "key", head=9)
+for p_ in (B1, B2, B3, Ap): f.dot(p_, r=3)
+keep(f)
+# tetra-colors (2007 AMC 12B 16): the same solid; any face to the bottom, and then any other face to the front.
+f = Fig("tetra-colors", "A tetrahedron standing on a shaded bottom face. A dashed vertical axis runs from the top vertex down through the center of the bottom face, and a curved arrow around the axis shows a turn by a third of a full turn. Edges behind the solid are dashed",
+        "Any face can be turned to the bottom (shaded). Then a turn about the vertical axis brings any of the other three to the front.",
+        (-1.8, 1.9, -1.2, 2.5), width=240)
+f.poly([B1, B2, B3])
+for a, b in ((B1, B2), (B1, Ap), (B2, Ap)): f.seg(a, b)
+for a, b in ((B1, B3), (B2, B3), (B3, Ap)): f.seg(a, b, "aux")
+f.seg(Ap, (G[0], G[1] - 0.25), "aux")
 f.seg((Ap[0], Ap[1]), (Ap[0], 2.5), "aux")
 f.curve(arcp, "key"); f.arrow(arcp[-3], arcp[-1], "key", head=9)
 for p_ in (B1, B2, B3, Ap): f.dot(p_, r=3)

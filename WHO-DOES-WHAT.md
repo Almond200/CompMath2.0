@@ -27,6 +27,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | Links into the textbooks land on their target the first time; 13 textbook solutions show the figure they cite | CHANGELOG | 2026-12-28 |
 | Claude | 1,058 PUMaC, BMT and SMT ratings put back to their values from before the November audits | CHANGELOG | 2026-12-27 |
 | Claude | A loose guide to what each Elo range is like (no rating changed) | CHANGELOG | 2026-12-27 |
 | Claude | Lessons list only the cards they teach (all 816 lessons) | CHANGELOG | 2026-12-27 |

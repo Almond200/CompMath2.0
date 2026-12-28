@@ -759,7 +759,11 @@ The angles $ABP$ and $CBQ$ add up to $90^\circ$, so the right triangles $APB$ an
     "p-21": {
       kind: "practice", slug: "2021-fall-amc-12a-13", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Which quadrilateral with sides along the two lines has the bisector as a diagonal?`],
-      solution: String.raw`Take a point on each line at the same distance from the origin. $(1,3)$ has distance $\sqrt{10}$, and so has $(\sqrt5,\sqrt5)$. They are two vertices of a rhombus, and the vertex opposite the origin is their sum, $(1+\sqrt5,3+\sqrt5)$. The picture is like {{ref:fig:bis17}} in the Review. The diagonal halves the angle, so
+      solution: String.raw`Take a point on each line at the same distance from the origin. $(1,3)$ has distance $\sqrt{10}$, and so has $(\sqrt5,\sqrt5)$. They are two vertices of a rhombus, and the vertex opposite the origin is their sum, $(1+\sqrt5,3+\sqrt5)$ ({{ref:fig:bis13}}).
+
+{{fig:bis13}}
+
+The diagonal halves the angle, so
 $$k=\frac{3+\sqrt5}{1+\sqrt5}=\frac{(3+\sqrt5)(\sqrt5-1)}4=\frac{1+\sqrt5}2,$$
 choice (A).`
     },
@@ -1504,7 +1508,9 @@ The other two vertices can be found as well. The center is $(5,5)$, and from the
     "r-fold": {
       kind: "practice", answer: "25/8", prompt: "Enter a fraction.",
       problem: String.raw`A rectangular sheet with sides $4$ and $3$ is folded so that one corner lands on the opposite corner. How far from the first corner does the crease meet the long side that starts there?`,
-      solution: String.raw`Let $A=(0,0)$ land on $C=(4,3)$, and let the crease meet the long side $AB$ at $X=(x,0)$. Then $XA=XC$ gives $x^2=(4-x)^2+9$, so $8x=25$ and $x=\frac{25}8$. The picture is like {{ref:fig:fold19}}.`
+      solution: String.raw`Let $A=(0,0)$ land on $C=(4,3)$, and let the crease meet the long side $AB$ at $X=(x,0)$ ({{ref:fig:fold43}}). Then $XA=XC$ gives $x^2=(4-x)^2+9$, so $8x=25$ and $x=\frac{25}8$.
+
+{{fig:fold43}}`
     },
     "r-equi": {
       kind: "practice", proof: true,
