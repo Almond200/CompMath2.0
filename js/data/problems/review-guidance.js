@@ -217416,6 +217416,1072 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     }
   },
+  "1984-aime-10": {
+    "practiceCard": "bounding-diophantine",
+    "insight": "Find when two different pairs of right and wrong give the same score.",
+    "check": "118 = 30 + 4 · 22 − 0 = 30 + 4 · 23 − 4, so 118 does not tell the number right.",
+    "diagnostic": {
+      "question": "Which step in finding which scores have only one pair needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The same score",
+          "task": "Trade one right answer for four wrong ones."
+        },
+        "recognition": {
+          "label": "No smaller pair",
+          "task": "See when w − 4 is too small."
+        },
+        "starting": {
+          "label": "No larger pair",
+          "task": "See when there are not enough problems left.",
+          "card": "bounding-diophantine"
+        },
+        "carelessness": {
+          "label": "The other direction",
+          "task": "Both neighbors have to be impossible, not just one."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 25 problems and s = 25 + 4c − w."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-aime-10": {
+    "practiceCard": "floor-basics",
+    "insight": "See what happens to the sum when x goes up by 1/2.",
+    "check": "x = 1/4 gives 0 + 1 + 1 + 2 = 4, so 3 is skipped.",
+    "diagnostic": {
+      "question": "Which step in listing the jumps between 0 and 1/2 needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The repeat",
+          "task": "Show that x + 1/2 adds 10.",
+          "card": "floor-basics"
+        },
+        "starting": {
+          "label": "The jumps",
+          "task": "List where 4x, 6x or 8x reaches a whole number."
+        },
+        "carelessness": {
+          "label": "Two jumps at once",
+          "task": "At 1/4 two floors go up together, so a value is skipped."
+        },
+        "recognition": {
+          "label": "The count",
+          "task": "Count the last digits that appear."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the floors of 2x, 4x and 6x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-aime-9": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Compare each small triangle with the whole one.",
+    "check": "306/450 + 306/510 + 306/425 = 0.68 + 0.6 + 0.72 = 2.",
+    "diagnostic": {
+      "question": "Which step in showing that the three ratios add to 2 needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Similar triangles",
+          "task": "Write each ratio as d over a side.",
+          "card": "similar-figures-ratios"
+        },
+        "starting": {
+          "label": "Heights",
+          "task": "Write the ratio with the distance from P to the side."
+        },
+        "recognition": {
+          "label": "Add the areas",
+          "task": "The three triangles at P fill the whole triangle.",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "The sum is not 1",
+          "task": "The parts taken away add to 1, so the ratios add to 3 − 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a triangle with sides 3, 4, 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-aime-9": {
+    "practiceCard": "crt",
+    "insight": "Split 1000 into 8 and 125.",
+    "check": "192³ = 7,077,888.",
+    "diagnostic": {
+      "question": "Which step in going from modulo 25 to modulo 125 needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Two conditions",
+          "task": "Work modulo 8 and modulo 125.",
+          "card": "crt"
+        },
+        "recognition": {
+          "label": "Modulo 5",
+          "task": "Find the one residue whose cube is 3."
+        },
+        "starting": {
+          "label": "Go up",
+          "task": "Put n = 5k + 2, then n = 25j + 17.",
+          "card": "hensel-lifting"
+        },
+        "carelessness": {
+          "label": "67 is odd",
+          "task": "The cube must also be a multiple of 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for cubes that end in 777."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-aime-11": {
+    "practiceCard": "factor-out-factorial",
+    "insight": "Write the run of consecutive numbers as a quotient of factorials.",
+    "check": "For n = 6: 6! = 8 · 9 · 10, a run that starts at a + 1 = 8.",
+    "diagnostic": {
+      "question": "Which step in showing that no larger n works needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Factorials",
+          "task": "Write the run as (n − 3 + a)!/a!.",
+          "card": "factor-out-factorial"
+        },
+        "starting": {
+          "label": "Cancel",
+          "task": "Divide by n! and count the factors on both sides."
+        },
+        "recognition": {
+          "label": "Compare factors",
+          "task": "Put 24 · 5 · 6 ⋯ a under the left side.",
+          "card": "bounding-diophantine"
+        },
+        "carelessness": {
+          "label": "Only one example",
+          "task": "Finding n = 23 does not show that it is the largest."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the product of n − 4 numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-aime-14": {
+    "practiceCard": "equal-chords-arcs",
+    "insight": "Use equal chords to give the diagonals only three names.",
+    "check": "135² = 18225 = 81² + 81 · 144.",
+    "diagnostic": {
+      "question": "Which step in solving the three equations needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Equal chords",
+          "task": "Find which diagonals span the same arcs.",
+          "card": "equal-chords-arcs"
+        },
+        "starting": {
+          "label": "Ptolemy",
+          "task": "Use BCDE, ABCD and ACDE.",
+          "card": "ptolemys-theorem"
+        },
+        "recognition": {
+          "label": "One unknown",
+          "task": "Put x from the third equation into the second."
+        },
+        "carelessness": {
+          "label": "The short side",
+          "task": "AB = 31 is in ABCD, but not in BCDE or ACDE."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with five sides 2 and the sixth 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-aime-9": {
+    "practiceCard": "consecutive-product-factorial",
+    "insight": "Write down where label n stands on the circle.",
+    "check": "(1993 − 118)(1994 + 118) = 1875 · 2112 = 3,960,000 = 990 · 4000.",
+    "diagnostic": {
+      "question": "Which step in splitting 4000 between the two factors needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The place of label n",
+          "task": "Add the steps 2, 3, …, n.",
+          "card": "consecutive-product-factorial"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Write the difference as (1993 − n)(1994 + n)."
+        },
+        "starting": {
+          "label": "Split 4000",
+          "task": "One factor takes all of 32 and one takes all of 125.",
+          "card": "crt"
+        },
+        "carelessness": {
+          "label": "2000 and 4000",
+          "task": "Without the fraction the difference must be a multiple of 4000."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 200 points and label 193."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1996-aime-9": {
+    "practiceCard": "simulate-the-process",
+    "insight": "Go through the first few passes and look at what stays closed.",
+    "check": "With 8 lockers: 2, 4, 6, 8 are left, then 2, 6, then 6.",
+    "diagnostic": {
+      "question": "Which step in finding the first and last closed locker after each pass needs practice?",
+      "choices": {
+        "concept": {
+          "label": "One pass",
+          "task": "Half of the closed lockers stay closed."
+        },
+        "starting": {
+          "label": "The list",
+          "task": "Write the first, second and last closed locker after each pass.",
+          "card": "simulate-the-process"
+        },
+        "recognition": {
+          "label": "The step",
+          "task": "The space between closed lockers doubles each time.",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "The direction",
+          "task": "On even passes he starts from the high end."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 256 lockers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-aime-14": {
+    "practiceCard": "sfft",
+    "insight": "Solve the volume equation for p.",
+    "check": "2 · 3 · 11 · 130 = 8580 = 5 · 13 · 132.",
+    "diagnostic": {
+      "question": "Which step in showing that p cannot be larger than 130 needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The equation",
+          "task": "Twice the small volume is the large one."
+        },
+        "recognition": {
+          "label": "Solve for p",
+          "task": "Write the bottom as (m − 2)(n − 2) − 8.",
+          "card": "sfft"
+        },
+        "starting": {
+          "label": "Case by case",
+          "task": "For each m find the n with the largest p.",
+          "card": "bounding-diophantine"
+        },
+        "carelessness": {
+          "label": "m = n = 5",
+          "task": "Its bottom is 1 too, but the top is smaller."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with (m + 1)(n + 1)(p + 1) = 2mnp."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-aime-i-14": {
+    "practiceCard": "restricted-sequences",
+    "insight": "Write each day as a string of 1s and 0s.",
+    "check": "For three houses: 001, 010, 100 and 101, so 4 patterns.",
+    "diagnostic": {
+      "question": "Which step in setting up the recursion needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Strings",
+          "task": "No 11 and no 000.",
+          "card": "restricted-sequences"
+        },
+        "starting": {
+          "label": "Strings that end in 1",
+          "task": "Take away the last 1 and the 0s before it.",
+          "card": "recursive-counting"
+        },
+        "recognition": {
+          "label": "The numbers",
+          "task": "Add the terms two and three places back."
+        },
+        "carelessness": {
+          "label": "The end of the street",
+          "task": "The string may also end in 0 or 00."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 12 houses."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-aime-i-15": {
+    "practiceCard": "coloring-arguments",
+    "insight": "Change the faces of the octahedron into the corners of a cube.",
+    "check": "The largest number of long diagonals a trip can use is 4, since a cube has only 4.",
+    "diagnostic": {
+      "question": "Which step in counting the round trips that use no edge needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The cube",
+          "task": "Faces of the octahedron become corners of a cube."
+        },
+        "starting": {
+          "label": "Two colors",
+          "task": "Color the corners like a chessboard.",
+          "card": "coloring-arguments"
+        },
+        "recognition": {
+          "label": "Two cases",
+          "task": "Count the trips with 2 and with 4 long diagonals.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Closing too early",
+          "task": "With the same pairing in both colors the trip is two loops of 4."
+        },
+        "timing": {
+          "label": "Labelings",
+          "task": "Each round trip gives 16 labelings.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same when only 8 and 1 may be next to each other."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-aime-ii-12": {
+    "practiceCard": "grid-path-fill",
+    "insight": "Write the condition with the numbers of misses and makes.",
+    "check": "In the last row, 14 = 9 + 5 and 23 = 9 + 14.",
+    "diagnostic": {
+      "question": "Which step in filling the table of orders needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The condition",
+          "task": "Turn the ratio into 3y ≤ 2x."
+        },
+        "starting": {
+          "label": "The table",
+          "task": "Add the number for one miss less and one make less.",
+          "card": "grid-path-fill"
+        },
+        "carelessness": {
+          "label": "Empty places",
+          "task": "A place with 3y > 2x counts as 0."
+        },
+        "recognition": {
+          "label": "The probability",
+          "task": "Every order has 4 makes and 6 misses.",
+          "card": "binomial-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 5 shots with 2 makes."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-aime-i-8": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Name the terms with a and d and use the difference of 30.",
+    "check": "27, 36, 48 have the ratio 4/3, and 48 − 18 = 30.",
+    "diagnostic": {
+      "question": "Which step in finding which values of d are possible needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Two letters",
+          "task": "Write the terms with a and d.",
+          "card": "arithmetic-series"
+        },
+        "starting": {
+          "label": "The equation",
+          "task": "The middle term squared is the product of its neighbors.",
+          "card": "geometric-series"
+        },
+        "recognition": {
+          "label": "Signs",
+          "task": "Both sides must be positive.",
+          "card": "bounding-diophantine"
+        },
+        "carelessness": {
+          "label": "Test d = 8",
+          "task": "It gives a fraction for a."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with a difference of 20."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-aime-ii-14": {
+    "practiceCard": "modular-basics",
+    "insight": "Count how many 7s, 77s and 777s are used.",
+    "check": "k = 108: nine 777s and one 7 give 6993 + 7 = 7000 with 28 sevens.",
+    "diagnostic": {
+      "question": "Which step in finding which values of k are possible needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Two equations",
+          "task": "One for the sum and one for the number of sevens."
+        },
+        "recognition": {
+          "label": "One number",
+          "task": "Write n as 1000 − 9k.",
+          "card": "modular-basics"
+        },
+        "starting": {
+          "label": "Fewest units",
+          "task": "Use 777 in place of twelve 77s.",
+          "card": "bounding-diophantine"
+        },
+        "carelessness": {
+          "label": "The gap",
+          "task": "k = 107 needs 1009, which is too much."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the sum 700."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-aime-i-13": {
+    "practiceCard": "gap-method",
+    "insight": "Count by the number of diagonal steps.",
+    "check": "For d = 1 the two paths are RRRR, diagonal, UUUU and UUUU, diagonal, RRRR.",
+    "diagnostic": {
+      "question": "Which step in counting the paths with 3 diagonal steps needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Gaps",
+          "task": "The diagonal steps separate right steps from up steps.",
+          "card": "gap-method"
+        },
+        "starting": {
+          "label": "Each case",
+          "task": "Choose which gaps hold right steps and which hold up steps.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Splits",
+          "task": "When one kind uses two gaps, count how it is split."
+        },
+        "carelessness": {
+          "label": "Mixed gaps",
+          "task": "No gap may hold both kinds."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same from (0, 0) to (3, 3)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-aime-i-14": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Look at the tripod from the side, so that the broken leg is in the picture.",
+    "check": "h ≈ 3.62, a little less than the 4 feet before.",
+    "diagnostic": {
+      "question": "Which step in finding the new ground in the side view needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The feet",
+          "task": "Find how far they are from the center.",
+          "card": "pythagorean-theorem"
+        },
+        "starting": {
+          "label": "The side view",
+          "task": "The feet of the two whole legs lie behind one another at M."
+        },
+        "recognition": {
+          "label": "The distance",
+          "task": "Find the distance from the top to the line ME.",
+          "card": "point-line-distance"
+        },
+        "carelessness": {
+          "label": "The broken end",
+          "task": "It is 4/5 of the way down, not 1/5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same when 2 feet break off."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-aime-ii-3": {
+    "practiceCard": "law-of-cosines",
+    "insight": "Look for a parallelogram with E and F as corners.",
+    "check": "578 = 2 · 17², so EF = 17√2, and 17 = 5 + 12.",
+    "diagnostic": {
+      "question": "Which step in finding the side BF needs practice?",
+      "choices": {
+        "concept": {
+          "label": "A half turn",
+          "task": "Show that BEDF is a parallelogram."
+        },
+        "recognition": {
+          "label": "The angle at C",
+          "task": "Add 90° to the angle in the small triangle."
+        },
+        "starting": {
+          "label": "The side BF",
+          "task": "Use the Law of Cosines.",
+          "card": "law-of-cosines"
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "The angle BCF is obtuse, so its cosine is negative."
+        },
+        "timing": {
+          "label": "The diagonals",
+          "task": "Use the squares of all four sides.",
+          "card": "apollonius-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with BE = 3, AE = 4 and side 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-aime-ii-6": {
+    "practiceCard": "constructive-counting",
+    "insight": "Build the number from the right and count the choices for the next digit.",
+    "check": "In front of 6 you can put 1, 3, 5 or 8.",
+    "diagnostic": {
+      "question": "Which step in counting the digits that can go in front needs practice?",
+      "choices": {
+        "concept": {
+          "label": "From the right",
+          "task": "The rule only looks at two neighbors.",
+          "card": "constructive-counting"
+        },
+        "starting": {
+          "label": "Four choices",
+          "task": "Count odd digits below a and even digits above a."
+        },
+        "recognition": {
+          "label": "Multiply",
+          "task": "Ten units digits, then four choices three times.",
+          "card": "recursive-counting"
+        },
+        "carelessness": {
+          "label": "A zero in front",
+          "task": "Check that 0 is never one of the four choices."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the five-digit ones."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-ii-10": {
+    "practiceCard": "distance-midpoint",
+    "insight": "List all the distances between two points of the array.",
+    "check": "Such a path is (1,1), (2,1), (3,2), (1,2), (3,1), (1,3), (1,0), (2,3), (0,0), (3,3).",
+    "diagnostic": {
+      "question": "Which step in going backwards from the last corner needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Nine distances",
+          "task": "List the squares a² + b².",
+          "card": "distance-midpoint"
+        },
+        "starting": {
+          "label": "Backwards",
+          "task": "The longest steps have the fewest choices.",
+          "card": "working-backwards"
+        },
+        "recognition": {
+          "label": "Used points",
+          "task": "Cross out the points that are already on the path.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "(3, 0)",
+          "task": "It has no free point at distance 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same on a 3 × 3 array."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-aime-ii-6": {
+    "practiceCard": "square-of-sum",
+    "insight": "See how far apart neighboring squares are.",
+    "check": "531² = 281,961 and 532² = 283,024.",
+    "diagnostic": {
+      "question": "Which step in finding the first thousand without a square needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Small squares",
+          "task": "Below 250,000 the gaps are less than 1000."
+        },
+        "starting": {
+          "label": "Near 500",
+          "task": "Write the squares as (500 + k)².",
+          "card": "square-of-sum"
+        },
+        "recognition": {
+          "label": "The thousand",
+          "task": "See in which thousand each square is.",
+          "card": "squeeze-between-squares"
+        },
+        "carelessness": {
+          "label": "A gap over 1000 is not enough",
+          "task": "From 500² on every gap is over 1000, but the first ones still jump over no whole thousand."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for blocks of 100 numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-aime-i-13": {
+    "practiceCard": "reduction-identities",
+    "insight": "Write the product with sines, and look for more angles with the same sines.",
+    "check": "For 6 in place of 180: sin 30° · sin 90° · sin 150° = 1/4 = (6/2⁵) ÷ (3/2²).",
+    "diagnostic": {
+      "question": "Which step in getting the product over the odd angles needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Sines",
+          "task": "A cosecant is one over a sine."
+        },
+        "recognition": {
+          "label": "Double the list",
+          "task": "Use sin(180° − x) = sin x.",
+          "card": "reduction-identities"
+        },
+        "starting": {
+          "label": "Two products",
+          "task": "Divide the product over all angles by the one over even angles.",
+          "card": "evenly-spaced-angle-products"
+        },
+        "carelessness": {
+          "label": "Squares",
+          "task": "The 45 squares are the 90 sines of the odd angles, each once."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the angles 3°, 9°, 15°, …, 87°."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-aime-ii-11": {
+    "practiceCard": "complementary-counting",
+    "insight": "Say what it means when the condition fails for some k.",
+    "check": "For 1, 2, 3 the good ones are 231, 312 and 321.",
+    "diagnostic": {
+      "question": "Which step in counting the bad permutations once each needs practice?",
+      "choices": {
+        "concept": {
+          "label": "When it fails",
+          "task": "The first k terms are 1 to k.",
+          "card": "complementary-counting"
+        },
+        "starting": {
+          "label": "The smallest k",
+          "task": "Then the first k terms are a good permutation.",
+          "card": "recursive-counting"
+        },
+        "recognition": {
+          "label": "The numbers",
+          "task": "Find g₂ to g₆ in order."
+        },
+        "carelessness": {
+          "label": "Counting twice",
+          "task": "Without the smallest k, some bad ones are counted more than once."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find g₇."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-aime-ii-14": {
+    "practiceCard": "incircle-tangent-lengths",
+    "insight": "Name the tangent length from A, and write the other pieces with it.",
+    "check": "With t = 21/5, BC = 15 − 42/5 = 33/5.",
+    "diagnostic": {
+      "question": "Which step in finding a second equation for t and q needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Tangents",
+          "task": "Write BX, CX, PY and QY with t and q.",
+          "card": "incircle-tangent-lengths"
+        },
+        "starting": {
+          "label": "One line",
+          "task": "A, Y and X are on one line.",
+          "card": "ratio-lemma"
+        },
+        "recognition": {
+          "label": "The radius twice",
+          "task": "Find r² from ABC and from APQ.",
+          "card": "inradius-area"
+        },
+        "carelessness": {
+          "label": "Outside APQ",
+          "task": "For the small triangle the circle is an excircle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with AP = 4, PB = 3 and AC = 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-aime-ii-12": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Divide the whole sequence by its first term.",
+    "check": "The sum 9 with first term 1 comes from 1, 8 and 1, 2, 6.",
+    "diagnostic": {
+      "question": "Which step in setting up the recursion needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The first term",
+          "task": "It divides every term, so it divides 360.",
+          "card": "number-of-divisors"
+        },
+        "starting": {
+          "label": "The second term",
+          "task": "Take away the 1 and divide by the second term.",
+          "card": "recursive-counting"
+        },
+        "recognition": {
+          "label": "The numbers",
+          "task": "Work out h for each divisor of 360."
+        },
+        "carelessness": {
+          "label": "h(2) = 0",
+          "task": "After the 1 nothing larger than 1 can add up to 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the sum 60."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-aime-i-11": {
+    "practiceCard": "casework-method",
+    "insight": "Say which two numbers have to be roots of g.",
+    "check": "a = −5, b = 5: f(2) = −1, f(4) = 1, so c = 0 and d = −1.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs (a, b) in the second case needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Two roots",
+          "task": "Write f(2) and f(4) with a and b."
+        },
+        "recognition": {
+          "label": "Equal values",
+          "task": "Then a = −6, and b and c are free.",
+          "card": "casework-method"
+        },
+        "starting": {
+          "label": "Different values",
+          "task": "Vieta gives c from a and b.",
+          "card": "vietas-quadratic"
+        },
+        "carelessness": {
+          "label": "The limits",
+          "task": "Both b and c must be from −10 to 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with g(f(1)) = g(f(3)) = 0."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-aime-ii-15": {
+    "practiceCard": "casework-method",
+    "insight": "Find the pairs of perpendicular directions.",
+    "check": "Among 6 parallel chords, 6 of the 15 pairs stay within the inner four.",
+    "diagnostic": {
+      "question": "Which step in counting the rectangles for one pair of directions needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Directions",
+          "task": "Sort the chords by their direction."
+        },
+        "recognition": {
+          "label": "Two kinds",
+          "task": "The pair is parallel to sides or to longest diagonals.",
+          "card": "casework-method"
+        },
+        "starting": {
+          "label": "Outer chords",
+          "task": "Only the outer height and the outer side matter.",
+          "card": "counting-shapes"
+        },
+        "carelessness": {
+          "label": "Chords that end too soon",
+          "task": "The corner must be on the chord itself, not on its extension."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a regular octagon."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-aime-i-10": {
+    "practiceCard": "constructive-counting",
+    "insight": "Fill the first block, then choose which numbers go in each row of the second.",
+    "check": "7² appears because both 9! and 56 have a factor 7.",
+    "diagnostic": {
+      "question": "Which step in counting the 56 ways for the second block needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The first block",
+          "task": "It can be filled in any order.",
+          "card": "constructive-counting"
+        },
+        "starting": {
+          "label": "Sets for the rows",
+          "task": "See how many numbers of the first row come from B.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "The third block",
+          "task": "Its rows are forced."
+        },
+        "carelessness": {
+          "label": "Orders",
+          "task": "Choose the sets first, and put them in order only at the end."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a 2 × 4 grid with the numbers 1 to 4 and two 2 × 2 blocks."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-aime-i-9": {
+    "practiceCard": "working-backwards",
+    "insight": "Look at the rolls from the last to the first.",
+    "check": "Sticker 6 can always be seen, because no roll comes after it.",
+    "diagnostic": {
+      "question": "Which step in counting the sequences by the number of faces needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Backwards",
+          "task": "A sticker can be seen if its face is new when you go backwards.",
+          "card": "working-backwards"
+        },
+        "starting": {
+          "label": "The table",
+          "task": "Count the ways for each number of faces.",
+          "card": "states-recursion-prob"
+        },
+        "recognition": {
+          "label": "One blank face",
+          "task": "Then exactly 5 faces have come up."
+        },
+        "carelessness": {
+          "label": "The condition",
+          "task": "Divide by the sequences that show all even stickers, not by 6⁶.",
+          "card": "conditional-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same when only stickers 5 and 6 have to be seen."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-aime-ii-14": {
+    "practiceCard": "invariants-coloring",
+    "insight": "Find out which terms are subtracted.",
+    "check": "1, 6, 5: first 1 − 6 = −5, then −5 + 5 = 0.",
+    "diagnostic": {
+      "question": "Which step in counting where the subtracted terms can go needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Odd and even",
+          "task": "The running value is odd when the sum so far is odd.",
+          "card": "invariants-coloring"
+        },
+        "starting": {
+          "label": "Pairs of odd terms",
+          "task": "Even terms are subtracted only inside a pair."
+        },
+        "recognition": {
+          "label": "Two totals of 6",
+          "task": "Count the added and the subtracted terms separately.",
+          "card": "partitions"
+        },
+        "timing": {
+          "label": "Share them",
+          "task": "Put the subtracted terms into the pairs.",
+          "card": "stars-and-bars"
+        },
+        "carelessness": {
+          "label": "No odd terms",
+          "task": "Without an odd term nothing is subtracted."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the sum 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-aime-ii-15": {
+    "practiceCard": "modular-basics",
+    "insight": "Replace 1, 2, 3 by 1, −1, 0.",
+    "check": "Positions 1 and 2 are together only in the triple 124.",
+    "diagnostic": {
+      "question": "Which step in counting the cases with one or two zeros needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Smaller values",
+          "task": "Work modulo 3 with 1, −1 and 0.",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Triples",
+          "task": "Any two positions share exactly one triple."
+        },
+        "starting": {
+          "label": "Number of zeros",
+          "task": "See which triples are left without a zero.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Three positions in a triple",
+          "task": "Then one product is left, and it is 1 or −1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how many 7-tuples meet only the second condition."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2025-bmt-algebra-1": {
     "practiceCard": "linear-elimination",
     "insight": "Subtract the first equation from the second.",

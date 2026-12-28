@@ -126760,6 +126760,465 @@
       "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/nov/thm/problems.pdf"
     ]
   },
+  "1984-aime-10": {
+    "subject": "number theory",
+    "verification": "A computer listed every score over 80: 119 is the first with one pair.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/1984"
+    ]
+  },
+  "1985-aime-10": {
+    "subject": "algebra",
+    "verification": "A computer tried x in steps of 1/2520: the last digits are 0, 1, 2, 4, 5, 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/1985"
+    ]
+  },
+  "1986-aime-9": {
+    "subject": "geometry",
+    "verification": "A computer placed P in coordinates: all three segments are 306.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/1986"
+    ]
+  },
+  "1988-aime-9": {
+    "subject": "number theory",
+    "verification": "A computer tried 1 to 1000: 192, 442, 692 and 942 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/1988"
+    ]
+  },
+  "1990-aime-11": {
+    "subject": "number theory",
+    "verification": "A computer tried n up to 39: n = 4, 6, 7 and 23 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/1990"
+    ]
+  },
+  "1991-aime-14": {
+    "subject": "geometry",
+    "verification": "A computer placed the hexagon on its circle: 105, 144 and 135.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/1991"
+    ]
+  },
+  "1993-aime-9": {
+    "subject": "number theory",
+    "verification": "A computer placed all 1993 labels: 118 is on the point of 1993.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "1996-aime-9": {
+    "subject": "combinatorics",
+    "verification": "A computer opened all 1024 lockers this way: 342 is the last.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/1996"
+    ]
+  },
+  "1998-aime-14": {
+    "subject": "number theory",
+    "verification": "A computer tried all m and n: the largest p are 98 and 130.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the box is only used for its volume"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/1998"
+    ]
+  },
+  "2001-aime-i-14": {
+    "subject": "combinatorics",
+    "verification": "A computer listed the strings of every length up to 19: 351 for 19.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/2001I"
+    ]
+  },
+  "2001-aime-i-15": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all labelings with 1 fixed: 60 of 5040 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/2001I"
+    ]
+  },
+  "2002-aime-ii-12": {
+    "subject": "combinatorics",
+    "verification": "A computer went through all orders of 4 makes and 6 misses: 23 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/2002II"
+    ]
+  },
+  "2003-aime-i-8": {
+    "subject": "algebra",
+    "verification": "A computer tried all a and d: only a = 18, d = 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/2003I"
+    ]
+  },
+  "2004-aime-ii-14": {
+    "subject": "number theory",
+    "verification": "A computer tried all a, b, c: 108 different n.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/2004II"
+    ]
+  },
+  "2005-aime-i-13": {
+    "subject": "combinatorics",
+    "verification": "A computer walked all paths: 1, 20, 42, 18 and 2 for d = 5 down to 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2006-aime-i-14": {
+    "subject": "geometry",
+    "verification": "A computer found the same height with vectors in space.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/2006I"
+    ]
+  },
+  "2007-aime-ii-3": {
+    "subject": "geometry",
+    "verification": "A computer placed all points in coordinates: EF² = 578.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2007-aime-ii-6": {
+    "subject": "combinatorics",
+    "verification": "A computer checked all four-digit numbers: 640.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/2007II"
+    ]
+  },
+  "2008-aime-ii-10": {
+    "subject": "combinatorics",
+    "verification": "A computer walked all growing paths: the longest have 10 points, and there are 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2013-aime-ii-6": {
+    "subject": "number theory",
+    "verification": "A computer checked all blocks: 282 is the first.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/2013II"
+    ]
+  },
+  "2015-aime-i-13": {
+    "subject": "algebra",
+    "verification": "A computer multiplied the 45 factors: about 6.19 · 10²⁶, which is 2⁸⁹.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/2015I"
+    ]
+  },
+  "2018-aime-ii-11": {
+    "subject": "combinatorics",
+    "verification": "A computer checked all 720 permutations: 461.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/2018II"
+    ]
+  },
+  "2018-aime-ii-14": {
+    "subject": "geometry",
+    "verification": "A computer placed the triangle in coordinates: AQ = 168/59.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/2018II"
+    ]
+  },
+  "2019-aime-ii-12": {
+    "subject": "number theory",
+    "verification": "A computer listed all progressive sequences with the sum 360: 47.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/2019II"
+    ]
+  },
+  "2020-aime-i-11": {
+    "subject": "algebra",
+    "verification": "A computer tried all triples: 510.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/2020I"
+    ]
+  },
+  "2024-aime-ii-15": {
+    "subject": "geometry",
+    "verification": "A computer tried all pairs of chords: 54 and 51 for the two kinds, 315 in all.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2025-aime-i-10": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the row sets: 56.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2026-aime-i-9": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 46,656 sequences: 14,400 and 6,480.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/2026I"
+    ]
+  },
+  "2026-aime-ii-14": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 2,048 ways to write 12 as an ordered sum: 157.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/2026II"
+    ]
+  },
+  "2026-aime-ii-15": {
+    "subject": "number theory",
+    "verification": "A computer tried all 2,187 tuples: 0, 84, 168, 42, 56, 42, 0, 1 for 0 to 7 threes.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
   "2025-bmt-algebra-1": {
     "subject": "algebra",
     "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
