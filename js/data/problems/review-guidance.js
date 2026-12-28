@@ -204292,5 +204292,3481 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2010-hmmt-february-geometry-2": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Which part of the paper lies double?",
+    "check": "a^2 = 5, b = 1: 9/5 = 1 + 4/5.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Double part",
+          "task": "What is the area of the triangle that lies double?",
+          "card": "area-by-pieces"
+        },
+        "recognition": {
+          "label": "Length",
+          "task": "How long is its base on the long side?",
+          "card": "same-base-area-ratio"
+        },
+        "carelessness": {
+          "label": "Right triangle",
+          "task": "Use the small right triangle next to it.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio if the pentagon has 5/8 of the area?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-hmmt-february-geometry-8": {
+    "practiceCard": "bound-and-construct",
+    "insight": "Fix A and B. Where must C be?",
+    "check": "9^2 + 12^2 = 225, and 144 = 81 + 63.",
+    "diagnostic": {
+      "question": "Which step in finding the shortest side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fix two",
+          "task": "Where is C if A and B stay in place?",
+          "card": "bound-and-construct"
+        },
+        "recognition": {
+          "label": "Heights",
+          "task": "What does this say about O?",
+          "card": "orthocenter-properties"
+        },
+        "carelessness": {
+          "label": "Coordinates",
+          "task": "Find A and B from OA perpendicular to BC.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest area?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-hmmt-february-geometry-9": {
+    "practiceCard": "angle-chasing",
+    "insight": "Reflect B in the line CI.",
+    "check": "The other angle at A is 230 - 70 = 160 or 230 - 160 = 70.",
+    "diagnostic": {
+      "question": "Which step in finding all angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangle",
+          "task": "Find the angles IBE and CEB.",
+          "card": "angle-chasing"
+        },
+        "recognition": {
+          "label": "Reflect",
+          "task": "Where does B go, and which angles stay the same?",
+          "card": "reflect-across-the-line"
+        },
+        "carelessness": {
+          "label": "Two cases",
+          "task": "Is D this point or another one?",
+          "card": "cyclic-equal-angles"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which kind of quadrilateral is ABCD in the first case?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-algebra-1": {
+    "practiceCard": "difference-of-squares",
+    "insight": "The left side is a difference of squares.",
+    "check": "45^2 - 2^4 = 2025 - 16 = 2009.",
+    "diagnostic": {
+      "question": "Which step in finding a + b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor the left side.",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "Which factor pairs has 2009?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "carelessness": {
+          "label": "Square",
+          "task": "For which pair is b^2 a square?",
+          "card": "factor-pair-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a + b for a^2 - b^4 = 65?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-algebra-2": {
+    "practiceCard": "coefficient-extraction",
+    "insight": "Put x = 1 and look at the real part.",
+    "check": "(1 + i)^2 = 2i, so (1 + i)^2008 = 2^1004 times i^1004 = 2^1004.",
+    "diagnostic": {
+      "question": "Which step in finding the logarithm needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Real",
+          "task": "Which coefficients are real?",
+          "card": "coefficient-extraction"
+        },
+        "recognition": {
+          "label": "One number",
+          "task": "Of which complex number is S the real part?",
+          "card": "complex-basics"
+        },
+        "carelessness": {
+          "label": "Power",
+          "task": "Find this power.",
+          "card": "de-moivre"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is S for the exponent 2011?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-algebra-4": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "Factor the least common multiple.",
+    "check": "(x + 1)(x^2 - 5x + 6) = x^3 - 4x^2 + x + 6.",
+    "diagnostic": {
+      "question": "Which step in finding a + b + c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor the cubic with the factor x + 1.",
+          "card": "factor-remainder-theorem"
+        },
+        "recognition": {
+          "label": "Two quadratics",
+          "task": "Which quadratics are possible?"
+        },
+        "carelessness": {
+          "label": "Order",
+          "task": "In which order does b fit both?",
+          "card": "comparing-coefficients"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a + b + c for the cubic (x + 1)(x + 3)(x + 4)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-algebra-5": {
+    "practiceCard": "root-transformations",
+    "insight": "Find the equation whose roots are 1/(r + 1).",
+    "check": "Directly: 2 / (-1) = -2, from the sum of products over the product.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "New root",
+          "task": "Write r with y = 1/(r + 1).",
+          "card": "root-transformations"
+        },
+        "recognition": {
+          "label": "Insert",
+          "task": "Put this into the equation and clear fractions."
+        },
+        "carelessness": {
+          "label": "Read",
+          "task": "What is the sum of the three roots?",
+          "card": "vietas-general"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product of the three fractions?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-algebra-6": {
+    "practiceCard": "trig-substitution",
+    "insight": "Write x and y with sin, cos and one factor.",
+    "check": "14^2 - 2 = 194 and 4^2 - 2 = 14.",
+    "diagnostic": {
+      "question": "Which step in finding x/y + y/x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Insert",
+          "task": "Replace x and y.",
+          "card": "trig-substitution"
+        },
+        "recognition": {
+          "label": "Tangent",
+          "task": "Write the equation with tan and cot only.",
+          "card": "double-angle"
+        },
+        "carelessness": {
+          "label": "Down",
+          "task": "Go from fourth powers to squares to first powers.",
+          "card": "reciprocal-power-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the result be with 23 in place of 97?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-algebra-8": {
+    "practiceCard": "linear-recurrence",
+    "insight": "Each sum follows from the two before it.",
+    "check": "7(-14) + 3(38) = 16 and 16(-14) + 7(38) = 42.",
+    "diagnostic": {
+      "question": "Which step in finding the next sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rule",
+          "task": "Which rule links three neighboring sums?",
+          "card": "linear-recurrence"
+        },
+        "recognition": {
+          "label": "Numbers",
+          "task": "Find p and q from the four given sums.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Next",
+          "task": "Use the rule once more."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a + b?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-algebra-9": {
+    "practiceCard": "palindromic-polynomials",
+    "insight": "Replace x by 4/x: the roots stay the same.",
+    "check": "(-7)^2 - 5 = 44, and u = -4.76 and -9.24 are both below -4.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Why do the roots come in pairs with the product 4?",
+          "card": "palindromic-polynomials"
+        },
+        "recognition": {
+          "label": "Real",
+          "task": "Why are all roots real and negative?",
+          "card": "root-transformations"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "Which pairing gives the smallest sum?",
+          "card": "rearrangement"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest possible value of the sum?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-combinatorics-1": {
+    "practiceCard": "constructive-counting",
+    "insight": "Which number must come first?",
+    "check": "For -1 to 1: 0, 1, -1 and 0, -1, 1.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "Where do 0, then 1 and -1 stand?"
+        },
+        "carelessness": {
+          "label": "Pairs",
+          "task": "How many orders has each pair?",
+          "card": "constructive-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number if the absolute values must be nonincreasing?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-combinatorics-2": {
+    "practiceCard": "symmetry-probability",
+    "insight": "Ask for one single card how likely it is between the jokers.",
+    "check": "The three parts before, between and after have the same average: 52/3 each.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One card",
+          "task": "How likely is it between the two jokers?",
+          "card": "symmetry-probability"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add over all 52 cards.",
+          "card": "indicator-variables"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the expected number of cards before the first joker?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-combinatorics-3": {
+    "practiceCard": "multiset-permutations",
+    "insight": "Count the arrangements that contain HMMT.",
+    "check": "420 - 60 + 1 = 361.",
+    "diagnostic": {
+      "question": "Which step in counting the arrangements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "How many arrangements are there?",
+          "card": "multiset-permutations"
+        },
+        "recognition": {
+          "label": "Block",
+          "task": "Glue HMMT together and count.",
+          "card": "counting-blocks"
+        },
+        "carelessness": {
+          "label": "Twice",
+          "task": "Which arrangement was counted twice?",
+          "card": "pie"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many arrangements contain HMMT exactly once?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-combinatorics-4": {
+    "practiceCard": "counting-functions",
+    "insight": "What does f do to the numbers that are values of f?",
+    "check": "5 + 80 + 90 + 20 + 1 = 196.",
+    "diagnostic": {
+      "question": "Which step in counting the functions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Meaning",
+          "task": "What does f do to each of its values?",
+          "card": "counting-functions"
+        },
+        "recognition": {
+          "label": "Values",
+          "task": "Choose the set of values.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "Where can the other numbers go?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number for {1, 2, 3}?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-combinatorics-6": {
+    "practiceCard": "bounding-diophantine",
+    "insight": "Most of the numbers must be 1.",
+    "check": "1 + 25 + 80 + 10 = 116.",
+    "diagnostic": {
+      "question": "Which step in counting the sequences needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Large ones",
+          "task": "How many numbers can be larger than 1?",
+          "card": "bounding-diophantine"
+        },
+        "recognition": {
+          "label": "Cases",
+          "task": "Find the possible sets for 0, 1, 2 and 3 large numbers.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Orders",
+          "task": "In how many orders can each set stand?",
+          "card": "multiset-permutations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there with the sum at most 8 in place of 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-combinatorics-7": {
+    "practiceCard": "basic-probability",
+    "insight": "Look at one pair of numbers.",
+    "check": "49 times 24 / 16 = 73.5.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One pair",
+          "task": "How likely does it share a row or column once?",
+          "card": "basic-probability"
+        },
+        "recognition": {
+          "label": "Twice",
+          "task": "How likely in both arrangements?",
+          "card": "independent-events"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Multiply by the number of pairs.",
+          "card": "indicator-variables"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the expected number for a 3 by 3 grid?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-combinatorics-8": {
+    "practiceCard": "permutation-cycle-structure",
+    "insight": "Draw the tests as points and each student as a line between two tests.",
+    "check": "12 times 120 = 1440 and 10 times 60 = 600.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Picture",
+          "task": "How many lines meet at each point?",
+          "card": "permutation-cycle-structure"
+        },
+        "recognition": {
+          "label": "Shapes",
+          "task": "Into which cycles can five points be split?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Students",
+          "task": "In how many ways can the students take the lines?",
+          "card": "uniform-overcount"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number for 4 students and 4 tests?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-combinatorics-9": {
+    "practiceCard": "exponent-tracking",
+    "insight": "Look at the exponents of 7 and of 41 separately.",
+    "check": "18 times 136 = 2448.",
+    "diagnostic": {
+      "question": "Which step in counting the labelings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "What does the rule say about each exponent?",
+          "card": "exponent-tracking"
+        },
+        "recognition": {
+          "label": "Exponent of 41",
+          "task": "Count the grids with 0 and 1.",
+          "card": "constructive-counting"
+        },
+        "carelessness": {
+          "label": "Exponent of 7",
+          "task": "Count the grids with 0, 1 and 2.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number if the last label is 7 times 41?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-geometry-1": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The two flaps meet on the middle line.",
+    "check": "2.5^2 = 6.25 = 1.5^2 + 2^2.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Meeting point",
+          "task": "How far is P from both edges?",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Fold",
+          "task": "Which lengths stay the same?",
+          "card": "reflect-across-the-line"
+        },
+        "carelessness": {
+          "label": "Trapezoid",
+          "task": "Find the short parallel side.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of one flap?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-geometry-4": {
+    "practiceCard": "incircle-tangent-lengths",
+    "insight": "Compare the distances of M and N' from the line AC.",
+    "check": "t = 1.618: 1.618/2.618 = 0.618 = 1/1.618.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Radius",
+          "task": "Find the radius of the incircle with AB = t and BC = 1.",
+          "card": "incircle-tangent-lengths"
+        },
+        "recognition": {
+          "label": "Stretch",
+          "task": "By which factor does the first kite grow?",
+          "card": "homothety-monge"
+        },
+        "carelessness": {
+          "label": "Parallel",
+          "task": "Set the distances of M and N' from AC equal.",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle BAC for this ratio, to the nearest degree?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-geometry-5": {
+    "practiceCard": "circle-basics",
+    "insight": "What is circle A for the triangle DXY?",
+    "check": "6 times 4 times 7 = 168.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangle",
+          "task": "Which circles are A and B for triangle DXY?",
+          "card": "circle-basics"
+        },
+        "recognition": {
+          "label": "Distance",
+          "task": "Find the distance of the two centers.",
+          "card": "euler-distance-theorem"
+        },
+        "carelessness": {
+          "label": "Whole circle",
+          "task": "Why does every point at this distance belong to L?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area if circle A has a third of the radius of B?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-geometry-9": {
+    "practiceCard": "incircle-tangent-lengths",
+    "insight": "P is the center of the inscribed circle.",
+    "check": "s = 17.5, s - a = 3.5: 80 times 3.5 / 17.5 = 16.",
+    "diagnostic": {
+      "question": "Which step in finding BC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Incenter",
+          "task": "How far is the touching point of the incircle from A?",
+          "card": "incircle-tangent-lengths"
+        },
+        "recognition": {
+          "label": "Half angle",
+          "task": "Write cos(A/2) with the sides.",
+          "card": "law-of-cosines"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Use AP = 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius of the incircle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-geometry-10": {
+    "practiceCard": "tangent-facts",
+    "insight": "The line AB cuts all three sides of a triangle made of tangents.",
+    "check": "9 times 16 = 144 = 12^2, and 15/10 = 3/2.",
+    "diagnostic": {
+      "question": "Which step in finding BP needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tangents",
+          "task": "Which tangent lengths are equal?",
+          "card": "tangent-facts"
+        },
+        "recognition": {
+          "label": "Ratio",
+          "task": "Find DP : PC.",
+          "card": "menelaus-theorem"
+        },
+        "carelessness": {
+          "label": "Power",
+          "task": "Find PE, then PB.",
+          "card": "power-of-a-point"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is BP if AD = 3 and BC = 2 but AB = 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-algebra-1": {
+    "practiceCard": "symmetric-polynomial-strategies",
+    "insight": "Square the first equation.",
+    "check": "1 - 2/36 = 17/18.",
+    "diagnostic": {
+      "question": "Which step in finding xy needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "What do you get for (x^2 + y^2)^2?",
+          "card": "symmetric-polynomial-strategies"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Find x^2 y^2, then xy.",
+          "card": "two-variable-identities"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x + y?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-algebra-3": {
+    "practiceCard": "vertex-form",
+    "insight": "Look at the lowest point of the parabola.",
+    "check": "a = 1: x^2 + 2x + 3 = (x + 1)^2 + 2. a = 2: x^2 + 4x + 6 = (x + 2)^2 + 2.",
+    "diagnostic": {
+      "question": "Which step in finding all a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lowest",
+          "task": "What is the smallest value of the quadratic?",
+          "card": "vertex-form"
+        },
+        "recognition": {
+          "label": "Three cases",
+          "task": "Is it above 2, equal to 2 or below?",
+          "card": "abs-value-graphing"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve the equation for a.",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which a is there no solution?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-algebra-4": {
+    "practiceCard": "functional-substitution",
+    "insight": "Choose y so that two of the f terms cancel.",
+    "check": "f(10) = 1 - 50.",
+    "diagnostic": {
+      "question": "Which step in finding f(10) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choose",
+          "task": "For which y is 2x + y = 3x - y?",
+          "card": "functional-substitution"
+        },
+        "carelessness": {
+          "label": "Insert",
+          "task": "What is left for x = 10?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(0)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-algebra-5": {
+    "practiceCard": "root-transformations",
+    "insight": "9 - r^2 is a difference of squares.",
+    "check": "899 = 900 - 1 = 29 times 31.",
+    "diagnostic": {
+      "question": "Which step in finding g(9) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Write g(9) with the roots of f.",
+          "card": "root-transformations"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Factor 9 - r^2.",
+          "card": "products-over-roots"
+        },
+        "carelessness": {
+          "label": "Values",
+          "task": "Which values of f do you need?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is g(1)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-algebra-7": {
+    "practiceCard": "double-summation",
+    "insight": "Exchange the order of the two sums.",
+    "check": "The terms with k = 1: 1/8 + 1/16 + 1/32 + ... = 1/4, the first term of k/4^k.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exchange",
+          "task": "For fixed k, which n are allowed?",
+          "card": "double-summation"
+        },
+        "recognition": {
+          "label": "Inner sum",
+          "task": "Add over n.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Outer sum",
+          "task": "Add k/4^k.",
+          "card": "arithmetico-geometric"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum with 3 in place of 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-algebra-8": {
+    "practiceCard": "reduction-identities",
+    "insight": "Write both tangents as cotangents.",
+    "check": "tan 65 = 2.1445, 2 tan 40 = 1.6782: the difference 0.4663 = tan 25.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cotangent",
+          "task": "Write tan 65 and tan 40 as cotangents.",
+          "card": "reduction-identities"
+        },
+        "carelessness": {
+          "label": "Double angle",
+          "task": "What is cot x - tan x?",
+          "card": "double-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is arctan(tan 70 - 2 tan 50) in degrees?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-algebra-9": {
+    "practiceCard": "palindromic-polynomials",
+    "insight": "Divide by x^2 and use t = x + 1/x.",
+    "check": "At a = 1, b = 0: x^4 + x^3 + x + 1 has the root -1.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One variable",
+          "task": "Write the equation with t = x + 1/x.",
+          "card": "palindromic-polynomials"
+        },
+        "recognition": {
+          "label": "Real x",
+          "task": "For which t is x real?"
+        },
+        "carelessness": {
+          "label": "Region",
+          "task": "Which condition on a and b follows?",
+          "card": "quadratic-root-location"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area if a goes from 0 to 2 and b from 0 to 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-combinatorics-1": {
+    "practiceCard": "casework-method",
+    "insight": "In which position does the block have to stand?",
+    "check": "6 times (1 + 3 + 1) times 2 = 60.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Block",
+          "task": "Which blocks contain a line that goes up at 45 degrees?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Diagonals",
+          "task": "How many squares lie on each diagonal line?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the pairs in one block.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number for a 4 by 4 by 4 cube with 4 by 4 by 1 blocks?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-combinatorics-2": {
+    "practiceCard": "bijection-method",
+    "insight": "Replace each number x by 2009 - x.",
+    "check": "For {1, 2}: medians 1, 2, 1.5, average 1.5 = 3/2.",
+    "diagnostic": {
+      "question": "Which step in finding the average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Mirror",
+          "task": "What does x to 2009 - x do to a subset?",
+          "card": "bijection-method"
+        },
+        "carelessness": {
+          "label": "Median",
+          "task": "How does the median change?",
+          "card": "symmetry-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average of the smallest element for {1, 2, 3}?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-combinatorics-3": {
+    "practiceCard": "linear-elimination",
+    "insight": "How many pairs of each kind are there?",
+    "check": "1 + 4 = 5, 1 + 3 = 4, 4 + 3 = 7.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Kinds",
+          "task": "How many pairs of each kind must there be?",
+          "card": "linear-elimination"
+        },
+        "recognition": {
+          "label": "Cow and pig",
+          "task": "Choose the cow and the pig that go together.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Horses",
+          "task": "Match the others with the horses.",
+          "card": "constructive-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number for 2 cows, 2 pigs and 2 horses?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-combinatorics-4": {
+    "practiceCard": "invariants-coloring",
+    "insight": "Look at x + y and x - y.",
+    "check": "After 1 hop: 4 places = 2^2. After 2 hops: 9 = 3^2.",
+    "diagnostic": {
+      "question": "Which step in counting the places needs practice?",
+      "choices": {
+        "starting": {
+          "label": "New coordinates",
+          "task": "How does one hop change x + y and x - y?",
+          "card": "invariants-coloring"
+        },
+        "recognition": {
+          "label": "Values",
+          "task": "Which values can each of them have after 100 hops?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Multiply.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number after 99 hops?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-combinatorics-5": {
+    "practiceCard": "base-conversion",
+    "insight": "Write the numbers in base 3.",
+    "check": "1111111 in base 3 is 1093, less than 2008.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base 3",
+          "task": "What do 3x and 3x + 1 do to the digits?",
+          "card": "base-conversion"
+        },
+        "carelessness": {
+          "label": "Below 2008",
+          "task": "Which strings of 0 and 1 are small enough?",
+          "card": "constructive-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 100th number of S, with 0 as the first?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-combinatorics-7": {
+    "practiceCard": "recursive-counting",
+    "insight": "Look at the point P1. Is it joined to another point?",
+    "check": "For 4 points: 1 empty, 6 single segments, 2 pairs: 9.",
+    "diagnostic": {
+      "question": "Which step in counting the configurations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First point",
+          "task": "What can happen at P1?",
+          "card": "recursive-counting"
+        },
+        "recognition": {
+          "label": "Two parts",
+          "task": "What does the segment P1Pk do to the other points?"
+        },
+        "carelessness": {
+          "label": "Table",
+          "task": "Work out the numbers up to 8 points."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number for 9 points?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-combinatorics-8": {
+    "practiceCard": "bijection-method",
+    "insight": "Look at the elements 1 and 2 separately.",
+    "check": "1 + 4 times 11 = 45, and 45^2 = 2025.",
+    "diagnostic": {
+      "question": "Which step in counting the sequences needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Separate",
+          "task": "What does the rule say for one element?",
+          "card": "bijection-method"
+        },
+        "recognition": {
+          "label": "Forced",
+          "task": "Which choices force others among 1 to 8?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the possible index sets.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number for the sets A1 to A4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-combinatorics-10": {
+    "practiceCard": "modular-basics",
+    "insight": "Combine a_k and b_k into one number.",
+    "check": "22 times 21 times 20 / 6 = 1540.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Combine",
+          "task": "Which number has the remainder a_k and the quotient b_k?",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "New equation",
+          "task": "Write the equation with these numbers.",
+          "card": "bijection-method"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the solutions.",
+          "card": "stars-and-bars"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number for the sum 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-geometry-1": {
+    "practiceCard": "cube",
+    "insight": "Which distances are possible between two vertices?",
+    "check": "tan of the two small angles: 1/1.414 and 1.414, so 35.3 and 54.7 degrees.",
+    "diagnostic": {
+      "question": "Which step in counting the values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distances",
+          "task": "How far apart can two vertices be?",
+          "card": "cube"
+        },
+        "recognition": {
+          "label": "Triangles",
+          "task": "Which three side lengths go together?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Angles",
+          "task": "Which angles do they have?",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of the angles are right angles, among all 336 choices of A, B, C?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-geometry-4": {
+    "practiceCard": "law-of-sines",
+    "insight": "AD is a chord of both circles.",
+    "check": "5^2 + 12^2 = 13^2.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Same chord",
+          "task": "What follows for sin B and sin C?",
+          "card": "law-of-sines"
+        },
+        "recognition": {
+          "label": "Isosceles",
+          "task": "Where is the foot of the height?",
+          "card": "isosceles-triangle"
+        },
+        "carelessness": {
+          "label": "Height",
+          "task": "Find the height with AD = 13.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is AB?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-geometry-6": {
+    "practiceCard": "inscribed-angle-theorem",
+    "insight": "Find the radius first.",
+    "check": "32 - 15 = 17.",
+    "diagnostic": {
+      "question": "Which step in finding OP needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Radius",
+          "task": "Find the angle BOC and the radius.",
+          "card": "inscribed-angle-theorem"
+        },
+        "carelessness": {
+          "label": "Power",
+          "task": "Use PB times PC.",
+          "card": "power-of-a-point"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of triangle OBC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-geometry-7": {
+    "practiceCard": "radical-axis",
+    "insight": "T has the same power for all three circles.",
+    "check": "Center (1.6, -4.8): 3.6^2 + 4.8^2 = 36 = (8 - 2)^2.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Point T",
+          "task": "Why is TD = 4 at the contact point D of the two circles?",
+          "card": "radical-axis"
+        },
+        "recognition": {
+          "label": "Coordinates",
+          "task": "Write three equations for the center and the radius.",
+          "card": "tangent-circles"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Subtract the equations.",
+          "card": "tangent-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius if the small circles have the radii 2 and 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-algebra-1": {
+    "practiceCard": "factor-out-factorial",
+    "insight": "Divide by 2004!.",
+    "check": "Small case: (5! + 2!)/(4! + 3!) = 122/30 = 4.07.",
+    "diagnostic": {
+      "question": "Which step in finding the floor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "Which factorial divides all four terms?",
+          "card": "factor-out-factorial"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Write the fraction as a whole number plus a small rest.",
+          "card": "floor-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the floor of (10! + 7!)/(9! + 8!)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-algebra-2": {
+    "practiceCard": "an-minus-bn",
+    "insight": "Divide the second equation by the first.",
+    "check": "3 - (-1) = 4 and 27 + 1 = 28.",
+    "diagnostic": {
+      "question": "Which step in finding xy needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor the difference of cubes.",
+          "card": "an-minus-bn"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Subtract from the square of x - y.",
+          "card": "two-variable-identities"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x^2 + y^2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-algebra-3": {
+    "practiceCard": "proportion-properties",
+    "insight": "Give the common value a name.",
+    "check": "k = 3: x = 2, z = 5 + 7/3, y = 3(13/3) - 9 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding x/y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Name",
+          "task": "Write three equations with the common value k.",
+          "card": "proportion-properties"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Subtract two of them so that z disappears.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is z if k = 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-algebra-4": {
+    "practiceCard": "an-minus-bn",
+    "insight": "Factor every numerator and denominator.",
+    "check": "7/9 times 26/28 = 0.722, and the end value is 0.683.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor k^3 - 1 and k^3 + 1.",
+          "card": "an-minus-bn"
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "Multiply the two kinds of factors separately.",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which number does the product come close to if it goes on forever?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-algebra-6": {
+    "practiceCard": "conjugate-root-theorems",
+    "insight": "Ask when P(x) = r has three real roots.",
+    "check": "P(-1) = -1 + 1 + 1 + 2 = 3 and P(1/3) = 1/27 + 3/27 - 9/27 + 54/27 = 49/27.",
+    "diagnostic": {
+      "question": "Which step in finding all r needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Turn around",
+          "task": "When are all three roots real?",
+          "card": "conjugate-root-theorems"
+        },
+        "recognition": {
+          "label": "Double root",
+          "task": "For which r does the line touch the graph?",
+          "card": "comparing-coefficients"
+        },
+        "carelessness": {
+          "label": "Ends",
+          "task": "What happens exactly at these two values?",
+          "card": "quadratic-root-location"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which r has P(x) = r exactly two different real roots?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-algebra-7": {
+    "practiceCard": "linear-recurrence",
+    "insight": "Find the general form of the sequence first.",
+    "check": "2^(n + 2) = 6 times 2^n - 2 times 2^n = 4 times 2^n.",
+    "diagnostic": {
+      "question": "Which step in finding the 2007th term needs practice?",
+      "choices": {
+        "starting": {
+          "label": "General form",
+          "task": "Which powers satisfy the rule?",
+          "card": "linear-recurrence"
+        },
+        "carelessness": {
+          "label": "Positive",
+          "task": "Which part must be missing?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a_2007 if a_1 = -3 (so not all terms are positive)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-algebra-8": {
+    "practiceCard": "cycle-hunting",
+    "insight": "Follow 2007 under the map 1 - 1/x.",
+    "check": "(log 2007 - log 2006 + log 2007 - log 2006)/2.",
+    "diagnostic": {
+      "question": "Which step in finding f(2007) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Follow",
+          "task": "Which numbers come after 2007?",
+          "card": "cycle-hunting"
+        },
+        "recognition": {
+          "label": "Three equations",
+          "task": "Write the rule for all three numbers.",
+          "card": "functional-substitution"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Combine them.",
+          "card": "log-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(2)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-algebra-9": {
+    "practiceCard": "vietas-general",
+    "insight": "Find the sum, the pair sum and the product of the three numbers.",
+    "check": "(t + 2)(t^2 - 2t - 4) = t^3 - 8t - 8.",
+    "diagnostic": {
+      "question": "Which step in finding the set needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "What is A + B + C?",
+          "card": "vietas-general"
+        },
+        "recognition": {
+          "label": "Pairs and product",
+          "task": "Write AB + BC + CA and ABC with the coefficients.",
+          "card": "symmetric-polynomial-strategies"
+        },
+        "carelessness": {
+          "label": "Cubic",
+          "task": "Which equation has the roots A, B, C?",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the set for x^4 + 2 = 0 in place of the equation?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-algebra-10": {
+    "practiceCard": "products-over-roots",
+    "insight": "Write P(1) and P(-1) as products over the roots of f.",
+    "check": "4 - 34 + 289 = 259.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Products",
+          "task": "Write the ratio with the roots r_j.",
+          "card": "products-over-roots"
+        },
+        "recognition": {
+          "label": "Quadratics",
+          "task": "Which numbers are the roots of x^2 - x + 1 and x^2 + x + 1?",
+          "card": "roots-of-unity"
+        },
+        "carelessness": {
+          "label": "Values",
+          "task": "Find f at these four numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio for f(x) = x^3 + 17x^2 + 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-combinatorics-1": {
+    "practiceCard": "casework-method",
+    "insight": "Two cases: Biff and Jacob both serve, or neither does.",
+    "check": "(35 - 5) + (21 - 10) = 41.",
+    "diagnostic": {
+      "question": "Which step in counting the committees needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both",
+          "task": "Biff and Jacob serve. Who else?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Neither",
+          "task": "They don't serve. Who does?"
+        },
+        "carelessness": {
+          "label": "Alice and Jane",
+          "task": "Take away the committees with both.",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number if Alice and Jane insist on serving together too?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-combinatorics-2": {
+    "practiceCard": "constructive-counting",
+    "insight": "Choose the middle digit first.",
+    "check": "90 + 72 + 56 + 42 + 30 + 20 + 12 + 6 + 2 = 330.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Middle",
+          "task": "For a digit c, which a and e are possible?",
+          "card": "constructive-counting"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add over c.",
+          "card": "power-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number if only b = a + c is required?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-combinatorics-3": {
+    "practiceCard": "independent-events",
+    "insight": "What happens if nobody draws a spade in the first round?",
+    "check": "Jack 16/37, Jill 12/37, John 9/37: the sum is 1.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First round",
+          "task": "How likely does Jill win in the first round?",
+          "card": "independent-events"
+        },
+        "recognition": {
+          "label": "Again",
+          "task": "How likely does the game start again?"
+        },
+        "carelessness": {
+          "label": "Equation",
+          "task": "Write an equation for her probability.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for John?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-combinatorics-5": {
+    "practiceCard": "bijection-method",
+    "insight": "The chosen rows and columns decide the squares.",
+    "check": "12870 - 1 = 12869.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Forced",
+          "task": "If the rows and columns are chosen, which squares are they?",
+          "card": "bijection-method"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "Count for k squares.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "One binomial",
+          "task": "Add the squares of the binomials.",
+          "card": "vandermonde"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number for a 3 by 3 board?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-combinatorics-6": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Mark one of the red marbles and cut the ring there.",
+    "check": "105/495 = 7/33.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "In how many ways can the red places be chosen?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Mark",
+          "task": "Fix one red marble. Where can the others be?",
+          "card": "gap-method"
+        },
+        "carelessness": {
+          "label": "Overcount",
+          "task": "How often is each good set counted?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability in a row in place of a ring?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-combinatorics-7": {
+    "practiceCard": "symmetry-probability",
+    "insight": "How likely is one single non-prime card removed?",
+    "check": "43/14 is about 3.07.",
+    "diagnostic": {
+      "question": "Which step in finding the average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One card",
+          "task": "When is a card that isn't prime removed?",
+          "card": "symmetry-probability"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add over all these cards and the first prime.",
+          "card": "indicator-variables"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average number of cards left under the last prime?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-combinatorics-8": {
+    "practiceCard": "casework-method",
+    "insight": "Which shapes can the six other edges form?",
+    "check": "60 - 72 + 36 - 8 = 16, and (16 - 4)/2 = 6.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Left over",
+          "task": "What do the other six edges look like?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Cycles",
+          "task": "Count all Hamiltonian cycles.",
+          "card": "circular-permutations"
+        },
+        "carelessness": {
+          "label": "Bad ones",
+          "task": "Take away the bad ones and divide by 2.",
+          "card": "uniform-overcount"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many Hamiltonian cycles contain a given edge?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-combinatorics-9": {
+    "practiceCard": "permutations-combinations",
+    "insight": "ijk counts the ways to mark one thing in each of three blocks.",
+    "check": "19 times 18 times 17 times 16 times 15 / 120 = 11628.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Meaning",
+          "task": "What does ijk count?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "One choice",
+          "task": "Turn blocks and marks into 5 of 19 places.",
+          "card": "bijection-method"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Work out the binomial."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for i + j + k = 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-combinatorics-10": {
+    "practiceCard": "chicken-mcnugget",
+    "insight": "Which numbers are not sums of 8s and 9s?",
+    "check": "12870/9 = 1430.",
+    "diagnostic": {
+      "question": "Which step in counting the sets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Must be in",
+          "task": "Which numbers lie in every supported set?",
+          "card": "chicken-mcnugget"
+        },
+        "recognition": {
+          "label": "Rest",
+          "task": "Put the 28 other numbers into a triangle. What do +8 and +9 do there?",
+          "card": "bijection-method"
+        },
+        "carelessness": {
+          "label": "Staircases",
+          "task": "Count the allowed choices.",
+          "card": "catalan-numbers"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number with 3 and 4 in place of 8 and 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-geometry-2": {
+    "practiceCard": "power-of-a-point",
+    "insight": "Both chords through P give the same product.",
+    "check": "2 times 4 = 8 and 2 + 4 = 6.",
+    "diagnostic": {
+      "question": "Which step in finding BP needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "What is BP times DP?",
+          "card": "power-of-a-point"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Use BP + DP = 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the longest possible BD if BP and DP are whole numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-geometry-4": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Tangents from one point are equally long.",
+    "check": "5, 12, 13 is a right triangle.",
+    "diagnostic": {
+      "question": "Which step in finding AB + AC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tangent",
+          "task": "How long are the tangents from A?",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Equal",
+          "task": "Which pieces at B and C are equal?",
+          "card": "tangent-facts"
+        },
+        "carelessness": {
+          "label": "Perimeter",
+          "task": "What is the perimeter of ABC?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of triangle ABC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-geometry-7": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Draw the diagonal AC.",
+    "check": "9 + 25 + 15 = 49, and 3 + 5 = 8.",
+    "diagnostic": {
+      "question": "Which step in finding BD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Diagonal",
+          "task": "How long is AC?",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "Angle D",
+          "task": "Find the angle at D.",
+          "card": "law-of-cosines"
+        },
+        "carelessness": {
+          "label": "Circle",
+          "task": "Why is there a circle through all four points, and what follows?",
+          "card": "ptolemys-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of ABCD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-geometry-8": {
+    "practiceCard": "cyclic-opposite-angles",
+    "insight": "Show that A, B, C and D lie on one circle.",
+    "check": "20 + 130 + 30 = 180 in triangle ACD.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Circle",
+          "task": "Where does the bisector of angle A meet the circle through A, B, D?",
+          "card": "cyclic-opposite-angles"
+        },
+        "recognition": {
+          "label": "Angles",
+          "task": "Find the angles CDA and ACD.",
+          "card": "cyclic-equal-angles"
+        },
+        "carelessness": {
+          "label": "Isosceles",
+          "task": "Use DE = DC.",
+          "card": "isosceles-triangle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle BCE?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-geometry-9": {
+    "practiceCard": "angle-chasing",
+    "insight": "Write AD in two ways with the angle at B.",
+    "check": "AD = 0.26, AB = 1.26 = 1/0.794.",
+    "diagnostic": {
+      "question": "Which step in finding AD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles",
+          "task": "How large is the angle ADC compared with B?",
+          "card": "angle-chasing"
+        },
+        "recognition": {
+          "label": "Two ways",
+          "task": "Write AD with the triangles ADC and AEB."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Use the double angle.",
+          "card": "double-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is BC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-algebra-1": {
+    "practiceCard": "relative-motion",
+    "insight": "Find the speed of the current first.",
+    "check": "14.4 minutes: 1/14.4 = 0.06944 = 1/15 + 1/360.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Current",
+          "task": "How fast is the current, from the two swimming times?",
+          "card": "relative-motion"
+        },
+        "carelessness": {
+          "label": "Rowing",
+          "task": "How much faster is he with the current?",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long would he swim without a current?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-algebra-2": {
+    "practiceCard": "subtract-and-factor",
+    "insight": "Subtract the two equations.",
+    "check": "9 + 3 = 12 and 16 - 4 = 12.",
+    "diagnostic": {
+      "question": "Which step in finding all solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract",
+          "task": "Factor the difference.",
+          "card": "subtract-and-factor"
+        },
+        "recognition": {
+          "label": "x = y",
+          "task": "Solve this case."
+        },
+        "carelessness": {
+          "label": "x + y = 1",
+          "task": "Solve this case too.",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many solutions are there with 1 in place of 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-algebra-3": {
+    "practiceCard": "geometric-probability",
+    "insight": "Draw the two times as a point in a rectangle.",
+    "check": "143/528: both divided by 11 give 13/48.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rectangle",
+          "task": "Which points are possible?",
+          "card": "geometric-probability"
+        },
+        "recognition": {
+          "label": "Collision",
+          "task": "Which strip belongs to a collision?"
+        },
+        "carelessness": {
+          "label": "Corner",
+          "task": "Which part of the strip lies outside?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability if a train needs only 30 minutes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-algebra-4": {
+    "practiceCard": "linear-elimination",
+    "insight": "Give the sum a name and use the rule.",
+    "check": "1/16 + 1/64 + 2/256 + 3/1024 + 5/4096 = 0.0901, close to 1/11.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Name",
+          "task": "Write the sum without the extra factor 1/4."
+        },
+        "recognition": {
+          "label": "Rule",
+          "task": "Add the rule, divided by a power of 4, over all n.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve for the sum.",
+          "card": "generating-function-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of a_n/10^(n + 1)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-algebra-5": {
+    "practiceCard": "clock-angle",
+    "insight": "How fast does the minute hand run ahead of the hour hand on each clock?",
+    "check": "1440 / (480/11) = 33.",
+    "diagnostic": {
+      "question": "Which step in counting the times needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Speeds",
+          "task": "How many degrees a minute does the minute hand gain on each clock?",
+          "card": "clock-angle"
+        },
+        "recognition": {
+          "label": "Equal",
+          "task": "When do two such gains show the same angle?",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How often does this happen in 1440 minutes?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How often are the angles equal in the first 12 hours?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-algebra-6": {
+    "practiceCard": "vietas-general",
+    "insight": "Square s, and then square again.",
+    "check": "44 - 81 = -37.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coefficients",
+          "task": "Which sums and products of a, b, c do you know?",
+          "card": "vietas-general"
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "Write s^2 with one new sum t.",
+          "card": "square-of-sum"
+        },
+        "carelessness": {
+          "label": "Square again",
+          "task": "Write t^2 with s.",
+          "card": "symmetric-polynomial-strategies"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is t^2 - 2s?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-algebra-8": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Write the left side as f(f(z)) with a simple f.",
+    "check": "6 = 2 times 3, z^2: 3 - 1 + 2 = 4, z: -3 + 2 = -1.",
+    "diagnostic": {
+      "question": "Which step in finding all z needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Repeat",
+          "task": "Write the left side as (z^2 + 2)^2 + 2.",
+          "card": "substitute-repeated-block"
+        },
+        "recognition": {
+          "label": "One step",
+          "task": "Which z satisfy z^2 + 2 = z?"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide by this quadratic.",
+          "card": "polynomial-division"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the solutions of (z^2 - 2)^2 - 2 = z?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-algebra-9": {
+    "practiceCard": "geometric-series",
+    "insight": "Take the fraction apart, with n^4 + 4 factored.",
+    "check": "The first terms: n = 2: (16 + 12 + 20 + 10)/(4 times 20) = 58/80 = 0.725.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "Separate 1/2^n.",
+          "card": "geometric-series"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Factor n^4 + 4 and split the rest.",
+          "card": "sophie-germain"
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "Which terms cancel two places later?",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum starting at n = 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-algebra-10": {
+    "practiceCard": "reciprocal-power-sums",
+    "insight": "Divide by x^3 and use x - 1/x.",
+    "check": "t = 1: 1/(1 + 3 + 2) = 1/6.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Substitute",
+          "task": "Write the fraction with t = x - 1/x.",
+          "card": "reciprocal-power-sums"
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "Divide by t. Where does t stand now?"
+        },
+        "carelessness": {
+          "label": "Bound",
+          "task": "Find the smallest denominator.",
+          "card": "am-gm"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which x is the maximum reached?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-combinatorics-1": {
+    "practiceCard": "pie",
+    "insight": "Count all seniors with the three teams.",
+    "check": "74 + 26 + 22 - 48 + 11 = 85.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Name",
+          "task": "Write the lacrosse team with x."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Add the teams, subtract the pairs, add the triple.",
+          "card": "pie"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many seniors play only football?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-combinatorics-2": {
+    "practiceCard": "bijection-method",
+    "insight": "What does each 1 in the sum count?",
+    "check": "63 times 62 / 2 = 1953.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Meaning",
+          "task": "Which sequences does the sum count?",
+          "card": "bijection-method"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many 0s, 1s and 2s can a sequence have?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum if the outer index goes from 0 to 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-combinatorics-3": {
+    "practiceCard": "invariants-coloring",
+    "insight": "How many steps are possible?",
+    "check": "6 + 60 - 18 = 48.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Steps",
+          "task": "Why are only 3 and 5 steps possible?",
+          "card": "invariants-coloring"
+        },
+        "recognition": {
+          "label": "Five steps",
+          "task": "Count all ways of 5 steps from A to B.",
+          "card": "multiset-permutations"
+        },
+        "carelessness": {
+          "label": "Too early",
+          "task": "Take away those that visit B after 3 steps.",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number for at most 7 steps?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-combinatorics-4": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Choose any three dots, then take away the bad choices.",
+    "check": "455 - 98 = 357.",
+    "diagnostic": {
+      "question": "Which step in counting the triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "How many ways are there to choose three dots?",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Bad ones",
+          "task": "When do three dots lie on one side?",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of the triangles have no corner at A, B or C?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-combinatorics-5": {
+    "practiceCard": "gap-method",
+    "insight": "Look at the gaps between the handouts.",
+    "check": "750/6 = 125.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Gaps",
+          "task": "How large can a gap between two handouts be?",
+          "card": "gap-method"
+        },
+        "recognition": {
+          "label": "Lists",
+          "task": "How many lists of six gaps add up to 9?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Circle",
+          "task": "Place the list in the circle. How often is each way counted?",
+          "card": "uniform-overcount"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number for 5 handouts?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-combinatorics-6": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "How often does the 5 occur?",
+    "check": "3 times 32 + 6 = 102.",
+    "diagnostic": {
+      "question": "Which step in counting the triplets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor 5",
+          "task": "Which of the numbers can give the 5?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Once",
+          "task": "Count the pairs of other digits whose product has the factor 4.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Twice",
+          "task": "What is the third number then?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many triplets is the product divisible by 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-combinatorics-9": {
+    "practiceCard": "permutation-cycle-structure",
+    "insight": "The handshakes form closed rings of people.",
+    "check": "2520 + 672 + 315 = 3507.",
+    "diagnostic": {
+      "question": "Which step in counting the lists needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rings",
+          "task": "Which ring sizes are possible?",
+          "card": "permutation-cycle-structure"
+        },
+        "recognition": {
+          "label": "One ring",
+          "task": "In how many ways can k people form a ring?",
+          "card": "circular-permutations"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Count each case. Watch out for two equal rings.",
+          "card": "uniform-overcount"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number for 6 celebrities?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-geometry-3": {
+    "practiceCard": "power-of-a-point",
+    "insight": "Use the products at P and at Q.",
+    "check": "1 times 30 = 30 and 3 times 28 = 84.",
+    "diagnostic": {
+      "question": "Which step in finding XY needs practice?",
+      "choices": {
+        "starting": {
+          "label": "At P",
+          "task": "Which product belongs to P?",
+          "card": "power-of-a-point"
+        },
+        "recognition": {
+          "label": "At Q",
+          "task": "Which product belongs to Q?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Subtract the two equations.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is QX?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-geometry-5": {
+    "practiceCard": "menelaus-theorem",
+    "insight": "Where does F lie?",
+    "check": "6 times 2/3 times 1/4 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Point F",
+          "task": "What do BF = 2, CF = 3 and BC = 1 tell you?"
+        },
+        "recognition": {
+          "label": "Ratio",
+          "task": "Find AE : EB.",
+          "card": "menelaus-theorem"
+        },
+        "carelessness": {
+          "label": "Areas",
+          "task": "Which part of ABC is triangle ADE?",
+          "card": "same-base-area-ratio"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of triangle BEF?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-geometry-8": {
+    "practiceCard": "angle-chasing",
+    "insight": "Use the law of sines in triangle ADC.",
+    "check": "2(12/16 - 1/16) = 22/16.",
+    "diagnostic": {
+      "question": "Which step in finding BD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles",
+          "task": "Write the angles of triangle ADC with t.",
+          "card": "angle-chasing"
+        },
+        "recognition": {
+          "label": "Law of sines",
+          "task": "Find sin t from CD = 1 and AC = 2.",
+          "card": "law-of-sines"
+        },
+        "carelessness": {
+          "label": "BC",
+          "task": "Find BC with the angle 3t.",
+          "card": "triple-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is AD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-geometry-10": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Which angle does the triangle have at C?",
+    "check": "Center (24, 24): distance to (28, 16.5) is 8.5 = 32.5 - 24.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle",
+          "task": "Compare the squares of the sides.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Coordinates",
+          "task": "Where are the two centers?"
+        },
+        "carelessness": {
+          "label": "Touch",
+          "task": "Write the distance of the centers.",
+          "card": "tangent-circles"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius for the sides 3, 4, 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-algebra-1": {
+    "practiceCard": "casework-method",
+    "insight": "Where do the signs inside the bars change?",
+    "check": "x = 4: 3 = 2 + 1. x = 2: 1 = 0 + 1.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parts",
+          "task": "Split the line at 1, 2 and 3.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve in each part and check that the solution lies there.",
+          "card": "absolute-value-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many solutions does |x - 2| = |x - 1| + |x - 3| have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-algebra-2": {
+    "practiceCard": "exponent-laws",
+    "insight": "Divide by 2005^x.",
+    "check": "At x = 0 the left side is 2 and the right side 1. For large x the right side wins.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "Write the equation with bases below 1.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "At most one",
+          "task": "Why can there be only one solution?"
+        },
+        "carelessness": {
+          "label": "At least one",
+          "task": "Where is the sum above 1, and where below?",
+          "card": "intermediate-value-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many solutions does 3^x + 4^x = 5^x have, and which?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-algebra-3": {
+    "practiceCard": "symmetric-polynomial-strategies",
+    "insight": "Square x + y + z.",
+    "check": "1, 2, -3: (2 - 6 - 3)/14 = -7/14.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "What is (x + y + z)^2?",
+          "card": "symmetric-polynomial-strategies"
+        },
+        "carelessness": {
+          "label": "Fraction",
+          "task": "What does this say about the fraction?",
+          "card": "sum-zero-identities"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x^3 + y^3 + z^3 for such numbers, written with xyz?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-algebra-6": {
+    "practiceCard": "polynomial-division",
+    "insight": "Put y from the first equation into the second.",
+    "check": "x = 2, y = -2: 4 = 2 - 2 + 4 and 4 = -2 - 30 + 36.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Insert",
+          "task": "Write one equation in x.",
+          "card": "polynomial-division"
+        },
+        "recognition": {
+          "label": "Root",
+          "task": "Find a whole number root, and divide.",
+          "card": "factor-remainder-theorem"
+        },
+        "carelessness": {
+          "label": "Distinct",
+          "task": "Which root occurs twice, and what does this change?",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the y-coordinates of the three points?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-algebra-7": {
+    "practiceCard": "rationalizing",
+    "insight": "Get rid of the difference with the root.",
+    "check": "x = 1.414: (4 - 2.828)/1.414 = 0.828.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rationalize",
+          "task": "Multiply by the sum with the root.",
+          "card": "rationalizing"
+        },
+        "recognition": {
+          "label": "Denominator",
+          "task": "Divide by x. Which two parts stay below?"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "For which x are both parts smallest?",
+          "card": "am-gm"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the maximum of x + 1/x - root(x^2 + 1/x^2)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-algebra-8": {
+    "practiceCard": "useful-factorizations",
+    "insight": "Factor the denominator.",
+    "check": "1/3 + 2/21 + 3/91 = 0.46.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Write the denominator as a difference of squares.",
+          "card": "useful-factorizations"
+        },
+        "recognition": {
+          "label": "Split",
+          "task": "Write the term as a difference of two fractions.",
+          "card": "partial-fractions"
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "What is left of the sum?",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum from n = 0 to 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-combinatorics-1": {
+    "practiceCard": "extremal-principle",
+    "insight": "For a given key, which answer sheet is the worst?",
+    "check": "Key with one T: the sheet has at most 1 + 5 = 6 wrong answers, so at least 4 right.",
+    "diagnostic": {
+      "question": "Which step in counting the keys needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Worst",
+          "task": "How can five T and five F miss as often as possible?",
+          "card": "extremal-principle"
+        },
+        "recognition": {
+          "label": "Score",
+          "task": "What is the lowest score for a key with k times T?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Which k are fine, and how many keys are these?",
+          "card": "constructive-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many keys guarantee at least two points?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-combinatorics-2": {
+    "practiceCard": "constructive-counting",
+    "insight": "Choose the smallest element first.",
+    "check": "(4096 - 1)/3 = 1365.",
+    "diagnostic": {
+      "question": "Which step in counting the subsets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ends",
+          "task": "Which pairs of smallest and largest are possible?"
+        },
+        "recognition": {
+          "label": "Between",
+          "task": "How many numbers lie between them?",
+          "card": "constructive-counting"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the powers.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number for {1, ..., 10} and the sum 11?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-combinatorics-3": {
+    "practiceCard": "independent-events",
+    "insight": "Imagine that all seven games are played.",
+    "check": "Games 1 and 7: 0 and 1. Games 2 and 6: 1/6 and 5/6.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Seven games",
+          "task": "Why may you play on after the decision?",
+          "card": "independent-events"
+        },
+        "recognition": {
+          "label": "Mirror",
+          "task": "Exchange game n with game 8 - n and the two teams.",
+          "card": "bijection-method"
+        },
+        "carelessness": {
+          "label": "Half",
+          "task": "What does the symmetry say?",
+          "card": "symmetry-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability in a best-of-three series with the probabilities 0, 1/2, 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-combinatorics-4": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Place the purple balls first.",
+    "check": "24 times 9 = 216.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Purple",
+          "task": "In how many ways can the purple balls stand?",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Green",
+          "task": "Which column is forbidden in each row?",
+          "card": "derangements"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number for a 3 by 3 grid?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-combinatorics-6": {
+    "practiceCard": "triangle-inequality",
+    "insight": "Sort the rolls by how many numbers are equal.",
+    "check": "6 + 63 + 42 = 111.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Condition",
+          "task": "When do three lengths form a triangle?",
+          "card": "triangle-inequality"
+        },
+        "recognition": {
+          "label": "Equal numbers",
+          "task": "Count the rolls with two or three equal numbers."
+        },
+        "carelessness": {
+          "label": "Different",
+          "task": "List the sets of three different numbers.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability of a right triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-combinatorics-7": {
+    "practiceCard": "extremal-principle",
+    "insight": "Look at the 15 diagonals of one direction.",
+    "check": "28 + 6 + 4 = 38.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bound",
+          "task": "How many bishops can the 15 diagonals hold?",
+          "card": "extremal-principle"
+        },
+        "recognition": {
+          "label": "Not 39",
+          "task": "Which squares would be forced on the long diagonal?",
+          "card": "coloring-arguments"
+        },
+        "carelessness": {
+          "label": "Example",
+          "task": "Start with the whole border and add bishops.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the maximum with at most one bishop on any diagonal?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-combinatorics-8": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Only the last digit matters for what comes next.",
+    "check": "(3/11 + 1/11 + 1)/4 = 15/44.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Stop",
+          "task": "For which pairs of digits does she stop?",
+          "card": "states-recursion-prob"
+        },
+        "recognition": {
+          "label": "Equations",
+          "task": "Write the chance of ending with 1 after an odd or even digit.",
+          "card": "conditional-probability"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve and average over the first digit.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the last number is 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-geometry-1": {
+    "practiceCard": "cube",
+    "insight": "Write everything with the edge length.",
+    "check": "s = 6: 216 + 216 = 2 times 216.",
+    "diagnostic": {
+      "question": "Which step in finding the diagonal needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write volume, edges and surface with s.",
+          "card": "cube"
+        },
+        "carelessness": {
+          "label": "Diagonal",
+          "task": "How long is the diagonal of a cube with the edge s?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the volume of this cube?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-geometry-2": {
+    "practiceCard": "plane-cross-section",
+    "insight": "Which shape does the cut have?",
+    "check": "1 + 3.46 = 4.46.",
+    "diagnostic": {
+      "question": "Which step in finding the surface area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cut",
+          "task": "Through which points does the plane go?",
+          "card": "plane-cross-section"
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "How long are the sides of the cut?",
+          "card": "midsegment-theorem"
+        },
+        "carelessness": {
+          "label": "Half",
+          "task": "Why does each piece get half of the outside?",
+          "card": "figure-symmetries"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the volume of one piece?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-geometry-3": {
+    "practiceCard": "centroid-division",
+    "insight": "Write the centroids as averages.",
+    "check": "Unit square, E = (0.5, 1): centroids (0.5, 0.33), (0.83, 0.67), (0.17, 0.67): area 0.67 times 0.33 / 2 = 0.111.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Averages",
+          "task": "Write the three centroids.",
+          "card": "centroid-division"
+        },
+        "recognition": {
+          "label": "Sides",
+          "task": "How do they compare with the diagonals of the rectangle?"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Which area do the two diagonals give?",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What changes if E lies on another point of CD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-geometry-5": {
+    "practiceCard": "cube",
+    "insight": "Put the center of the sphere at the origin.",
+    "check": "s = 2/3: 2/9 + 25/9 = 27/9 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding the side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sphere",
+          "task": "What is the radius?",
+          "card": "cube"
+        },
+        "recognition": {
+          "label": "Corner",
+          "task": "Where are the upper corners of the small cube?"
+        },
+        "carelessness": {
+          "label": "Equation",
+          "task": "Write the distance of a corner from the center.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the side if the large cube has the side 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-geometry-7": {
+    "practiceCard": "de-guas-theorem",
+    "insight": "Put A at the origin and the three edges on the axes.",
+    "check": "b = c = d = 1: x = y = z = 1/2 and BCD has the area 0.866 = root(3/4).",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Write x, y and z with the three edges.",
+          "card": "de-guas-theorem"
+        },
+        "carelessness": {
+          "label": "Fourth face",
+          "task": "Find the area of BCD with a cross product."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area for x = 2, y = 3, z = 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-hmmt-february-algebra-2": {
+    "practiceCard": "factor-out-factorial",
+    "insight": "When does one factorial divide another one?",
+    "check": "720 is less than 2004, and 5040 is more.",
+    "diagnostic": {
+      "question": "Which step in finding the largest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factorials",
+          "task": "When is b! divisible by a!?",
+          "card": "factor-out-factorial"
+        },
+        "carelessness": {
+          "label": "Twice",
+          "task": "Take away the outer factorials step by step."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest n for (100!)! and ((n!)!)!?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-hmmt-february-algebra-4": {
+    "practiceCard": "group-equal-floors",
+    "insight": "Put equal terms together.",
+    "check": "1/3 + 1/3 + 1/3 = 1 for k = 1, 2, 3.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Groups",
+          "task": "For which k is the floor of the root equal to m?",
+          "card": "group-equal-floors"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "What does each group give, and what is left over?",
+          "card": "floor-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum up to k = 50?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-hmmt-february-algebra-5": {
+    "practiceCard": "inverse-trig-identities",
+    "insight": "Draw a right triangle with the tangent x.",
+    "check": "0.618 times 1.618 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding x^2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangle",
+          "task": "What is the cosine if the tangent is x?",
+          "card": "inverse-trig-identities"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve for x^2.",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x^2 if sin(arctan x) = 1/2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-hmmt-february-algebra-6": {
+    "practiceCard": "symmetric-polynomial-strategies",
+    "insight": "Use y = 2 - x and the product xy.",
+    "check": "x = 2.414: 2.414^4 + 0.414^4 = 33.97 + 0.03 = 34.",
+    "diagnostic": {
+      "question": "Which step in finding all x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Write x^4 + y^4 with p = xy.",
+          "card": "symmetric-polynomial-strategies"
+        },
+        "recognition": {
+          "label": "Two values",
+          "task": "Which p are possible?"
+        },
+        "carelessness": {
+          "label": "Real",
+          "task": "For which p are x and y real?",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the real solutions of x^4 + (2 - x)^4 = 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-hmmt-february-algebra-7": {
+    "practiceCard": "completing-the-square",
+    "insight": "Use one letter for x/y + y/x.",
+    "check": "k = 0.823: 2 times 0.677 + 2 times 0.823 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding the largest k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One letter",
+          "task": "Write the equation with t = x/y + y/x.",
+          "card": "completing-the-square"
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "How small can t be?",
+          "card": "am-gm"
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "Which k is possible for this t?",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest k with 12 in place of 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-hmmt-february-algebra-9": {
+    "practiceCard": "cycle-hunting",
+    "insight": "What happens after a term that is divisible by d?",
+    "check": "26^2 + 1 = 677.",
+    "diagnostic": {
+      "question": "Which step in finding the gcd needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Restart",
+          "task": "If d divides a_k, what are the next remainders?",
+          "card": "cycle-hunting"
+        },
+        "recognition": {
+          "label": "677",
+          "task": "Why does 677 divide both terms?",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "Not more",
+          "task": "Which period do both terms force together?",
+          "card": "periodic-sequences"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the gcd of a_3 and a_7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-hmmt-february-algebra-10": {
+    "practiceCard": "root-transformations",
+    "insight": "Find an equation for w = z^2.",
+    "check": "2005^2 = 4020025.",
+    "diagnostic": {
+      "question": "Which step in finding the quotient needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even powers",
+          "task": "Factor out z and square.",
+          "card": "root-transformations"
+        },
+        "recognition": {
+          "label": "All roots",
+          "task": "Why are these the five roots of P?",
+          "card": "products-over-roots"
+        },
+        "carelessness": {
+          "label": "Quotient",
+          "task": "Insert 1 and -1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is P(0)/P(1)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-hmmt-february-combinatorics-2": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Count all markings, then take away those with a corner.",
+    "check": "5 times 4320 = 21600.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "How many markings are there without the corner rule?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "One corner",
+          "task": "How many contain a given corner?"
+        },
+        "carelessness": {
+          "label": "Two corners",
+          "task": "Which two corners can be marked together?",
+          "card": "pie"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number for a 4 by 4 board?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-hmmt-february-combinatorics-3": {
+    "practiceCard": "double-counting",
+    "insight": "Count the solved problems in two ways.",
+    "check": "6 times 7 = 42 = 36 + 6.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two ways",
+          "task": "Count all pairs of a student and a solved problem.",
+          "card": "double-counting"
+        },
+        "carelessness": {
+          "label": "Whole numbers",
+          "task": "Which number of problems is possible?",
+          "card": "bounding-diophantine"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number if exactly 8 students solved each problem and the first nine solved 6 each?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-hmmt-february-combinatorics-4": {
+    "practiceCard": "independent-events",
+    "insight": "What happens once she has flipped a tail?",
+    "check": "HH: 1/4. HT, TH, TT: always TH in the end.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "After a tail",
+          "task": "Which sequence must come first then?",
+          "card": "independent-events"
+        },
+        "carelessness": {
+          "label": "Only way",
+          "task": "How must the flips begin for HH?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability of stopping with HH if the other sequence is HT?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-hmmt-february-combinatorics-5": {
+    "practiceCard": "binomial-probability",
+    "insight": "Who wins the seventh game?",
+    "check": "540 = 27 times 20 and 2187 = 27 times 81.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Winner",
+          "task": "How many of the first six games did the winner win?",
+          "card": "binomial-probability"
+        },
+        "carelessness": {
+          "label": "Two teams",
+          "task": "Add the cases for both teams.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that exactly 5 games are played?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-hmmt-february-combinatorics-6": {
+    "practiceCard": "casework-method",
+    "insight": "Two cases: Bill and Karl both serve, or neither does.",
+    "check": "30 + 11 = 41.",
+    "diagnostic": {
+      "question": "Which step in counting the committees needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both",
+          "task": "Bill and Karl serve. Who else?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Neither",
+          "task": "They don't serve. Who does?"
+        },
+        "carelessness": {
+          "label": "Alice and Jane",
+          "task": "Take away the committees with both.",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many committees contain neither Alice nor Jane?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

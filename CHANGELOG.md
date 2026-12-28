@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Solutions on their own page: HMMT February 2004 to 2010 (Claude, 2026-12-28; asked for by the owner).** 115 more HMMT February problems that had a solution only in a textbook now have one on their own page, with a hint, a quick check and a follow-up. 27 of them have a new figure. No rating was changed.
+
 **Solutions: AMC 10 read through (Claude, 2026-12-28; asked for by the owner).** Every AMC 10 solution from 2000 to 2026 was read as a student would. 28 were rewritten, because a step was missing or the method was too advanced for this contest, and 340 longer ones got paragraphs or lists.
 
 **Solutions on their own page: HMMT February 2010 to 2018 (Claude, 2026-12-28; asked for by the owner).** 122 more HMMT February problems that had a solution only in a textbook now have one on their own page, with a hint, a quick check and a follow-up. 21 of them have a new figure. No rating was changed.
