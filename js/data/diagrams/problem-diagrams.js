@@ -11059,4 +11059,38 @@
     const pts = { X: [-5, 0], X2: [5, 0], Y: [0, -4], Y2: [0, 4], P: [4, 0], Q: [0, 3], R: [-4, 0], S: [0, -3] };
     return planeFig({ pts, quiet: Object.keys(pts), polys: [["P Q R S", ACC, "none", 2.2]], segs: [["X", "X2", FNT, 1.4], ["Y", "Y2", FNT, 1.4]], cap: "The graph of |3x| + |4y| = 12.", ok: ["P", "Q", "R", "S"].every(k => eq(Math.abs(3 * pts[k][0]) + Math.abs(4 * pts[k][1]), 12)) }, 360, 300, 16);
   })();
+
+  PROB["2012-amc-12b-25"] = (() => {
+    const pts = { K: [4, 0], Q: [1, 3], P: [3, 5], a: [0, 0], b: [4, 5] }, g = [];
+    for (let x = 0; x <= 4; x++) for (let y = 0; y <= 5; y++) if (x || y) g.push([x, y]);
+    const [Q, P, C] = [pts.Q, pts.P, pts.K], d = (P[0] - Q[0]) * (C[0] - Q[0]) + (P[1] - Q[1]) * (C[1] - Q[1]);
+    return planeFig({ pts, quiet: ["a", "b"], polys: [["K Q P", ACC, "none", 2]], right: [["Q", "K", "P"]], mark: ["K"], place: { K: [14, 4], Q: [-12, 4], P: [0, -10] },
+      more: at => [...g.map(p => dot(at(p), FNT, 2.5)), circ(at([0, 0]), 4, FNT, 1.2)],
+      cap: "The points of S, with (0, 0) missing. One tilted triangle with K = (4, 0): Q is [3, 3] and P is [1, 5].", ok: d === 0 }, 420, 330, 40);
+  })();
+
+  PROB["2013-amc-12a-24"] = (() => {
+    const O = [0, 0], V = i => onC(O, 1, 90 - 30 * i), pts = {}; for (let i = 0; i < 12; i++) pts["v" + i] = V(i);
+    const L = d => dist(V(0), V(d));
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [[Object.keys(pts).join(" "), DIM, "none", 1.5]], segs: [1, 2, 3, 4, 5, 6].map(d => ["v0", "v" + d, ACC, 2]),
+      more: at => [1, 2, 3, 4, 5, 6].map(d => txt(add(at(mul(V(d), 1.13)), [0, 4]), String(d), ACC, 13)),
+      cap: "One segment of each length. The number says how many sides it spans.", ok: eq(L(1) + L(3), L(5)) && eq(2 * L(2), L(6)) }, 420, 320, 40);
+  })();
+
+  PROB["2013-amc-12b-13"] = (() => {
+    const s = t => Math.sin(t * Math.PI / 180), A = [0, 0], D = [3, 0], AB = 3 * s(60) / s(75), B = [AB * s(45), AB * s(45)], BD = dist(B, D), BC = BD * s(45) / s(75), C = [B[0] + BC, B[1]];
+    const an = (V, P, Q) => { const a = norm(sub(P, V)), b = norm(sub(Q, V)); return Math.acos(a[0] * b[0] + a[1] * b[1]) * 180 / Math.PI; };
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C D", DIM]], segs: [["B", "D", ACC, 2]],
+      arcs: [["A", "D", "B", 22, "45°"], ["B", "A", "D", 24, "75°"], ["B", "D", "C", 18, "60°"], ["D", "A", "B", 18, "60°"], ["D", "B", "C", 26, "45°"], ["C", "B", "D", 20, "75°"]],
+      cap: "The case with the largest sum: 135° at B and 105° at D.", ok: eq(an(C, B, D), 75) && eq(an(D, B, C), 45) && eq(an(B, A, D), 75) }, 420, 280, 40);
+  })();
+
+  PROB["2021-spring-amc-12a-21"] = (() => {
+    const h = -0.9, a = 1.9, b = Math.sqrt(3.61 / 1.2), w3 = Math.sqrt(3), w2 = Math.sqrt(2), on = p => Math.abs((p[0] - h) ** 2 / (a * a) + p[1] ** 2 / (b * b) - 1) < 1e-9;
+    const pts = { P: [1, 0], Q: [-1, w3], R: [-1, -w3], S: [-2, w2], T: [-2, -w2], H: [h, 0], l: [-3.2, 0], r: [1.7, 0], u: [0, 2.1], d: [0, -2.1] };
+    return planeFig({ pts, quiet: ["l", "r", "u", "d"], segs: [["l", "r", FNT, 1.2], ["d", "u", FNT, 1.2]], names: { P: "1", Q: "−1 + i√3", R: "−1 − i√3", S: "−2 + i√2", T: "−2 − i√2", H: "(h, 0)" },
+      mark: ["P", "Q", "R", "S", "T"], place: { P: [12, -8], Q: [10, -12], R: [10, 20], S: [-38, -8], T: [-38, 16], H: [0, 18] },
+      more: at => [poly(Array.from({ length: 90 }, (_, i) => at([h + a * Math.cos(i * Math.PI / 45), b * Math.sin(i * Math.PI / 45)])), DIM, 2)],
+      cap: "The five roots and the ellipse through them. Its center is on the real axis.", ok: [pts.P, pts.Q, pts.R, pts.S, pts.T].every(on) }, 440, 330, 44);
+  })();
 })();
