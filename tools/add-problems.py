@@ -189,6 +189,9 @@ def finish(blocks, check):
     db = (DATA / 'problem-db.js').read_text(); cards, nodes = known(); problems = []
     guide = (DATA / 'review-guidance.js').read_text(); reg_f = ROOT / 'tools/data/diagnostic-reviews.json'; reg = json.loads(reg_f.read_text())
     man_f = ROOT / 'tools/data/manual-difficulty-ratings.json'; manual = json.loads(man_f.read_text())
+    # A problem whose rating comes from solve counts now keeps it, whatever estimate is still on file.
+    live = set(re.findall(r'"([^"]+)": \{"elo":\d+,"source":"live"\}', (DATA / 'difficulty-ratings.js').read_text()))
+    rated = lambda ref: None if slug(ref) in live and not OFFICIAL.match((manual['ratings'].get(ref) or [0, ''])[1]) else manual['ratings'].get(ref)
     err = lambda b, t: problems.append(f'{b["ref"]}: {t}')
     blocks += [{**b, 'ref': r, 'twin': b['ref']} for b in blocks for r in filter(None, b.get('also', '').split(' | '))]
     urls = {}
@@ -218,7 +221,7 @@ def finish(blocks, check):
         if 'main' not in b and set(ids(row, 'mainCards')) - set(b['have']): err(b, 'its main card is no longer among its cards: give main:')
         for n in b['nodes']:
             if n not in nodes: err(b, 'unknown topic ' + n)
-        old = manual['ratings'].get(b['ref']); kept = b.get('kept', '').split()
+        old = rated(b['ref']); kept = b.get('kept', '').split()
         # Judged by an author, not taken from solve counts.
         estimate = old and not OFFICIAL.match(old[1])
         b['open'] = b.get('elo', '').startswith('open ; ')
@@ -255,7 +258,7 @@ def finish(blocks, check):
         for k, v in b.items():
             if isinstance(v, str) and k != 'row' and '\u2014' in v: err(b, k + ' has an em dash')
             if isinstance(v, str) and k != 'row' and markdown(v): err(b, k + ' has *emphasis*, which readers see as asterisks')
-        old = manual['ratings'].get(b['ref'])
+        old = rated(b['ref'])
         if 'elo' in b:
             if not re.match(r'\d+ ; .', b['elo']): err(b, 'elo needs a number and a reason')
             elif not old: err(b, 'its rating is not one of ours')
@@ -271,7 +274,7 @@ def finish(blocks, check):
             f['alternateCards'], f['alternateStrategy'] = J(b['second']), J(b['as'])
             if set(ids(f, 'alternateMainCards')) - set(b['second']): f.pop('alternateMainCards')
         db = db.replace(row, '  { ' + ', '.join(f'{k}: {v}' for k, v in f.items()) + ' ' + b['tail'])
-        old = manual['ratings'].get(b['ref']); lead = aliases.get(s, s); r = copy.deepcopy(reg.get(lead, {}))
+        old = rated(b['ref']); lead = aliases.get(s, s); r = copy.deepcopy(reg.get(lead, {}))
         r.update(subject=b.get('sub') or (SUBJECT[b['nodes'][0].split('.')[0]] if b['nodes'] else r['subject']), verification=b['v'],
                  steps={'solved': 'done', 'solution': 'done', 'cards': 'done', 'topic': 'done' if b['nodes'] else 'not needed: outside the topic tree',
                         'rating': 'not needed: from LIVE or official results' if 'elo' not in b else 'not done' if b['open'] else 'done',
