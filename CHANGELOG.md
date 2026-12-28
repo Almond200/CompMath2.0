@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Solutions on their own page: HMMT February 2004 to 2010 (Claude, 2026-12-28; asked for by the owner).** 115 more HMMT February problems that had a solution only in a textbook now have one on their own page, with a hint, a quick check and a follow-up. 27 of them have a new figure. No rating was changed.
+
 **Solutions on their own page: HMMT February 2010 to 2018 (Claude, 2026-12-28; asked for by the owner).** 122 more HMMT February problems that had a solution only in a textbook now have one on their own page, with a hint, a quick check and a follow-up. 21 of them have a new figure. No rating was changed.
 
 **Solutions on their own page: HMMT February 2018 to 2026 (Claude, 2026-12-28; asked for by the owner).** 126 HMMT February problems that were solved only in a textbook now have a solution on their own page, with hints, a check, a next question and 22 new figures. The textbook solution of 2025 Geometry 10 had a wrong formula for one side of the hexagon and the box in the wrong order; both are corrected, the answer was right. The solution of 2021 Columbus State Problem 4 now says that no such function exists on the whole line. No rating changed.
