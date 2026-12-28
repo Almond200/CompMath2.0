@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Solutions on their own page: PUMaC 2025, 2023 and 2022 (Claude, 2026-12-28; asked for by the owner).** 107 problems that were solved only in a textbook now have a solution, a follow-up for mistakes and a register entry on their own page, and the geometry problems have a figure.
+
 **BMT: solutions on the problem pages (Claude, 2026-12-28; asked for by the owner).** The 124 BMT problems (2013 to 2025) that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 21 geometry problems got a figure. No answer and no rating changed.
 
 **Solutions: AIME read through (Claude, 2026-12-28; asked for by the owner).** Every AIME solution from 1983 to 2026 was read as a student would. 30 were rewritten, because a step was missing, and the longer ones got paragraphs or lists.
