@@ -131007,5 +131007,1598 @@
       "elo": 1650,
       "reason": "Keep 1650: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
     }
+  },
+  "1999-ahsme-1": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1999"
+    ]
+  },
+  "1999-ahsme-2": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the question is about the words"
+    }
+  },
+  "1999-ahsme-4": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1999-ahsme-6": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1999-ahsme-7": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the angles are only counted"
+    }
+  },
+  "1999-ahsme-8": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1999-ahsme-10": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1999-ahsme-11": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1999-ahsme-12": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1999-ahsme-13": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1999-ahsme-14": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1999-ahsme-15": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1999-ahsme-16": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "1999-ahsme-17": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1999-ahsme-18": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1999-ahsme-21": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "1999-ahsme-22": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "1999-ahsme-23": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "1999-ahsme-24": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 1365 sets of four chords: 15 form a convex quadrilateral.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1999-ahsme-25": {
+    "subject": "number theory",
+    "verification": "A computer tested all choices: only 1, 1, 1, 0, 4, 2, with the sum 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1999-ahsme-27": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: only the two equations are used"
+    }
+  },
+  "1999-ahsme-28": {
+    "subject": "algebra",
+    "verification": "A computer tested all numbers of -1, 1 and 2: the smallest sum is 19 and the largest 133.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1999-ahsme-29": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: only the distances from the center are used"
+    }
+  },
+  "1999-ahsme-30": {
+    "subject": "algebra",
+    "verification": "A computer tested all pairs from -200 to 200: 35.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1998-ahsme-3": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1998-ahsme-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1998-ahsme-6": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1998-ahsme-7": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1998"
+    ]
+  },
+  "1998-ahsme-8": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "1998-ahsme-9": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1998-ahsme-12": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1998"
+    ]
+  },
+  "1998-ahsme-13": {
+    "subject": "number theory",
+    "verification": "A computer tested all 1296 rolls: the sums are 14, 15, 16 and 17.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1998-ahsme-14": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "1998-ahsme-17": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1998-ahsme-18": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: only the three volume formulas are used"
+    }
+  },
+  "1998-ahsme-19": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "1998-ahsme-20": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1998-ahsme-21": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1998-ahsme-22": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1998"
+    ]
+  },
+  "1998-ahsme-23": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "1998-ahsme-24": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1998-ahsme-25": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "1998-ahsme-26": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "1998-ahsme-28": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "1998-ahsme-30": {
+    "subject": "number theory",
+    "verification": "A computer worked out the products: the first k is 78117, with the last nonzero digit 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1997-ahsme-1": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1997-ahsme-2": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "1997-ahsme-3": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1997-ahsme-7": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1997-ahsme-8": {
+    "subject": "algebra",
+    "verification": "A computer tested all n up to 60: 6 values.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1997-ahsme-9": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "1997-ahsme-10": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1997-ahsme-11": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1997-ahsme-12": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1997-ahsme-13": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1997-ahsme-14": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1997-ahsme-15": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "1997-ahsme-16": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all choices of three places: some row and column always change alike or stay equal, and four changes work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1997-ahsme-17": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1997-ahsme-18": {
+    "subject": "algebra",
+    "verification": "A computer tested all lists of five numbers: only 10, 16, 20, 32, 32.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1997-ahsme-20": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1997-ahsme-22": {
+    "subject": "algebra",
+    "verification": "A computer tested all amounts: Elgin has 10 dollars.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1997-ahsme-24": {
+    "subject": "combinatorics",
+    "verification": "A computer listed the numbers: the 97th is 24678.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1997-ahsme-25": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "1997-ahsme-27": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1997-ahsme-28": {
+    "subject": "algebra",
+    "verification": "A computer tested all a and b up to 2000 in size: 12 triples.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1997"
+    ]
+  },
+  "1997-ahsme-30": {
+    "subject": "number theory",
+    "verification": "A computer tested all n up to 97: 26.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1996-ahsme-1": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1996"
+    ]
+  },
+  "1996-ahsme-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1996-ahsme-6": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1996"
+    ]
+  },
+  "1996-ahsme-7": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1996-ahsme-9": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "1996-ahsme-10": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1996-ahsme-12": {
+    "subject": "algebra",
+    "verification": "A computer tested all odd k from -1000 to 1000: only 105.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1996-ahsme-13": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1996-ahsme-14": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1996"
+    ]
+  },
+  "1996-ahsme-16": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1996-ahsme-17": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "1996-ahsme-19": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "1996-ahsme-22": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1996-ahsme-23": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the work is done with the three edges"
+    }
+  },
+  "1996-ahsme-24": {
+    "subject": "algebra",
+    "verification": "A computer added the terms: 2419.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1996-ahsme-25": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "1996-ahsme-26": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1996-ahsme-27": {
+    "subject": "geometry",
+    "verification": "A computer tested all lattice points: 13.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: only one height z is left, and there it is a flat circle"
+    }
+  },
+  "1996-ahsme-28": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "1996-ahsme-29": {
+    "subject": "number theory",
+    "verification": "A computer tested all n up to 100000: every n that fits gives 35.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1995-ahsme-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1995-ahsme-6": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "1995-ahsme-7": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1995-ahsme-8": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "1995-ahsme-9": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "1995-ahsme-10": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "1995-ahsme-11": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1995-ahsme-12": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1995-ahsme-13": {
+    "subject": "number theory",
+    "verification": "A computer tested all changes of one digit: only 2 to 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1995"
+    ]
+  },
+  "1995-ahsme-14": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1995-ahsme-15": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1995-ahsme-16": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1995-ahsme-17": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "1995-ahsme-18": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "1995-ahsme-19": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "1995-ahsme-20": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1995-ahsme-24": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1995-ahsme-25": {
+    "subject": "algebra",
+    "verification": "A computer tested all lists: the second largest is 10, 12, 14, 16, 18 or 20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1995-ahsme-26": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "1995-ahsme-27": {
+    "subject": "combinatorics",
+    "verification": "A computer built the 100 rows: the remainder is 74.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1995-ahsme-29": {
+    "subject": "number theory",
+    "verification": "A computer listed all sets: 40.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1995-ahsme-30": {
+    "subject": "geometry",
+    "verification": "A computer tested the 27 cubes: 19.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the cubes are counted with their coordinates"
+    }
+  },
+  "1994-ahsme-1": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1994-ahsme-3": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1994"
+    ]
+  },
+  "1994-ahsme-4": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "1994-ahsme-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1994-ahsme-6": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1994-ahsme-7": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "1994-ahsme-9": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: only two numbers for the angles are needed"
+    }
+  },
+  "1994-ahsme-12": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1994"
+    ]
+  },
+  "1994-ahsme-15": {
+    "subject": "number theory",
+    "verification": "A computer tested all n up to 100: 20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "1994-ahsme-17": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "1994-ahsme-18": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
   }
 }
