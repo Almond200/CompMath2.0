@@ -210619,5 +210619,707 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2000-amc-12-23": {
+    "practiceCard": "log-rules",
+    "insight": "Turn the sum of logs into the log of a product.",
+    "check": "1 · 10 · 5 · 25 · 2 · 4 = 10,000, so this ticket works.",
+    "diagnostic": {
+      "question": "Which step in finding all sets of six numbers needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The product",
+          "task": "Say what the product must be.",
+          "card": "log-rules"
+        },
+        "recognition": {
+          "label": "The numbers",
+          "task": "List the numbers up to 46 made only of 2s and 5s.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "starting": {
+          "label": "The balance",
+          "task": "Give each number its 2s minus its 5s, and add to 0."
+        },
+        "carelessness": {
+          "label": "No list of all sets",
+          "task": "The two negative counts decide nearly everything."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with tickets of five numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-amc-12b-25": {
+    "practiceCard": "euclidean-algorithm",
+    "insight": "Look at what the rule keeps the same.",
+    "check": "From 999, 1: 998, 997, 1, 996, 995, 1, …",
+    "diagnostic": {
+      "question": "Which step in showing which values of a₂ work needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The gcd",
+          "task": "Subtracting keeps the gcd of two neighbors.",
+          "card": "euclidean-algorithm"
+        },
+        "starting": {
+          "label": "The end",
+          "task": "Follow the larger of two neighbors down to 1, 1, 0."
+        },
+        "recognition": {
+          "label": "Parity",
+          "task": "Find which places are odd."
+        },
+        "carelessness": {
+          "label": "Even and odd",
+          "task": "Only half of the coprime numbers work.",
+          "card": "eulers-totient"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with a₁ = 100 and term 300."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-amc-12b-25": {
+    "practiceCard": "rotation-90",
+    "insight": "Say where the four vertices have to be.",
+    "check": "For p = 10, q = 0 the square has side 10, and A can be any of the 25 points of its block.",
+    "diagnostic": {
+      "question": "Which step in counting the places for one side vector needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The blocks",
+          "task": "Two points of one block are less than 6 apart."
+        },
+        "concept": {
+          "label": "The four vertices",
+          "task": "Turn the side (−p, q) by 90° again and again.",
+          "card": "rotation-90"
+        },
+        "recognition": {
+          "label": "Places for x",
+          "task": "Fit both x and x − q into the ranges."
+        },
+        "carelessness": {
+          "label": "Tilted squares",
+          "task": "Count sides with q ≠ 0 too.",
+          "card": "counting-shapes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 3 ≤ |x|, |y| ≤ 5 and side at least 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-amc-12a-24": {
+    "practiceCard": "sign-chart",
+    "insight": "Ask where the product is positive.",
+    "check": "At x = 1/6 only sin 6πx is 0, so the product changes sign there.",
+    "diagnostic": {
+      "question": "Which step in finding the intervals where the product is positive needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The zeros",
+          "task": "List the fractions where a factor is 0."
+        },
+        "starting": {
+          "label": "Sign changes",
+          "task": "Count how many factors are 0 at each fraction.",
+          "card": "sign-chart"
+        },
+        "carelessness": {
+          "label": "The points 1/4 and 1/2",
+          "task": "The sign stays, but the product is 0 there, so they split an interval."
+        },
+        "recognition": {
+          "label": "The other half",
+          "task": "Compare x and 1 − x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the factors up to sin 6πx."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-amc-12a-25": {
+    "practiceCard": "piecewise-graph-counting",
+    "insight": "Draw f first.",
+    "check": "For n = 1 the equation has 2 solutions, for n = 2 it has 8.",
+    "diagnostic": {
+      "question": "Which step in counting the crossings between k and k + 1 needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The inside",
+          "task": "Follow x f(x) from k down to 0 and up to k + 1."
+        },
+        "starting": {
+          "label": "The V shapes",
+          "task": "Count how many units the inside runs through.",
+          "card": "piecewise-graph-counting"
+        },
+        "recognition": {
+          "label": "The line",
+          "task": "See how often y = x/n crosses one V."
+        },
+        "carelessness": {
+          "label": "More V shapes later",
+          "task": "The number of crossings grows with k, so don't multiply the first count by n."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how many solutions there are for n = 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-amc-12b-23": {
+    "practiceCard": "abs-triangle-inequality",
+    "insight": "Multiply P(z) by z − 1.",
+    "check": "a = 4, b = c = d = 0 gives 4z⁴ + 4z³, which has the root −1.",
+    "diagnostic": {
+      "question": "Which step in finding which coefficients can go together needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The factor z − 1",
+          "task": "The new coefficients are differences that add to 4."
+        },
+        "starting": {
+          "label": "Size 4",
+          "task": "Ask when the triangle inequality is an equality.",
+          "card": "abs-triangle-inequality"
+        },
+        "recognition": {
+          "label": "Which powers",
+          "task": "See which of z², z³, z⁴, z⁵ can be 1 together.",
+          "card": "complex-basics"
+        },
+        "carelessness": {
+          "label": "z = 1",
+          "task": "It isn't a root, because P(1) is positive."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for degree 3 with leading coefficient 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-amc-12b-24": {
+    "practiceCard": "simulate-the-process",
+    "insight": "Follow a power of 2 for two steps.",
+    "check": "32 → 81 → 64 → 243 → 256 → 2187 → …",
+    "diagnostic": {
+      "question": "Which step in finding all N up to 400 that grow without end needs practice?",
+      "choices": {
+        "concept": {
+          "label": "One prime",
+          "task": "Write what happens to 2ᵉ after two steps.",
+          "card": "simulate-the-process"
+        },
+        "recognition": {
+          "label": "Powers of 3",
+          "task": "Find the first one that reaches 2⁵ or more."
+        },
+        "starting": {
+          "label": "Multiples",
+          "task": "Count the multiples of 32 and of 81.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "carelessness": {
+          "label": "343 and 400",
+          "task": "These two get there although they are multiples of neither."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the next unbounded number after 400."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-amc-12b-25": {
+    "practiceCard": "symmetry-probability",
+    "insight": "Look for a reflection that turns f into 1/f.",
+    "check": "Legs 1 up and 2 to the left of K give f = 2, and their mirror image would give 1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the triangles that don't cancel needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reflect",
+          "task": "Cancel all triangles without the corner (4, 0).",
+          "card": "symmetry-probability"
+        },
+        "concept": {
+          "label": "Legs along the grid",
+          "task": "Put the right angle at the corner, to its left and above it."
+        },
+        "recognition": {
+          "label": "Tilted triangles",
+          "task": "Find those that reach the top row.",
+          "card": "coordinate-bash"
+        },
+        "carelessness": {
+          "label": "Not the answer 625/24",
+          "task": "The tilted triangles add a factor 1/6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a smaller grid with x up to 2 and y up to 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-amc-12a-24": {
+    "practiceCard": "chord-length",
+    "insight": "Find the six possible lengths.",
+    "check": "Two sides and a diameter: 0.52 + 0.52 is less than 2, so no triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the choices that make no triangle needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The lengths",
+          "task": "Use the chord formula for d = 1 to 6.",
+          "card": "chord-length"
+        },
+        "starting": {
+          "label": "No triangle",
+          "task": "Go through the two shorter lengths.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "An exact tie",
+          "task": "Lengths 1, 3 and 5 make a flat triangle, which doesn't count."
+        },
+        "recognition": {
+          "label": "How many",
+          "task": "Choose the segments of each kind. Equal lengths need 66 pairs, not 144."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a regular hexagon."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-amc-12b-13": {
+    "practiceCard": "triangle-similarity",
+    "insight": "Write the four angles of ABCD with the angles of one triangle.",
+    "check": "The angles 45°, 75°, 105°, 135° add to 360°.",
+    "diagnostic": {
+      "question": "Which step in finding the largest step of the progression needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The four angles",
+          "task": "Use the similar triangles at B and D.",
+          "card": "triangle-similarity"
+        },
+        "recognition": {
+          "label": "The progression",
+          "task": "Center the four angles at 90°.",
+          "card": "polygon-angle-sums"
+        },
+        "starting": {
+          "label": "A 60° angle",
+          "task": "Try each angle of the triangle."
+        },
+        "carelessness": {
+          "label": "e = 30°",
+          "task": "It would give an angle of 0°."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the angles of ABCD for e = 10°."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-amc-12b-24": {
+    "practiceCard": "triangle-similarity",
+    "insight": "Mark the 60° angles at N and X.",
+    "check": "BC = √2 fits both ratios: 1/(√2 − 1) = √2 + 1 and (√2 + 2)/√2 = √2 + 1.",
+    "diagnostic": {
+      "question": "Which step in finding BC needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Similar triangles",
+          "task": "Compare triangles MXC and BNC.",
+          "card": "triangle-similarity"
+        },
+        "starting": {
+          "label": "A second ratio",
+          "task": "Find CX : XN with mass points.",
+          "card": "mass-points"
+        },
+        "recognition": {
+          "label": "The side BC",
+          "task": "Set the two ratios equal."
+        },
+        "timing": {
+          "label": "The 120° angle",
+          "task": "Use the Law of Cosines in triangle BXC.",
+          "card": "law-of-cosines-special-triangles"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the length AN."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-amc-12b-25": {
+    "practiceCard": "complex-basics",
+    "insight": "See what P(0) = 50 says about the roots.",
+    "check": "The real root −50 alone gives the polynomial z + 50.",
+    "diagnostic": {
+      "question": "Which step in counting the sets of roots needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Pairs",
+          "task": "Non-real roots come with their conjugates.",
+          "card": "complex-basics"
+        },
+        "recognition": {
+          "label": "Values a² + b²",
+          "task": "Count the pairs for each divisor of 50."
+        },
+        "starting": {
+          "label": "Both sides",
+          "task": "Count sets of pairs and sets of real roots for each split of 50.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Equal roots",
+          "task": "The roots are different, so two pairs of value 5 must differ."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 10 in place of 50."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-amc-12a-19": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "Solve the equation for k.",
+    "check": "The root n = 1 gives k = −17, and 5 − 17 + 12 = 0.",
+    "diagnostic": {
+      "question": "Which step in showing that the values of k are different needs practice?",
+      "choices": {
+        "concept": {
+          "label": "k from the root",
+          "task": "Put in x = n and solve for k.",
+          "card": "factor-remainder-theorem"
+        },
+        "recognition": {
+          "label": "The bound",
+          "task": "Find the largest n with |k| below 200."
+        },
+        "starting": {
+          "label": "No repeats",
+          "task": "Set two values of k equal."
+        },
+        "carelessness": {
+          "label": "Negative roots",
+          "task": "Count both signs of n."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for |k| below 100."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-amc-12a-25": {
+    "practiceCard": "complex-basics",
+    "insight": "Find the size of each number.",
+    "check": "Eight numbers √2 i and four numbers (1 + i)/√8 multiply to 16 · (−1/16) = −1.",
+    "diagnostic": {
+      "question": "Which step in finding the probability that the direction is right needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The sizes",
+          "task": "Find how many of each kind give size 1.",
+          "card": "complex-basics"
+        },
+        "recognition": {
+          "label": "The first probability",
+          "task": "Choose which 4 of the 12 are small.",
+          "card": "binomial-probability"
+        },
+        "starting": {
+          "label": "The direction",
+          "task": "Let one small number vary and fix the rest."
+        },
+        "carelessness": {
+          "label": "Four directions",
+          "task": "Size 1 alone isn't enough, only a quarter of these products is −1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability that the product is i."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-spring-amc-12a-21": {
+    "practiceCard": "ellipse-properties",
+    "insight": "Find the five roots and plot them.",
+    "check": "With t = 6/5 and h = −9/10, the point (1, 0) gives a² = 3.61, and so does (−1, √3): 0.01 + 3.6.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio of the axes needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The points",
+          "task": "Solve the two quadratics and use symmetry.",
+          "card": "ellipse-properties"
+        },
+        "starting": {
+          "label": "Three equations",
+          "task": "Subtract to get rid of a²."
+        },
+        "recognition": {
+          "label": "The eccentricity",
+          "task": "Use e² = 1 − b²/a².",
+          "card": "eccentricity"
+        },
+        "carelessness": {
+          "label": "Which axis is longer",
+          "task": "Check that t is above 1 before using the formula."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the two foci."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-spring-amc-12b-19": {
+    "practiceCard": "basic-probability",
+    "insight": "Count the ways to get a sum of 7.",
+    "check": "With 8 and 9 faces, the probabilities are 6/72, 8/72 and 6/72.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest dice needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Ways",
+          "task": "Count the ways for 7 and compare with 10.",
+          "card": "basic-probability"
+        },
+        "recognition": {
+          "label": "Enough faces",
+          "task": "See how many faces 8 ways for a sum of 10 need."
+        },
+        "starting": {
+          "label": "The sum 12",
+          "task": "Try the smallest pairs.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "8 and 8",
+          "task": "The total 16 fails, because 64 isn't a multiple of 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the next larger pair of dice that works."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-fall-amc-12a-24": {
+    "practiceCard": "law-of-cosines-special-triangles",
+    "insight": "Cut off a parallelogram to get a triangle with the 60° angle.",
+    "check": "AD = 16, BC = 14, CD = 12: the triangle has sides 16, 6, 14, and 256 + 36 − 96 = 196.",
+    "diagnostic": {
+      "question": "Which step in finding all possible differences needs practice?",
+      "choices": {
+        "concept": {
+          "label": "One triangle",
+          "task": "Move AD over to C.",
+          "card": "law-of-cosines-special-triangles"
+        },
+        "starting": {
+          "label": "Six orders",
+          "task": "Solve for d in each case.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The rhombus",
+          "task": "Difference 0 counts too, so 18 belongs to the sum."
+        },
+        "recognition": {
+          "label": "Too large",
+          "task": "The shortest side 18 − 3d must be positive."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with angle A = 120°."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-amc-12b-24": {
+    "practiceCard": "inradius-area",
+    "insight": "Write each side with the area and its altitude.",
+    "check": "Altitudes 3, 3, 3: 1/3 + 1/3 + 1/3 = 1, so r = 1.",
+    "diagnostic": {
+      "question": "Which step in finding all triples of altitudes needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The inradius",
+          "task": "Add the three sides.",
+          "card": "inradius-area"
+        },
+        "starting": {
+          "label": "Unit fractions",
+          "task": "Solve for r = 1, 2 and 3."
+        },
+        "carelessness": {
+          "label": "Flat triangles",
+          "task": "Check the triangle inequality for each triple.",
+          "card": "triangle-inequality"
+        },
+        "recognition": {
+          "label": "The bound 9",
+          "task": "It leaves only r = 1, 2, 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with altitudes up to 12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-amc-12b-25": {
+    "practiceCard": "independent-events",
+    "insight": "Write the condition with the numbers of balls.",
+    "check": "With 3 red balls, 2 striped balls and 1 ball both: 1/6 = 3/6 · 2/6.",
+    "diagnostic": {
+      "question": "Which step in counting the ways where the events are independent needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The condition",
+          "task": "Turn it into 6a = pq.",
+          "card": "independent-events"
+        },
+        "recognition": {
+          "label": "All or none",
+          "task": "Look at 0 or 6 striped balls, and 0 or 6 red ones."
+        },
+        "starting": {
+          "label": "The other cases",
+          "task": "Find p and q from 1 to 5 with pq a multiple of 6.",
+          "card": "multiset-permutations"
+        },
+        "carelessness": {
+          "label": "Counted twice",
+          "task": "Take away the 4 ways where both are 0 or 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 4 balls."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-amc-12a-21": {
+    "practiceCard": "geometric-series",
+    "insight": "Use the formula for a geometric sum on the top and the bottom.",
+    "check": "(16 + 4096 + 1048576)/(4 + 64 + 1024) = 1052688/1092 = 964.",
+    "diagnostic": {
+      "question": "Which step in finding k and m needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Two sums",
+          "task": "Write both with p = 2ᵏ.",
+          "card": "geometric-series"
+        },
+        "recognition": {
+          "label": "Cancel",
+          "task": "Factor the differences of squares.",
+          "card": "difference-of-squares"
+        },
+        "starting": {
+          "label": "Even and odd",
+          "task": "Split 964 into its power of 2 and its odd part."
+        },
+        "timing": {
+          "label": "Try p",
+          "task": "See which powers of 2 divide 240."
+        },
+        "carelessness": {
+          "label": "241 by luck",
+          "task": "Guessing 4097/17 gives the answer, but trying p shows that it is the only one."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 52 in place of 964."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

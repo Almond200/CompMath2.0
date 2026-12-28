@@ -123150,5 +123150,268 @@
       "elo": 2450,
       "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
     }
+  },
+  "2000-amc-12-23": {
+    "subject": "combinatorics",
+    "verification": "A computer went through all sets of six of these numbers: 4 have a power of 10 as product.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2006-amc-12b-25": {
+    "subject": "number theory",
+    "verification": "A computer ran all 998 sequences: 324 have term 2006 equal to 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2009-amc-12b-25": {
+    "subject": "geometry",
+    "verification": "A computer tried all vertices and sides: 225 squares.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2010-amc-12a-24": {
+    "subject": "algebra",
+    "verification": "A computer checked the sign on all intervals between the zeros: 12 are positive.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2012-amc-12a-25": {
+    "subject": "algebra",
+    "verification": "A computer counted the crossings for n = 2 to 5: 8, 18, 32 and 50.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2012-amc-12b-23": {
+    "subject": "algebra",
+    "verification": "A computer tried all allowed a, b, c, d: the values P(1) add to 92.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2012-amc-12b-24": {
+    "subject": "number theory",
+    "verification": "A computer ran all 400 sequences: 18 are unbounded.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2012-amc-12b-25": {
+    "subject": "geometry",
+    "verification": "A computer listed the 69 triangles with the corner (4, 0): the product is 625/144.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/2012B"
+    ]
+  },
+  "2013-amc-12a-24": {
+    "subject": "geometry",
+    "verification": "A computer went through all 45,760 choices: 10,080 make no triangle.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "2013-amc-12b-13": {
+    "subject": "geometry",
+    "verification": "A computer tried all angles in steps of a tenth of a degree: the largest sum is 240°.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "2013-amc-12b-24": {
+    "subject": "geometry",
+    "verification": "A computer built this triangle with BC = √2 and AC = 2: the three sides at X, N and B are equal, with square 0.2164.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "2013-amc-12b-25": {
+    "subject": "algebra",
+    "verification": "A computer built all sets of different roots with product 50: 528.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2014-amc-12a-19": {
+    "subject": "algebra",
+    "verification": "A computer worked out k for all these n: 78 different values.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2017-amc-12a-25": {
+    "subject": "algebra",
+    "verification": "A computer followed size and direction through all 12 choices: the probability is 220/3¹⁰.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2021-spring-amc-12a-21": {
+    "subject": "geometry",
+    "verification": "A computer solved for the ellipse through the five points: e² = 1/6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "2021-spring-amc-12b-19": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all dice with up to 29 faces: 8 and 9 is the smallest pair.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2021-fall-amc-12a-24": {
+    "subject": "geometry",
+    "verification": "A computer tried all orders for many differences: only d = 0, 2 and 5 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "2024-amc-12b-24": {
+    "subject": "geometry",
+    "verification": "A computer tried all triples up to 9: 6 give an integer r, and 3 of them are real triangles.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: only the lengths of the altitudes matter, there is no single picture"
+    }
+  },
+  "2024-amc-12b-25": {
+    "subject": "combinatorics",
+    "verification": "A computer went through all numbers of balls of each kind: 972 of the 4,096 ways work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2025-amc-12a-21": {
+    "subject": "algebra",
+    "verification": "A computer tried all small a, k, m: only (2, 4, 2) works.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
   }
 }
