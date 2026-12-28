@@ -816,7 +816,9 @@ and the accepting states are $z$ and $w$. From $(1,0,0)$ for the empty string th
     "r-aime14": {
       kind: "practice", slug: "2014-aime-ii-9",
       answer: "581", prompt: "Enter the integer answer.",
-      solution: String.raw`Count the complement: subsets with no three adjacent chosen chairs. Cut the ring as in {{ref:p-cmimc18}} ({{ref:fig:bulbs}}). Such a subset has an unchosen chair; let $s\le2$ be the number of chosen chairs at the two ends of the row $1,\dots,10$, split between the ends in $s+1$ ways. The middle part is an unchosen chair, a string of length $8-s$ with no three consecutive chosen, and an unchosen chair. Those strings of length $k$ number $1,2,4,7,13,24,44,81,149$ for $k=0,\dots,8$ (each is the sum of the three before). So the complement has $149+2\cdot81+3\cdot44=443$ subsets (the trace of $T^{10}$ for the three run-length states, $274+125+44$), and the answer is $1{,}024-443=581$.`
+      solution: String.raw`Count the complement: subsets with no three adjacent chosen chairs. Cut the ring between chairs $10$ and $1$ ({{ref:fig:chairs10}}), as in {{ref:p-cmimc18}}. Such a subset has an unchosen chair; let $s\le2$ be the number of chosen chairs at the two ends of the row $1,\dots,10$, split between the ends in $s+1$ ways. The middle part is an unchosen chair, a string of length $8-s$ with no three consecutive chosen, and an unchosen chair. Those strings of length $k$ number $1,2,4,7,13,24,44,81,149$ for $k=0,\dots,8$ (each is the sum of the three before). So the complement has $149+2\cdot81+3\cdot44=443$ subsets (the trace of $T^{10}$ for the three run-length states, $274+125+44$), and the answer is $1{,}024-443=581$.
+
+{{fig:chairs10}}`
     },
     "r-elim": {
       kind: "practice", proof: true,

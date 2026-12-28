@@ -17,7 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | Brief solutions for SMT, Pascal, Cayley, Fermat, Utah and Columbus State (PUMaC is done); then the AMC and AIME solutions read again | `claude/solutions-b` | 2026-12-27 | In progress |
+| Claude | The AMC and AIME solutions read again; then solutions for the PUMaC, SMT, Pascal, Cayley, Fermat, Utah and Columbus State problems that are solved only in a textbook | `claude/solutions-b` | 2026-12-27 | In progress |
 | Claude | The missing steps of the HMMT, BMT, AHSME and Duke problems; then brief solutions for CMIMC, CHMMC, MMATHS, Girls in Math at Yale, ARML, BmMT, MBMT, Calgary Junior, Lehigh and UMD | `claude/solutions-a` | 2026-12-27 | In progress |
 | Claude | The rules for working on a problem put straight, and the repairs of the rules audit | `claude/project-thread-0izu94` | 2026-12-27 | Finished |
 
@@ -27,6 +27,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | Links into the textbooks land on their target the first time; 13 textbook solutions show the figure they cite | CHANGELOG | 2026-12-28 |
 | Claude | 1,058 PUMaC, BMT and SMT ratings put back to their values from before the November audits | CHANGELOG | 2026-12-27 |
 | Claude | A loose guide to what each Elo range is like (no rating changed) | CHANGELOG | 2026-12-27 |
 | Claude | Lessons list only the cards they teach (all 816 lessons) | CHANGELOG | 2026-12-27 |

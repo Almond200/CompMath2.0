@@ -659,7 +659,9 @@ There is a short algebraic check. Let $s=AP$ and let $x$ be the signed coordinat
       problem: String.raw`The feet $H,K$ of $A,B$ on a line are $13$ apart. The points $A,B$ are on the same side, with $AH=5$ and $BK=7$. This time $P$ must lie on the segment from $H$ to $X$, where $X$ is on $HK$ and $HX=3$. Point $Q$ is anywhere on the line with $PQ=4$. What is the least possible value of $AP+BQ$? Justify where it occurs.
 
 {{fig:limit}}`,
-      solution: String.raw`Would $15$ still work in {{ref:fig:limit}}? Measure from $H$ toward $K$. If $Q$ is behind $P$, the two horizontal distances alone total $17$. If $Q$ is ahead, slide $B$ back by $4$ and reflect it to $T$, as in {{ref:fig:joined}}. Then $BQ=PT$. The segment $AT$ crosses the line at distance $9\cdot5/12=15/4$ from $H$, beyond $X$. The lower bound $15$ survives, but equality is impossible.
+      solution: String.raw`Would $15$ still work in {{ref:fig:limit}}? Measure from $H$ toward $K$. If $Q$ is behind $P$, the two horizontal distances alone total $17$. If $Q$ is ahead, slide $B$ back by $4$ and reflect it to $T$ ({{ref:fig:beyond}}). Then $BQ=PT$. The segment $AT$ crosses the line at distance $9\cdot5/12=15/4$ from $H$, beyond $X$. The lower bound $15$ survives, but equality is impossible.
+
+{{fig:beyond}}
 
 We still need to prove that the best choice is $X$. For any $P$ before $X$, the segment from $P$ to the crossing of $AT$ passes through $X$. So $X$ lies inside triangle $APT$. Extend $TX$ through $X$ to meet $AP$ at $Y$ as in {{ref:fig:shorter}}.
 

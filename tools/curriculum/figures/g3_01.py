@@ -155,6 +155,11 @@ assert close(P[0],15/4) and P[0]>X[0]
 draw("limit","A restricted part of the line","Only the heavy segment is available to $P$.",
      dict(A=A,B=B,H=H,K=K,X=X),"AH HK KB","HX",right="AHK BKH",
      lengths=[("AH","5",-1),("KB","7",-1),("HX","3",1)])
+S_=meet(A,T,H,K)
+assert close(S_[0],15/4) and S_[0]>X[0] and close(T[0],K[0]-4) and close(T[1],-7)
+draw("beyond","The straight path crossing the line beyond the allowed part",
+     "The straight path from $A$ to $T$ crosses the line beyond $X$.",
+     dict(A=A,B=B,H=H,K=K,T=T,U=(9,0),X=X),"AH HK KB","HX","AT","TU",right="AHK BKH TUK")
 P=(.5,0)
 Y=meet(T,X,A,P)
 assert 0<Y[1]<5 and 0<Y[0]<P[0] and close(dist(T,Y),dist(T,X)+dist(X,Y))

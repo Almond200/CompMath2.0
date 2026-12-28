@@ -195742,6 +195742,224 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     }
   },
+  "2024-amc-8-7": {
+    "practiceCard": "invariants-coloring",
+    "insight": "Look at one row first, then at all 21 squares.",
+    "check": "3 · 4 + 4 + 5 = 21.",
+    "diagnostic": {
+      "question": "Which step in counting the squares of one row needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One row",
+          "task": "7 is odd, so each row needs a small tile.",
+          "card": "invariants-coloring"
+        },
+        "concept": {
+          "label": "All squares",
+          "task": "21 minus a multiple of 4."
+        },
+        "recognition": {
+          "label": "An example",
+          "task": "Show that 5 can be done."
+        },
+        "carelessness": {
+          "label": "Stopping at 3",
+          "task": "Three small tiles leave 18 squares, and 18 is not a multiple of 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a 3 by 5 rectangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-amc-8-25": {
+    "practiceCard": "complementary-counting",
+    "insight": "Look at the empty seats, and count the bad cases.",
+    "check": "195 + 300 = 495.",
+    "diagnostic": {
+      "question": "Which step in listing how the empty seats are spread needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The empty seats",
+          "task": "Any 4 of the 12.",
+          "card": "complementary-counting"
+        },
+        "concept": {
+          "label": "Bad rows",
+          "task": "None, one seat, or the two ends."
+        },
+        "carelessness": {
+          "label": "Three in a row",
+          "task": "A row with three empty seats has two next to each other."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with three empty seats."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-amc-8-23": {
+    "practiceCard": "casework-method",
+    "insight": "Sort the triangles by how many sides they share.",
+    "check": "The other triangles number 16, and 16 + 40 = 56.",
+    "diagnostic": {
+      "question": "Which step in counting the triangles with exactly one shared side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sort",
+          "task": "Two shared sides, or exactly one.",
+          "card": "casework-method"
+        },
+        "concept": {
+          "label": "One shared side",
+          "task": "8 sides, 4 vertices each."
+        },
+        "carelessness": {
+          "label": "8 · 6",
+          "task": "This counts a triangle with two shared sides twice."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a regular hexagon."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-amc-8-11": {
+    "practiceCard": "tiling-a-board",
+    "insight": "Try every place for the S tile.",
+    "check": "3 · 4 = 12 squares for three tiles.",
+    "diagnostic": {
+      "question": "Which step in finding the squares left over needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Place S",
+          "task": "Flat, or upright.",
+          "card": "tiling-a-board"
+        },
+        "concept": {
+          "label": "Single squares",
+          "task": "A corner square cut off alone rules a place out."
+        },
+        "carelessness": {
+          "label": "Only one place",
+          "task": "The S tile fits in six places, so check that all of them give the same tiles."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the coverings with the S tile upright."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-amc-8-22": {
+    "practiceCard": "mean-median-mode",
+    "insight": "Find the smallest and the largest median first.",
+    "check": "With 0, 5, 7: 0, 2, 3, 4, 5, 6, 7, 9, 14 has median 5.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest and the largest median needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The 5th number",
+          "task": "This is the median of nine numbers.",
+          "card": "mean-median-mode"
+        },
+        "concept": {
+          "label": "The ends",
+          "task": "3 and 9."
+        },
+        "recognition": {
+          "label": "In between",
+          "task": "Give an example for each integer."
+        },
+        "carelessness": {
+          "label": "Only 3, 4, 6, 9",
+          "task": "The median can also be one of the new numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many medians are possible if only one number is added and there are seven?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-amc-8-20": {
+    "practiceCard": "counting-shapes",
+    "insight": "Sort the triangles by the side that lies in a row.",
+    "check": "Two vertices are always in the same row, because there are only two rows.",
+    "diagnostic": {
+      "question": "Which step in listing the places for the third vertex needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One row",
+          "task": "Two of the vertices are in the same row.",
+          "card": "counting-shapes"
+        },
+        "concept": {
+          "label": "The third vertex",
+          "task": "Measure its place from the two in the row."
+        },
+        "carelessness": {
+          "label": "Mirror images",
+          "task": "A triangle and its mirror image are congruent and count once."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with two rows of three points."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-amc-8-24": {
+    "practiceCard": "working-backwards",
+    "insight": "Go backward from 200.",
+    "check": "1, 2, 3, 6, 12, 24, 25, 50, 100, 200 has 9 steps.",
+    "diagnostic": {
+      "question": "Which step in going backward from 200 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Backward",
+          "task": "Halve when you can.",
+          "card": "working-backwards"
+        },
+        "concept": {
+          "label": "Check that 8 fails",
+          "task": "See what each +1 can add."
+        },
+        "carelessness": {
+          "label": "Halving 25",
+          "task": "25 is odd, so go to 24 first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the fewest keystrokes from 1 to 100."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2019-hmmt-february-algebra-and-number-theory-1": {
     "practiceCard": "palindromes",
     "insight": "Go through the numbers in order; only 21 needs a closer look.",

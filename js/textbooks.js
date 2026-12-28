@@ -191,6 +191,8 @@
     if (name !== bare) return /(?:^|[.!?])\s*$/.test(lead) ? "The " + bare : name;
     return /^= /.test(names[id]) || /^(?:an?) /.test(name) || /^[A-Z][^ ]*['\u2019]s? /.test(name) ? name : label;
   }
+  // The address of a reference names its target too (?at=p-brick), so a new tab or a copied link lands on it as a click does.
+  const refTo = (href, anchor) => `href="${href}${/^cp-[\w-]+$/.test(anchor || "") ? "?at=" + anchor.slice(3) : ""}"${anchor ? ` data-cp-anchor="${anchor}"` : ""}`;
   function refHtml(id, before) {
     const label = labels[id];
     if (!label) return `[${esc(id)}]`;
@@ -205,7 +207,7 @@
       if (!fresh || linkedHere.has(id)) return `<span class="cp-name"${hint ? ` title="${esc(hint)}"` : ""}>${cite === label ? esc(cite) : inline(cite)}</span>`;
       linkedHere.add(id);
     }
-    return `<a class="cp-ref" href="${hashFor(book, chap, pageOfRef[id])}" data-cp-anchor="${anchor}"${hint ? ` title="${esc(hint)}"` : ""}>${cite === label ? esc(label) : inline(cite)}</a>`;
+    return `<a class="cp-ref" ${refTo(hashFor(book, chap, pageOfRef[id]), anchor)}${hint ? ` title="${esc(hint)}"` : ""}>${cite === label ? esc(label) : inline(cite)}</a>`;
   }
 
   // A place anywhere in the book, for the front and back matter: "G2.7" (a chapter), "G2.7.3" (a
@@ -233,7 +235,7 @@
   function goHtml(loc, txt) {
     const r = book && resolveLoc(book, loc);
     if (!r) return `[${esc(loc)}]`;
-    return `<a class="cp-ref" href="${r.href}"${r.anchor ? ` data-cp-anchor="${r.anchor}"` : ""}>${txt ? txt : esc(r.label)}</a>`;
+    return `<a class="cp-ref" ${refTo(r.href, r.anchor)}>${txt ? txt : esc(r.label)}</a>`;
   }
 
   // ---------- text ----------
@@ -518,7 +520,7 @@
     note.hidden = firstPassDone();
     if (at && !CSS.supports("overflow-anchor", "auto")) root.scrollBy({ top: at.getBoundingClientRect().top - top, behavior: "instant" });
   }
-  const passLink = id => `<a class="cp-ref" href="${hashFor(book, chap, curPage)}" data-cp-anchor="cp-${id}">${esc(labels[id])}</a>`;
+  const passLink = id => `<a class="cp-ref" ${refTo(hashFor(book, chap, curPage), `cp-${id}`)}>${esc(labels[id])}</a>`;
   function itemHtml(id) {
     const it = chapter.items[id];
     if (!it) return `<p class="prob-note">[Missing item: ${esc(id)}]</p>`;
@@ -680,7 +682,7 @@
       const page = String(k + 1);
       const st = L.stmts.filter(x => x.page === page), ex = L.examples.filter(x => x.page === page);
       if (!st.length && !ex.length) return "";
-      const row = (id, t) => `<li><a class="cp-ref" href="${hashFor(b, ch, page)}" data-cp-anchor="cp-${id}">${esc(L.labels[id])}</a> <span class="cp-toc-dt">${inline(t)}</span></li>`;
+      const row = (id, t) => `<li><a class="cp-ref" ${refTo(hashFor(b, ch, page), `cp-${id}`)}>${esc(L.labels[id])}</a> <span class="cp-toc-dt">${inline(t)}</span></li>`;
       return `<ul class="cp-toc-d">${st.map(x => row(x.id, L.titles[x.id] || L.names[x.id])).join("")}${ex.map(x => row(x.id, (chapterData(b, ch).items[x.id] || {}).title || "")).join("")}</ul>`;
     };
     const unit = c => {
@@ -713,7 +715,7 @@
   function lettered(entries, row) {
     const groups = [];
     entries.forEach(e => { const L = letterOf(e.sort); let g = groups[groups.length - 1]; if (!g || g.L !== L) groups.push(g = { L, es: [] }); g.es.push(e); });
-    return `<p class="cp-az">${groups.map(g => `<a class="cp-ref" href="${hereHash()}" data-cp-anchor="cp-az-${g.L}">${g.L}</a>`).join(" ")}</p>`
+    return `<p class="cp-az">${groups.map(g => `<a class="cp-ref" ${refTo(hereHash(), `cp-az-${g.L}`)}>${g.L}</a>`).join(" ")}</p>`
       + groups.map(g => `<h3 class="lp-h3 cp-az-h" id="cp-az-${g.L}">${g.L}</h3>${row(g.es)}`).join("");
   }
   // Where a location sits, as a reader would cite it: "G2.2.3" for a section, "Example 2.4" for an item.
@@ -721,7 +723,7 @@
     const r = resolveLoc(b, loc);
     if (!r) return `<span class="cp-missing">[${esc(loc)}]</span>`;
     const text = r.anchor ? r.label : r.section || (r.ch ? r.ch.id : r.label);
-    return `<a class="cp-ref" href="${r.href}"${r.anchor ? ` data-cp-anchor="${r.anchor}"` : ""}${r.title ? ` title="${esc(plain(r.title))}"` : ""}>${esc(text)}</a>`;
+    return `<a class="cp-ref" ${refTo(r.href, r.anchor)}${r.title ? ` title="${esc(plain(r.title))}"` : ""}>${esc(text)}</a>`;
   }
   function glossaryHtml(b, M) {
     const es = (M.glossary || []).slice().map(g => ({ ...g, sort: g.term })).sort((a, c) => byName(a.term, c.term));
@@ -769,7 +771,7 @@
   function indexHtml(b, M) {
     const es = (M.index || []).slice().map(e => ({ ...e, sort: e.term })).sort((a, c) => byName(a.term, c.term));
     return `<p class="learn-note">Concepts, techniques and kinds of problem, with the sections and Examples where each is taught or used decisively.</p>`
-      + lettered(es, list => `<ul class="cp-ix">${list.map(e => `<li id="cp-ix-${slugify(e.term)}"><span class="cp-ix-t">${inline(e.term)}</span>${e.see ? ` <span class="cp-at"><em>see</em> <a class="cp-ref" href="${hereHash()}" data-cp-anchor="cp-ix-${slugify(e.see)}">${inline(e.see)}</a></span>` : ` <span class="cp-at">${indexLocations(b, e).map(l => locHtml(b, l)).join(", ")}</span>`}</li>`).join("")}</ul>`);
+      + lettered(es, list => `<ul class="cp-ix">${list.map(e => `<li id="cp-ix-${slugify(e.term)}"><span class="cp-ix-t">${inline(e.term)}</span>${e.see ? ` <span class="cp-at"><em>see</em> <a class="cp-ref" ${refTo(hereHash(), `cp-ix-${slugify(e.see)}`)}>${inline(e.see)}</a></span>` : ` <span class="cp-at">${indexLocations(b, e).map(l => locHtml(b, l)).join(", ")}</span>`}</li>`).join("")}</ul>`);
   }
   function theoremsHtml(b) {
     const all = [];
@@ -779,7 +781,7 @@
       all.push(...rows);
       return { c, rows };
     });
-    const row = r => `<li><a class="cp-ref" href="${hashFor(b, r.c, r.x.page)}" data-cp-anchor="cp-${r.x.id}">${esc(r.L.labels[r.x.id])}</a> <span class="cp-ix-t">${inline(r.title)}</span>${r.L.names[r.x.id] && plain(r.L.names[r.x.id]).toLowerCase() !== plain(r.title).toLowerCase() ? ` <span class="cp-at">cited as &ldquo;${inline(r.L.names[r.x.id])}&rdquo;</span>` : ""}</li>`;
+    const row = r => `<li><a class="cp-ref" ${refTo(hashFor(b, r.c, r.x.page), `cp-${r.x.id}`)}>${esc(r.L.labels[r.x.id])}</a> <span class="cp-ix-t">${inline(r.title)}</span>${r.L.names[r.x.id] && plain(r.L.names[r.x.id]).toLowerCase() !== plain(r.title).toLowerCase() ? ` <span class="cp-at">cited as &ldquo;${inline(r.L.names[r.x.id])}&rdquo;</span>` : ""}</li>`;
     const byCh = chapters.map(({ c, rows }) => rows.length ? `<h3 class="lp-h3"><a class="cp-ref" href="${hashFor(b, c, "")}">${esc(c.id)}</a> ${esc(c.title)}</h3><ul class="cp-ix">${rows.map(row).join("")}</ul>` : "").join("");
     const az = lettered(all.map(r => ({ ...r, sort: r.title })).sort((a, c) => byName(a.title, c.title)), list => `<ul class="cp-ix">${list.map(row).join("")}</ul>`);
     const n = k => all.filter(r => r.x.kind === k).length;
@@ -810,7 +812,7 @@
     const famOrder = [...fams.keys()].sort((a, c) => a.localeCompare(c));
     const credits = new Map();
     rows.forEach(r => { const cr = kit && kit.credit(r.slug); if (cr && r.p) { if (!credits.has(cr)) credits.set(cr, new Set()); credits.get(cr).add(r.p.fam); } });
-    const label = r => `<a class="cp-ref" href="${hashFor(b, r.c, r.page)}" data-cp-anchor="cp-${r.id}">${esc(r.L.labels[r.id])}</a>`;
+    const label = r => `<a class="cp-ref" ${refTo(hashFor(b, r.c, r.page), `cp-${r.id}`)}>${esc(r.L.labels[r.id])}</a>`;
     const body = famOrder.map(f => {
       const ys = fams.get(f), n = [...ys.values()].reduce((a, x) => a + x.length, 0);
       return `<h3 class="lp-h3" id="cp-src-${slugify(f)}">${esc(f)} <span class="lb-n">${n}</span></h3>
@@ -819,7 +821,7 @@
     }).join("");
     const credit = [...credits.entries()].map(([cr, fs]) => `<li>${esc([...fs].sort().join(", "))}: ${esc(cr)}${/Mathematical Association/.test(cr) ? `, used under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>` : ""}.</li>`).join("");
     return `<p class="learn-note">The ${rows.length} contest problems in this book, by contest and year. Each links to its problem page and to its place in the book. Every other problem, and every Checkpoint, is the book's own.</p>
-      <p class="cp-az">${famOrder.map(f => `<a class="cp-ref" href="${hereHash()}" data-cp-anchor="cp-src-${slugify(f)}">${esc(f)}</a>`).join(" &middot; ")}</p>
+      <p class="cp-az">${famOrder.map(f => `<a class="cp-ref" ${refTo(hereHash(), `cp-src-${slugify(f)}`)}>${esc(f)}</a>`).join(" &middot; ")}</p>
       ${body}
       <h3 class="lp-h3">Credits</h3>
       <p>Statements and figures shown in the book are reproduced from the contests' own papers, credited as follows:</p>
@@ -876,7 +878,7 @@
     const card = id => { const name = kit.cardName(id); return name ? `<a class="card-link" href="#/f/${id}" data-card="${id}">${esc(name)}</a>` : ""; };
     const cards = ids => ids.map(card).filter(Boolean);
     const row = (label, rows, none) => `<dt>${label}</dt><dd>${rows.length ? list(rows) : `<p class="cp-about-none">${none}</p>`}</dd>`;
-    const results = L.stmts.filter(x => x.page === page).map(x => `<a class="cp-ref" href="${hashFor(b, ch, page)}" data-cp-anchor="cp-${x.id}">${esc(L.labels[x.id])}</a> ${inline(L.titles[x.id] || "")}`);
+    const results = L.stmts.filter(x => x.page === page).map(x => `<a class="cp-ref" ${refTo(hashFor(b, ch, page), `cp-${x.id}`)}>${esc(L.labels[x.id])}</a> ${inline(L.titles[x.id] || "")}`);
     // The numbers. The time uses Arena's minutes for each rating; unrated problems count as the lesson's average.
     const ratings = contest.map(it => (kit.problem(it.slug) || {}).elo).filter(Number.isFinite).sort((x, y) => x - y);
     const families = new Map();
@@ -1004,7 +1006,8 @@
   const loadBook = b => Promise.all(wholeBook(b).map(root.AppAssets.loadAsset));
 
   let pendingAnchor = null, pendingFlash = false;
-  const onThisPage = href => href === location.hash.replace(/\?at=.*/, "");
+  const barePage = href => href.replace(/\?at=.*/, "");
+  const onThisPage = href => barePage(href) === barePage(location.hash);
   let reviewTrip = null;
   // A page counts as visited, and Continue leads back to it, once it has been open for this long, one of
   // its problems is answered or a proof is begun on it. A quick look at another section leaves Continue where the work was.
@@ -1022,7 +1025,6 @@
   function render($content, at) {
     const hash = at.hash;
     if (reviewTrip && hash !== reviewTrip.target) reviewTrip = null;
-    const first = !shown;
     shown = { $content, at };
     if (!bound) bind();
     flushProofs();
@@ -1067,12 +1069,11 @@
       visitTimer = setTimeout(() => { if (art.isConnected) noteVisit(); }, VISIT);
       if (info.code && !info.items) kit.opened(info.code, !again);
     }
-    // An address that names an item opens at it, except on Back or Forward, which return to the place left.
-    if (!pendingAnchor && at.anchor && (first || history.state?.y === undefined)) { pendingAnchor = at.anchor; pendingFlash = true; }
-    const target = pendingAnchor && document.getElementById(pendingAnchor);
-    pendingAnchor = null;
-    if (target) landOn(target, pendingFlash);
-    pendingFlash = false;
+    // An address that names an item opens at it, except on Back or Forward, which return to the place left,
+    // and when the page is only drawn again.
+    if (!(pendingAnchor && document.getElementById(pendingAnchor))) { pendingAnchor = kit.arriving() ? at.anchor : null; pendingFlash = true; }
+    if (pendingAnchor) landOn(pendingAnchor, pendingFlash);
+    pendingAnchor = null; pendingFlash = false;
   }
   // The contest problems the learner has met here, so Arena and Practice do not offer them as new: one
   // whose answer was checked or whose solution was opened, and one worked as an Example that has been on the screen (watchExamples).
@@ -1119,21 +1120,57 @@
     [book, chap, chapter, chapterKey, curPage, linkedHere, labels, pageOfRef, names, titles, aliases] = was;
     return drawer ? html.replace('<div class="lp-grid">', '<div class="lp-grid has-drawer">').replace('<aside class="lp-drawer" aria-label="Card" hidden></aside>', () => `<aside class="lp-drawer" aria-label="Card">${drawer}</aside>`) : html;
   }
-  // A cross-reference opens its page at the target. Archive statements, figures and math above the
-  // target finish loading after the first scroll and push it down, so the scroll is repeated while
-  // the page settles, and stops as soon as the reader scrolls for themselves.
+  // Every jump to a place on a page (a cross-reference, a search result, "Full solution in the textbook")
+  // goes through landOn. Archive statements, figures and fonts above the target can arrive long after the
+  // page on a slow connection and push it down, so the target is put back in its place each time the page
+  // changes height, until the reader scrolls, taps or presses a key, or half a minute has passed.
   // A search result (or an index's "see" reference) is also marked with a band: a
   // light blue field behind the entry, held for a moment and then faded (owner, 2026-12-15), and
   // the entry is brought to the middle of the screen, clear of the header bars.
-  function landOn(el, mark) {
-    const ac = new AbortController(); let moved = false;
-    for (const t of ["wheel", "touchstart", "keydown", "mousedown"]) addEventListener(t, () => { moved = true; }, { once: true, passive: true, signal: ac.signal });
-    if (mark) flash(el);
-    const go = () => { if (!moved && el.isConnected) el.scrollIntoView({ block: mark && el.offsetHeight < 0.6 * root.innerHeight ? "center" : "start" }); };
-    requestAnimationFrame(go);
-    [250, 700, 1500].forEach(ms => setTimeout(go, ms));
-    setTimeout(() => ac.abort(), 1600);
+  const LANDING = 30000;
+  let endLanding = null;
+  // What is inside a closed solution can't be shown, and a jump never opens one: it goes to the problem.
+  function landingSpot(id) {
+    const el = document.getElementById(id);
+    let shut = null;
+    for (let n = el; n && !n.classList.contains("cp-root"); n = n.parentElement) if (n.hidden) shut = n;
+    return shut ? shut.closest(".cp-prob, .cp-try") || shut.parentElement : el;
   }
+  function landOn(id, mark, smooth) {
+    if (endLanding) endLanding();
+    const el = landingSpot(id); if (!el) return;
+    if (mark) flash(el);
+    const ac = new AbortController(), page = document.documentElement;
+    let y = null, tall = 0, gliding = false;
+    const scroll = behavior => {
+      const to = landingSpot(id); if (!to) return;
+      to.scrollIntoView({ block: mark && to.offsetHeight < 0.6 * root.innerHeight ? "center" : "start", behavior });
+    };
+    const place = () => { scroll("instant"); y = root.scrollY; tall = page.scrollHeight; };
+    const sizes = new ResizeObserver(() => { if (y !== null && !gliding) place(); });
+    const stop = () => { ac.abort(); sizes.disconnect(); clearTimeout(limit); if (endLanding === stop) endLanding = null; };
+    const limit = setTimeout(stop, LANDING);
+    endLanding = stop;
+    // The second press of a double-click on the link, and a modifier key alone, are not the reader moving on.
+    const own = e => { if (!(e.type !== "keydown" && e.detail > 1) && !/^(?:Shift|Control|Alt|Meta)$/.test(e.key || "")) stop(); };
+    for (const t of ["wheel", "touchstart", "keydown", "mousedown", "click", "hashchange"]) addEventListener(t, own, { capture: true, passive: true, signal: ac.signal });
+    // Dragging the scroll bar sends none of these: the page moves although its height stays the same.
+    addEventListener("scroll", () => { if (y !== null && !gliding && Math.abs(root.scrollY - y) > 2 && page.scrollHeight === tall) stop(); }, { passive: true, signal: ac.signal });
+    sizes.observe(el.closest(".cp-root"));
+    if (!smooth) { requestAnimationFrame(() => { if (!ac.signal.aborted) place(); }); return; }
+    // On the same page the way there is shown, and the place is corrected once the page has come to rest.
+    gliding = true;
+    scroll("smooth");
+    let last = root.scrollY, since = performance.now();
+    const rest = now => {
+      if (ac.signal.aborted) return;
+      if (root.scrollY !== last) { last = root.scrollY; since = now; }
+      if (now - since < 150) { requestAnimationFrame(rest); return; }
+      gliding = false; place();
+    };
+    requestAnimationFrame(rest);
+  }
+  const glide = () => !root.AppAccessibility?.reducedMotion?.();
   function flash(el) {
     el.tabIndex = -1;
     el.classList.add("bks-target");
@@ -1649,11 +1686,9 @@
   function searchGo(box, r) {
     searchMenu(box).close();
     if (!r) return;
+    if (onThisPage(r.href)) { if (r.anchor) landOn(r.anchor, true, glide()); return; }
     if (r.anchor) { pendingAnchor = r.anchor; pendingFlash = true; }
-    if (onThisPage(r.href)) {
-      const el = r.anchor && document.getElementById(r.anchor); pendingAnchor = null; pendingFlash = false;
-      if (el) { flash(el); el.scrollIntoView({ block: "center", behavior: (window.AppAccessibility?.reducedMotion?.() ? "auto" : "smooth") }); }
-    } else location.hash = r.href;
+    location.hash = r.href;
   }
 
   let pickedBefore = { btn: null, was: false };
@@ -1717,14 +1752,12 @@
       else if (s && isLocked(s)) sayLocked(s.dataset.cpShow, art);
       else if (s) setOpen(s.dataset.cpShow, art, !s.classList.contains("is-open"));
       else if (ref) {
-        // A cross-reference on the same page scrolls to its target; on another page it opens there.
-        const el = document.getElementById(ref.dataset.cpAnchor), see = /^cp-(ix|gl)-/.test(ref.dataset.cpAnchor);
-        if (el && onThisPage(ref.getAttribute("href"))) {
-          e.preventDefault();
-          if (see) flash(el);
-          el.scrollIntoView({ block: see ? "center" : "start", behavior: (window.AppAccessibility?.reducedMotion?.() ? "auto" : "smooth") });
-        }
-        else { pendingAnchor = ref.dataset.cpAnchor; pendingFlash = see; }
+        // A cross-reference on the same page scrolls to its target; on another page it opens there. Opened in
+        // a new tab or window, it leaves this page as it is.
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        const id = ref.dataset.cpAnchor, see = /^cp-(ix|gl)-/.test(id);
+        if (document.getElementById(id) && onThisPage(ref.getAttribute("href"))) { e.preventDefault(); landOn(id, see, glide()); }
+        else { pendingAnchor = id; pendingFlash = see; }
       }
     });
     document.addEventListener("keydown", e => {

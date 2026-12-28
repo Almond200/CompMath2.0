@@ -1137,6 +1137,7 @@ Exceptions that stand with their own subject: the covers' gradients ("The look")
 
 - **Wide screens and phones are separate.** A phone change sits inside a phone media query and never alters the wide layout. Sticky elements need `overflow-x: clip`, never `hidden`, on `html` and `body`.
 - **In a textbook on a phone, the app's top bar scrolls away; the page menu (with its arrows) and the book's search stay at the top** (owner, 2026-12-23). A jump inside the page stops 120px down, below them (`scroll-margin-top` on the page's content); the window's own `scroll-padding-top` stays 0 there, or a tap in the pinned search would move the page.
+- **A jump to a place lands there the first time, however slow the connection** (owner, 2026-12-28). Every jump into a textbook goes through `landOn` in `js/textbooks.js`: it puts the target back in place while the page above it is still loading, and stops for good as soon as the reader scrolls, taps or presses a key. It never opens a closed solution; a target inside one brings the reader to its problem. A link names its target in the address (`?at=p-brick`), so a new tab and a copied link land there too. `tools/check-jumps.cjs` tests this on a slow connection.
 - **Printing** typesets every card first (`prepareMathForPrint`). Anything that floats or only works on screen is hidden in `@media print`: toasts, menus, drawers, card buttons. A new floating control joins that list.
 
 ### The main search

@@ -1162,7 +1162,11 @@ choice (E).`
     },
     "r-64": {
       kind: "practice", slug: "1964-ahsme-38", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $PM$ be the median and $QM=MR=x$. As in {{ref:fig:ahsme75}}, adding the two Pythagorean equations gives
+      solution: String.raw`Let $PM$ be the median, $QM=MR=x$ and $PH$ the altitude ({{ref:fig:median64}}).
+
+{{fig:median64}}
+
+Adding the Pythagorean equations of the triangles $PHQ$ and $PHR$ gives
 $$4^2+7^2=2x^2+2\left(\tfrac72\right)^2.$$
 So $2x^2=65-24.5=40.5$, $x=4.5$ and $QR=9$, choice (D).`
     },
@@ -1176,7 +1180,11 @@ $PM=\sqrt{39^2-15^2}=36$ and $SM=15\sqrt3$. So $PS=36-15\sqrt3\approx10.02$. The
     },
     "r-17": {
       kind: "practice", slug: "2017-amc-8-22", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Cut the triangle from $B$ to the center $O$ of the semicircle, as in {{ref:fig:semi}}. The hypotenuse is $13$, and both $OC$ and the radius to $AB$ are heights:
+      solution: String.raw`Cut the triangle from $B$ to the center $O$ of the semicircle ({{ref:fig:semi17}}).
+
+{{fig:semi17}}
+
+The hypotenuse is $13$, and both $OC$ and the radius to $AB$ are heights:
 $$\tfrac12\cdot5r+\tfrac12\cdot13r=\tfrac12\cdot12\cdot5.$$
 So $18r=60$ and $r=\frac{10}3$, choice (D).`
     },

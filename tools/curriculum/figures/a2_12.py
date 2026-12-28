@@ -75,6 +75,17 @@ f.point(A_, "A", at=200); f.point(B_, "B", at=-20); f.point(O_, "O", at=270)
 f.point(C_, "C", at=130); f.point(T_, "T", at=90)
 f.length(O_, B_, "r", side=-1, italic=True)
 keep(f)
+# semicircle51 (1951 AHSME 32): the same semicircle, for the sum AC + BC.
+f = Fig("semicircle51", "A semicircle on the diameter AB. The point C on the arc, left of the top, forms the triangle ABC with a right angle at C. A dashed triangle ATB joins A and B to the top point T of the arc, where AT = TB",
+        "The angle at $C$ is right. The sum $AC+BC$ is greatest when $C$ is at the top point $T$, where the two legs are equal.",
+        (-3.6, 3.6, -0.9, 3.6), width=380, crop=False)
+f.curve(arcp); f.seg(A_, B_)
+f.seg(A_, T_, "aux"); f.seg(T_, B_, "aux")
+f.seg(A_, C_, "key"); f.seg(C_, B_, "key")
+f.right(C_, A_, B_)
+f.point(A_, "A", at=200); f.point(B_, "B", at=-20)
+f.point(C_, "C", at=130); f.point(T_, "T", at=90)
+keep(f)
 
 # perps (2016 Duke Math Meet Individual 8): the 3-4-5 triangle split into OBC, OCA, OAB by a point O.
 C2, B2, A2 = (0.0, 0.0), (3.0, 0.0), (0.0, 4.0)

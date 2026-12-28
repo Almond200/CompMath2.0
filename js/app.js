@@ -1714,7 +1714,10 @@
   // and how far below the top it sat. A page laid out again on Back can come out a few pixels
   // taller or shorter above that point (math and figures render lazily), so restoring the raw
   // offset left the page shifted; restoring the anchor puts the same card back in the same place.
-  let scrollSaveTimer = 0;
+  // While a page's files load, "Loading…" stands in its place and the browser moves to the top. That is not a
+  // place the reader left, so nothing is saved until the page is drawn (2026-12-28: it was, and a link that named
+  // a problem then opened at the top, as if the reader had come back to it).
+  let scrollSaveTimer = 0, pageDrawn = false;
   function scrollAnchor() {
     const bar = document.querySelector(".topbar");
     const yTop = (bar ? bar.getBoundingClientRect().bottom : 0) + 8;
@@ -1738,6 +1741,7 @@
   }
   function saveScrollPlace() {
     clearTimeout(scrollSaveTimer);
+    if (!pageDrawn) return;
     try { history.replaceState(Object.assign({}, history.state, { y: window.scrollY }, scrollAnchor() || { a: null }), ""); } catch (e) {}
   }
   window.addEventListener("scroll", () => {
@@ -5478,6 +5482,9 @@
   } = window.AppSpecialPages(app);
 
   let pendingRender;
+  // True from the moment the reader goes to an address until its page is drawn; false on Back and Forward,
+  // which return to the place left, and when the page is only drawn again.
+  let arriving = false;
   // The app services the textbooks use (js/textbooks.js): problem lookup, statement display, card
   // names, practice links, the reader's history, and the app's own dialogs, icons and rail. The books
   // keep their own rendering, answer checking and storage ("mq-learn2").
@@ -5504,7 +5511,9 @@
     // A note under a solution reads like a list's description: bold, italics, bullets and $math$.
     noteText: s => listDescriptionHtml(s),
     chevron: dir => stepChevron(dir),
-    wireRail: el => wireLearnRail(el)
+    wireRail: el => wireLearnRail(el),
+    // Whether this drawing of the page answers a link or an address, rather than Back, Forward or a redraw.
+    arriving: () => arriving
   });
 
   function render() {
@@ -5552,6 +5561,7 @@
       const hash = location.hash, query = state.query;
       const current = () => pendingRender === token && location.hash === hash && state.query === query;
       $content.innerHTML = '<p class="route-status" role="status">Loading…</p>';
+      pageDrawn = false;
       document.body.classList.remove("app-pending", "is-landing");
       document.querySelector(".layout").classList.add("no-sidebar");
       return Promise.all(requirements).then(() => {
@@ -5559,7 +5569,7 @@
       }, () => {
         if (!current()) return;
         $content.innerHTML = '<section class="route-status"><h1>Content could not load</h1><p>Check your connection and try again.</p><button type="button" class="hp-btn">Try again</button> <a href="reference/index.html">Read the formula sheet</a></section>';
-        $content.querySelector("button").onclick = () => renderCurrentPage(true);
+        $content.querySelector("button").onclick = () => renderCurrentPage(true, history.state);
         document.documentElement.classList.remove("startup-loading");
         return true;
       });
@@ -5693,6 +5703,7 @@
     updatePageTitle(getRoute());   // a page may have corrected its address while it was drawn
     document.body.classList.remove("app-pending");
     document.documentElement.classList.remove("startup-loading");
+    pageDrawn = true; arriving = false;
     return true;
   }
 
@@ -6930,6 +6941,7 @@
 
   function renderCurrentPage(moveFocus, restore) {
     const hash = location.hash;
+    arriving = typeof restore?.y !== "number";
     const finish = () => {
       if (location.hash !== hash) return;
       if (moveFocus) window.AppAccessibility.focusMain();

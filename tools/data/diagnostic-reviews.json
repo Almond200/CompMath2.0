@@ -114389,6 +114389,97 @@
       "reason": "Keep 2100: a sum that becomes an area."
     }
   },
+  "2024-amc-8-7": {
+    "subject": "combinatorics",
+    "verification": "A computer tried every covering: the fewest is 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2024-amc-8-25": {
+    "subject": "combinatorics",
+    "verification": "A computer looked at all 495 sets: 300 have two empty seats side by side.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2018-amc-8-23": {
+    "subject": "combinatorics",
+    "verification": "A computer looked at all 56 triangles: 32 share one side and 8 share two.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2025-amc-8-11": {
+    "subject": "combinatorics",
+    "verification": "A computer found all coverings with an S tile: six, each with two L tiles.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2012-amc-8-22": {
+    "subject": "algebra",
+    "verification": "A computer tried all sets of three new integers from -3 to 19: the medians are 3 to 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2009-amc-8-20": {
+    "subject": "geometry",
+    "verification": "A computer sorted all 48 triangles by their sides: 8 kinds.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2005-amc-8-24": {
+    "subject": "counting",
+    "verification": "A computer tried all keystrokes step by step: 200 first appears after 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
   "2019-hmmt-february-algebra-and-number-theory-1": {
     "subject": "number theory",
     "verification": "The solution in the textbook was read again step by step and compared with the answer key.",

@@ -580,7 +580,9 @@ So $u=1$, $v=2$, $w=3$: $x=2$, $y=6$, $z=12$, the only solution, and $x+2y+3z=50
     "r-ahsme51": {
       kind: "practice", slug: "1951-ahsme-32",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The angle at $C$ is right, so $AC^2+BC^2=AB^2$ (the configuration of {{ref:fig:semicircle}}), and $(AC+BC)^2\le2\left(AC^2+BC^2\right)=2AB^2$. So $AC+BC\le AB\sqrt2$: choice (D).`
+      solution: String.raw`The angle at $C$ is right, so $AC^2+BC^2=AB^2$ ({{ref:fig:semicircle51}}), and $(AC+BC)^2\le2\left(AC^2+BC^2\right)=2AB^2$. So $AC+BC\le AB\sqrt2$: choice (D).
+
+{{fig:semicircle51}}`
     },
     "r-lin": {
       kind: "practice",
