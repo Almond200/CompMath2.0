@@ -9681,13 +9681,26 @@
   },
   "2013-bmt-discrete-math-2": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "64 - (32 + 13 - 6) = 25, so the probability is 25/64.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2013/DisS2013S.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2013/DisS2013S.pdf",
+      "https://berkeley.mt/archives/bmt-2013/DisS2013.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1590,
+      "elo": 1590,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2013-bmt-discrete-math-5": {
     "subject": "algebra",
@@ -9747,13 +9760,26 @@
   },
   "2013-bmt-geometry-4": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "a = 1/6, b = 1/36 and 6a^2/b^3 = 36^3/6 = 7776.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf",
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: only the formulas for cubes are used"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2013-bmt-geometry-5": {
     "subject": "geometry",
@@ -10229,13 +10255,26 @@
   },
   "2015-bmt-analysis-6": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "180/20 = 9 = m^2, so |D| = |m|^5 = 243.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2015/AnaS2015S.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2015/AnaS2015S.pdf",
+      "https://berkeley.mt/archives/bmt-2015/AnaS2015.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2340,
+      "elo": 2340,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2015-bmt-analysis-9": {
     "subject": "algebra",
@@ -10799,13 +10838,26 @@
   },
   "2019-bmt-algebra-10": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "A computer count with the inclusive bound 100 gives 1401.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2019/algebra-solutions.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2019/algebra-solutions.pdf",
+      "https://berkeley.mt/archives/bmt-2019/algebra-problems.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2560,
+      "elo": 2560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2019-bmt-discrete-math-1": {
     "subject": "combinatorics",
@@ -10819,13 +10871,26 @@
   },
   "2019-bmt-discrete-math-4": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "(49)(25) = 1225 gives a = 42 and b = 30, with 1/42 + 1/30 = 2/35.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2019/discrete-solutions.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2019/discrete-solutions.pdf",
+      "https://berkeley.mt/archives/bmt-2019/discrete-problems.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1740,
+      "elo": 1740,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2019-bmt-geometry-9": {
     "subject": "geometry",
@@ -10930,23 +10995,48 @@
   },
   "2021-bmt-algebra-3": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "x = 2.249 gives 10 and x = 2.25 gives 11; x = -4 gives 10.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2021/algebra-solutions.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2021/algebra-solutions.pdf",
+      "https://berkeley.mt/archives/bmt-2021/algebra-problems.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1590,
+      "elo": 1590,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2021-bmt-algebra-6": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The system gives f(1/2) = 45/8, f(2) = 153/32 and f(-1) = 45/32.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
     "sources": [
       "https://berkeley.mt/archives/bmt-2021/algebra-solutions.pdf"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2130,
+      "elo": 2130,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2021-bmt-geometry-6": {
     "subject": "geometry",
@@ -10972,13 +11062,26 @@
   },
   "2022-bmt-geometry-7": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "R = 4/(2*(1/6)) = 12, sin A = sqrt(35)/6 and BC = 24 sin A = 4 sqrt 35.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2022/geometry-solutions.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2022/geometry-solutions.pdf",
+      "https://berkeley.mt/archives/bmt-2022/geometry-problems.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1950,
+      "elo": 1950,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2022-bmt-geometry-9": {
     "subject": "geometry",
@@ -11119,13 +11222,26 @@
   },
   "2024-bmt-discrete-math-5": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "A search over all ways to share the factors gives one pair with a 13, and 5 equal results of 81.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2024/discrete-solutions.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2024/discrete-solutions.pdf",
+      "https://berkeley.mt/archives/bmt-2024/discrete-problems.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2080,
+      "elo": 2080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2025-bmt-algebra-10": {
     "subject": "algebra",
@@ -11151,13 +11267,26 @@
   },
   "2025-bmt-geometry-8": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Triangles DXH and DAX are similar with ratio 3:4, so DX = 12, DA = 16, DH = 9; DB, DC = 24, 6 and AB + AC = sqrt(832) + sqrt(292) = 8 sqrt 13 + 2 sqrt 73.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2025/geometry-solutions.pdf"
-    ]
+      "https://berkeley.mt/archives/bmt-2025/geometry-solutions.pdf",
+      "https://berkeley.mt/archives/bmt-2025/geometry-problems.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2560,
+      "elo": 2560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2017-cmimc-computer-science-5": {
     "subject": "combinatorics",
@@ -126630,5 +126759,2444 @@
     "sources": [
       "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/nov/thm/problems.pdf"
     ]
+  },
+  "2025-bmt-algebra-1": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmt-algebra-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1590,
+      "elo": 1590,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmt-algebra-5": {
+    "subject": "algebra",
+    "verification": "A computer tested all 27 choices of cube roots: the real sums are 3 and -3/2 times the cube root of 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1920,
+      "elo": 1920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmt-algebra-7": {
+    "subject": "algebra",
+    "verification": "A computer multiplied out the ten factors: 3125.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2240,
+      "elo": 2240,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmt-discrete-math-2": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmt-discrete-math-3": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all placements: 60.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1590,
+      "elo": 1590,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmt-discrete-math-5": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmt-discrete-math-6": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all sequences: 360.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1830,
+      "elo": 1830,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmt-discrete-math-7": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the seatings step by step: 845.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2030,
+      "elo": 2030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmt-discrete-math-8": {
+    "subject": "number theory",
+    "verification": "A computer tested all exponents: 13328.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmt-discrete-math-10": {
+    "subject": "number theory",
+    "verification": "A computer tested all p and q up to 30 and r up to 60: the same nine triples, sum 1998.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 3580,
+      "elo": 3580,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmt-geometry-1": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1230,
+      "elo": 1230,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmt-geometry-3": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1590,
+      "elo": 1590,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmt-geometry-6": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1980,
+      "elo": 1980,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmt-geometry-9": {
+    "subject": "geometry",
+    "verification": "A computer built both circles: the second common point has AK^2 = 20.0627 = 6400/319.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2560,
+      "elo": 2560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-bmt-algebra-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-bmt-algebra-3": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1550,
+      "elo": 1550,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-bmt-algebra-4": {
+    "subject": "algebra",
+    "verification": "A computer tested all integers up to 5000: 699 is the largest.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1770,
+      "elo": 1770,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-bmt-algebra-6": {
+    "subject": "algebra",
+    "verification": "A computer put B = 17/15, M = 13/15, T = -7/15 into the three equations: they hold, and the target is 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-bmt-discrete-math-1": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1130,
+      "elo": 1130,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-bmt-discrete-math-2": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-bmt-discrete-math-3": {
+    "subject": "number theory",
+    "verification": "A computer tested all n up to 1000: 11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1490,
+      "elo": 1490,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-bmt-discrete-math-4": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 256 ways: 44.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1830,
+      "elo": 1830,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-bmt-discrete-math-6": {
+    "subject": "number theory",
+    "verification": "A computer tested all 120 orders of the digits: the largest multiple is 6020.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2030,
+      "elo": 2030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-bmt-geometry-10": {
+    "subject": "geometry",
+    "verification": "A computer built the triangle from the lengths found: QE = 3, QF = 4, QR = 8, and the area is 30.32.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3280,
+      "elo": 3280,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmt-algebra-1": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the point is only put into two equations"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmt-algebra-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmt-algebra-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1770,
+      "elo": 1770,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmt-algebra-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1770,
+      "elo": 1770,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmt-algebra-6": {
+    "subject": "algebra",
+    "verification": "A computer added 5000 terms for x = 80: 1.000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmt-discrete-math-1": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1230,
+      "elo": 1230,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmt-discrete-math-2": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmt-discrete-math-3": {
+    "subject": "number theory",
+    "verification": "A computer tested all n below 10000: 1111.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1620,
+      "elo": 1620,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmt-discrete-math-4": {
+    "subject": "number theory",
+    "verification": "A computer tested all n below 500: 182.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1550,
+      "elo": 1550,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmt-discrete-math-5": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmt-discrete-math-10": {
+    "subject": "algebra",
+    "verification": "A computer worked out the recurrence modulo 997 up to 1000: 971, so the floor leaves 970.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3160,
+      "elo": 3160,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmt-geometry-3": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmt-geometry-4": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1590,
+      "elo": 1590,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmt-geometry-5": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1920,
+      "elo": 1920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmt-algebra-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1230,
+      "elo": 1230,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmt-algebra-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1710,
+      "elo": 1710,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmt-algebra-6": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2080,
+      "elo": 2080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmt-algebra-7": {
+    "subject": "algebra",
+    "verification": "A computer found the three roots and added the fractions: 1.000989, which is 2025/2023.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1980,
+      "elo": 1980,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmt-discrete-math-1": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 780,
+      "elo": 780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmt-discrete-math-2": {
+    "subject": "number theory",
+    "verification": "A computer tested all divisors: 11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1230,
+      "elo": 1230,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmt-discrete-math-3": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1390,
+      "elo": 1390,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmt-discrete-math-4": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 1024 outcomes: 932.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1550,
+      "elo": 1550,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmt-discrete-math-5": {
+    "subject": "number theory",
+    "verification": "A computer tested all n up to 100000: 397 is the largest.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1940,
+      "elo": 1940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmt-discrete-math-7": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2190,
+      "elo": 2190,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmt-discrete-math-10": {
+    "subject": "number theory",
+    "verification": "A computer tested all pairs: 648.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3160,
+      "elo": 3160,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmt-geometry-1": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1080,
+      "elo": 1080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmt-geometry-4": {
+    "subject": "geometry",
+    "verification": "A computer tested 300000 random points: the area covered is about 6.46, close to 6.495.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2230,
+      "elo": 2230,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmt-algebra-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmt-algebra-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1770,
+      "elo": 1770,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmt-algebra-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1830,
+      "elo": 1830,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmt-algebra-7": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2030,
+      "elo": 2030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmt-discrete-math-1": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 930,
+      "elo": 930,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmt-discrete-math-2": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1230,
+      "elo": 1230,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmt-discrete-math-3": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1390,
+      "elo": 1390,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmt-discrete-math-4": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmt-discrete-math-5": {
+    "subject": "number theory",
+    "verification": "A computer tested all 900 numbers: 233.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1710,
+      "elo": 1710,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmt-geometry-1": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 980,
+      "elo": 980,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmt-geometry-3": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmt-geometry-7": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2720,
+      "elo": 2720,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-bmt-algebra-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-bmt-algebra-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-bmt-algebra-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2080,
+      "elo": 2080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-bmt-algebra-6": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1920,
+      "elo": 1920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-bmt-discrete-math-1": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 830,
+      "elo": 830,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-bmt-discrete-math-2": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 4950 pairs: 2475 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-bmt-discrete-math-3": {
+    "subject": "number theory",
+    "verification": "A computer worked it out: 50.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1550,
+      "elo": 1550,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-bmt-discrete-math-4": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 27 choices: 55/27 lights on average.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-bmt-discrete-math-5": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2080,
+      "elo": 2080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-bmt-geometry-1": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: only the number of cuts and the area of one circle are used"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 880,
+      "elo": 880,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmt-algebra-1": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 930,
+      "elo": 930,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmt-algebra-2": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1080,
+      "elo": 1080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmt-algebra-3": {
+    "subject": "number theory",
+    "verification": "A computer tested all pairs: 12 pairs with the sum 72.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmt-algebra-4": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1390,
+      "elo": 1390,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmt-algebra-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1770,
+      "elo": 1770,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmt-algebra-6": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2030,
+      "elo": 2030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmt-discrete-math-2": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmt-discrete-math-3": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1080,
+      "elo": 1080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmt-discrete-math-6": {
+    "subject": "number theory",
+    "verification": "A computer tested all n up to 44: 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1880,
+      "elo": 1880,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmt-discrete-math-10": {
+    "subject": "number theory",
+    "verification": "A computer added all the squares: a = 7561 and b/c = 157/3937.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2990,
+      "elo": 2990,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmt-geometry-5": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1830,
+      "elo": 1830,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmt-geometry-8": {
+    "subject": "geometry",
+    "verification": "A computer built the three mirror images and their circle: XY = 0.994924 = 196/197.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2990,
+      "elo": 2990,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmt-algebra-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmt-algebra-3": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/ALSP18.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmt-algebra-8": {
+    "subject": "combinatorics",
+    "verification": "A computer worked out the sum exactly: 2018.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2990,
+      "elo": 2990,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmt-algebra-9": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmt-discrete-math-3": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the rectangles are counted by their sides"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/COSP18.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1710,
+      "elo": 1710,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmt-discrete-math-6": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1920,
+      "elo": 1920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmt-discrete-math-7": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 21945 pairs: 9975 meet.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the pairs are counted by the number of vertices they use"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/COSP18.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2130,
+      "elo": 2130,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmt-discrete-math-8": {
+    "subject": "combinatorics",
+    "verification": "A computer solved the walk exactly for all states: each friend is last with the probability 1/9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/COSP18.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2880,
+      "elo": 2880,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmt-discrete-math-9": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all permutations of 1 to 5, 1 to 7 and 1 to 9 and got the numbers of the same rule: 3, 9 and 93; and the rule gives 7065 for 13.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/COSP18.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3280,
+      "elo": 3280,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmt-discrete-math-10": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all colorings up to the length 6: 2, 6, 16, 44, 120, 328, as the rule says.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/COSP18.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3220,
+      "elo": 3220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmt-geometry-1": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: only the two formulas for a cube are used"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/GEOSP18.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 980,
+      "elo": 980,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmt-geometry-3": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the largest value comes from Heron's formula"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/GEOSP18.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmt-geometry-7": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/GEOSP18.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2290,
+      "elo": 2290,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmt-geometry-8": {
+    "subject": "geometry",
+    "verification": "A computer tested 200000 values of x: the largest area is 540, at the sides 39, 39, 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/GEOSP18.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2940,
+      "elo": 2940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmt-geometry-9": {
+    "subject": "number theory",
+    "verification": "A computer tested all a up to 200: 4, 14, 52 and 194.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the question is about whole numbers in Heron's formula"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/GEOSP18.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2780,
+      "elo": 2780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmt-analysis-2": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2015/AnaS2015.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmt-analysis-7": {
+    "subject": "combinatorics",
+    "verification": "A computer added the terms exactly: -2^37.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2015/AnaS2015.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2500,
+      "elo": 2500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmt-analysis-8": {
+    "subject": "algebra",
+    "verification": "A computer multiplied the seven factors: 29.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 3160,
+      "elo": 3160,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmt-analysis-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/AnaS2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1710,
+      "elo": 1710,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmt-analysis-6": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/AnaS2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3050,
+      "elo": 3050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmt-discrete-math-1": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/DisS2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1230,
+      "elo": 1230,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmt-discrete-math-3": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/DisS2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2080,
+      "elo": 2080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmt-discrete-math-4": {
+    "subject": "algebra",
+    "verification": "A computer went through the 2013 steps modulo 2011: 2005.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/DisS2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2130,
+      "elo": 2130,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmt-discrete-math-6": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 4096 sequences: 143.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/DisS2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2780,
+      "elo": 2780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmt-discrete-math-7": {
+    "subject": "number theory",
+    "verification": "A computer tested all x up to 100: the sum is 238.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/DisS2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2720,
+      "elo": 2720,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmt-discrete-math-8": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/DisS2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2130,
+      "elo": 2130,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmt-geometry-9": {
+    "subject": "geometry",
+    "verification": "A computer built the circles: X lies on the circle through A, E and F, and the radius is 7.0711.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3220,
+      "elo": 3220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmt-geometry-10": {
+    "subject": "geometry",
+    "verification": "A computer built the figure from the side lengths: the value is 0.0090909 = 1/110.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 3520,
+      "elo": 3520,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   }
 }
