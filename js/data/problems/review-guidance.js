@@ -227428,5 +227428,1452 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2021-pumac-division-a-algebra-2": {
+    "practiceCard": "inverse-function-properties",
+    "insight": "Write f with the inverse of g.",
+    "check": "g(−10) = −343 + 54 = −289 and g(−7) = −64 + 54 = −10.",
+    "diagnostic": {
+      "question": "Which step in finding f from the identity needs practice?",
+      "choices": {
+        "starting": {
+          "label": "What f is",
+          "task": "Put the inverse of g on the right of both sides.",
+          "card": "inverse-function-properties"
+        },
+        "recognition": {
+          "label": "The inverse",
+          "task": "Write g(x) as a cube plus a number."
+        },
+        "carelessness": {
+          "label": "Twice",
+          "task": "Use the inverse two times."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find f(54)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-algebra-3": {
+    "practiceCard": "roots-of-unity",
+    "insight": "Multiply f(x) by 1 − x.",
+    "check": "625/5 = 125.",
+    "diagnostic": {
+      "question": "Which step in finding a short form of f at a root needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "Work out (1 − x) f(x).",
+          "card": "roots-of-unity"
+        },
+        "recognition": {
+          "label": "At a root",
+          "task": "The first five terms add to 0."
+        },
+        "timing": {
+          "label": "The bottom",
+          "task": "Find the product of the four 1 − ζᵏ.",
+          "card": "products-over-roots"
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "(−5)⁴ is positive."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 1 + 2x + 3x² and the cube roots of 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-algebra-4": {
+    "practiceCard": "vietas-general",
+    "insight": "Write the roots as r/q, r and rq.",
+    "check": "At r = 10/3: (13/3)³ = 2197/27.",
+    "diagnostic": {
+      "question": "Which step in writing |p(−1)| with one letter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three roots",
+          "task": "Call the middle one r."
+        },
+        "recognition": {
+          "label": "Multiply out",
+          "task": "Use the sum of the roots, 10.",
+          "card": "vietas-general"
+        },
+        "timing": {
+          "label": "The largest r",
+          "task": "Compare q + 1/q with 2.",
+          "card": "am-gm"
+        },
+        "carelessness": {
+          "label": "Equal roots",
+          "task": "The largest value has q = 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the sum 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-algebra-5": {
+    "practiceCard": "trig-series-complex",
+    "insight": "The sizes of the sines are the sines of the angles from 0 to π.",
+    "check": "For 3 in place of 2021: 2 · sin 60° = √3 = tan(π/3).",
+    "diagnostic": {
+      "question": "Which step in adding the sines needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Remove the bars",
+          "task": "Which angles between 0 and π come up?"
+        },
+        "recognition": {
+          "label": "Add",
+          "task": "Multiply by twice the sine of half a step.",
+          "card": "trig-series-complex"
+        },
+        "timing": {
+          "label": "Tangent",
+          "task": "Turn the cotangent into a tangent."
+        },
+        "carelessness": {
+          "label": "The step",
+          "task": "Half of π/2021 is π/4042."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 5 in place of 2021."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-algebra-7": {
+    "practiceCard": "change-of-base",
+    "insight": "Write all logarithms with base 2.",
+    "check": "2019 · 505 · 2008 = 2,047,346,760, between 2³⁰ and 2³¹.",
+    "diagnostic": {
+      "question": "Which step in making one term simple needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base 2",
+          "task": "What happens to log₂ j?",
+          "card": "change-of-base"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "Put k together with 2020 − k."
+        },
+        "timing": {
+          "label": "The product of sines",
+          "task": "Use n/2^(n−1).",
+          "card": "roots-unity-distance-product"
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "The logarithms of sines are negative."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Estimate log₂ of 2019 · 505 · 2008."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-b-algebra-1": {
+    "practiceCard": "two-variable-identities",
+    "insight": "Bring the two fractions together.",
+    "check": "y = 1, x = 1.618: √2.618 = 1.618, as the equation says.",
+    "diagnostic": {
+      "question": "Which step in adding the two fractions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One fraction",
+          "task": "The bottom is a difference of squares.",
+          "card": "two-variable-identities"
+        },
+        "recognition": {
+          "label": "One letter",
+          "task": "Divide by y² and write t = x/y."
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "t² − t − 1 = 0.",
+          "card": "quadratic-formula"
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "t is positive."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find t when the right side is twice as large."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-combinatorics-1": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Choose four corners.",
+    "check": "For a square: 1 set of 4 corners and 1 pair of diagonals, which cross.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs that cross needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Four corners",
+          "task": "How many crossing pairs do they give?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "All pairs",
+          "task": "Count the diagonals first.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Sides",
+          "task": "The 8 sides are not diagonals."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a hexagon."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-combinatorics-2": {
+    "practiceCard": "indicator-variables",
+    "insight": "Look at one pair of neighbors first.",
+    "check": "153 = 9 · 17.",
+    "diagnostic": {
+      "question": "Which step in finding the chance for one pair of neighbors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One pair",
+          "task": "Which pairs of people have different masks?",
+          "card": "indicator-variables"
+        },
+        "recognition": {
+          "label": "Add",
+          "task": "There are 17 pairs of neighbors.",
+          "card": "expected-value"
+        },
+        "carelessness": {
+          "label": "17, not 18",
+          "task": "A line of 18 people has 17 places between them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 2, 2 and 2 masks."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-combinatorics-3": {
+    "practiceCard": "catalan-numbers",
+    "insight": "Count how many times 3 the height has been multiplied.",
+    "check": "132 = 2² · 3 · 11, and 4⁷ = 2¹⁴.",
+    "diagnostic": {
+      "question": "Which step in counting the ways to stay above 4 feet needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A walk",
+          "task": "Write each bounce as +1 or −1."
+        },
+        "recognition": {
+          "label": "The first 12 bounces",
+          "task": "They end at 0 and never go below.",
+          "card": "catalan-numbers"
+        },
+        "timing": {
+          "label": "The probability",
+          "task": "Use 6 steps up and 7 down.",
+          "card": "binomial-probability"
+        },
+        "carelessness": {
+          "label": "The last step",
+          "task": "Bounce 13 goes down."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for exactly 5 bounces."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-combinatorics-5": {
+    "practiceCard": "geometric-distribution",
+    "insight": "How likely is it that Alice plays k times and Bob 2k times?",
+    "check": "1000000/29701 = 33.7, about a third of 100.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio of the probabilities needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both together",
+          "task": "Multiply the two chances.",
+          "card": "geometric-distribution"
+        },
+        "recognition": {
+          "label": "The condition",
+          "task": "Only the ratios count.",
+          "card": "conditional-probability"
+        },
+        "timing": {
+          "label": "The average",
+          "task": "Use a geometric series with ratio q³.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Twice longer",
+          "task": "Bob plays 2k times."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 10 pictures."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-combinatorics-6": {
+    "practiceCard": "total-expectation",
+    "insight": "Add the chances that the game is still going after n names.",
+    "check": "347/36 = 9.64, more than the smallest possible 6.",
+    "diagnostic": {
+      "question": "Which step in finding the chance that the game is not over needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add chances",
+          "task": "E is the sum of P(T > n) for n = 0, 1, 2, …",
+          "card": "total-expectation"
+        },
+        "recognition": {
+          "label": "Not over",
+          "task": "Some name was said at most once."
+        },
+        "timing": {
+          "label": "Overlaps",
+          "task": "Add one name, take away two names, add three names."
+        },
+        "carelessness": {
+          "label": "The other way",
+          "task": "You can also use states: how often each name was said.",
+          "card": "states-recursion-prob"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with two names."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-b-combinatorics-1": {
+    "practiceCard": "constructive-counting",
+    "insight": "Sort the words by their length.",
+    "check": "2 + 12 + 18 + 24 + 12 = 68.",
+    "diagnostic": {
+      "question": "Which step in counting the words of each length needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The pattern",
+          "task": "Vowels and consonants take turns.",
+          "card": "constructive-counting"
+        },
+        "recognition": {
+          "label": "Fill in",
+          "task": "There are 2 vowels and 3 consonants.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Length 1",
+          "task": "Only a vowel counts."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the letters A, E and B."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-b-combinatorics-2": {
+    "practiceCard": "geometric-probability",
+    "insight": "Draw both times as a point in a square.",
+    "check": "60 − 10√17 = 18.8 minutes.",
+    "diagnostic": {
+      "question": "Which step in finding the part of the square where they do not meet needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The square",
+          "task": "Use minutes after 5:30 and after 5:40.",
+          "card": "geometric-probability"
+        },
+        "recognition": {
+          "label": "Two triangles",
+          "task": "Find the legs of both."
+        },
+        "timing": {
+          "label": "Half of the square",
+          "task": "Set the area to 1800 and solve.",
+          "card": "quadratic-formula"
+        },
+        "carelessness": {
+          "label": "The 10 minutes",
+          "task": "The two triangles are not equal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same if both come between 5:30 and 6:30."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-number-theory-1": {
+    "practiceCard": "crt",
+    "insight": "Find the remainder modulo 2, 3 and 5.",
+    "check": "6 is even, a multiple of 3, and 1 more than 5.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder modulo 5 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split 30",
+          "task": "Work modulo 2, 3 and 5.",
+          "card": "crt"
+        },
+        "recognition": {
+          "label": "Powers",
+          "task": "Modulo 5 the exponent counts modulo 4.",
+          "card": "fermats-little-theorem"
+        },
+        "carelessness": {
+          "label": "The exponents",
+          "task": "3⁵ is 243, 5² is 25 and 2³ is 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the remainder when 2²⁰ + 3²⁰ is divided by 30."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-number-theory-2": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Every single digit must be prime.",
+    "check": "3, 7, 37, 73 and 373 are prime.",
+    "diagnostic": {
+      "question": "Which step in finding which digits may stand side by side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One digit",
+          "task": "Which digits are prime?"
+        },
+        "recognition": {
+          "label": "Two digits",
+          "task": "Test all pairs that end in 3 or 7.",
+          "card": "divisibility-rules"
+        },
+        "timing": {
+          "label": "Three digits",
+          "task": "Put two good pairs together.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Four digits",
+          "task": "They would need 373 twice."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which three-digit numbers have only good pairs?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-number-theory-6": {
+    "practiceCard": "eulers-totient",
+    "insight": "Write f(n) as a product over the primes of n.",
+    "check": "n = 60: 2 · (5/3) · (9/5) = 6.",
+    "diagnostic": {
+      "question": "Which step in finding a formula for f needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sort by the gcd",
+          "task": "How many i have a given gcd with n?",
+          "card": "eulers-totient"
+        },
+        "recognition": {
+          "label": "One prime",
+          "task": "Find f for a power of p.",
+          "card": "multiplicative-functions"
+        },
+        "timing": {
+          "label": "The power of 2",
+          "task": "Compare the factors 2 on both sides.",
+          "card": "exponent-tracking"
+        },
+        "carelessness": {
+          "label": "All cases",
+          "task": "a = 2 and a = 10 are left."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find f(12)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-number-theory-8": {
+    "practiceCard": "lte",
+    "insight": "Each term divides the next one.",
+    "check": "a₀ = 3, a₁ = 9, a₂ = 513 = 27 · 19: the powers of 3 are 1, 2, 3.",
+    "diagnostic": {
+      "question": "Which step in following one prime through the sequence needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divisors",
+          "task": "Show that each term divides the next."
+        },
+        "recognition": {
+          "label": "One prime",
+          "task": "How does its power grow from term to term?",
+          "card": "lte"
+        },
+        "timing": {
+          "label": "The slowest prime",
+          "task": "Compare 3 with primes that come later.",
+          "card": "exponent-tracking"
+        },
+        "carelessness": {
+          "label": "Three times",
+          "task": "The third power needs 3 times the exponent."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the power of 3 in a₅."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-b-number-theory-1": {
+    "practiceCard": "crt",
+    "insight": "How far apart are two such numbers?",
+    "check": "1062 = 9 · 118 and 9972 = 9 · 1108.",
+    "diagnostic": {
+      "question": "Which step in finding the step between the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The last digit",
+          "task": "For which k does 9k end in 2?",
+          "card": "crt"
+        },
+        "recognition": {
+          "label": "The step",
+          "task": "Two such numbers are 90 apart."
+        },
+        "timing": {
+          "label": "Four digits",
+          "task": "Find the first and the last one.",
+          "card": "floor-multiples"
+        },
+        "carelessness": {
+          "label": "Count both ends",
+          "task": "From 11 to 110 there are 100 numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for numbers that end in 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-b-number-theory-2": {
+    "practiceCard": "factor-pair-counting",
+    "insight": "The smallest divisor is 1. What can the next two be?",
+    "check": "7 + 49 = 3 + 53 = 13 + 43 = 19 + 37 = 56.",
+    "diagnostic": {
+      "question": "Which step in finding the possible third divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The second",
+          "task": "It is the smallest prime factor.",
+          "card": "factor-pair-counting"
+        },
+        "recognition": {
+          "label": "The third",
+          "task": "It is another prime or the square of the first."
+        },
+        "carelessness": {
+          "label": "The square",
+          "task": "p + p² = 56 gives p = 7.",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the sum 31."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-algebra-1": {
+    "practiceCard": "mobius-transformations",
+    "insight": "f(f(x)) must be the inverse function of f.",
+    "check": "a = −3/4, b = −1/2 and x = 0: 3/2, then 3/4, then 0 again.",
+    "diagnostic": {
+      "question": "Which step in getting an equation for a and b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Twice",
+          "task": "Put f into f and simplify.",
+          "card": "mobius-transformations"
+        },
+        "recognition": {
+          "label": "The inverse",
+          "task": "Solve y = f(x) for x."
+        },
+        "timing": {
+          "label": "Compare",
+          "task": "The two functions agree when the coefficients are in the same ratio.",
+          "card": "matrix-multiplication"
+        },
+        "carelessness": {
+          "label": "The largest a",
+          "task": "Complete the square in b.",
+          "card": "quadratic-forms"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a for b = 0 and test it with x = 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-algebra-2": {
+    "practiceCard": "line-forms",
+    "insight": "A line meets the curve in three points.",
+    "check": "x = 1: 1 · 2 · 3/6 = 1 = (−1)².",
+    "diagnostic": {
+      "question": "Which step in finding the third point needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two points",
+          "task": "Find a and d with different signs."
+        },
+        "recognition": {
+          "label": "The line",
+          "task": "Put it into the equation of the curve.",
+          "card": "line-forms"
+        },
+        "timing": {
+          "label": "The third root",
+          "task": "Use the sum of the three roots.",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "The other signs",
+          "task": "a = −1/2 and d = 70 give the mirror image."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a² for x = 2 on this curve."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-b-algebra-1": {
+    "practiceCard": "quadratic-formula",
+    "insight": "Use the discriminant.",
+    "check": "4a² + 12a + 9 − 4a² − 4 = 12a + 5.",
+    "diagnostic": {
+      "question": "Which step in writing the condition for real zeros needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The discriminant",
+          "task": "Write b² − 4ac.",
+          "card": "quadratic-formula"
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "The part 4a² cancels."
+        },
+        "recognition": {
+          "label": "Smallest a",
+          "task": "Solve 12a + 5 ≥ 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for x² + (2a + 1)x + a²."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-b-algebra-2": {
+    "practiceCard": "quadratic-forms",
+    "insight": "Compare the dorms with the food first.",
+    "check": "a = 2, c = 3: 10 + 33 − 9 = 34.",
+    "diagnostic": {
+      "question": "Which step in writing the hours with one letter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Leave one out",
+          "task": "Which of a and b gives more for each million?"
+        },
+        "recognition": {
+          "label": "One letter",
+          "task": "Put a = 5 − c.",
+          "card": "quadratic-forms"
+        },
+        "carelessness": {
+          "label": "The square",
+          "task": "The part −c² pulls the value down again."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 4 million dollars."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-combinatorics-1": {
+    "practiceCard": "constructive-counting",
+    "insight": "Look at the cubes as corners of a cube.",
+    "check": "8 · 3 · 4 = 96 and 96 · 90 = 8640.",
+    "diagnostic": {
+      "question": "Which step in counting the orders of the last five cubes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First three",
+          "task": "Count the choices one after another.",
+          "card": "constructive-counting"
+        },
+        "recognition": {
+          "label": "The last five",
+          "task": "Which of them is not joined to a placed cube yet?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "The bad orders",
+          "task": "How often does this one come before its three neighbors?"
+        },
+        "carelessness": {
+          "label": "The third cube",
+          "task": "It may be joined to the first or to the second."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the four corners of a square."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-combinatorics-5": {
+    "practiceCard": "expected-value",
+    "insight": "Count pieces with sections minus joints.",
+    "check": "2021/2 = 1010.5 and 2022/4 = 505.5.",
+    "diagnostic": {
+      "question": "Which step in writing the number of pieces as a sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One piece",
+          "task": "How many joints does a chain of 5 sections have?"
+        },
+        "recognition": {
+          "label": "Loops",
+          "task": "A whole loop has as many joints as sections."
+        },
+        "timing": {
+          "label": "Expected values",
+          "task": "Find the three expected values and add.",
+          "card": "expected-value"
+        },
+        "carelessness": {
+          "label": "The center",
+          "task": "It belongs to both loops and is counted once."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 2 more sections in each loop."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-b-combinatorics-6": {
+    "practiceCard": "generating-function-method",
+    "insight": "Write one factor for each customer.",
+    "check": "3 · 5 · 9 = 135 and 2 · 4 · 8 = 2⁶, and 6 · 125 = 750.",
+    "diagnostic": {
+      "question": "Which step in writing the number of ways as coefficients needs practice?",
+      "choices": {
+        "concept": {
+          "label": "One factor each",
+          "task": "What does 1 + x² stand for?",
+          "card": "generating-function-method"
+        },
+        "starting": {
+          "label": "The probabilities",
+          "task": "Find Z with a geometric series.",
+          "card": "geometric-series"
+        },
+        "recognition": {
+          "label": "Put in 1/2",
+          "task": "The sum is G(1/2) divided by Z.",
+          "card": "expected-value"
+        },
+        "carelessness": {
+          "label": "The powers of 2",
+          "task": "They cancel in the end."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with one customer of each kind."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-geometry-1": {
+    "practiceCard": "common-tangent-lengths",
+    "insight": "What kind of quadrilateral is ODEP?",
+    "check": "DE = 16 and (1 + 64)/2 · 16 = 520.",
+    "diagnostic": {
+      "question": "Which step in finding the length DE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The shape",
+          "task": "Both radii are perpendicular to DE."
+        },
+        "recognition": {
+          "label": "The height",
+          "task": "Use the right triangle with OP.",
+          "card": "common-tangent-lengths"
+        },
+        "timing": {
+          "label": "The area",
+          "task": "Half the sum of the parallel sides times the height.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Try squares for r."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the area 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-geometry-2": {
+    "practiceCard": "incircle-tangent-lengths",
+    "insight": "Draw the radius to AB and the lines from the center to A and B.",
+    "check": "r = 9 + √27 = 14.2: 14.2/√3 + 14.2 · 0.268 = 8.2 + 3.8 = 12.",
+    "diagnostic": {
+      "question": "Which step in finding the two parts of AB needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The center",
+          "task": "OA and OB cut the angles in half.",
+          "card": "incircle-tangent-lengths"
+        },
+        "recognition": {
+          "label": "Two right triangles",
+          "task": "They have the angles 60° and 75°."
+        },
+        "timing": {
+          "label": "The angle 75°",
+          "task": "Find the ratio of the legs.",
+          "card": "special-trig-values"
+        },
+        "carelessness": {
+          "label": "Solve for r",
+          "task": "Make the bottom of the fraction a whole number."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with two angles of 120°."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-geometry-5": {
+    "practiceCard": "menelaus-theorem",
+    "insight": "Find AF and AE, and compare the powers of A.",
+    "check": "AK · AL = √66 · 120/√66 = 120.",
+    "diagnostic": {
+      "question": "Which step in finding AF and AE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ratios",
+          "task": "Put masses on the corners, or use Menelaus.",
+          "card": "menelaus-theorem"
+        },
+        "recognition": {
+          "label": "The line KL",
+          "task": "Compare the power of A for both circles.",
+          "card": "radical-axis"
+        },
+        "timing": {
+          "label": "AK",
+          "task": "Find AD from the sides.",
+          "card": "stewarts-theorem"
+        },
+        "carelessness": {
+          "label": "The order",
+          "task": "L lies beyond K, so KL = AL − AK."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find EC and FB."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-geometry-6": {
+    "practiceCard": "affine-transformations",
+    "insight": "Stretch the plane until the ellipse becomes a circle.",
+    "check": "112√3 · π/3 = 203, about 2.4 times 84.",
+    "diagnostic": {
+      "question": "Which step in comparing the ellipse with a circle needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Stretching",
+          "task": "All areas grow by the same factor.",
+          "card": "affine-transformations"
+        },
+        "starting": {
+          "label": "The circle",
+          "task": "What is the largest triangle in a circle?"
+        },
+        "recognition": {
+          "label": "The area",
+          "task": "Find the area of the triangle from its sides.",
+          "card": "herons-formula"
+        },
+        "carelessness": {
+          "label": "It can be reached",
+          "task": "Every triangle can be stretched to an equilateral one.",
+          "card": "ellipse-properties"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a triangle with the sides 3, 4, 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-geometry-7": {
+    "practiceCard": "inversion-facts",
+    "insight": "Which circle through A that touches BC is the smallest?",
+    "check": "252 = 15 · 33.6/2.",
+    "diagnostic": {
+      "question": "Which step in finding which point Z is needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The smallest circle",
+          "task": "Its diameter is the altitude AD."
+        },
+        "recognition": {
+          "label": "Products",
+          "task": "Show AX · AB = AY · AC = AD²."
+        },
+        "timing": {
+          "label": "Inversion",
+          "task": "Use the center A and the radius AD.",
+          "card": "inversion-facts"
+        },
+        "carelessness": {
+          "label": "The altitude",
+          "task": "Find it from the area.",
+          "card": "herons-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find AX."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-number-theory-1": {
+    "practiceCard": "modular-basics",
+    "insight": "How do the last two digits of the powers of 9 repeat?",
+    "check": "9¹⁰ = 3,486,784,401.",
+    "diagnostic": {
+      "question": "Which step in finding the repeating pattern needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small powers",
+          "task": "Find the last two digits of 9² to 9¹⁰.",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "The exponents",
+          "task": "They are all multiples of 10."
+        },
+        "carelessness": {
+          "label": "Count the terms",
+          "task": "There are 2020 of them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 11 in place of 9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-number-theory-3": {
+    "practiceCard": "base-conversion",
+    "insight": "List the palindromes in base 5, from the largest down.",
+    "check": "676 = 625 + 50 + 1, which is 10201 in base 5.",
+    "diagnostic": {
+      "question": "Which step in listing the palindromes in base 5 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Five digits",
+          "task": "They begin and end with 1. Why?",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "Test",
+          "task": "Which of them are palindromes in base ten?"
+        },
+        "timing": {
+          "label": "Four digits",
+          "task": "Go on below 625.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Limits",
+          "task": "Stop at 999."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the next smaller one."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-number-theory-6": {
+    "practiceCard": "crt",
+    "insight": "Split 2167 into its two prime factors.",
+    "check": "12 = 11 + 1 and 196 = 197 − 1.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs modulo one prime needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two primes",
+          "task": "Count modulo 11 and modulo 197.",
+          "card": "crt"
+        },
+        "recognition": {
+          "label": "The small prime",
+          "task": "List the squares modulo 11.",
+          "card": "squares-mod-small"
+        },
+        "timing": {
+          "label": "The large prime",
+          "task": "Factor the sum of squares with 14² ≡ −1.",
+          "card": "quadratic-reciprocity"
+        },
+        "carelessness": {
+          "label": "Zero squares",
+          "task": "The square 0 has only one root."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same modulo 5 for x² + z² ≡ 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-number-theory-7": {
+    "practiceCard": "multiplicative-order",
+    "insight": "Write every odd number as plus or minus a power of 5.",
+    "check": "For x = 5 the smallest n is 24, which is 8 · 3.",
+    "diagnostic": {
+      "question": "Which step in solving xⁿ ≡ 161 modulo 256 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even x",
+          "task": "Then no n works."
+        },
+        "recognition": {
+          "label": "Powers of 5",
+          "task": "Which powers give 161?",
+          "card": "multiplicative-order"
+        },
+        "timing": {
+          "label": "The smallest n",
+          "task": "Look at the power of 2 in k."
+        },
+        "carelessness": {
+          "label": "Minus signs",
+          "task": "Then n has to be even."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 2⁵ in place of 2⁸."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-b-number-theory-1": {
+    "practiceCard": "factor-pair-counting",
+    "insight": "Take away the remainder first.",
+    "check": "2021 = 15 · 134 + 11.",
+    "diagnostic": {
+      "question": "Which step in finding the possible divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract",
+          "task": "Which number is divided without a remainder?"
+        },
+        "recognition": {
+          "label": "Divisors",
+          "task": "List the divisors of 2010 in order.",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "Larger than 11",
+          "task": "A divisor must be larger than the remainder."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the remainder 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-b-number-theory-2": {
+    "practiceCard": "sfft",
+    "insight": "Write the number of stars as a product.",
+    "check": "105 = 3 · 35 = 5 · 21 = 7 · 15.",
+    "diagnostic": {
+      "question": "Which step in writing the number of stars as a product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Count the stars",
+          "task": "There are k rows of n and k − 1 rows of n − 1."
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Multiply S by 2 and take away 1.",
+          "card": "sfft"
+        },
+        "timing": {
+          "label": "Enough divisors",
+          "task": "How many does 2S − 1 need?"
+        },
+        "carelessness": {
+          "label": "Rotations",
+          "task": "Exchanging the factors turns the flag."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find all flags with 50 stars."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-algebra-1": {
+    "practiceCard": "log-substitution",
+    "insight": "Use the logarithms as new letters.",
+    "check": "x = y = 100: 4 + 4 = 8 = 4 + 4.",
+    "diagnostic": {
+      "question": "Which step in writing the condition with u and v needs practice?",
+      "choices": {
+        "starting": {
+          "label": "New letters",
+          "task": "log(x²) is 2u.",
+          "card": "log-substitution"
+        },
+        "recognition": {
+          "label": "The sum",
+          "task": "Compare u² + v² with (u + v)²/2.",
+          "card": "cauchy-schwarz"
+        },
+        "carelessness": {
+          "label": "The other way",
+          "task": "Complete the squares and you get a circle.",
+          "card": "completing-the-square"
+        },
+        "timing": {
+          "label": "Equality",
+          "task": "Find x and y for the largest value."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with log(x³) + log(y³) on the right."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-algebra-2": {
+    "practiceCard": "functional-substitution",
+    "insight": "Complete the square in f(x).",
+    "check": "2 · 2^(1/16) = 2^(17/16).",
+    "diagnostic": {
+      "question": "Which step in finding a simple form for f(f(x)) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The square",
+          "task": "Write f(x) + 2 as a square.",
+          "card": "functional-substitution"
+        },
+        "recognition": {
+          "label": "Again and again",
+          "task": "What is f(f(x)) + 2?",
+          "card": "induction"
+        },
+        "timing": {
+          "label": "Real solutions",
+          "task": "Solve (x + 2)¹⁶ = 2."
+        },
+        "carelessness": {
+          "label": "The difference",
+          "task": "Put 2 · 2^(1/16) into one power."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for f(f(x)) = 0."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-algebra-3": {
+    "practiceCard": "vietas-general",
+    "insight": "How do the roots of Q(Q(x)) come from the roots of Q?",
+    "check": "n = 1: the sum is 2h = S.",
+    "diagnostic": {
+      "question": "Which step in finding how the sum of the roots grows needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One step",
+          "task": "Solve Q(x) = r for one root r. What is the sum of its solutions?",
+          "card": "vietas-general"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "Q applied n times has 2ⁿ roots.",
+          "card": "induction"
+        },
+        "carelessness": {
+          "label": "The power",
+          "task": "The sum is 2ⁿ · h, and S = 2h."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the sum for n = 3 with Q(x) = x² − 2x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-b-algebra-1": {
+    "practiceCard": "quadratic-forms",
+    "insight": "Add the two fractions.",
+    "check": "1/1 + 1/9 = 10/9 and 1/5 + 1/5 = 2/5.",
+    "diagnostic": {
+      "question": "Which step in writing the sum with the product ab needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One fraction",
+          "task": "The top is a + b = 10."
+        },
+        "recognition": {
+          "label": "The product",
+          "task": "When is ab largest and when is it smallest?",
+          "card": "quadratic-forms"
+        },
+        "carelessness": {
+          "label": "Whole numbers",
+          "task": "a and b are at least 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with a + b = 12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-b-algebra-2": {
+    "practiceCard": "log-rules",
+    "insight": "Take the logarithm of the fraction.",
+    "check": "The solutions are x = 0.039 and x = 4.335, and both give 81.",
+    "diagnostic": {
+      "question": "Which step in simplifying the logarithm needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "The logarithm of a fraction is a difference.",
+          "card": "log-rules"
+        },
+        "recognition": {
+          "label": "Use the equation",
+          "task": "Find log₃ x from 3ˣ = 27x.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "The exponent",
+          "task": "3^3 is 27."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 3ˣ = 9x and 3² in the bottom."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-combinatorics-1": {
+    "practiceCard": "symmetry-probability",
+    "insight": "Look at heads and tails separately.",
+    "check": "1225 + 50 + 1225 = 2500.",
+    "diagnostic": {
+      "question": "Which step in finding the chance with heads needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Without the coin",
+          "task": "How often are the numbers equal?",
+          "card": "symmetry-probability"
+        },
+        "recognition": {
+          "label": "With heads",
+          "task": "Then equal numbers are enough.",
+          "card": "conditional-probability"
+        },
+        "carelessness": {
+          "label": "The coin",
+          "task": "Heads has 3/5, not 1/2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the numbers 1 to 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
