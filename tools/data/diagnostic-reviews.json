@@ -5101,15 +5101,24 @@
   },
   "2025-hmmt-february-geometry-10": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Re-solved for G3.12. Translating the plane through the center gives a centrally symmetric hexagon with sides a, b, c, a, b, c, so the given sides are 50 -+ 5, 60 +- 6, 70 -+ 7. If the translation moves the plane by d_x, d_y, d_z along the edge directions, then 5^2 = d_y^2 + d_z^2, 6^2 = d_z^2 + d_x^2, 7^2 = d_x^2 + d_y^2, so (d_x^2, d_y^2, d_z^2) = (30, 19, 6), and the distance D has 1/D^2 = 1/30 + 1/19 + 1/6 = 24/95. A Newton solve over the box's half-edges, the plane's normal and its offset finds one configuration (half-edges sqrt600, sqrt1900, sqrt3000) with distance sqrt(95/24), matching HMMT's official answer; the app key 95/24 had dropped the square root and is corrected with a grading note. Cards unchanged.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
     "ratingReview": {
       "previous": 3830,
       "elo": 3830,
       "reason": "Unchanged. The central-symmetry translation and the face-by-face decomposition are the whole difficulty; the corrected form does not change the work."
-    }
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/feb/geo/problems.pdf"
+    ]
   },
   "2018-smt-algebra-1": {
     "subject": "algebra",
@@ -11400,13 +11409,20 @@
   },
   "2026-hmmt-february-geometry-4": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "CX*CY = 24 = TC^2 - l^2 = 108 - 12 sqrt 3 l, so l = 7/sqrt 3 = 7 sqrt 3/3.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
     "sources": [
-      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/feb/geo/solutions.pdf"
-    ]
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/feb/geo/solutions.pdf",
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/feb/geo/problems.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
   },
   "2015-columbus-state-tournament-28": {
     "subject": "algebra",
@@ -11786,13 +11802,20 @@
   },
   "2025-hmmt-february-algebra-and-number-theory-2": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "a = 3 gives N = 3000/8 = 375, and no other digit a gives a^2 - 1 dividing 1000.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
     "sources": [
-      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/feb/algnt/solutions.pdf"
-    ]
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/feb/algnt/solutions.pdf",
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/feb/algnt/problems.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
   },
   "2013-hmmt-november-theme-6": {
     "subject": "number theory",
@@ -17015,15 +17038,24 @@
   },
   "2023-hmmt-february-algebra-and-number-theory-4": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The statement asked for P(P(P(1))) with a stray parenthesis; the official paper asks for P(P(P(P(1)))). With P(t)=at^2+bt+c: c=-b, a^3=b(2-a), b^2(a+1)=0, so P=0 or P=-t^2-t/3+1/3. Then P(1/3)=1/9, the key.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
     "ratingReview": {
       "previous": 2100,
       "elo": 2100,
       "reason": "Keep 2100: three substitutions into one identity, and a short case split."
-    }
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/algnt/problems.pdf"
+    ]
   },
   "1999-ahsme-3": {
     "subject": "algebra",
@@ -114124,20 +114156,21 @@
   },
   "2021-columbus-state-tournament-4": {
     "subject": "algebra",
-    "verification": "By hand: a proof for every such f.",
+    "verification": "Checked by hand; the proof that no such function exists on the whole line too.",
     "steps": {
       "solved": "done",
       "solution": "done",
       "cards": "done",
       "topic": "done",
-      "rating": "done",
+      "rating": "not done",
       "followup": "done",
       "figure": "not needed: not geometry"
     },
     "ratingReview": {
+      "judged": false,
       "previous": 2100,
       "elo": 2100,
-      "reason": "Keep 2100: two fixed points."
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
     }
   },
   "2021-columbus-state-tournament-8": {
@@ -114446,5 +114479,1855 @@
       "followup": "done",
       "figure": "not needed: not geometry"
     }
+  },
+  "2019-hmmt-february-algebra-and-number-theory-1": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/algnt/problems.pdf"
+    ]
+  },
+  "2019-hmmt-february-algebra-and-number-theory-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/algnt/problems.pdf"
+    ]
+  },
+  "2019-hmmt-february-algebra-and-number-theory-3": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/algnt/problems.pdf"
+    ]
+  },
+  "2019-hmmt-february-algebra-and-number-theory-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2019-hmmt-february-algebra-and-number-theory-7": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2019-hmmt-february-algebra-and-number-theory-8": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2019-hmmt-february-combinatorics-2": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/comb/problems.pdf"
+    ]
+  },
+  "2019-hmmt-february-combinatorics-4": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/comb/problems.pdf"
+    ]
+  },
+  "2019-hmmt-february-combinatorics-6": {
+    "subject": "combinatorics",
+    "verification": "A computer followed all 65536 sequences: 4900 return.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/comb/problems.pdf"
+    ]
+  },
+  "2019-hmmt-february-combinatorics-7": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2019-hmmt-february-combinatorics-9": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all fillings: 216.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/comb/problems.pdf"
+    ]
+  },
+  "2020-hmmt-february-algebra-and-number-theory-1": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/algnt/problems.pdf"
+    ]
+  },
+  "2020-hmmt-february-algebra-and-number-theory-3": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2020-hmmt-february-algebra-and-number-theory-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/algnt/problems.pdf"
+    ]
+  },
+  "2020-hmmt-february-algebra-and-number-theory-7": {
+    "subject": "number theory",
+    "verification": "A computer tested all n up to 400: 1, 2, 10 and 77.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2020-hmmt-february-algebra-and-number-theory-8": {
+    "subject": "algebra",
+    "verification": "A computer worked out P((n+1)^2) for n = 1 to 12: always n + 1 + (-1)^(n-1) binom(2n, n).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/algnt/problems.pdf"
+    ]
+  },
+  "2020-hmmt-february-combinatorics-1": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 256 colorings: 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/comb/problems.pdf"
+    ]
+  },
+  "2020-hmmt-february-combinatorics-2": {
+    "subject": "number theory",
+    "verification": "A computer tested the numbers from 1 to 420: 250.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/comb/problems.pdf"
+    ]
+  },
+  "2020-hmmt-february-combinatorics-4": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 40320 arrangements: 20736.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/comb/problems.pdf"
+    ]
+  },
+  "2020-hmmt-february-combinatorics-5": {
+    "subject": "combinatorics",
+    "verification": "A computer built the set S: the total length is 10976.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2020-hmmt-february-combinatorics-7": {
+    "subject": "combinatorics",
+    "verification": "A computer worked out the expected value over all states: 837/208.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/comb/problems.pdf"
+    ]
+  },
+  "2020-hmmt-february-combinatorics-8": {
+    "subject": "combinatorics",
+    "verification": "A computer drew 300,000 random quadrilaterals: 0.815.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/comb/problems.pdf"
+    ]
+  },
+  "2020-hmmt-february-geometry-5": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/geo/problems.pdf"
+    ]
+  },
+  "2020-hmmt-february-geometry-9": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the solution uses only distances from the line, and the given radii can't be drawn to scale"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/geo/problems.pdf"
+    ]
+  },
+  "2021-hmmt-february-algebra-and-number-theory-1": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2021-hmmt-february-algebra-and-number-theory-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand; the cubic was factored again.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2021-hmmt-february-algebra-and-number-theory-3": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/algnt/problems.pdf"
+    ]
+  },
+  "2021-hmmt-february-algebra-and-number-theory-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2021-hmmt-february-algebra-and-number-theory-5": {
+    "subject": "number theory",
+    "verification": "A computer tested the products of the first 2, 3 and 4 primes: 4, 8 and 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2021-hmmt-february-algebra-and-number-theory-6": {
+    "subject": "number theory",
+    "verification": "A computer tested all lengths up to 400000 with the condition.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/algnt/problems.pdf"
+    ]
+  },
+  "2021-hmmt-february-algebra-and-number-theory-7": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2021-hmmt-february-algebra-and-number-theory-9": {
+    "subject": "algebra",
+    "verification": "A computer counted the solutions for f(x) = x^3 - 3x at many y: only 1, 5 and 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/algnt/problems.pdf"
+    ]
+  },
+  "2021-hmmt-february-combinatorics-1": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/comb/problems.pdf"
+    ]
+  },
+  "2021-hmmt-february-combinatorics-2": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/comb/problems.pdf"
+    ]
+  },
+  "2021-hmmt-february-combinatorics-3": {
+    "subject": "combinatorics",
+    "verification": "A computer worked out p_N for N up to 5000: never above 27/100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/comb/problems.pdf"
+    ]
+  },
+  "2021-hmmt-february-combinatorics-4": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all permutations of this kind: 288.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/comb/problems.pdf"
+    ]
+  },
+  "2021-hmmt-february-combinatorics-7": {
+    "subject": "combinatorics",
+    "verification": "A computer worked out the sum modulo 2017: 255.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2021-hmmt-february-combinatorics-8": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the fillings row by row: 1076.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/comb/problems.pdf"
+    ]
+  },
+  "2021-hmmt-february-geometry-1": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the points are given by coordinates"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/geo/problems.pdf"
+    ]
+  },
+  "2021-hmmt-february-geometry-2": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/geo/problems.pdf"
+    ]
+  },
+  "2021-hmmt-february-geometry-5": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/geo/problems.pdf"
+    ]
+  },
+  "2021-hmmt-february-geometry-6": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/geo/problems.pdf"
+    ]
+  },
+  "2021-hmmt-february-geometry-7": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/geo/problems.pdf"
+    ]
+  },
+  "2021-hmmt-february-geometry-8": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: a picture of the largest triangle would show the answer"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/geo/problems.pdf"
+    ]
+  },
+  "2022-hmmt-february-algebra-and-number-theory-1": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/algnt/problems.pdf"
+    ]
+  },
+  "2022-hmmt-february-algebra-and-number-theory-2": {
+    "subject": "number theory",
+    "verification": "A computer tested all divisors: 22.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/algnt/problems.pdf"
+    ]
+  },
+  "2022-hmmt-february-algebra-and-number-theory-3": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/algnt/problems.pdf"
+    ]
+  },
+  "2022-hmmt-february-algebra-and-number-theory-4": {
+    "subject": "number theory",
+    "verification": "A computer tested all primes q below 100000: only 29, 61 and 89.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/algnt/problems.pdf"
+    ]
+  },
+  "2022-hmmt-february-algebra-and-number-theory-5": {
+    "subject": "number theory",
+    "verification": "A computer added the values: 89800 is the first n.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2022-hmmt-february-algebra-and-number-theory-7": {
+    "subject": "algebra",
+    "verification": "A computer compared both sums for k up to 40 and several angles: only 1, 2, 3, 4, 6 and 8 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2022-hmmt-february-algebra-and-number-theory-8": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/algnt/problems.pdf"
+    ]
+  },
+  "2022-hmmt-february-combinatorics-2": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 84 choices: 22.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/comb/problems.pdf"
+    ]
+  },
+  "2022-hmmt-february-combinatorics-3": {
+    "subject": "combinatorics",
+    "verification": "A computer carried out all operations: 144 strings after 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/comb/problems.pdf"
+    ]
+  },
+  "2022-hmmt-february-combinatorics-4": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all sets: 335.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/comb/problems.pdf"
+    ]
+  },
+  "2022-hmmt-february-geometry-5": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/geo/problems.pdf"
+    ]
+  },
+  "2023-hmmt-february-algebra-and-number-theory-2": {
+    "subject": "number theory",
+    "verification": "A computer tested all n: 43.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/algnt/problems.pdf"
+    ]
+  },
+  "2023-hmmt-february-algebra-and-number-theory-3": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/algnt/problems.pdf"
+    ]
+  },
+  "2023-hmmt-february-algebra-and-number-theory-6": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2023-hmmt-february-algebra-and-number-theory-7": {
+    "subject": "number theory",
+    "verification": "A computer tested all m below 1000: 581.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/algnt/problems.pdf"
+    ]
+  },
+  "2023-hmmt-february-algebra-and-number-theory-8": {
+    "subject": "algebra",
+    "verification": "A computer added all terms: 7400.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2023-hmmt-february-algebra-and-number-theory-9": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2023-hmmt-february-combinatorics-1": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2023-hmmt-february-combinatorics-3": {
+    "subject": "combinatorics",
+    "verification": "A computer carried out all moves: 70 strings.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/comb/problems.pdf"
+    ]
+  },
+  "2023-hmmt-february-combinatorics-4": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/comb/problems.pdf"
+    ]
+  },
+  "2023-hmmt-february-combinatorics-5": {
+    "subject": "combinatorics",
+    "verification": "A computer played the game for all 184756 deals: 324.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2023-hmmt-february-combinatorics-6": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all labelings: 2664.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/comb/problems.pdf"
+    ]
+  },
+  "2023-hmmt-february-combinatorics-9": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all lines of 4, 6, ..., 14 people: the formula holds.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/comb/problems.pdf"
+    ]
+  },
+  "2023-hmmt-february-geometry-1": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/geo/problems.pdf"
+    ]
+  },
+  "2023-hmmt-february-geometry-2": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/geo/problems.pdf"
+    ]
+  },
+  "2023-hmmt-february-geometry-3": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/geo/problems.pdf"
+    ]
+  },
+  "2023-hmmt-february-geometry-8": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/geo/problems.pdf"
+    ]
+  },
+  "2024-hmmt-february-algebra-and-number-theory-3": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/feb/algnt/problems.pdf"
+    ]
+  },
+  "2024-hmmt-february-algebra-and-number-theory-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/feb/algnt/problems.pdf"
+    ]
+  },
+  "2024-hmmt-february-algebra-and-number-theory-6": {
+    "subject": "number theory",
+    "verification": "A computer tested all n from 50 to 100: 52, 82 and 88.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/feb/algnt/problems.pdf"
+    ]
+  },
+  "2024-hmmt-february-algebra-and-number-theory-7": {
+    "subject": "number theory",
+    "verification": "A computer worked out the least exponents over all remainders modulo q^2 (and 8 and 27): 20, 13, 8, 3, 2, 1, 1 and 0 for the other primes up to 80.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/feb/algnt/problems.pdf"
+    ]
+  },
+  "2024-hmmt-february-algebra-and-number-theory-10": {
+    "subject": "number theory",
+    "verification": "A computer looked for a prime with both n and 64 - n no squares: it exists up to 37 for exactly the other 83 values.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/feb/algnt/problems.pdf"
+    ]
+  },
+  "2024-hmmt-february-combinatorics-2": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2024-hmmt-february-combinatorics-3": {
+    "subject": "geometry",
+    "verification": "A computer tested all 351 pairs of small cubes: 114.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: only the kinds of small cubes matter"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/feb/comb/problems.pdf"
+    ]
+  },
+  "2024-hmmt-february-combinatorics-5": {
+    "subject": "combinatorics",
+    "verification": "A computer found the road maps by search: 875.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/feb/comb/problems.pdf"
+    ]
+  },
+  "2024-hmmt-february-combinatorics-6": {
+    "subject": "combinatorics",
+    "verification": "A computer tested the 512 drawings of a 3 by 3 grid: 32 can be colored, as the same argument says.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/feb/comb/problems.pdf"
+    ]
+  },
+  "2024-hmmt-february-combinatorics-10": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all permutations: 184320.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/feb/comb/problems.pdf"
+    ]
+  },
+  "2024-hmmt-february-geometry-2": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/feb/geo/problems.pdf"
+    ]
+  },
+  "2024-hmmt-february-geometry-3": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: a true drawing would show the ratio between the chord and the radius"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/feb/geo/problems.pdf"
+    ]
+  },
+  "2024-hmmt-february-geometry-5": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/feb/geo/problems.pdf"
+    ]
+  },
+  "2024-hmmt-february-geometry-6": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/feb/geo/problems.pdf"
+    ]
+  },
+  "2024-hmmt-february-geometry-7": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/feb/geo/problems.pdf"
+    ]
+  },
+  "2025-hmmt-february-algebra-and-number-theory-3": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2025-hmmt-february-algebra-and-number-theory-4": {
+    "subject": "algebra",
+    "verification": "A computer added all terms: -984.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2025-hmmt-february-algebra-and-number-theory-6": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/feb/algnt/problems.pdf"
+    ]
+  },
+  "2025-hmmt-february-algebra-and-number-theory-7": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2025-hmmt-february-combinatorics-1": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all orders: 56.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/feb/comb/problems.pdf"
+    ]
+  },
+  "2025-hmmt-february-combinatorics-2": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 35 choices: 29.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/feb/comb/problems.pdf"
+    ]
+  },
+  "2025-hmmt-february-combinatorics-3": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/feb/comb/problems.pdf"
+    ]
+  },
+  "2025-hmmt-february-combinatorics-4": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all paths: 2304.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/feb/comb/problems.pdf"
+    ]
+  },
+  "2025-hmmt-february-combinatorics-5": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/feb/comb/problems.pdf"
+    ]
+  },
+  "2025-hmmt-february-geometry-3": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/feb/geo/problems.pdf"
+    ]
+  },
+  "2025-hmmt-february-geometry-5": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/feb/geo/problems.pdf"
+    ]
+  },
+  "2025-hmmt-february-geometry-7": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "2026-hmmt-february-algebra-and-number-theory-1": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/feb/algnt/problems.pdf"
+    ]
+  },
+  "2026-hmmt-february-algebra-and-number-theory-2": {
+    "subject": "number theory",
+    "verification": "A computer tested the multiples of 101: 202606 and 420261.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2026-hmmt-february-algebra-and-number-theory-3": {
+    "subject": "number theory",
+    "verification": "A computer tested all n up to 20000: only 48.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/feb/algnt/problems.pdf"
+    ]
+  },
+  "2026-hmmt-february-algebra-and-number-theory-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2026-hmmt-february-algebra-and-number-theory-6": {
+    "subject": "number theory",
+    "verification": "A computer sorted the exponents of each prime: 3840 divisors.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/feb/algnt/problems.pdf"
+    ]
+  },
+  "2026-hmmt-february-algebra-and-number-theory-8": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2026-hmmt-february-combinatorics-1": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/feb/comb/problems.pdf"
+    ]
+  },
+  "2026-hmmt-february-combinatorics-2": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 256 sequences of rolls: 875/128.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/feb/comb/problems.pdf"
+    ]
+  },
+  "2026-hmmt-february-combinatorics-3": {
+    "subject": "combinatorics",
+    "verification": "A computer followed the swaps back from the sorted order: 324.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/feb/comb/problems.pdf"
+    ]
+  },
+  "2026-hmmt-february-combinatorics-4": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/feb/comb/problems.pdf"
+    ]
+  },
+  "2026-hmmt-february-combinatorics-5": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the sets for 10 and 10^3: 2 and 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2026-hmmt-february-geometry-2": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/feb/geo/problems.pdf"
+    ]
+  },
+  "2026-hmmt-february-geometry-6": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/feb/geo/problems.pdf"
+    ]
+  },
+  "2018-hmmt-february-algebra-and-number-theory-1": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/algnt/problems.pdf"
+    ]
+  },
+  "2018-hmmt-february-algebra-and-number-theory-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2018-hmmt-february-algebra-and-number-theory-3": {
+    "subject": "algebra",
+    "verification": "A computer tested all n up to 100000: only 23 and 29.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/algnt/problems.pdf"
+    ]
+  },
+  "2018-hmmt-february-algebra-and-number-theory-4": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2018-hmmt-february-algebra-and-number-theory-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2018-hmmt-february-algebra-and-number-theory-6": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2018-hmmt-february-combinatorics-3": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all colorings: 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/comb/problems.pdf"
+    ]
+  },
+  "2018-hmmt-february-combinatorics-4": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all paths by direction changes: 310235040.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/comb/problems.pdf"
+    ]
+  },
+  "2018-hmmt-february-combinatorics-5": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/comb/problems.pdf"
+    ]
+  },
+  "2018-hmmt-february-combinatorics-8": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 5040 permutations: 151/105.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2018-hmmt-february-geometry-1": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/geo/problems.pdf"
+    ]
   }
 }

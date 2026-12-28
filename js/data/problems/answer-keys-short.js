@@ -751,6 +751,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2020-smt-general-4": "The official answer line says 5, but the official solution itself ends with 8, and 8 is right. From a₂ = 2 on, all terms are even, and their last digits repeat 2, 4, 8, 6. Since 2020 = 2 + 4 · 504 + 2, the last digit of a₂₀₂₀ is 8.",
     "2020-utah-state-math-contest-junior-14": "The official key gives C, {−3, −1, 1, 3}. But the three signs depend on each other: the third is the product of the first two, so only 3 and −1 occur. That set is not among A to D.",
     "2020-utah-state-math-contest-junior-30": "The key prints B, but its own solution finds 96 square units, which is choice D.",
+    "2021-columbus-state-tournament-4": "The conditions force f(1) = 0, the official answer. But no decreasing function on the whole line satisfies the equation (the solution says why), so the problem should be read as \"what must f(1) be\".",
     "2021-pumac-division-a-algebra-8": "The original text sets F_0 = F_1 = 1. With that, the sum is about 2.35916 and does not have the asked form. The answer 14 belongs to the usual F_0 = 0, F_1 = 1, which the statement here uses.",
     "2021-pumac-division-a-combinatorics-8": "The published answer is 354476. A recursion and a direct count of all 635376 quadruplets both give 350976 with an odd number of entanglements.",
     "2021-smt-combinatorics-7": "The question asks for the probability of Y to that of X, which is 1/2021. The official answer 2021 is the same comparison the other way round. Both are accepted.",

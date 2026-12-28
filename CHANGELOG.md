@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Solutions on their own page: HMMT February 2018 to 2026 (Claude, 2026-12-28; asked for by the owner).** 126 HMMT February problems that were solved only in a textbook now have a solution on their own page, with hints, a check, a next question and 22 new figures. The textbook solution of 2025 Geometry 10 had a wrong formula for one side of the hexagon and the box in the wrong order; both are corrected, the answer was right. The solution of 2021 Columbus State Problem 4 now says that no such function exists on the whole line. No rating changed.
+
 **Links into the textbooks land on the problem the first time (Claude, 2026-12-28; asked for by the owner).** A link from Practice to a textbook could open the page at the top, and work only on the second click. While a chapter was loading, the app saved the top of the empty page as the place where the reader had been, and then went back to that place instead of to the problem. It now saves a place only once the page is drawn. A jump also stays on its target until everything above it has loaded, before only for a second and a half, and lets go as soon as the reader scrolls. A link opened in a new tab lands on its target too.
 
 Thirteen textbook solutions cited a figure that is inside another problem's closed solution, such as "Figure 8.110" in G1.8.2, so the link did nothing and the picture could not be seen. Each of them now shows a figure of its own, and a check keeps new ones out. No answer changed.
