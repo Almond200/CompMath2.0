@@ -47,6 +47,7 @@ What is next, in the owner's order:
 **Then the problems solved only in a textbook** (started 2026-12-28; 6,409 of them): each gets a solution on its own page, taken from the textbook's own where that one is short and stands alone, plus the follow-up, a figure for geometry and the register entry. `claude/solutions-a` takes HMMT, BMT, AHSME, CMIMC, CHMMC, MMATHS, Girls in Math at Yale, Duke, ARML, BmMT, MBMT, Calgary Junior, Lehigh and UMD (3,784); `claude/solutions-b` takes PUMaC, SMT, Pascal, Cayley, Fermat, Utah and Columbus State, then the AMC and AIME review. Finished:
 - HMMT February: all years, 1998 to 2026 (463 problems), 2026-12-28.
 - HMMT November: all years, 2011 to 2026 (202 problems), 2026-12-28.
+- BMT: all years, 2013 to 2025 (124 problems), 2026-12-28.
 
 Ratings that look way off are listed in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md), for the owner; none is changed.
 
