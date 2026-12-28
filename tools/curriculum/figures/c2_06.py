@@ -307,6 +307,21 @@ for k in range(9):
     text_at(f, mul(pos9[k], 1.33), str(k + 1), size=17)
 f.seg((0, 0.35), (0, 2.3), "aux")
 keep(f)
+# chairs10 (2014 AIME II 9): the ring of ten chairs cut between chairs 10 and 1.
+ch10 = [1, 0, 0, 1, 1, 0, 1, 0, 0, 1]     # chairs 1..10; 1 = chosen
+assert ring_ok([1 - b for b in ch10], 3) and (ch10[9], ch10[0], ch10[1], ch10[8]) == (1, 1, 0, 0)
+W3 = [sum(all(w[i:i + 3] != (1, 1, 1) for i in range(n_ - 2)) for w in it.product((0, 1), repeat=n_)) for n_ in range(9)]
+assert W3 == [1, 2, 4, 7, 13, 24, 44, 81, 149] and sum((s_ + 1) * W3[8 - s_] for s_ in range(3)) == 443
+f = Fig("chairs10", "Ten chairs in a circle numbered 1 to 10; chairs 1, 4, 5, 7 and 10 are chosen (filled) and the others are not (hollow). A dashed line cuts the circle between chairs 10 and 1. The chosen chairs 10 and 1 at the two ends of the cut row are next to each other around the ring",
+        "Cutting the ring between chairs $10$ and $1$. Filled: chosen. Here chairs $1$ and $10$, at the two ends of the row, are chosen, so $s=2$, and chairs $2$ and $9$ are not.",
+        (-2.4, 2.4, -2.4, 2.4), width=240)
+pos10 = [mul(deg(90 - 36 * k - 18), 1.5) for k in range(10)]
+for k in range(10):
+    if ch10[k]: f.dot(pos10[k], r=7)
+    else: f.circle(pos10[k], 0.14, "given")
+    text_at(f, mul(pos10[k], 1.33), str(k + 1), size=17)
+f.seg((0, 0.35), (0, 2.3), "aux")
+keep(f)
 
 # heptagon (2018 AIME I 14): the path P4 P5 S P1 P2 P3 and the two jumps into E.
 names7 = ["S", "P₁", "P₂", "P₃", "E", "P₄", "P₅"]

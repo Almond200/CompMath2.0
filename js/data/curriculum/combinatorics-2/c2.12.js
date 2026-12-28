@@ -530,7 +530,9 @@ $43$ cells can be visited. Sweep columns $1$ and $2$ downward, row by row: $(1,1
     "p-beetles": {
       kind: "practice", proof: true,
       problem: String.raw`A beetle sits on each square of a $5\times5$ board. At a signal every beetle crawls to a square that shares a side with its own. Prove that afterwards some square is empty.`,
-      solution: String.raw`Color the board like a chessboard, with $13$ black squares (the corners' color) and $12$ white ({{ref:fig:checker5}}). A beetle moving to a neighboring square changes color. So the $12$ beetles on white squares move to black squares, and they occupy at most $12$ of the $13$ black squares. The other black squares receive no beetle from a white square, and none from a black square either, since beetles on black squares move to white. So at least one black square is empty. $\square$`
+      solution: String.raw`Color the board like a chessboard, with $13$ black squares (the corners' color) and $12$ white ({{ref:fig:beetles5}}). A beetle moving to a neighboring square changes color. So the $12$ beetles on white squares move to black squares, and they occupy at most $12$ of the $13$ black squares. The other black squares receive no beetle from a white square, and none from a black square either, since beetles on black squares move to white. So at least one black square is empty. $\square$
+
+{{fig:beetles5}}`
     },
     "c-pie": {
       kind: "checkpoint",

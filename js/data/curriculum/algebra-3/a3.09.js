@@ -441,7 +441,9 @@ __The numbers exist.__ $P(t)=(t-1)\left(t^2+1\right)$, so they are $1,i,-i$: eac
       kind: "practice",
       slug: "2022-pumac-division-a-geometry-3",
       answer: "101",
-      solution: String.raw`Place the hexagon at the roots of $x^6=1$. The product of the distances is $\left|P^6-1\right|\le|P|^6+1\le65$. Equality needs $|P|=2$ and $P^6$ a negative real number, so $P^6=-64$, which has $6$ solutions ({{ref:fig:hexes}} has them on the outer circle). So $M=65$, $N=6$, and $M+N^2=\boxed{101}$.`
+      solution: String.raw`Place the hexagon at the roots of $x^6=1$. The product of the distances is $\left|P^6-1\right|\le|P|^6+1\le65$. Equality needs $|P|=2$ and $P^6$ a negative real number, so $P^6=-64$, which has $6$ solutions ({{ref:fig:hexfar}}). So $M=65$, $N=6$, and $M+N^2=\boxed{101}$.
+
+{{fig:hexfar}}`
     },
     "p-pumac15": {
       kind: "practice",

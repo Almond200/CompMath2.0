@@ -43,6 +43,7 @@ $JSC tools/validate-problem-db.js
 - **Styles:** `node tools/check-doubled-styles.cjs` after changing `css/` (no browser, about a second; also in `gates.sh`) fails when a later rule sets the same property again for the same style, so that the earlier value never applies. Change the value where it stands instead of adding a second one.
 - **Devices:** `tools/check-devices.cjs` opens eleven kinds of pages on phones, tablets, a folding phone and large screens, opens every contest in a card's odds and tries a search, in every browser engine that is installed.
 - **Phone width:** `tools/check-phone.cjs` opens every kind of page at 375 px in both themes.
+- **Jumps to a place:** `tools/check-jumps.cjs` after changing `landOn` in `js/textbooks.js`, or how `js/app.js` loads a page or saves the reader's place. It follows links on a slow connection, in Chromium and WebKit, at a computer's and a phone's width.
 - **Two tabs, search addresses:** `tools/check-two-tabs.cjs` after changing how lists, settings or practice sets are saved (Arena's drafts in two tabs are in `tools/check-arena-storage.cjs`); `tools/check-search-address.cjs` after changing the search box or `getRoute`.
 - **The cards' tools, printing, Firefox:** `tools/check-math-tools.cjs`, `check-print.cjs` and `check-firefox.cjs`, each after a change to what its name says.
 - **Saved progress and popups:** `tools/check-saved-progress.cjs` after changing `js/study-storage.js`, `js/keep-progress.js`, Export or Import progress, or how a popup opens and closes.

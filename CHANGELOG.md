@@ -2,6 +2,10 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Links into the textbooks land on the problem the first time (Claude, 2026-12-28; asked for by the owner).** A link from Practice to a textbook could open the page at the top, and work only on the second click. While a chapter was loading, the app saved the top of the empty page as the place where the reader had been, and then went back to that place instead of to the problem. It now saves a place only once the page is drawn. A jump also stays on its target until everything above it has loaded, before only for a second and a half, and lets go as soon as the reader scrolls. A link opened in a new tab lands on its target too.
+
+Thirteen textbook solutions cited a figure that is inside another problem's closed solution, such as "Figure 8.110" in G1.8.2, so the link did nothing and the picture could not be seen. Each of them now shows a figure of its own, and a check keeps new ones out. No answer changed.
+
 **Columbus State 2017 to 2021 have solutions (Claude, 2026-12-27; asked for by the owner).** The last 103 problems of the Columbus State tournaments that had no solution now have a short one that a student can follow, a check, and a Mark your mistake follow-up. With them every Columbus State problem has a solution. One problem text was repaired, and three problems got a drawing.
 
 **Solutions for UMD Part I 1998 to 2017 (Claude, 2026-12-27; asked for by the owner).** All 214 problems of these years that had no solution now have a short solution with hints, a check and a next question. 23 of them have a figure. Two stored statements had lost a detail and were corrected: 2000 Problem 1 (parentheses in two choices) and 2001 Problem 6 (one word). No rating changed.

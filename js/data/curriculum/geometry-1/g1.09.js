@@ -2020,7 +2020,11 @@ So there are $\frac{12\cdot7}2=42$ pairs that determine a plane, choice (D).
     },
     "r-84": {
       kind: "practice", slug: "2013-amc-10a-14", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`{{ref:fig:noc97}} shows the solid. Each of the $12$ edges of the large cube loses one unit at both ends, but its middle piece is left: $12$ edges. Each removed corner leaves a dent with the shape of a cube corner. A unit cube has $12$ edges, and $3$ of them, at the old outer corner, are gone. The other $9$ are edges of the new solid.
+      solution: String.raw`{{ref:fig:notch84}} shows the solid.
+
+{{fig:notch84}}
+
+Each of the $12$ edges of the large cube loses one unit at both ends, but its middle piece is left: $12$ edges. Each removed corner leaves a dent with the shape of a cube corner. A unit cube has $12$ edges, and $3$ of them, at the old outer corner, are gone. The other $9$ are edges of the new solid.
 
 The total is $12+8\cdot9=84$, choice (D).`
     },
@@ -2032,7 +2036,11 @@ The total is $12+8\cdot9=84$, choice (D).`
 
 The ends of two of these diagonals are joined by a face diagonal, too. So all six distances are $s\sqrt2$, and the tetrahedron is regular.
 
-The rest of the cube consists of four pieces, one at each corner that was not chosen. Each of them has three perpendicular edges of length $s$ at its corner, like the solid in {{ref:fig:corner}}, so its volume is $\frac13\cdot\frac{s^2}2\cdot s=\frac{s^3}6$. The tetrahedron has the volume
+The rest of the cube consists of four pieces, one at each corner that was not chosen ({{ref:fig:r-tetcube}}).
+
+{{fig:r-tetcube}}
+
+Each of them has three perpendicular edges of length $s$ at its corner, so its volume is $\frac13\cdot\frac{s^2}2\cdot s=\frac{s^3}6$. The tetrahedron has the volume
 $$s^3-4\cdot\frac{s^3}6=\frac{s^3}3.$$`
     },
     "ch-wood": {

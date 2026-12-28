@@ -125,6 +125,15 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
   for (const f of Object.keys(figs)) if (!figsUsed.has(f)) err(`figure ${f} is defined but not used`);
   // AUTHORING-STANDARD §9, item 7: each figure is numbered and the text cites it by number.
   for (const f of figsUsed) if (!figsCited.has(f)) err(`figure ${f} is placed but never cited with {{ref:fig:${f}}}`);
+  // A figure inside a closed solution can't be seen from anywhere else, and a link to it has nowhere to go
+  // (owner, 2026-12-28: "Figure 8.110"): only that solution may cite it.
+  const shutIn = {};
+  for (const [where, t] of texts) for (const m of String(t || "").matchAll(/\{\{fig:([\w-]+)\}\}/g)) {
+    const [id, field] = where.split(".");
+    if (items[id] && items[id].kind !== "example" && field === "solution") shutIn[m[1]] = where;
+  }
+  for (const [where, t] of texts) for (const m of String(t || "").matchAll(/\{\{ref:fig:([\w-]+)\}\}/g))
+    if (shutIn[m[1]] && shutIn[m[1]] !== where) err(`${where} cites figure ${m[1]}, which only the closed solution ${shutIn[m[1]]} shows: give it a figure of its own`);
   // items
   const packetPath = path.join(ROOT, "curriculum/packets", chId + ".md");
   const packet = fs.existsSync(packetPath) ? fs.readFileSync(packetPath, "utf8") : "";
