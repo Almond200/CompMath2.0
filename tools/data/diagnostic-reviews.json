@@ -118210,6 +118210,373 @@
       "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
     }
   },
+  "2003-amc-10b-18": {
+    "subject": "number theory",
+    "verification": "A computer took the greatest common divisor for all even n below 200: it is 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2005-amc-10b-22": {
+    "subject": "number theory",
+    "verification": "A computer tried all 24 values: 16 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2008-amc-10b-21": {
+    "subject": "combinatorics",
+    "verification": "A computer seated the women in all 120 ways for fixed men: 2 ways are allowed.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2010-amc-10a-24": {
+    "subject": "number theory",
+    "verification": "A computer worked out 90! without its zeros: it ends in 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2010-amc-10b-23": {
+    "subject": "combinatorics",
+    "verification": "A computer went through all orders of 1 to 9: 12 arrays have 4 in the center, 18 have 5 and 12 have 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2011-amc-10a-22": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 7776 colorings: 600 and 2520 fit in the two cases.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2011-amc-10b-24": {
+    "subject": "number theory",
+    "verification": "A computer compared all fractions with denominators up to 100: 50/99 is the smallest above 1/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2014-amc-10b-18": {
+    "subject": "algebra",
+    "verification": "Each of the four sums was checked: 77, 75, 80 and 86 for two to five 8s.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2014-amc-10b-24": {
+    "subject": "combinatorics",
+    "verification": "Both circles were checked, and a computer tried all 12 arrangements.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2016-amc-10a-18": {
+    "subject": "combinatorics",
+    "verification": "A computer checked all 35 triples from 2 to 8: only 468, 478 and 678 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2016-amc-10b-24": {
+    "subject": "algebra",
+    "verification": "A computer tried all four-digit numbers: these 17 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2017-amc-10a-25": {
+    "subject": "number theory",
+    "verification": "A computer checked all 900 numbers: 126 have an even digit sum and 100 an odd one.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2019-amc-10a-14": {
+    "subject": "geometry",
+    "verification": "The argument for 2 points was checked line by line, and each of the other six values has an example.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the arrangements are named in words and are quick to sketch"
+    }
+  },
+  "2019-amc-10b-20": {
+    "subject": "geometry",
+    "verification": "A computer added up the area on a fine grid and got the same number.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2019-amc-10b-24": {
+    "subject": "algebra",
+    "verification": "A computer ran the sequence with 50 digits: the first such term is number 133.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2020-amc-10b-19": {
+    "subject": "combinatorics",
+    "verification": "A computer multiplied it out: 15820024220.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2021-spring-amc-10b-24": {
+    "subject": "combinatorics",
+    "verification": "A computer worked out the winner for all five starts: only (6, 2, 1) is a win for Beth.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2022-amc-10b-19": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 512 starts: 2 work with the center filled and 20 with it empty.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2022-amc-10b-25": {
+    "subject": "number theory",
+    "verification": "A computer found S for n = 2025: the four digits are 0, 1, 1, 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc10/2022B"
+    ]
+  },
+  "2023-amc-10b-21": {
+    "subject": "combinatorics",
+    "verification": "A computer ran the rule for 2023 balls, and checked 7 balls by listing all 2187 cases (182/729 both ways).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2021-fall-amc-10a-24": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 4096 labelings: 12 and 8 fit in the two cases.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2026-amc-10a-12": {
+    "subject": "combinatorics",
+    "verification": "Counting the color orders gives the same number, 50/199.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2026-amc-10a-23": {
+    "subject": "number theory",
+    "verification": "A computer collected the pairs of all lists up to length 319: 235 are within the bounds.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2026-amc-10b-9": {
+    "subject": "combinatorics",
+    "verification": "A computer followed the rule and found 5, 6, 7, 3 and 1 configurations.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2024-amc-10b-15": {
+    "subject": "algebra",
+    "verification": "A computer searched all multiples of 0.05 for x and z: the same three triples.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2024-amc-10a-20": {
+    "subject": "combinatorics",
+    "verification": "A computer found the largest set step by step: 608.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2021-fall-amc-10b-25": {
+    "subject": "geometry",
+    "verification": "The corners of R were worked out for both values and lie on the line, the ceiling and the right wall.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2024-amc-10a-16": {
+    "subject": "geometry",
+    "verification": "The left side, 6y + 4√2 x, agrees with AB divided by √2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
   "2010-hmmt-february-geometry-2": {
     "subject": "geometry",
     "verification": "The solution in the textbook was read again step by step and compared with the answer key.",

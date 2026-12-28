@@ -41,7 +41,7 @@ What is next, in the owner's order:
 1. *Problems with no solution anywhere:* done (2026-12-27). Only the contests that are only linked are left, and they come last.
 2. *The other problems*, in two chats since 2026-12-28. A problem solved only in a textbook gets a solution on its own page.
    - `claude/solutions-a`: HMMT, BMT, AHSME, CMIMC, CHMMC, MMATHS, Girls in Math at Yale, Duke, ARML, BmMT, MBMT, Calgary Junior, Lehigh, UMD.
-   - `claude/solutions-b`: first every AMC 8, AMC 10, AMC 12 (from 2000) and AIME solution read again (AMC 8 is done), then PUMaC, SMT, Pascal, Cayley, Fermat, Utah and Columbus State.
+   - `claude/solutions-b`: first every AMC 8, AMC 10, AMC 12 (from 2000) and AIME solution read again (AMC 8 and AMC 10 are done), then PUMaC, SMT, Pascal, Cayley, Fermat, Utah and Columbus State.
 3. *The contests that are only linked* (MATHCOUNTS, UKMT, Math Prize for Girls).
 
 **Then the problems solved only in a textbook** (started 2026-12-28; 6,409 of them): each gets a solution on its own page, taken from the textbook's own where that one is short and stands alone, plus the follow-up, a figure for geometry and the register entry. `claude/solutions-a` takes HMMT, BMT, AHSME, CMIMC, CHMMC, MMATHS, Girls in Math at Yale, Duke, ARML, BmMT, MBMT, Calgary Junior, Lehigh and UMD (3,784); `claude/solutions-b` takes PUMaC, SMT, Pascal, Cayley, Fermat, Utah and Columbus State, then the AMC and AIME review. Finished:

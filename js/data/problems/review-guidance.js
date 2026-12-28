@@ -203345,6 +203345,954 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     }
   },
+  "2003-amc-10b-18": {
+    "practiceCard": "modular-basics",
+    "insight": "Write out the product for a small n.",
+    "check": "3 · 5 · 7 · 9 · 11 = 15 · 693.",
+    "diagnostic": {
+      "question": "Which step in showing that nothing larger always works needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Always a divisor",
+          "task": "Find a 3 and a 5 in every product.",
+          "card": "modular-basics"
+        },
+        "concept": {
+          "label": "Nothing larger",
+          "task": "Compare the products for n = 2, 10 and 12."
+        },
+        "carelessness": {
+          "label": "165",
+          "task": "The product for n = 12 has no factor 11."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for four even numbers in a row."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-amc-10b-22": {
+    "practiceCard": "factor-out-factorial",
+    "insight": "Write the sum as a formula and divide.",
+    "check": "For n = 4 the sum is 10, and 24 is not a multiple of 10. Here n + 1 = 5 is prime.",
+    "diagnostic": {
+      "question": "Which step in deciding when n + 1 divides 2(n − 1)! needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The quotient",
+          "task": "Cancel n from the factorial.",
+          "card": "factor-out-factorial"
+        },
+        "concept": {
+          "label": "Prime or not",
+          "task": "Look at n + 1."
+        },
+        "carelessness": {
+          "label": "n + 1 = 2",
+          "task": "The prime 2 is no problem, because of the factor 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for n up to 30."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-10b-21": {
+    "practiceCard": "constructive-counting",
+    "insight": "Seat the men first.",
+    "check": "With the men in chairs 1, 3, 5, 7, 9, their wives sit in 4, 6, 8, 10, 2 or in 8, 10, 2, 4, 6.",
+    "diagnostic": {
+      "question": "Which step in seating the women once the men sit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The men",
+          "task": "Odd or even chairs, then 5!.",
+          "card": "constructive-counting"
+        },
+        "concept": {
+          "label": "One woman",
+          "task": "Which chairs are allowed for her?"
+        },
+        "recognition": {
+          "label": "All the women",
+          "task": "See what one choice forces for the next couple."
+        },
+        "carelessness": {
+          "label": "2 for each woman",
+          "task": "Their choices are not free of each other, so it isn't 32."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with six couples and twelve chairs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-amc-10a-24": {
+    "practiceCard": "trailing-zeros",
+    "insight": "Count the factors 5, then work mod 4 and mod 25.",
+    "check": "12 leaves 0 when divided by 4 and 12 when divided by 25.",
+    "diagnostic": {
+      "question": "Which step in working out N mod 25 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Zeros",
+          "task": "Count the factors 5 in 90!.",
+          "card": "trailing-zeros"
+        },
+        "concept": {
+          "label": "No multiple of 5",
+          "task": "Multiply blocks of four numbers mod 25."
+        },
+        "recognition": {
+          "label": "Multiples of 5",
+          "task": "Take out all the 5s and look at 18!."
+        },
+        "carelessness": {
+          "label": "Dividing by 2 to the 21st",
+          "task": "Don't forget the 2s of the zeros.",
+          "card": "modular-inverse"
+        },
+        "timing": {
+          "label": "Put together",
+          "task": "Mod 4 and mod 25 give one number below 100.",
+          "card": "crt"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the last nonzero digit of 20!."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-amc-10b-23": {
+    "practiceCard": "casework-method",
+    "insight": "Place 1 and 9, then look at the center.",
+    "check": "A similar count for a 2 by 2 array gives 2.",
+    "diagnostic": {
+      "question": "Which step in counting the arrays with 5 in the center needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The center",
+          "task": "Which numbers can stand there?"
+        },
+        "concept": {
+          "label": "Three cases",
+          "task": "4, 5 and 6.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "4 and 6",
+          "task": "Turn the array around."
+        },
+        "carelessness": {
+          "label": "The order",
+          "task": "In each row and column the order of two numbers is forced."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the 2 by 3 arrays with the numbers 1 to 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-amc-10a-22": {
+    "practiceCard": "casework-method",
+    "insight": "List the five diagonals first.",
+    "check": "600 + 2520 = 3120.",
+    "diagnostic": {
+      "question": "Which step in coloring B and D needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The diagonals",
+          "task": "Each vertex is on two of them."
+        },
+        "concept": {
+          "label": "A and E",
+          "task": "Same color or different colors.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "D and E",
+          "task": "The choices for B depend on whether these two match."
+        },
+        "carelessness": {
+          "label": "Sides",
+          "task": "Neighbors on the pentagon may have the same color."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 4 colors."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-amc-10b-24": {
+    "practiceCard": "bound-and-construct",
+    "insight": "Turn the question into one about fractions.",
+    "check": "50/99 − 1/2 = 1/198.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest fraction above 1/2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lattice points",
+          "task": "Solve y = mx + 2 for m."
+        },
+        "concept": {
+          "label": "Distance from 1/2",
+          "task": "Subtract and look at the numerator.",
+          "card": "bound-and-construct"
+        },
+        "carelessness": {
+          "label": "51/100",
+          "task": "Its denominator is larger, but it is farther from 1/2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the smallest fraction above 1/3 with denominator at most 20."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-amc-10b-18": {
+    "practiceCard": "mean-median-mode",
+    "insight": "Find the sum, then keep the other numbers small.",
+    "check": "1 + 1 + 24 + 18 + 20 + 11 + 35 = 110.",
+    "diagnostic": {
+      "question": "Which step in comparing two, three and four 8s needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sum",
+          "task": "Mean 10 with 11 numbers.",
+          "card": "mean-median-mode"
+        },
+        "concept": {
+          "label": "How many 8s",
+          "task": "Two, three, four or five.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Repeats",
+          "task": "A number above 9 may repeat too, but less often than 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with a mean of 12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-amc-10b-24": {
+    "practiceCard": "complementary-counting",
+    "insight": "See which sums always work.",
+    "check": "In 2, 5, 3, 4, 1 the neighbors add to 7, 8, 7, 5 and 3, so 6 is missing.",
+    "diagnostic": {
+      "question": "Which step in finding the circles that miss the sum 6 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Easy sums",
+          "task": "1 to 5, 10 to 14 and 15."
+        },
+        "concept": {
+          "label": "The rest of the circle",
+          "task": "A run and its rest add to 15.",
+          "card": "complementary-counting"
+        },
+        "recognition": {
+          "label": "Sum 6 or 7",
+          "task": "List the runs, and forbid each of them.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Three in a run",
+          "task": "1, 2, 3 are together when 4 and 5 are."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the numbers 1 to 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-amc-10a-18": {
+    "practiceCard": "casework-method",
+    "insight": "Find the sum of a face, then start at the label 1.",
+    "check": "For 4, 6, 8 the corners are 1, 4, 6, 8, 7, 5, 3, 2.",
+    "diagnostic": {
+      "question": "Which step in finding the triples next to the 1 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Face sum",
+          "task": "36 split between two opposite faces."
+        },
+        "concept": {
+          "label": "Around the 1",
+          "task": "Write the other corners with a, b, c."
+        },
+        "recognition": {
+          "label": "Seven triples",
+          "task": "The sum has to be at least 18.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Rotations",
+          "task": "Three turns about the corner keep the 1 in place."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can a cube with the labels 0 to 7 have equal face sums?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-amc-10b-24": {
+    "practiceCard": "casework-method",
+    "insight": "Look at how much each digit goes up.",
+    "check": "88, 89, 90 is a sequence too, so 8890 counts.",
+    "diagnostic": {
+      "question": "Which step in finding the steps between the digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Steps",
+          "task": "Name the differences between neighboring digits."
+        },
+        "concept": {
+          "label": "Two cases",
+          "task": "The last step equals the middle one or is 10 less.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Only equal steps",
+          "task": "1234 and 2468 are not the only kinds; look at 4692 and 8890 too."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with a decreasing sequence."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-amc-10a-25": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Say what the divisibility rule means for the digits.",
+    "check": "126 + 100 = 226.",
+    "diagnostic": {
+      "question": "Which step in counting the sets of digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The rule",
+          "task": "The outer digits against the middle one.",
+          "card": "divisibility-rules"
+        },
+        "concept": {
+          "label": "Two kinds",
+          "task": "The difference is 0 or 11.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Orders",
+          "task": "6, 3, 4 or 2, for different digits, a repeat, and a 0."
+        },
+        "carelessness": {
+          "label": "Leading 0",
+          "task": "A number like 011 has only two digits."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the numbers whose digits can form a multiple of 9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-amc-10a-14": {
+    "practiceCard": "casework-method",
+    "insight": "Sketch four lines with as few or as many crossings as you like.",
+    "check": "6 pairs of lines give at most 6 points.",
+    "diagnostic": {
+      "question": "Which step in showing that 2 points are impossible needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The largest value",
+          "task": "Count the pairs of lines."
+        },
+        "concept": {
+          "label": "Examples",
+          "task": "Use parallel lines and lines through one point.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Two points",
+          "task": "Suppose there are exactly two, and look at the lines through them.",
+          "card": "proof-by-contradiction"
+        },
+        "carelessness": {
+          "label": "21",
+          "task": "This adds the 2, which can't happen."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which numbers of points are possible with three lines?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-amc-10b-20": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Cut the region along AD and along EG.",
+    "check": "2 + 4/3 − 1 = 7/3.",
+    "diagnostic": {
+      "question": "Which step in finding the part between the two lines needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three parts",
+          "task": "Above EG, between the lines, below AD.",
+          "card": "area-by-pieces"
+        },
+        "concept": {
+          "label": "The segment",
+          "task": "Sector minus triangle.",
+          "card": "circular-segment"
+        },
+        "recognition": {
+          "label": "The middle part",
+          "task": "A rectangle minus quarter, half and quarter circle."
+        },
+        "carelessness": {
+          "label": "The center",
+          "task": "The big circle is centered at F, not on AD."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of the part of the big circle between the two lines."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-amc-10b-24": {
+    "practiceCard": "first-order-recurrence",
+    "insight": "Look at the distance from 4.",
+    "check": "The exact value is m = 133.",
+    "diagnostic": {
+      "question": "Which step in finding how fast the distance shrinks needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract 4",
+          "task": "Factor the new numerator.",
+          "card": "first-order-recurrence"
+        },
+        "concept": {
+          "label": "The factor",
+          "task": "It stays between 9/10 and 10/11."
+        },
+        "recognition": {
+          "label": "Halving",
+          "task": "How many steps make the distance half as large?",
+          "card": "estimating-answers"
+        },
+        "carelessness": {
+          "label": "Exact m",
+          "task": "It isn't needed; the intervals are wide."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 2 to the 10th in place of 2 to the 20th."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-19": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Write the number of hands as a fraction and cancel.",
+    "check": "The full number is 15820024220, which fits the pattern with A = 2.",
+    "diagnostic": {
+      "question": "Which step in canceling the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The fraction",
+          "task": "Choose 10 of 52 cards.",
+          "card": "permutations-combinations"
+        },
+        "concept": {
+          "label": "Cancel",
+          "task": "Use up every number in the denominator."
+        },
+        "recognition": {
+          "label": "Last digit",
+          "task": "Divide by 10 first, then follow the last digits.",
+          "card": "last-digit-patterns"
+        },
+        "carelessness": {
+          "label": "The last digit is 0",
+          "task": "A is the digit before it, so one factor 10 has to go."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the last nonzero digit of 20 choose 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-spring-amc-10b-24": {
+    "practiceCard": "turn-based-games",
+    "insight": "Think of a position where you can always copy the other player.",
+    "check": "From (6, 2, 1) Arjun can't make pairs: the 6 would have to split into 2 and 1, which takes three bricks.",
+    "diagnostic": {
+      "question": "Which step in finding the first moves that leave pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Copying",
+          "task": "Equal pairs are a win for the player who just moved.",
+          "card": "turn-based-games"
+        },
+        "concept": {
+          "label": "The first move",
+          "task": "Split the 6 to match the other walls.",
+          "card": "pairing-to-bound"
+        },
+        "carelessness": {
+          "label": "Who wins",
+          "task": "The copying player always has a move, so they take the last brick."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Who wins from (5, 2, 1)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-amc-10b-19": {
+    "practiceCard": "casework-method",
+    "insight": "Case on the center square.",
+    "check": "20 + 16 + 20 = 56.",
+    "diagnostic": {
+      "question": "Which step in counting the triples in the ring that fail needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The center",
+          "task": "What does it need in each case?",
+          "card": "casework-method"
+        },
+        "concept": {
+          "label": "Center empty",
+          "task": "Choose 3 of 8, then take away the bad ones.",
+          "card": "complementary-counting"
+        },
+        "recognition": {
+          "label": "Which squares touch",
+          "task": "A corner touches 2 ring squares, a side middle touches 4."
+        },
+        "carelessness": {
+          "label": "Side middles",
+          "task": "Two of them at a corner touch each other too, at a point."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many starts leave the whole grid empty when only two squares are filled?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-amc-10b-25": {
+    "practiceCard": "base-conversion",
+    "insight": "Read S as a number in binary.",
+    "check": "For n = 3, S is 7 and 7 · 7 = 49 = 6 · 8 + 1.",
+    "diagnostic": {
+      "question": "Which step in finding the binary digits of S needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Binary",
+          "task": "The x are the digits of S.",
+          "card": "base-conversion"
+        },
+        "concept": {
+          "label": "The value of S",
+          "task": "Choose n as a multiple of 3 and divide by 7.",
+          "card": "modular-inverse"
+        },
+        "recognition": {
+          "label": "(2^n − 1)/7",
+          "task": "This is a sum of powers of 8.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Order of the digits",
+          "task": "x with index 0 is the last digit, not the first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 3 in place of 7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-amc-10b-21": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Look at which bins have the same parity.",
+    "check": "The values start 1, 0, 1/3, 2/9, 7/27, and they close in on 1/4.",
+    "diagnostic": {
+      "question": "Which step in finding how the probability changes with one more ball needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parity",
+          "task": "When are three numbers with an odd sum all odd?"
+        },
+        "concept": {
+          "label": "One more ball",
+          "task": "What does it do in each case?",
+          "card": "states-recursion-prob"
+        },
+        "recognition": {
+          "label": "Where it settles",
+          "task": "Find the value that doesn't change.",
+          "card": "first-order-recurrence"
+        },
+        "carelessness": {
+          "label": "1/3",
+          "task": "The four parity patterns odd-odd-odd and one odd, two even are about equally likely, so it is one in four."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 2024 balls and all three numbers even."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-fall-amc-10a-24": {
+    "practiceCard": "casework-method",
+    "insight": "Start with the four vertical edges.",
+    "check": "2 · 6 + 4 · 2 = 20.",
+    "diagnostic": {
+      "question": "Which step in finding the labels of the top and bottom edges needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add side faces",
+          "task": "Each vertical edge is counted twice."
+        },
+        "concept": {
+          "label": "Two cases",
+          "task": "The vertical 1s are opposite or next to each other.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Top and bottom",
+          "task": "See what each side face still needs."
+        },
+        "carelessness": {
+          "label": "Rotations",
+          "task": "Labelings that differ by a rotation are counted separately here."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if each face has the sum 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-amc-10a-12": {
+    "practiceCard": "symmetry-probability",
+    "insight": "Think about the last three socks.",
+    "check": "99 · 100 / 198 = 50.",
+    "diagnostic": {
+      "question": "Which step in turning the question into one about the first three socks needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The end",
+          "task": "What do the last three socks look like?"
+        },
+        "concept": {
+          "label": "Backward",
+          "task": "The last three are as random as the first three.",
+          "card": "symmetry-probability"
+        },
+        "recognition": {
+          "label": "Three draws",
+          "task": "Multiply two probabilities.",
+          "card": "drawing-without-replacement"
+        },
+        "carelessness": {
+          "label": "1/4",
+          "task": "The colors are not independent, since a drawn sock is not put back."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability that exactly 1 sock is left."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-amc-10a-23": {
+    "practiceCard": "casework-method",
+    "insight": "Take out full blocks of six numbers.",
+    "check": "A list with one number that is no multiple of 2 or 3 gives the pair (0, 0).",
+    "diagnostic": {
+      "question": "Which step in finding the seven kinds of pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Six in a row",
+          "task": "Always 3 and 2."
+        },
+        "concept": {
+          "label": "What is left",
+          "task": "Go through 0 to 5 leftover numbers.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "The bound 100",
+          "task": "Look at the last block on its own."
+        },
+        "carelessness": {
+          "label": "(3, 2)",
+          "task": "This pair belongs to the next block, so don't count it twice."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for multiples of 2 and 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-amc-10b-9": {
+    "practiceCard": "organized-listing",
+    "insight": "List the occupied desks after each student.",
+    "check": "5 + 6 + 7 + 3 + 1 = 22.",
+    "diagnostic": {
+      "question": "Which step in listing the configurations with three students needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Step by step",
+          "task": "One list for each number of students.",
+          "card": "organized-listing"
+        },
+        "concept": {
+          "label": "The next desk",
+          "task": "Take one with the fewest neighbors.",
+          "card": "simulate-the-process"
+        },
+        "carelessness": {
+          "label": "123",
+          "task": "Desk 2 has two neighbors once 1 and 3 are taken, so it stays free longer."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with four desks."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-amc-10b-15": {
+    "practiceCard": "casework-method",
+    "insight": "Ask first which numbers make the range 7.",
+    "check": "1 + 2.2 + 3.2 + 5.2 + 6.2 + 7 = 24.8, and with 6, 6.2 and 8 the total is 45.",
+    "diagnostic": {
+      "question": "Which step in finding the median in each case needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The range",
+          "task": "Where do the smallest and largest numbers come from?",
+          "card": "casework-method"
+        },
+        "concept": {
+          "label": "The mean",
+          "task": "The total is a multiple of 9.",
+          "card": "averages-to-totals"
+        },
+        "recognition": {
+          "label": "The median",
+          "task": "Put the numbers in order and find the fifth.",
+          "card": "mean-median-mode"
+        },
+        "carelessness": {
+          "label": "Whole numbers",
+          "task": "x, y and z are real numbers; only the mean and median are integers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with a range of 8 and z = 9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-amc-10a-20": {
+    "practiceCard": "pigeonhole",
+    "insight": "Look at ten numbers in a row.",
+    "check": "3 · 202 + 2 = 608.",
+    "diagnostic": {
+      "question": "Which step in showing that ten numbers in a row hold at most three elements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Blocks",
+          "task": "Cut the numbers into blocks of ten.",
+          "card": "pigeonhole"
+        },
+        "concept": {
+          "label": "Four in a block",
+          "task": "The gaps would all be 3.",
+          "card": "gap-method"
+        },
+        "recognition": {
+          "label": "An example",
+          "task": "Repeat a pattern of three numbers.",
+          "card": "bound-and-construct"
+        },
+        "carelessness": {
+          "label": "675",
+          "task": "This uses only the first rule: every third number."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same when odd elements must be more than 4 apart."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-fall-amc-10b-25": {
+    "practiceCard": "coordinate-bash",
+    "insight": "Find the tilt of the pieces first.",
+    "check": "After scaling, the corners (0, 3), (9, 0), (10, 3) and (1, 6) make a 1 by 3 rectangle.",
+    "diagnostic": {
+      "question": "Which step in writing the conditions for R needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The tilt",
+          "task": "Use the ceiling and the right wall."
+        },
+        "concept": {
+          "label": "Coordinates",
+          "task": "Scale so that all corners are whole numbers.",
+          "card": "coordinate-bash"
+        },
+        "recognition": {
+          "label": "Three conditions",
+          "task": "One each for the line, the ceiling and the right wall."
+        },
+        "carelessness": {
+          "label": "Scaling back",
+          "task": "Areas shrink by 10, not by the square root of 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that R is a square in one of the two cases."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-amc-10a-16": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Compare the sides of each piece with those of the smallest one.",
+    "check": "The areas add to 200, and a rectangle with sides 20x and 20x/√2 has area 200 too.",
+    "diagnostic": {
+      "question": "Which step in writing the top and the bottom in terms of x and y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Scale",
+          "task": "Sides grow like the square root of the area.",
+          "card": "similar-figures-ratios"
+        },
+        "concept": {
+          "label": "Two lengths",
+          "task": "Add the pieces along the top and along the bottom."
+        },
+        "recognition": {
+          "label": "The smallest piece",
+          "task": "Use its area 1 to find x."
+        },
+        "carelessness": {
+          "label": "Upright or flat",
+          "task": "32, 18, 8 and 2 lie flat, so they give their long side."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the height of the big rectangle by adding the pieces on the left."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2010-hmmt-february-geometry-2": {
     "practiceCard": "area-by-pieces",
     "insight": "Which part of the paper lies double?",
