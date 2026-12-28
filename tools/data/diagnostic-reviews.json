@@ -132600,5 +132600,896 @@
       "followup": "done",
       "figure": "not needed: the statement prints one"
     }
+  },
+  "2021-pumac-division-a-algebra-2": {
+    "subject": "algebra",
+    "verification": "A computer checked g(−10) = −289 and g(−7) = −10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2021_Algebra_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-pumac-division-a-algebra-3": {
+    "subject": "algebra",
+    "verification": "A computer multiplied the four values: 125.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1980,
+      "elo": 1980,
+      "reason": "Keep 1980: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-pumac-division-a-algebra-4": {
+    "subject": "algebra",
+    "verification": "A computer searched all r and q: the maximum is 2197/27.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2021_Algebra_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-pumac-division-a-algebra-5": {
+    "subject": "algebra",
+    "verification": "A computer added the 2021 terms: they agree with tan(1010π/2021).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2250,
+      "elo": 2250,
+      "reason": "Keep 2250: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-pumac-division-a-algebra-7": {
+    "subject": "algebra",
+    "verification": "A computer added the terms by numbers: S = 30.93.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2820,
+      "elo": 2820,
+      "reason": "Keep 2820: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-pumac-division-b-algebra-1": {
+    "subject": "algebra",
+    "verification": "A computer put the numbers into the equation: both sides agree.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1410,
+      "elo": 1410,
+      "reason": "Keep 1410: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-pumac-division-a-combinatorics-1": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 190 pairs: 70 cross.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the count uses only the order of the corners"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2021_Combo_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Keep 1650: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-pumac-division-a-combinatorics-2": {
+    "subject": "combinatorics",
+    "verification": "A computer tested the formula on a small line by listing all orders, and worked out 17 · 107/153 = 107/9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2021_Combo_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1750,
+      "elo": 1750,
+      "reason": "Keep 1750: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-pumac-division-a-combinatorics-3": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the walks: 132.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2021_Combo_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-pumac-division-a-combinatorics-5": {
+    "subject": "combinatorics",
+    "verification": "A computer added the series: 33.6689, which is 1000000/29701.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2021_Combo_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-pumac-division-a-combinatorics-6": {
+    "subject": "combinatorics",
+    "verification": "A computer solved the equations of the states: 347/36.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2021_Combo_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2680,
+      "elo": 2680,
+      "reason": "Keep 2680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-pumac-division-b-combinatorics-1": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all words: 68.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2021_Combo_B.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1330,
+      "elo": 1330,
+      "reason": "Keep 1330: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-pumac-division-b-combinatorics-2": {
+    "subject": "combinatorics",
+    "verification": "A computer found the area of the two triangles at 18.77 minutes: half of the square.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2021_Combo_B.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1720,
+      "elo": 1720,
+      "reason": "Keep 1720: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-pumac-division-a-number-theory-1": {
+    "subject": "number theory",
+    "verification": "A computer worked out the number: the remainder is 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2021-1.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1620,
+      "elo": 1620,
+      "reason": "Keep 1620: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-pumac-division-a-number-theory-2": {
+    "subject": "number theory",
+    "verification": "A computer tested all primes below a million: the sum is 576.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2021-1.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1820,
+      "elo": 1820,
+      "reason": "Keep 1820: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-pumac-division-a-number-theory-6": {
+    "subject": "number theory",
+    "verification": "A computer tested all n up to 20000: 60, 108 and 1024.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2021-1.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2820,
+      "elo": 2820,
+      "reason": "Keep 2820: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-pumac-division-a-number-theory-8": {
+    "subject": "algebra",
+    "verification": "A computer checked the powers of 3 in the first terms: 1, 2, 3, 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2021-1.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3450,
+      "elo": 3450,
+      "reason": "Keep 3450: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-pumac-division-b-number-theory-1": {
+    "subject": "number theory",
+    "verification": "A computer counted them: 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_B_2021-1.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Keep 1100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-pumac-division-b-number-theory-2": {
+    "subject": "number theory",
+    "verification": "A computer tested all n up to 100000: d₂ is 3, 7, 13 or 19.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_B_2021-1.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1540,
+      "elo": 1540,
+      "reason": "Keep 1540: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-pumac-division-a-algebra-1": {
+    "subject": "algebra",
+    "verification": "A computer checked f(f(f(x))) = x for a = −b² − b − 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/2020AlgebraAQuestions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1750,
+      "elo": 1750,
+      "reason": "Keep 1750: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-pumac-division-a-algebra-2": {
+    "subject": "algebra",
+    "verification": "A computer solved for the intersection of the line and the curve: (1, −1).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: it is algebra with coordinates; the shape of the curve is not used"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/2020AlgebraAQuestions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1920,
+      "elo": 1920,
+      "reason": "Keep 1920: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-pumac-division-b-algebra-1": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/2020AlgebraBQuestions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Keep 1180: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-pumac-division-b-algebra-2": {
+    "subject": "algebra",
+    "verification": "A computer tried all shares in small steps: 34.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/2020AlgebraBQuestions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-pumac-division-a-combinatorics-1": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all orders: 8640.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/2020__PUMaC_Combinatorics_A-2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-pumac-division-a-combinatorics-5": {
+    "subject": "combinatorics",
+    "verification": "A computer tested the formula on small loops by trying all cases.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/2020__PUMaC_Combinatorics_A-2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2990,
+      "elo": 2990,
+      "reason": "Keep 2990: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-pumac-division-b-combinatorics-6": {
+    "subject": "combinatorics",
+    "verification": "A computer worked out the case with 1 and 2 customers of each kind: it agrees with this formula.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/2020__PUMaC_Combinatorics_B.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2750,
+      "elo": 2750,
+      "reason": "Keep 2750: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-pumac-division-a-geometry-1": {
+    "subject": "geometry",
+    "verification": "A computer solved the equation: r = 64.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/2020GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1620,
+      "elo": 1620,
+      "reason": "Keep 1620: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-pumac-division-a-geometry-2": {
+    "subject": "geometry",
+    "verification": "A computer solved for r by numbers: 14.196.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/2020GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1620,
+      "elo": 1620,
+      "reason": "Keep 1620: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-pumac-division-a-geometry-5": {
+    "subject": "geometry",
+    "verification": "A computer placed all points in coordinates: KL² = 44.18, which is 486/11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/2020GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-pumac-division-a-geometry-6": {
+    "subject": "geometry",
+    "verification": "A computer searched all ellipses through the three points: the smallest area is 203.1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/2020GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-pumac-division-a-geometry-7": {
+    "subject": "geometry",
+    "verification": "A computer placed all points in coordinates: AZ = 33.6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/2020GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2820,
+      "elo": 2820,
+      "reason": "Keep 2820: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-pumac-division-a-number-theory-1": {
+    "subject": "number theory",
+    "verification": "A computer worked out the sum modulo 100: 20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2020.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-pumac-division-a-number-theory-3": {
+    "subject": "number theory",
+    "verification": "A computer tested all numbers below 1000: 676, 626, 282.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2020.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-pumac-division-a-number-theory-6": {
+    "subject": "number theory",
+    "verification": "A computer counted the pairs modulo 11 and modulo 197: 12 and 196.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2020.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3080,
+      "elo": 3080,
+      "reason": "Keep 3080: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-pumac-division-a-number-theory-7": {
+    "subject": "number theory",
+    "verification": "A computer tried all x and n: the sum is 2704.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2020.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3270,
+      "elo": 3270,
+      "reason": "Keep 3270: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-pumac-division-b-number-theory-1": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_B_2020.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Keep 1010: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-pumac-division-b-number-theory-2": {
+    "subject": "number theory",
+    "verification": "A computer tried all numbers of stars: 53 is the first with three ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_B_2020.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Keep 1650: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-pumac-division-a-algebra-1": {
+    "subject": "algebra",
+    "verification": "A computer searched on the circle: 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Algebra_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Keep 1520: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-pumac-division-a-algebra-2": {
+    "subject": "algebra",
+    "verification": "A computer put both solutions into f four times: 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Algebra_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Keep 1600: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-pumac-division-a-algebra-3": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Algebra_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-pumac-division-b-algebra-1": {
+    "subject": "algebra",
+    "verification": "A computer tried all pairs: 32/45.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Algebra_B.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Keep 1180: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-pumac-division-b-algebra-2": {
+    "subject": "algebra",
+    "verification": "A computer solved the equation by numbers and put both solutions in: 81.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Algebra_B.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-pumac-division-a-combinatorics-1": {
+    "subject": "combinatorics",
+    "verification": "A computer went through all pairs: 251/500.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Combo_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Keep 1430: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
   }
 }

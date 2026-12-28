@@ -11390,4 +11390,36 @@
     return planeFig({ pts: { P, Q, S, T, l: [-9, 0], n: [d + 12, 0], K: [d, r] }, quiet: ["l", "n", "K"], names: { S: "", T: "" }, circles: [[S, r], [T, q]], segs: [["l", "n", DIM, 1.6], ["P", "S", DIM, 1.6], ["Q", "T", DIM, 1.6], ["S", "T", ACC, 2]], right: [["P", "S", "Q"], ["Q", "T", "P"]], place: { P: [0, 18], Q: [0, 18] },
       lens: [["P", "S", "r", 1, 12], ["Q", "T", "q", -1, 12]], cap: "Two of the spheres from the side, with the radii r and q.", ok: eq(dist(S, T), r + q) }, 420, 300, 30);
   })();
+
+  PROB["2020-pumac-division-a-geometry-1"] = PROB["2020-pumac-division-b-geometry-3"] = (() => {
+    const O = [0, 1], P = [4, 4], D = [0, 0], E = [4, 0], Q = lerp(O, P, 0.2);
+    return planeFig({ pts: { O, P, D, E, Q, l: [-1.6, 0], n: [8.4, 0] }, quiet: ["l", "n"], circles: [[O, 1], [P, 4]], segs: [["l", "n", DIM, 1.6]], polys: [["O D E P", ACC, ACCS]], right: [["D", "O", "E"], ["E", "P", "D"]], place: { D: [0, 18], E: [0, 18], Q: [16, 5] },
+      cap: "The quadrilateral ODEP (the circles are not to scale).", ok: eq(dist(O, P), 5) }, 420, 320, 30);
+  })();
+
+  PROB["2020-pumac-division-a-geometry-2"] = PROB["2020-pumac-division-b-geometry-4"] = (() => {
+    const q = Math.PI / 180, O = [0, 0], b = [210, 270, 300, 0, 60, 135], c = b.map((a, i) => { const n = b[(i + 1) % 6], h = (((n - a) % 360 + 360) % 360) / 2; return onC(O, 1 / Math.cos(h * q), a + h); });
+    const [F1, A, B, C, D, E] = [c[5], c[0], c[1], c[2], c[3], c[4]];
+    return planeFig({ pts: { A, B, C, D, E, F: F1, O }, circles: [[O, 1, ACC, 1.8, ACCS]], polys: [["A B C D E F", DIM]], arcs: [["A", "F", "B", 16, "120°"], ["B", "A", "C", 14, "150°"]], lens: [["A", "B", "12", 1, 14]],
+      cap: "A hexagon with these angles at A and B around the circle.", ok: true }, 420, 320, 34);
+  })();
+
+  PROB["2020-pumac-division-a-geometry-5"] = PROB["2020-pumac-division-b-geometry-7"] = (() => {
+    const [A, B, C] = triABC(22, 20, 15), D = [6, 0], P = lerp(A, D, 11 / 18), E = lineInt(B, P, C, A), F = lineInt(C, P, A, B), O1 = circumcenterOf(B, F, P), O2 = circumcenterOf(C, E, P), L = mirror(P, O1, O2);
+    return planeFig({ pts: { A, B, C, D, E, F, K: P, L }, circles: [[O1, dist(O1, P)], [O2, dist(O2, P)]], polys: [["A B C", DIM]], segs: [["A", "D", ACC, 2], ["B", "E", DIM, 1.6], ["C", "F", DIM, 1.6], ["D", "L", ACC, 1.6, "5 4"]], mark: ["K", "L"], place: { D: [-9, 15], K: [13, -4], L: [12, 5] },
+      cap: "The circles BFK and CEK meet again at L.", ok: eq(dist(P, L) ** 2, 486 / 11) }, 420, 360, 30);
+  })();
+
+  PROB["2020-pumac-division-a-geometry-6"] = PROB["2020-pumac-division-b-geometry-8"] = (() => {
+    const [A, B, C] = triABC(14, 15, 13), G = mul(add(add(A, B), C), 1 / 3), u = sub(A, G), v = mul(sub(B, C), 1 / Math.sqrt(3)), el = Array.from({ length: 120 }, (_, i) => { const t = i * Math.PI / 60; return add(G, add(mul(u, Math.cos(t)), mul(v, Math.sin(t)))); });
+    const xs = el.map(p => p[0]), ys = el.map(p => p[1]), f = Math.max;
+    return planeFig({ pts: { A, B, C, a: [f(...xs), f(...ys)], b: [-f(...xs.map(x => -x)), -f(...ys.map(y => -y))] }, quiet: ["a", "b"], polys: [["A B C", ACC, ACCS]], more: at => [poly(el.map(at), DIM, 2)], place: { A: [0, -9], B: [-11, 10], C: [12, 10] },
+      cap: "The smallest ellipse through A, B and C.", ok: el.some(p => dist(p, B) < 0.8) }, 420, 310, 34);
+  })();
+
+  PROB["2020-pumac-division-a-geometry-7"] = (() => {
+    const [A, B, C] = triABC(15, 35, 34), D = [A[0], 0], X = foot(D, A, B), Y = foot(D, A, C), O = circumcenterOf(A, B, C), R = dist(O, A), Z = (() => { const u = norm(sub(Y, X)), w = sub(X, O), b = w[0] * u[0] + w[1] * u[1]; return add(X, mul(u, -b + Math.sqrt(b * b - w[0] ** 2 - w[1] ** 2 + R * R))); })();
+    return planeFig({ pts: { A, B, C, D, X, Y, Z }, circles: [[O, R], [mid(A, D), dist(A, D) / 2, GLD, 1.6]], polys: [["A B C", DIM]], segs: [["A", "D", GLD, 1.4, "5 4"], ["X", "Z", DIM, 1.6], ["A", "Z", ACC, 2]], mark: ["Z"], place: { X: [-13, 0], Y: [10, 14], D: [0, 17], B: [-10, 12], C: [11, 12] },
+      cap: "Γ is the smallest circle through A that touches BC.", ok: eq(dist(A, Z), 168 / 5) }, 420, 400, 30);
+  })();
 })();
