@@ -11093,4 +11093,25 @@
       more: at => [poly(Array.from({ length: 90 }, (_, i) => at([h + a * Math.cos(i * Math.PI / 45), b * Math.sin(i * Math.PI / 45)])), DIM, 2)],
       cap: "The five roots and the ellipse through them. Its center is on the real axis.", ok: [pts.P, pts.Q, pts.R, pts.S, pts.T].every(on) }, 440, 330, 44);
   })();
+
+  PROB["1986-aime-9"] = (() => {
+    const a = 450, b = 510, c = 425, d = 306, B = [0, 0], C = [a, 0], x = (c * c + a * a - b * b) / (2 * a), A = [x, Math.sqrt(c * c - x * x)];
+    const u = 1 - d / a, v = 1 - d / b, w = 1 - d / c, P = [u * A[0] + v * B[0] + w * C[0], u * A[1] + v * B[1] + w * C[1]];
+    const on = (P0, Q0, t) => add(P0, mul(sub(Q0, P0), t));
+    const D = on(A, B, 1 - u), E = on(A, C, 1 - u), F = on(C, A, 1 - w), G = on(C, B, 1 - w), H = on(B, C, 1 - v), I = on(B, A, 1 - v);
+    return planeFig({ pts: { A, B, C, P, D, E, F, G, H, I }, quiet: ["D", "E", "F", "G", "H", "I"], polys: [["A D E", "none", ACCS], ["A B C", DIM]],
+      segs: [["D", "E", ACC, 2], ["F", "G", DIM, 1.6], ["H", "I", DIM, 1.6]], mark: ["P"], place: { P: [20, 16] },
+      more: at => [txt(add(at(on(D, E, 0.72)), [0, -6]), "d", ACC, 13)],
+      cap: "The segment parallel to BC cuts off a triangle similar to ABC.", ok: eq(dist(D, E), d) && eq(dist(F, G), d) && eq(dist(H, I), d) && eq(u + v + w, 1) }, 420, 320, 40);
+  })();
+
+  PROB["2006-aime-i-14"] = (() => {
+    const T = [0, 4], M = [-1.5, 0], F = [3, 0], E = [2.4, 0.8], O = [0, 0], k = (1.5 * 3.9 + 4 * 0.8) / (3.9 ** 2 + 0.8 ** 2), H = [-1.5 + 3.9 * k, 0.8 * k];
+    return planeFig({ pts: { T, M, E, F, O, H }, quiet: ["F", "H"], segs: [["M", "F", FNT, 1.4], ["E", "F", FNT, 1.4, "4 4"], ["T", "M", DIM, 2], ["T", "E", DIM, 2], ["T", "O", FNT, 1.4], ["M", "E", ACC, 2], ["T", "H", ACC, 2]],
+      more: at => [txt(add(at([H[0] / 2, (T[1] + H[1]) / 2]), [14, 4]), "h", ACC, 14)],
+      right: [["H", "T", "E"]], mark: ["T", "M", "E", "O"], names: { O: "(0, 0)", T: "T (0, 4)", M: "M (−1.5, 0)", E: "E (2.4, 0.8)" },
+      place: { T: [0, -10], M: [-6, 20], E: [44, 0], O: [4, 20] },
+      cap: "The tripod from the side. The lowest fifth of the leg on the right is gone, and ME is the new ground.",
+      ok: eq(dist(T, H), 144 / Math.sqrt(1585)) }, 420, 330, 48);
+  })();
 })();
