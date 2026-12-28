@@ -542,7 +542,9 @@ __The eliminant in $p$.__ Then $p=xyz=\frac8{(3-p)(5-p)(2-p)}$, that is
 $$p^4-10p^3+31p^2-30p+8=0.$$
 With $w=p^2-5p$ the left side is $w^2+6w+8=(w+2)(w+4)$, so $p^2-5p+4=0$ or $p^2-5p+2=0$: $p\in\left\{1,4,\frac{5\pm\sqrt{17}}2\right\}$.
 
-__Every candidate lifts.__ None of these is $2$, $3$ or $5$, so $x$, $y$, $z$ are defined, and each step above is reversible when the letters are nonzero. The largest value is $\frac{5+\sqrt{17}}2$, so the answer is $1000\cdot5+100\cdot1+10\cdot17+2=\boxed{5272}$. Eliminating toward $x$ instead would have produced an equation for $x$ and then a separate search for the largest product.`
+__The largest candidate.__ These steps only show which $p$ are possible, so the largest one must be tested. (The candidate $p=1$ fails: it gives $x=y=\frac12$ and $z=4$, and $x+xy+xyz=\frac74$.) Let $p=\frac{5+\sqrt{17}}2$, so $p^2=5p-2$. Then $y=\frac{2p}{5p-p^2}=p$, and $(2-p)(3-p)=p^2-5p+6=4$ gives $z=\frac4{2-p}=3-p=\frac1x$. So
+$$\begin{aligned}x+xy+xyz&=\frac{1+p}{3-p}+p=\frac{1+4p-p^2}{3-p}=\frac{3-p}{3-p}=1,\\y+yz+xyz&=p+p(3-p)+p=5p-p^2=2,\\z+xz+xyz&=(3-p)+1+p=4.\end{aligned}$$
+It works, and the answer is $1000\cdot5+100\cdot1+10\cdot17+2=\boxed{5272}$.`
     },
     "e-ident": {
       kind: "example",

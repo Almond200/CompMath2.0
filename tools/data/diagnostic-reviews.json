@@ -11819,23 +11819,49 @@
   },
   "2013-hmmt-november-theme-6": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "4096 - 2048 - 64 + 32 + 1 = 2017.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
     "sources": [
-      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/thm/solutions.pdf"
-    ]
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/thm/solutions.pdf",
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/thm/problems.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1000,
+      "elo": 1000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2013-hmmt-november-theme-7": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "-2048 + 32 + 3 = -2013, so the digits are 200203.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
     "sources": [
-      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/thm/solutions.pdf"
-    ]
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/thm/solutions.pdf",
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/thm/problems.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2001-hmmt-february-algebra-9": {
     "subject": "number theory",
@@ -123413,5 +123439,3196 @@
       "followup": "done",
       "figure": "not needed: not geometry"
     }
+  },
+  "2011-hmmt-november-general-3": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/nov/gen/problems.pdf"
+    ]
+  },
+  "2011-hmmt-november-general-4": {
+    "subject": "number theory",
+    "verification": "A computer worked out the sum modulo 7: 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2011-hmmt-november-general-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2011-hmmt-november-general-6": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 120 orders: 14.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/nov/gen/problems.pdf"
+    ]
+  },
+  "2011-hmmt-november-general-7": {
+    "subject": "algebra",
+    "verification": "A computer counted the solutions of the three equations: 4 angles.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/nov/gen/problems.pdf"
+    ]
+  },
+  "2011-hmmt-november-general-8": {
+    "subject": "number theory",
+    "verification": "A computer tested all numbers: 99.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2011-hmmt-november-general-9": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/nov/gen/problems.pdf"
+    ]
+  },
+  "2011-hmmt-november-general-10": {
+    "subject": "algebra",
+    "verification": "A computer multiplied the 21 sums of the roots: the square is 117649.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2011-hmmt-november-theme-1": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/nov/thm/problems.pdf"
+    ]
+  },
+  "2011-hmmt-november-theme-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/nov/thm/problems.pdf"
+    ]
+  },
+  "2011-hmmt-november-theme-4": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 729 deals: 450.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/nov/thm/problems.pdf"
+    ]
+  },
+  "2011-hmmt-november-theme-5": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all 720 orders: 8287.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2011-hmmt-november-theme-6": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/nov/thm/problems.pdf"
+    ]
+  },
+  "2011-hmmt-november-theme-7": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/nov/thm/problems.pdf"
+    ]
+  },
+  "2011-hmmt-november-theme-8": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/nov/thm/problems.pdf"
+    ]
+  },
+  "2011-hmmt-november-theme-9": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/nov/thm/problems.pdf"
+    ]
+  },
+  "2012-hmmt-november-general-1": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/nov/gen/problems.pdf"
+    ]
+  },
+  "2012-hmmt-november-general-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2012-hmmt-november-general-4": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 1296 rolls: 126.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/nov/gen/problems.pdf"
+    ]
+  },
+  "2012-hmmt-november-general-5": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/nov/gen/problems.pdf"
+    ]
+  },
+  "2012-hmmt-november-general-8": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/nov/gen/problems.pdf"
+    ]
+  },
+  "2012-hmmt-november-general-9": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/nov/gen/problems.pdf"
+    ]
+  },
+  "2012-hmmt-november-general-10": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2012-hmmt-november-theme-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2012-hmmt-november-theme-5": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2012-hmmt-november-theme-7": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2012-hmmt-november-theme-9": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2012-hmmt-november-theme-10": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2013-hmmt-november-general-1": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-hmmt-november-general-2": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-hmmt-november-general-3": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1350,
+      "elo": 1350,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-hmmt-november-general-4": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-hmmt-november-general-6": {
+    "subject": "number theory",
+    "verification": "A computer tested all divisors: 66.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-hmmt-november-general-7": {
+    "subject": "algebra",
+    "verification": "A computer checked that the four-variable form has the smallest eigenvalue 0 for 3/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1950,
+      "elo": 1950,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-hmmt-november-general-8": {
+    "subject": "number theory",
+    "verification": "A computer tested all 1000 numbers: 105.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-hmmt-november-general-9": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-hmmt-november-general-10": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all functions for the sets with 3, 4 and 5 elements: 10, 35 and 126.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-hmmt-november-theme-3": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-hmmt-november-theme-4": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-hmmt-november-theme-5": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-hmmt-november-theme-9": {
+    "subject": "number theory",
+    "verification": "A computer worked out N modulo 210: 51.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-hmmt-november-general-2": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2014/nov/gen/problems.pdf"
+    ]
+  },
+  "2014-hmmt-november-general-3": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2014/nov/gen/problems.pdf"
+    ]
+  },
+  "2014-hmmt-november-general-5": {
+    "subject": "combinatorics",
+    "verification": "A computer played the game from the end: Mark wins, and William moves 33 times.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2014-hmmt-november-general-6": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2014/nov/gen/problems.pdf"
+    ]
+  },
+  "2014-hmmt-november-general-8": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2014-hmmt-november-general-10": {
+    "subject": "number theory",
+    "verification": "A computer tested n up to 5000 for every m: 29 values.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2014/nov/gen/problems.pdf"
+    ]
+  },
+  "2014-hmmt-november-theme-6": {
+    "subject": "geometry",
+    "verification": "A computer worked out the points of the example: 4 for each pair, all different.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2014/nov/thm/problems.pdf"
+    ]
+  },
+  "2014-hmmt-november-theme-7": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2014/nov/thm/problems.pdf"
+    ]
+  },
+  "2014-hmmt-november-theme-8": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the solution is a change of letters, and the picture would only show the lowest point"
+    }
+  },
+  "2014-hmmt-november-theme-9": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "2015-hmmt-november-general-1": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2015/nov/gen/problems.pdf"
+    ]
+  },
+  "2015-hmmt-november-general-2": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2015/nov/gen/problems.pdf"
+    ]
+  },
+  "2015-hmmt-november-general-3": {
+    "subject": "number theory",
+    "verification": "A computer searched all weights step by step: 13 pills.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2015/nov/gen/problems.pdf"
+    ]
+  },
+  "2015-hmmt-november-general-4": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2015/nov/gen/problems.pdf"
+    ]
+  },
+  "2015-hmmt-november-general-5": {
+    "subject": "combinatorics",
+    "verification": "A computer found the largest sets for {1, ..., N} with N up to 24: always N/3, rounded up.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2015/nov/gen/problems.pdf"
+    ]
+  },
+  "2015-hmmt-november-general-6": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2015-hmmt-november-general-7": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2015/nov/gen/problems.pdf"
+    ]
+  },
+  "2015-hmmt-november-general-9": {
+    "subject": "number theory",
+    "verification": "A computer tested all fractions with denominators up to 40: only (m - 1)/m can't be jumped over.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2015/nov/gen/problems.pdf"
+    ]
+  },
+  "2015-hmmt-november-theme-1": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2015/nov/thm/problems.pdf"
+    ]
+  },
+  "2015-hmmt-november-theme-2": {
+    "subject": "number theory",
+    "verification": "A computer tested all factor pairs: the smallest sum is 88.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2015/nov/thm/problems.pdf"
+    ]
+  },
+  "2015-hmmt-november-theme-5": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all choices of rows: the maximum is 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2015/nov/thm/problems.pdf"
+    ]
+  },
+  "2015-hmmt-november-theme-6": {
+    "subject": "geometry",
+    "verification": "A computer counted the squares: 105.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the squares are counted by the size of their frame"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2015/nov/thm/problems.pdf"
+    ]
+  },
+  "2015-hmmt-november-theme-7": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 5040 permutations: 1470.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2015/nov/thm/problems.pdf"
+    ]
+  },
+  "2015-hmmt-november-theme-8": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2015/nov/thm/problems.pdf"
+    ]
+  },
+  "2015-hmmt-november-theme-9": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2016-hmmt-november-general-1": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/nov/gen/problems.pdf"
+    ]
+  },
+  "2016-hmmt-november-general-2": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/nov/gen/problems.pdf"
+    ]
+  },
+  "2016-hmmt-november-general-3": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: only the products of the side lengths are used"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/nov/gen/problems.pdf"
+    ]
+  },
+  "2016-hmmt-november-general-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2016-hmmt-november-general-6": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/nov/gen/problems.pdf"
+    ]
+  },
+  "2016-hmmt-november-general-7": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/nov/gen/problems.pdf"
+    ]
+  },
+  "2016-hmmt-november-general-8": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/nov/gen/problems.pdf"
+    ]
+  },
+  "2016-hmmt-november-general-9": {
+    "subject": "number theory",
+    "verification": "A computer worked out the towers modulo 100 for all n: 50.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/nov/gen/problems.pdf"
+    ]
+  },
+  "2016-hmmt-november-theme-1": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/nov/thm/problems.pdf"
+    ]
+  },
+  "2016-hmmt-november-theme-5": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/nov/thm/problems.pdf"
+    ]
+  },
+  "2016-hmmt-november-theme-6": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/nov/thm/problems.pdf"
+    ]
+  },
+  "2016-hmmt-november-theme-7": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: a picture of the smallest heptagon would give the answer away"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/nov/thm/problems.pdf"
+    ]
+  },
+  "2016-hmmt-november-theme-8": {
+    "subject": "geometry",
+    "verification": "A computer counted the crossings for each i: 0, 8, 16, 6, 16, 8, 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/nov/thm/problems.pdf"
+    ]
+  },
+  "2016-hmmt-november-theme-9": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 19683 colorings with three colors: 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2017-hmmt-november-general-1": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2017/nov/gen/problems.pdf"
+    ]
+  },
+  "2017-hmmt-november-general-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2017-hmmt-november-general-3": {
+    "subject": "number theory",
+    "verification": "A computer tested all numbers: 99.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2017/nov/gen/problems.pdf"
+    ]
+  },
+  "2017-hmmt-november-general-4": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2017/nov/gen/problems.pdf"
+    ]
+  },
+  "2017-hmmt-november-general-5": {
+    "subject": "algebra",
+    "verification": "A computer tested all a, b, c with the product 60: the smallest square is 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2017/nov/gen/problems.pdf"
+    ]
+  },
+  "2017-hmmt-november-general-6": {
+    "subject": "algebra",
+    "verification": "A computer tested all n up to 10000: 1330.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2017-hmmt-november-general-7": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: only the numbers of vertices, edges and faces are followed"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2017/nov/gen/problems.pdf"
+    ]
+  },
+  "2017-hmmt-november-general-8": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2017/nov/gen/problems.pdf"
+    ]
+  },
+  "2017-hmmt-november-general-9": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: a picture of the two triangles would give the idea away"
+    }
+  },
+  "2017-hmmt-november-general-10": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 1024 results: 784 have such a ring.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2017/nov/gen/problems.pdf"
+    ]
+  },
+  "2017-hmmt-november-theme-1": {
+    "subject": "algebra",
+    "verification": "A computer tested all 81 quadruples: 66.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2017/nov/thm/problems.pdf"
+    ]
+  },
+  "2017-hmmt-november-theme-5": {
+    "subject": "number theory",
+    "verification": "A computer wrote out the string: 148.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2017/nov/thm/problems.pdf"
+    ]
+  },
+  "2017-hmmt-november-theme-6": {
+    "subject": "combinatorics",
+    "verification": "A computer counted step by step: 28812.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2017/nov/thm/problems.pdf"
+    ]
+  },
+  "2017-hmmt-november-theme-7": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2017/nov/thm/problems.pdf"
+    ]
+  },
+  "2017-hmmt-november-theme-8": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2017/nov/thm/problems.pdf"
+    ]
+  },
+  "2018-hmmt-november-general-1": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/nov/gen/problems.pdf"
+    ]
+  },
+  "2018-hmmt-november-general-2": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/nov/gen/problems.pdf"
+    ]
+  },
+  "2018-hmmt-november-general-3": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/nov/gen/problems.pdf"
+    ]
+  },
+  "2018-hmmt-november-general-4": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/nov/gen/problems.pdf"
+    ]
+  },
+  "2018-hmmt-november-general-5": {
+    "subject": "algebra",
+    "verification": "A computer tested all n up to 6156: the first one is 6156.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2018-hmmt-november-general-7": {
+    "subject": "number theory",
+    "verification": "A computer added all values: q = 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/nov/gen/problems.pdf"
+    ]
+  },
+  "2018-hmmt-november-general-8": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/nov/gen/problems.pdf"
+    ]
+  },
+  "2018-hmmt-november-general-10": {
+    "subject": "combinatorics",
+    "verification": "A computer tested 1000000 random triples: about 0.375.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2018-hmmt-november-theme-2": {
+    "subject": "number theory",
+    "verification": "A computer tested all choices of digits: 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2018-hmmt-november-theme-4": {
+    "subject": "number theory",
+    "verification": "A computer tested all n in order: 100 is the first.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2018-hmmt-november-theme-5": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/nov/thm/problems.pdf"
+    ]
+  },
+  "2018-hmmt-november-theme-6": {
+    "subject": "number theory",
+    "verification": "A computer listed all sums: 210 are below 2018.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/nov/thm/problems.pdf"
+    ]
+  },
+  "2018-hmmt-november-theme-7": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "2018-hmmt-november-theme-9": {
+    "subject": "algebra",
+    "verification": "A computer multiplied the 20 distances for many turns of the pentagon: the largest value is 1048577.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/nov/thm/problems.pdf"
+    ]
+  },
+  "2019-hmmt-november-general-2": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/nov/gen/problems.pdf"
+    ]
+  },
+  "2019-hmmt-november-general-3": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/nov/gen/problems.pdf"
+    ]
+  },
+  "2019-hmmt-november-general-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2019-hmmt-november-general-7": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 128 divisions: 30 are connected.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/nov/gen/problems.pdf"
+    ]
+  },
+  "2019-hmmt-november-general-8": {
+    "subject": "number theory",
+    "verification": "A computer tested all pairs: 127.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2019-hmmt-november-general-10": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/nov/gen/problems.pdf"
+    ]
+  },
+  "2019-hmmt-november-theme-1": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/nov/thm/problems.pdf"
+    ]
+  },
+  "2019-hmmt-november-theme-3": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/nov/thm/problems.pdf"
+    ]
+  },
+  "2019-hmmt-november-theme-5": {
+    "subject": "number theory",
+    "verification": "A computer went through the steps: 17.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/nov/thm/problems.pdf"
+    ]
+  },
+  "2019-hmmt-november-theme-6": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 720 orders: 360.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/nov/thm/problems.pdf"
+    ]
+  },
+  "2019-hmmt-november-theme-7": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/nov/thm/problems.pdf"
+    ]
+  },
+  "2019-hmmt-november-theme-8": {
+    "subject": "algebra",
+    "verification": "A computer went through the meal with fractions: each gets 49/12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/nov/thm/problems.pdf"
+    ]
+  },
+  "2019-hmmt-november-theme-10": {
+    "subject": "combinatorics",
+    "verification": "A computer cut 200000 balls in random places: 20.61 pieces on average.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the pieces are counted by planes, lines and points"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/nov/thm/problems.pdf"
+    ]
+  },
+  "2020-hmmt-november-general-1": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: two short equations for the coordinates"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 950,
+      "elo": 950,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-hmmt-november-general-3": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-hmmt-november-general-4": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 512 grids: 174.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-hmmt-november-general-5": {
+    "subject": "number theory",
+    "verification": "A computer tested all a, b, c: a = 9 and a = 22.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-hmmt-november-general-6": {
+    "subject": "geometry",
+    "verification": "A computer tested all centers with coordinates up to 40: the smallest r^2 is 51.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the work is done with coordinates"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-hmmt-november-general-7": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-hmmt-november-general-10": {
+    "subject": "algebra",
+    "verification": "A computer tested all a_1 up to 2000: exactly 1 to 274 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2350,
+      "elo": 2350,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-hmmt-november-theme-5": {
+    "subject": "number theory",
+    "verification": "A computer tested all N up to 200000: M/N lies between 1/10 and 2/11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1850,
+      "elo": 1850,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-hmmt-november-theme-6": {
+    "subject": "combinatorics",
+    "verification": "A computer moved all 63 patterns to the corner: 44 different ones.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-hmmt-november-theme-7": {
+    "subject": "combinatorics",
+    "verification": "A computer played the whole game: M = -9/16 with 4, 5, 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-hmmt-november-general-1": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 24 orders: 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/nov/gen/problems.pdf"
+    ]
+  },
+  "2021-hmmt-november-general-2": {
+    "subject": "number theory",
+    "verification": "A computer tested all a and b up to 200: only 9 and 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/nov/gen/problems.pdf"
+    ]
+  },
+  "2021-hmmt-november-general-3": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/nov/gen/problems.pdf"
+    ]
+  },
+  "2021-hmmt-november-general-5": {
+    "subject": "combinatorics",
+    "verification": "A computer tested the 15 ways to join the points: 1 has three crossings.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/nov/gen/problems.pdf"
+    ]
+  },
+  "2021-hmmt-november-general-6": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all orders of the six cards: p = 1/3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/nov/gen/problems.pdf"
+    ]
+  },
+  "2021-hmmt-november-general-8": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all routes: 8744.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/nov/gen/problems.pdf"
+    ]
+  },
+  "2021-hmmt-november-general-10": {
+    "subject": "algebra",
+    "verification": "The three equations were tested with a computer for all four values of p: they hold for the three values other than 1. The solution in the textbook said that all four work; this was corrected there.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2021-hmmt-november-theme-1": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/nov/thm/problems.pdf"
+    ]
+  },
+  "2021-hmmt-november-theme-6": {
+    "subject": "number theory",
+    "verification": "A computer tested all a and b with 2a + 6b up to 2000: only n = 96.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2022-hmmt-november-general-2": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 720 orders: 96, which is 12 times 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/nov/gen/problems.pdf"
+    ]
+  },
+  "2022-hmmt-november-general-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/nov/gen/problems.pdf"
+    ]
+  },
+  "2022-hmmt-november-general-5": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all ways: 257.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/nov/gen/problems.pdf"
+    ]
+  },
+  "2022-hmmt-november-general-6": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/nov/gen/problems.pdf"
+    ]
+  },
+  "2022-hmmt-november-general-7": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/nov/gen/problems.pdf"
+    ]
+  },
+  "2022-hmmt-november-general-8": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 65536 sets: 678.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/nov/gen/problems.pdf"
+    ]
+  },
+  "2022-hmmt-november-general-9": {
+    "subject": "number theory",
+    "verification": "A computer tested all n up to 700: the tenth is 573.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2022-hmmt-november-theme-3": {
+    "subject": "number theory",
+    "verification": "A computer tested all numbers up to 9000: 4046 and 4047.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/nov/thm/problems.pdf"
+    ]
+  },
+  "2022-hmmt-november-theme-7": {
+    "subject": "geometry",
+    "verification": "A computer tested all 720 orders of the sides: only the areas 65 root 3 / 4 and 67 root 3 / 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: a picture with lengths would show one of the arrangements"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/nov/thm/problems.pdf"
+    ]
+  },
+  "2022-hmmt-november-theme-10": {
+    "subject": "combinatorics",
+    "verification": "A computer played 500000 tournaments: about 1.119 games.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/nov/thm/problems.pdf"
+    ]
+  },
+  "2023-hmmt-november-general-1": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2023-hmmt-november-general-2": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the angle is almost 180 degrees and a picture would show nothing"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/nov/gen/problems.pdf"
+    ]
+  },
+  "2023-hmmt-november-general-3": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all four-digit numbers: 72.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/nov/gen/problems.pdf"
+    ]
+  },
+  "2023-hmmt-november-general-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/nov/gen/problems.pdf"
+    ]
+  },
+  "2023-hmmt-november-general-5": {
+    "subject": "combinatorics",
+    "verification": "A computer tested the example with 14 white rooks: every rook attacks only rooks of the other color.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2023-hmmt-november-general-8": {
+    "subject": "number theory",
+    "verification": "A computer went through all 96 divisors: 3480.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/nov/gen/problems.pdf"
+    ]
+  },
+  "2023-hmmt-november-general-9": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 362880 orders of nine numbers: 108864 have a saddle point.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/nov/gen/problems.pdf"
+    ]
+  },
+  "2023-hmmt-november-general-10": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/nov/gen/problems.pdf"
+    ]
+  },
+  "2023-hmmt-november-theme-1": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/nov/thm/problems.pdf"
+    ]
+  },
+  "2023-hmmt-november-theme-3": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all ways to give 17 people the reputations: at least 7 pairs are always possible.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/nov/thm/problems.pdf"
+    ]
+  },
+  "2023-hmmt-november-theme-4": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/nov/thm/problems.pdf"
+    ]
+  },
+  "2023-hmmt-november-theme-5": {
+    "subject": "number theory",
+    "verification": "A computer tested all divisors: only 13.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/nov/thm/problems.pdf"
+    ]
+  },
+  "2023-hmmt-november-theme-6": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/nov/thm/problems.pdf"
+    ]
+  },
+  "2023-hmmt-november-theme-7": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 4096 colorings: 408.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/nov/thm/problems.pdf"
+    ]
+  },
+  "2024-hmmt-november-general-1": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/nov/gen/problems.pdf"
+    ]
+  },
+  "2024-hmmt-november-general-3": {
+    "subject": "number theory",
+    "verification": "A computer tested all triples up to 40: the smallest sum is 13.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/nov/gen/problems.pdf"
+    ]
+  },
+  "2024-hmmt-november-general-4": {
+    "subject": "number theory",
+    "verification": "A computer multiplied out all 35 subsets: 26.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2024-hmmt-november-general-5": {
+    "subject": "algebra",
+    "verification": "A computer worked out f for all m up to 1000: the sum is 156.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2024-hmmt-november-general-6": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all numbers below 1000: 135.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/nov/gen/problems.pdf"
+    ]
+  },
+  "2024-hmmt-november-general-7": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/nov/gen/problems.pdf"
+    ]
+  },
+  "2024-hmmt-november-general-8": {
+    "subject": "algebra",
+    "verification": "A computer worked out all 55 values: 285.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2024-hmmt-november-theme-1": {
+    "subject": "combinatorics",
+    "verification": "The picture was read again, and a computer filled the grid in all possible ways: 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2024-hmmt-november-theme-2": {
+    "subject": "number theory",
+    "verification": "A computer tested all piles: 49 is the first.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/nov/thm/problems.pdf"
+    ]
+  },
+  "2024-hmmt-november-theme-8": {
+    "subject": "number theory",
+    "verification": "A computer tested all a and z: 38 pairs.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/nov/thm/problems.pdf"
+    ]
+  },
+  "2024-hmmt-november-theme-9": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the colorings of 3 by 3 and 6 by 6 grids: 9 and 45, as the same steps say.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2024/nov/thm/problems.pdf"
+    ]
+  },
+  "2025-hmmt-november-general-2": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all circles: 12 is the smallest.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2025-hmmt-november-general-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/nov/gen/problems.pdf"
+    ]
+  },
+  "2025-hmmt-november-general-6": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the paths: 81920.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/nov/gen/problems.pdf"
+    ]
+  },
+  "2025-hmmt-november-general-7": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/nov/gen/problems.pdf"
+    ]
+  },
+  "2025-hmmt-november-general-8": {
+    "subject": "geometry",
+    "verification": "A computer built both circles from the lengths found: PQ = 10, the distances are 3 and 12, and the area is 200.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/nov/gen/problems.pdf"
+    ]
+  },
+  "2025-hmmt-november-general-9": {
+    "subject": "algebra",
+    "verification": "A computer solved the cubic and put the roots into the three equations: they hold.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2025-hmmt-november-theme-2": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/nov/thm/problems.pdf"
+    ]
+  },
+  "2025-hmmt-november-theme-3": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/nov/thm/problems.pdf"
+    ]
+  },
+  "2025-hmmt-november-theme-4": {
+    "subject": "number theory",
+    "verification": "A computer tested all choices of digits: only 99774.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2025-hmmt-november-theme-5": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the ways: 495.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2025-hmmt-november-theme-7": {
+    "subject": "number theory",
+    "verification": "A computer tested all I, E, G with the sum up to 200: only 10, 21, 35.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2025-hmmt-november-theme-8": {
+    "subject": "geometry",
+    "verification": "A computer built both circles for MX = 17/2: the common chord goes through the midpoint of RS.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/nov/thm/problems.pdf"
+    ]
+  },
+  "2025-hmmt-november-theme-10": {
+    "subject": "geometry",
+    "verification": "A computer solved for the four points: the slopes of the sides are 1.823 and -0.823.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    }
+  },
+  "2026-hmmt-november-general-1": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2026-hmmt-november-general-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/nov/gen/problems.pdf"
+    ]
+  },
+  "2026-hmmt-november-general-3": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all choices of three days: 35.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/nov/gen/problems.pdf"
+    ]
+  },
+  "2026-hmmt-november-general-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/nov/gen/problems.pdf"
+    ]
+  },
+  "2026-hmmt-november-general-6": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/nov/gen/problems.pdf"
+    ]
+  },
+  "2026-hmmt-november-general-10": {
+    "subject": "combinatorics",
+    "verification": "A computer built 3000 random countries: about 25.0 components on average, close to 25.1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2026-hmmt-november-theme-2": {
+    "subject": "number theory",
+    "verification": "A computer tested all a and b: 3500.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/nov/thm/problems.pdf"
+    ]
+  },
+  "2026-hmmt-november-theme-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/nov/thm/problems.pdf"
+    ]
+  },
+  "2026-hmmt-november-theme-6": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/nov/thm/problems.pdf"
+    ]
+  },
+  "2026-hmmt-november-theme-7": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 256 words: 126.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/nov/thm/problems.pdf"
+    ]
+  },
+  "2026-hmmt-november-theme-10": {
+    "subject": "geometry",
+    "verification": "A computer tested all directions: the largest area is 16.093.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/nov/thm/problems.pdf"
+    ]
   }
 }
