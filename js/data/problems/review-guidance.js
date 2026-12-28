@@ -228875,5 +228875,7651 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "1994-ahsme-19": {
+    "practiceCard": "pigeonhole",
+    "insight": "What is the largest number of disks without ten of one label?",
+    "check": "45 + 41 times 9 = 414.",
+    "diagnostic": {
+      "question": "Which step in finding the guaranteed number of draws needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small labels",
+          "task": "Which labels can never appear ten times, and how many disks have them?",
+          "card": "pigeonhole"
+        },
+        "recognition": {
+          "label": "Large labels",
+          "task": "How many disks of each other label can be drawn?"
+        },
+        "carelessness": {
+          "label": "Next",
+          "task": "Add the two parts and one more disk."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the number be for twenty disks with the same label?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1994-ahsme-21": {
+    "practiceCard": "settle-with-an-example",
+    "insight": "List all odd numbers with digit sum 4 and no zero.",
+    "check": "11 times 11 = 121 and 11 times 101 = 1111.",
+    "diagnostic": {
+      "question": "Which step in counting the counterexamples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "List",
+          "task": "Which odd numbers have digit sum 4 and no digit 0?"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Which of them are not prime?",
+          "card": "settle-with-an-example"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the counterexamples for the digit sum 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1994-ahsme-22": {
+    "practiceCard": "gap-method",
+    "insight": "Which chairs are impossible for a professor?",
+    "check": "Choosing the chairs 2, 4, 6 is one of the 10 choices.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rules",
+          "task": "Where can a professor not sit?"
+        },
+        "recognition": {
+          "label": "Chairs",
+          "task": "In how many ways can three chairs be chosen with no two next to each other?",
+          "card": "gap-method"
+        },
+        "carelessness": {
+          "label": "Order",
+          "task": "In how many orders can the professors sit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there with ten chairs and seven students?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1994-ahsme-24": {
+    "practiceCard": "mean-median-mode",
+    "insight": "Write the numbers in order with 12 in the middle.",
+    "check": "7 + 7 + 12 + 12 + 12 = 50.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest range needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Order",
+          "task": "What do the mean and the median say about the five numbers?",
+          "card": "mean-median-mode"
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "How large can the smallest number be?"
+        },
+        "carelessness": {
+          "label": "Example",
+          "task": "Find a list that reaches the bound."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest range if the median is 13?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1994-ahsme-25": {
+    "practiceCard": "casework-method",
+    "insight": "Take x positive and x negative separately.",
+    "check": "For x^2 - x - 3 = 0, x - x^2 = -3.",
+    "diagnostic": {
+      "question": "Which step in finding x - y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Positive",
+          "task": "What happens if x is positive?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Negative",
+          "task": "What is y if x is negative?"
+        },
+        "carelessness": {
+          "label": "Value",
+          "task": "Read x - y off the equation."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value of x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1994-ahsme-26": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Which angles meet at a corner of the 10-gon?",
+    "check": "144 + 108 + 108 = 360.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corner",
+          "task": "Which three angles fill the full turn at a corner?"
+        },
+        "recognition": {
+          "label": "Angle",
+          "task": "How large is one angle of an outer polygon?",
+          "card": "polygon-angle-sums"
+        },
+        "carelessness": {
+          "label": "Sides",
+          "task": "Which regular polygon has this angle?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which polygons fit around a regular hexagon?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1994-ahsme-27": {
+    "practiceCard": "bayes-theorem",
+    "insight": "Compare only the kernels that pop.",
+    "check": "1/3 to 2/9 is 3 to 2.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Paths",
+          "task": "What part of all kernels is white and pops, and what part is yellow and pops?"
+        },
+        "carelessness": {
+          "label": "Share",
+          "task": "What part of the popped kernels is white?",
+          "card": "bayes-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that a kernel that does not pop is white?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1994-ahsme-28": {
+    "practiceCard": "line-forms",
+    "insight": "Write the line with its two intercepts.",
+    "check": "4/5 + 3/15 = 1 and 4/7 + 3/7 = 1.",
+    "diagnostic": {
+      "question": "Which step in counting the lines needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write the condition for the point (4, 3) with the intercepts p and b.",
+          "card": "line-forms"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Turn it into a product of two numbers.",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "Primes",
+          "task": "Which divisors give a prime p?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many lines are there if the x-intercept can be any positive integer?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1994-ahsme-30": {
+    "practiceCard": "symmetry-probability",
+    "insight": "Turn every die over: the sum changes from S to 7n - S.",
+    "check": "6 times 332 = 1992 < 1994 and 7 times 333 - 1994 = 337.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest S needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Flip",
+          "task": "Which sum is as likely as 1994?",
+          "card": "symmetry-probability"
+        },
+        "recognition": {
+          "label": "Dice",
+          "task": "How many dice are needed to reach 1994?"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "Which number of dice makes the other sum smallest?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the answer be for the sum 2000?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-2": {
+    "practiceCard": "angle-chasing",
+    "insight": "Find angle B first.",
+    "check": "50 + 65 + 65 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle B",
+          "task": "How large is angle B?",
+          "card": "angle-chasing"
+        },
+        "carelessness": {
+          "label": "Isosceles",
+          "task": "Which angles are equal in triangle DBE?",
+          "card": "isosceles-triangle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle CED?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-3": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write both powers with the exponent 15.",
+    "check": "15^2 / 45 = 5.",
+    "diagnostic": {
+      "question": "Which step in simplifying the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Same exponent",
+          "task": "Write 15^30 as a power with the exponent 15.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide the bases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 15^30 / 75^15?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-4": {
+    "practiceCard": "defined-operation",
+    "insight": "Put x = 3 into the definition.",
+    "check": "For y = 0 and for y = 1 the value is 12.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Insert",
+          "task": "What is the operation with x = 3?",
+          "card": "defined-operation"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "What is left of y?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many y is the operation with x = 2 equal to 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-5": {
+    "practiceCard": "percent-change",
+    "insight": "How many dollars does each price go up?",
+    "check": "12/200 = 6/100.",
+    "diagnostic": {
+      "question": "Which step in finding the percent increase needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Dollars",
+          "task": "By how many dollars does each price go up?",
+          "card": "percent-change"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Compare the total increase with the old total."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the percent increase if both prices were 100 dollars?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-6": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write everything with the base 2.",
+    "check": "30 - 20 = 10 and 22 - 12 = 10.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base",
+          "task": "Write all four powers with the base 2.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Factor out the smaller power above and below."
+        },
+        "carelessness": {
+          "label": "Root",
+          "task": "Cancel and take the root."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value if both tens are replaced by elevens and 8^4 + 4^11 by 8^5 + 4^12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-7": {
+    "practiceCard": "an-minus-bn",
+    "insight": "Write a number of ones as a power of ten minus 1, divided by 9.",
+    "check": "21 digits and 6 ones leave 15 zeros.",
+    "diagnostic": {
+      "question": "Which step in counting the zeros needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Formula",
+          "task": "How can a number of k ones be written with a power of 10?"
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "Divide the difference of powers.",
+          "card": "an-minus-bn"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many digits are there, and how many are ones?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many zeros are in the quotient of 24 ones by 6 ones?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-8": {
+    "practiceCard": "tangent-circles",
+    "insight": "How far can the center of the large circle be from each small center?",
+    "check": "2 + 2 + 1 + 1 = 6.",
+    "diagnostic": {
+      "question": "Which step in counting the circles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distances",
+          "task": "Which two distances from a small center are possible?",
+          "card": "tangent-circles"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "Which pairs of distances to the two centers can occur?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many points belong to each pair?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many circles of radius 2 are tangent to both?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-10": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write the new number as a power with the exponent b.",
+    "check": "For a = b = 1: 3^3 = 27 and x = 27.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triple",
+          "task": "Write the new power with the exponent b.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Compare the bases of the two powers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x if both numbers are doubled?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-11": {
+    "practiceCard": "log-rules",
+    "insight": "Undo the logarithms from the outside.",
+    "check": "2^16 = 65536.",
+    "diagnostic": {
+      "question": "Which step in counting the digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Undo",
+          "task": "What is the inside of the first logarithm?",
+          "card": "log-rules"
+        },
+        "recognition": {
+          "label": "Repeat",
+          "task": "Undo the other two logarithms."
+        },
+        "carelessness": {
+          "label": "Digits",
+          "task": "How many digits does the number have?",
+          "card": "digit-count"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many digits does x have if the right side is 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-12": {
+    "practiceCard": "functional-substitution",
+    "insight": "Call 2x by a new name.",
+    "check": "At x = 2: f(2) = 2/3 and 8/6 = 4/3.",
+    "diagnostic": {
+      "question": "Which step in finding 2f(x) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Replace",
+          "task": "Put u = 2x and write f(u).",
+          "card": "functional-substitution"
+        },
+        "carelessness": {
+          "label": "Double",
+          "task": "Write 2f(x)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(x/2)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-14": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Cut the pentagon along EC.",
+    "check": "3 times sqrt(3) + 4 times sqrt(3) = 7 sqrt(3).",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cut",
+          "task": "What shape is the part with A and B?",
+          "card": "area-by-pieces"
+        },
+        "recognition": {
+          "label": "Triangle",
+          "task": "How long is EC, and what kind of triangle is CDE?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the two areas."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area if CD = DE = 2 sqrt(3)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-15": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Look at the outer angle instead.",
+    "check": "3, 4, 5, 6, 8, 9, 10 all divide 360, but 7 does not.",
+    "diagnostic": {
+      "question": "Which step in counting the values of n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle",
+          "task": "Write the inner angle with n.",
+          "card": "polygon-angle-sums"
+        },
+        "recognition": {
+          "label": "Divisors",
+          "task": "How many divisors does 360 have?",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Leave out",
+          "task": "Which divisors do not give a polygon?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many n is the inner angle an even number of degrees?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-16": {
+    "practiceCard": "triangular-numbers",
+    "insight": "At which place does the last number m stand?",
+    "check": "62 times 63 / 2 = 1953 and 63 times 64 / 2 = 2016.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Places",
+          "task": "At which place does the last number m stand?",
+          "card": "triangular-numbers"
+        },
+        "recognition": {
+          "label": "Term",
+          "task": "Which number stands at place 1993?"
+        },
+        "carelessness": {
+          "label": "Remainder",
+          "task": "Divide it by 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 2017th term?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-18": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "After how many days do both schedules repeat together?",
+    "check": "1000/20 = 50 and 50 times 2 = 100.",
+    "diagnostic": {
+      "question": "Which step in counting the common rest-days needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Period",
+          "task": "After how many days does the pattern of both repeat?",
+          "card": "lcm-common-multiples"
+        },
+        "recognition": {
+          "label": "One block",
+          "task": "On which days of one block do both rest?"
+        },
+        "carelessness": {
+          "label": "All days",
+          "task": "How many blocks are there?",
+          "card": "cycle-hunting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "On how many of the first 1000 days do both work?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-19": {
+    "practiceCard": "sfft",
+    "insight": "Clear the fractions and make a product.",
+    "check": "4/5 + 2/10 = 1 and 4/12 + 2/3 = 1.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Clear",
+          "task": "Multiply by mn."
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Add a number so that the equation becomes a product.",
+          "card": "sfft"
+        },
+        "carelessness": {
+          "label": "Pairs",
+          "task": "How many factor pairs of 8 are possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs solve 4/m + 3/n = 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-20": {
+    "practiceCard": "quadratic-formula",
+    "insight": "Use the quadratic formula with complex numbers.",
+    "check": "For k = -1: 40k - 9 = -49 and z = i/2 or z = -i/5.",
+    "diagnostic": {
+      "question": "Which step in deciding which statement is true needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Formula",
+          "task": "What are the roots in terms of k?",
+          "card": "quadratic-formula"
+        },
+        "recognition": {
+          "label": "Negative k",
+          "task": "What kind of number is the root for negative k?",
+          "card": "complex-basics"
+        },
+        "carelessness": {
+          "label": "Others",
+          "task": "Find a reason why each other statement is false."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which real k is there only one root?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-22": {
+    "practiceCard": "constructive-counting",
+    "insight": "How often does each bottom block count in the top number?",
+    "check": "3 times 1 + 6 times 3 + 6 = 27 = 3^3.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest top number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Paths",
+          "task": "How is the number of a bottom block passed up to the top?"
+        },
+        "recognition": {
+          "label": "Weights",
+          "task": "How often is each bottom block counted?",
+          "card": "constructive-counting"
+        },
+        "carelessness": {
+          "label": "Place",
+          "task": "Where do the small numbers go?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest possible top number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-24": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Look at the opposite: the third shiny penny comes by the fourth draw.",
+    "check": "31 + 35 = 66.",
+    "diagnostic": {
+      "question": "Which step in finding a + b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Opposite",
+          "task": "What must happen in the first four draws?"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "In how many ways can the places of the shiny pennies be chosen?",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Subtract from 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that it takes more than five draws?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-26": {
+    "practiceCard": "rationalizing",
+    "insight": "First find the values of x for which both roots exist.",
+    "check": "At x = 6: 48 - 36 = 12 and 84 - 36 - 48 = 0.",
+    "diagnostic": {
+      "question": "Which step in finding the largest value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Domain",
+          "task": "For which x do both roots exist?"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Which factor do both roots share?"
+        },
+        "concept": {
+          "label": "Falling",
+          "task": "Show that each factor gets smaller as x grows.",
+          "card": "rationalizing"
+        },
+        "carelessness": {
+          "label": "Endpoint",
+          "task": "Put in the best x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest value of the function?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-28": {
+    "practiceCard": "complementary-counting",
+    "insight": "Count all triples and take away those on a line.",
+    "check": "16 times 15 times 14 / 6 = 560.",
+    "diagnostic": {
+      "question": "Which step in counting the triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "How many triples of points are there?"
+        },
+        "recognition": {
+          "label": "Lines",
+          "task": "Which lines hold three or four of the points?",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "How many triples lie on these lines?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many triangles are there in a 3 by 3 grid?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1993-ahsme-29": {
+    "practiceCard": "space-diagonal",
+    "insight": "Compare the squares of the three diagonals.",
+    "check": "16 + 25 = 41 < 49.",
+    "diagnostic": {
+      "question": "Which step in finding the impossible set needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "Write the three squared diagonals with the edges.",
+          "card": "space-diagonal"
+        },
+        "recognition": {
+          "label": "Condition",
+          "task": "What can you say about two of them compared with the third?",
+          "card": "triangle-type-by-sides"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Which set fails?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the edges for the diagonals 5, 6, 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-1": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Compare the two brackets.",
+    "check": "6 times 2 = 12 = 4 times 3.",
+    "diagnostic": {
+      "question": "Which step in writing it with P needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Block",
+          "task": "How often does the first bracket fit into the second?",
+          "card": "substitute-repeated-block"
+        },
+        "carelessness": {
+          "label": "Factor",
+          "task": "Compare the factors in front."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 9(12x + 15 pi) in terms of P?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-3": {
+    "practiceCard": "line-forms",
+    "insight": "Write the slope with the two points.",
+    "check": "3 - m = m^2 - m gives m^2 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding m needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Slope",
+          "task": "Write the slope of the line through the two points.",
+          "card": "line-forms"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Set it equal to m and solve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where does the line meet the y-axis?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-4": {
+    "practiceCard": "modular-basics",
+    "insight": "Is each part even or odd?",
+    "check": "a = b = c = 1: 3 + 0 = 3 is odd.",
+    "diagnostic": {
+      "question": "Which step in deciding even or odd needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Power",
+          "task": "Is a power of 3 even or odd?"
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "Is the second part even or odd?",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What changes if b is even?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-5": {
+    "practiceCard": "exponent-laws",
+    "insight": "How many equal terms are there?",
+    "check": "2^2 + 2^2 = 2^3 works in the same way.",
+    "diagnostic": {
+      "question": "Which step in writing the sum as one power needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Count",
+          "task": "How many equal terms are added?"
+        },
+        "carelessness": {
+          "label": "Combine",
+          "task": "Write the product as one power.",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of 36 terms equal to 6^6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-6": {
+    "practiceCard": "exponent-laws",
+    "insight": "Put the powers of x together and the powers of y together.",
+    "check": "For x = 2, y = 1: 2 times 1 over 1 times 4 = 1/2.",
+    "diagnostic": {
+      "question": "Which step in simplifying the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Collect",
+          "task": "Combine the powers of x and the powers of y.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "One power",
+          "task": "Write the product as one power."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value for x = 3 and y = 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-7": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Write w and y with x.",
+    "check": "With x = 12: w = 16, z = 2, y = 3.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Express",
+          "task": "Write w and z with x.",
+          "card": "setting-up-proportions"
+        },
+        "recognition": {
+          "label": "Next",
+          "task": "Write y with x."
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "Divide."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio of w to z?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-10": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Bring all terms with k to one side.",
+    "check": "k = 4: 4x - 12 = 12 gives x = 6.",
+    "diagnostic": {
+      "question": "Which step in counting the values of k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Write the equation as k times something."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Which k divide the number on the right?",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many k are there if 12 is replaced by 18?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-11": {
+    "practiceCard": "tangent-facts",
+    "insight": "Look for right angles at B and at the point of tangency.",
+    "check": "6/18 = 1/3.",
+    "diagnostic": {
+      "question": "Which step in finding the large radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right angles",
+          "task": "Which angles are right angles?",
+          "card": "tangent-facts"
+        },
+        "recognition": {
+          "label": "Half",
+          "task": "How does the small radius compare with AB?"
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "Use the ratio 1 : 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is BC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-12": {
+    "practiceCard": "reflection-coordinates",
+    "insight": "What does the reflection do to y?",
+    "check": "-1/3 - 11/3 = -4.",
+    "diagnostic": {
+      "question": "Which step in finding m + b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reflect",
+          "task": "Replace y in the equation.",
+          "card": "reflection-coordinates"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve for y and add m and b."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the image in the y-axis?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-14": {
+    "practiceCard": "reading-graphs",
+    "insight": "What happens at x = -2 in each equation?",
+    "check": "At x = -2 the third equation reads 0 = 0.",
+    "diagnostic": {
+      "question": "Which step in comparing the graphs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Simplify",
+          "task": "What do the equations say for all other x?"
+        },
+        "carelessness": {
+          "label": "Special x",
+          "task": "What does each equation say at x = -2?",
+          "card": "reading-graphs"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which point do the three graphs not share?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-16": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Add all the numerators and all the denominators.",
+    "check": "x = 4, y = 2, z = 3: 2/1 = 6/3 = 4/2 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding x/y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add",
+          "task": "What are the sums of the numerators and of the denominators?",
+          "card": "setting-up-proportions"
+        },
+        "carelessness": {
+          "label": "Value",
+          "task": "What is the common value?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is z/y?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-17": {
+    "practiceCard": "divisibility-rules",
+    "insight": "A number and the sum of its digits leave the same remainder on division by 9.",
+    "check": "4107 = 3 times 1369, and 1369 is not a multiple of 3.",
+    "diagnostic": {
+      "question": "Which step in finding k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Blocks",
+          "task": "Why can we add the two-digit numbers?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "Add the numbers from 19 to 92.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Power of 3",
+          "task": "Is the sum a multiple of 3 and of 9?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is k for the numbers from 19 to 91?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-18": {
+    "practiceCard": "linear-recurrence",
+    "insight": "Write the 7th term with the first two terms.",
+    "check": "8, 10, 18, 28, 46, 74, 120, 194.",
+    "diagnostic": {
+      "question": "Which step in finding the 8th term needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Write",
+          "task": "What is the 7th term in terms of the first two?",
+          "card": "linear-recurrence"
+        },
+        "recognition": {
+          "label": "Whole numbers",
+          "task": "Which first two terms are possible?"
+        },
+        "carelessness": {
+          "label": "Next",
+          "task": "Find the 8th term."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the 8th term be if the sequence did not have to increase?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-21": {
+    "practiceCard": "averages-to-totals",
+    "insight": "What does the new first term do to every running total?",
+    "check": "99100/100 = 991.",
+    "diagnostic": {
+      "question": "Which step in finding the new Cesàro sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Old",
+          "task": "What is the sum of the 99 old running totals?",
+          "card": "averages-to-totals"
+        },
+        "recognition": {
+          "label": "New",
+          "task": "What are the new running totals?"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Add them and divide by 100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would it be if the first term were 1000 instead of 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-22": {
+    "practiceCard": "permutations-combinations",
+    "insight": "How many points on the axes does one crossing use?",
+    "check": "45 times 10 = 450.",
+    "diagnostic": {
+      "question": "Which step in counting the crossings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Four points",
+          "task": "Which points belong to one crossing?"
+        },
+        "carelessness": {
+          "label": "Choose",
+          "task": "In how many ways can they be chosen?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the maximum with six points on each axis?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-23": {
+    "practiceCard": "pigeonhole",
+    "insight": "Group the numbers by their remainder on division by 7.",
+    "check": "1 + 8 + 7 + 7 = 23.",
+    "diagnostic": {
+      "question": "Which step in finding the largest size needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Groups",
+          "task": "How many numbers have each remainder?"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "Which groups cannot be used together?",
+          "card": "pigeonhole"
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "Take the largest possible groups."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest size for the numbers 1 to 49?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-24": {
+    "practiceCard": "vector-bash",
+    "insight": "Cut the quadrilateral along FG.",
+    "check": "4/2 = 2 and 3/2 times 2 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First triangle",
+          "task": "What part of the parallelogram is triangle EFG?"
+        },
+        "recognition": {
+          "label": "Ratio",
+          "task": "How long is GH compared with EF?",
+          "card": "vector-bash"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Find the second triangle and add."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area if the parallelogram has the area 14?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-25": {
+    "practiceCard": "concyclicity-tests",
+    "insight": "Two right angles over BD: which circle passes through A and C?",
+    "check": "148/3 - 48/3 = 100/3.",
+    "diagnostic": {
+      "question": "Which step in finding CD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Circle",
+          "task": "Why do A, B, C and D lie on one circle?",
+          "card": "concyclicity-tests"
+        },
+        "recognition": {
+          "label": "Diameter",
+          "task": "Find AC and then BD."
+        },
+        "carelessness": {
+          "label": "Last side",
+          "task": "Use the right triangle BCD."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is AD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-27": {
+    "practiceCard": "power-of-a-point",
+    "insight": "Find PC first, then look for a right angle.",
+    "check": "9 times 16 = 144 and 292/4 = 73.",
+    "diagnostic": {
+      "question": "Which step in finding the squared radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lengths",
+          "task": "Find PC and PD.",
+          "card": "power-of-a-point"
+        },
+        "recognition": {
+          "label": "Right angle",
+          "task": "Find BD and the angle PBD.",
+          "card": "law-of-cosines"
+        },
+        "carelessness": {
+          "label": "Diameter",
+          "task": "Which segment is a diameter?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is AC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1992-ahsme-29": {
+    "practiceCard": "binomial-probability",
+    "insight": "Compare the powers of 1/3 + 2/3 and of 1/3 - 2/3.",
+    "check": "With 2 tosses: 1/9 + 4/9 = 5/9 = (1 + 1/9)/2.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Terms",
+          "task": "What is the probability of k heads?",
+          "card": "binomial-probability"
+        },
+        "recognition": {
+          "label": "Signs",
+          "task": "Which sum gives a minus sign to every odd k?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the two sums and halve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability with 3 tosses?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-4": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Add the two angles in each name.",
+    "check": "90 + 91 is already more than 180.",
+    "diagnostic": {
+      "question": "Which step in finding the impossible triangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "Which pair of angles is too large?",
+          "card": "polygon-angle-sums"
+        },
+        "carelessness": {
+          "label": "Examples",
+          "task": "Give an example for each other kind."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can an equilateral triangle be obtuse?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-5": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Cut the arrow into a triangle and a rectangle.",
+    "check": "5 + 10 + 5 = 20.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cut",
+          "task": "Which two simple shapes make the arrow?",
+          "card": "area-by-pieces"
+        },
+        "recognition": {
+          "label": "Triangle",
+          "task": "How long is BG, and what is the height from A?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the areas."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the perimeter of the arrow?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-6": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write the inner root as a power of x.",
+    "check": "1/2, 3/4, 7/8.",
+    "diagnostic": {
+      "question": "Which step in simplifying the root needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Inside",
+          "task": "Write the inner root as a power."
+        },
+        "carelessness": {
+          "label": "Outward",
+          "task": "What happens to the exponent at each step?",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the exponent with four roots?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-7": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Divide the top and the bottom by b.",
+    "check": "a = 3, b = 1: 4/2 = 2 and x = 3 gives 4/2 = 2.",
+    "diagnostic": {
+      "question": "Which step in writing it with x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "Divide the top and the bottom by the same number."
+        },
+        "carelessness": {
+          "label": "Replace",
+          "task": "Put in x for a/b.",
+          "card": "substitute-repeated-block"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is (a - b)/(a + b) in terms of x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-8": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "The volume stays the same.",
+    "check": "216/0.1 = 2160.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Volume",
+          "task": "How much liquid is in the box?",
+          "card": "prism-pyramid-volumes"
+        },
+        "carelessness": {
+          "label": "Film",
+          "task": "Write the volume of the film with r.",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius if the film is 0.2 cm thick?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-10": {
+    "practiceCard": "chord-length",
+    "insight": "Find the shortest and the longest chord through P.",
+    "check": "225 - 81 = 144 = 12^2.",
+    "diagnostic": {
+      "question": "Which step in counting the chords needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Limits",
+          "task": "How long are the longest and the shortest chord through P?",
+          "card": "chord-length"
+        },
+        "recognition": {
+          "label": "Between",
+          "task": "How many chords through P have a length in between?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the integer lengths."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many chords are there if P is 12 units from the center?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-11": {
+    "practiceCard": "relative-motion",
+    "insight": "Where is Jill when Jack reaches the top?",
+    "check": "5/9 times 7/3 = 35/27.",
+    "diagnostic": {
+      "question": "Which step in finding the distance from the top needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Top",
+          "task": "When is Jack at the top, and where is Jill then?"
+        },
+        "recognition": {
+          "label": "Gap",
+          "task": "How fast does the gap between them shrink?",
+          "card": "relative-motion"
+        },
+        "carelessness": {
+          "label": "Share",
+          "task": "What part of the gap does Jack run?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "After how many minutes do they pass?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-13": {
+    "practiceCard": "basic-probability",
+    "insight": "Turn the odds into probabilities.",
+    "check": "5/20 + 12/20 + 3/20 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the odds against Z needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Probabilities",
+          "task": "What are the probabilities for X and Y?",
+          "card": "basic-probability"
+        },
+        "recognition": {
+          "label": "Rest",
+          "task": "What is left for Z?"
+        },
+        "carelessness": {
+          "label": "Odds",
+          "task": "Turn it back into odds."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the odds against X or Y winning?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-14": {
+    "practiceCard": "number-of-divisors",
+    "insight": "What are the exponents in a cube?",
+    "check": "202 = 3 times 67 + 1.",
+    "diagnostic": {
+      "question": "Which step in finding the possible number of divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cube",
+          "task": "What do the exponents of a cube look like?"
+        },
+        "recognition": {
+          "label": "Divisors",
+          "task": "What remainder does the number of divisors leave on division by 3?",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Choose",
+          "task": "Which choice fits, and for which cube?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which remainder on division by 2 does the number of divisors of a square leave?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-15": {
+    "practiceCard": "pigeonhole",
+    "insight": "How many chairs does one person take care of?",
+    "check": "60/3 = 20.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Condition",
+          "task": "What must be true for every empty chair?"
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "How many chairs does each person cover at most?",
+          "card": "pigeonhole"
+        },
+        "carelessness": {
+          "label": "Example",
+          "task": "Seat 20 people."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest number for 61 chairs?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-16": {
+    "practiceCard": "weighted-average",
+    "insight": "Take 3 non-seniors for every 2 seniors.",
+    "check": "0.4 times 125 + 0.6 times 250/3 = 50 + 50 = 100.",
+    "diagnostic": {
+      "question": "Which step in finding the mean of the seniors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parts",
+          "task": "What part of the students are seniors?"
+        },
+        "recognition": {
+          "label": "Mean",
+          "task": "Write the total mean with the mean of the non-seniors.",
+          "card": "weighted-average"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Find the mean of the seniors."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many seniors were there?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-17": {
+    "practiceCard": "palindromes",
+    "insight": "What is the only two-digit prime palindrome?",
+    "check": "11 times 101 = 1111 and 11 times 181 = 1991.",
+    "diagnostic": {
+      "question": "Which step in counting the years needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two digits",
+          "task": "Which two-digit palindromes are prime?",
+          "card": "palindromes"
+        },
+        "recognition": {
+          "label": "Other factor",
+          "task": "Write a year 1bb1 as 11 times a number.",
+          "card": "divisibility-rules"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "For which b is this number a prime palindrome?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which years between 2000 and 3000 have both properties?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-18": {
+    "practiceCard": "complex-basics",
+    "insight": "Multiply with z = x + iy.",
+    "check": "z = 3 - 4i: (3 + 4i)(3 - 4i) = 25.",
+    "diagnostic": {
+      "question": "Which step in finding the shape needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "Find the imaginary part of the product.",
+          "card": "complex-basics"
+        },
+        "carelessness": {
+          "label": "Shape",
+          "task": "Which graph has this equation?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is S if the product should be purely imaginary?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-19": {
+    "practiceCard": "coordinate-bash",
+    "insight": "Put C at the origin.",
+    "check": "3 + 48/5 = 63/5 and 63 + 65 = 128.",
+    "diagnostic": {
+      "question": "Which step in finding m + n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Place",
+          "task": "Choose coordinates for A, B and C."
+        },
+        "recognition": {
+          "label": "Point D",
+          "task": "Turn the direction of AB by a right angle.",
+          "card": "coordinate-bash"
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "Find DE and DB."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is BE?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-20": {
+    "practiceCard": "sum-zero-identities",
+    "insight": "The bracket on the right is the sum of the two on the left.",
+    "check": "x = 1: (-2)^3 + 2^3 = 0 and 4 + 2 - 6 = 0.",
+    "diagnostic": {
+      "question": "Which step in adding the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Name",
+          "task": "Give the two brackets on the left names. What is the bracket on the right?"
+        },
+        "recognition": {
+          "label": "Expand",
+          "task": "When is p^3 + q^3 = (p + q)^3?",
+          "card": "sum-zero-identities"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve the three cases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the solutions if 6 is replaced by 5 and 4 by 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-21": {
+    "practiceCard": "functional-substitution",
+    "insight": "Solve s = x/(x - 1) for x.",
+    "check": "s = 2 gives x = 2, and f(2) = 1/2 = 1 - 1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Name",
+          "task": "Call the inside of f by s and solve for x.",
+          "card": "functional-substitution"
+        },
+        "recognition": {
+          "label": "Rule",
+          "task": "Write f(s)."
+        },
+        "carelessness": {
+          "label": "Trigonometry",
+          "task": "Put in the secant.",
+          "card": "pythagorean-identities"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(csc^2 of the angle)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-22": {
+    "practiceCard": "homothety-monge",
+    "insight": "How do the radii compare if PB = 2 PA?",
+    "check": "9 times 2 - 2 = 16.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Radii",
+          "task": "How do the two radii compare?",
+          "card": "homothety-monge"
+        },
+        "recognition": {
+          "label": "Center",
+          "task": "How far is P from the center of the small circle?"
+        },
+        "carelessness": {
+          "label": "Right triangle",
+          "task": "Use the radius to A.",
+          "card": "tangent-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the large circle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-23": {
+    "practiceCard": "coordinate-bash",
+    "insight": "Put A at the origin.",
+    "check": "I = (0.8, 0.4) and H = (4/3, 2/3) both lie on y = x/2.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Place",
+          "task": "Choose coordinates and write the lines.",
+          "card": "coordinate-bash"
+        },
+        "recognition": {
+          "label": "Points",
+          "task": "Find I and H."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Find the area from the four corners.",
+          "card": "shoelace-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of triangle AEI?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-24": {
+    "practiceCard": "rotation-90",
+    "insight": "Where does the point (x, y) go under the rotation?",
+    "check": "(10, 1) goes to (-1, 10), and 10^1 = 10.",
+    "diagnostic": {
+      "question": "Which step in finding the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rotate",
+          "task": "Where does a point (x, y) go?",
+          "card": "rotation-90"
+        },
+        "recognition": {
+          "label": "Points",
+          "task": "Which points does the new graph have?"
+        },
+        "carelessness": {
+          "label": "Equation",
+          "task": "Write y in terms of x.",
+          "card": "inverse-function-properties"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the graph after another turn by 90 degrees?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-25": {
+    "practiceCard": "triangular-numbers",
+    "insight": "Factor each top and bottom.",
+    "check": "P_2 = 3/2 and 6/4 = 3/2.",
+    "diagnostic": {
+      "question": "Which step in finding the closest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor T_k and T_k - 1.",
+          "card": "triangular-numbers"
+        },
+        "recognition": {
+          "label": "Cancel",
+          "task": "What is left of the long product?",
+          "card": "telescoping"
+        },
+        "carelessness": {
+          "label": "Value",
+          "task": "Put in n = 1991."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which number does P_n come close to when n grows?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-26": {
+    "practiceCard": "divisibility-rules",
+    "insight": "The fifth digit must be 5, and every second digit is even.",
+    "check": "1236 = 4 times 309 and 12365 = 5 times 2473.",
+    "diagnostic": {
+      "question": "Which step in counting the cute integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Easy places",
+          "task": "Where are the 5 and the even digits?"
+        },
+        "recognition": {
+          "label": "Three digits",
+          "task": "What does the rule for 3 say about the second digit?",
+          "card": "divisibility-rules"
+        },
+        "carelessness": {
+          "label": "Four digits",
+          "task": "Which fourth digits are possible?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many cute 4-digit integers are there?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-27": {
+    "practiceCard": "rationalizing",
+    "insight": "Multiply x + root by x - root.",
+    "check": "5.05^2 = 25.5025.",
+    "diagnostic": {
+      "question": "Which step in finding the second value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fraction",
+          "task": "What is the fraction in the condition equal to?",
+          "card": "rationalizing"
+        },
+        "recognition": {
+          "label": "Find x",
+          "task": "Which two numbers do you add to find x?"
+        },
+        "carelessness": {
+          "label": "Second",
+          "task": "Use the same idea for the second expression."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the second value if the 20 is replaced by 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-28": {
+    "practiceCard": "invariants-coloring",
+    "insight": "How does the number of white marbles change in each move?",
+    "check": "100 - 2 times 49 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the possible contents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "White",
+          "task": "How does each move change the number of white marbles?",
+          "card": "invariants-coloring"
+        },
+        "recognition": {
+          "label": "Exclude",
+          "task": "Which choices are impossible?"
+        },
+        "carelessness": {
+          "label": "Reach",
+          "task": "Show a way to reach the choice that is left."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can the urn hold 1 black and 2 white marbles at some time?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-29": {
+    "practiceCard": "perpendicular-bisector-locus",
+    "insight": "The fold keeps lengths: PA' = PA and QA' = QA.",
+    "check": "3 - 8/5 = 7/5 and 3 - 5/4 = 7/4.",
+    "diagnostic": {
+      "question": "Which step in finding PQ needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fold",
+          "task": "Which lengths are equal?",
+          "card": "perpendicular-bisector-locus"
+        },
+        "recognition": {
+          "label": "P and Q",
+          "task": "Find BP and CQ from the triangles at B and C.",
+          "card": "law-of-cosines"
+        },
+        "carelessness": {
+          "label": "Crease",
+          "task": "Use the triangle APQ."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is AA'?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1991-ahsme-30": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Write the condition with powers of 2.",
+    "check": "2^100 + 2^100 + 2^101 = 2^102.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest common part needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers",
+          "task": "Write the condition with powers of 2."
+        },
+        "recognition": {
+          "label": "Sizes",
+          "task": "How large must C and the union be?"
+        },
+        "carelessness": {
+          "label": "Missing",
+          "task": "How many elements can be missing in at least one set?",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest possible size of the common part?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-1": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Simplify each side first.",
+    "check": "x = 8: 2/2 = 1 and 4/4 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Simplify",
+          "task": "Write each side as a simple fraction."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Multiply across and take the roots.",
+          "card": "setting-up-proportions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x if the 4 on the right is replaced by 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-2": {
+    "practiceCard": "exponent-laws",
+    "insight": "What does a negative exponent do to a fraction?",
+    "check": "The square root of 2 to the 4th power is 4.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Turn over",
+          "task": "Remove the minus sign.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Base 2",
+          "task": "Write 4 as a power of 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is (1/9)^(-1/4)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-5": {
+    "practiceCard": "exponent-laws",
+    "insight": "Take the sixth power of every number.",
+    "check": "216 times 5 = 1080 is the largest of 30, 1080, 750, 150, 180.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Power",
+          "task": "Which power removes all the roots?",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Find the five powers and compare."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which of the five numbers is the second largest?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-6": {
+    "practiceCard": "common-tangent-lengths",
+    "insight": "What does a line at the distance 2 from A have to do with a circle?",
+    "check": "2 + 3 = 5.",
+    "diagnostic": {
+      "question": "Which step in counting the lines needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Circles",
+          "task": "Which circles must the line touch?"
+        },
+        "recognition": {
+          "label": "Position",
+          "task": "How do these two circles lie?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many lines touch both circles?",
+          "card": "common-tangent-lengths"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many lines are there if A and B are 6 units apart?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-7": {
+    "practiceCard": "triangle-inequality",
+    "insight": "Which whole numbers can be the sides?",
+    "check": "The height on the side 2 is sqrt(9 - 1) = 2 sqrt(2).",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "Which three sides are possible?",
+          "card": "triangle-inequality"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Find the area from the sides.",
+          "card": "herons-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many triangles with whole-number sides have perimeter 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-8": {
+    "practiceCard": "absolute-value-rules",
+    "insight": "Think of distances on the number line.",
+    "check": "x = 2.5: 0.5 + 0.5 = 1.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distances",
+          "task": "What do the two absolute values mean?",
+          "card": "absolute-value-rules"
+        },
+        "carelessness": {
+          "label": "Between",
+          "task": "What is the sum for x between 2 and 3?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many solutions are there if the 1 is replaced by 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-10": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "At most three faces can be seen at once.",
+    "check": "11^3 - 10^3 = 331.",
+    "diagnostic": {
+      "question": "Which step in counting the cubes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Faces",
+          "task": "How many faces can be seen, and how many squares do they have?"
+        },
+        "recognition": {
+          "label": "Edges",
+          "task": "Which cubes are counted twice?",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Corner",
+          "task": "What happens with the corner cube?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many unit cubes can be seen of a 5 by 5 by 5 cube?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-11": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Put the divisors in pairs.",
+    "check": "9 has the divisors 1, 3, 9.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "When is one divisor left without a partner?",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count these numbers below 50."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many such integers are there below 1000?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-12": {
+    "practiceCard": "functional-substitution",
+    "insight": "Find the inner value first.",
+    "check": "2 times sqrt(2)/2 = sqrt(2), and f(0) = -sqrt(2).",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Inside",
+          "task": "Find f at the square root of 2.",
+          "card": "functional-substitution"
+        },
+        "carelessness": {
+          "label": "Outside",
+          "task": "Put this into f again and solve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a if the outer value should be 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-13": {
+    "practiceCard": "arithmetic-series",
+    "insight": "What are X and S after n rounds?",
+    "check": "99 times 103 = 10197.",
+    "diagnostic": {
+      "question": "Which step in finding the printed value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rounds",
+          "task": "Which values does X take?"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "Write S after n rounds.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Stop",
+          "task": "When is S at least 10000 for the first time?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is printed if the limit is 1000?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-14": {
+    "practiceCard": "two-tangents-angle",
+    "insight": "How large is the angle between a tangent and BC?",
+    "check": "Angle D = 180/7 degrees and angle ABC = 360/7 degrees.",
+    "diagnostic": {
+      "question": "Which step in finding the angle x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tangents",
+          "task": "Write angle D with x.",
+          "card": "two-tangents-angle"
+        },
+        "recognition": {
+          "label": "Base angle",
+          "task": "Write angle ABC with x.",
+          "card": "inscribed-angle-theorem"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Use the condition and turn degrees into radians."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x if angle ABC equals angle D?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-15": {
+    "practiceCard": "add-all-equations",
+    "insight": "Add all four sums.",
+    "check": "269 - 222 = 47, 61, 72, 89 have the sum 269.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add",
+          "task": "What do you get when you add all four sums?",
+          "card": "add-all-equations"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Which sum misses the largest number?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-16": {
+    "practiceCard": "handshakes-diagonals",
+    "insight": "Count man with man and man with woman.",
+    "check": "325 - 78 - 13 = 234.",
+    "diagnostic": {
+      "question": "Which step in counting the handshakes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Men",
+          "task": "How many handshakes are there between two men?",
+          "card": "handshakes-diagonals"
+        },
+        "recognition": {
+          "label": "Mixed",
+          "task": "How many are there between a man and a woman?"
+        },
+        "carelessness": {
+          "label": "Total",
+          "task": "Add, or check by taking away from all pairs.",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many handshakes would there be with 10 couples?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-17": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Choose the digits first; then the order is fixed.",
+    "check": "84 + 120 = 204.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Increasing",
+          "task": "Which digits can be used in increasing order?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Decreasing",
+          "task": "Which digits can be used in decreasing order?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Can a number be in both groups?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many four-digit numbers have this property?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-19": {
+    "practiceCard": "reduce-divisibility-constant",
+    "insight": "Divide N^2 + 7 by N + 4 and look at the remainder.",
+    "check": "N = 19: 368/23 = 16.",
+    "diagnostic": {
+      "question": "Which step in counting the values of N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Remainder",
+          "task": "Which fixed number must a common divisor divide?",
+          "card": "reduce-divisibility-constant"
+        },
+        "recognition": {
+          "label": "Condition",
+          "task": "For which N do both numbers have this divisor?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many such N are there up to 1990?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How does the fraction (N^2 + 9)/(N + 4) behave?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-22": {
+    "practiceCard": "de-moivre",
+    "insight": "Write -64 with a radius and an angle.",
+    "check": "The two solutions are sqrt(3) + i and sqrt(3) - i, and 3 + 1 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles",
+          "task": "Which angles do the six solutions have?",
+          "card": "de-moivre"
+        },
+        "recognition": {
+          "label": "Choose",
+          "task": "Which solutions have a positive real part?",
+          "card": "roots-of-unity"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Multiply them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product of all six solutions?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-23": {
+    "practiceCard": "change-of-base",
+    "insight": "The two logarithms are reciprocals of each other.",
+    "check": "24 times 2 times 3 = 144 and (2 + 24)/2 = 13.",
+    "diagnostic": {
+      "question": "Which step in finding the average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reciprocal",
+          "task": "Call one logarithm t and write the other with t.",
+          "card": "change-of-base"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Find t and compare x with y."
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "Use xy = 144."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average if xy = 81?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-24": {
+    "practiceCard": "weighted-average",
+    "insight": "Compare the distances of the group averages from the total average.",
+    "check": "(2 times 71 + 8 times 81)/10 = 79.",
+    "diagnostic": {
+      "question": "Which step in finding the average of the girls needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Schools",
+          "task": "What is the ratio of boys to girls in each school?",
+          "card": "weighted-average"
+        },
+        "recognition": {
+          "label": "Boys",
+          "task": "What is the ratio of the boys in the two schools?"
+        },
+        "carelessness": {
+          "label": "Girls",
+          "task": "Choose numbers that fit and average the girls."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average of all students at the two schools?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-25": {
+    "practiceCard": "space-diagonal",
+    "insight": "Where are the centers of a corner sphere and of the middle sphere?",
+    "check": "r is about 0.232; sqrt(3) times 0.268 = 0.464 = 2r.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Centers",
+          "task": "Where is the center of a corner sphere?",
+          "card": "space-diagonal"
+        },
+        "recognition": {
+          "label": "Touch",
+          "task": "How far apart are the centers of two spheres that touch?",
+          "card": "tangent-circles"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve for r."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius if the cube has the side 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-28": {
+    "practiceCard": "incircle-tangent-lengths",
+    "insight": "Name the tangent lengths at the four corners.",
+    "check": "38.5 times 58.5 = 2252.25 = 31.5 times 71.5.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tangents",
+          "task": "Write the four sides with tangent lengths.",
+          "card": "incircle-tangent-lengths"
+        },
+        "recognition": {
+          "label": "Circle",
+          "task": "What does the outer circle say about opposite angles?"
+        },
+        "concept": {
+          "label": "Similar",
+          "task": "Which right triangles are similar, and what follows?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Find the tangent lengths and the difference."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius of the inscribed circle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-29": {
+    "practiceCard": "odd-part-chains",
+    "insight": "Put each number into a chain m, 3m, 9m, and so on.",
+    "check": "1 + 1 + 6 + 14 + 45 = 67 chains, one for each number not divisible by 3.",
+    "diagnostic": {
+      "question": "Which step in finding the largest size needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Chains",
+          "task": "Which numbers can be in conflict with each other?",
+          "card": "odd-part-chains"
+        },
+        "recognition": {
+          "label": "One chain",
+          "task": "How many members of a chain can be chosen?"
+        },
+        "concept": {
+          "label": "Lengths",
+          "task": "How many chains are there of each length?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the best numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest size if no member is 2 times another?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1990-ahsme-30": {
+    "practiceCard": "linear-recurrence",
+    "insight": "Find a rule that gives each term from the two before it.",
+    "check": "R_2 = 17, R_3 = 99, R_4 = 577, R_5 = 3363, R_6 = 19601.",
+    "diagnostic": {
+      "question": "Which step in finding the units digit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rule",
+          "task": "Write R_(n+2) with the two terms before it.",
+          "card": "linear-recurrence"
+        },
+        "recognition": {
+          "label": "Digits",
+          "task": "Write the units digits until they repeat.",
+          "card": "cycle-hunting"
+        },
+        "carelessness": {
+          "label": "Place",
+          "task": "Which place in the cycle has 12345?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the units digit of R_1000?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1989-ahsme-2": {
+    "practiceCard": "pythagorean-triples",
+    "insight": "Add under the root first.",
+    "check": "16 + 9 = 25 and 9 times 16 = 144.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add",
+          "task": "Add the two fractions."
+        },
+        "carelessness": {
+          "label": "Root",
+          "task": "Take the root of the top and the bottom.",
+          "card": "pythagorean-triples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value for 1/25 + 1/144?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1989-ahsme-6": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "Where does the line meet the axes?",
+    "check": "a = 1, b = 3: the legs are 6 and 2, and the area is 6.",
+    "diagnostic": {
+      "question": "Which step in finding ab needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Intercepts",
+          "task": "Where does the line meet the axes?"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Write the area with the two legs.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is ab if the area is 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1989-ahsme-7": {
+    "practiceCard": "median-to-hypotenuse",
+    "insight": "M is the midpoint of the hypotenuse of a right triangle.",
+    "check": "MH = MC, so the angles at H and C are equal.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right triangle",
+          "task": "Which right triangle has the hypotenuse AC?"
+        },
+        "recognition": {
+          "label": "Median",
+          "task": "How long is MH compared with MC?",
+          "card": "median-to-hypotenuse"
+        },
+        "carelessness": {
+          "label": "Angle",
+          "task": "Which angles are equal in triangle MHC?",
+          "card": "angle-chasing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is angle AMH?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1989-ahsme-9": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Which letter is the last one?",
+    "check": "25 times 24 / 2 = 300.",
+    "diagnostic": {
+      "question": "Which step in counting the monograms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Last",
+          "task": "What is the last initial?"
+        },
+        "carelessness": {
+          "label": "Choose",
+          "task": "How many pairs of other letters are there, and how many orders?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many monograms are possible for the last name Young?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1989-ahsme-10": {
+    "practiceCard": "cycle-hunting",
+    "insight": "Find the first few terms.",
+    "check": "a = 1: 1, -1/2, -2, 1.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Terms",
+          "task": "Find the next three terms."
+        },
+        "recognition": {
+          "label": "Cycle",
+          "task": "After how many terms does the sequence repeat?",
+          "card": "cycle-hunting"
+        },
+        "carelessness": {
+          "label": "Choose",
+          "task": "Which choice has the right remainder?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product of the first 18 terms?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1989-ahsme-11": {
+    "practiceCard": "working-backwards",
+    "insight": "Start with d and use that all numbers are integers.",
+    "check": "2 times 1184 - 1 = 2367.",
+    "diagnostic": {
+      "question": "Which step in finding the largest a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Start",
+          "task": "What is the largest d?"
+        },
+        "recognition": {
+          "label": "Steps",
+          "task": "How large can c, b and a be?",
+          "card": "working-backwards"
+        },
+        "carelessness": {
+          "label": "Reach",
+          "task": "Do these numbers satisfy all conditions?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest a if d < 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1989-ahsme-14": {
+    "practiceCard": "double-angle",
+    "insight": "Write the tangent of the half angle with sine and cosine of 10.",
+    "check": "In degrees: 5.6713 + 0.0875 = 5.7588 = 1/0.17365.",
+    "diagnostic": {
+      "question": "Which step in simplifying the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Half angle",
+          "task": "Write tan 5 with sine and cosine of 10.",
+          "card": "double-angle"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the two fractions."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is cot 10 - cot 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1989-ahsme-15": {
+    "practiceCard": "stewarts-theorem",
+    "insight": "Drop the altitude from B to AC.",
+    "check": "19/3 + 8/3 = 27/3 = 9.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Altitude",
+          "task": "Where does the altitude from B meet AD?"
+        },
+        "recognition": {
+          "label": "Two triangles",
+          "task": "Write the squared height in two ways."
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "Find AD and DC.",
+          "card": "stewarts-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is the altitude from B?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1989-ahsme-16": {
+    "practiceCard": "lattice-points-gcd",
+    "insight": "Find the smallest step along the line with whole numbers.",
+    "check": "(3, 17), (18, 105), (33, 193), (48, 281).",
+    "diagnostic": {
+      "question": "Which step in counting the lattice points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Differences",
+          "task": "How far do x and y change?"
+        },
+        "recognition": {
+          "label": "Step",
+          "task": "What is the greatest common divisor of the two changes?",
+          "card": "lattice-points-gcd"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many points are there for that many steps?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is (13, 76) on the segment?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1989-ahsme-17": {
+    "practiceCard": "linear-elimination",
+    "insight": "Write both perimeters with the side of the square.",
+    "check": "d = 664: s = 3 and 3 times 667 - 12 = 1989.",
+    "diagnostic": {
+      "question": "Which step in counting the impossible values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write the condition with s and d.",
+          "card": "linear-elimination"
+        },
+        "recognition": {
+          "label": "Positive",
+          "task": "What must be true for s?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Which positive integers d do not work?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the side of the triangle for d = 700?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1989-ahsme-18": {
+    "practiceCard": "rationalizing",
+    "insight": "What is the product of root + x and root - x?",
+    "check": "x = 3/4: 2 - 1/2 = 3/2.",
+    "diagnostic": {
+      "question": "Which step in finding the set needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fraction",
+          "task": "Write the fraction without a root below.",
+          "card": "rationalizing"
+        },
+        "recognition": {
+          "label": "Simplify",
+          "task": "What is left of the expression?"
+        },
+        "carelessness": {
+          "label": "Rational",
+          "task": "When is that a rational number?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which x is x + sqrt(x^2 + 1) + its reciprocal rational?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1989-ahsme-20": {
+    "practiceCard": "floor-basics",
+    "insight": "Turn both floor conditions into intervals for x.",
+    "check": "12.1^2 = 146.41.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Given",
+          "task": "Which x fit the first condition?",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Event",
+          "task": "Which x fit the second condition?"
+        },
+        "carelessness": {
+          "label": "Lengths",
+          "task": "Divide the lengths.",
+          "card": "geometric-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the second floor is 125?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1989-ahsme-22": {
+    "practiceCard": "constructive-counting",
+    "insight": "Choose which two attributes are different.",
+    "check": "1 + 9 + 29 + 39 + 18 = 96 blocks for 0, 1, 2, 3 and 4 differences.",
+    "diagnostic": {
+      "question": "Which step in counting the blocks needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Others",
+          "task": "How many other values does each attribute have?"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "Which two attributes differ, and in how many ways?",
+          "card": "constructive-counting"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the six products."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many blocks differ in exactly one way?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1989-ahsme-24": {
+    "practiceCard": "casework-method",
+    "insight": "Sort by the number of females and where they sit.",
+    "check": "(0,5), (2,5), (4,5), (3,4), (4,3), (5,4), (5,2), (5,0).",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Few females",
+          "task": "Find f and m for no female and for one female.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Two females",
+          "task": "Does it matter whether they sit side by side?"
+        },
+        "carelessness": {
+          "label": "Exchange",
+          "task": "What changes when all males and females are exchanged?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there with four people?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1989-ahsme-27": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Fix the sum x + y.",
+    "check": "For n = 17: 1 + 2 + 3 + 4 + 5 + 6 + 7 = 28.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "How many pairs (x, y) have the sum s?",
+          "card": "stars-and-bars"
+        },
+        "recognition": {
+          "label": "Limit",
+          "task": "How large can s be?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "When is the total 28?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many solutions are there for n = 20?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1989-ahsme-28": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "What is the product of the two possible tangents?",
+    "check": "The angles are about 1.4588, 0.1120, 4.6004 and 3.2536, with the sum 9.4248 = 3 pi.",
+    "diagnostic": {
+      "question": "Which step in adding the roots needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tangents",
+          "task": "What are the sum and the product of the two tangents?",
+          "card": "vietas-quadratic"
+        },
+        "recognition": {
+          "label": "Angles",
+          "task": "How do the two angles in the first quadrant fit together?",
+          "card": "inverse-trig-identities"
+        },
+        "carelessness": {
+          "label": "All roots",
+          "task": "Find all four solutions and add."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the roots of tan^2 x - 9 tan x - 1 = 0 between 0 and 2 pi?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1989-ahsme-29": {
+    "practiceCard": "roots-of-unity-filter",
+    "insight": "Look at the powers of 1 + i.",
+    "check": "For 3 in place of 99: 1 - 3 = -2 and (1 + i)^3 = -2 + 2i.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Binomial",
+          "task": "Which power has these terms as its real part?",
+          "card": "roots-of-unity-filter"
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "What is (1 + i)^2?"
+        },
+        "carelessness": {
+          "label": "Power",
+          "task": "Find the power and its real part.",
+          "card": "de-moivre"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum with the odd numbers 2k + 1 in place of 2k?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1989-ahsme-30": {
+    "practiceCard": "indicator-variables",
+    "insight": "Look at one pair of neighboring places at a time.",
+    "check": "With 1 boy and 1 girl: 1 place and 1 pair of 1, so the average is 1.",
+    "diagnostic": {
+      "question": "Which step in finding the average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Places",
+          "task": "How many pairs of neighboring places are there?"
+        },
+        "recognition": {
+          "label": "One place",
+          "task": "What is the probability of a boy and a girl there?",
+          "card": "indicator-variables"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the probabilities."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average with 10 boys and 10 girls?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-1": {
+    "practiceCard": "factor-pair-counting",
+    "insight": "Take a square factor out of each root.",
+    "check": "2.828 + 4.243 = 7.071 = 5 times 1.4142.",
+    "diagnostic": {
+      "question": "Which step in simplifying the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "Which square factor is in 8, and which in 18?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the equal roots."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the root of 50 minus the root of 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-2": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Which sides belong together?",
+    "check": "5/3 = (20/3)/4.",
+    "diagnostic": {
+      "question": "Which step in finding YZ needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Which side of XYZ belongs to BC?"
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "Use the ratio XY to AB.",
+          "card": "similar-figures-ratios"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is XZ if AC = 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-3": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Which parts are covered twice?",
+    "check": "4 times 10 - 4 = 36.",
+    "diagnostic": {
+      "question": "Which step in finding the covered area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Total",
+          "task": "What is the area of all strips together?",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "Overlap",
+          "task": "How large is the area that is counted twice?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How much area is covered if the strips are 2 wide?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-5": {
+    "practiceCard": "comparing-coefficients",
+    "insight": "Compare the constant terms.",
+    "check": "(x + 2)(x + 3) = x^2 + 5x + 6.",
+    "diagnostic": {
+      "question": "Which step in finding c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Constant",
+          "task": "What does the constant term say about b?"
+        },
+        "carelessness": {
+          "label": "Coefficient",
+          "task": "What is the coefficient of x?",
+          "card": "comparing-coefficients"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is c if the 6 is replaced by -6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-6": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "How large is each angle if all four are equal?",
+    "check": "360/4 = 90.",
+    "diagnostic": {
+      "question": "Which step in finding the right word needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles",
+          "task": "How large are four equal angles?",
+          "card": "polygon-angle-sums"
+        },
+        "carelessness": {
+          "label": "Name",
+          "task": "What is a parallelogram with these angles called?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which word fits a parallelogram with four equal sides?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-10": {
+    "practiceCard": "rounding-ranges",
+    "insight": "Find the smallest and the largest possible C.",
+    "check": "2.43553 and 2.44177 both round to 2.44.",
+    "diagnostic": {
+      "question": "Which step in finding the best announced value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Range",
+          "task": "Between which numbers does C lie?",
+          "card": "rounding-ranges"
+        },
+        "recognition": {
+          "label": "Two decimals",
+          "task": "What do both ends round to?"
+        },
+        "carelessness": {
+          "label": "Three decimals",
+          "task": "Do both ends round to the same number?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What could be announced if the error were at most 0.0001?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-12": {
+    "practiceCard": "casework-method",
+    "insight": "How many pairs give the sum 10?",
+    "check": "9 + 9 times 8 = 81.",
+    "diagnostic": {
+      "question": "Which step in finding the most likely digit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Zero",
+          "task": "Which sums end in 0, and how many pairs are there?"
+        },
+        "carelessness": {
+          "label": "Other digits",
+          "task": "Which sums end in another digit, and how many pairs?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability of the units digit 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-13": {
+    "practiceCard": "pythagorean-identities",
+    "insight": "Write the product with the cosine only.",
+    "check": "sin^2 = 9/10, cos^2 = 1/10, and the root of 9/100 is 3/10.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Replace",
+          "task": "Write the product with the cosine only."
+        },
+        "carelessness": {
+          "label": "Square",
+          "task": "Find the square of the cosine.",
+          "card": "pythagorean-identities"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product if sin x = 2 cos x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-14": {
+    "practiceCard": "generalized-binomial-series",
+    "insight": "Write out the factors in both tops.",
+    "check": "For 1 in place of 100: -1/2 divided by 1/2 is -1 = -(2 - 1).",
+    "diagnostic": {
+      "question": "Which step in finding the quotient needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors",
+          "task": "What are the first and the last factor in each top?",
+          "card": "generalized-binomial-series"
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "Which factors are left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the quotient for 50 in place of 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-15": {
+    "practiceCard": "polynomial-division",
+    "insight": "What does the other factor look like?",
+    "check": "(x^2 - x - 1)(x - 1) = x^3 - 2x^2 + 1.",
+    "diagnostic": {
+      "question": "Which step in finding b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Other factor",
+          "task": "Which first and last coefficient must it have?",
+          "card": "polynomial-division"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Multiply out and compare.",
+          "card": "comparing-coefficients"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the three roots of the polynomial?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-17": {
+    "practiceCard": "casework-method",
+    "insight": "Which signs can x and y have?",
+    "check": "32/5 + 32/5 - 14/5 = 10 and 32/5 + 14/5 + 14/5 = 12.",
+    "diagnostic": {
+      "question": "Which step in finding x + y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sign of x",
+          "task": "What happens if x is not positive?"
+        },
+        "recognition": {
+          "label": "Sign of y",
+          "task": "What happens if y is not negative?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve the system for the signs that are left.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x + y if both right sides are 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-18": {
+    "practiceCard": "constructive-counting",
+    "insight": "How many games are there?",
+    "check": "2 times 2 times 2 times 2 = 16.",
+    "diagnostic": {
+      "question": "Which step in counting the orders needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Games",
+          "task": "How many games are played, and how many results has each?"
+        },
+        "carelessness": {
+          "label": "Orders",
+          "task": "Do different results give different orders?",
+          "card": "constructive-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many orders are there with the top 7 bowlers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-19": {
+    "practiceCard": "useful-factorizations",
+    "insight": "Which part do both brackets share?",
+    "check": "a = b = x = y = 1: (4 + 4)/2 = 4 = (1 + 1)^2.",
+    "diagnostic": {
+      "question": "Which step in simplifying the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Common part",
+          "task": "Which terms do both brackets share?"
+        },
+        "recognition": {
+          "label": "Rest",
+          "task": "Factor the two terms that are left."
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "Divide and recognize the square.",
+          "card": "useful-factorizations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value for a = 2 and b = x = y = 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-21": {
+    "practiceCard": "complex-basics",
+    "insight": "The absolute value is a real number.",
+    "check": "-15 + 17 = 2 and 15^2 + 8^2 = 17^2.",
+    "diagnostic": {
+      "question": "Which step in finding the squared absolute value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parts",
+          "task": "What do the imaginary parts say?",
+          "card": "complex-basics"
+        },
+        "recognition": {
+          "label": "Real part",
+          "task": "Write the equation for the real part."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve and check the sign."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is z if the right side is 2 + 4i?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-23": {
+    "practiceCard": "triangle-inequality",
+    "insight": "Look at the two faces with the edge 41.",
+    "check": "36 - 27 = 9 > 7.",
+    "diagnostic": {
+      "question": "Which step in finding CD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Faces at AB",
+          "task": "Which pairs of edges can go with 41?",
+          "card": "triangle-inequality"
+        },
+        "recognition": {
+          "label": "Left over",
+          "task": "Which numbers are possible for CD?"
+        },
+        "carelessness": {
+          "label": "Faces at CD",
+          "task": "Test each number.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which edge meets AB at A if BC = 27?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-24": {
+    "practiceCard": "pitots-theorem",
+    "insight": "Compare the sum of the legs with the sum of the bases.",
+    "check": "16 - 1.2 times 10 = 4 and 10 + 10 = 16 + 4.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Leg",
+          "task": "Write the height and the short base with the leg."
+        },
+        "recognition": {
+          "label": "Circle",
+          "task": "What does the inscribed circle say about the sides?",
+          "card": "pitots-theorem"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Find the area.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius of the circle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-25": {
+    "practiceCard": "weighted-average",
+    "insight": "Find the ratio of the group sizes from the averages.",
+    "check": "3 + 4 + 5 = 12 and 12 times 34 = 408 = 111 + 92 + 205.",
+    "diagnostic": {
+      "question": "Which step in finding the total average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "X and Y",
+          "task": "What is the ratio of their sizes?",
+          "card": "weighted-average"
+        },
+        "recognition": {
+          "label": "X and Z",
+          "task": "What is the ratio of their sizes?"
+        },
+        "carelessness": {
+          "label": "All",
+          "task": "Take fitting numbers and find the average."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why does the last column not have to be used?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-28": {
+    "practiceCard": "binomial-probability",
+    "insight": "Test the values 2/5 and 3/5.",
+    "check": "72/3125 = 0.02304 lies between 64/3125 and 108/3125.",
+    "diagnostic": {
+      "question": "Which step in deciding about p needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Formula",
+          "task": "Write w with p.",
+          "card": "binomial-probability"
+        },
+        "recognition": {
+          "label": "Test",
+          "task": "Which of the simple values fits?"
+        },
+        "carelessness": {
+          "label": "Between",
+          "task": "Is there a second value of p?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which p is w the largest?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1988-ahsme-30": {
+    "practiceCard": "trig-substitution",
+    "insight": "Put x = 4 sin^2 of an angle.",
+    "check": "For the angle 30 degrees: x = 1, f(1) = 3, f(3) = 3.",
+    "diagnostic": {
+      "question": "Which step in counting the starting values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Replace",
+          "task": "Write x as 4 times a squared sine.",
+          "card": "trig-substitution"
+        },
+        "recognition": {
+          "label": "One step",
+          "task": "What does f do to the angle?"
+        },
+        "concept": {
+          "label": "Repeat",
+          "task": "Which angles give only finitely many values?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many different starting values are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sequence for the angle pi/5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-1": {
+    "practiceCard": "comparing-coefficients",
+    "insight": "Multiply each term by each term.",
+    "check": "x = 2: 5 times (-7) = -35 and 1 + 4 - 8 - 32 = -35.",
+    "diagnostic": {
+      "question": "Which step in multiplying out needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Products",
+          "task": "Write the four products."
+        },
+        "carelessness": {
+          "label": "Order",
+          "task": "Put the powers in order."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the coefficient of x^5 in (1 + x^2)^2 (1 - x^3)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-2": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "What kind of triangle is DBE?",
+    "check": "9 - 2 + 1 = 8.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small triangle",
+          "task": "How long is DE?",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "Perimeter",
+          "task": "Add the four sides."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the perimeter if DB = EB = 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-3": {
+    "practiceCard": "divisibility-rules",
+    "insight": "List the ten numbers that end in 7.",
+    "check": "7, 17, 37, 47, 67, 97.",
+    "diagnostic": {
+      "question": "Which step in counting the primes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "List",
+          "task": "Which numbers below 100 end in 7?"
+        },
+        "carelessness": {
+          "label": "Remove",
+          "task": "Which of them are multiples of 3 or 7?",
+          "card": "divisibility-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many primes below 100 end in 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-4": {
+    "practiceCard": "exponent-laws",
+    "insight": "Compare the terms at the same place.",
+    "check": "3.5 / 0.4375 = 8.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Compare",
+          "task": "How many times as large is each term above?",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "What is the whole fraction?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value if the exponents below are -3, -4, -5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-5": {
+    "practiceCard": "mean-median-mode",
+    "insight": "Write 12.5% as a fraction.",
+    "check": "1 + 0 + 4 + 2 + 1 = 8.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fraction",
+          "task": "What fraction is 12.5 percent?"
+        },
+        "carelessness": {
+          "label": "Whole numbers",
+          "task": "For which N are all numbers whole?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the median of the measurements?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-6": {
+    "practiceCard": "angle-chasing",
+    "insight": "Extend AD until it meets BC.",
+    "check": "With x = 30, y = 40, z = 20: w = 90.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Extend",
+          "task": "Draw a line that makes two triangles."
+        },
+        "recognition": {
+          "label": "Outside angles",
+          "task": "Which outside angles do these triangles have?",
+          "card": "angle-chasing"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve for x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is w if x = y = z = 30?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-9": {
+    "practiceCard": "arithmetic-series",
+    "insight": "The number b is the average of x and 2x.",
+    "check": "x = 2: 1, 2, 3, 4.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Middle",
+          "task": "Write b with x.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Back",
+          "task": "Write a with x and divide."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the fifth term in terms of a?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-11": {
+    "practiceCard": "linear-elimination",
+    "insight": "Add the two equations.",
+    "check": "c = 0: x = 5 and y = 3. c = 3/2: x = 2 and y = 0.",
+    "diagnostic": {
+      "question": "Which step in finding the range of c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add",
+          "task": "Which letter disappears when you add?",
+          "card": "linear-elimination"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Write x and y with c."
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "When are both positive?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which c is the solution on the line y = x/2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-12": {
+    "practiceCard": "working-backwards",
+    "insight": "Which letters lie in the pile when letter 4 is typed?",
+    "check": "In (B): 1, 2 come, 2 is typed; 3, 4 come, 4 and 3 are typed; 5 comes and is typed, then 1.",
+    "diagnostic": {
+      "question": "Which step in finding the impossible order needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rule",
+          "task": "In which order do the waiting letters leave the pile?"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Which choice breaks this rule?",
+          "card": "working-backwards"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many orders are possible with three letters?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-13": {
+    "practiceCard": "arithmetic-series",
+    "insight": "What is the average diameter of the circles?",
+    "check": "600 times 6 = 3600, and 3600 cm = 36 m.",
+    "diagnostic": {
+      "question": "Which step in finding the length needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Average",
+          "task": "What is the average diameter?",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Length",
+          "task": "Multiply by the number of circles and by pi.",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How thick is the paper?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-15": {
+    "practiceCard": "sfft",
+    "insight": "Factor the second equation.",
+    "check": "6 times 9 + 9 = 63.",
+    "diagnostic": {
+      "question": "Which step in finding x^2 + y^2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Write the left side as a product with x + y.",
+          "card": "sfft"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "Find x + y."
+        },
+        "carelessness": {
+          "label": "Squares",
+          "task": "Use the sum and the product.",
+          "card": "two-variable-identities"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x^3 + y^3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-16": {
+    "practiceCard": "cryptarithms",
+    "insight": "Where does the counting carry over?",
+    "check": "213, 214, 220 in base 5 follow each other.",
+    "diagnostic": {
+      "question": "Which step in finding the integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One step",
+          "task": "What does VYZ to VYX say about X and Z?"
+        },
+        "recognition": {
+          "label": "Carry",
+          "task": "What does VYX to VVW say about X, W and V?",
+          "card": "cryptarithms"
+        },
+        "carelessness": {
+          "label": "Convert",
+          "task": "Write XYZ in base 10.",
+          "card": "base-conversion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the base-10 value of VYZ?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-17": {
+    "practiceCard": "linear-elimination",
+    "insight": "Write the three sentences with a, b, c, d.",
+    "check": "a = 10, d = 9, b = 3, c = 2: 12 = 12, 13 > 11 and 9 > 5.",
+    "diagnostic": {
+      "question": "Which step in finding the order needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Write",
+          "task": "Turn each sentence into an equation or an inequality."
+        },
+        "recognition": {
+          "label": "Add",
+          "task": "Combine them to compare Ann and Dick.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "Compare Bill, Carol and Dick."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where in the solution is it used that the scores are not negative?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-18": {
+    "practiceCard": "linear-elimination",
+    "insight": "Give the two thicknesses names.",
+    "check": "a = 1, g = 2: A = 8, H = 1, S = 4, M = 3 gives (24 - 4)/2 = 10 = E.",
+    "diagnostic": {
+      "question": "Which step in finding E needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lengths",
+          "task": "Write the length of the shelf in three ways."
+        },
+        "recognition": {
+          "label": "Ratio",
+          "task": "How many algebra books are as thick as one geometry book?",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Replace",
+          "task": "Write E with A, H, S and M."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many geometry books alone would fill the shelf?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-19": {
+    "practiceCard": "rationalizing",
+    "insight": "Multiply by the sum of the two roots.",
+    "check": "8.0623 - 7.9373 = 0.1250, a little more than 0.125.",
+    "diagnostic": {
+      "question": "Which step in finding the closest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "Write the difference with the sum of the roots below.",
+          "card": "rationalizing"
+        },
+        "recognition": {
+          "label": "Estimate",
+          "task": "How large is the sum?",
+          "card": "sqrt-approximation"
+        },
+        "carelessness": {
+          "label": "Side",
+          "task": "Is the sum more or less than 16?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the root of 101 minus the root of 99, about?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-20": {
+    "practiceCard": "log-rules",
+    "insight": "Write the sum as one logarithm.",
+    "check": "tan 30 times tan 60 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Write the sum as the logarithm of a product.",
+          "card": "log-rules"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "Which two tangents multiply to 1?",
+          "card": "reduction-identities"
+        },
+        "carelessness": {
+          "label": "Middle",
+          "task": "Which tangent has no partner?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum if only the angles from 1 to 44 and 46 to 89 are used?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-22": {
+    "practiceCard": "cross-section-method",
+    "insight": "Draw the ball from the side and look for a right triangle.",
+    "check": "5^2 + 12^2 = 13^2.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cut",
+          "task": "What do you see when you cut the ball through its center?",
+          "card": "cross-section-method"
+        },
+        "recognition": {
+          "label": "Triangle",
+          "task": "Which right triangle has the radius as hypotenuse?",
+          "card": "chord-length"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve for the radius."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius if the hole is 24 cm across and 6 cm deep?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-24": {
+    "practiceCard": "comparing-coefficients",
+    "insight": "What do the conditions say about the degree?",
+    "check": "For f(x) = x^2 all three expressions are x^4.",
+    "diagnostic": {
+      "question": "Which step in counting the functions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Degree",
+          "task": "Which degree can f have?"
+        },
+        "recognition": {
+          "label": "First coefficient",
+          "task": "Which leading coefficient is possible?"
+        },
+        "carelessness": {
+          "label": "Others",
+          "task": "Compare the other coefficients.",
+          "card": "comparing-coefficients"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which constant functions satisfy the equations?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-25": {
+    "practiceCard": "shoelace-formula",
+    "insight": "Write the area with the coordinates of C.",
+    "check": "36 times 3 - 15 times 7 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Area",
+          "task": "Write the area with the coordinates x and y of C.",
+          "card": "shoelace-formula"
+        },
+        "recognition": {
+          "label": "Whole number",
+          "task": "Which values can the bracket have?"
+        },
+        "carelessness": {
+          "label": "Reach",
+          "task": "Find a point C that gives the smallest value.",
+          "card": "bezouts-identity"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest area if B = (36, 16)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-26": {
+    "practiceCard": "rounding-ranges",
+    "insight": "Where does the rounding of one of the numbers change?",
+    "check": "0.5 + 0.5 = 1 and 1/2.5 = 2/5.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pieces",
+          "task": "At which values of the first number does something change?",
+          "card": "rounding-ranges"
+        },
+        "recognition": {
+          "label": "Sums",
+          "task": "What is the sum of the rounded numbers in each piece?"
+        },
+        "carelessness": {
+          "label": "Lengths",
+          "task": "Add the good lengths.",
+          "card": "geometric-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the sum is 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-28": {
+    "practiceCard": "complex-basics",
+    "insight": "What is the reciprocal of a number on the unit circle?",
+    "check": "For z^4 + 1 = 0 both sums are 0, and a = 0.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the reciprocals needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reciprocal",
+          "task": "Write 1/z with the conjugate.",
+          "card": "complex-basics"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "What is the sum of the roots?",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "Conjugate",
+          "task": "What is the conjugate of that sum?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What can the number d be?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1987-ahsme-29": {
+    "practiceCard": "working-backwards",
+    "insight": "Is n even or odd? Compare the value with 1.",
+    "check": "1 + 9 + 0 + 5 = 15.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Odd or even",
+          "task": "How does the value show whether n is even or odd?"
+        },
+        "recognition": {
+          "label": "Backward",
+          "task": "Follow the values back to 1.",
+          "card": "working-backwards"
+        },
+        "carelessness": {
+          "label": "Forward",
+          "task": "Follow the places from 1 to n.",
+          "card": "base-conversion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which n is the value 87/19?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-1": {
+    "practiceCard": "working-backwards",
+    "insight": "Simplify each bracket on its own.",
+    "check": "x = 5, y = 2: 8 - (-2) = 10.",
+    "diagnostic": {
+      "question": "Which step in simplifying the expression needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Brackets",
+          "task": "Simplify each big bracket, from the inside out.",
+          "card": "working-backwards"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Subtract the second from the first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the two brackets?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-2": {
+    "practiceCard": "line-forms",
+    "insight": "Read the slope and the y-intercept from the equation.",
+    "check": "(1/2)(2/3) = 1/3 and 2 times 4 = 8.",
+    "diagnostic": {
+      "question": "Which step in finding the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Read",
+          "task": "What are the slope and the intercept of the given line?",
+          "card": "line-forms"
+        },
+        "carelessness": {
+          "label": "Change",
+          "task": "Halve one and double the other."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where do the two lines meet?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-3": {
+    "practiceCard": "angle-chasing",
+    "insight": "Find angle B first.",
+    "check": "90 + 35 + 55 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle B",
+          "task": "How large is angle ABC, and how large is half of it?"
+        },
+        "carelessness": {
+          "label": "Small triangle",
+          "task": "Find the third angle of BDC.",
+          "card": "angle-chasing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is angle ADB?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-4": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Look for a digit sum of 6 and an odd number.",
+    "check": "3 + 3 = 6, but 33/6 is not whole.",
+    "diagnostic": {
+      "question": "Which step in finding the value of n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digit sums",
+          "task": "Which choices have a digit sum divisible by 6?",
+          "card": "divisibility-rules"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Which of them is not divisible by 6?",
+          "card": "settle-with-an-example"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is the statement true with 9 in place of 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-5": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write both roots with the root of 3.",
+    "check": "1.732 - 2.598 = -0.866 and 0.866^2 = 0.75.",
+    "diagnostic": {
+      "question": "Which step in simplifying the square needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sixth root",
+          "task": "Write 27 as a power of 3.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Mixed number",
+          "task": "Write 6 3/4 as one fraction and take the root."
+        },
+        "carelessness": {
+          "label": "Square",
+          "task": "Subtract and square."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the square of the sum of the two roots?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-6": {
+    "practiceCard": "add-all-equations",
+    "insight": "Write r and s with the height, the length and the width.",
+    "check": "(32 + 28)/2 = 30.",
+    "diagnostic": {
+      "question": "Which step in finding the height of the table needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lengths",
+          "task": "Write r and s with the table and the block."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "What disappears when you add them?",
+          "card": "add-all-equations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How much longer than wide is a block?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-7": {
+    "practiceCard": "floor-basics",
+    "insight": "What are the two numbers when x is not an integer?",
+    "check": "x = 2.4: 2 + 3 = 5. x = 2: 2 + 2 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding the solution set needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Integer",
+          "task": "What is the sum if x is an integer?",
+          "card": "floor-basics"
+        },
+        "carelessness": {
+          "label": "Between",
+          "task": "What is the sum if x lies between two integers?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the solution set if the sum is 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-9": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Factor each bracket.",
+    "check": "3/4 times 8/9 = 2/3 = (1/3) times 4/2.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Write each bracket as a product of two fractions.",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Two products",
+          "task": "What is left of each product?",
+          "card": "telescoping"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Multiply the two results."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product up to 1 - 1/100^2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-10": {
+    "practiceCard": "permutations-combinations",
+    "insight": "How many words start with each letter?",
+    "check": "72 + 12 + 2 = 86.",
+    "diagnostic": {
+      "question": "Which step in finding the last letter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First letter",
+          "task": "In which block of 24 is the word?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Second letter",
+          "task": "In which block of 6 is it?"
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "Order the last three letters."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 60th word?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-11": {
+    "practiceCard": "median-to-hypotenuse",
+    "insight": "M is the midpoint of the hypotenuse of triangle AHB.",
+    "check": "BH = 5, AH = 12, and M is 2.5 from AH and 6 above BC: 6.25 + 36 = 42.25 = 6.5^2.",
+    "diagnostic": {
+      "question": "Which step in finding HM needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right triangle",
+          "task": "Which triangle has the hypotenuse AB?"
+        },
+        "carelessness": {
+          "label": "Median",
+          "task": "How long is the median to the hypotenuse?",
+          "card": "median-to-hypotenuse"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far is H from the midpoint of AC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-12": {
+    "practiceCard": "scoring-rules",
+    "insight": "Write one equation for each scoring system.",
+    "check": "75 + 18 = 93 and 30 + 60 - 6 = 84.",
+    "diagnostic": {
+      "question": "Which step in counting the unanswered questions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equations",
+          "task": "Write the number of questions and both scores with c, w and u.",
+          "card": "scoring-rules"
+        },
+        "recognition": {
+          "label": "Remove",
+          "task": "Which two equations remove the wrong answers?",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Find u."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many correct answers did John have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-13": {
+    "practiceCard": "vertex-form",
+    "insight": "Use the form with the vertex.",
+    "check": "x = 2: -2 + 8 - 6 = 0.",
+    "diagnostic": {
+      "question": "Which step in finding abc needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Form",
+          "task": "Write the parabola with its vertex.",
+          "card": "vertex-form"
+        },
+        "recognition": {
+          "label": "Point",
+          "task": "Use the point (2, 0) to find a."
+        },
+        "carelessness": {
+          "label": "Multiply out",
+          "task": "Find b and c."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where else does the parabola meet the x-axis?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-15": {
+    "practiceCard": "weighted-average",
+    "insight": "Which part of the result comes from z?",
+    "check": "1, 2, 6: the true average is 3 and the student gets 3.75.",
+    "diagnostic": {
+      "question": "Which step in comparing the two averages needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Weights",
+          "task": "Write the student's result with x, y and z.",
+          "card": "weighted-average"
+        },
+        "carelessness": {
+          "label": "Difference",
+          "task": "Subtract the true average and look at the sign."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if the student started with y and z?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-16": {
+    "practiceCard": "triangle-similarity",
+    "insight": "Which sides belong together in the two triangles?",
+    "check": "PC = 9, PA = 12, PB = 16: 12/9 = 16/12 = 8/6.",
+    "diagnostic": {
+      "question": "Which step in finding PC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ratios",
+          "task": "Write the three equal ratios.",
+          "card": "triangle-similarity"
+        },
+        "recognition": {
+          "label": "With x",
+          "task": "Write PA and PB with PC."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Use PB = PC + 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is PA?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-17": {
+    "practiceCard": "pigeonhole",
+    "insight": "How many socks can be left without a partner?",
+    "check": "19 + 1 + 1 + 1 = 22 socks give 9 pairs.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Leftover",
+          "task": "How many socks can be without a partner?",
+          "card": "pigeonhole"
+        },
+        "recognition": {
+          "label": "Enough",
+          "task": "Why do 23 socks always give 10 pairs?"
+        },
+        "carelessness": {
+          "label": "Not enough",
+          "task": "Find 22 socks with only 9 pairs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many socks guarantee 20 pairs?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-19": {
+    "practiceCard": "closing-polygon-vectors",
+    "insight": "How far does she walk along the third side?",
+    "check": "6.25 + 6.75 = 13.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Walk",
+          "task": "How long are the three parts of the walk?"
+        },
+        "recognition": {
+          "label": "Coordinates",
+          "task": "Write each part with its x and y change.",
+          "card": "closing-polygon-vectors"
+        },
+        "carelessness": {
+          "label": "Distance",
+          "task": "Add and find the length."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far is she after 6 km?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-20": {
+    "practiceCard": "percent-change",
+    "insight": "The product of x and y stays the same.",
+    "check": "p = 100: y goes down by 50 percent.",
+    "diagnostic": {
+      "question": "Which step in finding the percent decrease needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "By which factor does x grow, and what happens to y?",
+          "card": "percent-change"
+        },
+        "carelessness": {
+          "label": "Loss",
+          "task": "Which part of y is lost, in percent?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "By how many percent does y go down if x goes up by 25 percent?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-21": {
+    "practiceCard": "circle-basics",
+    "insight": "Compare the triangle ABC with the sector inside it.",
+    "check": "For the angle 1.1656 the tangent is 2.331.",
+    "diagnostic": {
+      "question": "Which step in finding the condition needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sector",
+          "task": "What is the area of a sector with this angle?",
+          "card": "circle-basics"
+        },
+        "recognition": {
+          "label": "Triangle",
+          "task": "What is the area of triangle ABC?",
+          "card": "trig-area"
+        },
+        "carelessness": {
+          "label": "Equal",
+          "task": "Set the two shaded areas equal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the condition if the upper area is twice the sector?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-22": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Which numbers can be with the 3 in the set?",
+    "check": "2 times 35 = 70 and 70/210 = 1/3.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "How many sets of six numbers are there?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Good",
+          "task": "How many numbers come from below 3 and from above 3?"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Find the probability."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the smallest number is 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-23": {
+    "practiceCard": "binomial-theorem",
+    "insight": "Which power has the coefficients 1, 5, 10, 10, 5, 1?",
+    "check": "2 times 5 times 7 = 70.",
+    "diagnostic": {
+      "question": "Which step in counting the factors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Power",
+          "task": "Write N as one power.",
+          "card": "binomial-theorem"
+        },
+        "recognition": {
+          "label": "Primes",
+          "task": "Write N with prime factors."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many divisors are there?",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of the factors are odd?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-26": {
+    "practiceCard": "line-forms",
+    "insight": "Put the right angle at a point and compare the two slopes.",
+    "check": "3 times 4 = 12 and 3/4.",
+    "diagnostic": {
+      "question": "Which step in counting the values of m needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Slopes",
+          "task": "Find the slopes of the two medians.",
+          "card": "line-forms"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "How many times as large is one slope as the other?"
+        },
+        "concept": {
+          "label": "Values",
+          "task": "What can the other slope be if one is 3?"
+        },
+        "carelessness": {
+          "label": "Exists",
+          "task": "Why is there a triangle for each value?",
+          "card": "centroid-division"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the slopes if the legs are equally long?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1986-ahsme-29": {
+    "practiceCard": "triangle-inequality",
+    "insight": "Write the sides with the area and the altitudes.",
+    "check": "1/12 + 1/5 = 17/60 > 15/60 = 1/4.",
+    "diagnostic": {
+      "question": "Which step in finding the largest altitude needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "Write each side with the area and its altitude."
+        },
+        "recognition": {
+          "label": "Inequality",
+          "task": "Which values can 1/h have?",
+          "card": "triangle-inequality"
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "Which integers h fit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can the third altitude be 3.5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-1": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Find 2x and not x.",
+    "check": "x = 3.5: 7 + 1 = 8 and 14 + 1 = 15.",
+    "diagnostic": {
+      "question": "Which step in finding 4x + 1 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Find 2x",
+          "task": "What is 2x?"
+        },
+        "carelessness": {
+          "label": "Double",
+          "task": "Double it and add 1.",
+          "card": "substitute-repeated-block"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 6x - 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-2": {
+    "practiceCard": "circle-basics",
+    "insight": "Which part of the full circle is the arc?",
+    "check": "300/360 = 5/6.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Arc",
+          "task": "How long is the arc?",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Mouth",
+          "task": "Which straight parts belong to the edge?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the monster?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-4": {
+    "practiceCard": "coins-and-prices",
+    "insight": "Take one penny and the coins that go with it.",
+    "check": "171 times 200 = 34200.",
+    "diagnostic": {
+      "question": "Which step in finding the possible amount needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One group",
+          "task": "How many dimes and quarters go with one penny?"
+        },
+        "recognition": {
+          "label": "Value",
+          "task": "How many cents is such a group?",
+          "card": "coins-and-prices"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Which amount is a multiple of this value?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many coins are in the bag for this amount?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-5": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "Which denominators have a small common multiple?",
+    "check": "1/8 + 1/10 = 9/40 is what the full sum has above 1.",
+    "diagnostic": {
+      "question": "Which step in finding the two terms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Signal",
+          "task": "Which term has a factor that no other term has?"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Add the terms that fit together.",
+          "card": "lcm-common-multiples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the full sum of all six terms?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-8": {
+    "practiceCard": "linear-elimination",
+    "insight": "Write down both solutions.",
+    "check": "a = 1, b = -1, a' = 1, b' = -2: 1 < 2 and -2 < -1.",
+    "diagnostic": {
+      "question": "Which step in finding the condition needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Solutions",
+          "task": "Solve both equations.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "What happens when you multiply the inequality by -1?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which signs of a and a' is choice (B) right too?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-10": {
+    "practiceCard": "piecewise-graph-counting",
+    "insight": "Think of a very large circle that is almost flat.",
+    "check": "200/6.3 is about 31.7.",
+    "diagnostic": {
+      "question": "Which step in finding how many points are possible needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Flat",
+          "task": "What does a very large circle look like near its top?"
+        },
+        "recognition": {
+          "label": "Dips",
+          "task": "How often does one wave of the sine cross it?",
+          "card": "piecewise-graph-counting"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many waves fit into the flat part?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can the number of points be infinite?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-11": {
+    "practiceCard": "multiset-permutations",
+    "insight": "Place the vowels first.",
+    "check": "2 times 60 = 120.",
+    "diagnostic": {
+      "question": "Which step in counting the arrangements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Vowels",
+          "task": "In how many orders can the two vowels stand?"
+        },
+        "carelessness": {
+          "label": "Consonants",
+          "task": "In how many orders can the five consonants stand?",
+          "card": "multiset-permutations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many arrangements of CONTEST are there in all?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-12": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "What must be true for the exponents of a cube?",
+    "check": "3, 3, 6 are at least 1, 2, 4.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest cube needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cube",
+          "task": "Which exponents does a cube have?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "carelessness": {
+          "label": "Round up",
+          "task": "Raise each exponent to the next possible one."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest square with n as a divisor?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-13": {
+    "practiceCard": "picks-theorem",
+    "insight": "Put a rectangle around the shape.",
+    "check": "12 - 6 = 6.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rectangle",
+          "task": "How large is the rectangle around the shape?"
+        },
+        "recognition": {
+          "label": "Corners",
+          "task": "What are the areas of the corner triangles?"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Take them away.",
+          "card": "picks-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pegs lie inside the rubber band?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-16": {
+    "practiceCard": "angle-addition",
+    "insight": "The two angles add to 45 degrees.",
+    "check": "1.36397 times 1.46631 = 2.0000.",
+    "diagnostic": {
+      "question": "Which step in finding the value of the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "What is the tangent of A + B?",
+          "card": "angle-addition"
+        },
+        "recognition": {
+          "label": "Clear",
+          "task": "Multiply by the denominator."
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "Add 1 and factor."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is (1 + tan 10)(1 + tan 35)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-18": {
+    "practiceCard": "modular-basics",
+    "insight": "How do the marbles of both compare with those of George?",
+    "check": "140 - 23 = 117 = 3 times 39.",
+    "diagnostic": {
+      "question": "Which step in counting the chipped marbles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three parts",
+          "task": "By which number is their total divisible?"
+        },
+        "recognition": {
+          "label": "Remainders",
+          "task": "What remainder does the sum of all six bags leave?",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "Bag",
+          "task": "Which bag fits?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which bags does George take?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-19": {
+    "practiceCard": "quadratic-formula",
+    "insight": "Remove x and look at the equation for y.",
+    "check": "A = 1/2: y^2 - 6y + 3 = 0 has the roots 5.449 and 0.551.",
+    "diagnostic": {
+      "question": "Which step in counting the points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Replace",
+          "task": "Write an equation with y only.",
+          "card": "quadratic-formula"
+        },
+        "recognition": {
+          "label": "Roots",
+          "task": "How many positive roots does it have?"
+        },
+        "carelessness": {
+          "label": "Back",
+          "task": "How many x belong to each y?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What kind of curve is the second graph?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-20": {
+    "practiceCard": "painted-cubes",
+    "insight": "Where are the cubes with one black face?",
+    "check": "n = 8: 6 times 36 = 216 = 6^3.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One face",
+          "task": "How many cubes have exactly one black face?",
+          "card": "painted-cubes"
+        },
+        "recognition": {
+          "label": "No paint",
+          "task": "How many cubes have no paint?"
+        },
+        "carelessness": {
+          "label": "Equal",
+          "task": "Set the numbers equal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which n are there as many cubes with two black faces as with one?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-21": {
+    "practiceCard": "casework-method",
+    "insight": "When is a power of integers equal to 1?",
+    "check": "1^4 = 1, 1^1 = 1, 5^0 = 1, (-1)^2 = 1.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cases",
+          "task": "In which three cases is a power equal to 1?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Base 1",
+          "task": "Solve for the base 1."
+        },
+        "concept": {
+          "label": "Exponent 0",
+          "task": "Which x gives the exponent 0?"
+        },
+        "carelessness": {
+          "label": "Base -1",
+          "task": "Which x gives -1 with an even exponent?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which integers give the value -1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-26": {
+    "practiceCard": "euclidean-algorithm",
+    "insight": "Subtract 5 times the top from the bottom.",
+    "check": "n = 84: 71/426 = 1/6.",
+    "diagnostic": {
+      "question": "Which step in finding the least n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divisor",
+          "task": "Which number must a common divisor divide?",
+          "card": "euclidean-algorithm"
+        },
+        "recognition": {
+          "label": "Condition",
+          "task": "When is the top a multiple of it?"
+        },
+        "carelessness": {
+          "label": "Least",
+          "task": "Which n gives a top that is not 0?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next such n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-27": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write each term as a power of 3.",
+    "check": "The exponents are 0.333, 0.481, 0.693, 1.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponents",
+          "task": "Write each term as a power of 3.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Step",
+          "task": "What happens to the exponent in one step?"
+        },
+        "concept": {
+          "label": "Fourth",
+          "task": "When is the exponent 1?"
+        },
+        "carelessness": {
+          "label": "Earlier",
+          "task": "Why is no earlier term an integer?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next integer term after this one?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-28": {
+    "practiceCard": "law-of-sines",
+    "insight": "Write the ratio of c to a with the angle A only.",
+    "check": "108 times 5/6 = 90 and 90 times 7/18 = 35.",
+    "diagnostic": {
+      "question": "Which step in finding b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ratio",
+          "task": "What does the law of sines say about c and a?",
+          "card": "law-of-sines"
+        },
+        "recognition": {
+          "label": "Angle",
+          "task": "Find the sine and the cosine of A.",
+          "card": "triple-angle"
+        },
+        "carelessness": {
+          "label": "Side b",
+          "task": "Write angle B with A and find b."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which angle is the largest?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-29": {
+    "practiceCard": "repeating-decimals",
+    "insight": "Write the numbers with a power of 10 minus 1.",
+    "check": "With 2 digits: 9 times 88 times 55 = 43560 and 4 + 3 + 5 + 6 = 18.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Write",
+          "task": "Write a and b with 10^n - 1.",
+          "card": "repeating-decimals"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "Write 9ab as 10 times X times (10^n - 1)."
+        },
+        "carelessness": {
+          "label": "Two parts",
+          "task": "What are the first digits and the last digits?",
+          "card": "digit-sum-carries"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the digits of 9ab for three eights and three fives?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1985-ahsme-30": {
+    "practiceCard": "name-the-floor",
+    "insight": "Give the floor of x a name.",
+    "check": "n = 2: 29/4 = 7.25 and x = 2.69; n = 6: x = 6.87; n = 7: x = 7.57; n = 8: x = 8.20.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Name",
+          "task": "Write x with the floor n.",
+          "card": "name-the-floor"
+        },
+        "recognition": {
+          "label": "Conditions",
+          "task": "What must be true for n?",
+          "card": "floor-equation"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Which integers n satisfy both conditions?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why is there no solution for n = 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-1": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Factor the bottom.",
+    "check": "63504 - 61504 = 2000.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Write the difference of the squares as a product.",
+          "card": "difference-of-squares"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 1000^2 divided by (255^2 - 245^2)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-2": {
+    "practiceCard": "factor-pair-counting",
+    "insight": "Write the top and the bottom as single fractions.",
+    "check": "x = 2, y = 1: 1/(1/2) = 2.",
+    "diagnostic": {
+      "question": "Which step in simplifying the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fractions",
+          "task": "Write the top and the bottom each as one fraction."
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "Which factor do they share, and why is it not 0?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which x and y is the value 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-3": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "How many prime factors does n have at least?",
+    "check": "11 is the first prime after 10.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors",
+          "task": "How large is each prime factor at least?"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "What is the smallest product of two such primes?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next such number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-4": {
+    "practiceCard": "chord-length",
+    "insight": "Draw the line through the center perpendicular to the two chords.",
+    "check": "3 + 7/2 = 13/2 = 4 + 5/2.",
+    "diagnostic": {
+      "question": "Which step in finding EF needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Halves",
+          "task": "What does the line through the center do to both chords?",
+          "card": "chord-length"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "How far are the two midpoints from the side AD?"
+        },
+        "carelessness": {
+          "label": "Double",
+          "task": "Find half of EF and double it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is EF if DE = 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-5": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write both powers with the same exponent.",
+    "check": "11^2 = 121 < 125 < 144 = 12^2.",
+    "diagnostic": {
+      "question": "Which step in finding the largest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Same exponent",
+          "task": "Write both sides with the exponent 100.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Compare the bases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest n with n^300 < 5^200?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-6": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Write g and t with b.",
+    "check": "27 boys, 9 girls and 1 teacher are 37 people.",
+    "diagnostic": {
+      "question": "Which step in writing the total needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Girls",
+          "task": "Write g with b.",
+          "card": "setting-up-proportions"
+        },
+        "recognition": {
+          "label": "Teachers",
+          "task": "Write t with b."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the three numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the total in terms of t?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-7": {
+    "practiceCard": "several-rates",
+    "insight": "How long is the way to school?",
+    "check": "90 times 75 times 16 = 108000 and 108000/6000 = 18.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Way",
+          "task": "How many centimeters is the way?"
+        },
+        "carelessness": {
+          "label": "Time",
+          "task": "How far does Jack go in one minute?",
+          "card": "several-rates"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long would Jack need with steps of 72 cm?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-8": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Draw the heights from A and B.",
+    "check": "5 + 3 + 1.732 = 9.732.",
+    "diagnostic": {
+      "question": "Which step in finding DC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Height",
+          "task": "Find the height from the triangle at C.",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "Left piece",
+          "task": "Find the piece at D."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the three pieces."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the trapezoid?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-10": {
+    "practiceCard": "complex-basics",
+    "insight": "Which two of the points are opposite corners?",
+    "check": "The sides from 2 - i: to 1 + 2i the step is -1 + 3i with squared length 10.",
+    "diagnostic": {
+      "question": "Which step in finding the fourth number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distances",
+          "task": "How far apart are the three points?",
+          "card": "complex-basics"
+        },
+        "recognition": {
+          "label": "Diagonal",
+          "task": "Which two are opposite corners?"
+        },
+        "carelessness": {
+          "label": "Middle",
+          "task": "Use that both diagonals have the same midpoint."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the square?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-11": {
+    "practiceCard": "exponent-laws",
+    "insight": "What happens to the exponent in one round?",
+    "check": "x = 2, n = 2: 2, 4, 1/4, 1/16, 16 = 2^4.",
+    "diagnostic": {
+      "question": "Which step in finding y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One round",
+          "task": "What do a square and a reciprocal do to the exponent?",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "n rounds",
+          "task": "What is the exponent after n rounds?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What changes if the reciprocal comes first?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-12": {
+    "practiceCard": "telescoping",
+    "insight": "Add all the steps from the first to the 100th term.",
+    "check": "2, 4, 8, 14: a_4 = 2 + 3 times 4 = 14.",
+    "diagnostic": {
+      "question": "Which step in finding the 100th term needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Steps",
+          "task": "Which numbers are added to the first term?",
+          "card": "telescoping"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Add 1 to 99.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a_n in general?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-13": {
+    "practiceCard": "rationalizing",
+    "insight": "Multiply by root 2 + root 3 - root 5.",
+    "check": "4.899/5.382 = 0.910 and 1.414 + 1.732 - 2.236 = 0.910.",
+    "diagnostic": {
+      "question": "Which step in simplifying the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Block",
+          "task": "Which two roots make a square with a 5 in it?"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Multiply the top and the bottom by the fitting bracket.",
+          "card": "rationalizing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value with 2 times the root of 10 above and roots of 2, 5 and 7 below?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-15": {
+    "practiceCard": "angle-addition",
+    "insight": "Bring everything to one side.",
+    "check": "2 times 18 + 3 times 18 = 90.",
+    "diagnostic": {
+      "question": "Which step in finding a value of x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Combine",
+          "task": "Write the equation as one cosine.",
+          "card": "angle-addition"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "For which choice is it 0?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next positive value of x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-16": {
+    "practiceCard": "function-symmetry-equation",
+    "insight": "If r is a root, which other number is a root?",
+    "check": "The roots 0, 1, 3, 4 have the sum 8.",
+    "diagnostic": {
+      "question": "Which step in adding the roots needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Partner",
+          "task": "Which root belongs to the root r?",
+          "card": "function-symmetry-equation"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "Can a root be its own partner here?"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "What is the sum of each pair?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum if there are exactly five roots?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-17": {
+    "practiceCard": "altitude-hypotenuse",
+    "insight": "Compare triangle ACH with the whole triangle.",
+    "check": "9 + 16 = 25 and the legs are 15 and 20.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Similar",
+          "task": "Which product is equal to AC^2?",
+          "card": "altitude-hypotenuse"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Find AH."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Find the altitude and the area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is BC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-18": {
+    "practiceCard": "point-line-distance",
+    "insight": "What do equal distances to the two axes say?",
+    "check": "x = y = 2 - 1.414 = 0.586: the line is (2 - 1.172)/1.414 = 0.586 away.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Axes",
+          "task": "Which points are equally far from both axes?"
+        },
+        "recognition": {
+          "label": "Line",
+          "task": "Write the distance from the line.",
+          "card": "point-line-distance"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve in both cases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which of the four points lies inside the triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-19": {
+    "practiceCard": "casework-method",
+    "insight": "How many odd balls can there be?",
+    "check": "236/462 = 118/231.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Odd balls",
+          "task": "Which numbers of odd balls give an odd sum?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many draws are there in each case?",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide by all draws."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability of an even sum?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-20": {
+    "practiceCard": "casework-method",
+    "insight": "The inside of the outer absolute value is 3 or -3.",
+    "check": "x = 2: |2 - 5| = 3. x = -4/3: |-4/3 - 5/3| = 3.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Outer",
+          "task": "Which two values can the inside have?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "First case",
+          "task": "Solve and check the sign."
+        },
+        "carelessness": {
+          "label": "Second case",
+          "task": "Solve and check the sign."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many solutions are there with 0 in place of 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-21": {
+    "practiceCard": "factor-pair-counting",
+    "insight": "Factor the second equation.",
+    "check": "21 times 2 + 2 = 44 and 21 + 2 = 23. 1 times 22 + 22 = 44 and 1 + 22 = 23.",
+    "diagnostic": {
+      "question": "Which step in counting the triples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Prime",
+          "task": "What does the second equation say about c?",
+          "card": "factor-pair-counting"
+        },
+        "recognition": {
+          "label": "Replace",
+          "task": "Write the first equation with a and b."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Which pairs fit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many triples are there if a and b may also be 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-22": {
+    "practiceCard": "vertex-form",
+    "insight": "Write the vertex with t and then remove t.",
+    "check": "a = 1, c = 1, t = 2: (x + 1)^2 has the vertex (-1, 0), and 1 - 1 = 0.",
+    "diagnostic": {
+      "question": "Which step in finding the graph needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Vertex",
+          "task": "Write both coordinates with t.",
+          "card": "vertex-form"
+        },
+        "recognition": {
+          "label": "Remove t",
+          "task": "Write y with x."
+        },
+        "carelessness": {
+          "label": "All points",
+          "task": "Is every point of the curve reached?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the graph if t is only positive?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-23": {
+    "practiceCard": "product-sum",
+    "insight": "Turn both sums into products.",
+    "check": "0.5157/1.9245 = 0.2679 = tan 15.",
+    "diagnostic": {
+      "question": "Which step in simplifying the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Products",
+          "task": "Write both sums as products.",
+          "card": "product-sum"
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "Which factor cancels?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is (sin 10 + sin 50)/(cos 10 + cos 50)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-24": {
+    "practiceCard": "quadratic-formula",
+    "insight": "When does each equation have real roots?",
+    "check": "x^2 + 4x + 4 = 0 has the root -2 twice, and so has the other equation.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Conditions",
+          "task": "Write the condition for each equation.",
+          "card": "quadratic-formula"
+        },
+        "recognition": {
+          "label": "Combine",
+          "task": "What do they say about a alone, and about b?"
+        },
+        "carelessness": {
+          "label": "Reach",
+          "task": "Do both smallest values work together?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest value of ab?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-27": {
+    "practiceCard": "altitude-hypotenuse",
+    "insight": "Write AB^2 in two ways.",
+    "check": "x = 1.26: x^4 = 2.52 = 2x.",
+    "diagnostic": {
+      "question": "Which step in finding AC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Whole triangle",
+          "task": "How long is BC?",
+          "card": "altitude-hypotenuse"
+        },
+        "recognition": {
+          "label": "First way",
+          "task": "Find AB^2 from triangle ABC."
+        },
+        "concept": {
+          "label": "Second way",
+          "task": "Find AB^2 from triangle ABD."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Set them equal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is BC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-28": {
+    "practiceCard": "exponent-tracking",
+    "insight": "Simplify the root of 1984.",
+    "check": "64 times 31 = 1984.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Solve for one root and square. What must be a whole number?"
+        },
+        "recognition": {
+          "label": "Form",
+          "task": "Which form must x and y have?",
+          "card": "exponent-tracking"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Which pairs a < b fit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there if x = y is allowed?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-29": {
+    "practiceCard": "slope-to-a-point",
+    "insight": "What does y/x mean for the line from the origin to the point?",
+    "check": "3 + 2.828 = 5.828 and 5.828^2 - 6 times 5.828 + 1 = 0.",
+    "diagnostic": {
+      "question": "Which step in finding the largest value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Slope",
+          "task": "What does y/x mean in the picture?",
+          "card": "slope-to-a-point"
+        },
+        "recognition": {
+          "label": "Meet",
+          "task": "When does the line meet the circle?",
+          "card": "tangent-lines-from-point"
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "Solve the inequality."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product of the largest and the smallest value?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1984-ahsme-30": {
+    "practiceCard": "roots-of-unity",
+    "insight": "Multiply the sum by 1 - w.",
+    "check": "|1 - w| is about 0.684, and 9/0.684 is about 13.16.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Power",
+          "task": "What is w^9?",
+          "card": "roots-of-unity"
+        },
+        "recognition": {
+          "label": "Shift",
+          "task": "Multiply the sum by 1 - w.",
+          "card": "arithmetico-geometric"
+        },
+        "carelessness": {
+          "label": "Chord",
+          "task": "How long is 1 - w?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum w + w^2 + ... + w^9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-3": {
+    "practiceCard": "only-even-prime",
+    "insight": "Can all three primes be odd?",
+    "check": "2 + 3 = 5.",
+    "diagnostic": {
+      "question": "Which step in finding p needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Large primes",
+          "task": "Are q and r even or odd?"
+        },
+        "carelessness": {
+          "label": "Difference",
+          "task": "What kind of number is r - q?",
+          "card": "only-even-prime"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the next two possible pairs q and r?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-5": {
+    "practiceCard": "pythagorean-identities",
+    "insight": "Make the hypotenuse 3.",
+    "check": "4 + 5 = 9.",
+    "diagnostic": {
+      "question": "Which step in finding tan B needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "Which side is 2 if the hypotenuse is 3?"
+        },
+        "recognition": {
+          "label": "Third side",
+          "task": "How long is the other leg?",
+          "card": "pythagorean-identities"
+        },
+        "carelessness": {
+          "label": "Tangent",
+          "task": "Which side is opposite B?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is sin B?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-6": {
+    "practiceCard": "exponent-laws",
+    "insight": "Multiply the first two factors.",
+    "check": "x^6 + 2x^5 + x^4 + 5x^3 + 3x has the degree 6.",
+    "diagnostic": {
+      "question": "Which step in finding the degree needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First two",
+          "task": "What is x^5 times (x + 1/x)?",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Largest",
+          "task": "Where does the largest power come from?"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "Is there a negative power left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the coefficient of x^3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-7": {
+    "practiceCard": "linear-elimination",
+    "insight": "Write both commissions with the list price.",
+    "check": "10% of 20 and 20% of 10 are both 2.",
+    "diagnostic": {
+      "question": "Which step in finding the list price needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Commissions",
+          "task": "Write both commissions with the list price."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Set them equal.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the list price if Bob sells at 30 dollars less than the list price?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-8": {
+    "practiceCard": "functional-substitution",
+    "insight": "Put -x into the formula.",
+    "check": "x = 3: f(3) = 2 and f(-3) = 1/2.",
+    "diagnostic": {
+      "question": "Which step in finding f(-x) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Replace",
+          "task": "Write the formula with -x.",
+          "card": "functional-substitution"
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "Multiply the top and the bottom by -1 and compare."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(f(x))?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-9": {
+    "practiceCard": "weighted-average",
+    "insight": "Take 11 women and 10 men.",
+    "check": "374 + 320 = 694 = 21 times 33 + 1.",
+    "diagnostic": {
+      "question": "Which step in finding the average age needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "What is the sum of all ages?",
+          "card": "weighted-average"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide by the number of people."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average if the ratio is 10 to 11?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-10": {
+    "practiceCard": "thales-theorem",
+    "insight": "How large is the angle at E?",
+    "check": "1 + 3 = 4 = 2^2.",
+    "diagnostic": {
+      "question": "Which step in finding AE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle",
+          "task": "Why is there a right angle at E?",
+          "card": "thales-theorem"
+        },
+        "carelessness": {
+          "label": "Altitude",
+          "task": "What is AE in the equilateral triangle?",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is DE?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-11": {
+    "practiceCard": "angle-addition",
+    "insight": "Call x - y by a single letter.",
+    "check": "x = 90, y = 30: 0.75 + 0.25 = 1 = sin 90.",
+    "diagnostic": {
+      "question": "Which step in simplifying the expression needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Name",
+          "task": "Write the expression with a = x - y and b = y."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Which formula has this form?",
+          "card": "angle-addition"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is cos(x - y) cos y - sin(x - y) sin y?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-12": {
+    "practiceCard": "log-rules",
+    "insight": "Undo the logarithms from the outside.",
+    "check": "log base 2 of 8 is 3, and log base 3 of 3 is 1.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Undo",
+          "task": "What is the inside of the first logarithm?",
+          "card": "log-rules"
+        },
+        "recognition": {
+          "label": "Find x",
+          "task": "Undo the other two."
+        },
+        "carelessness": {
+          "label": "Power",
+          "task": "Find x to the power -1/2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x if the right side is 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-13": {
+    "practiceCard": "symmetric-polynomial-strategies",
+    "insight": "Multiply two of the products and divide by the third.",
+    "check": "x = 1, y = 2, z = 3: a = 2, b = 3, c = 6 and (36 + 144 + 324)/36 = 14.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One square",
+          "task": "How do you get x^2 from a, b and c?",
+          "card": "symmetric-polynomial-strategies"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Write the three squares with one denominator."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is xyz squared in terms of a, b and c?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-14": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "After how many steps do the last digits repeat?",
+    "check": "3 times 9 = 27 and 7 times 7 = 49.",
+    "diagnostic": {
+      "question": "Which step in finding the units digit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cycles",
+          "task": "How do the last digits of powers of 3 and 7 repeat?",
+          "card": "last-digit-patterns"
+        },
+        "recognition": {
+          "label": "Exponents",
+          "task": "What remainders do the exponents leave?",
+          "card": "cycle-hunting"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Multiply the three last digits."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the units digit of 3^1001 times 7^1001?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-15": {
+    "practiceCard": "conditional-probability",
+    "insight": "List all ways to get the sum 6.",
+    "check": "6 + 1 = 7.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "List",
+          "task": "Which three numbers have the sum 6, and in how many orders?"
+        },
+        "carelessness": {
+          "label": "Share",
+          "task": "Which part of them is 2, 2, 2?",
+          "card": "conditional-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that ball 3 was drawn at least once?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-16": {
+    "practiceCard": "digit-count",
+    "insight": "How many digits come before the number 100?",
+    "check": "189 + 3 times 598 = 1983.",
+    "diagnostic": {
+      "question": "Which step in finding the digit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Short numbers",
+          "task": "How many digits do the numbers 1 to 99 use?",
+          "card": "digit-count"
+        },
+        "recognition": {
+          "label": "Rest",
+          "task": "How many three-digit numbers fit into the rest?"
+        },
+        "carelessness": {
+          "label": "Number",
+          "task": "Which number is it, and which of its digits?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 1984th digit?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-17": {
+    "practiceCard": "complex-basics",
+    "insight": "Write the reciprocal with the conjugate.",
+    "check": "For 1 + i: 1/(1 + i) = 1/2 - i/2.",
+    "diagnostic": {
+      "question": "Which step in finding the reciprocal needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Conjugate",
+          "task": "Write 1/F with a and b.",
+          "card": "complex-basics"
+        },
+        "recognition": {
+          "label": "Quadrant",
+          "task": "In which quadrant is it?"
+        },
+        "carelessness": {
+          "label": "Distance",
+          "task": "Is it inside or outside the circle?",
+          "card": "complex-modulus-argument"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which numbers are equal to their conjugate's reciprocal?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-18": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Give x^2 + 1 a new name.",
+    "check": "x = 0: f(1) = 3 and f(-1) = -3.",
+    "diagnostic": {
+      "question": "Which step in finding f(x^2 - 1) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Replace",
+          "task": "Write the right side with u = x^2 + 1.",
+          "card": "substitute-repeated-block"
+        },
+        "recognition": {
+          "label": "Formula",
+          "task": "What is f(u)?"
+        },
+        "carelessness": {
+          "label": "Insert",
+          "task": "Put in x^2 - 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(0)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-19": {
+    "practiceCard": "trig-area",
+    "insight": "Add the areas of the two small triangles.",
+    "check": "9 times 2 = 18 = 6 times 3.",
+    "diagnostic": {
+      "question": "Which step in finding AD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Areas",
+          "task": "Write the three areas with sines.",
+          "card": "trig-area"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Which factor cancels?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is BD : DC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-20": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Write p, q, r, s with the two tangents.",
+    "check": "Tangents 1 and 2: p = 3, q = 2, r = 3/2, s = 1/2, and 3/4 = 3/2^2.",
+    "diagnostic": {
+      "question": "Which step in finding rs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tangents",
+          "task": "What are p and q?",
+          "card": "vietas-quadratic"
+        },
+        "recognition": {
+          "label": "Cotangents",
+          "task": "Write r and s with the tangents."
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Write rs with p and q."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is r/s?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-21": {
+    "practiceCard": "rationalizing",
+    "insight": "Compare the squares of the two parts of each number.",
+    "check": "1/19.95 = 0.0501 and 1/101.99 = 0.0098.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest positive number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Signs",
+          "task": "Which numbers are positive? Compare squares."
+        },
+        "recognition": {
+          "label": "Turn over",
+          "task": "Write the positive numbers with a sum below.",
+          "card": "rationalizing"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Which denominator is larger?",
+          "card": "sqrt-approximation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which of the five numbers is the largest?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-22": {
+    "practiceCard": "quadratic-formula",
+    "insight": "Set the two functions equal.",
+    "check": "a = b = 0: x^2 + 1 = 0 has no solution, and (0, 0) is in S.",
+    "diagnostic": {
+      "question": "Which step in finding the area of S needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write the condition for a common point."
+        },
+        "recognition": {
+          "label": "No root",
+          "task": "When does this equation have no real root?",
+          "card": "quadratic-formula"
+        },
+        "carelessness": {
+          "label": "Shape",
+          "task": "Which points (a, b) satisfy it?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which points do the graphs touch in exactly one point?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-26": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Take twelve equally likely outcomes.",
+    "check": "9 + 8 - 12 = 5.",
+    "diagnostic": {
+      "question": "Which step in finding the interval needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lower end",
+          "task": "How little can A and B overlap?",
+          "card": "inclusion-exclusion"
+        },
+        "recognition": {
+          "label": "Upper end",
+          "task": "How much can they overlap?"
+        },
+        "carelessness": {
+          "label": "Examples",
+          "task": "Show that both ends can happen."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is p if A and B are independent?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-29": {
+    "practiceCard": "circle-equation",
+    "insight": "Use coordinates and look at the condition as a curve.",
+    "check": "P = (0, -1 - 1.414): u^2 = 5.83, v^2 = 6.83, w^2 = 12.66.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Place the square and write the three squared distances."
+        },
+        "recognition": {
+          "label": "Curve",
+          "task": "Which curve does the condition describe?",
+          "card": "circle-equation"
+        },
+        "carelessness": {
+          "label": "Farthest",
+          "task": "How far is the farthest point of the curve from D?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the least distance?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1983-ahsme-30": {
+    "practiceCard": "concyclicity-tests",
+    "insight": "A and B see CP under the same angle. What does that say?",
+    "check": "40 + 120 + 20 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the arc BN needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Circle",
+          "task": "Which four points lie on one circle?",
+          "card": "concyclicity-tests"
+        },
+        "recognition": {
+          "label": "Angle",
+          "task": "Find angle ABP, then angle ABC.",
+          "card": "inscribed-angle-theorem"
+        },
+        "carelessness": {
+          "label": "Arcs",
+          "task": "Find arc AB and then arc BN."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How large is angle APC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-1": {
+    "practiceCard": "polynomial-division",
+    "insight": "How often does x^2 go into x^3?",
+    "check": "x = 2: 6 = 2 times 2 + 2, and 2 times 2 - 2 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First step",
+          "task": "Which multiple of the divisor removes x^3?",
+          "card": "polynomial-division"
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "What is left, and why can we stop?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder of x^4 - 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-3": {
+    "practiceCard": "exponent-laws",
+    "insight": "Put in 2 everywhere.",
+    "check": "4 times 4 times 4 times 4 = 256.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Insert",
+          "task": "What is x^x for x = 2?"
+        },
+        "carelessness": {
+          "label": "Power",
+          "task": "Find the power.",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value at x = 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-6": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "The full sum is a multiple of 180.",
+    "check": "2700 - 2570 = 130.",
+    "diagnostic": {
+      "question": "Which step in finding the remaining angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "What do you know about the sum of all angles?",
+          "card": "polygon-angle-sums"
+        },
+        "recognition": {
+          "label": "Multiple",
+          "task": "Which multiple of 180 fits?"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Find the angle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many sides does the polygon have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-7": {
+    "practiceCard": "defined-operation",
+    "insight": "Test each rule with small numbers.",
+    "check": "1*0 = 2 times 1 - 1 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the false rule needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rewrite",
+          "task": "Write the rule with (x + 1)(y + 1).",
+          "card": "defined-operation"
+        },
+        "recognition": {
+          "label": "True ones",
+          "task": "Why are four of the rules true?"
+        },
+        "carelessness": {
+          "label": "False one",
+          "task": "Find numbers that break the last rule."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which x is rule (B) true for all y and z?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-8": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Twice the middle term is the sum of the other two.",
+    "check": "21 - 7 = 14 and 35 - 21 = 14.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Condition",
+          "task": "Write the condition for three terms with equal steps."
+        },
+        "recognition": {
+          "label": "Formulas",
+          "task": "Write the three numbers with n.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve and leave out the values that are too small."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which n are the numbers for 4, 5 and 6 in place of 1, 2 and 3 in such a progression?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-9": {
+    "practiceCard": "area-by-pieces",
+    "insight": "What is the shape of the part to the right of the line?",
+    "check": "6 times (6/9) / 2 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the line needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Area",
+          "task": "What is the area of the triangle?"
+        },
+        "recognition": {
+          "label": "Right part",
+          "task": "Write its two legs with t.",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Set its area equal to half of the whole."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which horizontal line divides the triangle into equal areas?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-10": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Why is triangle MBO isosceles?",
+    "check": "12 + 18 = 30.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles",
+          "task": "Which angles at M, B and O are equal?",
+          "card": "isosceles-triangle"
+        },
+        "recognition": {
+          "label": "Pieces",
+          "task": "Which segments are equal to MO and NO?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Which two sides make the perimeter?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is MN?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-11": {
+    "practiceCard": "casework-method",
+    "insight": "Choose the first and the last digit first.",
+    "check": "1 + 2 + 5 times 2 + 1 + 1 = 15.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ends",
+          "task": "How many last digits fit each first digit?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Middle",
+          "task": "In how many ways can the middle digits be chosen?"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Multiply."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there if the difference is 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-12": {
+    "practiceCard": "odd-even-functions",
+    "insight": "Move the constant to the other side.",
+    "check": "7 + 5 = 12 and -12 - 5 = -17.",
+    "diagnostic": {
+      "question": "Which step in finding f(7) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Odd part",
+          "task": "Which part of f only changes its sign for -x?",
+          "card": "odd-even-functions"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Find this part at -7 and at 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(7) + f(-7)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-15": {
+    "practiceCard": "floor-equation",
+    "insight": "What is the floor of x - 2 compared with the floor of x?",
+    "check": "x = 4.5: 2 times 4 + 3 = 11 and 3 times 2 + 5 = 11.",
+    "diagnostic": {
+      "question": "Which step in finding the range of x + y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One floor",
+          "task": "Write both equations with the floor of x.",
+          "card": "floor-equation"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Find the floor of x and y."
+        },
+        "carelessness": {
+          "label": "Range",
+          "task": "Between which numbers is x + y?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x + y if x is an integer?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-17": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Write the equation with t = 3^x.",
+    "check": "x = 1: 81 - 81 - 3 + 3 = 0.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Replace",
+          "task": "Write each term with t.",
+          "card": "substitute-repeated-block"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Factor the quadratic."
+        },
+        "carelessness": {
+          "label": "Back",
+          "task": "How many x belong to these t?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the solutions?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-19": {
+    "practiceCard": "absolute-value-rules",
+    "insight": "At which values does an absolute value change?",
+    "check": "f(3) = 1 + 1 - 0 = 2 and f(5) = 3 + 1 - 4 = 0.",
+    "diagnostic": {
+      "question": "Which step in adding the largest and the smallest value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Break points",
+          "task": "Where do the signs change?",
+          "card": "absolute-value-rules"
+        },
+        "recognition": {
+          "label": "Pieces",
+          "task": "Write f without absolute values on each piece."
+        },
+        "carelessness": {
+          "label": "Values",
+          "task": "Find the values at the ends of the pieces."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which x is f(x) = 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-20": {
+    "practiceCard": "settle-with-an-example",
+    "insight": "Factor out x^2.",
+    "check": "x = 2, y = 2: 4 + 4 = 8. x = 5, y = 10: 25 + 100 = 125.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Write y^2 as a product."
+        },
+        "carelessness": {
+          "label": "Square",
+          "task": "When is this a square, and how often does that happen?",
+          "card": "settle-with-an-example"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the third pair?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-21": {
+    "practiceCard": "coordinate-bash",
+    "insight": "Put the right angle at the origin.",
+    "check": "s = 2: t^2 = 8, BN^2 = 4 + 2 = 6.",
+    "diagnostic": {
+      "question": "Which step in finding BN needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Write M and N with s and the other leg.",
+          "card": "coordinate-bash"
+        },
+        "recognition": {
+          "label": "Perpendicular",
+          "task": "What do the slopes of the medians say?"
+        },
+        "carelessness": {
+          "label": "Length",
+          "task": "Find BN with s only."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is CM?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-24": {
+    "practiceCard": "power-of-a-point",
+    "insight": "Use the products of the distances from each corner.",
+    "check": "3 times 10 = 2 times 15 and 334 - 320 = 14.",
+    "diagnostic": {
+      "question": "Which step in finding DE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corner A",
+          "task": "Find AH.",
+          "card": "power-of-a-point"
+        },
+        "recognition": {
+          "label": "Corners B and C",
+          "task": "Write two equations for BD and BE."
+        },
+        "carelessness": {
+          "label": "Difference",
+          "task": "Find the distance from the sum and the product."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is BD, if D is closer to B?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-25": {
+    "practiceCard": "casework-method",
+    "insight": "When does he have no choice left?",
+    "check": "8 + 12 + 12 + 10 = 42 and 42/64 = 21/32.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Condition",
+          "task": "What must happen so that he goes through C?"
+        },
+        "recognition": {
+          "label": "Cases",
+          "task": "How many steps south does he take before the third step east?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Count the orders and add the probabilities.",
+          "card": "grid-paths"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that he does not go through C?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-26": {
+    "practiceCard": "base-conversion",
+    "insight": "Look at the remainder on division by 16.",
+    "check": "512 + 3 times 64 + 24 + 1 = 729 = 27^2.",
+    "diagnostic": {
+      "question": "Which step in finding c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base 8",
+          "task": "Write the number with powers of 8.",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "Which remainders do squares leave on division by 16?",
+          "card": "squares-mod-small"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Which c fits?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next square of this form?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-28": {
+    "practiceCard": "averages-before-after",
+    "insight": "Between which numbers must the average of the rest lie?",
+    "check": "2415 - 2408 = 7.",
+    "diagnostic": {
+      "question": "Which step in finding the erased number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Range",
+          "task": "How far can erasing one number move the average?",
+          "card": "averages-before-after"
+        },
+        "recognition": {
+          "label": "Seventeen",
+          "task": "What does the fraction with 17 say about how many numbers are left?"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Compare the two sums.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the average be if 69 were erased?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1982-ahsme-29": {
+    "practiceCard": "smoothing-method",
+    "insight": "Move the two larger numbers apart.",
+    "check": "1/32 = 0.03125 and 4/125 = 0.032.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Apart",
+          "task": "What happens to the product when y and z move apart?",
+          "card": "smoothing-method"
+        },
+        "recognition": {
+          "label": "Cases",
+          "task": "Which two cases are left?"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Show that the product is at least 1/32 in both cases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest possible product?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
