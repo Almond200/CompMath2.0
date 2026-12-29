@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Solutions on their own page: PUMaC 2008, the last of PUMaC (Claude, 2026-12-29; asked for by the owner).** The last 27 PUMaC problems that were solved only in a textbook (all from 2008, with their copies in the other division) now have a solution, a follow-up for mistakes and a register entry on their own page, and 3 problems have a new figure. Now every PUMaC problem of 2008 to 2025 has its own solution.
+
 **Solutions on their own page: PUMaC 2009 and 2010 (Claude, 2026-12-29; asked for by the owner).** 60 PUMaC problems of 2009 to 2011 (with their copies in the other division) that were solved only in a textbook now have a solution, a follow-up for mistakes and a register entry on their own page, and 3 problems have a new figure.
 
 **Lost not-equal signs in five more AHSME solutions (Claude, 2026-12-29; asked for by the owner).** Five solutions merged today showed a line break in place of a not-equal sign. They are fixed, and the tool that made them now stops on a line break inside a formula.

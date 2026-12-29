@@ -257760,5 +257760,743 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2008-pumac-division-a-algebra-3": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Factor f(n).",
+    "check": "f(2) = 2 · 3 · 40 = 240 = 2 · 120.",
+    "diagnostic": {
+      "question": "Which step in finding numbers that divide every value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Take out n, then n² − 1.",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Small primes",
+          "task": "Look at 3, 5 and 8 one by one.",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "Nothing larger",
+          "task": "Compare a few values."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for n⁵ − n."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-algebra-4": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write each condition as an interval for x.",
+    "check": "x = 1.47 works for n = 4: 1.47, 2.16, 3.18, 4.67.",
+    "diagnostic": {
+      "question": "Which step in comparing roots of different degree needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One condition",
+          "task": "Take the k-th root.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "All together",
+          "task": "Compare the largest left end with the smallest right end."
+        },
+        "timing": {
+          "label": "Compare",
+          "task": "Raise both numbers to the same power."
+        },
+        "carelessness": {
+          "label": "The end",
+          "task": "Look at k = 3 and k = 5.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with k ≤ xᵏ ≤ k + 2 for n = 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-algebra-6": {
+    "practiceCard": "intermediate-value-theorem",
+    "insight": "Divide the equation by x.",
+    "check": "The root is 12.6179, and 1/(12.6179³ − 2009) = −12.6179.",
+    "diagnostic": {
+      "question": "Which step in seeing what the fraction is needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "x³ − 2009 = −1/x."
+        },
+        "recognition": {
+          "label": "The fraction",
+          "task": "It is −x."
+        },
+        "timing": {
+          "label": "The root",
+          "task": "Between which numbers does the sign change?",
+          "card": "intermediate-value-theorem"
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "The answer is negative."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for x³ − 100x + 1 and 1/(x² − 100)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-algebra-7": {
+    "practiceCard": "cyclotomic-polynomials",
+    "insight": "Find an equation of degree 6 for x.",
+    "check": "(1 + x)(−x⁵ + x⁴ − x³) = −x⁶ − x³ = 1.",
+    "diagnostic": {
+      "question": "Which step in writing 1 as a multiple of 1 + x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Split x⁹ − 1.",
+          "card": "cyclotomic-polynomials"
+        },
+        "recognition": {
+          "label": "Write 1",
+          "task": "Which part has the factor x + 1?",
+          "card": "factor-remainder-theorem"
+        },
+        "carelessness": {
+          "label": "Minimal",
+          "task": "Six numbers fix a polynomial of degree 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for x³ = 1 with x ≠ 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-b-algebra-4": {
+    "practiceCard": "am-gm",
+    "insight": "Compare the denominator with the square of the numerator.",
+    "check": "x = 0 gives 1/2, and x = −2/3 gives −1/2.",
+    "diagnostic": {
+      "question": "Which step in finding a good new variable needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A new variable",
+          "task": "Let t = 3x + 1."
+        },
+        "recognition": {
+          "label": "The maximum",
+          "task": "Compare t² + 1 with 2t.",
+          "card": "am-gm"
+        },
+        "carelessness": {
+          "label": "The minimum",
+          "task": "Take negative t."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for (x + 2)/(x² + 4x + 5)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-b-algebra-5": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "Add the two polynomials.",
+    "check": "The roots are about −1.879, 0.347 and 1.532.",
+    "diagnostic": {
+      "question": "Which step in finding the common factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add",
+          "task": "Most terms cancel."
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "Test x³ − 3x + 1 in both.",
+          "card": "factor-remainder-theorem"
+        },
+        "carelessness": {
+          "label": "Real roots",
+          "task": "Look at the signs from −2 to 2.",
+          "card": "intermediate-value-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many real roots does the first polynomial have in total?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-combinatorics-1": {
+    "practiceCard": "casework-method",
+    "insight": "Where can the 7 stand?",
+    "check": "81 + 72 + 72 = 225.",
+    "diagnostic": {
+      "question": "Which step in counting the other two digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three places",
+          "task": "First, second or third digit.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "The others",
+          "task": "They are not 7."
+        },
+        "carelessness": {
+          "label": "The first digit",
+          "task": "It is not 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many contain the digit 7 at least once?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-combinatorics-3": {
+    "practiceCard": "binomial-row-sums",
+    "insight": "What does the product of the two binomial coefficients count?",
+    "check": "For 2 in place of 2009: 1 + 2 · 2 + 1 · 4 = 9 = 3².",
+    "diagnostic": {
+      "question": "Which step in finding a story for the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A story",
+          "task": "Choose m people, then n of these.",
+          "card": "binomial-row-sums"
+        },
+        "recognition": {
+          "label": "One person",
+          "task": "How many choices does each person have?"
+        },
+        "connect": {
+          "label": "Another way",
+          "task": "Add the inner sum first.",
+          "card": "binomial-theorem"
+        },
+        "carelessness": {
+          "label": "The exponent",
+          "task": "There are 2009 people."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with three binomial coefficients, one inside the other."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-combinatorics-4": {
+    "practiceCard": "pascals-identity",
+    "insight": "Try the sum with two or three terms.",
+    "check": "With five terms the sum is (x − 1)(x − 2)(x − 3)(x − 4)/24.",
+    "diagnostic": {
+      "question": "Which step in finding the sum in a short form needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Short sums",
+          "task": "Factor 1 − x + x(x − 1)/2."
+        },
+        "recognition": {
+          "label": "Pascal",
+          "task": "Split each term into two.",
+          "card": "pascals-identity"
+        },
+        "carelessness": {
+          "label": "The values",
+          "task": "The sum is 0 for 1 to 2008, not for 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the sum up to the term with 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-combinatorics-10": {
+    "practiceCard": "catalan-numbers",
+    "insight": "Which lists of commands are possible?",
+    "check": "For 3 cows there are 5 orders: all 6 except 3, 1, 2.",
+    "diagnostic": {
+      "question": "Which step in counting the possible lists of commands needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small numbers",
+          "task": "Try 2 and 3 cows."
+        },
+        "recognition": {
+          "label": "The rule",
+          "task": "When is a POP not possible?"
+        },
+        "timing": {
+          "label": "Brackets",
+          "task": "Count the balanced lists.",
+          "card": "catalan-numbers"
+        },
+        "carelessness": {
+          "label": "Different orders",
+          "task": "Two lists never give the same order.",
+          "card": "bijection-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many orders are there for 5 cows?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-b-combinatorics-4": {
+    "practiceCard": "coloring-arguments",
+    "insight": "Color the squares like a chessboard.",
+    "check": "For a 4 × 5 board there are 10² = 100 pairs.",
+    "diagnostic": {
+      "question": "Which step in showing that every pair with two colors works needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Colors",
+          "task": "What does a domino cover?",
+          "card": "coloring-arguments"
+        },
+        "starting": {
+          "label": "A route",
+          "task": "Walk through all squares and come back."
+        },
+        "recognition": {
+          "label": "Two parts",
+          "task": "How long are the parts of the route?",
+          "card": "tiling-a-board"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Half of the squares are black."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for an 8 × 8 board."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-geometry-3": {
+    "practiceCard": "regular-dodecagon",
+    "insight": "How far is a side from the center?",
+    "check": "tan 15° = 0.268 and 0.268² = 0.0718 = 7 − 6.928.",
+    "diagnostic": {
+      "question": "Which step in comparing the distances from the center needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Regular",
+          "task": "Why is the small polygon regular?"
+        },
+        "recognition": {
+          "label": "Two distances",
+          "task": "Use half of 30° and half of 150°.",
+          "card": "regular-dodecagon"
+        },
+        "timing": {
+          "label": "Areas",
+          "task": "Square the ratio of the lengths.",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "The form",
+          "task": "(2 − √3)² = 4 − 4√3 + 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the lines A to E, B to F, …"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-geometry-4": {
+    "practiceCard": "ellipse-properties",
+    "insight": "What does the sum of the two roots mean?",
+    "check": "28.28² = 800 and 31.62² = 1000.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest and the largest sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Distances",
+          "task": "Each root is a distance.",
+          "card": "ellipse-properties"
+        },
+        "starting": {
+          "label": "Square the sum",
+          "task": "Use x² + y² = 200.",
+          "card": "circle-equation"
+        },
+        "recognition": {
+          "label": "Bounds",
+          "task": "When is S smallest, when largest?"
+        },
+        "timing": {
+          "label": "Whole numbers",
+          "task": "Which ones are between the bounds?"
+        },
+        "carelessness": {
+          "label": "Four arcs",
+          "task": "Each value comes up on each arc."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the circle x² + y² = 50 through the two points."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-b-geometry-4": {
+    "practiceCard": "distance-3d",
+    "insight": "Where are the centers of the eight spheres?",
+    "check": "1.732 − 0.5 = 1.232.",
+    "diagnostic": {
+      "question": "Which step in finding the distance between the centers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Centers",
+          "task": "The eight centers are the corners of a cube. How large is it?"
+        },
+        "recognition": {
+          "label": "The middle",
+          "task": "Find half of its space diagonal.",
+          "card": "distance-3d"
+        },
+        "carelessness": {
+          "label": "Touching",
+          "task": "Take away the radius of a small sphere.",
+          "card": "tangent-circles"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the largest possible radius."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-number-theory-1": {
+    "practiceCard": "legendres-formula",
+    "insight": "Which prime decides the number of zeros?",
+    "check": "792 : 5 = 158.4, 792 : 25 = 31.7, 792 : 125 = 6.3, 792 : 625 = 1.3.",
+    "diagnostic": {
+      "question": "Which step in counting the factors 5 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Zeros",
+          "task": "Each needs a 2 and a 5."
+        },
+        "recognition": {
+          "label": "Multiples of 5",
+          "task": "Count them.",
+          "card": "legendres-formula"
+        },
+        "carelessness": {
+          "label": "More than one",
+          "task": "25, 125 and 625 bring extra factors."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 1000!."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-number-theory-3": {
+    "practiceCard": "binomial-theorem",
+    "insight": "Write 2008 and 2010 as 2009 − 1 and 2009 + 1.",
+    "check": "A small case with 3 in place of 2009: 2²⁷ + 4³ has exactly two factors 3, and 1 + 1 = 2.",
+    "diagnostic": {
+      "question": "Which step in counting the prime factors of one bracket needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Rewrite",
+          "task": "Use x = 2009, and add and subtract 1."
+        },
+        "starting": {
+          "label": "One bracket",
+          "task": "Expand (1 + x) to a power.",
+          "card": "binomial-theorem"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many factors 7 and 41 are there?",
+          "card": "p-adic-valuation"
+        },
+        "carelessness": {
+          "label": "Two brackets",
+          "task": "The smaller number of factors counts."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 8 to the power 9¹¹ plus 10 to the power 9⁹ and the powers of 9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-number-theory-5": {
+    "practiceCard": "cycle-hunting",
+    "insight": "Look at each number on its own, modulo 100.",
+    "check": "81 · 17 = 1377 and 19 · 79 = 1501.",
+    "diagnostic": {
+      "question": "Which step in finding what the exponent must be reduced by needs practice?",
+      "choices": {
+        "concept": {
+          "label": "From the top",
+          "task": "An exponent matters only modulo the length of the cycle.",
+          "card": "cycle-hunting"
+        },
+        "starting": {
+          "label": "17 and 19",
+          "task": "Find when the powers come back to 1.",
+          "card": "eulers-totient"
+        },
+        "recognition": {
+          "label": "18",
+          "task": "Use 4 and 25.",
+          "card": "crt"
+        },
+        "timing": {
+          "label": "The exponents",
+          "task": "Reduce them modulo 20, 4 or 10."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Only the last two digits count."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the last two digits of f(21)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-number-theory-7": {
+    "practiceCard": "multiplicative-order",
+    "insight": "Write 32 as a power of 2.",
+    "check": "5 · 50 − 1 = 249 = 3 · 83.",
+    "diagnostic": {
+      "question": "Which step in finding when the powers of 2 repeat needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers of 2",
+          "task": "5n − 1 must be a full cycle."
+        },
+        "recognition": {
+          "label": "The cycle",
+          "task": "Its length divides 166.",
+          "card": "multiplicative-order"
+        },
+        "timing": {
+          "label": "Test 83",
+          "task": "Square again and again."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "5n leaves 1 modulo 83.",
+          "card": "modular-inverse"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the smallest n with 8ⁿ = 167x + 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-number-theory-8": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Can all three primes be odd?",
+    "check": "29 · 27 − 54 = 783 − 54 = 729.",
+    "diagnostic": {
+      "question": "Which step in using that one prime is 2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even and odd",
+          "task": "One of p and q is 2."
+        },
+        "recognition": {
+          "label": "Complete the square",
+          "task": "Write the expression for p = 2."
+        },
+        "timing": {
+          "label": "Factors of 55",
+          "task": "Use a difference of squares.",
+          "card": "difference-of-squares"
+        },
+        "carelessness": {
+          "label": "Prime test",
+          "task": "9 is not a prime.",
+          "card": "factor-pair-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 9p in place of 27p."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-a-number-theory-9": {
+    "practiceCard": "bounding-diophantine",
+    "insight": "Divide both sides by xyz.",
+    "check": "x = 2, y = 3, z = 4: 6 · 12 · 20 = 1440 = 60 · 24.",
+    "diagnostic": {
+      "question": "Which step in bounding the three numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "Each factor has only one letter."
+        },
+        "recognition": {
+          "label": "Bounds",
+          "task": "How small is each factor at least?",
+          "card": "bounding-diophantine"
+        },
+        "timing": {
+          "label": "Lists",
+          "task": "Write down the few possible values.",
+          "card": "organized-listing"
+        },
+        "carelessness": {
+          "label": "Primes",
+          "task": "11, 13, 19 and 29 cannot cancel."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for (x² + 2)(y² + 3) = 12xy."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-b-number-theory-1": {
+    "practiceCard": "modular-basics",
+    "insight": "What does 7 leave when divided by 6?",
+    "check": "24 in base 7 is 18, and 18 = 3 · 6; its digit sum is 6.",
+    "diagnostic": {
+      "question": "Which step in using the digit sum in base 7 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers of 7",
+          "task": "They all leave 1.",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Digit sums",
+          "task": "Add all digits.",
+          "card": "numeral-as-polynomial"
+        },
+        "carelessness": {
+          "label": "The end",
+          "task": "Divide 33 by 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder when the sum is divided by 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-pumac-division-b-number-theory-5": {
+    "practiceCard": "crt",
+    "insight": "Split 720 into 16, 9 and 5.",
+    "check": "n = 161: 161² = 25921 = 36 · 720 + 1.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions modulo 16, 9 and 5 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "Solve modulo 16, 9 and 5.",
+          "card": "crt"
+        },
+        "recognition": {
+          "label": "5 and 9",
+          "task": "Factor n² − 1.",
+          "card": "difference-of-squares"
+        },
+        "timing": {
+          "label": "16",
+          "task": "Test the odd remainders."
+        },
+        "carelessness": {
+          "label": "The range",
+          "task": "0 and 720 do not count."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 360."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
