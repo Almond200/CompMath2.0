@@ -10081,13 +10081,25 @@
   },
   "2013-pumac-division-a-geometry-6": {
     "subject": "geometry",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "13 - 12c = 41 + 40c gives c = -7/13 and BD^2 = 253/13.",
+    "verification": "A computer placed the four points on the circle: the orthocenters are 2, 3, 4 and 5 apart, and 13 · BD² = 253.",
     "sources": [
-      "https://pumac.princeton.edu/s/PUMaC2013_GeometryASol.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2013_GeometryASol.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2013_GeometryA.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 2990,
+      "elo": 2990,
+      "reason": "Keep 2990: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
   },
   "2013-pumac-division-b-algebra-8": {
     "subject": "algebra",
@@ -139429,6 +139441,423 @@
       "previous": 2450,
       "elo": 2450,
       "reason": "Keep 2450: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-b-algebra-4": {
+    "subject": "algebra",
+    "verification": "A computer added the area in small steps: 440.0, and the sum of the functions is never negative.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2250,
+      "elo": 2250,
+      "reason": "Keep 2250: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-a-combinatorics-2": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all 64 colorings up to rotation: 14.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1720,
+      "elo": 1720,
+      "reason": "Keep 1720: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-a-combinatorics-3": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 3125 tuples: 246.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1980,
+      "elo": 1980,
+      "reason": "Keep 1980: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-a-combinatorics-4": {
+    "subject": "combinatorics",
+    "verification": "A computer listed the 61 outcomes: the average sum is 645/61.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1980,
+      "elo": 1980,
+      "reason": "Keep 1980: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-a-combinatorics-5": {
+    "subject": "combinatorics",
+    "verification": "A computer built all arrangements: 3113.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2350,
+      "elo": 2350,
+      "reason": "Keep 2350: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-a-combinatorics-8": {
+    "subject": "combinatorics",
+    "verification": "A computer went through all 5040 arrangements: 4274.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3080,
+      "elo": 3080,
+      "reason": "Keep 3080: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-b-combinatorics-1": {
+    "subject": "combinatorics",
+    "verification": "A computer listed the patterns: 8, so 17280 words.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_CombinatoricsB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Keep 1650: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-b-combinatorics-2": {
+    "subject": "number theory",
+    "verification": "A computer found the remainder of (1008 · 2015)³: 27.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_CombinatoricsB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1720,
+      "elo": 1720,
+      "reason": "Keep 1720: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-b-combinatorics-3": {
+    "subject": "combinatorics",
+    "verification": "A computer filled the table of routes: 181.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_CombinatoricsB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1540,
+      "elo": 1540,
+      "reason": "Keep 1540: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-b-combinatorics-6": {
+    "subject": "combinatorics",
+    "verification": "A computer listed the sequences: 89.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_CombinatoricsB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-b-combinatorics-7": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all 1024 meals: 961 are good.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_CombinatoricsB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1620,
+      "elo": 1620,
+      "reason": "Keep 1620: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-a-geometry-1": {
+    "subject": "geometry",
+    "verification": "A computer averaged all 27 cases: 12√3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Keep 1650: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-a-geometry-2": {
+    "subject": "geometry",
+    "verification": "A computer placed the point: the distances are 1, 4 and 9 for r = 14/3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-a-geometry-7": {
+    "subject": "geometry",
+    "verification": "A computer tried the values of x: only 6 fits.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2750,
+      "elo": 2750,
+      "reason": "Keep 2750: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-a-geometry-8": {
+    "subject": "geometry",
+    "verification": "A computer checked the three equations for a = 0, b² = 11/4 and c² = 6: R² = 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: The solution works with coordinates, and a flat picture of three chords in a sphere would not help"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3450,
+      "elo": 3450,
+      "reason": "Keep 3450: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-b-geometry-2": {
+    "subject": "geometry",
+    "verification": "A computer placed the points in coordinates: 12°.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_GeometryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1880,
+      "elo": 1880,
+      "reason": "Keep 1880: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-b-geometry-3": {
+    "subject": "geometry",
+    "verification": "A computer solved the equations for the direction of the plane: only the four space diagonals fit.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_GeometryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-a-number-theory-2": {
+    "subject": "number theory",
+    "verification": "A computer tried n = 1, 2, 3, … in turn: 100 is the first.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_NumberTheoryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1950,
+      "elo": 1950,
+      "reason": "Keep 1950: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-a-number-theory-4": {
+    "subject": "number theory",
+    "verification": "A computer checked the greatest common divisor of the exponents and the remainder of d: 2012.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_NumberTheoryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2750,
+      "elo": 2750,
+      "reason": "Keep 2750: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-pumac-division-a-number-theory-6": {
+    "subject": "number theory",
+    "verification": "A computer marked all sums: 84 is the largest number that is missing.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_NumberTheoryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2750,
+      "elo": 2750,
+      "reason": "Keep 2750: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
     }
   }
 }
