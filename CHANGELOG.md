@@ -4,6 +4,8 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 
 **AHSME 1950 to 1954: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 150 AHSME problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 26 geometry problems got a figure. No answer and no rating changed.This finishes AHSME.
 
+**Solutions on their own page: SMT 2011 to 2020, first part (Claude, 2026-12-29; asked for by the owner).** 94 SMT problems from 2011 to early 2020 that were solved only in a textbook (and their copies in other rounds) now have a solution, a follow-up for mistakes and a register entry on their own page, and 14 of them have a new figure.
+
 **AHSME 1954 to 1962: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 233 AHSME problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 34 geometry problems got a figure. No answer and no rating changed.
 
 **Solutions on their own page: PUMaC 2008, the last of PUMaC (Claude, 2026-12-29; asked for by the owner).** The last 27 PUMaC problems that were solved only in a textbook (all from 2008, with their copies in the other division) now have a solution, a follow-up for mistakes and a register entry on their own page, and 3 problems have a new figure. Now every PUMaC problem of 2008 to 2025 has its own solution.
