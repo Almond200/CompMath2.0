@@ -13025,4 +13025,13 @@
     return planeFig({ pts: { A, B, C, D, O, p: [-k, -20], q: [k, -20], s: [k, 20], t: [-k, 20] }, quiet: ["A", "B", "C", "D", "O", "p", "q", "s", "t"], polys: [["p q s t", FNT], ["A B C D", FNT, "none", 1.3, "5 4"]], circles: [[A, 10, DIM, 1.6], [B, 10, DIM, 1.6], [C, 10, DIM, 1.6], [D, 10, DIM, 1.6], [O, r, ACC, 1.8, ACCS]], segs: [["A", "C", GLD, 2]],
       more: at => [...[A, B, C, D, O].map(q => dot(at(q), DIM, 3)), txt(at([-0.6, 3.2]), "r + 10", GLD, 12), txt(at([w + 3.4, 3.5]), "20", DIM, 12)], cap: "A cut through the cube that contains four of the centers.", ok: eq(dist(O, C), r + 10) }, 420, 320, 22);
   })();
+
+  PROB["2022-cayley-contest-24"] = (() => {
+    const O = [0, 0], c = d => onC(O, 4, d), A = c(90), P = c(30), C = c(-30), Q = c(-90), B = c(210), R = c(150);
+    return planeFig({ pts: { A, B, C, O, P, Q, R }, quiet: ["O", "P", "Q", "R"], polys: [["A P C Q B R", DIM, ACCS], ["A B C", GLD, GLDS]], segs: [["O", "A", ACC, 1.8], ["O", "B", ACC, 1.8], ["O", "C", ACC, 1.8]], mark: ["O"], lens: [["B", "C", "8√2", 1, 16]], cap: "The cube from above. The top corner is in the middle, and A, B, C are next to it.", ok: eq(dist(A, B), dist(B, C)) }, 330, 330, 34);
+  })();
+  PROB["2003-cayley-contest-23"] = (() => {
+    const p = (x, y, z) => [x + 0.42 * y, z + 0.32 * y], a = 6, A = p(-a, -a, 0), B = p(a, -a, 0), C = p(a, a, 0), D = p(-a, a, 0), M = p(0, 0, 0), S = p(0, 0, 12.65), K = p(a, 0, 0);
+    return planeFig({ pts: { A, B, C, D, M, S, K }, quiet: ["A", "B", "C", "D"], polys: [["S M K", GLD, GLDS]], segs: [["A", "B", DIM, 1.8], ["B", "C", DIM, 1.8], ["C", "D", FNT, 1.4, "5 4"], ["D", "A", FNT, 1.4, "5 4"], ["S", "A", DIM, 1.8], ["S", "B", DIM, 1.8], ["S", "C", DIM, 1.8], ["S", "D", FNT, 1.4, "5 4"]], right: [["M", "S", "K"]], place: { M: [-12, 10], S: [0, -10], K: [15, 10] }, lens: [["M", "S", "h", 1, 12]], cap: "M is the center of the base and K the midpoint of a side: MK = 6√10 and SK = 14√10.", ok: eq(40 ** 2 + 360, 1960) }, 340, 350, 34);
+  })();
 })();
