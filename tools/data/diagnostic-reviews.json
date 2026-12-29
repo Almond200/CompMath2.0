@@ -9775,13 +9775,26 @@
   },
   "2013-bmmt-individual-18": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "20*2 - 13*3 = 1, and n can be raised by 13 at will, so all 2012 integers work.",
+    "verification": "A computer found all these numbers: 2012.",
     "sources": [
-      "https://berkeley.mt/archives/bmmt-2013/IF2013S.pdf"
-    ]
+      "https://berkeley.mt/archives/bmmt-2013/IF2013S.pdf",
+      "https://berkeley.mt/archives/bmmt-2013/IF2013.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2013-bmmt-individual-20": {
     "subject": "combinatorics",
@@ -10453,13 +10466,26 @@
   },
   "2015-bmmt-individual-6": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "A check of all 64 subsets gives 18.",
+    "verification": "A computer tried all 64 subsets: 18.",
     "sources": [
-      "https://berkeley.mt/archives/bmmt-2015/IF2015S.pdf"
-    ]
+      "https://berkeley.mt/archives/bmmt-2015/IF2015S.pdf",
+      "https://berkeley.mt/archives/bmmt-2015/IF2015.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2015-bmt-analysis-6": {
     "subject": "algebra",
@@ -13461,17 +13487,24 @@
   },
   "2015-bmmt-individual-1": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "1008 pairs, each ending in 0: the digit is 0.",
+    "verification": "A computer added the units digits: 0.",
     "sources": [
-      "https://berkeley.mt/archives/bmmt-2015/IF2015S.pdf"
+      "https://berkeley.mt/archives/bmmt-2015/IF2015S.pdf",
+      "https://berkeley.mt/archives/bmmt-2015/IF2015.pdf"
     ],
     "ratingReview": {
       "previous": 300,
       "elo": 1050,
       "reason": "300 to 1050. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2015-bmmt-individual-16": {
@@ -177029,6 +177062,2444 @@
       "judged": false,
       "previous": 2200,
       "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmmt-individual-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2025/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmmt-individual-4": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2025/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 780,
+      "elo": 780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmmt-individual-7": {
+    "subject": "number theory",
+    "verification": "A computer listed the factors: 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2025/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmmt-individual-8": {
+    "subject": "combinatorics",
+    "verification": "A computer followed all the ways: 11/24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2025/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1150,
+      "elo": 1150,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmmt-individual-10": {
+    "subject": "combinatorics",
+    "verification": "A computer listed the 15 amounts: the sum is 328.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2025/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmmt-individual-11": {
+    "subject": "algebra",
+    "verification": "A computer tried all factor pairs of 80: the sum is 147.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2025/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmmt-individual-12": {
+    "subject": "number theory",
+    "verification": "A computer tried n = 1 to 249: 40.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2025/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmmt-individual-13": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2025/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1440,
+      "elo": 1440,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmmt-individual-14": {
+    "subject": "algebra",
+    "verification": "A computer worked out the terms: the first is n = 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-bmmt-individual-19": {
+    "subject": "number theory",
+    "verification": "A computer added all 2025 ones digits: 6691.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2025/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1760,
+      "elo": 1760,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-bmmt-individual-5": {
+    "subject": "number theory",
+    "verification": "A computer tried all integers below 2024: 2012.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2024/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-bmmt-individual-6": {
+    "subject": "number theory",
+    "verification": "A computer tried all numbers below 50: the sum is 77.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2024/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 940,
+      "elo": 940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-bmmt-individual-7": {
+    "subject": "number theory",
+    "verification": "A computer tried all pairs: only 8 and 16 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1290,
+      "elo": 1290,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-bmmt-individual-8": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2024/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1150,
+      "elo": 1150,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-bmmt-individual-11": {
+    "subject": "number theory",
+    "verification": "A computer tried all factors: the sum is 57.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2024/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-bmmt-individual-12": {
+    "subject": "algebra",
+    "verification": "A computer put both solutions into the left side: 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-bmmt-individual-16": {
+    "subject": "number theory",
+    "verification": "A computer tried k up to 99: the sum is 74.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2024/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1760,
+      "elo": 1760,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-bmmt-individual-19": {
+    "subject": "number theory",
+    "verification": "A computer added all the cubes: the last two digits are 20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2024/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmmt-individual-2": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2023/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmmt-individual-3": {
+    "subject": "number theory",
+    "verification": "A computer tried small numbers: the minimum is 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2023/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1080,
+      "elo": 1080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmmt-individual-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2023/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmmt-individual-9": {
+    "subject": "number theory",
+    "verification": "A computer tried n = 2, 3, 4, ...: the first is 13.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2023/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmmt-individual-10": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2023/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmmt-individual-11": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2023/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmmt-individual-12": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the orders of the four points: 1/6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2023/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1760,
+      "elo": 1760,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmmt-individual-17": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2023/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1440,
+      "elo": 1440,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmmt-individual-18": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 216 results: 105 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2023/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1760,
+      "elo": 1760,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-bmmt-individual-19": {
+    "subject": "number theory",
+    "verification": "A computer found such a number: N = 316384.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2023/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2060,
+      "elo": 2060,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmmt-individual-2": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2022/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmmt-individual-6": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2022/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 780,
+      "elo": 780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmmt-individual-9": {
+    "subject": "algebra",
+    "verification": "A computer tried 5039 prices below 1 dollar: always 7 dollars.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2022/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1440,
+      "elo": 1440,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmmt-individual-10": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2022/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmmt-individual-12": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all arrangements: 22 have SUS.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2022/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1440,
+      "elo": 1440,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmmt-individual-13": {
+    "subject": "algebra",
+    "verification": "A computer tried x and y below 40: the maximum is 114.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2022/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmmt-individual-14": {
+    "subject": "algebra",
+    "verification": "A computer tried all k: the largest is 2464.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2022/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmmt-individual-16": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2022/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1760,
+      "elo": 1760,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmmt-individual-18": {
+    "subject": "number theory",
+    "verification": "A computer added the numbers: 5940.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2022/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-bmmt-individual-19": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 720 permutations: 308.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2060,
+      "elo": 2060,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmmt-individual-2": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2021/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmmt-individual-3": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2021/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmmt-individual-7": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 36 pairs: 21 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2021/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 940,
+      "elo": 940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmmt-individual-9": {
+    "subject": "number theory",
+    "verification": "A computer tried all numbers below 999: the remainder is always 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2021/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmmt-individual-10": {
+    "subject": "number theory",
+    "verification": "A computer tried all even a: only 52 works.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2021/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmmt-individual-13": {
+    "subject": "algebra",
+    "verification": "A computer added the ten values: 230/11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2021/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1290,
+      "elo": 1290,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmmt-individual-15": {
+    "subject": "combinatorics",
+    "verification": "A computer tested 48000 points: a share of 0.1788 is far enough away.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmmt-individual-17": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all numbers of letters below 40: 108 words.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2021/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmmt-individual-18": {
+    "subject": "number theory",
+    "verification": "A computer tried all numbers up to 2020: 21.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2021/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1920,
+      "elo": 1920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-bmmt-individual-20": {
+    "subject": "number theory",
+    "verification": "A computer added all fractions: 13/4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2021/individual-problems.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1440,
+      "elo": 1440,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmmt-individual-2": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2019/IFa2019.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmmt-individual-4": {
+    "subject": "algebra",
+    "verification": "A computer listed the orders: three.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2019/IFa2019.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 940,
+      "elo": 940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmmt-individual-9": {
+    "subject": "number theory",
+    "verification": "A computer listed the divisors: the sum is 615.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2019/IFa2019.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmmt-individual-10": {
+    "subject": "number theory",
+    "verification": "A computer tried all primes below 50: 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2019/IFa2019.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1080,
+      "elo": 1080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmmt-individual-11": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2019/IFa2019.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmmt-individual-15": {
+    "subject": "number theory",
+    "verification": "A computer tried n = 3 to 998: 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2019/IFa2019.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmmt-individual-16": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 2187 assignments: 1806.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2019/IFa2019.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmmt-individual-17": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1760,
+      "elo": 1760,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmmt-individual-18": {
+    "subject": "combinatorics",
+    "verification": "A computer followed all ways: 625.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2019/IFa2019.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1840,
+      "elo": 1840,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-bmmt-individual-20": {
+    "subject": "algebra",
+    "verification": "A computer added the 21 values: 21/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2160,
+      "elo": 2160,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-6": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2018/IF2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 780,
+      "elo": 780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-8": {
+    "subject": "number theory",
+    "verification": "A computer counted: 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2018/IF2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-10": {
+    "subject": "combinatorics",
+    "verification": "A computer added over all 27 results: 49/400.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2018/IF2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1290,
+      "elo": 1290,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-14": {
+    "subject": "algebra",
+    "verification": "A computer tried the integers from -50 to 50: -2 and 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2018/IF2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-15": {
+    "subject": "number theory",
+    "verification": "A computer tried all n below 999: the sum is 26.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-16": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-17": {
+    "subject": "number theory",
+    "verification": "A computer tried all divisors: the minimum is 599.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2018/IF2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-19": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 46656 rolls: 15630.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2018/IF2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1840,
+      "elo": 1840,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-bmmt-individual-20": {
+    "subject": "number theory",
+    "verification": "A computer tried the powers of 10: the first with the remainder 1 is the 15th.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2018/IF2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1760,
+      "elo": 1760,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-3": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 780,
+      "elo": 780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-4": {
+    "subject": "number theory",
+    "verification": "A computer tried x = 2, 3, 4, ...: the first is 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 940,
+      "elo": 940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-9": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-11": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1290,
+      "elo": 1290,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-12": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-13": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1080,
+      "elo": 1080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-15": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-16": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-17": {
+    "subject": "algebra",
+    "verification": "A computer tried k below 60: only A = 5, B = -2, k = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1440,
+      "elo": 1440,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-18": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all ways: 1001.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-bmmt-individual-20": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 128 sequences: 34.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1290,
+      "elo": 1290,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-6": {
+    "subject": "number theory",
+    "verification": "A computer tried the numbers from 2017 on: the first is 2020.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2016/IF2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1080,
+      "elo": 1080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-8": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2016/IF2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1080,
+      "elo": 1080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-10": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 940,
+      "elo": 940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-11": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 400 pairs: 40 fit.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2016/IF2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1150,
+      "elo": 1150,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-16": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 1296 results: 666 have a common number.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2016/IF2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-17": {
+    "subject": "number theory",
+    "verification": "A computer multiplied by powers of 10: the first integer comes at 10^48.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2016/IF2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-18": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1440,
+      "elo": 1440,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-bmmt-individual-19": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all pairs of committees: 11760.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2016/IF2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1840,
+      "elo": 1840,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmmt-individual-2": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2015/IF2015.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmmt-individual-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2015/IF2015.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1290,
+      "elo": 1290,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmmt-individual-7": {
+    "subject": "number theory",
+    "verification": "A computer tried all three-digit numbers: only 735.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2015/IF2015.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1080,
+      "elo": 1080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmmt-individual-9": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2015/IF2015.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmmt-individual-12": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2015/IF2015.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmmt-individual-14": {
+    "subject": "number theory",
+    "verification": "A computer tried n = 1 to 499: exactly these eight numbers.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2015/IF2015.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1920,
+      "elo": 1920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-bmmt-individual-17": {
+    "subject": "number theory",
+    "verification": "A computer counted all solutions: 27.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1760,
+      "elo": 1760,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-3": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-4": {
+    "subject": "number theory",
+    "verification": "A computer tried all numbers below 200: 196.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1150,
+      "elo": 1150,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-12": {
+    "subject": "number theory",
+    "verification": "A computer tried all numbers: 5 bicycles.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1290,
+      "elo": 1290,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-15": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all sets of dishes: 25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1440,
+      "elo": 1440,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-16": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1440,
+      "elo": 1440,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-bmmt-individual-20": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all three-digit numbers: 207.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmmt-individual-5": {
+    "subject": "number theory",
+    "verification": "A computer tried all numbers: only 3 cars, 2 tricycles and 1 spaceship.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2013/IF2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1080,
+      "elo": 1080,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmmt-individual-6": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2013/IF2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmmt-individual-8": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2013/IF2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1150,
+      "elo": 1150,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmmt-individual-12": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all three-digit numbers: 225.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2013/IF2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmmt-individual-14": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2013/IF2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1290,
+      "elo": 1290,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-bmmt-individual-19": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2013/IF2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-2": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-4": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1010,
+      "elo": 1010,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-11": {
+    "subject": "algebra",
+    "verification": "A computer compared the numbers: 19, 20 and 21.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 940,
+      "elo": 940,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-13": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1150,
+      "elo": 1150,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-15": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all arrangements: 2400.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1220,
+      "elo": 1220,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-16": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-18": {
+    "subject": "number theory",
+    "verification": "A computer tried all prices of an apple up to 199 cents: always 33 dollars.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1760,
+      "elo": 1760,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-bmmt-individual-20": {
+    "subject": "algebra",
+    "verification": "A computer put 10 and 0 into the product form: -71 and 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1920,
+      "elo": 1920,
       "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
     }
   }

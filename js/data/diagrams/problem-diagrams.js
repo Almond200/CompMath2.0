@@ -11154,6 +11154,39 @@
     return planeFig({ pts: { A, B, C, D, a, b, c, d }, names: { A: "(1, 0)", B: "(2, 2)", C: "(−1, 0)", D: "(−2, −2)" }, quiet: ["a", "b", "c", "d"], polys: [["A B C D", DIM, ACCS]], segs: [["a", "b", FNT, 1.4], ["c", "d", FNT, 1.4]], place: { A: [28, 14], B: [4, -12], C: [-28, -10], D: [0, 18] }, cap: "", ok: true }, 390, 360);
   })();
 
+  // ---- BmMT from the textbooks ----
+
+  PROB["2025-bmmt-individual-13"] = (() => {
+    const C = [0, 0], B = [-9, 0], A = [0, 4], D = [16 / 9, 0], K = mid(A, B), R = dist(K, A);
+    return planeFig({ pts: { A, B, C, D }, circles: [[K, R, ACC, 1.7, "none"]], segs: [["B", "D", DIM, 1.8], ["A", "C", DIM, 1.8], ["A", "D", DIM, 1.8]], right: [["C", "A", "B"]], lens: [["B", "C", "9", 1, 13], ["A", "C", "4", 1, 13]], place: { A: [6, -12], B: [-12, 8], C: [14, 17], D: [12, 10] }, cap: "", ok: Math.abs((A[0] - K[0]) * (D[0] - A[0]) + (A[1] - K[1]) * (D[1] - A[1])) < 1e-9 }, 390, 350);
+  })();
+
+  PROB["2023-bmmt-individual-10"] = (() => {
+    const a = [-5, 12], b = [5, 12], c = [0, 0], m = [0, 12], t = [0, 17], arc = [];
+    for (let d = 0; d <= 180; d += 4) arc.push(onC(m, 5, d));
+    return planeFig({ pts: { a, b, c, m, t }, quiet: ["a", "b", "c", "m", "t"], polys: [["a b c", DIM, "none"]], segs: [["m", "c", FNT, 1.5, "5 4"], ["m", "b", FNT, 1.5]], more: at => [poly(arc.map(at), ACC, 1.8, ACCS)], lens: [["m", "b", "r", 1, 13], ["m", "c", "12", 1, 14]], right: [["m", "b", "c"]], cap: "Seen from the side, not to scale", ok: true }, 290, 390);
+  })();
+
+  PROB["2022-bmmt-individual-10"] = (() => {
+    const B = [0, 0], D = [2, 0], A = [1, Math.sqrt(3)], C = [4, 0], E = [1, 0];
+    return planeFig({ pts: { A, B, C, D, E }, quiet: ["E"], polys: [["A B D", "none", ACCS], ["A B C", DIM, "none"]], segs: [["A", "D", DIM, 1.8], ["A", "E", FNT, 1.5, "5 4"]], arcs: [["A", "B", "E", 30, ""], ["A", "E", "D", 36, ""], ["A", "D", "C", 30, ""]], place: { A: [0, -11], B: [-11, 10], C: [12, 10], D: [0, 18] }, cap: "The three marked angles are equal.", ok: true }, 400, 260);
+  })();
+
+  PROB["2015-bmmt-individual-9"] = (() => {
+    const P = [1, 4], Q = [3, 6], a = [-1.5, 0], b = [9.5, 0], c = [0, -1], d = [0, 7];
+    return planeFig({ pts: { P, Q, a, b, c, d }, names: { P: "(1, 4)", Q: "(3, 6)" }, quiet: ["a", "b", "c", "d"], segs: [["a", "b", ACC, 1.8], ["c", "d", FNT, 1.4], ["P", "Q", DIM, 1.8]], place: { P: [30, 10], Q: [30, 0] }, more: at => [txt(at([9.4, 0.4]), "x", undefined, 14), txt(at([0.35, 6.9]), "y", undefined, 14)], cap: "The third vertex lies on the blue x-axis.", ok: true }, 400, 330);
+  })();
+
+  PROB["2013-bmmt-individual-14"] = (() => {
+    const h = 145 / 12, p = [0, 0], P = [0, h], m = [20, 0], M = [20, 70 / 12], s = [29, 0], t = [34, 0], u = [0, -1.6], v = [19.7, -1.6], v2 = [20.3, -1.6], w = [29, -1.6], x = [20, -3.6], y = [34, -3.6];
+    return planeFig({ pts: { p, P, m, M, s, t, u, v, v2, w, x, y }, quiet: ["p", "P", "m", "M", "s", "t", "u", "v", "v2", "w", "x", "y"], segs: [["p", "t", DIM, 1.8], ["p", "P", ACC, 2.6], ["m", "M", GLD, 2.6], ["P", "s", FNT, 1.5, "5 4"], ["M", "t", FNT, 1.5, "5 4"], ["u", "v", FNT, 1.4], ["v2", "w", FNT, 1.4], ["x", "y", FNT, 1.4]], lens: [["u", "v", "20 ft", 1, 14], ["v2", "w", "9 ft", 1, 14], ["x", "y", "14 ft", 1, 14], ["m", "M", "man", -1, 22], ["p", "P", "pole", 1, 24]], cap: "", ok: eq(h / 29, 70 / 12 / 14) }, 480, 300);
+  })();
+
+  PROB["2013-bmmt-individual-19"] = (() => {
+    const L = 4 * Math.sqrt(65), A = [0, 0], B = [L, 0], O = [0, 20], K = [L, 13], T = add(O, mul(sub(K, O), 20 / 33)), X = [L / 2, 0], e = add(X, mul(sub(T, X), 1.7));
+    return planeFig({ pts: { A, B, T, X, O, K, e }, quiet: ["O", "K", "e"], circles: [[O, 20, ACC, 1.7, "none"], [K, 13, GLD, 1.7, "none"]], segs: [["A", "B", DIM, 1.8], ["X", "e", DIM, 1.8]], more: at => [txt(at([O[0], O[1] + 1]), "20", undefined, 14), txt(at([K[0], K[1] + 1]), "13", undefined, 14)], place: { A: [0, 18], B: [0, 18], X: [0, 18], T: [16, 2] }, cap: "The radii are written in the circles.", ok: eq(dist(O, K), 33) && eq(dist(X, T), L / 2) }, 430, 340);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
