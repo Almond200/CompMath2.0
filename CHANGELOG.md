@@ -4,6 +4,10 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 
 **CMIMC 2016 to 2022: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 147 CMIMC problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 32 geometry problems got a figure. No answer and no rating changed.
 
+**Solutions on their own page: SMT 2024 and 2025, the last of SMT (Claude, 2026-12-29; asked for by the owner).** The last 30 SMT problems that were solved only in a textbook now have a solution, a follow-up for mistakes and a register entry on their own page, and 3 of them have a new figure. Now every SMT problem of 2011 to 2025 has its own solution.
+
+**Solutions on their own page: SMT 2020 to 2024 (Claude, 2026-12-29; asked for by the owner).** 89 more SMT problems (2020 General to 2024 Algebra) that were solved only in a textbook now have a solution, a follow-up for mistakes and a register entry on their own page, and 18 of them have a new figure. One wrong number in a textbook solution (N2.8, 2022 General 15) is corrected.
+
 **AHSME 1950 to 1954: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 150 AHSME problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 26 geometry problems got a figure. No answer and no rating changed.This finishes AHSME.
 
 **Solutions on their own page: SMT 2011 to 2020, first part (Claude, 2026-12-29; asked for by the owner).** 94 SMT problems from 2011 to early 2020 that were solved only in a textbook (and their copies in other rounds) now have a solution, a follow-up for mistakes and a register entry on their own page, and 14 of them have a new figure.
