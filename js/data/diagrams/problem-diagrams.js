@@ -13109,4 +13109,26 @@
     const p = (x, y, z) => [x + 0.42 * y, z + 0.32 * y], a = 6, A = p(-a, -a, 0), B = p(a, -a, 0), C = p(a, a, 0), D = p(-a, a, 0), M = p(0, 0, 0), S = p(0, 0, 12.65), K = p(a, 0, 0);
     return planeFig({ pts: { A, B, C, D, M, S, K }, quiet: ["A", "B", "C", "D"], polys: [["S M K", GLD, GLDS]], segs: [["A", "B", DIM, 1.8], ["B", "C", DIM, 1.8], ["C", "D", FNT, 1.4, "5 4"], ["D", "A", FNT, 1.4, "5 4"], ["S", "A", DIM, 1.8], ["S", "B", DIM, 1.8], ["S", "C", DIM, 1.8], ["S", "D", FNT, 1.4, "5 4"]], right: [["M", "S", "K"]], place: { M: [-12, 10], S: [0, -10], K: [15, 10] }, lens: [["M", "S", "h", 1, 12]], cap: "M is the center of the base and K the midpoint of a side: MK = 6√10 and SK = 14√10.", ok: eq(40 ** 2 + 360, 1960) }, 340, 350, 34);
   })();
+
+  PROB["2023-fermat-contest-24"] = (() => {
+    const C = [0, 0], B = [0, 7 * 3], D = [91, 0], L = dist(B, D), M = mid(B, D), u = mul(sub(D, B), 1 / L), n = [-u[1], u[0]], p = 49 * 49 / L, h = 49 * 77 / L;
+    const r = L / 2, A = add(M, mul(add(mul(u, -r * 0.35), mul(n, -r * Math.sqrt(1 - 0.35 * 0.35))), n[1] > 0 ? -1 : 1));
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C D", DIM, ACCS]], segs: [["B", "D", GLD, 1.8, "5 4"]], right: [["C", "B", "D"], ["A", "B", "D"]], lens: [["B", "C", "7", 1, 12], ["C", "D", "x", 1, 14], ["D", "A", "y", 1, 14], ["A", "B", "z", 1, 14]], cap: "Two right triangles share the hypotenuse BD. (Not to scale.)", ok: eq(Math.hypot(dist(A, B), dist(A, D)), dist(B, D)) }, 360, 300, 36);
+  })();
+  PROB["2019-fermat-contest-20"] = (() => {
+    const O = [0, 0], A = onC(O, 2, 90), B = onC(O, 2, 210), C = onC(O, 2, 330), F = mid(B, C);
+    return planeFig({ pts: { A, B, C, O, F }, quiet: ["F"], circles: [[O, 2, FNT, 1.6]], polys: [["A B C", ACC, ACCS]], segs: [["O", "A", GLD, 1.8], ["O", "B", GLD, 1.8], ["O", "C", GLD, 1.8], ["O", "F", GLD, 1.8, "5 4"]], right: [["F", "O", "C"]], arcs: [["O", "F", "C", 16, "60°"]], place: { O: [-12, -6] }, lens: [["O", "C", "2", -1, 11], ["F", "C", "√3", 1, 14], ["O", "F", "1", 1, 10]], cap: "The center O joined to the vertices", ok: eq(dist(F, C), Math.sqrt(3)) }, 330, 330, 34);
+  })();
+  PROB["2012-fermat-contest-22"] = (() => {
+    const Q = [-7, 0], S = [0, 0], R = [18, 0], P = [0, 24];
+    return planeFig({ pts: { P, Q, R, S }, polys: [["P Q R", DIM, ACCS]], segs: [["P", "S", GLD, 1.8]], right: [["S", "P", "R"]], mark: ["S"], place: { S: [0, 17], Q: [-10, 12], R: [10, 12], P: [0, -10] }, lens: [["P", "Q", "25", 1, 14], ["P", "S", "24", -1, 12], ["Q", "S", "7", -1, 14], ["S", "R", "18", -1, 14]], cap: "S lies on the road from Q to R, because 7 + 18 = 25.", ok: eq(dist(P, R), 30) }, 330, 330, 36);
+  })();
+  PROB["2005-fermat-contest-20"] = (() => {
+    const B = [-3, 0], C = [3, 0], A = [0, 4], M = [0, 0];
+    return planeFig({ pts: { A, B, C, M }, quiet: ["M"], polys: [["A B C", DIM, ACCS]], segs: [["A", "M", GLD, 1.8, "5 4"]], right: [["M", "A", "C"]], lens: [["A", "C", "x + 1", 1, 22], ["B", "A", "x + 1", 1, 22], ["M", "C", "x − 1", -1, 15], ["B", "M", "x − 1", -1, 15], ["A", "M", "h", 1, 11]], cap: "The altitude from A halves the base.", ok: eq(dist(A, C), 5) }, 330, 280, 40);
+  })();
+  PROB["2003-fermat-contest-23"] = (() => {
+    const p = (x, y, z) => [x + 0.45 * y, z + 0.35 * y], a = 7, b = 5, c = 5, A = p(0, 0, 0), B = p(a, 0, 0), C = p(a, b, 0), E = p(0, 0, c), F = p(a, 0, c), G = p(a, b, c), H = p(0, b, c), D = p(0, b, 0), Y = p(a / 2, 0, c / 2), Z = p(a, b / 2, c / 2), X = p(a / 2, b / 2, c);
+    return planeFig({ pts: { A, B, C, D, E, F, G, H, X, Y, Z }, quiet: ["A", "B", "C", "D", "E", "F", "G", "H"], polys: [["X Y Z", GLD, GLDS]], segs: ["A B", "B C", "C G", "G F", "F B", "F E", "E A", "E H", "H G"].map(s => [...s.split(" "), DIM, 1.8]).concat(["A D", "D C", "D H"].map(s => [...s.split(" "), FNT, 1.4, "5 4"])), mark: ["X", "Y", "Z"], place: { X: [0, -10], Y: [-12, 6], Z: [12, 4] }, lens: [["A", "B", "a", -1, 14], ["B", "C", "b", -1, 14], ["C", "G", "c", -1, 13]], cap: "X, Y and Z are the centers of the top, front and right faces.", ok: true }, 360, 300, 36);
+  })();
 })();
