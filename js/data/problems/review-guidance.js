@@ -13939,39 +13939,32 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-girls-in-math-at-yale-individual-11": {
     "practiceCard": "terminating-decimals",
-    "insight": "1/n terminates in base k exactly when every prime of n divides k, so f(k) is the product of p/(p − 1) over the primes p dividing k.",
-    "check": "The sum over divisors of 10! factors prime by prime, (1 + 8·2)(1 + 4·3/2)(1 + 2·5/4)(1 + 7/6), but that product includes k = 1; the problem asks for k > 1, so subtract 1.",
+    "insight": "Write f(k) as a product over the primes of k.",
+    "check": "f(10) = 2 times 5/4 = 2.5 and f(2) = 1 + 1/2 + 1/4 + ... = 2.",
     "diagnostic": {
-      "question": "Which step in summing f(k) needs practice?",
+      "question": "Which step in finding m + n needs practice?",
       "choices": {
-        "concept": {
-          "label": "When 1/n terminates in base k",
-          "task": "Decide whether 1/12 terminates in base 6 and in base 10, and state the rule in terms of the primes of n and k.",
+        "starting": {
+          "label": "Terminates",
+          "task": "For which n does 1/n terminate in base k?",
           "card": "terminating-decimals"
         },
-        "starting": {
-          "label": "Writing f(k) as a product",
-          "task": "Compute f(6) as (1 + 1/2 + 1/4 + ⋯)(1 + 1/3 + 1/9 + ⋯) and check that it equals 3."
-        },
         "recognition": {
-          "label": "Summing over divisors prime by prime",
-          "task": "For k dividing 12 = 2²·3, list f(k) for all six divisors and check that the total is (1 + 2·2)(1 + 3/2)."
+          "label": "Product",
+          "task": "Write f(k) with the primes of k.",
+          "card": "geometric-series"
         },
         "carelessness": {
-          "label": "Keeping the divisor k = 1",
-          "task": "Redo the divisors of 12 with k > 1 only, and say which factor of the product produced the extra 1."
+          "label": "Divisors",
+          "task": "Sum over all divisors of 10! at once."
         },
         "timing": {
-          "label": "Reducing the final fraction",
-          "task": "Check that 10817/12 is in lowest terms before adding numerator and denominator."
-        },
-        "connect": {
-          "label": "I understood the steps but could not connect them.",
-          "task": "State the termination rule, turn f(k) into a product over primes, sum over divisors one prime at a time, then remove k = 1."
+          "label": "Remove",
+          "task": "Which divisor must be taken out?"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "If you grouped the divisors by their set of primes, check that the 2⁴ = 16 groups give the same total as the factored product."
+          "task": "What is the sum for 4! in place of 10!?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -280325,7 +280318,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-chmmc-individual-9": {
-    "practiceCard": "perfect-square-divisors",
+    "practiceCard": "reduce-divisibility-constant",
     "insight": "The number D = b^2 - 2026a must divide 2026^2 times a.",
     "check": "3/6084 + 1/2054364 = 1013/2054364 + 1/2054364 = 1014/2054364 = 1/2026.",
     "diagnostic": {
@@ -280338,7 +280331,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "recognition": {
           "label": "Divide",
           "task": "Which number must D divide?",
-          "card": "perfect-square-divisors"
+          "card": "reduce-divisibility-constant"
         },
         "carelessness": {
           "label": "Test",
@@ -281246,8 +281239,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "Area",
-          "task": "What does the baton sweep when it turns about the center?",
-          "card": "gliding-principle"
+          "task": "What does the baton sweep when it turns about the center?"
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -289350,6 +289342,3719 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "What area is covered by exactly one layer?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-mmaths-individual-3": {
+    "practiceCard": "defined-operation",
+    "insight": "Work from the inside out.",
+    "check": "x = -0.7937: x * 2x = -0.7937 - 0.7937 = -1.5874, then -0.7937 - 1/1.26 = -1.5874 = 2x.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Inside",
+          "task": "Work out x * 2x.",
+          "card": "defined-operation"
+        },
+        "recognition": {
+          "label": "Outside",
+          "task": "Put the result in once more and set it equal to 2x."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Read the sum of the roots from the cubic."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product of all these x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-mmaths-individual-4": {
+    "practiceCard": "floor-basics",
+    "insight": "The first two terms differ by 1.",
+    "check": "sqrt 3 = 1.732: 1, 2, 3. For 1.7: 1, 2, 2.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Difference",
+          "task": "By how much do the first two terms differ?",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Third term",
+          "task": "Which value must the floor of a^2 have?"
+        },
+        "carelessness": {
+          "label": "Try",
+          "task": "Go through a between 0 and 1, then between 1 and 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next interval of possible a, if a is more than 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-mmaths-individual-6": {
+    "practiceCard": "stars-and-bars",
+    "insight": "First give each child what it must get.",
+    "check": "1 + 4 + 9 + 16 + 25 + 36 + 49 + 64 + 81 + 100 = 385.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Minimum",
+          "task": "How many pieces are fixed?"
+        },
+        "recognition": {
+          "label": "Rest",
+          "task": "How many pieces are left?"
+        },
+        "carelessness": {
+          "label": "Borders",
+          "task": "In how many ways can they be shared?",
+          "card": "stars-and-bars"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there with 388 pieces?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-mmaths-individual-7": {
+    "practiceCard": "pascals-identity",
+    "insight": "One number of the sixth row is missing.",
+    "check": "1 + 6 + 15 + 20 + 15 + 6 + 1 = 64 = 2^6.",
+    "diagnostic": {
+      "question": "Which step in finding the quotient needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Row",
+          "task": "Which row of Pascal's triangle has the coefficients?",
+          "card": "pascals-identity"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "What do all seven terms add to?",
+          "card": "vandermonde"
+        },
+        "carelessness": {
+          "label": "Missing",
+          "task": "Which term is missing on top?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value if the numerator also has the term 20 times C(54, 26)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-mmaths-individual-9": {
+    "practiceCard": "regular-octahedron",
+    "insight": "The small octahedron is the large one on a smaller scale.",
+    "check": "sqrt 2/81 = 0.01746, and 0.4714/27 = 0.01746.",
+    "diagnostic": {
+      "question": "Which step in finding the volume of the smaller octahedron needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Put the center at the origin. Where are the vertices?",
+          "card": "regular-octahedron"
+        },
+        "recognition": {
+          "label": "Cube",
+          "task": "Find the centers of the faces.",
+          "card": "cube"
+        },
+        "carelessness": {
+          "label": "Scale",
+          "task": "Where are the centers of the faces of the cube?"
+        },
+        "timing": {
+          "label": "Volume",
+          "task": "Find the volume of the large octahedron and use the scale."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the volume of the cube?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-mmaths-individual-10": {
+    "practiceCard": "lte-lemma",
+    "insight": "Count the factors 2 of a^(2^n) - 1.",
+    "check": "3^2 - 1 = 8 = 2^3, 3^4 - 1 = 80 = 2^4 times 5, 3^8 - 1 = 6560 = 2^5 times 205.",
+    "diagnostic": {
+      "question": "Which step in finding the largest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Denominator",
+          "task": "Write it as a power of 2."
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Split a^(2^n) - 1 into many factors."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many factors 2 do they have together at least?",
+          "card": "lte-lemma"
+        },
+        "timing": {
+          "label": "Compare",
+          "task": "When is this less than 512?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many n is the quotient not an integer for a = 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mmaths-individual-3": {
+    "practiceCard": "vietas-general",
+    "insight": "The roots have the sum 0 and the product 2.",
+    "check": "8 - 6 - 2 = 0 and -1 + 3 - 2 = 0.",
+    "diagnostic": {
+      "question": "Which step in finding c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Vieta",
+          "task": "What are the sum and the product of the roots?",
+          "card": "vietas-general"
+        },
+        "recognition": {
+          "label": "Integers",
+          "task": "Which three integers fit?"
+        },
+        "carelessness": {
+          "label": "Pairs",
+          "task": "How do you get c from the roots?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is c if the constant term is +2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mmaths-individual-4": {
+    "practiceCard": "geometric-distribution",
+    "insight": "Add the waiting times for the next new color.",
+    "check": "1 + 1.25 + 1.667 + 2.5 + 5 = 11.417 = 137/12.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Color",
+          "task": "How likely is each color in one selection?"
+        },
+        "recognition": {
+          "label": "Wait",
+          "task": "How long do you wait for a new color if k are missing?",
+          "card": "geometric-distribution"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the waits for all five colors.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long does it take on average to see three different colors?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mmaths-individual-8": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Pair each subset with the one that differs only by the number 1.",
+    "check": "For the divisors of 4 (1, 2, 4): the nonempty even ones are {2}, {4}, {2,4}: 3 = 2^2 - 1.",
+    "diagnostic": {
+      "question": "Which step in counting the subsets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divisors",
+          "task": "How many divisors does 700 have?",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "What happens if you put 1 in or take it out?",
+          "card": "bijection-method"
+        },
+        "carelessness": {
+          "label": "Empty",
+          "task": "Which even subset is not allowed?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many subsets have a sum that is a multiple of 2 for the divisors of 175?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mmaths-individual-9": {
+    "practiceCard": "double-angle",
+    "insight": "Write everything with cos x.",
+    "check": "cos x = -0.75: 2(0.5625) - 1 - 2.25 = -2.125.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One function",
+          "task": "Write cos 2x with cos x.",
+          "card": "double-angle"
+        },
+        "recognition": {
+          "label": "Vertex",
+          "task": "Where is the vertex of this quadratic?",
+          "card": "vertex-form"
+        },
+        "carelessness": {
+          "label": "Allowed",
+          "task": "Can cos x have this value?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest value of f?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mmaths-individual-10": {
+    "practiceCard": "sophie-germain",
+    "insight": "The number is close to 5 times a fourth power.",
+    "check": "9805 times 10613 = 104060465, and 5 times this is 520302325.",
+    "diagnostic": {
+      "question": "Which step in finding the prime factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fourth power",
+          "task": "Divide by 5 and compare with 101^4."
+        },
+        "recognition": {
+          "label": "Two squares",
+          "task": "Write 101^4 + 64 as a difference of two squares.",
+          "card": "sophie-germain"
+        },
+        "carelessness": {
+          "label": "Five digits",
+          "task": "In which factor is the prime with five digits?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the full factorization of 9805?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mmaths-individual-11": {
+    "practiceCard": "invariants-coloring",
+    "insight": "Use three colors so that every move turns one coin of each color.",
+    "check": "n = 4 has 10 coins, with 4, 3 and 3 of the colors: impossible.",
+    "diagnostic": {
+      "question": "Which step in finding the seventh n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Colors",
+          "task": "How can you color the coins so that each move turns three colors?",
+          "card": "invariants-coloring"
+        },
+        "recognition": {
+          "label": "Even or odd",
+          "task": "What stays the same in every move?"
+        },
+        "carelessness": {
+          "label": "Sizes",
+          "task": "For which n do the color classes fit?"
+        },
+        "timing": {
+          "label": "All work",
+          "task": "How do you go from n to n + 3?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 20th smallest n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mmaths-individual-12": {
+    "practiceCard": "pell-equation",
+    "insight": "Factor m^2 - 1 = 28a^2.",
+    "check": "a = 24: 28 times 576 + 1 = 16129 = 127^2, and 2 + 254 = 256 = 16^2.",
+    "diagnostic": {
+      "question": "Which step in counting the elements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "When is the root an integer?",
+          "card": "pell-equation"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Write 7a^2 as a product of two neighbors."
+        },
+        "carelessness": {
+          "label": "Coprime",
+          "task": "What does this say about the two neighbors?"
+        },
+        "timing": {
+          "label": "Modulo 7",
+          "task": "Which of the two cases is impossible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 2 + 2m for the next a?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mmaths-individual-1": {
+    "practiceCard": "trivial-inequality",
+    "insight": "A square is smallest when it is 0.",
+    "check": "f(1) = 1, f(2) = 0, f(3) = 1.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Least",
+          "task": "What is the smallest value of a square?",
+          "card": "trivial-inequality"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "When is x - 2 equal to 0?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which x is (2x - 3)^2 + 5 smallest?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mmaths-individual-3": {
+    "practiceCard": "painted-cubes",
+    "insight": "Count faces of small cubes, not cubes.",
+    "check": "By kind: 8 corners with 3 blue faces, 36 edge cubes with 2 and 54 with 1: 24 + 72 + 54 = 150.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Faces",
+          "task": "How many faces do the small cubes have together?",
+          "card": "painted-cubes"
+        },
+        "recognition": {
+          "label": "Blue",
+          "task": "How many of them are blue?"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Why is every face equally likely to be up?",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for a cube of side n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mmaths-individual-5": {
+    "practiceCard": "difference-of-squares",
+    "insight": "The number is a little less than a square.",
+    "check": "1999 times 2003 = 4003997.",
+    "diagnostic": {
+      "question": "Which step in finding the largest prime factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Which square is close to the number?"
+        },
+        "recognition": {
+          "label": "Difference",
+          "task": "Write the number as a difference of two squares.",
+          "card": "difference-of-squares"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest prime factor of 3599?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mmaths-individual-6": {
+    "practiceCard": "derangements",
+    "insight": "One letter is right and the other five are all wrong.",
+    "check": "For 3 letters: 3 times 1 = 3 of 6 orders, and these are the three swaps.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right one",
+          "task": "In how many ways can the right letter be chosen?"
+        },
+        "recognition": {
+          "label": "Wrong ones",
+          "task": "In how many orders are five letters all wrong?",
+          "card": "derangements"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide by all orders."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that exactly two letters are right?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mmaths-individual-7": {
+    "practiceCard": "permutations-combinations",
+    "insight": "In the end four numbers are not circled, and each of them is erased or not.",
+    "check": "n = 9: 126 times 16 = 2016.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "End",
+          "task": "How many numbers are not circled in the end?"
+        },
+        "recognition": {
+          "label": "Two ways",
+          "task": "What can happen to each of them?"
+        },
+        "carelessness": {
+          "label": "Equation",
+          "task": "Choose the four numbers and solve for n.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for n = 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mmaths-individual-8": {
+    "practiceCard": "recursive-counting",
+    "insight": "Look at how many terms can follow each number.",
+    "check": "S(1) = 2, S(2) = 3 (0 -1, 0 1, 2 1), S(3) = 5.",
+    "diagnostic": {
+      "question": "Which step in finding k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Next",
+          "task": "Which numbers can follow 0, 1, 2 and -1?"
+        },
+        "recognition": {
+          "label": "Two kinds",
+          "task": "Which numbers have two followers, and which have one?",
+          "card": "recursive-counting"
+        },
+        "carelessness": {
+          "label": "Rule",
+          "task": "Find a rule for S(n).",
+          "card": "linear-recurrence"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is S(12)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mmaths-individual-9": {
+    "practiceCard": "squares-mod-small",
+    "insight": "Look at the numbers modulo 7.",
+    "check": "p = 11: 113, 119 = 7 times 17, 131. p = 13: 161 = 7 times 23.",
+    "diagnostic": {
+      "question": "Which step in finding the largest prime p needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Modulo 7",
+          "task": "Which remainders can p^2 have?",
+          "card": "squares-mod-small"
+        },
+        "recognition": {
+          "label": "Multiple",
+          "task": "Which of the three numbers is a multiple of 7?"
+        },
+        "carelessness": {
+          "label": "Exceptions",
+          "task": "When can this number be the prime 7 itself?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which modulus would you use for p, p + 2 and p + 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mmaths-individual-10": {
+    "practiceCard": "useful-factorizations",
+    "insight": "Take out 25 and pair the four factors.",
+    "check": "2525^2 = 6375625 = 25 + 6375600.",
+    "diagnostic": {
+      "question": "Which step in finding the integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Common factor",
+          "task": "What do both terms under the root share?",
+          "card": "useful-factorizations"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "Multiply 21 by 24 and 22 by 23.",
+          "card": "substitute-repeated-block"
+        },
+        "carelessness": {
+          "label": "Square",
+          "task": "Write the product plus 1 as a square."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the root of 1 + 10 times 11 times 12 times 13?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mmaths-individual-11": {
+    "practiceCard": "concyclicity-tests",
+    "insight": "Show first that the four points are on one circle.",
+    "check": "36/7 = 5.143, and 7 times 5.143 = 36.",
+    "diagnostic": {
+      "question": "Which step in finding AB + AD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Circle",
+          "task": "Where does the angle bisector meet the circle through A, B and D?",
+          "card": "concyclicity-tests"
+        },
+        "recognition": {
+          "label": "Same point",
+          "task": "Why must this point be C?"
+        },
+        "carelessness": {
+          "label": "Ptolemy",
+          "task": "Use Ptolemy's theorem.",
+          "card": "ptolemys-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why does the argument fail for AB = AD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mmaths-individual-1": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Fill one room after the other.",
+    "check": "5!/(2! 2! 1!) = 120/4 = 30.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Room A",
+          "task": "In how many ways can room A be filled?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Room B",
+          "task": "Who is left for room B?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for six friends in three rooms for two?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mmaths-individual-3": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "Split off the first digit.",
+    "check": "1200/6 = 200 and 4800/6 = 800.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "Write the four-digit number with A and the last three digits.",
+          "card": "numeral-as-polynomial"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Find the last three digits from A."
+        },
+        "carelessness": {
+          "label": "Limits",
+          "task": "Which A are possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there with 1/9 in place of 1/6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mmaths-individual-4": {
+    "practiceCard": "crt",
+    "insight": "Turn the conditions on n^2 and n^3 into conditions on n.",
+    "check": "103 = 7 times 14 + 5, 103^2 = 10609 = 884 times 12 + 1, 103^3 = 1092727.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Which n have n^2 with remainder 1 modulo 12?"
+        },
+        "recognition": {
+          "label": "Cube",
+          "task": "Which last digit must n have?"
+        },
+        "carelessness": {
+          "label": "Combine",
+          "task": "Find n modulo 70.",
+          "card": "crt"
+        },
+        "timing": {
+          "label": "Test",
+          "task": "Which is the first that is not a multiple of 3?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next such n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mmaths-individual-5": {
+    "practiceCard": "triangle-similarity",
+    "insight": "The triangles CEF and ABF are similar.",
+    "check": "45 + 30 + 20 + 55 = 150 = 2 times 75.",
+    "diagnostic": {
+      "question": "Which step in finding the area of ADEF needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Similar",
+          "task": "Which ratio of lengths belongs to the areas 20 and 45?",
+          "card": "triangle-similarity"
+        },
+        "recognition": {
+          "label": "Same height",
+          "task": "Find the area of BCF.",
+          "card": "same-base-area-ratio"
+        },
+        "carelessness": {
+          "label": "Diagonal",
+          "task": "What is the area of ACD?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is CE as a part of CD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mmaths-individual-6": {
+    "practiceCard": "sfft",
+    "insight": "Take out 2x^2 + 3 as a common factor.",
+    "check": "x^2 = 25, y = 2: 14 times 25 times 8 = 2800, 2800 - 950 + 168 = 2018.",
+    "diagnostic": {
+      "question": "Which step in finding x^2 y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Group",
+          "task": "Which terms have 7y^3 in common?",
+          "card": "sfft"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "Add a number so that the left side is a product."
+        },
+        "carelessness": {
+          "label": "Divisors",
+          "task": "Which divisor of 1961 can 2x^2 + 3 be?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What does the factor 7y^3 - 19 equal here?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mmaths-individual-7": {
+    "practiceCard": "ptolemys-theorem",
+    "insight": "Ptolemy's theorem gives a condition for the side lengths.",
+    "check": "a = 4, d = 5: 6 times 6 = 36 = 4 times 4 + 5 times 4.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Diagonals",
+          "task": "Why are the two diagonals equal?"
+        },
+        "recognition": {
+          "label": "Ptolemy",
+          "task": "Write Ptolemy's theorem with a, d and e.",
+          "card": "ptolemys-theorem"
+        },
+        "carelessness": {
+          "label": "Search",
+          "task": "Try a = 1, 2, 3, ... with d less than 3a."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest perimeter for a = 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mmaths-individual-8": {
+    "practiceCard": "double-summation",
+    "insight": "Swap the names m and n and add both sums.",
+    "check": "The first term m = n = 1: 1/18 = 0.0556, half of 1/9.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Swap",
+          "task": "What does the sum look like with m and n swapped?",
+          "card": "double-summation"
+        },
+        "recognition": {
+          "label": "Add",
+          "task": "Add both sums. What is the numerator?",
+          "card": "pythagorean-identities"
+        },
+        "carelessness": {
+          "label": "Series",
+          "task": "Split the double sum into a product of two series."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum with 2 in place of 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mmaths-individual-10": {
+    "practiceCard": "sum-of-divisors",
+    "insight": "Only the divisors of 37^p matter modulo p.",
+    "check": "37^2 - 1 = 1368 = 8 times 9 times 19.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the primes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "Write S as a product of two sums.",
+          "card": "sum-of-divisors"
+        },
+        "recognition": {
+          "label": "One factor",
+          "task": "What is the sum of the powers of p modulo p?"
+        },
+        "carelessness": {
+          "label": "Fermat",
+          "task": "Write the other sum as a fraction and use Fermat's little theorem.",
+          "card": "fermats-little-theorem"
+        },
+        "timing": {
+          "label": "Exceptions",
+          "task": "Test p = 2, 3 and 37."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which primes come out with 6 in place of 37?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mmaths-individual-12": {
+    "practiceCard": "inversion-facts",
+    "insight": "Invert at the point where the two big circles touch.",
+    "check": "n = 0 gives 1/2. n = 1 gives 1/3: the centers of the circles with the radii 1/2, 1/2, 1/3 in the unit circle fit Descartes' theorem, since 2, 2, 3, -1 have the sum 6 and squares with the sum 18 = 36/2.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Invert",
+          "task": "What do the two circles become after an inversion at their common point?",
+          "card": "inversion-facts"
+        },
+        "recognition": {
+          "label": "Chain",
+          "task": "What does the chain of circles become?"
+        },
+        "carelessness": {
+          "label": "Centers",
+          "task": "Where is the center of the image number n?"
+        },
+        "timing": {
+          "label": "Back",
+          "task": "Find the radius before the inversion.",
+          "card": "tangent-circles"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius of circle number 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mmaths-individual-4": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "C can lie on either side of the line OB.",
+    "check": "89 - 19 = 70.",
+    "diagnostic": {
+      "question": "Which step in finding the difference of the two angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Isosceles",
+          "task": "Find the angle BOC.",
+          "card": "isosceles-triangle"
+        },
+        "recognition": {
+          "label": "Two places",
+          "task": "Where can C lie?"
+        },
+        "carelessness": {
+          "label": "Angles",
+          "task": "Find the angle AOC in both cases and then CAO."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle ACB in the two cases? [inscribed-angle-theorem]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mmaths-individual-5": {
+    "practiceCard": "casework-method",
+    "insight": "Go through all 12 equally likely cases.",
+    "check": "17 + 18 + 18 + 17 = 70 and 70/12 = 5.833.",
+    "diagnostic": {
+      "question": "Which step in finding the expected weight needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First step",
+          "task": "Which three piles are there after each first choice?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Second step",
+          "task": "What is the larger final pile if the smallest, the middle or the largest is removed?"
+        },
+        "carelessness": {
+          "label": "Average",
+          "task": "Add all cases and divide by 12.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the expected weight of the smaller final pile?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mmaths-individual-6": {
+    "practiceCard": "legendres-formula",
+    "insight": "Count the factors 2, then use the digit sum modulo 7.",
+    "check": "37 + 5 = 42 = 6 times 7. Also modulo 9: the digits with changing signs add to 0.",
+    "diagnostic": {
+      "question": "Which step in finding the string abc needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Zeros",
+          "task": "How many factors 2 does 15! have?",
+          "card": "legendres-formula"
+        },
+        "recognition": {
+          "label": "Digit b",
+          "task": "What does 15!/8^3 leave modulo 8?",
+          "card": "base-conversion"
+        },
+        "carelessness": {
+          "label": "Digit a",
+          "task": "Use the digit sum and the number 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many zeros are at the end of 15! in base 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mmaths-individual-7": {
+    "practiceCard": "shared-angle-area-ratio",
+    "insight": "Cut the large triangle into ABC and three outer triangles.",
+    "check": "1 + 0.1083 + 0.1 + 0.0909 = 1.2992 and 343/264 = 1.2992.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio of the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pieces",
+          "task": "Into which triangles do you cut the large one?"
+        },
+        "recognition": {
+          "label": "Angles",
+          "task": "How are the angles at A in ABC and in AA'B' connected?",
+          "card": "shared-angle-area-ratio"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Find the three areas and add."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio if the three extensions are as long as the sides themselves?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mmaths-individual-8": {
+    "practiceCard": "power-mean-inequality",
+    "insight": "Find the largest sum for a fixed sum of fourth powers.",
+    "check": "3^(3/4) = 2.2795, and 2.2795^4 = 27.",
+    "diagnostic": {
+      "question": "Which step in finding abcd needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "Compare the square of the sum with the sum of the squares.",
+          "card": "power-mean-inequality"
+        },
+        "recognition": {
+          "label": "Again",
+          "task": "Do the same with the squares and the fourth powers."
+        },
+        "carelessness": {
+          "label": "Equality",
+          "task": "When is the bound reached?"
+        },
+        "timing": {
+          "label": "Signs",
+          "task": "What changes for x - y - z?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product if the sum of the squares is 1 instead?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mmaths-individual-9": {
+    "practiceCard": "non-adjacent-selection",
+    "insight": "Treat the odd and the even numbers separately.",
+    "check": "For {1, 2, 3}: 3 times 2 = 6 subsets, all but {1, 3} and {1, 2, 3}.",
+    "diagnostic": {
+      "question": "Which step in counting the subsets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "Which numbers can have the difference 2?"
+        },
+        "recognition": {
+          "label": "Neighbors",
+          "task": "In how many ways can you choose from a row without neighbors?",
+          "card": "non-adjacent-selection"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Find the numbers for 6 and 5 places.",
+          "card": "linear-recurrence"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many subsets of 1 to 12 are there?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mmaths-individual-12": {
+    "practiceCard": "casework-method",
+    "insight": "Go row by row and note what each column still needs.",
+    "check": "For a 3 by 3 grid: each row leaves out one column, 3! = 6.",
+    "diagnostic": {
+      "question": "Which step in counting the arrangements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First row",
+          "task": "In how many ways can the first row be filled? What do the columns still need?"
+        },
+        "recognition": {
+          "label": "Second row",
+          "task": "Which three cases are there?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Last rows",
+          "task": "Count the ways for the last three rows in each case."
+        },
+        "timing": {
+          "label": "Add",
+          "task": "Put the cases together."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many arrangements are there on a 4 by 4 grid?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-mmaths-individual-2": {
+    "practiceCard": "quadratic-formula",
+    "insight": "Write one equation for each sequence.",
+    "check": "1, 1/4, -1/2 has the difference -3/4, and 1, -1/2, 1/4 has the ratio -1/2.",
+    "diagnostic": {
+      "question": "Which step in finding 100(b - c) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two equations",
+          "task": "Write c with b, and b with c."
+        },
+        "recognition": {
+          "label": "Quadratic",
+          "task": "Put one into the other and solve.",
+          "card": "quadratic-formula"
+        },
+        "carelessness": {
+          "label": "Excluded",
+          "task": "Which solution is not allowed?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next term of the geometric sequence?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-mmaths-individual-3": {
+    "practiceCard": "only-even-prime",
+    "insight": "Write everything with s = p + q.",
+    "check": "5 times 7 + 7 times 13 + 13 times 5 = 35 + 91 + 65 = 191.",
+    "diagnostic": {
+      "question": "Which step in finding p + q + r needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "Write r and the equation with s = p + q."
+        },
+        "recognition": {
+          "label": "Size",
+          "task": "Which s are possible?"
+        },
+        "carelessness": {
+          "label": "Primes",
+          "task": "Which two primes have this sum and product?",
+          "card": "only-even-prime"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why can p not be 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-mmaths-individual-4": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "E and F differ by 3 in their height.",
+    "check": "BE = 4, AF = 1: 1/2 (4 + 3) 4 = 14. BE = 0, AF = 3: 1/2 (0 + 1) 4 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the two areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Perpendicular",
+          "task": "Drop a perpendicular from E to DA.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Difference",
+          "task": "How much do BE and AF differ?"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Write the area with BE and AF.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the areas if EF = 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-mmaths-individual-5": {
+    "practiceCard": "gcd-lcm-product",
+    "insight": "Write m and n with their gcd.",
+    "check": "m = 6, n = 5: lcm 30, gcd 1, and 1 divides 30.",
+    "diagnostic": {
+      "question": "Which step in finding (m + n)/b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Gcd",
+          "task": "Write m = gx and n = gy. What is the lcm?",
+          "card": "gcd-lcm-product"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "Which pairs x, y have the product 30?"
+        },
+        "carelessness": {
+          "label": "Divides",
+          "task": "For which pair does x - y divide 30?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer if a = 12b?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-mmaths-individual-6": {
+    "practiceCard": "drawing-without-replacement",
+    "insight": "Compare the number of mixed pairs with the number of equal pairs.",
+    "check": "n = 225: r = 120, g = 105: 120 times 105 = 12600 = 7140 + 5460.",
+    "diagnostic": {
+      "question": "Which step in counting the values of the total needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "How many pairs have the same color, and how many have different colors?",
+          "card": "drawing-without-replacement"
+        },
+        "recognition": {
+          "label": "Equation",
+          "task": "Simplify the equation for r and g."
+        },
+        "carelessness": {
+          "label": "Squares",
+          "task": "Which squares are between 200 and 1000?",
+          "card": "quadratic-perfect-square"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many red balls are there for a total of 36?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-mmaths-individual-8": {
+    "practiceCard": "sfft",
+    "insight": "Write everything with a - 1 and b - 1.",
+    "check": "a1 = 1.8409, a2 = 1.7071, a3 = 1.5, a4 = 1.25, a5 = 1.0625, a6 = 1.00390625: the numbers a - 1 are squared each time.",
+    "diagnostic": {
+      "question": "Which step in finding b_6 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Shift",
+          "task": "Write the first condition as a product equal to 1.",
+          "card": "sfft"
+        },
+        "recognition": {
+          "label": "Rule",
+          "task": "Find a rule for u = a - 1.",
+          "card": "substitute-repeated-block"
+        },
+        "carelessness": {
+          "label": "Exponents",
+          "task": "Follow the powers of 2 up to step 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is b_4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-mmaths-individual-9": {
+    "practiceCard": "recursive-counting",
+    "insight": "The largest number can only be first or second.",
+    "check": "n = 3: 132, 312, 231, 321 are good: 4 orders.",
+    "diagnostic": {
+      "question": "Which step in counting the orders needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Largest",
+          "task": "At which places can the number 7 be?"
+        },
+        "recognition": {
+          "label": "Two cases",
+          "task": "How many orders are there in each case?",
+          "card": "recursive-counting"
+        },
+        "carelessness": {
+          "label": "Run",
+          "task": "Use the rule up to 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many good orders are there for 1 to 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-mmaths-individual-10": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "The two inner values are the two roots of f.",
+    "check": "f(3) = -4.5 + 1.5 + 3 = 0 and f(-2) = -2 - 1 + 3 = 0.",
+    "diagnostic": {
+      "question": "Which step in finding f(0) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Roots",
+          "task": "What are f(1) and -f(-1) for f?"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "Use the sum of the roots to find a.",
+          "card": "vietas-quadratic"
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "Use the product to connect b and c."
+        },
+        "timing": {
+          "label": "Integers",
+          "task": "Write a difference of squares equal to 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which other polynomial f fits, with B = -1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-mmaths-individual-12": {
+    "practiceCard": "vietas-general",
+    "insight": "Write each factor as a quotient of two cosines.",
+    "check": "Both sides are 0.0139241.",
+    "diagnostic": {
+      "question": "Which step in finding a + b + n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors",
+          "task": "Write p(1/4) as a product.",
+          "card": "vietas-general"
+        },
+        "recognition": {
+          "label": "Triple angle",
+          "task": "How is cos 3x connected with one factor?",
+          "card": "triple-angle"
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "What is left of the product?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product with a fourth factor for 27 degrees?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mmaths-individual-2": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "Write the number with its digits.",
+    "check": "10 - 1 - 0 = 9, 25 - 7 = 18, 99 - 18 = 81.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest common divisor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "Write the number as 10A + B.",
+          "card": "numeral-as-polynomial"
+        },
+        "recognition": {
+          "label": "Subtract",
+          "task": "What is left?"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "Which value is the smallest?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the gcd for all three-digit numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mmaths-individual-5": {
+    "practiceCard": "linear-recurrence",
+    "insight": "Subtract two neighboring terms.",
+    "check": "a = 1, 1, 3, 8 and b = 1, 2, 5, 13: b1 + b2 = 3 = a3 and b1 + b2 + b3 = 8 = a4.",
+    "diagnostic": {
+      "question": "Which step in finding k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract",
+          "task": "What is a_n - a_(n-1)?",
+          "card": "linear-recurrence"
+        },
+        "recognition": {
+          "label": "Add",
+          "task": "Add this for all n up to 2022."
+        },
+        "carelessness": {
+          "label": "First terms",
+          "task": "What happens with a_2 and b_1?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which term is b_1 + ... + b_10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mmaths-individual-6": {
+    "practiceCard": "binomial-probability",
+    "insight": "Look at whether the difference is 0 after ten flips.",
+    "check": "0.246 + 0.754/2 = 0.623 = 319/512.",
+    "diagnostic": {
+      "question": "Which step in finding a + b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tie",
+          "task": "How likely are 5 heads in 10 flips?",
+          "card": "binomial-probability"
+        },
+        "recognition": {
+          "label": "No tie",
+          "task": "How likely does the difference grow then?",
+          "card": "symmetry-probability"
+        },
+        "carelessness": {
+          "label": "Together",
+          "task": "Add both cases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability with 3 flips first?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mmaths-individual-11": {
+    "practiceCard": "double-angle",
+    "insight": "Write each factor as a quotient of two tangents.",
+    "check": "From i = 6 to 2021 there are 2016 factors. The first is 1 - tan^2 64 = -3.204 = 2 tan 64/tan 128.",
+    "diagnostic": {
+      "question": "Which step in finding a + b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Which formula has 1 - tan^2 x in it?",
+          "card": "double-angle"
+        },
+        "recognition": {
+          "label": "Cancel",
+          "task": "What is left of the product?",
+          "card": "trig-telescoping-product"
+        },
+        "carelessness": {
+          "label": "Period",
+          "task": "Compare 2^2022 with 64 modulo 180."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product from i = 6 to 17?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mmaths-individual-1": {
+    "practiceCard": "linear-elimination",
+    "insight": "Subtract the equations in pairs.",
+    "check": "a = 1010, b = -990, c = 1012: 2000/2 = 1000.",
+    "diagnostic": {
+      "question": "Which step in finding the quotient needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Top",
+          "task": "Which two equations give a - b?",
+          "card": "linear-elimination"
+        },
+        "recognition": {
+          "label": "Bottom",
+          "task": "Which two give c - a?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is (a + b + c)? [add-all-equations]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mmaths-individual-3": {
+    "practiceCard": "triangular-numbers",
+    "insight": "Compare both results with the right sum.",
+    "check": "The right sum is 210: 210 - 207 = 3 and 225 - 210 = 15.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the two numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Names",
+          "task": "Write both results with the right sum S."
+        },
+        "recognition": {
+          "label": "Subtract",
+          "task": "What is the difference of the two results?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What was the number that Luke forgot? [triangular-numbers]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mmaths-individual-5": {
+    "practiceCard": "folded-paper",
+    "insight": "A'C is parallel to BD.",
+    "check": "BD = 9: A'C = 3, h = 4.243, and 9 times 4.243 = 38.18 = 27 sqrt 2.",
+    "diagnostic": {
+      "question": "Which step in finding BD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parallel",
+          "task": "Why is A'C parallel to BD?",
+          "card": "folded-paper"
+        },
+        "recognition": {
+          "label": "Parts",
+          "task": "Into which parts does the foot of A' cut BD?",
+          "card": "isosceles-trapezoid"
+        },
+        "carelessness": {
+          "label": "Height",
+          "task": "Find the height of A' over BD."
+        },
+        "timing": {
+          "label": "Area",
+          "task": "Write the area with BD and the height."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the sides of the rectangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mmaths-individual-7": {
+    "practiceCard": "total-expectation",
+    "insight": "See how the expected value changes in one century.",
+    "check": "After one century: 1/2 times 1 + 1/2 times 0.5 = 0.75.",
+    "diagnostic": {
+      "question": "Which step in finding the expected amount needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One step",
+          "task": "What is the new expected value if the old one is e?",
+          "card": "total-expectation"
+        },
+        "recognition": {
+          "label": "Growth",
+          "task": "By how much does it grow each time?"
+        },
+        "carelessness": {
+          "label": "Fifty",
+          "task": "Do this 50 times.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the expected value if he starts with 5 dollars but the reset goes to 0.50?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mmaths-individual-8": {
+    "practiceCard": "multiplicative-functions",
+    "insight": "Look at each prime 2, 3, 5 separately.",
+    "check": "For S = {1, 2}: 1 + 1 + 1 + 2 = 5 = 3 + 2.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One prime",
+          "task": "In how many of four cases do both numbers contain the prime?",
+          "card": "multiplicative-functions"
+        },
+        "recognition": {
+          "label": "Multiply out",
+          "task": "What does (3 + 2)(3 + 3)(3 + 5) count?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of all the lcms?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mmaths-individual-12": {
+    "practiceCard": "radical-axis",
+    "insight": "Find where the line IP meets BC with the power of a point.",
+    "check": "Z = 5.6: 5.6 times (-4.4) = -24.64 and (-15.4) times 1.6 = -24.64.",
+    "diagnostic": {
+      "question": "Which step in finding (DX times EX)^2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Find A and I with B and C on the x-axis."
+        },
+        "recognition": {
+          "label": "Power",
+          "task": "Where does the line IP meet BC?",
+          "card": "radical-axis"
+        },
+        "carelessness": {
+          "label": "Line",
+          "task": "Where does this line meet the altitude?"
+        },
+        "timing": {
+          "label": "Distances",
+          "task": "Find DX and EX.",
+          "card": "power-of-a-point"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of triangle DXE?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mmaths-individual-5": {
+    "practiceCard": "coordinate-bash",
+    "insight": "Find the first coordinate of the centroid.",
+    "check": "XZ = 4046: Z has the first coordinate -2023, and (0 + 2023 - 2023)/3 = 0.",
+    "diagnostic": {
+      "question": "Which step in finding the largest XZ needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Put X at the origin and Y on the x-axis. Where is Z?",
+          "card": "coordinate-bash"
+        },
+        "recognition": {
+          "label": "Centroid",
+          "task": "What is the first coordinate of G?",
+          "card": "centroid-division"
+        },
+        "carelessness": {
+          "label": "Limits",
+          "task": "Between which numbers must it be?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest XZ if the angle is 135 degrees?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mmaths-individual-6": {
+    "practiceCard": "fx-pairing",
+    "insight": "Fix i and pair j with 2023 - j.",
+    "check": "With 5 in place of 2023 the sum is -2, with 7 it is -3.",
+    "diagnostic": {
+      "question": "Which step in finding the absolute value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Compare the terms for j and 2023 - j.",
+          "card": "fx-pairing"
+        },
+        "recognition": {
+          "label": "Odd",
+          "task": "What is the inner sum for odd i?"
+        },
+        "carelessness": {
+          "label": "Even",
+          "task": "What is it for even i?",
+          "card": "roots-of-unity"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many even i are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value with 2025 in place of 2023, so sums up to 2024?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mmaths-individual-7": {
+    "practiceCard": "double-counting",
+    "insight": "Count for one light how many pairs toggle it.",
+    "check": "A 3 by 3 grid: only the light (2, 2) is toggled, once. That is 1 light.",
+    "diagnostic": {
+      "question": "Which step in counting the lights that are on needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One light",
+          "task": "Which pairs toggle the light (x, y)?",
+          "card": "double-counting"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "How many such pairs are there?"
+        },
+        "carelessness": {
+          "label": "Odd",
+          "task": "When is this product odd?",
+          "card": "invariants-coloring"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many lights are on for a 2024 by 2024 grid?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mmaths-individual-8": {
+    "practiceCard": "crt",
+    "insight": "Count the solutions modulo 8, 11 and 23 and multiply.",
+    "check": "4 times 11 times 23 = 1012.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "Factor 2024. Why may the counts be multiplied?",
+          "card": "crt"
+        },
+        "recognition": {
+          "label": "Modulo 8",
+          "task": "For which n is the sum a square?"
+        },
+        "carelessness": {
+          "label": "Primes",
+          "task": "Pair n with -n. What do they add?",
+          "card": "eulers-criterion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there modulo 11 with m = 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mmaths-individual-10": {
+    "practiceCard": "linear-recurrence",
+    "insight": "The gcd of two terms is the term at the gcd of the numbers.",
+    "check": "x3 = 5 and x6 = 70 = 14 times 5, x2 = 2 and x4 = 12.",
+    "diagnostic": {
+      "question": "Which step in finding the gcd needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Formula",
+          "task": "Write x_(m+n) with smaller terms.",
+          "card": "linear-recurrence"
+        },
+        "recognition": {
+          "label": "Euclid",
+          "task": "What does this say about the gcd of two terms?",
+          "card": "euclidean-algorithm"
+        },
+        "carelessness": {
+          "label": "Index",
+          "task": "Find gcd(2023, 721) and this term."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the gcd of x_2023 and x_2025?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mmaths-individual-2": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Both probabilities have the same denominator.",
+    "check": "P = 720/54264 and Q = 1/54264.",
+    "diagnostic": {
+      "question": "Which step in finding P/Q needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "Why does the number of all selections not matter?"
+        },
+        "recognition": {
+          "label": "Different",
+          "task": "How many selections have six colors?",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Same",
+          "task": "Which color has six balls?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio if there are 7 red balls?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mmaths-individual-5": {
+    "practiceCard": "casework-method",
+    "insight": "Decide for each number separately.",
+    "check": "For one element: the 5 possibilities are none, A, C, A and C, B.",
+    "diagnostic": {
+      "question": "Which step in counting the triples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "In B",
+          "task": "Where can an element be if it is in B?"
+        },
+        "recognition": {
+          "label": "Not in B",
+          "task": "How many possibilities are there if it is not in B?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "All",
+          "task": "Put the five elements together."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many triples are there if also A and C are disjoint?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mmaths-individual-6": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Start with the digits 5 and the even places.",
+    "check": "1236547, 3216547, 3276541 and 7236541: for example 123654 = 6 times 20609.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Places",
+          "task": "Where is the 5, and where are the even digits?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Four and three",
+          "task": "Which digits can stand at places 4 and 6?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "Which digits can stand at places 1 and 3?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which of the four numbers are divisible by 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mmaths-individual-10": {
+    "practiceCard": "lucas-theorem",
+    "insight": "Write both numbers in base p.",
+    "check": "For p = 3 and 2 in place of M: C(6, 3) = 20, which leaves 2 modulo 3.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the primes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base p",
+          "task": "How do you write Mp and p in base p?"
+        },
+        "recognition": {
+          "label": "Lucas",
+          "task": "What is the binomial coefficient modulo p?",
+          "card": "lucas-theorem"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Which primes divide M - 2024?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What does C(100p, p) leave modulo p = 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mmaths-individual-1": {
+    "practiceCard": "digit-occurrences",
+    "insight": "Count the digits 1 by their place.",
+    "check": "14, 15, 16, 17, 18, 19, 20, 21, 22, 23: seven 1s and five 2s.",
+    "diagnostic": {
+      "question": "Which step in counting the digits 2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Units",
+          "task": "How many 1s are in the units place?",
+          "card": "digit-occurrences"
+        },
+        "recognition": {
+          "label": "Tens",
+          "task": "How many numbers from 10 to 19 are in the list?"
+        },
+        "carelessness": {
+          "label": "List",
+          "task": "Which list is it?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How often does the digit 2 appear in the list 15 to 24?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mmaths-individual-2": {
+    "practiceCard": "trivial-inequality",
+    "insight": "Two squares with the sum 0 are both 0.",
+    "check": "(0, 1): 0 + 0 = 0. (1, 0): 0 + 0 = 0.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "When is a sum of two squares 0?",
+          "card": "trivial-inequality"
+        },
+        "recognition": {
+          "label": "System",
+          "task": "Which two equations do you get?"
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "Find xy."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there if the second 1 is replaced by 1/2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mmaths-individual-5": {
+    "practiceCard": "expected-value",
+    "insight": "Follow the expected number of bees.",
+    "check": "1/2 + 3/4 + 9/8 + 27/16 = 65/16.",
+    "diagnostic": {
+      "question": "Which step in finding m + n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One minute",
+          "task": "How many stings and how many bees do you expect from one bee?",
+          "card": "expected-value"
+        },
+        "recognition": {
+          "label": "Bees",
+          "task": "Find the expected number of bees before each minute.",
+          "card": "first-order-recurrence"
+        },
+        "carelessness": {
+          "label": "Stings",
+          "task": "Add the expected stings."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the expected number after five minutes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mmaths-individual-7": {
+    "practiceCard": "base-conversion",
+    "insight": "Look at the digits of x in base 3.",
+    "check": "x = 4 = 11 and x = 5 = 12 in base 3 work, 6 = 20 does not: 6/3 = 2 has no fraction part.",
+    "diagnostic": {
+      "question": "Which step in counting the integers x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base 3",
+          "task": "What is the fraction part of x/3^k in base 3?",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "Digit",
+          "task": "Which digit decides whether it is at least 1/3?",
+          "card": "floor-basics"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the numbers without the digit 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many such x are there up to 2186 = 2222222 in base 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mmaths-individual-8": {
+    "practiceCard": "ptolemy-equilateral",
+    "insight": "Ptolemy's inequality has equality only on a circle.",
+    "check": "The radius is 1169.13, and one third of the circle is 2448.6 = 450 sqrt 3 pi.",
+    "diagnostic": {
+      "question": "Which step in finding m + n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Inequality",
+          "task": "Compare PA with PB + PC for any point P.",
+          "card": "ptolemy-equilateral"
+        },
+        "recognition": {
+          "label": "Equality",
+          "task": "For which points are both equal?"
+        },
+        "carelessness": {
+          "label": "Length",
+          "task": "Which part of the circle is this? Find its length."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why does no point inside the triangle fit?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mmaths-individual-12": {
+    "practiceCard": "triangle-13-14-15",
+    "insight": "Find where the common tangent meets the line BC.",
+    "check": "The triangle AKL has the perimeter 5.2 + 4.0909 + 4.7091 = 14, twice the tangent from A, 21 - 14 = 7.",
+    "diagnostic": {
+      "question": "Which step in finding m + n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Put the triangle in coordinates. Where is the incircle?",
+          "card": "triangle-13-14-15"
+        },
+        "recognition": {
+          "label": "Point T",
+          "task": "Write the distance TP in two ways.",
+          "card": "power-of-a-point"
+        },
+        "carelessness": {
+          "label": "Tangent",
+          "task": "Find the slope of the second tangent from T.",
+          "card": "tangent-circles"
+        },
+        "timing": {
+          "label": "Length",
+          "task": "Find K and L."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius of the incircle of triangle AKL?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-girls-in-math-at-yale-individual-2": {
+    "practiceCard": "recursive-counting",
+    "insight": "The way is fixed by the two columns where the ant climbs.",
+    "check": "The columns can be 1, 2 or 3 for both climbs: 9 pairs.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Row",
+          "task": "How can the ant move inside one row?"
+        },
+        "recognition": {
+          "label": "Climbs",
+          "task": "What do you have to choose to fix the way?",
+          "card": "recursive-counting"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many choices are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there in a grid with 4 by 4 points?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-girls-in-math-at-yale-individual-5": {
+    "practiceCard": "absolute-value-rules",
+    "insight": "The two expressions are equal or opposite.",
+    "check": "x = 2: |4 + 4 - 15| = 7 and |4 + 12 - 9| = 7.",
+    "diagnostic": {
+      "question": "Which step in finding the largest x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cases",
+          "task": "When do two numbers have the same absolute value?",
+          "card": "absolute-value-rules"
+        },
+        "recognition": {
+          "label": "Equal",
+          "task": "Solve the first case."
+        },
+        "carelessness": {
+          "label": "Opposite",
+          "task": "Solve the second case.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of all solutions?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-girls-in-math-at-yale-individual-9": {
+    "practiceCard": "pairing-to-bound",
+    "insight": "Take away two groups of three days, so one day is left.",
+    "check": "5 + 4 + 1 = 10, 4 + 1 + 5 = 10, 1 + 5 + 1 = 7, 5 + 1 + 4 = 10, 1 + 4 + 5 = 10.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number for day 2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Day 1",
+          "task": "Which two groups of three days leave only day 1?",
+          "card": "pairing-to-bound"
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "How large can day 2 be then?"
+        },
+        "carelessness": {
+          "label": "Example",
+          "task": "Find numbers for the seven days with this value."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest possible number for day 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-girls-in-math-at-yale-individual-10": {
+    "practiceCard": "symmetry-probability",
+    "insight": "The four largest balls must be in four different groups.",
+    "check": "162/990 = 0.1636 = 9/55.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Groups",
+          "task": "What does the procedure make out of the 12 balls?",
+          "card": "symmetry-probability"
+        },
+        "recognition": {
+          "label": "Condition",
+          "task": "Where must the balls 9 to 12 be?"
+        },
+        "carelessness": {
+          "label": "One by one",
+          "task": "Place these balls one after another."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for 6 balls and the balls 5 and 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-girls-in-math-at-yale-individual-12": {
+    "practiceCard": "squares-mod-small",
+    "insight": "Find the smallest number that she can reach for each remainder modulo 3.",
+    "check": "4^2 + 2 = 18 and 18^2 + 2 = 326 = 3 times 108 + 2.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number she cannot write needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Classes",
+          "task": "What does x + 3 do to the remainder modulo 3?",
+          "card": "squares-mod-small"
+        },
+        "recognition": {
+          "label": "Change",
+          "task": "Where does x^2 + 2 lead from each class?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "What is the smallest number in each class?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer if she starts with 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-girls-in-math-at-yale-individual-2": {
+    "practiceCard": "line-forms",
+    "insight": "The overlap is a smaller triangle of the same shape.",
+    "check": "The sides meet at (1.5, 4): the first falls with y = 8(2 - x), the second rises with y = 8(x - 1).",
+    "diagnostic": {
+      "question": "Which step in finding the area of the overlap needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Move",
+          "task": "How do you get the second triangle from the first?"
+        },
+        "recognition": {
+          "label": "Meet",
+          "task": "Where do the two crossing sides meet?",
+          "card": "line-forms"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Find the area of the small triangle.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area that is covered by both triangles together?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-girls-in-math-at-yale-individual-3": {
+    "practiceCard": "only-even-prime",
+    "insight": "One of the primes must be 2.",
+    "check": "2 + 19 + 29 = 50. The next pairs, 17 + 31, 11 + 37, 7 + 41 and 5 + 43, have smaller products.",
+    "diagnostic": {
+      "question": "Which step in finding the largest product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even",
+          "task": "Why is one of the primes 2?",
+          "card": "only-even-prime"
+        },
+        "recognition": {
+          "label": "Close",
+          "task": "When is the product of two numbers with the sum 48 large?"
+        },
+        "carelessness": {
+          "label": "Primes",
+          "task": "Which is the closest pair of primes?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible product?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-girls-in-math-at-yale-individual-5": {
+    "practiceCard": "denesting-radicals",
+    "insight": "Both numbers under the roots are squares.",
+    "check": "The roots are 2.6056 and 4.6056.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Inner root",
+          "task": "Write sqrt 52 with sqrt 13."
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "Write 14 - 2 sqrt 13 and 14 + 2 sqrt 13 as squares.",
+          "card": "denesting-radicals"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Subtract the two roots."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product of the two roots?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-girls-in-math-at-yale-individual-6": {
+    "practiceCard": "telescoping",
+    "insight": "Each term is a quotient of neighboring Fibonacci numbers.",
+    "check": "2 times 1.5 = 3, times 5/3 = 5, times 8/5 = 8: the products are Fibonacci numbers.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Terms",
+          "task": "Compute the first terms. What do you notice?"
+        },
+        "recognition": {
+          "label": "Rule",
+          "task": "Why does this go on?"
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "What is left of the product?",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a_1 times ... times a_12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-girls-in-math-at-yale-individual-7": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Find the largest number in a row of Pascal's triangle.",
+    "check": "For 5 candies: 1, 4, 6, 4, 1 ways, most for 3 students.",
+    "diagnostic": {
+      "question": "Which step in finding the number of students needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ways",
+          "task": "How many ways are there for n students?",
+          "card": "stars-and-bars"
+        },
+        "recognition": {
+          "label": "Growth",
+          "task": "By which factor does the number change from one n to the next?",
+          "card": "largest-term-ratio"
+        },
+        "carelessness": {
+          "label": "Top",
+          "task": "Where does it stop growing?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the best number of students for 76 candies?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-girls-in-math-at-yale-individual-9": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write everything with the ratio r.",
+    "check": "r = 3/2: 19 times 13/6 = 41.17 and 25 + 6(2.25 + 0.4444) = 41.17.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ratio",
+          "task": "Write both fractions with r.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "One letter",
+          "task": "Write the equation with s = r + 1/r."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Find s and then r."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio if a_1 > a_2 > 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-girls-in-math-at-yale-individual-11": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Turn the two conditions into divisibility.",
+    "check": "2036 = 4 times 509: the divisors are 1, 509 and 2, 4, 1018, 2036.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors 2",
+          "task": "How many factors 2 must N have?",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "Remainder",
+          "task": "What does the second condition say about 3 and 5?",
+          "card": "crt"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Go through the candidates from 2020 on."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next such N?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-girls-in-math-at-yale-individual-12": {
+    "practiceCard": "casework-method",
+    "insight": "Look at the two numbers that each set leaves out.",
+    "check": "15 + 120 = 135, and 3375/135 = 25.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Missing",
+          "task": "What does the condition say about the missing pairs?"
+        },
+        "recognition": {
+          "label": "Equal",
+          "task": "What happens if two or three of the sets are equal?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Different",
+          "task": "What do three different pairs with the same unions look like?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for 5-element subsets?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-girls-in-math-at-yale-individual-1": {
+    "practiceCard": "exponent-laws",
+    "insight": "The exponent contains 2x + 7y.",
+    "check": "x = 1.5, y = 0: 2^(9 - 4) = 32.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponent",
+          "task": "Write 6x + 21y with 2x + 7y."
+        },
+        "recognition": {
+          "label": "Power",
+          "task": "Find the exponent and the power.",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 2^(4x + 14y)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-girls-in-math-at-yale-individual-3": {
+    "practiceCard": "first-order-recurrence",
+    "insight": "Compare two neighboring sums.",
+    "check": "1, 2, 3, 6, 12, 24.",
+    "diagnostic": {
+      "question": "Which step in finding the quotient needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Terms",
+          "task": "Write down the first six terms."
+        },
+        "recognition": {
+          "label": "Rule",
+          "task": "Why is each term twice the one before?",
+          "card": "first-order-recurrence"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a_10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-girls-in-math-at-yale-individual-6": {
+    "practiceCard": "casework-method",
+    "insight": "The three 6s are split two and one between the two halves.",
+    "check": "6, 6, 1 and 6, 2, 3: 36 = 36.",
+    "diagnostic": {
+      "question": "Which step in counting the sequences needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "How can the three 6s be divided between the two halves?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Equation",
+          "task": "Write an equation for the three other rolls."
+        },
+        "carelessness": {
+          "label": "Order",
+          "task": "In how many orders can they come?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product for the case with 2 beside the two 6s?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-girls-in-math-at-yale-individual-8": {
+    "practiceCard": "digit-manipulation",
+    "insight": "Work modulo 101, where 100 is -1.",
+    "check": "13 times 31 = 403 and 403 + 1 = 404 = 4 times 101.",
+    "diagnostic": {
+      "question": "Which step in finding k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "Write k with the digits A and B.",
+          "card": "digit-manipulation"
+        },
+        "recognition": {
+          "label": "Modulo 101",
+          "task": "Simplify k modulo 101.",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "Digits",
+          "task": "Which digits have this sum of squares?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why can 10 be cancelled modulo 101?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-girls-in-math-at-yale-individual-9": {
+    "practiceCard": "constructive-counting",
+    "insight": "Look at the places for a cut between two neighboring vowels.",
+    "check": "ATHENA: between A and E 3 places or none, between E and A 2 places or none: 4 times 3 = 12.",
+    "diagnostic": {
+      "question": "Which step in counting the pronunciations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Vowels",
+          "task": "Where are the vowels?"
+        },
+        "recognition": {
+          "label": "Cuts",
+          "task": "How many cuts can there be between two vowels?"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Count the ways for each part.",
+          "card": "constructive-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pronunciations does MATHEMATICS have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-girls-in-math-at-yale-individual-11": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "Treat the primes 2 and 3 separately.",
+    "check": "a = 24, b = 9, c = 2: volume 432. a = 24, b = 18, c = 6: volume 2592.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the two volumes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor 72, 24 and 18."
+        },
+        "recognition": {
+          "label": "Prime 2",
+          "task": "Which exponents of 2 can a, b and c have?",
+          "card": "lcm-common-multiples"
+        },
+        "carelessness": {
+          "label": "Prime 3",
+          "task": "Do the same for 3.",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Volumes",
+          "task": "Find the smallest and the largest volume."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many triples (a, b, c) are there?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-girls-in-math-at-yale-individual-12": {
+    "practiceCard": "tangent-circles",
+    "insight": "Write one equation for each pair of touching circles.",
+    "check": "R = 13.348: c1 = 11.171 and c2 = 4.243. 4.243^2 + 36 = 54 = 7.348^2.",
+    "diagnostic": {
+      "question": "Which step in finding a + b + c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small circles",
+          "task": "How far apart are the two points on the line below the centers?",
+          "card": "tangent-circles"
+        },
+        "recognition": {
+          "label": "Large circle",
+          "task": "How far are the centers from O?"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Subtract the two equations and solve for R.",
+          "card": "coordinate-bash"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is AB if the radii are 3 and 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-girls-in-math-at-yale-individual-2": {
+    "practiceCard": "casework-method",
+    "insight": "Only 1 and 4 may not be neighbors.",
+    "check": "1 in a corner, 4 opposite, 2 and 3 in the others: 4 times 2 = 8.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Problem pair",
+          "task": "Which two numbers differ by more than 2?"
+        },
+        "recognition": {
+          "label": "Places",
+          "task": "Where can they stand?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "Place the other two."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there if the difference may be at most 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-girls-in-math-at-yale-individual-3": {
+    "practiceCard": "simulate-the-process",
+    "insight": "Follow the small numbers until a known number appears.",
+    "check": "5, 14, 7, 20, 10, 5 is a circle without 1.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small numbers",
+          "task": "Follow 1, 2, 3 and 4.",
+          "card": "simulate-the-process"
+        },
+        "recognition": {
+          "label": "Circle",
+          "task": "What happens with 5?"
+        },
+        "carelessness": {
+          "label": "Next",
+          "task": "Follow 6, 8 and 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Does 11 reach 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-girls-in-math-at-yale-individual-4": {
+    "practiceCard": "casework-method",
+    "insight": "Go through the possible first rolls.",
+    "check": "2, 4 and 4, 2, 1, 1 and 4, 1, 2, 1 and 4, 1, 1, 2.",
+    "diagnostic": {
+      "question": "Which step in counting the sequences needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First roll",
+          "task": "Which first rolls divide 8?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Others",
+          "task": "Which rolls can follow?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many sequences have the product 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-girls-in-math-at-yale-individual-7": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Use the rules for 9 and 11.",
+    "check": "8 + 7 + 4 = 19, 5 + 2 + 1 = 8, and 99 times 8659 = 857241.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Nine",
+          "task": "Which two digits can be missing?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Eleven",
+          "task": "What are the sums of the digits at odd and even places?"
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "Choose the digits from the left as large as possible."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest such number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-girls-in-math-at-yale-individual-9": {
+    "practiceCard": "vietas-general",
+    "insight": "Look at the polynomial xP(x) - c.",
+    "check": "P(x) = x^2 - 32x + 20: 20P(20) = 20(-220) = -4400, 22P(22) = 22(-200) = -4400 and -10P(-10) = -10 times 440 = -4400.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest positive P(0) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cubic",
+          "task": "Which cubic has the roots a, 20 and 22?"
+        },
+        "recognition": {
+          "label": "Coefficient",
+          "task": "Compare the coefficients of x.",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "For which a is P(0) positive and small?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is P(0) for a = 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-girls-in-math-at-yale-individual-10": {
+    "practiceCard": "casework-method",
+    "insight": "Write the divisors as pairs of exponents.",
+    "check": "1225 = 35^2, for example the exponents (0,3), (1,2), (2,1), (3,0).",
+    "diagnostic": {
+      "question": "Which step in counting the choices needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponents",
+          "task": "Write each divisor with its exponents of 3 and 5."
+        },
+        "recognition": {
+          "label": "Order",
+          "task": "What must happen to the exponents of 5 when the exponents of 3 grow?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Choose",
+          "task": "How many ways are there to choose both sets of exponents?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for two divisors in place of four?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-girls-in-math-at-yale-individual-11": {
+    "practiceCard": "gap-method",
+    "insight": "Describe the set by the gaps between its elements.",
+    "check": "Small cases with 8, 12 and 16 in place of 1984: the missing n are 1, 3, 5, 7, then 3, 5, 7, 9, then 5, 7, 9, 11.",
+    "diagnostic": {
+      "question": "Which step in finding the last three digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Gaps",
+          "task": "How are the 992 numbers that are left out spread over the gaps?",
+          "card": "gap-method"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "What does the condition on the sum say about the two extra numbers?"
+        },
+        "carelessness": {
+          "label": "Pair",
+          "task": "Which n belongs to the gap number z?"
+        },
+        "timing": {
+          "label": "Missing",
+          "task": "Which n never come up?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which n are missing for 20 in place of 1984?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-2": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Use the digit sum.",
+    "check": "126 + 225 + 324 + 423 + 522 + 621 + 720 = 2961, 729 + 828 + 927 = 2484, together 5445.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digit sum",
+          "task": "Which values can A + C have?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Digits",
+          "task": "Which A are possible in each case?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add hundreds, tens and units separately.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average of the toxic integers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-4": {
+    "practiceCard": "change-of-base",
+    "insight": "Write each logarithm with base 2.",
+    "check": "f(4) = log 8/log 4 = 1.5 and f(8) = log 16/log 8 = 1.333.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base 2",
+          "task": "What is f(2^k)?",
+          "card": "change-of-base"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "Write down the ten factors."
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "What is left?",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product if f(2) is also a factor?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-7": {
+    "practiceCard": "freshmans-dream",
+    "insight": "Work modulo 2, where squares are simple.",
+    "check": "72 + 56 + 48 + 40 + 16 + 8 + 0 = 240.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the exponents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "What is (f + g)^2 modulo 2?",
+          "card": "freshmans-dream"
+        },
+        "recognition": {
+          "label": "Powers",
+          "task": "Write 24 as a sum of powers of 2.",
+          "card": "lucas-theorem"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Multiply the two short polynomials. Which terms cancel?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which exponents have an odd coefficient for the power 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-9": {
+    "practiceCard": "incenter-excenter-lemma",
+    "insight": "D and E are midpoints of arcs, so there are equal sides.",
+    "check": "BD = 2.828 and AE = 4: 4 times 4 times 4 times 2.828 times 2.828 = 512.",
+    "diagnostic": {
+      "question": "Which step in finding the product of the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Arcs",
+          "task": "Which sides are equal?",
+          "card": "incenter-excenter-lemma"
+        },
+        "recognition": {
+          "label": "Triangle BDC",
+          "task": "Which angle does it have at D?"
+        },
+        "carelessness": {
+          "label": "Squares",
+          "task": "Find BD^2 with the law of cosines."
+        },
+        "timing": {
+          "label": "Again",
+          "task": "Do the same for AE^2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is AD? [ptolemys-theorem]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-10": {
+    "practiceCard": "mobius-transformations",
+    "insight": "Write the terms as quotients, so the rule becomes linear.",
+    "check": "The smallest angle is 180/28 = 6.43 degrees with l = 1.987. For k = 7, l = sqrt 2 and the period is 4: 28 is a multiple of 4.",
+    "diagnostic": {
+      "question": "Which step in counting the values of l needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Linear",
+          "task": "Write a_k as a quotient of two neighbors. Which rule do they follow?",
+          "card": "mobius-transformations"
+        },
+        "recognition": {
+          "label": "Large l",
+          "task": "What happens for l at least 2?"
+        },
+        "carelessness": {
+          "label": "Small l",
+          "task": "Write l = 2 cos t. When does the sequence repeat after 28 steps?"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "Which angles between 0 and 90 degrees fit?",
+          "card": "roots-of-unity"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many values are there for the period 30?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-girls-in-math-at-yale-individual-3": {
+    "practiceCard": "casework-method",
+    "insight": "Count the grids with a line of zeros and with a line of ones.",
+    "check": "48 + 98 - 36 = 110, and 110/126 = 55/63.",
+    "diagnostic": {
+      "question": "Which step in finding m + n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Zeros",
+          "task": "How many grids have a line of three zeros?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Ones",
+          "task": "How many have a line of ones? Which are counted twice?"
+        },
+        "carelessness": {
+          "label": "Both",
+          "task": "How many have both?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many grids have no such line? [complementary-counting]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-girls-in-math-at-yale-individual-5": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Pair the four factors so that a square appears.",
+    "check": "k = 1: 1 = 1 + 1 - 1. k = 2: sqrt 25 = 5 = 4 + 2 - 1.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Multiply the outer and the inner factors.",
+          "card": "substitute-repeated-block"
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "What is the root?"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Add with the formulas for k and k^2.",
+          "card": "power-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum up to k = 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-girls-in-math-at-yale-individual-8": {
+    "practiceCard": "bounding-diophantine",
+    "insight": "First show that at most four numbers are possible.",
+    "check": "144 + 60 + 4 + 6 + 1 = 215.",
+    "diagnostic": {
+      "question": "Which step in counting the tuples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bound",
+          "task": "How large is the product at least for n numbers?"
+        },
+        "recognition": {
+          "label": "Few numbers",
+          "task": "Which tuples are there for n = 1, 2, 3?"
+        },
+        "carelessness": {
+          "label": "Four numbers",
+          "task": "List all solutions with four numbers.",
+          "card": "bounding-diophantine"
+        },
+        "timing": {
+          "label": "Orders",
+          "task": "Count the orders of each solution.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which solution with four numbers has the largest product?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-girls-in-math-at-yale-individual-9": {
+    "practiceCard": "tangent-chord-angle",
+    "insight": "Find a trapezoid in the circle and two similar triangles at P.",
+    "check": "PD = 104.76, PF = 115.24, DF = 11: together 231.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parallel",
+          "task": "Compare the angles BDE and ACB.",
+          "card": "tangent-chord-angle"
+        },
+        "recognition": {
+          "label": "Trapezoid",
+          "task": "How long is DF?"
+        },
+        "carelessness": {
+          "label": "Similar",
+          "task": "Which triangles at P are similar?"
+        },
+        "timing": {
+          "label": "Lengths",
+          "task": "Use PF - PE = 20.",
+          "card": "power-of-a-point"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the perimeter of triangle PDE?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-girls-in-math-at-yale-individual-10": {
+    "practiceCard": "multiplicative-order",
+    "insight": "The prime 101 divides a, so it divides none of the factors.",
+    "check": "13231 = 101 times 131. For n = 100 the number 101! has the factor 101.",
+    "diagnostic": {
+      "question": "Which step in finding the largest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor 13231. Which prime can never divide the product?"
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "For which n does this prime divide (n + 1)!?"
+        },
+        "carelessness": {
+          "label": "Other primes",
+          "task": "How many factors q does the product have at least?",
+          "card": "multiplicative-order"
+        },
+        "timing": {
+          "label": "Compare",
+          "task": "Compare with the factors q in 100!.",
+          "card": "fermats-little-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for 7 times 11 = 77 in place of 13231?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-3": {
+    "practiceCard": "handshake-lemma",
+    "insight": "Start with the person who is friends with everyone.",
+    "check": "Person 3: 5, 7, 8. Person 6: 5, 7, 8. Person 8: 3, 5, 6, 7.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Numbers",
+          "task": "How many friends does each person have?",
+          "card": "handshake-lemma"
+        },
+        "recognition": {
+          "label": "Person 7",
+          "task": "Who are the friends of person 7? Which persons are done then?"
+        },
+        "carelessness": {
+          "label": "Person 5",
+          "task": "Who are the friends of person 5?"
+        },
+        "timing": {
+          "label": "Rest",
+          "task": "Find the friends of person 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Who are the friends of person 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-5": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "f adds all prime factors.",
+    "check": "f(12) = 2 + 2 + 3 = 7.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Meaning",
+          "task": "What does f add up?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "2025",
+          "task": "Factor 2025 and find f(2025)."
+        },
+        "carelessness": {
+          "label": "Power",
+          "task": "What does the power 2025 change?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(10!)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-9": {
+    "practiceCard": "order-statistics",
+    "insight": "Compare the two smallest of all 25 numbers.",
+    "check": "156/600 = 0.26 = 13/50.",
+    "diagnostic": {
+      "question": "Which step in finding a + b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bob's minimum",
+          "task": "Which of his 13 numbers is it?",
+          "card": "order-statistics"
+        },
+        "recognition": {
+          "label": "Wrong",
+          "task": "When is the guess wrong?"
+        },
+        "carelessness": {
+          "label": "Probability",
+          "task": "How likely is it that the two smallest numbers are both Bob's?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability with 1 and 2 numbers in place of 12 and 13?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-10": {
+    "practiceCard": "trivial-inequality",
+    "insight": "A part of f is a square.",
+    "check": "f(1) = 1 - 2 + 1 - 8 + 128 = 120 and f(0) = 128: 3 times 120 + 128 = 488.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Write the first three terms as a square.",
+          "card": "trivial-inequality"
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "What is left, and what does it add up to?"
+        },
+        "carelessness": {
+          "label": "Equality",
+          "task": "Which four numbers reach the bound?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum if the sum is 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-girls-in-math-at-yale-individual-11": {
+    "practiceCard": "concyclicity-tests",
+    "insight": "The condition says that two medians are perpendicular.",
+    "check": "(400 + 625)/5 = 205: for perpendicular medians AB^2 + AC^2 = 5 BC^2.",
+    "diagnostic": {
+      "question": "Which step in finding d^2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Third circle",
+          "task": "Why is P on the circle through D, E and the centroid?",
+          "card": "concyclicity-tests"
+        },
+        "recognition": {
+          "label": "Right angle",
+          "task": "What does this say about the medians?"
+        },
+        "carelessness": {
+          "label": "Lengths",
+          "task": "Write the sides with the parts of the medians.",
+          "card": "centroid-division"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length of the median from A?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-girls-in-math-at-yale-individual-2": {
+    "practiceCard": "same-base-area-ratio",
+    "insight": "Take a small triangle away from a large one.",
+    "check": "32 - 8 = 24.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Large triangle",
+          "task": "Find the area of FGC.",
+          "card": "same-base-area-ratio"
+        },
+        "recognition": {
+          "label": "Small triangle",
+          "task": "Which part of it is FHI?"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Find the area of HICG.",
+          "card": "area-by-pieces"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of triangle EGC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-girls-in-math-at-yale-individual-3": {
+    "practiceCard": "am-gm",
+    "insight": "The length of the wire is a sum with a fixed product.",
+    "check": "h = 5, a = b = 10: 20 + 20 + 20 = 60 inches and 60 times 4 = 240.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum price needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Length",
+          "task": "Write the length of the wire with a, b and h."
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "Use the volume to find the least length.",
+          "card": "am-gm"
+        },
+        "carelessness": {
+          "label": "Equality",
+          "task": "Which table reaches it?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the least price if the wire also makes four edges at the bottom?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-girls-in-math-at-yale-individual-5": {
+    "practiceCard": "bound-and-construct",
+    "insight": "Find the fewest and the most possible differences.",
+    "check": "With 3 numbers: {1, 2, 3} gives 5 differences and {1, 2, 4} gives 7.",
+    "diagnostic": {
+      "question": "Which step in finding N + M needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fewest",
+          "task": "Which differences are always different from each other?",
+          "card": "bound-and-construct"
+        },
+        "recognition": {
+          "label": "Example",
+          "task": "Which set has only these?"
+        },
+        "carelessness": {
+          "label": "Most",
+          "task": "How many differences can there be at most?"
+        },
+        "timing": {
+          "label": "Example",
+          "task": "Which set has all differences different?",
+          "card": "extremal-principle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is N + M for sets with 10 elements?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-girls-in-math-at-yale-individual-8": {
+    "practiceCard": "casework-method",
+    "insight": "Compare each prime factor with 2.",
+    "check": "48 has five prime factors: 2^5 = 32 and 2.2^5 = 51.5.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Quotient",
+          "task": "Write n divided by the power of 2 as a product.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Lower bound",
+          "task": "How small can this quotient be if it is not 1?"
+        },
+        "carelessness": {
+          "label": "Exponent",
+          "task": "How many prime factors are needed?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next such n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-girls-in-math-at-yale-individual-9": {
+    "practiceCard": "modular-inverse",
+    "insight": "Ask when one p can be connected to two different q.",
+    "check": "1013 times 3 = 3039 = 2026 + 1013, and 1013 times 5 = 5065 = 2 times 2026 + 1013.",
+    "diagnostic": {
+      "question": "Which step in finding k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor 2026."
+        },
+        "recognition": {
+          "label": "Cancel",
+          "task": "Why has most p only one partner?",
+          "card": "modular-inverse"
+        },
+        "carelessness": {
+          "label": "Special",
+          "task": "What happens for p = 2 and p = 1013?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest degree for k = 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-girls-in-math-at-yale-individual-12": {
+    "practiceCard": "roots-of-unity",
+    "insight": "Find the expected value of one squared distance and take it three times.",
+    "check": "For 4 points: the squared distances are 2, 4, 2 with the sum 8 = 2 times 4.",
+    "diagnostic": {
+      "question": "Which step in finding m + n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One side",
+          "task": "What is the squared distance from (1, 0) to a point at angle t?"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "Add over all twenty points.",
+          "card": "roots-of-unity"
+        },
+        "carelessness": {
+          "label": "Three sides",
+          "task": "Why is the expected value three times as large?",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the expected value for 10 points?"
         },
         "none": {
           "label": "None of these describes my difficulty."
