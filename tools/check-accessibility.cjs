@@ -171,7 +171,9 @@ const contrast = (a, b) => (Math.max(luminance(a), luminance(b)) + .05) / (Math.
       const openTab = async () => (await Promise.all([context.waitForEvent('page', { timeout:10000 }).catch(() => null), link.click({ modifiers:['Control'] })]))[0];
       const popup = await openTab() || await openTab();
       assert.ok(popup, 'Ctrl+click on a sidebar topic opens a tab; the click landed on ' + await link.evaluate(el => { const r = el.getBoundingClientRect(); return document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)?.outerHTML.slice(0, 120); }));
-      await popup.waitForLoadState(); assert.equal(new URL(popup.url()).hash, target); await popup.close();
+      // A new tab starts on a blank page, whose load state is already done, so wait for the link's own address (2026-12-29).
+      await popup.waitForURL(url => url.hash === target, { timeout:10000 }).catch(() => {});
+      assert.equal(new URL(popup.url()).hash, target, 'the new tab opens the topic; it is at ' + popup.url()); await popup.close();
       assert.equal(new URL(page.url()).hash, '#/formulas/geometry');
     }
     await link.focus(); await link.press('Enter'); await page.waitForURL(url => url.hash === target);
