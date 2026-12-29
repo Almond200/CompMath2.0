@@ -457,7 +457,7 @@ The total is $10$, choice (B).`
     "ex-smt22": {
       kind: "example", slug: "2022-smt-general-15",
       title: "Trapped between consecutive cubes",
-      solution: String.raw`Compare $c=k^3+k^2+11k+1$ with $(k+1)^3=k^3+3k^2+3k+1$. The difference is $2k^2-8k=2k(k-4)$, positive for $k>4$. And $c>k^3$ always. So for $k>4$, $c$ lies strictly between $k^3$ and $(k+1)^3$ and is not a cube. Checking $k=1,2,3,4$ gives $14$, $35$, $73$, $125$, and only $125=5^3$ is a cube. (At $k=4$ the gap $2k(k-4)$ is $0$, which is exactly why $c=(k+1)^3$ there.)`
+      solution: String.raw`Compare $c=k^3+k^2+11k+1$ with $(k+1)^3=k^3+3k^2+3k+1$. The difference is $2k^2-8k=2k(k-4)$, positive for $k>4$. And $c>k^3$ always. So for $k>4$, $c$ lies strictly between $k^3$ and $(k+1)^3$ and is not a cube. Checking $k=1,2,3,4$ gives $14$, $35$, $70$, $125$, and only $125=5^3$ is a cube. (At $k=4$ the gap $2k(k-4)$ is $0$, which is exactly why $c=(k+1)^3$ there.)`
     },
     "p-pumac23": {
       kind: "practice", slug: "2023-pumac-division-a-number-theory-1",
