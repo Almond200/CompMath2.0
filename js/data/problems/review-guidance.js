@@ -23062,27 +23062,27 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-bmmt-individual-18": {
     "practiceCard": "bezouts-identity",
-    "insight": "13 and 20 have no common factor, so their combinations reach every integer. The condition on n is no real restriction.",
-    "check": "The integers from 1 to 2012 all count.",
+    "insight": "What is the greatest common divisor of 20 and 13?",
+    "check": "1 = 20 times 2 - 13 times 3.",
     "diagnostic": {
-      "question": "Which step in counting the spirited integers needs practice?",
+      "question": "Which step in counting the integers needs practice?",
       "choices": {
-        "concept": {
-          "label": "Reaching 1",
-          "task": "Find integers n and k with 20n + 13k = 1.",
+        "starting": {
+          "label": "Greatest divisor",
+          "task": "What is gcd(20, 13)? Which integers have the form 20n + 13k?",
           "card": "bezouts-identity"
         },
-        "carelessness": {
-          "label": "Keeping n positive",
-          "task": "Show how to change n by 13 and k by 20 without changing the number."
+        "recognition": {
+          "label": "Positive n",
+          "task": "How can you make n positive?"
         },
-        "starting": {
-          "label": "Trying small numbers",
-          "task": "Write 1, 2 and 13 in the required form."
+        "carelessness": {
+          "label": "Count",
+          "task": "How many positive integers are less than 2013?"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Decide what changes if k must be positive too."
+          "task": "How can you write 7?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -24126,27 +24126,23 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-bmmt-individual-6": {
     "practiceCard": "non-adjacent-selection",
-    "insight": "The vertices left out of S can never be neighbors. Count sets of non-neighboring vertices instead.",
-    "check": "Leaving out 0, 1, 2 or 3 vertices gives 1, 6, 9 and 2 sets.",
+    "insight": "Look at the vertices that are not in S.",
+    "check": "1 + 6 + 9 + 2 = 18.",
     "diagnostic": {
       "question": "Which step in counting the subsets needs practice?",
       "choices": {
-        "recognition": {
-          "label": "Looking at the complement",
-          "task": "Say what the condition means for the vertices that are not in S."
-        },
-        "concept": {
-          "label": "Counting non-neighbors",
-          "task": "Count the pairs and triples of vertices without two neighbors.",
+        "starting": {
+          "label": "Outside",
+          "task": "What does the condition say about the vertices outside S?",
           "card": "non-adjacent-selection"
         },
-        "carelessness": {
-          "label": "Handling the circle",
-          "task": "Check that the first and the last vertex are neighbors too."
+        "recognition": {
+          "label": "Sizes",
+          "task": "How many sets of 0, 1, 2 or 3 such vertices are there?"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Count the subsets for a square and a pentagon."
+          "task": "What is the number for a square?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -29325,27 +29321,23 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-bmmt-individual-1": {
     "practiceCard": "last-digit-patterns",
-    "insight": "The powers of 9 end in 9 and 1 in turn, so neighbors add to a number ending in 0.",
-    "check": "There are 2016 terms, which make 1008 pairs.",
+    "insight": "Look at the units digits of the powers of 9.",
+    "check": "1 + 9 = 10 and 1 + 9 + 81 + 729 = 820.",
     "diagnostic": {
       "question": "Which step in finding the units digit needs practice?",
       "choices": {
-        "concept": {
-          "label": "Finding the pattern",
-          "task": "Write the last digits of 1, 9, 9² and 9³.",
+        "starting": {
+          "label": "Pattern",
+          "task": "What do the powers of 9 end in?",
           "card": "last-digit-patterns"
         },
-        "carelessness": {
-          "label": "Counting the terms",
-          "task": "Count the terms from 9⁰ to 9^2015."
-        },
         "recognition": {
-          "label": "Pairing neighbors",
-          "task": "Find the last digit of the sum of two neighbors."
+          "label": "Pairs",
+          "task": "How many terms are there? How many pairs?"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the last digit of the sum with 2, 3 and 4 terms."
+          "task": "What is the units digit of 1 + 9 + ... + 9^2016?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -304399,6 +304391,3243 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "What is the probability with only two rounds?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-2": {
+    "practiceCard": "casework-method",
+    "insight": "C can lie on two sides of A.",
+    "check": "2 + 3 = 5 and 5 + 3 = 8.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the distances needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Places",
+          "task": "Where can C be on the line?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Distances",
+          "task": "How long is BC in each case?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the distances for AB = 3 and AC = 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-4": {
+    "practiceCard": "pigeonhole",
+    "insight": "Think of the worst luck.",
+    "check": "Red, blue, green, and the fourth marble repeats a color.",
+    "diagnostic": {
+      "question": "Which step in finding the least number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Worst case",
+          "task": "How many marbles can all have different colors?"
+        },
+        "recognition": {
+          "label": "One more",
+          "task": "What happens with the next marble?",
+          "card": "pigeonhole"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many marbles guarantee two red ones?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-7": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Take out the factor 12.",
+    "check": "12, 24, 60 and 120.",
+    "diagnostic": {
+      "question": "Which step in counting the factors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Take out",
+          "task": "Write the factor as 12k. What must k divide?"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many divisors has that number?",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many factors of 120 are divisible by 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-8": {
+    "practiceCard": "casework-method",
+    "insight": "Where is Luke after the first step?",
+    "check": "1/12 + 1/8 + 1/4 = 2/24 + 3/24 + 6/24 = 11/24.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First step",
+          "task": "Where can he be after one step?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Second step",
+          "task": "What is the chance to go straight to 5 from there?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Multiply and add."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for exactly one step?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-10": {
+    "practiceCard": "casework-method",
+    "insight": "Count how often each coin is used.",
+    "check": "Pair each choice with the coins left out: 8 pairs with the sum 41.",
+    "diagnostic": {
+      "question": "Which step in finding the total needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Different",
+          "task": "Can two choices of coins give the same amount?"
+        },
+        "recognition": {
+          "label": "Each coin",
+          "task": "In how many choices is one given coin?"
+        },
+        "carelessness": {
+          "label": "Total",
+          "task": "Multiply and add."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the total without the quarter?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-11": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Call the solutions d and kd.",
+    "check": "x = 4 and 20: the sum is 24 and the product is 80.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of all n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Vieta",
+          "task": "What are the sum and the product of the solutions?",
+          "card": "vietas-quadratic"
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "Which squares divide 80?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Find n for each pair and add."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why does the pair 5 and 16 not count?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-12": {
+    "practiceCard": "terminating-decimals",
+    "insight": "Reduce the fraction. How many fives stay in the denominator?",
+    "check": "5/250 = 0.02 and 15/250 = 0.06 fit. 25/250 = 0.1 does not.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor 250.",
+          "card": "terminating-decimals"
+        },
+        "recognition": {
+          "label": "Condition",
+          "task": "How many fives must stay in the denominator?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the multiples of 5 that are not multiples of 25."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many such n have exactly one digit?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-13": {
+    "practiceCard": "power-of-a-point",
+    "insight": "Write DA^2 in two ways.",
+    "check": "x = 1.778: 1.778 times 10.778 = 19.16 and 16 + 3.16 = 19.16.",
+    "diagnostic": {
+      "question": "Which step in finding CD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Power",
+          "task": "What does the power of D say?",
+          "card": "power-of-a-point"
+        },
+        "recognition": {
+          "label": "Right triangle",
+          "task": "Write DA^2 with the right triangle."
+        },
+        "carelessness": {
+          "label": "Equal",
+          "task": "Set both equal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle BAD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-14": {
+    "practiceCard": "modular-basics",
+    "insight": "Work with remainders modulo 20.",
+    "check": "15 times 16/2 = 120 = 6 times 20.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Remainder",
+          "task": "What does 81 leave modulo 20?",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "What is a_n modulo 20?"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "When is n(n + 1)/2 a multiple of 20?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmmt-individual-19": {
+    "practiceCard": "factor-out-factorial",
+    "insight": "From n = 4 on, n! is a multiple of 4.",
+    "check": "1 + 4 + 9 + 6 + 5 = 25 for n = 1 to 5.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponents",
+          "task": "For which n is n! a multiple of 4?",
+          "card": "factor-out-factorial"
+        },
+        "recognition": {
+          "label": "Ten in a row",
+          "task": "What is the sum of the ones digits for ten numbers in a row?",
+          "card": "last-digit-patterns"
+        },
+        "carelessness": {
+          "label": "Small n",
+          "task": "Correct the first terms."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ones digit of 7^(7!)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-5": {
+    "practiceCard": "modular-basics",
+    "insight": "Write the number as 24q + 20.",
+    "check": "2012 + 24 = 2036 is too large.",
+    "diagnostic": {
+      "question": "Which step in finding the largest integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Form",
+          "task": "How do you write such a number?",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Largest",
+          "task": "What is the largest q?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest such number above 2024?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-6": {
+    "practiceCard": "divisibility-rules",
+    "insight": "The digits may only be 2, 3, 5, 7.",
+    "check": "2 + 3 + 5 + 7 + 23 + 37 = 77.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One digit",
+          "task": "Which primes have one digit?"
+        },
+        "recognition": {
+          "label": "Last digit",
+          "task": "Which last digits can a larger prime have here?",
+          "card": "divisibility-rules"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Which of the numbers are prime?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which primes between 50 and 80 have only prime digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-7": {
+    "practiceCard": "useful-factorizations",
+    "insight": "Add 1 to get a product.",
+    "check": "8 times 16 = 128 and 128 - 24 = 104.",
+    "diagnostic": {
+      "question": "Which step in finding x + y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Which number turns the left side into a product?",
+          "card": "useful-factorizations"
+        },
+        "recognition": {
+          "label": "Factors",
+          "task": "Which factors of 105 are one less than a power of 2?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x + y for the number 20 in place of 104?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-8": {
+    "practiceCard": "binomial-probability",
+    "insight": "It does not matter who tosses the coin.",
+    "check": "35/128 = 0.273.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Together",
+          "task": "How many tosses are there in all?"
+        },
+        "recognition": {
+          "label": "Heads",
+          "task": "How many results have exactly 3 heads?",
+          "card": "binomial-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability of exactly 4 heads?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-11": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "First list the factors of 2024 with two digits.",
+    "check": "11^n always ends in 1 and 46^n always ends in 6.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors",
+          "task": "Which factors of 2024 have two digits?"
+        },
+        "recognition": {
+          "label": "Last digits",
+          "task": "What do the powers x^2024 end in?",
+          "card": "last-digit-patterns"
+        },
+        "carelessness": {
+          "label": "Choose",
+          "task": "For which factors is that the same digit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ones digit of 23^2024?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-12": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Put t for x^2 - 20x.",
+    "check": "t = 12: 12/(-12) + 36/12 = -1 + 3 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Replace",
+          "task": "Which expression appears three times?",
+          "card": "substitute-repeated-block"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Find t. Is it allowed?"
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "What is the product of the two solutions for x?",
+          "card": "vietas-general"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the solutions?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-16": {
+    "practiceCard": "number-of-divisors",
+    "insight": "How many divisors has n^k if n is a product of m primes?",
+    "check": "k = 3: (4)^3 = 64, for example n = 30.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of all k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divisors",
+          "task": "Write the number of divisors with k and m.",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "Powers",
+          "task": "In which ways is 64 a power?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the values of k."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for 81 divisors?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmmt-individual-19": {
+    "practiceCard": "sum-of-divisors",
+    "insight": "Write the sum as a product over the primes.",
+    "check": "585 = 1 + 8 + 64 + 512 and 15751 = 1 + 125 + 15625.",
+    "diagnostic": {
+      "question": "Which step in finding the last two digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Write the sum of the cubes as a product.",
+          "card": "sum-of-divisors"
+        },
+        "recognition": {
+          "label": "Factors",
+          "task": "Work out each factor."
+        },
+        "carelessness": {
+          "label": "Last digits",
+          "task": "Multiply and keep only the last two digits."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the cubes of the divisors of 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-2": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Choose the first, the second and the third fruit.",
+    "check": "BMT, BTM, MBT, MTB, TBM, TMB.",
+    "diagnostic": {
+      "question": "Which step in counting the orders needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "How many choices are there for the first fruit?"
+        },
+        "recognition": {
+          "label": "Next",
+          "task": "How many are left for the second and the third?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many orders are there for four fruits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-3": {
+    "practiceCard": "bounding-diophantine",
+    "insight": "How large can a be?",
+    "check": "1 + 5/6 = 11/6.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Size of a",
+          "task": "Which a are possible?",
+          "card": "bounding-diophantine"
+        },
+        "recognition": {
+          "label": "Fraction",
+          "task": "What is b/c then?"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "Which b and c are the smallest?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum for 17/6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-4": {
+    "practiceCard": "pairwise-sum-product",
+    "insight": "Multiply out the new area.",
+    "check": "2 times 6 = 12 and 4 times 8 = 32. The perimeter is 16.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equations",
+          "task": "Write both areas with a and b."
+        },
+        "recognition": {
+          "label": "Expand",
+          "task": "Multiply out. What is a + b?",
+          "card": "pairwise-sum-product"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area if the sides grow by 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-9": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Take the person who is left away.",
+    "check": "12 = 1 times 12 = 2 times 6 = 3 times 4.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Which number is the product xy?"
+        },
+        "recognition": {
+          "label": "Divisors",
+          "task": "How many divisors must it have?",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "What is the smallest such number?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is n for exactly 4 possibilities?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-10": {
+    "practiceCard": "sphere-formulas",
+    "insight": "Compare the two volumes.",
+    "check": "r = 9: the hemisphere is 486 pi, two thirds are 324 pi, and the cone is 27 times 12 pi = 324 pi.",
+    "diagnostic": {
+      "question": "Which step in finding r needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Hemisphere",
+          "task": "What is the volume of the ice cream?",
+          "card": "sphere-formulas"
+        },
+        "recognition": {
+          "label": "Cone",
+          "task": "What is the volume of the cone?",
+          "card": "cone-formulas"
+        },
+        "carelessness": {
+          "label": "Equation",
+          "task": "Set two thirds of the ice cream equal to the cone."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is r if she eats half of the ice cream?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-11": {
+    "practiceCard": "clock-angle",
+    "insight": "Which hand is ahead at the start?",
+    "check": "The start is 27/5.5 = 4.9 minutes before 12. After 20 minutes it is 15.1 minutes past 12: 15.1 times 5.5 = 83.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Start",
+          "task": "Which hand is ahead between 11:30 and 12:00?"
+        },
+        "recognition": {
+          "label": "Speed",
+          "task": "How much does the minute hand gain in 20 minutes?",
+          "card": "clock-angle"
+        },
+        "carelessness": {
+          "label": "End",
+          "task": "What is the angle then?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "At what time after 12 is the angle 55 degrees for the first time?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-12": {
+    "practiceCard": "casework-method",
+    "insight": "Only the order in which he first visits B, C, D, E matters.",
+    "check": "Of the 24 orders of B, C, D, E, 4 start with C and E: 4/24 = 1/6.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Matter",
+          "task": "Which points matter?"
+        },
+        "recognition": {
+          "label": "First",
+          "task": "What is the chance that the first of them is food?"
+        },
+        "carelessness": {
+          "label": "Second",
+          "task": "What is the chance that the next new one is food too?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that he visits C before B and D?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-17": {
+    "practiceCard": "reflection-coordinates",
+    "insight": "A half turn keeps the shape and turns the parabola over.",
+    "check": "The midpoint of (0, 0) and (44, 16) is (22, 8).",
+    "diagnostic": {
+      "question": "Which step in finding a + b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "New equation",
+          "task": "What is the leading coefficient after the half turn?"
+        },
+        "recognition": {
+          "label": "Vertex",
+          "task": "Where is the new vertex?"
+        },
+        "carelessness": {
+          "label": "Center",
+          "task": "What is the center of the half turn?",
+          "card": "reflection-coordinates"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the center for the roots 40 and 42?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-18": {
+    "practiceCard": "complementary-counting",
+    "insight": "Which face can reach 7, and how often must it be rolled?",
+    "check": "91 + 12 + 1 + 1 = 105 of 216.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ways",
+          "task": "How often must the faces 6, 5 and 4 come up?"
+        },
+        "recognition": {
+          "label": "Six",
+          "task": "How many results have at least one 6?",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Others",
+          "task": "How many more results come from 5 and 4?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability after two rolls?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmmt-individual-19": {
+    "practiceCard": "modular-basics",
+    "insight": "The digit sum has the same remainder modulo 9 as the number.",
+    "check": "105, 110, 115, 120 leave 6, 2, 7, 3.",
+    "diagnostic": {
+      "question": "Which step in finding the digit sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Length",
+          "task": "How many digits can N^4 have?"
+        },
+        "recognition": {
+          "label": "Digit sums",
+          "task": "What are the possible digit sums, and what do they leave modulo 9?"
+        },
+        "carelessness": {
+          "label": "Fourth powers",
+          "task": "What can a fourth power leave modulo 9?",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What can a cube leave modulo 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-2": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "Look for the first common multiple.",
+    "check": "4, 8, 12 and 6, 12.",
+    "diagnostic": {
+      "question": "Which step in finding the number of minutes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Times",
+          "task": "When does each of them clap?"
+        },
+        "recognition": {
+          "label": "Common",
+          "task": "What is the first common time?",
+          "card": "lcm-common-multiples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is it for 6 and 8 minutes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-6": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Count all pairs and the good pairs.",
+    "check": "The first pet is any one. Of the other three, one is of the same kind: 1/3.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "How many pairs of pets are there?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Good",
+          "task": "How many pairs are of one kind?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for 3 cats and 3 dogs?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-9": {
+    "practiceCard": "rounding-ranges",
+    "insight": "Rounding gives a range for the price.",
+    "check": "c = 0.36: 7c = 2.52, 4c = 1.44, 20c = 7.2.",
+    "diagnostic": {
+      "question": "Which step in finding the price of 20 apples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First range",
+          "task": "Between which numbers is 7c?",
+          "card": "rounding-ranges"
+        },
+        "recognition": {
+          "label": "Second range",
+          "task": "Between which numbers is 4c?"
+        },
+        "carelessness": {
+          "label": "Both",
+          "task": "Between which numbers is 20c?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How much are 10 apples at least and at most?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-10": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "How large are the three equal parts of the angle?",
+    "check": "AB = 1 unit: BC = 2 and AC = sqrt 3, so D is the midpoint of BC.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle",
+          "task": "How large is each part of the angle at A?",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "Triangle ADC",
+          "task": "What are its angles? How long is DC?",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Compare the areas of ABD and ADC."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is AC, if AB = 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-12": {
+    "practiceCard": "multiset-permutations",
+    "insight": "Glue SUS into a block, then look for double counting.",
+    "check": "BSUSUS and SUSUSB are counted twice.",
+    "diagnostic": {
+      "question": "Which step in counting the arrangements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Block",
+          "task": "What is left beside the block SUS?",
+          "card": "multiset-permutations"
+        },
+        "recognition": {
+          "label": "Arrange",
+          "task": "How many orders are there?"
+        },
+        "carelessness": {
+          "label": "Twice",
+          "task": "Which arrangements are counted twice?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many arrangements has SUSBUS in all?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-13": {
+    "practiceCard": "factor-pair-counting",
+    "insight": "Square both sides.",
+    "check": "x = 6, y = 19: 1 + 4 = 5 = sqrt 25.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Square the equation. What cancels?"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "Which product must be 16?",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Work out xy for each pair."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum possible value of xy?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-14": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "The roots lie equally far from 50.",
+    "check": "44 times 56 = 2464 = 14 times 176.",
+    "diagnostic": {
+      "question": "Which step in finding the largest k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Roots",
+          "task": "What is the sum of the roots? Write them with one letter.",
+          "card": "vietas-quadratic"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "Write k with that letter."
+        },
+        "carelessness": {
+          "label": "Divisible",
+          "task": "What is the smallest step that gives a multiple of 14?",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next largest k?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-16": {
+    "practiceCard": "geometric-distribution",
+    "insight": "Look only at a year in which it is decided.",
+    "check": "21/440 against 20/440.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One year",
+          "task": "What can happen in a year?"
+        },
+        "recognition": {
+          "label": "Chances",
+          "task": "What are the chances for Jonathan first and for Ajit or both?",
+          "card": "geometric-distribution"
+        },
+        "carelessness": {
+          "label": "Quotient",
+          "task": "Compare them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that both have their first heads in the same year?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-18": {
+    "practiceCard": "coprime-residue-sum",
+    "insight": "Pair each number a with 198 - a.",
+    "check": "1 + 197 = 198 and 5 + 193 = 198.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "What is the partner of a?",
+          "card": "coprime-residue-sum"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many numbers are coprime to 198?"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Multiply the number of pairs by 198."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for 30 in place of 198?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmmt-individual-19": {
+    "practiceCard": "casework-method",
+    "insight": "The result can only have the primes 2 and 3.",
+    "check": "288 + 36 - 16 = 308 of 720.",
+    "diagnostic": {
+      "question": "Which step in counting the permutations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "Which primes can divide the result?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Two",
+          "task": "Which entries must be even? How many permutations is that?"
+        },
+        "carelessness": {
+          "label": "Three",
+          "task": "Which entries must be multiples of 3?"
+        },
+        "timing": {
+          "label": "Both",
+          "task": "How many are counted twice?",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many permutations is the result 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-2": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Fill one role after the other.",
+    "check": "AD, AS, DA, DS, SA, SD.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First role",
+          "task": "How many choices are there for the first role?"
+        },
+        "recognition": {
+          "label": "Second role",
+          "task": "How many are left for the second one?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for four people?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-3": {
+    "practiceCard": "permutations-combinations",
+    "insight": "The order does not matter.",
+    "check": "6 + 5 + 4 + 3 + 2 + 1 = 21.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "With order",
+          "task": "How many ways are there if the order matters?"
+        },
+        "recognition": {
+          "label": "Without order",
+          "task": "How often is each pair counted?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for 3 shirts?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-7": {
+    "practiceCard": "casework-method",
+    "insight": "Go through the first roll.",
+    "check": "6 ties and 15 rises: 21 of 36.",
+    "diagnostic": {
+      "question": "Which step in finding m + n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First roll",
+          "task": "How many second rolls are good for each first roll?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Add",
+          "task": "Add and divide by 36."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the second roll is greater?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-9": {
+    "practiceCard": "crt",
+    "insight": "Write the number of candies step by step.",
+    "check": "23 candies: 20 for five people, 4 each, 3 for three people. And 23 = 15 + 8.",
+    "diagnostic": {
+      "question": "Which step in finding the number to discard needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First split",
+          "task": "Write the number with the share a."
+        },
+        "recognition": {
+          "label": "Second split",
+          "task": "Write a with the share b."
+        },
+        "carelessness": {
+          "label": "Together",
+          "task": "What does the number leave modulo 15?",
+          "card": "crt"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible number of candies if each of the three siblings gets at least one?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-10": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Write the left side as a product.",
+    "check": "52^2 - 48^2 = 2704 - 2304 = 400.",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Factor a^2 - b^2.",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Even",
+          "task": "Can one factor be odd?"
+        },
+        "carelessness": {
+          "label": "Pairs",
+          "task": "Find a for each pair."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which odd values can a have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-13": {
+    "practiceCard": "telescoping",
+    "insight": "Write each fraction as 1 plus or minus something.",
+    "check": "f(1) = 0.5 + 2 = 2.5 = 2 + 1 - 0.5.",
+    "diagnostic": {
+      "question": "Which step in finding m + n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "Write both fractions with 1.",
+          "card": "telescoping"
+        },
+        "recognition": {
+          "label": "Cancel",
+          "task": "What is left when you add?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(1) + ... + f(100)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-15": {
+    "practiceCard": "circle-basics",
+    "insight": "Find the area inside the circle around D.",
+    "check": "(6 - 3.1416)/16 = 0.179.",
+    "diagnostic": {
+      "question": "Which step in finding a + b + c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Circle",
+          "task": "Through which points of the figure does the circle go?",
+          "card": "circle-basics"
+        },
+        "recognition": {
+          "label": "Inside",
+          "task": "Cut the inside into squares, a triangle and a sector.",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "Outside",
+          "task": "Subtract from the whole area and divide."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for a distance of at least 20 from D?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-17": {
+    "practiceCard": "multiset-permutations",
+    "insight": "Sort by the number of different letters.",
+    "check": "BMMT has 4!/2! = 12 permutations. A word with one B and eleven Ms has 12.",
+    "diagnostic": {
+      "question": "Which step in counting the words needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two letters",
+          "task": "For which numbers of two letters are there 12 permutations?"
+        },
+        "recognition": {
+          "label": "Three letters",
+          "task": "Which lengths are possible with three letters?",
+          "card": "multiset-permutations"
+        },
+        "carelessness": {
+          "label": "Choose",
+          "task": "Choose the letters and multiply by 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many words have exactly 6 permutations?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-18": {
+    "practiceCard": "casework-method",
+    "insight": "Sort by the number of binary digits.",
+    "check": "1, 10, 101, 1010, 1001, 10101: 1, 2, 5, 10, 9, 21.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Odd length",
+          "task": "How many such numbers have an odd number of digits?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Even length",
+          "task": "How many have 2j digits?"
+        },
+        "carelessness": {
+          "label": "Limit",
+          "task": "How many digits has 2020? Is the number with 11 digits small enough?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which binary-okay numbers have 6 digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-20": {
+    "practiceCard": "sum-of-divisors",
+    "insight": "Write 1/a with the denominator 360.",
+    "check": "1170/360 = 3.25 = 13/4.",
+    "diagnostic": {
+      "question": "Which step in finding m + n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Common denominator",
+          "task": "What is 1/a with the denominator 360?"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "What is the sum of all factors of 360?",
+          "card": "sum-of-divisors"
+        },
+        "carelessness": {
+          "label": "Reduce",
+          "task": "Reduce the fraction."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of 1/a for the factors of 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmmt-individual-2": {
+    "practiceCard": "handshakes-diagonals",
+    "insight": "Each pair shakes hands once.",
+    "check": "AB, AC, BC.",
+    "diagnostic": {
+      "question": "Which step in counting the handshakes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "What is a handshake: how many people does it need?"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many pairs of people are there?",
+          "card": "handshakes-diagonals"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many handshakes are there for 5 people?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmmt-individual-4": {
+    "practiceCard": "casework-method",
+    "insight": "List all orders for 11 dollars.",
+    "check": "7 + 2 + 2, 3 + 2 + 2 + 2 + 2 and 3 + 3 + 3 + 2.",
+    "diagnostic": {
+      "question": "Which step in finding the number of cookies needs practice?",
+      "choices": {
+        "starting": {
+          "label": "With a burger",
+          "task": "What can you buy for the other 4 dollars?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Without",
+          "task": "Which orders have only sodas and cookies?"
+        },
+        "carelessness": {
+          "label": "Three friends",
+          "task": "Compare the numbers of cookies."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many orders are there for 13 dollars?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmmt-individual-9": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Factor the room number.",
+    "check": "2050 = 10 times 205 = 5 times 410.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor 2050.",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "Range",
+          "task": "Which divisors lie between 150 and 431?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many divisors has 2050?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmmt-individual-10": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "Which last digits keep their place when you square?",
+    "check": "5, 11, 31, 41.",
+    "diagnostic": {
+      "question": "Which step in counting the values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "Which last digits are the same after squaring?",
+          "card": "last-digit-patterns"
+        },
+        "recognition": {
+          "label": "Primes",
+          "task": "Which primes end in these digits?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many such primes are there below 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmmt-individual-11": {
+    "practiceCard": "modular-basics",
+    "insight": "What can the jumps do with multiples of 3?",
+    "check": "1, 2, 4, 8, 16, 7, 14, 5, 10, ...: no multiple of 3.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Double",
+          "task": "Can doubling give a multiple of 3?",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Digit sum",
+          "task": "Can the digit sum give a multiple of 3?"
+        },
+        "carelessness": {
+          "label": "Smaller",
+          "task": "Can she reach 1 and 2?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How can she reach 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmmt-individual-15": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Write the angle as 180 minus something.",
+    "check": "n = 3: 60. n = 4: 90. n = 180: 178.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle",
+          "task": "Write the angle with n.",
+          "card": "polygon-angle-sums"
+        },
+        "recognition": {
+          "label": "Even",
+          "task": "When is it an even integer?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the divisors. Which ones are too small?",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many n is the angle an integer?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmmt-individual-16": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Start with all assignments and take away the bad ones.",
+    "check": "2187 - 3 times 128 + 3 = 1806.",
+    "diagnostic": {
+      "question": "Which step in counting the assignments needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "How many assignments are there without the last condition?"
+        },
+        "recognition": {
+          "label": "Bad",
+          "task": "How many use only one or only two mentors?",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Take them away.",
+          "card": "surjections"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there for 4 students and 3 mentors?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmmt-individual-17": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Which part of the rectangle lies double at the end?",
+    "check": "x = 5/4: (3/4)^2 + 1 = 25/16 = (5/4)^2.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rectangle",
+          "task": "What are the sides after the first fold?"
+        },
+        "recognition": {
+          "label": "Crease",
+          "task": "Find the distance from the corner to the crease with a right triangle.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Double part",
+          "task": "What is the area of the part that lies double?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is the crease XY?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmmt-individual-18": {
+    "practiceCard": "grid-paths",
+    "insight": "Where does she leave each column?",
+    "check": "5 choices in each of the columns 0, 1, 2, 3.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right",
+          "task": "How often does she move right?"
+        },
+        "recognition": {
+          "label": "Column",
+          "task": "How many ways are there to go through one column?",
+          "card": "grid-paths"
+        },
+        "carelessness": {
+          "label": "Last column",
+          "task": "What happens in the last column?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for 0 to 2 in place of 0 to 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmmt-individual-20": {
+    "practiceCard": "fx-pairing",
+    "insight": "Compare f(x) with f(2^20/x).",
+    "check": "Ten pairs with the sum 1 and f(1024) = 1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Partner",
+          "task": "What is f(N/x) with N = 2^20?",
+          "card": "fx-pairing"
+        },
+        "recognition": {
+          "label": "Pair sum",
+          "task": "What is f(x) + f(N/x)?"
+        },
+        "carelessness": {
+          "label": "Middle",
+          "task": "Which number has no partner?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(1), as a fraction with 2^20?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-6": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Each place has the same choices.",
+    "check": "4 times 4 times 4 times 4 = 256.",
+    "diagnostic": {
+      "question": "Which step in counting the passcodes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "Which digits are prime?"
+        },
+        "recognition": {
+          "label": "Places",
+          "task": "How many choices has each place?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of them have four different digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-8": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Which form has a number with 3 divisors?",
+    "check": "49 has the divisors 1, 7, 49.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Form",
+          "task": "What does 3 divisors say about n?",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "List",
+          "task": "Which such numbers are at most 100?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many n up to 100 have exactly 5 divisors?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-10": {
+    "practiceCard": "casework-method",
+    "insight": "Which numbers of heads and tails are possible?",
+    "check": "1/1000 + 6 times 0.02025 = 0.1225.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One flip",
+          "task": "What is the probability of heads?"
+        },
+        "recognition": {
+          "label": "Cases",
+          "task": "Which cases have as many heads as tails?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Orders",
+          "task": "How many orders has the second case?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for 2 flips?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-14": {
+    "practiceCard": "useful-factorizations",
+    "insight": "Write the operation as a product plus 2.",
+    "check": "6 # 7 = 42 - 12 - 14 + 6 = 22 and 22 # 6 = 132 - 44 - 12 + 6 = 82.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Write a # b with (a - 2)(b - 2).",
+          "card": "useful-factorizations"
+        },
+        "recognition": {
+          "label": "Twice",
+          "task": "What is the whole left side with t = x - 2?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Which solution is positive?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 1 # 2 # 3, from left to right?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-15": {
+    "practiceCard": "useful-factorizations",
+    "insight": "Factor and cancel.",
+    "check": "n = 3: (9 + 60 + 51)/(9 + 12 + 3) = 120/24 = 5.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor above and below.",
+          "card": "useful-factorizations"
+        },
+        "recognition": {
+          "label": "Whole part",
+          "task": "Write the rest as 1 plus a fraction.",
+          "card": "euclidean-algorithm"
+        },
+        "carelessness": {
+          "label": "Divisors",
+          "task": "For which n is the fraction an integer?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value for n = 15?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-16": {
+    "practiceCard": "tangent-facts",
+    "insight": "Cut the triangle from B to the center.",
+    "check": "7.5 times 10 + 19.5 times 10 = 75 + 195 = 270.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Center",
+          "task": "Where is the center? Which distances from it are equal to r?",
+          "card": "tangent-facts"
+        },
+        "recognition": {
+          "label": "Cut",
+          "task": "Cut the triangle into two triangles with the height r.",
+          "card": "triangle-area-standard"
+        },
+        "carelessness": {
+          "label": "Equation",
+          "task": "Set the sum equal to the whole area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is AX?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-17": {
+    "practiceCard": "gcd-lcm-product",
+    "insight": "Each prime power goes completely to a or to b.",
+    "check": "500 times 99 = 49500, and 16500/500 = 33, 990/99 = 10.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor both numbers and their least common multiple.",
+          "card": "gcd-lcm-product"
+        },
+        "recognition": {
+          "label": "Share",
+          "task": "Which prime powers can belong only to a? Which only to b?"
+        },
+        "carelessness": {
+          "label": "Free",
+          "task": "Which prime can go to either? What is better?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the other possible value of a + b?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-19": {
+    "practiceCard": "graph-coloring",
+    "insight": "First look at a row of people instead of a circle.",
+    "check": "5^6 + 5 = 15630.",
+    "diagnostic": {
+      "question": "Which step in counting the valid rolls needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Row",
+          "task": "How many ways are there in a row?",
+          "card": "graph-coloring"
+        },
+        "recognition": {
+          "label": "Ends",
+          "task": "What happens if both ends are equal?"
+        },
+        "carelessness": {
+          "label": "Step by step",
+          "task": "Go from 2 people to 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there for 4 people and a coin instead of a die?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmmt-individual-20": {
+    "practiceCard": "multiplicative-order",
+    "insight": "Do the long division and watch the remainders.",
+    "check": "1/31 = 0.032258064516129 032...",
+    "diagnostic": {
+      "question": "Which step in finding the minimum n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Remainders",
+          "task": "What do 10, 100, 1000, ... leave modulo 31?",
+          "card": "multiplicative-order"
+        },
+        "recognition": {
+          "label": "Back",
+          "task": "When is the remainder 1 again?",
+          "card": "repeating-decimals"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is n for 1/37?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-3": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "The students of both groups are counted twice.",
+    "check": "1580 + 3580 + 420 = 5580.",
+    "diagnostic": {
+      "question": "Which step in finding the number of students needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add",
+          "task": "What do you get when you add both groups?"
+        },
+        "recognition": {
+          "label": "Twice",
+          "task": "Why is that more than 5580?",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many study only math?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-4": {
+    "practiceCard": "modular-basics",
+    "insight": "Take away 1 and factor.",
+    "check": "36 = 5 times 7 + 1. And 4, 9, 16, 25 leave 4, 2, 2, 4.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Condition",
+          "task": "What must 7 divide?"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Which factor can it divide?",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-9": {
+    "practiceCard": "comparing-coefficients",
+    "insight": "The value must not depend on b.",
+    "check": "3 - 2b - 2 + 2b = 1.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Collect",
+          "task": "Collect the terms with b.",
+          "card": "comparing-coefficients"
+        },
+        "recognition": {
+          "label": "No b",
+          "task": "What must the coefficient of b be?"
+        },
+        "carelessness": {
+          "label": "Check",
+          "task": "Is the value then 1?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which b is a @ b the same for all a?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-11": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Twice the middle term is the sum of its neighbors.",
+    "check": "-3/9, -1/9, 1/9.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Condition",
+          "task": "Write the condition with the middle term."
+        },
+        "recognition": {
+          "label": "Root",
+          "task": "Put t for the square root.",
+          "card": "substitute-repeated-block"
+        },
+        "carelessness": {
+          "label": "Distinct",
+          "task": "Which solution gives three different numbers?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next term of the sequence?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-12": {
+    "practiceCard": "resultant-discriminant",
+    "insight": "One root means that the discriminant is 0.",
+    "check": "b = 4, c = 4: 6/3 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One root",
+          "task": "What is the discriminant?",
+          "card": "resultant-discriminant"
+        },
+        "recognition": {
+          "label": "Replace",
+          "task": "Write b with c and put it in."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the root for c = 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-13": {
+    "practiceCard": "circular-permutations",
+    "insight": "Put Bob on a seat first.",
+    "check": "3 of the 5 other seats are not next to Bob.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bob",
+          "task": "Does it matter where Bob sits?",
+          "card": "circular-permutations"
+        },
+        "recognition": {
+          "label": "Alice",
+          "task": "How many of the other seats are not next to him?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that Alice sits opposite Bob?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-15": {
+    "practiceCard": "rectangles-in-grid",
+    "insight": "A rectangle needs two vertical and two horizontal lines.",
+    "check": "10 times 10, and also (4 + 3 + 2 + 1)^2 = 100.",
+    "diagnostic": {
+      "question": "Which step in counting the rectangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lines",
+          "task": "How many vertical and horizontal lines are there?"
+        },
+        "recognition": {
+          "label": "Choose",
+          "task": "How many ways are there to choose two of each?",
+          "card": "rectangles-in-grid"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of them are squares?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-16": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Find the crease on AD first.",
+    "check": "3/8, 1/2, 5/8 and 1/2, 2/3, 5/6 have the same shape: 3 : 4 : 5.",
+    "diagnostic": {
+      "question": "Which step in finding BQ needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Crease",
+          "task": "Call AR x. How long is RP?",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Similar",
+          "task": "Which triangle is similar to RAP?",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "Find BQ with the ratio."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is PQ?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-17": {
+    "practiceCard": "linear-elimination",
+    "insight": "The two conditions give two equations with k.",
+    "check": "(40 - 8)/(2 times 32) = 1/2 and (15 - 2)/(2 times 3) = 13/6.",
+    "diagnostic": {
+      "question": "Which step in finding A + B + k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equations",
+          "task": "Write both conditions without fractions."
+        },
+        "recognition": {
+          "label": "Subtract",
+          "task": "Write A and B with k.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Integers",
+          "task": "Which k fits the greatest common divisor?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 1 # 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-18": {
+    "practiceCard": "stars-and-bars",
+    "insight": "First put 2 balls into each bin.",
+    "check": "C(14, 4) = 1001.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "How many balls are left after 2 in each bin?"
+        },
+        "recognition": {
+          "label": "Free",
+          "task": "How many ways are there for the rest?",
+          "card": "stars-and-bars"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there with at least 3 in each bin?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-20": {
+    "practiceCard": "linear-recurrence",
+    "insight": "Put the 1's into gaps between the zeros, or build the sequences step by step.",
+    "check": "2, 3, 5, 8, 13, 21, 34 for the lengths 1 to 7.",
+    "diagnostic": {
+      "question": "Which step in counting the sequences needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Gaps",
+          "task": "How many gaps do the zeros make?"
+        },
+        "recognition": {
+          "label": "Choose",
+          "task": "How many ways are there for k ones?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add for all k.",
+          "card": "linear-recurrence"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there for the length 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-6": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Take away 2000.",
+    "check": "2020/20 = 101.",
+    "diagnostic": {
+      "question": "Which step in finding the integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Take away",
+          "task": "Write the number as 2000 + x. What must x divide?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Next",
+          "task": "Which is the next divisor of 2000 after 16?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next such number after 2020?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-8": {
+    "practiceCard": "permutations-combinations",
+    "insight": "The set of digits already fixes the number.",
+    "check": "12345678, 12345679, ..., 23456789: one for each missing digit.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "Which digits can appear?"
+        },
+        "recognition": {
+          "label": "Choose",
+          "task": "How many sets of 8 digits are there?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many such numbers have 7 digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-10": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Treat TEA as one letter.",
+    "check": "7!/ (7 times 6) = 120.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Block",
+          "task": "How many things are there with TEA as one block?"
+        },
+        "recognition": {
+          "label": "Arrange",
+          "task": "How many orders are there?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there if T, E, A are together in any order?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-11": {
+    "practiceCard": "basic-probability",
+    "insight": "Fix the first die.",
+    "check": "First die 7: the second one must be 3 or 13.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First die",
+          "task": "Fix the first number. Which second numbers fit?"
+        },
+        "recognition": {
+          "label": "Same",
+          "task": "Is it the same for every first number?",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the sum is divisible by 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-16": {
+    "practiceCard": "complementary-counting",
+    "insight": "Count the results without a common number.",
+    "check": "630/1296 = 35/72, and 1 - 35/72 = 37/72.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Opposite",
+          "task": "What is the opposite?",
+          "card": "complementary-counting"
+        },
+        "recognition": {
+          "label": "Alice",
+          "task": "How many different numbers can Alice have?"
+        },
+        "carelessness": {
+          "label": "Bob",
+          "task": "How many results has Bob in each case?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability if Bob rolls only one die?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-17": {
+    "practiceCard": "terminating-decimals",
+    "insight": "Write both numbers with the primes 2 and 5.",
+    "check": "A small example: 5/2^3 = 0.625 has 3 places.",
+    "diagnostic": {
+      "question": "Which step in finding the number of digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "Write the fraction with powers of 2 and 5."
+        },
+        "recognition": {
+          "label": "Reduce",
+          "task": "What is the denominator in lowest terms?"
+        },
+        "carelessness": {
+          "label": "Places",
+          "task": "How many places has such a fraction?",
+          "card": "terminating-decimals"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many places has 6/2^10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-18": {
+    "practiceCard": "invariants-coloring",
+    "insight": "How many pieces does one break add?",
+    "check": "64 pieces of 5 squares: 320.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One break",
+          "task": "How does the number of pieces change?",
+          "card": "invariants-coloring"
+        },
+        "recognition": {
+          "label": "Pieces",
+          "task": "How many pieces are needed at least?"
+        },
+        "carelessness": {
+          "label": "Possible",
+          "task": "Can you really cut that many equal pieces?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum for pieces of area at most 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmmt-individual-19": {
+    "practiceCard": "casework-method",
+    "insight": "Choose the first committee, then sort by the common students.",
+    "check": "120 times (120 - 21 - 1) = 120 times 98.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "How many choices has the first committee?"
+        },
+        "recognition": {
+          "label": "Second",
+          "task": "How many second committees have 0 or 1 student in common?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Multiply. Do you have to divide by 2?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there with exactly two students in common?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-2": {
+    "practiceCard": "pigeonhole",
+    "insight": "Count the possible plates.",
+    "check": "9999 plates, 0001 to 9999.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum population needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Plates",
+          "task": "How many plates are there?"
+        },
+        "recognition": {
+          "label": "One more",
+          "task": "How many people force two equal plates?",
+          "card": "pigeonhole"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer if 0000 is allowed?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-4": {
+    "practiceCard": "exponent-laws",
+    "insight": "Do not solve for x. Raise the equation to a power.",
+    "check": "x = 2.506: 2.506^2.506 = 10 and 10^(1/2.506) = 2.506.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Power",
+          "task": "What do you get when you raise the equation to the power x?",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Rewrite",
+          "task": "Write the wanted number with x^x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x^(x/2)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-7": {
+    "practiceCard": "divisibility-rules",
+    "insight": "What does the digit sum 15 say about divisibility?",
+    "check": "735 = 21 times 35 and 7 + 3 + 5 = 15.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three",
+          "task": "What does the digit sum tell you?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "List",
+          "task": "List the multiples of the product."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which three-digit multiples of 35 have the digit sum 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-9": {
+    "practiceCard": "distance-midpoint",
+    "insight": "Which two sides are equal?",
+    "check": "(7, 0): 36 + 16 = 52 and 16 + 36 = 52.",
+    "diagnostic": {
+      "question": "Which step in finding the x-coordinate needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal sides",
+          "task": "Can the given side be one of the equal sides?",
+          "card": "distance-midpoint"
+        },
+        "recognition": {
+          "label": "Equation",
+          "task": "Write that both distances are equal.",
+          "card": "perpendicular-bisector-locus"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the third vertex on the y-axis with equal distances?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-12": {
+    "practiceCard": "gcd-lcm-product",
+    "insight": "The product of two numbers is gcd times lcm.",
+    "check": "gcd(2, 30) = 2, gcd(30, 21) = 3, lcm(2, 21) = 42, lcm(2, 30) = 30.",
+    "diagnostic": {
+      "question": "Which step in finding abc needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "What is ab?",
+          "card": "gcd-lcm-product"
+        },
+        "recognition": {
+          "label": "Find a",
+          "task": "Which numbers can a be? Which fits?"
+        },
+        "carelessness": {
+          "label": "Find c",
+          "task": "Find c with the other two conditions."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is lcm(b, c)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-14": {
+    "practiceCard": "squares-mod-small",
+    "insight": "Test the smallest possible x.",
+    "check": "n = 24: 5^2 - 1 = 24, 7^2 - 1 = 48, 11^2 - 1 = 120.",
+    "diagnostic": {
+      "question": "Which step in finding all n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Odd part",
+          "task": "What does x = 2 say about the odd part m?"
+        },
+        "recognition": {
+          "label": "Powers of 2",
+          "task": "What does x = 3 say about 2^k?",
+          "card": "squares-mod-small"
+        },
+        "carelessness": {
+          "label": "They work",
+          "task": "Why do 3 and 8 have the property?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which x shows that n = 5 fails?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-17": {
+    "practiceCard": "useful-factorizations",
+    "insight": "Add 1 to get a product of three factors.",
+    "check": "x = 4, y = 12, z = 30: 5 times 13 times 31 = 2015.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Which number do you add to get a product?",
+          "card": "useful-factorizations"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Factor 2015."
+        },
+        "carelessness": {
+          "label": "Share",
+          "task": "In how many ways can you share the primes?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many solutions have all of x, y, z positive?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-3": {
+    "practiceCard": "independent-events",
+    "insight": "For independent events you multiply.",
+    "check": "0.4 times 0.5 = 0.2.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "How are the three probabilities connected?",
+          "card": "independent-events"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Solve for the one you need."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the chance that it rains on neither day?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-4": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Go down from 199 and count factors.",
+    "check": "196: 1, 2, 4, 7, 14, 28, 49, 98, 196.",
+    "diagnostic": {
+      "question": "Which step in finding the largest boxy number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Go down",
+          "task": "Factor 199, 198, 197, ..."
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many factors has each?",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest boxy number less than 196?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-12": {
+    "practiceCard": "casework-method",
+    "insight": "Two equations: vehicles and wheels.",
+    "check": "2 times 6 + 3 times 9 + 5 times 2 = 12 + 27 + 10 = 49.",
+    "diagnostic": {
+      "question": "Which step in finding the number of bicycles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equations",
+          "task": "Write one equation for vehicles and one for wheels."
+        },
+        "recognition": {
+          "label": "Eliminate",
+          "task": "Remove the bicycles."
+        },
+        "carelessness": {
+          "label": "Integers",
+          "task": "Which b gives an integer a?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many bicycles are there for 45 wheels?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-15": {
+    "practiceCard": "complementary-counting",
+    "insight": "Is there a pizza or not?",
+    "check": "32 - 7 = 25: seven sets of dishes leave someone without food.",
+    "diagnostic": {
+      "question": "Which step in counting the options needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lists",
+          "task": "What can each of them eat?"
+        },
+        "recognition": {
+          "label": "Pizza",
+          "task": "How many dinners have pizza?"
+        },
+        "carelessness": {
+          "label": "No pizza",
+          "task": "How many dinners without pizza feed everyone?",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of the 25 dinners have no ice cream?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-16": {
+    "practiceCard": "vietas-general",
+    "insight": "The sum of the three roots does not depend on the line.",
+    "check": "20 + 14 - 34 = 0.",
+    "diagnostic": {
+      "question": "Which step in finding the third x-coordinate needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Set the line and the cubic equal."
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "What is the sum of the roots?",
+          "card": "vietas-general"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the slope of the line?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmmt-individual-20": {
+    "practiceCard": "casework-method",
+    "insight": "At least two of the three digits must be 7, 8 or 9.",
+    "check": "27 + 63 + 63 + 54 = 207.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Half",
+          "task": "How many of the three digits must be large?"
+        },
+        "recognition": {
+          "label": "Cases",
+          "task": "Which digits are the large ones?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "First digit",
+          "task": "Which first digits are possible if it is not large?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many two-digit numbers are top-heavy?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmmt-individual-5": {
+    "practiceCard": "casework-method",
+    "insight": "The number of tricycles must be even.",
+    "check": "3 times 4 + 2 times 3 + 6 = 24.",
+    "diagnostic": {
+      "question": "Which step in finding the number of cars needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even",
+          "task": "What does the equation say about the tricycles?"
+        },
+        "recognition": {
+          "label": "Try",
+          "task": "Try the smallest possible number.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many cars are there for 28 wheels?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmmt-individual-6": {
+    "practiceCard": "casework-method",
+    "insight": "After the first coin everything is fixed.",
+    "check": "(1/2)^4 = 1/16 for the four changes.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Which",
+          "task": "Which results have no two equal neighbors?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "How many results are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for exactly one pair of equal neighbors?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmmt-individual-8": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Count the customers who missed something.",
+    "check": "20 + 40 + 30 = 90.",
+    "diagnostic": {
+      "question": "Which step in finding the least number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Missed",
+          "task": "How many customers did not buy each item?"
+        },
+        "recognition": {
+          "label": "At most",
+          "task": "How many customers can have missed something?",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Possible",
+          "task": "Can it be exactly this number?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest possible number who bought all three?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmmt-individual-12": {
+    "practiceCard": "casework-method",
+    "insight": "The last digit is already even.",
+    "check": "100 + 125 = 225.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "How many",
+          "task": "How many of the digits are even?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Hundreds",
+          "task": "Count the numbers with an even hundreds digit."
+        },
+        "carelessness": {
+          "label": "Tens",
+          "task": "Count the numbers with an even tens digit."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many three-digit even numbers have three even digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmmt-individual-14": {
+    "practiceCard": "triangle-similarity",
+    "insight": "How long is the shadow of the flagpole?",
+    "check": "70/14 = 5 and 145/29 = 5.",
+    "diagnostic": {
+      "question": "Which step in finding the height needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Shadow",
+          "task": "How long is the shadow of the flagpole?"
+        },
+        "recognition": {
+          "label": "Ratio",
+          "task": "How many inches of height belong to one foot of shadow?",
+          "card": "triangle-similarity"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far does the man's shadow reach past the flagpole's shadow?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmmt-individual-19": {
+    "practiceCard": "tangent-facts",
+    "insight": "Compare the tangent segments from X.",
+    "check": "AX = 16.12 and AB = 32.25: 32.25^2 = 1040.",
+    "diagnostic": {
+      "question": "Which step in finding AX needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tangents",
+          "task": "Which segments from X are equal?",
+          "card": "tangent-facts"
+        },
+        "recognition": {
+          "label": "Whole tangent",
+          "task": "How long is AB?",
+          "card": "common-tangent-lengths"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle ATB?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-2": {
+    "practiceCard": "bezouts-identity",
+    "insight": "All positions are multiples of the greatest common divisor.",
+    "check": "880 - 875 = 5.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number of steps needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divisor",
+          "task": "Which number divides every position?",
+          "card": "bezouts-identity"
+        },
+        "recognition": {
+          "label": "Reach it",
+          "task": "How many jumps of each kind reach it?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for 210 and 125?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-4": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The sum of the squares is the square on the hypotenuse.",
+    "check": "6^2 pi/2 = 18 pi and 12^2 = 144.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "Write the sum with the hypotenuse.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Semicircle",
+          "task": "Find the hypotenuse with the semicircle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is AB + AC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-11": {
+    "practiceCard": "estimating-answers",
+    "insight": "Compare squares to find the bounds.",
+    "check": "6 sqrt 10 = 18.97 and 7 pi = 21.99.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lower end",
+          "task": "Between which integers is 6 sqrt 10? Square it.",
+          "card": "estimating-answers"
+        },
+        "recognition": {
+          "label": "Upper end",
+          "task": "Between which integers is 7 pi?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the integers in between."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Between which integers is 5 sqrt 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-13": {
+    "practiceCard": "circular-permutations",
+    "insight": "Put Luke on a seat first.",
+    "check": "2/14 = 1/7 for a fight.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Luke",
+          "task": "Does it matter where Luke sits?",
+          "card": "circular-permutations"
+        },
+        "recognition": {
+          "label": "Matt",
+          "task": "How many of the other seats are next to him?",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability if they sit in a row?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-15": {
+    "practiceCard": "permutations-combinations",
+    "insight": "First arrange the letters that are not E.",
+    "check": "_B_R_K_L_Y_ has 6 gaps.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Others",
+          "task": "In how many ways can you arrange B, R, K, L, Y?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Gaps",
+          "task": "How many gaps are there for the Es?",
+          "card": "non-adjacent-selection"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Choose three gaps and multiply."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many arrangements have all three Es together?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-16": {
+    "practiceCard": "tree-basics",
+    "insight": "Make all cuts for 11 parts and for 12 parts.",
+    "check": "11 + 12 - 1 = 22.",
+    "diagnostic": {
+      "question": "Which step in finding the least number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Both cuts",
+          "task": "Cut the cake for 11 and for 12 parts with one common cut. How many slices are there?"
+        },
+        "recognition": {
+          "label": "Fewer",
+          "task": "Think of plates. Why must all plates be connected?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many slices connect 23 plates?",
+          "card": "tree-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the least number for 4 or 6 guests?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-18": {
+    "practiceCard": "modular-inverse",
+    "insight": "The first trip costs a whole number of dollars.",
+    "check": "a = 80, b = 220: 1760 + 1540 = 3300 and 2480 + 880 = 3360.",
+    "diagnostic": {
+      "question": "Which step in finding the cost of the first trip needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Difference",
+          "task": "What does the difference of the two trips say?"
+        },
+        "recognition": {
+          "label": "One letter",
+          "task": "Write the first cost with the price of an apple."
+        },
+        "carelessness": {
+          "label": "Dollars",
+          "task": "When is it a multiple of 100?",
+          "card": "modular-inverse"
+        },
+        "timing": {
+          "label": "Limit",
+          "task": "Which solution fits the limit of 100 dollars?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How much was the second trip?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-bmmt-individual-20": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "Look at P(x) - 1.",
+    "check": "P(0) = 1 - 100/100 = 0.",
+    "diagnostic": {
+      "question": "Which step in finding P(10) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Roots",
+          "task": "Which roots has P(x) - 1?",
+          "card": "factor-remainder-theorem"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Write it as a product with one unknown number."
+        },
+        "carelessness": {
+          "label": "Constant term",
+          "task": "What is P(0)?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is P(1)?"
         },
         "none": {
           "label": "None of these describes my difficulty."
