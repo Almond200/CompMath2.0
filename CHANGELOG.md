@@ -4,6 +4,12 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 
 **AHSME 1971 to 1982: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 244 AHSME problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 22 geometry problems got a figure. No answer and no rating changed.
 
+**Solutions on their own page: PUMaC 2013 (Claude, 2026-12-29; asked for by the owner).** 21 PUMaC problems of 2013 (with their copies in the other division) that were solved only in a textbook now have a solution, a follow-up for mistakes and a register entry on their own page, and 6 geometry problems have a new figure. The tool that adds solutions no longer replaces the reason written down for a rating when the rating stays.
+
+**The accessibility check no longer fails now and then (Claude, 2026-12-29; asked for by the owner).** After a Ctrl+click it read the new tab's address before the tab had left its blank page, so it failed on some GitHub runs and passed on others. It now waits for the address, and still fails if the tab opens the wrong page. The app did not change. The other red check, a line too wide for a phone in Algebra III, chapter 2 (since PR #983), was repaired in PR #991.
+
+**Solutions on their own page: PUMaC 2013 to 2015 (Claude, 2026-12-29; asked for by the owner).** 52 PUMaC problems of 2013 to 2015 (with their copies in the other division) that were solved only in a textbook now have a solution, a follow-up for mistakes and a register entry on their own page, and 9 geometry problems have a new figure.
+
 **AHSME 1982 to 1994: solutions on the problem pages (Claude, 2026-12-28; asked for by the owner).** 264 AHSME problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 20 geometry problems got a figure. No answer and no rating changed.
 
 **Solutions on their own page: PUMaC 2016 to 2019 (Claude, 2026-12-28; asked for by the owner).** Most PUMaC problems of 2016 to 2019 that were solved only in a textbook now have a solution, a follow-up for mistakes and a register entry on their own page, and 11 geometry problems have a new figure.
