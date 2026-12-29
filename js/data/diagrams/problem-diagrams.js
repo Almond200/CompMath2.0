@@ -10405,6 +10405,179 @@
     return planeFig({ pts: { A, B, M, C, D, G, H, a, b, c, d }, names: { D: "C′", H: "G′" }, quiet: ["a", "b", "c", "d"], segs: [["A", "B", DIM, 1.9], ["a", "b", ACC, 1.9], ["c", "d", GLD, 1.7, "5 4"], ["M", "C", FNT, 1.7], ["M", "D", FNT, 1.7]], place: { A: [-11, 6], B: [11, 6], M: [0, 18], C: [0, -11], D: [4, -11], G: [-10, -8], H: [10, -8] }, cap: "", ok: true }, 420, 340);
   })();
 
+  // ---- AHSME from the textbooks, part 5 ----
+
+  PROB["1962-ahsme-18"] = (() => {
+    const O = [0, 0], v = Array.from({ length: 12 }, (_, i) => onC(O, 5, 30 * i)), H = foot(v[1], O, v[0]), n = { O, H };
+    v.forEach((p, i) => n["p" + i] = p);
+    return planeFig({ pts: n, names: { H: "" }, quiet: Object.keys(n), circles: [[O, 5, FNT, 1.5, "none"]], polys: [["p0 p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11", DIM, "none"], ["O p0 p1", ACC, ACCS]], segs: [["p1", "H", GLD, 1.7]], right: [["H", "p1", "O"]], arcs: [["O", "p0", "p1", 40, "30°"]], lens: [["O", "p1", "r", -1, 12]], cap: "", ok: eq(dist(v[1], H), 2.5) }, 360, 360);
+  })();
+
+  PROB["1962-ahsme-25"] = (() => {
+    const A = [0, 8], D = [8, 8], C = [8, 0], B = [0, 0], T = [4, 0], O = [4, 5], M = [4, 8];
+    return planeFig({ pts: { A, B, C, D, T, O, M }, names: { M: "" }, quiet: ["M"], circles: [[O, 5, GLD, 1.7, "none"]], polys: [["A B C D", DIM, "none"]], segs: [["O", "T", ACC, 1.8], ["O", "A", ACC, 1.8], ["O", "M", FNT, 1.7, "5 4"]], right: [["T", "O", "C"], ["M", "O", "A"]], lens: [["O", "T", "r", 1, 11], ["O", "A", "r", 1, 12], ["A", "M", "4", -1, 12]], place: { A: [-11, -4], B: [-11, 6], C: [11, 6], D: [11, -4], O: [13, 6], T: [0, 18] }, cap: "", ok: eq(dist(O, A), 5) }, 360, 370);
+  })();
+
+  PROB["1962-ahsme-39"] = (() => {
+    const G = [0, 0], th = Math.acos(-0.25), A = [2, 0], B = [4 * Math.cos(th), 4 * Math.sin(th)], C = sub([0, 0], add(A, B)), N = mid(B, C), P = mid(A, C), M = mid(A, B), r = p => { const g = 200 * Math.PI / 180; return [p[0] * Math.cos(g) - p[1] * Math.sin(g), p[0] * Math.sin(g) + p[1] * Math.cos(g)]; };
+    return planeFig({ pts: { G: r(G), A: r(A), B: r(B), C: r(C), N: r(N), P: r(P), M: r(M) }, polys: [["A B C", DIM, "none"], ["A B G", "none", ACCS]], segs: [["A", "N", ACC, 1.8], ["B", "P", ACC, 1.8], ["C", "M", GLD, 1.7, "5 4"]], lens: [["A", "G", "2", 1, 12], ["B", "G", "4", 1, 12]], cap: "", ok: eq(dist(A, N), 3) && eq(dist(B, P), 6) }, 420, 420);
+  })();
+
+  PROB["1961-ahsme-8"] = (() => {
+    const A = [0, 0], H = [4.2, 0], C = [4.2, 3.6], B = [6.4, 0];
+    return planeFig({ pts: { A, B, C, H }, polys: [["A B C", DIM, "none"]], segs: [["C", "H", ACC, 1.8]], right: [["H", "C", "A"]], arcs: [["C", "A", "H", 40, "C₁"], ["C", "H", "B", 40, "C₂"], ["A", "B", "C", 28, "A"], ["B", "C", "A", 22, "B"]], place: { A: [-11, 6], B: [11, 6], C: [0, -11], H: [0, 18] }, cap: "", ok: true }, 440, 300);
+  })();
+
+  PROB["1961-ahsme-11"] = (() => {
+    const O = [0, 0], A = [-8, 0], t = Math.acos(3 / 8) * 180 / Math.PI, B = onC(O, 3, 180 - t), C = onC(O, 3, 180 + t), Q = onC(O, 3, 168), u = onC([0, 0], 1, 78), P = lineInt(A, B, Q, add(Q, u)), R = lineInt(A, C, Q, add(Q, u));
+    return planeFig({ pts: { A, B, C, Q, P, R }, circles: [[O, 3, DIM, 1.7, "none"]], segs: [["A", "B", ACC, 1.9], ["A", "C", ACC, 1.9], ["P", "R", GLD, 1.9]], place: { A: [-12, 5], B: [-2, -11], C: [-2, 18], Q: [13, 5], P: [-6, -11], R: [-4, 18] }, cap: "", ok: eq(dist(P, B), dist(P, Q)) && eq(dist(R, C), dist(R, Q)) }, 440, 290);
+  })();
+
+  PROB["1961-ahsme-14"] = (() => {
+    const A = [-4, 0], B = [0, -2], C = [4, 0], D = [0, 2], O = [0, 0];
+    return planeFig({ pts: { A, B, C, D, O }, quiet: ["A", "B", "C", "D", "O"], polys: [["A B C D", ACC, ACCS]], segs: [["A", "C", FNT, 1.6], ["B", "D", FNT, 1.6]], right: [["O", "C", "D"]], lens: [["O", "A", "x", -1, 12], ["O", "D", "x/2", 1, 16], ["C", "D", "s", -1, 13]], cap: "", ok: true }, 420, 260);
+  })();
+
+  PROB["1961-ahsme-20"] = (() => {
+    const M = [4 / 3, 8 / 3], a = [-2.6, 6.6], b = [3.3, 6.6], x = [-3, 0], y = [5, 0], u = [0, -1.4], v = [0, 6.9], c = [4.8, -0.8], d = [-0.6, -1.2];
+    return planeFig({ pts: { M, a, b, x, y, u, v, c, d }, names: { M: "" }, quiet: ["M", "a", "b", "x", "y", "u", "v", "c", "d"], segs: [["x", "y", FNT, 1.4], ["u", "v", FNT, 1.4], ["a", "c", ACC, 1.8, "6 4"], ["d", "b", GLD, 1.8, "6 4"]], more: at => [poly([a, M, b].map(at), "none", 0, ACCS), txt(add(at(c), [-54, 6]), "y = 4 − x", ACC, 13), txt(add(at(b), [30, 14]), "y = 2x", GLD, 13)], cap: "The region is blue.", ok: true }, 400, 420);
+  })();
+
+  PROB["1961-ahsme-21"] = (() => {
+    const A = [0, 0], B = [7, 0], C = [2.4, 5], D = mid(B, C), E = mid(A, B), N = mid(A, E), M = mul(add(add(A, B), C), 1 / 3);
+    return planeFig({ pts: { A, B, C, D, E, M, N }, polys: [["A B C", DIM, "none"], ["M N E", ACC, ACCS]], segs: [["A", "D", GLD, 1.7], ["C", "E", GLD, 1.7]], place: { A: [-11, 6], B: [11, 6], C: [0, -11], D: [12, -4], E: [0, 18], N: [0, 18], M: [4, -13] }, cap: "", ok: true }, 440, 350);
+  })();
+
+  PROB["1961-ahsme-31"] = (() => {
+    const c = Math.sqrt(25 - 24 * Math.cos(Math.PI / 4)), A = [0, 0], B = [c, 0], x = (9 + c * c - 16) / (2 * c), C = [x, Math.sqrt(9 - x * x)], P = [-3 * c, 0], E = add(B, mul(sub(C, B), 1 / 4)), F = add(C, mul(sub(C, B), 0.3));
+    return planeFig({ pts: { A, B, C, P, E, F }, names: { F: "" }, quiet: ["F"], segs: [["P", "B", DIM, 1.8], ["C", "A", DIM, 1.8], ["B", "F", DIM, 1.8], ["P", "C", ACC, 1.9], ["A", "E", GLD, 1.8, "5 4"]], lens: [["A", "C", "3", 1, 12], ["C", "E", "3", 1, 13], ["E", "B", "1", 1, 13]], arcs: [["C", "F", "P", 18, ""], ["C", "P", "A", 24, ""]], place: { A: [0, 18], B: [10, 12], C: [12, -4], P: [-6, 18], E: [12, 0] }, cap: "", ok: eq(dist(C, A), 3) && eq(dist(C, B), 4) && Math.abs((E[1] / (E[0] - A[0])) - (C[1] / (C[0] - P[0]))) < 1e-9 }, 480, 220);
+  })();
+
+  PROB["1961-ahsme-36"] = (() => {
+    const AB = Math.sqrt(17), A = [0, 0], B = [AB, 0], x = (36 + 17 - 49) / (2 * AB), C = [x, Math.sqrt(36 - x * x)], D = mid(B, C), E = mid(A, C), G = mul(add(add(A, B), C), 1 / 3);
+    return planeFig({ pts: { A, B, C, D, E, G }, names: { D: "", E: "" }, quiet: ["D", "E"], polys: [["A B C", DIM, "none"]], segs: [["A", "D", ACC, 1.8], ["B", "E", GLD, 1.8]], right: [["G", "A", "B"]], lens: [["A", "E", "3", 1, 12], ["B", "D", "3.5", -1, 16], ["A", "G", "2u", 1, 12], ["G", "D", "u", 1, 11], ["B", "G", "2v", -1, 13], ["G", "E", "v", 1, 11]], place: { A: [-11, 6], B: [11, 6], C: [0, -11], G: [0, -12] }, cap: "", ok: true }, 380, 430);
+  })();
+
+  PROB["1961-ahsme-38"] = (() => {
+    const A = [-5, 0], B = [5, 0], C = onC([0, 0], 5, 118), O = [0, 0];
+    return planeFig({ pts: { A, B, C, O }, polys: [["A B C", ACC, ACCS]], more: at => [`<path d="M${Array.from({ length: 41 }, (_, i) => at(onC(O, 5, 4.5 * i)).join(" ")).join("L")}" fill="none" stroke="${DIM}" stroke-width="1.7"/>`], right: [["C", "A", "B"]], lens: [["O", "B", "r", 1, 13]], place: { A: [-11, 6], B: [12, 6], C: [-6, -10], O: [0, 18] }, cap: "", ok: true }, 420, 270);
+  })();
+
+  PROB["1961-ahsme-39"] = (() => {
+    const A = [0, 0], B = [2, 0], C = [2, 2], D = [0, 2], M = [1, 1], p = [1, 0], q = [2, 1], r = [1, 2], s = [0, 1];
+    return planeFig({ pts: { A, B, C, D, M, p, q, r, s }, names: { A: "", B: "", C: "", D: "", M: "", p: "", q: "", r: "", s: "" }, quiet: ["p", "q", "r", "s"], polys: [["A B C D", DIM, "none"], ["A p M s", "none", ACCS]], segs: [["p", "r", FNT, 1.5, "5 4"], ["s", "q", FNT, 1.5, "5 4"], ["p", "s", ACC, 1.9]], lens: [["A", "p", "1/2", 1, 14], ["s", "A", "1/2", -1, 16]], more: at => [A, B, C, D, M].map(z => dot(at(z))), cap: "", ok: true }, 340, 350);
+  })();
+
+  PROB["1961-ahsme-40"] = (() => {
+    const O = [0, 0], A = [12, 0], B = [0, 5], H = foot(O, A, B);
+    return planeFig({ pts: { O, A, B, H }, names: { H: "" }, quiet: ["H"], polys: [["O A B", DIM, ACCS]], segs: [["O", "H", GLD, 1.9]], right: [["O", "A", "B"], ["H", "O", "A"]], lens: [["O", "A", "12", 1, 14], ["O", "B", "5", -1, 12], ["A", "B", "13", -1, 15]], place: { O: [-10, 12], A: [11, 6], B: [-11, -4] }, cap: "", ok: true }, 440, 250);
+  })();
+
+  PROB["1959-ahsme-2"] = (() => {
+    const A = [0, 0], B = [6, 0], C = [2.2, 4], k = Math.SQRT1_2, D = add(C, mul(sub(A, C), k)), E = add(C, mul(sub(B, C), k)), H = [2.2, 0], P = [3.6, D[1]], Q = [3.6, 0];
+    return planeFig({ pts: { A, B, C, D, E, H, P, Q }, names: { D: "", E: "", H: "", Q: "" }, quiet: ["D", "E", "H", "Q"], polys: [["C D E", "none", ACCS], ["A B C", DIM, "none"]], segs: [["D", "E", ACC, 1.9], ["C", "H", FNT, 1.6, "5 4"], ["P", "Q", GLD, 1.8]], right: [["Q", "P", "B"], ["H", "C", "A"]], lens: [["P", "Q", "?", 1, 11]], place: { A: [-11, 6], B: [11, 6], C: [0, -11], P: [6, -11] }, cap: "The two parts have equal areas. The altitude is 1.", ok: true }, 440, 330);
+  })();
+
+  PROB["1959-ahsme-3"] = (() => {
+    const A = [-1, 0], C = [5, 0], B = [0, -2], D = [0, 3], O = [0, 0];
+    return planeFig({ pts: { A, B, C, D, O }, quiet: ["A", "B", "C", "D", "O"], polys: [["A B C D", DIM, "none"]], segs: [["A", "C", ACC, 1.8], ["B", "D", ACC, 1.8]], right: [["O", "C", "D"]], lens: [["O", "A", "1", -1, 12], ["O", "B", "2", -1, 12], ["O", "D", "3", 1, 12], ["O", "C", "5", -1, 12]], cap: "", ok: true }, 400, 330);
+  })();
+
+  PROB["1959-ahsme-10"] = (() => {
+    const g = 48 * Math.PI / 180, A = [0, 0], C = [3.6, 0], B = [3.6 * Math.cos(g), 3.6 * Math.sin(g)], D = mul(B, 1 / 3), E = [6.6, 0];
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C", DIM, "none"], ["A D E", ACC, ACCS]], lens: [["A", "D", "1.2", -1, 16]], place: { A: [-11, 6], B: [0, -11], C: [0, 18], D: [-10, -7], E: [11, 6] }, cap: "Not to scale: E is farther away.", ok: true }, 440, 290);
+  })();
+
+  PROB["1959-ahsme-22"] = (() => {
+    const A = [0, 0], B = [9.7, 0], C = [6.6, 3.4], D = [2.2, 3.4], M = mid(A, D), P = mid(B, D), Q = mid(A, C);
+    return planeFig({ pts: { A, B, C, D, M, P, Q }, polys: [["A B C D", DIM, "none"]], segs: [["A", "C", FNT, 1.6], ["B", "D", FNT, 1.6], ["M", "P", ACC, 1.7], ["Q", "P", GLD, 2.4]], lens: [["A", "B", "97", 1, 14], ["Q", "P", "3", -1, 12]], place: { A: [-11, 6], B: [11, 6], C: [8, -10], D: [-8, -10], M: [-12, 0], Q: [-2, 18], P: [4, 18] }, cap: "Not to scale", ok: true }, 460, 280);
+  })();
+
+  PROB["1959-ahsme-26"] = (() => {
+    const B = [-1, 0], C = [1, 0], M = [0, 0], G = [0, 1], A = [0, 3], P = mid(A, C), Q = mid(A, B);
+    return planeFig({ pts: { A, B, C, M, G, P, Q }, names: { P: "", Q: "" }, quiet: ["P", "Q"], polys: [["G B C", "none", ACCS], ["A B C", DIM, "none"]], segs: [["B", "P", ACC, 1.8], ["C", "Q", ACC, 1.8], ["A", "M", GLD, 1.7, "5 4"]], right: [["G", "B", "C"]], place: { A: [0, -11], B: [-11, 6], C: [11, 6], M: [0, 18], G: [14, -3] }, cap: "", ok: true }, 340, 390);
+  })();
+
+  PROB["1959-ahsme-28"] = (() => {
+    const A = [0, 0], B = [6, 0], C = [1.8, 4.2], a = dist(B, C), b = dist(A, C), c = 6, L = add(B, mul(sub(C, B), c / (b + c))), M = [6 * b / (a + b), 0];
+    return planeFig({ pts: { A, B, C, L, M }, polys: [["A B C", DIM, "none"]], segs: [["A", "L", ACC, 1.8], ["C", "M", GLD, 1.8]], lens: [["B", "C", "a", 1, 13], ["A", "C", "b", -1, 13]], more: at => [txt(add(at([4.7, 0]), [0, 17]), "c", undefined, 14)], place: { A: [-11, 6], B: [11, 6], C: [0, -11], L: [12, -5], M: [0, 18] }, cap: "", ok: eq(dist(B, L) / dist(L, C), c / b) }, 420, 330);
+  })();
+
+  PROB["1959-ahsme-32"] = (() => {
+    const O = [0, 0], T = [0, 3], A = [4, 3], N = mul(A, 3 / 5);
+    return planeFig({ pts: { O, T, A, N }, names: { N: "", T: "" }, quiet: ["T"], circles: [[O, 3, DIM, 1.7, "none"]], segs: [["O", "T", ACC, 1.8], ["T", "A", ACC, 1.8], ["O", "N", FNT, 1.6], ["N", "A", GLD, 2]], right: [["T", "O", "A"]], lens: [["O", "T", "r", -1, 11], ["T", "A", "l", -1, 11]], place: { O: [-10, 12], A: [12, 0] }, cap: "", ok: eq(dist(O, A), 5) }, 380, 330);
+  })();
+
+  PROB["1959-ahsme-40"] = (() => {
+    const B = [0, 0], A = [7.5, 0], C = [2, 5], D = mid(A, C), E = mid(B, D), F = [2.5, 0], G = [5, 0];
+    return planeFig({ pts: { A, B, C, D, E, F, G }, polys: [["A B C", DIM, "none"]], segs: [["B", "D", GLD, 1.8], ["C", "F", ACC, 1.8], ["D", "G", ACC, 1.7, "5 4"]], lens: [["B", "F", "5", 1, 14]], place: { A: [11, 6], B: [-11, 6], C: [0, -11], D: [12, -5], E: [10, 12], F: [0, 18], G: [0, 18] }, cap: "DG is parallel to CF.", ok: eq((C[0] - F[0]) / C[1], (D[0] - G[0]) / D[1]) }, 440, 350);
+  })();
+
+  PROB["1958-ahsme-15"] = (() => {
+    const O = [0, 0], A = onC(O, 4, 215), B = onC(O, 4, 322), C = onC(O, 4, 38), D = onC(O, 4, 128), p = onC(O, 4, 268), q = onC(O, 4, 0), r = onC(O, 4, 80), s = onC(O, 4, 175);
+    return planeFig({ pts: { A, B, C, D, p, q, r, s }, quiet: ["A", "B", "C", "D", "p", "q", "r", "s"], circles: [[O, 4, FNT, 1.6, "none"]], polys: [["A B C D", DIM, "none"]], segs: [["A", "p", ACC, 1.8], ["p", "B", ACC, 1.8], ["B", "q", ACC, 1.8], ["q", "C", ACC, 1.8], ["C", "r", ACC, 1.8], ["r", "D", ACC, 1.8], ["D", "s", ACC, 1.8], ["s", "A", ACC, 1.8]], cap: "The four angles have blue sides.", ok: true }, 360, 390);
+  })();
+
+  PROB["1958-ahsme-22"] = (() => {
+    const f = x => [x, (x * x - x - 6) / 3], c = Array.from({ length: 57 }, (_, i) => f(-3.3 + 7.6 * i / 56)), P = f(4), Q = f(1), x = [-4.4, 0], y = [5.2, 0], u = [0, -2.6], v = [0, 3], a = [4, -2];
+    return planeFig({ pts: { P, Q, x, y, u, v, a }, quiet: ["x", "y", "u", "v", "a"], segs: [["x", "y", FNT, 1.4], ["u", "v", FNT, 1.4], ["P", "a", GLD, 1.6, "5 4"], ["Q", "a", GLD, 1.6, "5 4"]], more: at => [`<path d="M${c.map(p => at(p).join(" ")).join("L")}" fill="none" stroke="${ACC}" stroke-width="2"/>`], place: { P: [12, 4], Q: [-8, 16] }, cap: "The heights are drawn at a third of their size.", ok: true }, 420, 330);
+  })();
+
+  PROB["1957-ahsme-1"] = (() => {
+    const A = [0, 0], B = [4, 0], C = [2, 4.6], c = 4, a = dist(B, C), b = a, D = foot(A, B, C), M = mid(B, C), L = add(B, mul(sub(C, B), c / (b + c))), H = [2, 0];
+    return planeFig({ pts: { A, B, C, D, M, L, H }, names: { A: "", B: "", C: "", D: "", M: "", L: "", H: "" }, quiet: ["A", "B", "C", "D", "M", "L", "H"], polys: [["A B C", DIM, "none"]], segs: [["C", "H", GLD, 1.9], ["A", "D", ACC, 1.7], ["A", "M", ACC, 1.7], ["A", "L", ACC, 1.7]], cap: "One line from the top, three from a lower corner", ok: true }, 360, 390);
+  })();
+
+  PROB["1957-ahsme-6"] = (() => {
+    const x = 2, a = [0, 0], b = [14, 0], c = [14, 10], d = [0, 10], e = [x, x], f = [14 - x, x], g = [14 - x, 10 - x], h = [x, 10 - x], o = { a, b, c, d, e, f, g, h, e1: [x, 0], e2: [0, x], f1: [14 - x, 0], f2: [14, x], g1: [14 - x, 10], g2: [14, 10 - x], h1: [x, 10], h2: [0, 10 - x] };
+    return planeFig({ pts: o, quiet: Object.keys(o), polys: [["e f g h", ACC, ACCS], ["a b c d", FNT, "none"]], segs: [["e", "e1", DIM, 1.7], ["e", "e2", DIM, 1.7], ["f", "f1", DIM, 1.7], ["f", "f2", DIM, 1.7], ["g", "g1", DIM, 1.7], ["g", "g2", DIM, 1.7], ["h", "h1", DIM, 1.7], ["h", "h2", DIM, 1.7]], lens: [["a", "b", "14", 1, 14], ["b", "c", "10", 1, 14], ["e", "f", "14 − 2x", -1, 14], ["f", "g", "10 − 2x", -1, 30], ["h", "h1", "x", 1, 11]], cap: "The base of the box is blue.", ok: true }, 440, 350);
+  })();
+
+  PROB["1957-ahsme-25"] = (() => {
+    const O = [0, 0], P = [0, 2.6], Q = [2.4, 0], R = [4.6, 3.4], S = [4.6, 0], x = [5.6, 0], y = [0, 4.2];
+    return planeFig({ pts: { O, P, Q, R, S, x, y }, quiet: ["x", "y"], polys: [["P Q R", ACC, ACCS]], segs: [["O", "x", FNT, 1.4], ["O", "y", FNT, 1.4], ["R", "S", GLD, 1.7, "5 4"]], more: at => [txt(add(at([0, 1.3]), [-11, 4]), "a", undefined, 14), txt(add(at([1.2, 0]), [0, 17]), "b", undefined, 14), txt(add(at([4.6, 1.7]), [11, 4]), "d", undefined, 14)], place: { O: [-10, 14], P: [-11, 4], Q: [0, 18], R: [8, -10], S: [0, 18] }, cap: "OS = c", ok: true }, 420, 350);
+  })();
+
+  PROB["1957-ahsme-34"] = (() => {
+    const O = [0, 0], A = [4, -3], B = [-3, 4], c = [5.2, -4.2], d = [-4.2, 5.2], x = [-6, 0], y = [6, 0], u = [0, -5.6], v = [0, 5.8];
+    return planeFig({ pts: { A, B, c, d, x, y, u, v }, names: { A: "(4, −3)", B: "(−3, 4)" }, quiet: ["c", "d", "x", "y", "u", "v"], circles: [[O, 5, DIM, 1.7, "none"]], segs: [["x", "y", FNT, 1.3], ["u", "v", FNT, 1.3], ["c", "d", FNT, 1.6, "5 4"], ["A", "B", ACC, 2.4]], place: { A: [30, 4], B: [-32, -2] }, cap: "The end-points do not belong to the set.", ok: true }, 400, 400);
+  })();
+
+  PROB["1957-ahsme-43"] = (() => {
+    const k = 0.42, x = [-0.8, 0], y = [5, 0], u = [0, -0.3], v = [0, 17 * k], w = [4, 16 * k], z = [4, 0], c = Array.from({ length: 41 }, (_, i) => [i / 10, k * i * i / 100]);
+    return planeFig({ pts: { x, y, u, v, w, z }, quiet: ["x", "y", "u", "v", "w", "z"], segs: [["x", "y", FNT, 1.4], ["u", "v", FNT, 1.4], ["z", "w", DIM, 1.7]], more: at => [`<path d="M${c.map(p => at(p).join(" ")).join("L")}" fill="none" stroke="${ACC}" stroke-width="1.9"/>`, ...[0, 1, 2, 3, 4].flatMap(i => Array.from({ length: i * i + 1 }, (_, j) => dot(at([i, j * k])))), ...[1, 2, 3, 4].map(i => txt(add(at([i, 0]), [0, 17]), String(i), undefined, 13))], cap: "The heights are drawn smaller than they are.", ok: true }, 340, 430);
+  })();
+
+  PROB["1957-ahsme-46"] = (() => {
+    const E = [0, 0], A = [-3, 0], B = [4, 0], C = [0, 6], D = [0, -2], O = [0.5, 2], M = [0.5, 0], N = [0, 2];
+    return planeFig({ pts: { A, B, C, D, E, O, M, N }, names: { A: "", B: "", C: "", D: "", E: "", M: "", N: "" }, quiet: ["A", "B", "C", "D", "E", "M", "N"], circles: [[O, Math.sqrt(16.25), FNT, 1.6, "none"]], segs: [["A", "B", DIM, 1.8], ["C", "D", DIM, 1.8], ["O", "M", GLD, 1.7], ["O", "N", GLD, 1.7], ["O", "D", ACC, 1.6, "5 4"]], right: [["E", "A", "C"]], lens: [["A", "E", "3", -1, 12], ["E", "B", "4", 1, 13], ["E", "D", "2", 1, 12], ["N", "C", "6", 1, 12]], place: { O: [11, -6] }, cap: "", ok: eq(dist(O, A), dist(O, C)) && eq(dist(O, B), dist(O, D)) }, 370, 370);
+  })();
+
+  PROB["1957-ahsme-50"] = (() => {
+    const A = [-4, 0], B = [4, 0], O = [0, 0], G = [-1.6, 0], K = [-4, 2.4], L = [4, 5.6], M = mid(K, L);
+    return planeFig({ pts: { A, B, O, G, K, L, M }, names: { K: "A′", L: "B′", M: "O′" }, circles: [[O, 4, FNT, 1.6, "none"]], segs: [["A", "B", DIM, 1.8], ["A", "K", ACC, 1.8], ["B", "L", ACC, 1.8], ["K", "L", DIM, 1.7], ["O", "M", GLD, 1.8]], right: [["A", "K", "B"], ["B", "L", "A"]], place: { A: [-12, 6], B: [12, 6], O: [0, 18], G: [0, 18], K: [-12, -4], L: [8, -9], M: [-6, -11] }, cap: "", ok: eq(dist(O, M), 4) && eq(dist(A, K), dist(A, G)) }, 380, 410);
+  })();
+
+  PROB["1956-ahsme-10"] = (() => {
+    const C = [0, 0], A = onC(C, 4, 25), B = onC(C, 4, 85), D = onC(C, 4, 205);
+    return planeFig({ pts: { A, B, C, D }, circles: [[C, 4, FNT, 1.6, "none"]], polys: [["A B C", DIM, ACCS]], segs: [["A", "D", DIM, 1.8], ["D", "B", ACC, 1.8]], arcs: [["C", "A", "B", 26, "60°"], ["D", "A", "B", 34, "?"]], place: { A: [12, -3], B: [2, -11], C: [4, 18], D: [-12, 8] }, cap: "", ok: eq(dist(A, B), 4) }, 360, 370);
+  })();
+
+  PROB["1956-ahsme-29"] = (() => {
+    const A = [4, 3], B = [3, 4], C = [-4, -3], D = [-3, -4], O = [0, 0], x = [-6, 0], y = [6, 0], u = [0, -5.8], v = [0, 5.8], hy = s => Array.from({ length: 41 }, (_, i) => { const t = 2.1 * Math.pow(5.7 / 2.1, i / 40); return [s * t, s * 12 / t]; });
+    return planeFig({ pts: { A, B, C, D, x, y, u, v }, names: { A: "", B: "", C: "", D: "" }, quiet: ["x", "y", "u", "v"], circles: [[O, 5, DIM, 1.7, "none"]], polys: [["A B C D", ACC, ACCS]], segs: [["x", "y", FNT, 1.3], ["u", "v", FNT, 1.3]], more: at => [1, -1].map(s => `<path d="M${hy(s).map(p => at(p).join(" ")).join("L")}" fill="none" stroke="${GLD}" stroke-width="1.7"/>`), cap: "", ok: true }, 380, 380);
+  })();
+
+  PROB["1956-ahsme-38"] = (() => {
+    const C = [0, 0], A = [4, 0], B = [0, 3], H = foot(C, A, B);
+    return planeFig({ pts: { A, B, C, H }, names: { A: "", B: "", C: "", H: "" }, quiet: ["A", "B", "C", "H"], polys: [["A B C", DIM, ACCS]], segs: [["C", "H", GLD, 1.9]], right: [["C", "A", "B"], ["H", "C", "A"]], lens: [["C", "A", "b", 1, 13], ["C", "B", "a", -1, 12], ["A", "B", "c", -1, 13], ["C", "H", "x", -1, 11]], cap: "", ok: true }, 400, 330);
+  })();
+
+  PROB["1955-ahsme-36"] = (() => {
+    const O = [0, 0], h = Math.sqrt(5), A = [-2, -h], B = [2, -h], M = [0, -h], C = [-2, h], D = [2, h], N = [0, h];
+    return planeFig({ pts: { O, A, B, M, C, D, N }, names: { A: "", B: "", M: "", C: "", D: "", N: "" }, quiet: ["A", "B", "M", "C", "D", "N"], circles: [[O, 3, DIM, 1.8, "none"]], segs: [["A", "B", ACC, 2.1], ["C", "D", ACC, 2.1, "6 4"], ["O", "M", FNT, 1.6], ["O", "N", FNT, 1.6], ["O", "B", GLD, 1.7]], right: [["M", "O", "B"]], lens: [["O", "B", "3", -1, 12], ["A", "B", "4", 1, 13]], place: { O: [-12, 4] }, cap: "The round end of the tank with the two possible surfaces", ok: eq(dist(O, B), 3) }, 340, 370);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {

@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**AHSME 1954 to 1962: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 233 AHSME problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 34 geometry problems got a figure. No answer and no rating changed.
+
 **Lost not-equal signs in five more AHSME solutions (Claude, 2026-12-29; asked for by the owner).** Five solutions merged today showed a line break in place of a not-equal sign. They are fixed, and the tool that made them now stops on a line break inside a formula.
 
 **AHSME 1962 to 1971: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 219 AHSME problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 34 geometry problems got a figure. No answer and no rating changed.
