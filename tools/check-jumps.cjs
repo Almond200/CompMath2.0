@@ -15,8 +15,16 @@ const wait = ms => new Promise(done => setTimeout(done, ms));
       // The slow connection: a chapter's files take 1.2 seconds, the contest statements 3.
       await page.route(/js\/data\/curriculum\/geometry-1\/g1\.08/, async route => { await wait(1200); await route.continue(); });
       await page.route(/js\/data\/problems\/statements\//, async route => { await wait(3000); await route.continue(); });
-      const go = async hash => { await page.evaluate(h => { location.hash = h; }, hash); await drawn(); };
+      const go = hash => turn(() => page.evaluate(h => { location.hash = h; }, hash));
       const drawn = () => page.waitForFunction(() => !document.querySelector('#content .route-status') && document.querySelector('#content').textContent.trim());
+      // Goes to another page and waits until it is drawn. The app hears of a new address a moment after the click;
+      // on a busy machine, asking `drawn` before that found the old page still there (2026-12-29).
+      const turn = async act => {
+        await page.evaluate(() => { window.turned = false; addEventListener('hashchange', () => { window.turned = true; }, { once: true }); });
+        await act();
+        await page.waitForFunction(() => window.turned);
+        await drawn();
+      };
       const seen = id => page.evaluate(id => { const r = document.getElementById(id)?.getBoundingClientRect(); return r && { top: Math.round(r.top), y: Math.round(scrollY), high: innerHeight }; }, id);
       const landed = async (id, what) => {
         jumps++;
@@ -27,7 +35,7 @@ const wait = ms => new Promise(done => setTimeout(done, ms));
       // Practice to the textbook, with another textbook page already seen and this chapter not loaded yet.
       await go('#/problem/2021-fall-amc-12a-13');
       if (!await page.locator('.chain-book a').isVisible()) await page.locator('.chain-toggle').first().click();
-      await page.locator('.chain-book a').click(); await drawn(); await wait(900);
+      await turn(() => page.locator('.chain-book a').click()); await wait(900);
       await landed('cp-p-21', 'the first click from a problem to the textbook');
       await wait(4500);
       await landed('cp-p-21', 'the same after the statements above it arrived');
@@ -37,8 +45,8 @@ const wait = ms => new Promise(done => setTimeout(done, ms));
       await wait(1000);
       const left = await seen('cp-p-21');
       if (left.top < 500) fails.push(`${where}: the page was pulled back to the problem after the reader scrolled: ${JSON.stringify(left)}`);
-      await page.goBack(); await drawn(); await wait(400);
-      await page.goForward(); await drawn(); await wait(2000);
+      await turn(() => page.goBack()); await wait(400);
+      await turn(() => page.goForward()); await wait(2000);
       const back = await seen('cp-p-21');
       if (Math.abs(back.top - left.top) > 60) fails.push(`${where}: Forward did not return to the place left: ${JSON.stringify([left, back])}`);
       // Between a chapter's pages: from the Review to a figure, and to a problem named in the address.
