@@ -240445,5 +240445,667 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2013-pumac-division-b-algebra-4": {
+    "practiceCard": "abs-value-graphing",
+    "insight": "Take f and g with the same n together.",
+    "check": "For n = 1 the area is 2, for n = 2 it is 6, for n = 3 it is 12.",
+    "diagnostic": {
+      "question": "Which step in seeing the graph of f with n copies needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small n",
+          "task": "Draw f(f(x)).",
+          "card": "abs-value-graphing"
+        },
+        "recognition": {
+          "label": "One pair",
+          "task": "Add f and g for the same n."
+        },
+        "timing": {
+          "label": "The area",
+          "task": "Split at n − 1 and at n."
+        },
+        "carelessness": {
+          "label": "The sum",
+          "task": "Add n(n + 1) for n from 1 to 10.",
+          "card": "power-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the sums up to 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-a-combinatorics-2": {
+    "practiceCard": "burnsides-lemma",
+    "insight": "Sort by the number of black edges.",
+    "check": "64 + 2 + 4 + 8 + 4 + 2 = 84 = 6 · 14.",
+    "diagnostic": {
+      "question": "Which step in counting the patterns up to rotation needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Small classes",
+          "task": "Some colorings look the same after a turn."
+        },
+        "starting": {
+          "label": "Two black edges",
+          "task": "How far apart are they?"
+        },
+        "connect": {
+          "label": "Another way",
+          "task": "Which colorings does each turn keep?",
+          "card": "burnsides-lemma"
+        },
+        "carelessness": {
+          "label": "Three black edges",
+          "task": "The patterns BBOBOO and BBOOBO are different."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a pentagon."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-a-combinatorics-3": {
+    "practiceCard": "recursive-counting",
+    "insight": "Count the beginnings by their last value.",
+    "check": "10 + 9 + 7 + 4 + 0 = 30 is also the number of a₀ < a₁ > a₂.",
+    "diagnostic": {
+      "question": "Which step in going from one row of counts to the next needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first two",
+          "task": "How many pairs end in 5?",
+          "card": "recursive-counting"
+        },
+        "recognition": {
+          "label": "Up and down",
+          "task": "Add the smaller or the larger entries."
+        },
+        "carelessness": {
+          "label": "The end",
+          "task": "Add all entries of the last row."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the values 1 to 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-a-combinatorics-4": {
+    "practiceCard": "conditional-probability",
+    "insight": "Which outcomes have 5 as the highest number?",
+    "check": "645/61 = 10.6, a little less than 15.",
+    "diagnostic": {
+      "question": "Which step in finding the outcomes with the highest number 5 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "At most 5",
+          "task": "Take away the outcomes with at most 4.",
+          "card": "conditional-probability"
+        },
+        "recognition": {
+          "label": "The sums",
+          "task": "Subtract the totals in the same way."
+        },
+        "timing": {
+          "label": "One die",
+          "task": "Each value comes up 25 times.",
+          "card": "expected-value"
+        },
+        "carelessness": {
+          "label": "The fraction",
+          "task": "61 is prime."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the highest number 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-a-combinatorics-5": {
+    "practiceCard": "recursive-counting",
+    "insight": "Look at the blocks in the row above the base.",
+    "check": "For 3 boxes: 1 with no box, 4 with one box, 4 with two boxes and 8 with three boxes make 17.",
+    "diagnostic": {
+      "question": "Which step in counting what can stand on a block needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two or three boxes",
+          "task": "List the arrangements for 2 and 3 green boxes."
+        },
+        "recognition": {
+          "label": "One block",
+          "task": "What can stand on j neighboring boxes?",
+          "card": "recursive-counting"
+        },
+        "timing": {
+          "label": "The row",
+          "task": "Look at the first place.",
+          "card": "constructive-counting"
+        },
+        "carelessness": {
+          "label": "Colors",
+          "task": "Each box is red or blue."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with one color only."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-a-combinatorics-8": {
+    "practiceCard": "circular-permutations",
+    "insight": "Count the arrangements with four or more matches in some position.",
+    "check": "630 + 112 + 28 + 1 = 771.",
+    "diagnostic": {
+      "question": "Which step in finding the arrangements that are counted twice needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Matches",
+          "task": "Add them over all 8 positions.",
+          "card": "circular-permutations"
+        },
+        "starting": {
+          "label": "Four matches",
+          "task": "The other four are all wrong.",
+          "card": "derangements"
+        },
+        "recognition": {
+          "label": "Two positions",
+          "task": "When do two positions have 4 matches each?",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Double counts",
+          "task": "Two orders belong to one arrangement."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 4 people and at most 1 match."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-b-combinatorics-1": {
+    "practiceCard": "casework-method",
+    "insight": "Find the patterns of vowels and consonants first.",
+    "check": "1 + 4 + 3 = 8 patterns.",
+    "diagnostic": {
+      "question": "Which step in finding the patterns needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Gaps",
+          "task": "The vowels leave four gaps."
+        },
+        "recognition": {
+          "label": "Bounds",
+          "task": "How many consonants fit in each gap?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Letters",
+          "task": "Now put in the letters.",
+          "card": "multiset-permutations"
+        },
+        "carelessness": {
+          "label": "Equal letters",
+          "task": "There are two N's."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the word TIGERS."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-b-combinatorics-2": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Look at one prime at a time.",
+    "check": "1008 · 2 = 2016 = 2013 + 3.",
+    "diagnostic": {
+      "question": "Which step in counting the exponents for one prime needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponents",
+          "task": "a has the smaller exponent, b the larger.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Three parts",
+          "task": "Split 2014 into three parts.",
+          "card": "stars-and-bars"
+        },
+        "carelessness": {
+          "label": "The remainder",
+          "task": "2015 leaves 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for pairs with b dividing 2013²."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-b-combinatorics-3": {
+    "practiceCard": "grid-paths",
+    "insight": "Count all routes, then those through Frist.",
+    "check": "286 = 181 + 105.",
+    "diagnostic": {
+      "question": "Which step in counting the routes through Frist needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All routes",
+          "task": "Choose which 3 of the 13 jumps go east.",
+          "card": "grid-paths"
+        },
+        "recognition": {
+          "label": "Through Frist",
+          "task": "Multiply the two parts.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "The second part",
+          "task": "1 east and 6 north are left."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with Frist at 1 east and 5 north."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-b-combinatorics-6": {
+    "practiceCard": "linear-recurrence",
+    "insight": "Forget the 0. Which sets of numbers can follow?",
+    "check": "1 + 9 + 28 + 35 + 15 + 1 = 89.",
+    "diagnostic": {
+      "question": "Which step in turning the sequence into a set without neighbors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Which numbers",
+          "task": "The others are from 2 to 10."
+        },
+        "recognition": {
+          "label": "Sort by size",
+          "task": "Put k numbers into the gaps of the others."
+        },
+        "connect": {
+          "label": "Another way",
+          "task": "Is the last number in the set?",
+          "card": "linear-recurrence"
+        },
+        "carelessness": {
+          "label": "The shortest one",
+          "task": "The sequence with only 0 counts."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with numbers up to 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-b-combinatorics-7": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Count the bad meals.",
+    "check": "1024 − 63 = 961.",
+    "diagnostic": {
+      "question": "Which step in counting the bad meals needs practice?",
+      "choices": {
+        "starting": {
+          "label": "No spicy course",
+          "task": "Two options are left for each course."
+        },
+        "recognition": {
+          "label": "No meat",
+          "task": "This is the same count."
+        },
+        "carelessness": {
+          "label": "Both",
+          "task": "One meal is in both groups.",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with three courses."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-a-geometry-1": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "Cut the triangle ABC into three triangles at O.",
+    "check": "3 · 16 · √3/4 = 12√3, and 12 + 3 = 15.",
+    "diagnostic": {
+      "question": "Which step in finding the average area of one part needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One part",
+          "task": "The area of OAB from two sides and 120°.",
+          "card": "triangle-area-standard"
+        },
+        "recognition": {
+          "label": "The average",
+          "task": "What is the average of OA · OB?",
+          "card": "expected-value"
+        },
+        "carelessness": {
+          "label": "The sum",
+          "task": "The nine products add up to 12 · 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the lengths 1, 2, 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-a-geometry-2": {
+    "practiceCard": "vivianis-theorem",
+    "insight": "What do the three distances add up to?",
+    "check": "1 + 4 + 9 = 14, the height.",
+    "diagnostic": {
+      "question": "Which step in using that the point is on the incircle needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The sum",
+          "task": "The distances add up to the height.",
+          "card": "vivianis-theorem"
+        },
+        "starting": {
+          "label": "On the circle",
+          "task": "Write the distances with an angle."
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "The squares of the three cosines add up to 3/2."
+        },
+        "carelessness": {
+          "label": "Two values",
+          "task": "Check which r fits the two smallest distances.",
+          "card": "inradius-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the two smallest distances 1 and 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-a-geometry-7": {
+    "practiceCard": "triangle-angle-identities",
+    "insight": "Compare both lengths with AC.",
+    "check": "The angles of ABC are 48°, 78° and 54°.",
+    "diagnostic": {
+      "question": "Which step in writing AP and BC with the side AC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles",
+          "task": "Find all angles of ABC and of APC.",
+          "card": "triangle-angle-identities"
+        },
+        "recognition": {
+          "label": "The same side",
+          "task": "AC is in both triangles.",
+          "card": "law-of-sines"
+        },
+        "carelessness": {
+          "label": "Two angles",
+          "task": "78° and 102° have the same sine."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with ∠CAP = 20°, ∠BAP = 28° and ∠ACP = 48°."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-a-geometry-8": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Use coordinates along the three chords.",
+    "check": "11/4 + 49/4 = 15, 6 + 9 = 15 and 11/4 + 6 + 25/4 = 15.",
+    "diagnostic": {
+      "question": "Which step in writing R² in three ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One chord",
+          "task": "How far is it from the center?",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Three equations",
+          "task": "Combine them so that only a is left.",
+          "card": "vector-projection"
+        },
+        "carelessness": {
+          "label": "It can be reached",
+          "task": "Check that the chords meet inside the sphere."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the lengths 6, 6, 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-b-geometry-2": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Which lengths are equal to BC?",
+    "check": "54 + 63 + 63 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the equal lengths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangle BCD",
+          "task": "Find its third angle."
+        },
+        "recognition": {
+          "label": "Triangle BCE",
+          "task": "Find its third angle.",
+          "card": "isosceles-triangle"
+        },
+        "timing": {
+          "label": "Triangle CDE",
+          "task": "Two of its sides are equal.",
+          "card": "angle-chasing"
+        },
+        "carelessness": {
+          "label": "The end",
+          "task": "Take ∠CEB away from ∠CED."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with ∠BCD = 44°, ∠ABC = ∠ACB = 68° and ∠CBE = 56°."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-b-geometry-3": {
+    "practiceCard": "cube",
+    "insight": "How many sides can the figure have?",
+    "check": "The hexagon has the area 5.196, more than the square with 4.",
+    "diagnostic": {
+      "question": "Which step in finding the regular hexagons needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Four sides",
+          "task": "Planes parallel to a face.",
+          "card": "cube"
+        },
+        "recognition": {
+          "label": "Six sides",
+          "task": "Take a plane perpendicular to a space diagonal.",
+          "card": "plane-cross-section"
+        },
+        "timing": {
+          "label": "The hexagon",
+          "task": "Its corners are midpoints of edges.",
+          "card": "regular-polygon-area"
+        },
+        "carelessness": {
+          "label": "How many",
+          "task": "There are 3 squares and 4 hexagons."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a cube with the edge 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-a-number-theory-2": {
+    "practiceCard": "crt",
+    "insight": "Only the last three digits of 2013 count.",
+    "check": "13¹⁰ leaves 99 modulo 125, and 99 · 99 = 9801 leaves 51.",
+    "diagnostic": {
+      "question": "Which step in showing that no smaller number works needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split 1000",
+          "task": "Use 8 and 125.",
+          "card": "crt"
+        },
+        "recognition": {
+          "label": "An upper bound",
+          "task": "Euler's Theorem gives 100.",
+          "card": "multiplicative-order"
+        },
+        "carelessness": {
+          "label": "Nothing smaller",
+          "task": "Test 50 and 20."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 2011."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-a-number-theory-4": {
+    "practiceCard": "gcd-power-minus-one",
+    "insight": "Find a rule for the greatest common divisor of 2ᵐ − 1 and 2ⁿ − 1.",
+    "check": "For small numbers: the greatest common divisor of 2⁴ − 1 = 15 and 2⁶ − 1 = 63 is 3 = 2² − 1.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest common divisor needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The rule",
+          "task": "Use it with 2 and then with 30.",
+          "card": "gcd-power-minus-one"
+        },
+        "starting": {
+          "label": "The factor 2",
+          "task": "Take out 2 first."
+        },
+        "recognition": {
+          "label": "Modulo 2013",
+          "task": "Look at 3, 11 and 61.",
+          "card": "eulers-theorem"
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "1 − 2 = −1 gives 2012."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same modulo 77."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-pumac-division-a-number-theory-6": {
+    "practiceCard": "modular-basics",
+    "insight": "Sort the numbers by the remainder modulo 13.",
+    "check": "85 = 5 · 17, 86 = 17 + 3 · 23 and 87 = 13 + 3 · 17 + 23 can all be written.",
+    "diagnostic": {
+      "question": "Which step in finding the last remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add 13",
+          "task": "From one number you get all larger ones with the same remainder.",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "The smallest",
+          "task": "List the sums of 17 and 23."
+        },
+        "carelessness": {
+          "label": "The last one",
+          "task": "The remainder 6 comes up at 97.",
+          "card": "extremal-principle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 5, 7 and 11."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

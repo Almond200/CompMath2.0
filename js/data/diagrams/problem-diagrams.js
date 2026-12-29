@@ -11652,4 +11652,46 @@
     return planeFig({ pts: { A, B, C, D, E, P }, polys: [["A B C", DIM], ["B P C", ACC, ACCS, 1.6]], segs: [["B", "E", DIM, 1.8], ["C", "D", DIM, 1.8], ["A", "P", FNT, 1.4, "5 4"]], mark: ["P"], place: { P: [0, 18] }, more: at => [[mul(add(add(B, P), C), 1 / 3), "12", 14], [mul(add(add(B, P), D), 1 / 3), "x", 4], [mul(add(add(C, P), E), 1 / 3), "x", 4], [mul(add(add(A, P), D), 1 / 3), "u", 4], [mul(add(add(A, P), E), 1 / 3), "v", 4]].map(([p, s, d]) => txt(add(at(p), [0, d]), s, DIM, 13)),
       cap: "The five parts of the triangle. The broken line AP cuts the quadrilateral into u and v.", ok: eq(dist(B, P), 3 * dist(P, E)) }, 420, 310, 28);
   })();
+
+  PROB["2013-pumac-division-a-geometry-1"] = (() => {
+    const O = [0, 0], A = onC(O, 5, 90), B = onC(O, 4, 210), C = onC(O, 3, 330);
+    return planeFig({ pts: { A, B, C, O }, polys: [["A B C", DIM], ["O A B", ACC, ACCS, 1.8]], segs: [["O", "C", ACC, 1.8]], mark: ["O"], place: { O: [12, -6] }, arcs: [["O", "A", "B", 18, "120°"], ["O", "B", "C", 18, "120°"]], lens: [["O", "A", "5", -1, 12], ["O", "B", "4", 1, 12], ["O", "C", "3", 1, 12]],
+      cap: "The triangle ABC consists of three parts. Here OA = 5, OB = 4 and OC = 3.", ok: eq(dist(O, A), 5) }, 420, 330, 30);
+  })();
+
+  PROB["2013-pumac-division-a-geometry-2"] = PROB["2013-pumac-division-b-geometry-4"] = (() => {
+    const s = 28 / Math.sqrt(3), [A, B, C] = triABC(s, s, s), I = incenterOf(A, B, C), r = 14 / 3, t = Math.acos((r - 1) / r) * 180 / Math.PI;
+    const X = onC(I, r, 270 + t);
+    const D = foot(X, B, C), E = foot(X, C, A), F = foot(X, A, B);
+    return planeFig({ pts: { A, B, C, I, X, D, E, F }, quiet: ["D", "E", "F"], circles: [[I, r]], polys: [["A B C", DIM]], segs: [["X", "D", ACC, 1.8], ["X", "E", ACC, 1.8], ["X", "F", ACC, 1.8]], right: [["D", "B", "X"], ["E", "A", "X"], ["F", "A", "X"]], mark: ["X"], place: { X: [13, -6] },
+      more: (at, k, G) => [["D", X, D], ["E", X, E], ["F", X, F]].map(([n, p, q]) => { const u = perp(norm(sub(at(q), at(p)))); return txt(add(add(mid(at(p), at(q)), mul(u, 11)), [0, 4]), String(Math.round(dist(p, q))), DIM, 12); }),
+      cap: "The point X on the incircle, with the distances 1, 4 and 9.", ok: eq(dist(X, D) + dist(X, E) + dist(X, F), 14) && eq(dist(I, X), r) }, 420, 390, 30);
+  })();
+
+  PROB["2013-pumac-division-a-geometry-6"] = (() => {
+    const O = [0, 0], BD = Math.sqrt(253 / 13), R = BD / 2 / Math.sin(Math.acos(-7 / 13)), a = s => 2 * Math.asin(s / 2 / R) * 180 / Math.PI, t = 150, A = onC(O, R, t), B = onC(O, R, t + a(3)), C = onC(O, R, t + a(3) + a(4)), D = onC(O, R, t - a(2));
+    return planeFig({ pts: { A, B, C, D }, circles: [[O, R]], polys: [["A B C D", DIM]], segs: [["B", "D", ACC, 2]], lens: [["A", "B", "3", 1, 12], ["B", "C", "4", 1, 12], ["C", "D", "5", 1, 12], ["D", "A", "2", 1, 12]],
+      cap: "The quadrilateral ABCD with the sides from the four orthocenters.", ok: eq(dist(C, D), 5) && eq(13 * dist(B, D) ** 2, 253) }, 420, 360, 30);
+  })();
+
+  PROB["2013-pumac-division-a-geometry-7"] = (() => {
+    const s = d => Math.sin(d * Math.PI / 180), [A, B, C] = triABC(s(48), s(78), s(54)), P = lineInt(A, add(A, rotv(sub(B, A), 18 * Math.PI / 180)), C, add(C, rotv(sub(B, C), -6 * Math.PI / 180)));
+    return planeFig({ pts: { A, B, C, P }, polys: [["A B C", DIM]], segs: [["A", "P", ACC, 2.2], ["B", "C", ACC, 2.2], ["P", "C", DIM, 1.6]], mark: ["P"], place: { P: [-12, -4] }, arcs: [["A", "B", "P", 62, "18°"], ["A", "P", "C", 30, "30°"], ["C", "A", "P", 24, "48°"]],
+      cap: "The blue lengths AP and BC are equal.", ok: eq(dist(A, P), dist(B, C)) }, 420, 400, 30);
+  })();
+
+  PROB["2013-pumac-division-b-geometry-2"] = (() => {
+    const B = [0, 0], C = [1, 0], A = [0.5, 0.5 * Math.tan(78 * Math.PI / 180)], D = onC(C, 1, 156), E = onC(C, 1, 102);
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C", DIM]], segs: [["C", "D", ACC, 2], ["B", "E", DIM, 1.6], ["D", "E", GLD, 2], ["B", "C", ACC, 2.2]], lens: [["B", "C", "a", -1, 12], ["C", "D", "a", 1, 11], ["C", "E", "a", -1, 12]], mark: ["D", "E"], arcs: [["C", "D", "B", 40, "24°"], ["B", "C", "E", 26, "51°"], ["C", "E", "D", 24, "54°"]],
+      cap: "The three lengths CB, CD and CE are equal.", ok: Math.abs(D[0] * A[1] - D[1] * A[0]) < 1e-9 && Math.abs((E[0] - 1) * A[1] - E[1] * (A[0] - 1)) < 1e-9 }, 420, 520, 30);
+  })();
+
+  PROB["2013-pumac-division-b-geometry-3"] = (() => {
+    const pj = ([x, y, z]) => [210 + 88 * x + 40 * y, 160 - 86 * z - 24 * y], V = [];
+    for (let i = 0; i < 8; i++) V.push([i & 1 ? 1 : -1, i & 2 ? 1 : -1, i & 4 ? 1 : -1]);
+    const E = []; for (let i = 0; i < 8; i++) for (const b of [1, 2, 4]) if (!(i & b)) E.push([i, i | b]);
+    const hex = [[1, 1, 0], [0, 1, 1], [-1, 0, 1], [-1, -1, 0], [0, -1, -1], [1, 0, -1]], h = hex.map(pj), back = 2;
+    return wrap(420, 320, [poly(h, ACC, 2, ACCS), ...E.map(([a, b]) => seg(pj(V[a]), pj(V[b]), DIM, a === back || b === back ? 1.4 : 2, a === back || b === back ? "5 4" : "")), seg(pj([1, -1, 1]), pj([-1, 1, -1]), GLD, 1.6, "5 4"), ...h.map(p => dot(p, ACC, 3)),
+      cap(420, 320, "The plane through the center, perpendicular to a space diagonal, cuts the cube in a regular hexagon." + MM(hex.every(p => p[0] - p[1] + p[2] === 0)))]);
+  })();
 })();

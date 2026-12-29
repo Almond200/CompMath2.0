@@ -38,6 +38,7 @@ added, or replaced when the block has steps; a problem that has one may leave it
 with the old rating beside a changed one. The script fills in no judgment by itself: what stays is named in
 `kept: cards tree followup` once it has been compared with the solution, and a rating that is an author estimate takes
 `elo: 1400 ; why` or, where the number fits, `elo: keep ; why`; `elo: open ; why` says that nobody has judged it yet.
+`elo: keep` leaves a reason that is already written down for the rating as it is.
 LIVE's ratings and official results are not changed, so they take no line (DIFFICULTY-RATINGS.md). `also:` completes the same problem in other papers; its copies must end up
 with the same cards, topics and rating, so give them where they differ now. A `tree:` takes a calculus problem back into the
 topic tree. It refuses a problem that has a solution already, unless `redo: yes`.
@@ -284,9 +285,12 @@ def finish(blocks, check):
         if not r['sources']: del r['sources']
         if 'elo' in b:
             n, why = b['elo'].split(' ; ', 1); n = int(n)
-            if b['open']: r['ratingReview'] = {'judged': False, 'previous': old[0], 'elo': n, 'reason': f'Not judged yet: {why}.'}
-            else: r['ratingReview'] = {'previous': old[0], 'elo': n, 'reason': f'{old[0]} to {n}: {why}.' if n != old[0] else f'Keep {n}: {why}.'}
-            if not b['open']: manual['ratings'][b['ref']] = [n, 'Author estimate: ' + why + '.']; new[s] = f'{{"elo":{n},"source":"manual"}}'
+            had = r.get('ratingReview') or {}; same = n == old[0]   # a rating that stays keeps the reasons written down for it
+            if not (same and had.get('elo') == n and had.get('judged') is not False and had.get('reason')):
+                r['ratingReview'] = ({'judged': False} if b['open'] else {}) | {'previous': old[0], 'elo': n, 'reason':
+                    f'Not judged yet: {why}.' if b['open'] else f'Keep {n}: {why}.' if same else f'{old[0]} to {n}: {why}.'}
+            if not b['open'] and not (same and manual['ratings'].get(b['ref'], [None])[0] == n):
+                manual['ratings'][b['ref']] = [n, 'Author estimate: ' + why + '.']; new[s] = f'{{"elo":{n},"source":"manual"}}'
         # Copies of one question share one review and one follow-up, kept under the problem the others link to.
         if lead == s or lead not in {x['slug'] for x in blocks}: reg[lead] = r
         if 'letter' in b: letters[s] = J(b['letter'])
