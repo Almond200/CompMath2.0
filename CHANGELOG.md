@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**AHSME 1962 to 1971: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 219 AHSME problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 34 geometry problems got a figure. No answer and no rating changed.
+
 **AHSME 1971 to 1982: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 244 AHSME problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 22 geometry problems got a figure. No answer and no rating changed.
 
 **Solutions on their own page: PUMaC 2013 (Claude, 2026-12-29; asked for by the owner).** 21 PUMaC problems of 2013 (with their copies in the other division) that were solved only in a textbook now have a solution, a follow-up for mistakes and a register entry on their own page, and 6 geometry problems have a new figure. The tool that adds solutions no longer replaces the reason written down for a rating when the rating stays.
