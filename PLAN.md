@@ -50,6 +50,7 @@ What is next, in the owner's order:
 - BMT: all years, 2013 to 2025 (124 problems), 2026-12-28.
 - AHSME: 1230 of 1,230 problems, from 1999 back to 1950.
 - CMIMC: all 147 problems, 2016 to 2022, 2026-12-29.
+- CHMMC: all 119 problems, 2010 to 2026, 2026-12-29.
 
 Ratings that look way off are listed in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md), for the owner; none is changed.
 
