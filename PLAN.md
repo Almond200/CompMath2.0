@@ -53,6 +53,7 @@ What is next, in the owner's order:
 - CHMMC: all 119 problems, 2010 to 2026, 2026-12-29.
 - MMATHS and Girls in Math at Yale: all 121 problems, 2014 to 2026, 2026-12-29.
 - Duke Math Meet: all 70 problems, 2007 to 2022, 2026-12-29.
+- ARML and ARML Local: all 92 problems, 2009 to 2019, 2026-12-29.
 
 Ratings that look way off are listed in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md), for the owner; none is changed.
 

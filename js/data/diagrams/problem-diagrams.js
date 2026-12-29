@@ -11112,6 +11112,48 @@
     return planeFig({ pts: { A, B, C, D, E, F, G, H, I }, polys: [["H I C G", ACC, ACCS], ["A B C D", DIM, "none"]], segs: [["F", "G", FNT, 1.6], ["F", "C", FNT, 1.6]], place: { A: [-11, 8], B: [11, 8], C: [11, -6], D: [-11, -6], E: [0, 17], F: [0, 17], G: [0, -11], H: [-12, 4], I: [12, 4] }, cap: "", ok: true }, 430, 270);
   })();
 
+  // ---- ARML from the textbooks ----
+
+  PROB["2010-arml-individual-9"] = (() => {
+    const O = [0, 0], A = [10, 12], B = [15, 8], X = [25, 20], a = [27, 0], b = [0, 22], pts = [];
+    for (let x = 5.7; x <= 26; x += 0.5) pts.push([x, 120 / x]);
+    return planeFig({ pts: { O, A, B, X, a, b }, quiet: ["a", "b"], polys: [["O A X B", DIM, ACCS]], segs: [["O", "a", FNT, 1.4], ["O", "b", FNT, 1.4]], more: at => [`<path d="M${pts.map(p => at(p).map(v => v.toFixed(1)).join(" ")).join("L")}" fill="none" stroke="${GLD}" stroke-width="1.5" stroke-dasharray="5 4"/>`], place: { O: [-10, 12], A: [-6, -12], B: [8, 18], X: [10, -8] }, cap: "An example with a = 10 and b = 15. On the dashed curve xy = 120.", ok: eq(10 * 12, 15 * 8) }, 420, 370);
+  })();
+
+  PROB["2011-arml-individual-10"] = (() => {
+    const O = [0, 0], r = Math.sqrt(548), th = Math.acos(-161 / 289) * 90 / Math.PI, A = onC(O, r, 270 + th), C = onC(O, r, 270 - th), K = circumcenterOf(A, O, C), R = dist(K, O);
+    let B = O, best = 9;
+    for (let d = 0; d < 360; d += 0.01) { const P = onC(K, R, d), e = Math.abs(dist(P, A) - 37) + Math.abs(dist(P, C) - 7); if (e < best) { best = e; B = P; } }
+    return planeFig({ pts: { A, B, C, O }, circles: [[O, r, GLD, 1.8, "none"], [K, R, ACC, 1.8, "none"]], segs: [["B", "A", DIM, 1.8], ["B", "O", DIM, 1.8], ["B", "C", DIM, 1.8]], lens: [["B", "A", "37", 1, 13], ["B", "O", "17", 1, 12], ["B", "C", "7", 1, 12]], more: at => [txt(at(onC(O, r + 2.6, 60)), "ω₁", undefined, 15), txt(at(onC(K, R - 2.8, 250)), "ω₂", undefined, 15)], place: { A: [14, 6], B: [-12, -8], C: [-15, 6], O: [4, -12] }, cap: "", ok: best < 0.02 && Math.abs(dist(B, O) - 17) < 0.02 }, 400, 420);
+  })();
+
+  PROB["2014-arml-individual-4"] = (() => {
+    const B = [0, 0], C = [12, 0], x = (169 + 144 - 289) / 24, A = [x, Math.sqrt(169 - x * x)], H = [x, 0];
+    return planeFig({ pts: { A, B, C, H }, quiet: ["H"], polys: [["A B C", DIM, ACCS]], segs: [["A", "H", ACC, 1.6, "5 4"]], right: [["H", "A", "C"]], lens: [["A", "B", "13", 1, 15], ["A", "C", "17", 1, 14], ["B", "C", "12", 1, 18]], place: { A: [0, -11], B: [-11, 10], C: [12, 10] }, cap: "The dashed line is the altitude from A.", ok: eq(dist(A, C), 17) }, 330, 360);
+  })();
+
+  PROB["2017-arml-individual-4"] = (() => {
+    const A = [0, 0], B = [5, 0], C = [0, 1], D = [0, 37 / 11];
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B D", DIM, "none"], ["B C D", "none", ACCS]], segs: [["B", "C", DIM, 1.8]], right: [["A", "B", "D"]], arcs: [["B", "A", "C", 74, "θ"], ["B", "C", "D", 58, "2θ"]], lens: [["A", "C", "1", 1, 13], ["A", "B", "5", -1, 16]], place: { A: [-10, 12], B: [12, 8], C: [-13, 4], D: [0, -11] }, cap: "", ok: true }, 420, 330);
+  })();
+
+  PROB["2018-arml-individual-7"] = (() => {
+    const O = [0, 0], q = 3 * Math.sqrt(3), P = [q, 3], Q = [q, -3], R = [3, q], S = [-3, q], a = [-7.5, 0], b = [7.5, 0], c = [0, -7.2], d = [0, 7.2];
+    const arc = []; for (let t = 120; t <= 330; t += 3) arc.push(onC(O, 6, t)); for (let t = 30; t <= 60; t += 3) arc.push(onC(O, 6, t));
+    return planeFig({ pts: { O, P, Q, R, S, a, b, c, d }, names: { P: "(3√3, 3)", R: "(3, 3√3)" }, quiet: ["O", "Q", "S", "a", "b", "c", "d"], circles: [[O, 6, DIM, 1.4, "none"]], segs: [["a", "b", FNT, 1.3], ["c", "d", FNT, 1.3], ["P", "Q", ACC, 2.2], ["R", "S", ACC, 2.2]], more: at => [poly(arc.map(at), "none", 0, ACCS)], place: { P: [36, 0], R: [34, -8] }, cap: "The set S is shaded.", ok: eq(dist(O, P), 6) }, 420, 390);
+  })();
+
+  PROB["2012-arml-local-individual-7"] = (() => {
+    const pts = { a: [0, 0], b: [4, 0], c: [4, 4], d: [0, 4] }, segs = [], fl = [];
+    for (let k = 1; k < 8; k++) { pts["p" + k] = k <= 4 ? [k, 0] : [4, k - 4]; pts["q" + k] = k <= 4 ? [0, k] : [k - 4, 4]; segs.push(["p" + k, "q" + k, FNT, 1.4]); }
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["a b c d", DIM, "none"]], segs, more: at => [0, 1, 2, 3, 4, 5, 6, 7].map(k => { const m = (k + (k ? 0.5 : 0.6)) / 2; return txt(at([m, m]), String(k), undefined, 15); }).concat([txt(at([0, -0.32]), "0", undefined, 13), txt(at([4, -0.32]), "4", undefined, 13), txt(at([-0.25, 4]), "4", undefined, 13)]), cap: "The base from above. The numbers are the heights ⌊x + y⌋.", ok: true }, 370, 390);
+  })();
+
+  PROB["2014-arml-local-individual-1"] = (() => {
+    const A = [1, 0], B = [2, 2], C = [-1, 0], D = [-2, -2], a = [-3, 0], b = [3, 0], c = [0, -2.6], d = [0, 2.6];
+    return planeFig({ pts: { A, B, C, D, a, b, c, d }, names: { A: "(1, 0)", B: "(2, 2)", C: "(−1, 0)", D: "(−2, −2)" }, quiet: ["a", "b", "c", "d"], polys: [["A B C D", DIM, ACCS]], segs: [["a", "b", FNT, 1.4], ["c", "d", FNT, 1.4]], place: { A: [28, 14], B: [4, -12], C: [-28, -10], D: [0, 18] }, cap: "", ok: true }, 390, 360);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
