@@ -10926,7 +10926,7 @@
 
   PROB["2017-chmmc-individual-8"] = (() => {
     const p = (x, y, z) => [x + 0.5 * y, z + 0.38 * y], A = p(0, 0, 0), B = p(1, 0, 0), C = p(1, 1, 0), D = p(0, 1, 0), e = p(0, 0, 1), f = p(1, 0, 1), g = p(1, 1, 1), h = p(0, 1, 1), X = p(0.5, 0.5, 0), P = p(1, 0.45, 0.55), Q = p(0.3, 0.7, 1);
-    return planeFig({ pts: { A, B, C, D, X, P, Q, e, f, g, h }, quiet: ["e", "f", "g", "h"], segs: [["A", "B", DIM, 1.8], ["B", "C", DIM, 1.8], ["C", "g", DIM, 1.8], ["g", "h", DIM, 1.8], ["h", "e", DIM, 1.8], ["e", "A", DIM, 1.8], ["e", "f", DIM, 1.8], ["f", "g", DIM, 1.8], ["f", "B", DIM, 1.8], ["A", "D", FNT, 1.5, "5 4"], ["D", "C", FNT, 1.5, "5 4"], ["D", "h", FNT, 1.5, "5 4"], ["A", "X", ACC, 1.8], ["A", "P", ACC, 1.8], ["A", "Q", ACC, 1.8], ["X", "P", ACC, 1.8], ["X", "Q", ACC, 1.8], ["P", "Q", ACC, 1.8]], place: { A: [-11, 8], B: [6, 16], C: [12, 4], D: [-11, -4], X: [4, 16], P: [12, 6], Q: [-2, -10] }, cap: "One position of P and Q", ok: true }, 380, 370);
+    return planeFig({ pts: { A, B, C, D, X, P, Q, e, f, g, h }, quiet: ["e", "f", "g", "h"], segs: [["A", "B", DIM, 1.8], ["B", "C", DIM, 1.8], ["C", "g", DIM, 1.8], ["g", "h", DIM, 1.8], ["h", "e", DIM, 1.8], ["e", "A", DIM, 1.8], ["e", "f", DIM, 1.8], ["f", "g", DIM, 1.8], ["f", "B", DIM, 1.8], ["A", "D", FNT, 1.5, "5 4"], ["D", "C", FNT, 1.5, "5 4"], ["D", "h", FNT, 1.5, "5 4"], ["X", "C", FNT, 1.5, "5 4"], ["A", "X", ACC, 1.8], ["A", "P", ACC, 1.8], ["A", "Q", ACC, 1.8], ["X", "P", ACC, 1.8], ["X", "Q", ACC, 1.8], ["P", "Q", ACC, 1.8]], place: { A: [-11, 8], B: [6, 16], C: [12, 4], D: [-11, -4], X: [4, 16], P: [12, 6], Q: [-2, -10] }, cap: "One position of P and Q", ok: true }, 380, 370);
   })();
 
   PROB["2016-chmmc-individual-12"] = (() => {
