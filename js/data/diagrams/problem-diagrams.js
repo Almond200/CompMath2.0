@@ -12046,4 +12046,24 @@
     return planeFig({ pts: { A, B, O, P, T, u: [3.6, h + 6.6], d: [3.6, h - 6.6], U: [6, h + 6.6], V: [6, h - 6.6] }, quiet: ["u", "d", "U", "V"], circles: [[O, 6]], segs: [["A", "B", DIM, 2], ["O", "T", FNT, 1.4, "5 4"], ["u", "d", DIM, 1.6], ["U", "V", ACC, 2]], mark: ["T"], place: { P: [12, 12], T: [14, 4], A: [-12, 4], B: [-3, 17] }, lens: [["O", "T", "6", 1, 12], ["A", "B", "5", -1, 14]],
       cap: "Each set L(c) is a line perpendicular to AB. The blue one touches the circle.", ok: eq(dist(O, A), 6) && eq(dist(O, P), 6) }, 420, 400, 30);
   })();
+
+  PROB["2010-pumac-division-a-combinatorics-3"] = PROB["2010-pumac-division-b-combinatorics-4"] = (() => {
+    const c = [0, 1, 2].map(k => onC([0, 0], 0.62, 90 + 120 * k)), hit = [], new_ = c[2];
+    [c[0], c[1]].forEach(p => { const m = mid(p, new_), d = dist(p, new_) / 2, h = Math.sqrt(1 - d * d), u = perp(norm(sub(new_, p))); hit.push(add(m, mul(u, h)), add(m, mul(u, -h))); });
+    const pts = {}; hit.forEach((p, i) => { pts["H" + i] = p; });
+    return planeFig({ pts, quiet: Object.keys(pts), circles: [[c[0], 1, DIM, 1.8], [c[1], 1, DIM, 1.8], [new_, 1, ACC, 2.2]], more: at => hit.map(p => dot(at(p), ACC, 4)), cap: "The third circle has 4 crossings, so 4 arcs. It adds 4 regions.", ok: hit.every(p => eq(dist(p, new_), 1)) }, 420, 320, 26);
+  })();
+
+  PROB["2010-pumac-division-b-geometry-2"] = (() => {
+    const A = [1, 2], B = [3, 4], C = [1, -2], P = [5 / 3, 0], L = [-0.3, 0], R = [4.3, 0], F = [1, 0];
+    return planeFig({ pts: { A, B, C, P, L, R, F }, names: { C: "A′" }, quiet: ["L", "R", "F"], segs: [["L", "R", DIM, 1.6], ["A", "C", FNT, 1.4, "5 4"], ["A", "P", ACC, 2], ["C", "B", ACC, 2]], right: [["F", "R", "A"]], mark: ["P"], place: { P: [14, 16], C: [-12, 10] }, more: at => [txt(add(at([4.3, 0]), [-4, 17]), "x", DIM, 13)],
+      cap: "The path from A over P to B is as long as the segment A′B.", ok: eq(dist(A, P), dist(C, P)) && eq(dist(C, P) + dist(P, B), dist(C, B)) }, 420, 390, 30);
+  })();
+
+  PROB["2009-pumac-division-a-geometry-8"] = (() => {
+    const s = d => Math.sin(d * Math.PI / 180), r = d => d * Math.PI / 180, B = [0, 0], C = [s(50), 0], A = mul([Math.cos(r(80)), Math.sin(r(80))], s(50));
+    const M = lineInt(A, add(A, rotv(sub(B, A), r(10))), B, add(B, rotv(sub(A, B), -r(20))));
+    return planeFig({ pts: { A, B, C, M }, polys: [["A B C", DIM]], segs: [["A", "M", ACC, 1.8], ["B", "M", ACC, 1.8], ["C", "M", ACC, 1.8]], mark: ["M"], arcs: [["A", "B", "M", 104, "10°"], ["A", "M", "C", 34, "40°"], ["B", "M", "A", 44, "20°"], ["B", "C", "M", 24, "60°"], ["C", "A", "M", 40, "30°"], ["C", "M", "B", 62, "20°"]], place: { M: [-14, 4] },
+      cap: "The angles at the corners, with ∠MBC = 60°.", ok: Math.abs(Math.atan2(M[1], M[0]) - r(60)) < 1e-9 && Math.abs(Math.atan2(M[1], C[0] - M[0]) - r(20)) < 1e-9 }, 420, 420, 30);
+  })();
 })();
