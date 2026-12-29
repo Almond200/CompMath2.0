@@ -274815,5 +274815,987 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2024-smt-discrete-3": {
+    "practiceCard": "complementary-counting",
+    "insight": "When can two elements not be told apart?",
+    "check": "4 + 36 = 40 and 256 − 40 = 216.",
+    "diagnostic": {
+      "question": "Which step in counting the bad sets needs practice?",
+      "choices": {
+        "concept": {
+          "label": "All",
+          "task": "There are 8 subsets, each in F or not."
+        },
+        "starting": {
+          "label": "One pair",
+          "task": "Which subsets do not separate 1 and 2?"
+        },
+        "recognition": {
+          "label": "All three",
+          "task": "Which subsets separate nothing?"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Do not count a set twice.",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of the distinguishing sets have exactly two subsets?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-geometry-9": {
+    "practiceCard": "regular-dodecagon",
+    "insight": "Put the antiprism into a prism over a regular 12-gon.",
+    "check": "(6 + 3.464)/9 = 1.05: the antiprism is a little larger.",
+    "diagnostic": {
+      "question": "Which step in seeing which pieces are cut off needs practice?",
+      "choices": {
+        "concept": {
+          "label": "From above",
+          "task": "The 12 corners form a regular 12-gon.",
+          "card": "regular-dodecagon"
+        },
+        "starting": {
+          "label": "The large prism",
+          "task": "Find its volume."
+        },
+        "recognition": {
+          "label": "The pieces",
+          "task": "At each corner a pyramid is missing.",
+          "card": "prism-pyramid-volumes"
+        },
+        "carelessness": {
+          "label": "The ratio",
+          "task": "Divide by the hexagon prism."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for prisms over a square."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-2": {
+    "practiceCard": "add-all-equations",
+    "insight": "How often does each letter occur in the three equations?",
+    "check": "z = 15 − 8 = 7, y = 10 − 7 = 3 and w + x = 5: 5 + 7 = 12.",
+    "diagnostic": {
+      "question": "Which step in adding the equations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add",
+          "task": "Add all three left sides.",
+          "card": "add-all-equations"
+        },
+        "recognition": {
+          "label": "Twice",
+          "task": "Each letter is there two times."
+        },
+        "carelessness": {
+          "label": "Halve",
+          "task": "Divide 30 by 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find y and z."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-3": {
+    "practiceCard": "permutations-combinations",
+    "insight": "How many numbers can you make from five chosen digits?",
+    "check": "252 = C(10, 5).",
+    "diagnostic": {
+      "question": "Which step in connecting the numbers with sets of digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choose",
+          "task": "Take 5 of the 10 digits.",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "One order",
+          "task": "Only one order is decreasing."
+        },
+        "carelessness": {
+          "label": "The digit 0",
+          "task": "Can it be the first digit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many five-digit numbers have strictly increasing digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-4": {
+    "practiceCard": "casework-method",
+    "insight": "Sort the numbers by the smallest prime divisor.",
+    "check": "39 = 3 · 13, and 3 + 10 = 13.",
+    "diagnostic": {
+      "question": "Which step in going through the primes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "p = 2",
+          "task": "Multiples of 12."
+        },
+        "recognition": {
+          "label": "p = 3",
+          "task": "Multiples of 39, but odd.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Larger primes",
+          "task": "Why are the numbers too large?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for p + 4 in place of p + 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-6": {
+    "practiceCard": "abs-value-graphing",
+    "insight": "Look at the case where |x| is larger than |y|.",
+    "check": "(8, 3): 11 + 5 = 16, and (8, 8): 16 + 0 = 16.",
+    "diagnostic": {
+      "question": "Which step in simplifying the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two cases",
+          "task": "Which of |x| and |y| is larger?"
+        },
+        "recognition": {
+          "label": "Simplify",
+          "task": "The sum is twice the larger one.",
+          "card": "abs-value-graphing"
+        },
+        "carelessness": {
+          "label": "The shape",
+          "task": "A square with side 16."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for |x + y| + |x − y| = 10 and the perimeter."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-8": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "What does a quadratic with one root look like?",
+    "check": "10.04³ is about 1012.",
+    "diagnostic": {
+      "question": "Which step in writing r and s with t needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One root",
+          "task": "Compare with (x − t)²."
+        },
+        "recognition": {
+          "label": "The product",
+          "task": "rs is known from the first quadratic.",
+          "card": "vietas-quadratic"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Only the third power of t is left."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 54 in place of 2024."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-9": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Write 18 with prime factors.",
+    "check": "98 = 7² · 2 and 147 = 7² · 3 are the two for p = 7.",
+    "diagnostic": {
+      "question": "Which step in finding the form of the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The form",
+          "task": "p² · q with different primes.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Go through p",
+          "task": "How large can q be?"
+        },
+        "carelessness": {
+          "label": "Different",
+          "task": "Leave out q = p."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for numbers similar to 30 up to 200."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-10": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "What is the sum of the two roots?",
+    "check": "The smallest c is 39 and the largest 400.",
+    "diagnostic": {
+      "question": "Which step in listing the possible pairs of roots needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sum",
+          "task": "The roots are r and 40 − r.",
+          "card": "vietas-quadratic"
+        },
+        "recognition": {
+          "label": "The product",
+          "task": "It is c."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Use the sum of the first 20 squares.",
+          "card": "power-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for x² − 11x + c."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-14": {
+    "practiceCard": "repeating-decimals",
+    "insight": "Write each repeating number as a fraction.",
+    "check": "4/8 + 7/14 = 1/2 + 1/2.",
+    "diagnostic": {
+      "question": "Which step in writing the equation as a product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fractions",
+          "task": "0.ddd… in base b is d/(b − 1).",
+          "card": "repeating-decimals"
+        },
+        "recognition": {
+          "label": "A product",
+          "task": "(x − 4)(y − 7) = 28.",
+          "card": "sfft"
+        },
+        "carelessness": {
+          "label": "Not equal",
+          "task": "Leave out a = b."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the digits 3 and 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-20": {
+    "practiceCard": "indicator-variables",
+    "insight": "Look at only one line.",
+    "check": "C(9, 3) = 84, and 3 of these choices have one color.",
+    "diagnostic": {
+      "question": "Which step in using that expected values add up needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One line",
+          "task": "What is the probability of one color?"
+        },
+        "recognition": {
+          "label": "Lines",
+          "task": "How many lines are there?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Multiply by 8.",
+          "card": "indicator-variables"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a 4 × 4 grid with 4 balls of each of 4 colors."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-21": {
+    "practiceCard": "an-minus-bn",
+    "insight": "What does the cycle say about 2024² modulo n?",
+    "check": "2023 = 7 · 289 and 2025 = 81 · 25.",
+    "diagnostic": {
+      "question": "Which step in turning the condition into divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The square",
+          "task": "n divides 2024² − 1.",
+          "card": "an-minus-bn"
+        },
+        "recognition": {
+          "label": "Not the first power",
+          "task": "n does not divide 2023."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Use the prime factors.",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 50 in place of 2024."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-25": {
+    "practiceCard": "crt",
+    "insight": "Split 2024 into 8, 11 and 23.",
+    "check": "1312 = 119 · 11 + 3 = 57 · 23 + 1.",
+    "diagnostic": {
+      "question": "Which step in finding when the remainders repeat needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Three factors",
+          "task": "Look at 8, 11 and 23.",
+          "card": "crt"
+        },
+        "starting": {
+          "label": "Periods",
+          "task": "When is a power of 4 equal to 1?",
+          "card": "cycle-hunting"
+        },
+        "recognition": {
+          "label": "The exponent",
+          "task": "Find N modulo 5 and modulo 11."
+        },
+        "timing": {
+          "label": "Two kinds",
+          "task": "Even and odd numbers of digits."
+        },
+        "carelessness": {
+          "label": "Combine",
+          "task": "Find the number with the three remainders."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the powers of 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-algebra-2": {
+    "practiceCard": "casework-method",
+    "insight": "How many cups does the champion drink?",
+    "check": "1 + 2 + 3 + 4 + 6 = 16.",
+    "diagnostic": {
+      "question": "Which step in finding the five amounts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Half",
+          "task": "The champion drinks 16 cups."
+        },
+        "recognition": {
+          "label": "The smallest sum",
+          "task": "1 + 2 + 3 + 4 + 5 = 15."
+        },
+        "carelessness": {
+          "label": "One more",
+          "task": "Which number can grow by 1?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 34 cups. How many ways are there now?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-algebra-4": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Find the middle of the four roots of the left side.",
+    "check": "4 + 16 = 8 + 12 = 20.",
+    "diagnostic": {
+      "question": "Which step in seeing the symmetry of the left side needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Factor",
+          "task": "Split both quadratics."
+        },
+        "starting": {
+          "label": "Shift",
+          "task": "Let y = x + 10."
+        },
+        "recognition": {
+          "label": "Only squares",
+          "task": "Let w = y².",
+          "card": "substitute-repeated-block"
+        },
+        "timing": {
+          "label": "Signs",
+          "task": "How many solutions w are positive?",
+          "card": "quadratic-formula"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "The two real roots are symmetric to −10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum if the right side is 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-algebra-9": {
+    "practiceCard": "linear-recurrence",
+    "insight": "Remove the square root from the rule.",
+    "check": "1/(5 · 24) = 0.00833 is already most of 0.00871.",
+    "diagnostic": {
+      "question": "Which step in writing the terms as differences needs practice?",
+      "choices": {
+        "concept": {
+          "label": "No root",
+          "task": "Square 2aₙ₊₁ − 5aₙ."
+        },
+        "starting": {
+          "label": "Neighbors",
+          "task": "aₙ₋₁ and aₙ₊₁ solve the same quadratic equation.",
+          "card": "linear-recurrence"
+        },
+        "recognition": {
+          "label": "The product",
+          "task": "Use Vieta's formulas."
+        },
+        "timing": {
+          "label": "Differences",
+          "task": "Write 1 as aₙ² − aₙ₋₁aₙ₊₁.",
+          "card": "telescoping"
+        },
+        "carelessness": {
+          "label": "The limit",
+          "task": "Find the ratio of neighbors for large n."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a₁ = 3 and the rule with (3aₙ + √(5aₙ² + 4))/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-discrete-1": {
+    "practiceCard": "only-even-prime",
+    "insight": "Which numbers have a common factor?",
+    "check": "107 is not divisible by 2, 3, 5 or 7.",
+    "diagnostic": {
+      "question": "Which step in seeing which numbers must be together needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even numbers",
+          "task": "Where are 4 and 6?",
+          "card": "only-even-prime"
+        },
+        "recognition": {
+          "label": "Multiples of 3",
+          "task": "Where are 3 and 6?"
+        },
+        "carelessness": {
+          "label": "Calculate",
+          "task": "Only one value is left.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 2, 3, 5, 6 and 7. Is there a solution?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-discrete-2": {
+    "practiceCard": "casework-method",
+    "insight": "What can come after an a?",
+    "check": "Two letters: aa, ba, ca, bb, bc, cb, cc are 7 = 1 + 2 + 4.",
+    "diagnostic": {
+      "question": "Which step in seeing the form of the words needs practice?",
+      "choices": {
+        "starting": {
+          "label": "After an a",
+          "task": "Only a is possible."
+        },
+        "recognition": {
+          "label": "The form",
+          "task": "First b and c, then only a."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Go through the number of letters before the first a.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same if only ab is forbidden, for words with 3 letters."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-discrete-5": {
+    "practiceCard": "expected-value",
+    "insight": "Look at one axis alone.",
+    "check": "4 + 6 + 4 + 2 = 16.",
+    "diagnostic": {
+      "question": "Which step in splitting the distance into four parts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The shortest way",
+          "task": "Add the distances along the axes."
+        },
+        "recognition": {
+          "label": "One axis",
+          "task": "List the 16 pairs.",
+          "card": "expected-value"
+        },
+        "carelessness": {
+          "label": "Four axes",
+          "task": "Multiply by 4.",
+          "card": "indicator-variables"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a 3-dimensional cube with side 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-discrete-6": {
+    "practiceCard": "lucas-theorem",
+    "insight": "When is the binomial coefficient a multiple of 23?",
+    "check": "87 · 23 = 2001 and 2001 + 22 = 2023.",
+    "diagnostic": {
+      "question": "Which step in seeing that only n modulo 23 matters needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The formula",
+          "task": "Look at the 20 factors above.",
+          "card": "lucas-theorem"
+        },
+        "recognition": {
+          "label": "Three remainders",
+          "task": "20, 21 and 22 are left."
+        },
+        "timing": {
+          "label": "One block",
+          "task": "Add the three values."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many blocks are there up to 2023?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for C(n, 5) and 7 up to n = 700."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-discrete-8": {
+    "practiceCard": "indicator-variables",
+    "insight": "When does the number 6 make the lcm larger?",
+    "check": "For {1, 2}: only the order 1, 2 has an increasing index, so 1/2 = (1) − 1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the probability for each number needs practice?",
+      "choices": {
+        "concept": {
+          "label": "By numbers",
+          "task": "Look at each number from 1 to 8.",
+          "card": "indicator-variables"
+        },
+        "starting": {
+          "label": "Always new",
+          "task": "5, 7 and 8."
+        },
+        "recognition": {
+          "label": "Sometimes new",
+          "task": "Which numbers must come later?",
+          "card": "p-adic-valuation"
+        },
+        "timing": {
+          "label": "The number 6",
+          "task": "It can bring 2 or 3.",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "The first place",
+          "task": "It is not counted."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the numbers 1 to 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-geometry-5": {
+    "practiceCard": "parallelogram-area",
+    "insight": "Which of the three points can it be?",
+    "check": "32² + 24² = 1600 = 40².",
+    "diagnostic": {
+      "question": "Which step in finding out which point is given needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The distance",
+          "task": "Compare it with 1."
+        },
+        "recognition": {
+          "label": "A rhombus",
+          "task": "O, A, C, B with side 1.",
+          "card": "parallelogram-area"
+        },
+        "carelessness": {
+          "label": "Diagonals",
+          "task": "They are perpendicular.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the point (6/5, 0)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-geometry-6": {
+    "practiceCard": "centroid-division",
+    "insight": "Use coordinates with the vertex at the origin.",
+    "check": "FB² = (9/5 − 6/5)² + 216/25 = 9/25 + 216/25 = 9.",
+    "diagnostic": {
+      "question": "Which step in using that the focus is the centroid needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Coordinates",
+          "task": "y² = 4px with the focus (p, 0)."
+        },
+        "starting": {
+          "label": "The centroid",
+          "task": "B and C are symmetric to the axis.",
+          "card": "centroid-division"
+        },
+        "recognition": {
+          "label": "The focus",
+          "task": "FB is the distance to the directrix.",
+          "card": "parabola-focus-directrix"
+        },
+        "carelessness": {
+          "label": "The area",
+          "task": "The base is BC."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with FB = 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-geometry-8": {
+    "practiceCard": "british-flag-theorem",
+    "insight": "Compare PA² + PC² with PB² + PD².",
+    "check": "PA and PC are the solutions of t² − √133 t + 18 = 0, about 9.67 and 1.86.",
+    "diagnostic": {
+      "question": "Which step in finding the product of PA and PC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "Use the theorem for rectangles.",
+          "card": "british-flag-theorem"
+        },
+        "recognition": {
+          "label": "Cosines",
+          "task": "Write both with the Law of Cosines.",
+          "card": "law-of-cosines"
+        },
+        "timing": {
+          "label": "The quotient",
+          "task": "The tops are equal."
+        },
+        "carelessness": {
+          "label": "The sum",
+          "task": "Square PA + PC."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with the quotient 3/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-general-3": {
+    "practiceCard": "casework-method",
+    "insight": "Which digits stand next to the 1?",
+    "check": "23154 + 51324 = 74478.",
+    "diagnostic": {
+      "question": "Which step in finding the block with the 1 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The block",
+          "task": "3 and 5 are on both sides of the 1."
+        },
+        "recognition": {
+          "label": "The smallest",
+          "task": "Which digit can be first?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The largest",
+          "task": "Begin with 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many numbers does Parker write down?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-general-8": {
+    "practiceCard": "modular-basics",
+    "insight": "When do n and n² show the same time?",
+    "check": "9² = 81 = 6 · 12 + 9.",
+    "diagnostic": {
+      "question": "Which step in writing the condition for the clock needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The clock",
+          "task": "12 divides n² − n.",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "n and n − 1 have no common factor."
+        },
+        "carelessness": {
+          "label": "List",
+          "task": "Go from 1 to 12, then add 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a clock with 10 hours and n from 1 to 20."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-general-12": {
+    "practiceCard": "permutations-combinations",
+    "insight": "How many numbers from 1 to 8 are prime?",
+    "check": "93 + 93 + 70 = 256.",
+    "diagnostic": {
+      "question": "Which step in seeing the symmetry needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "2, 3, 5, 7 against 1, 4, 6, 8."
+        },
+        "recognition": {
+          "label": "Symmetry",
+          "task": "More primes and fewer primes are equally frequent."
+        },
+        "timing": {
+          "label": "Equal numbers",
+          "task": "Count the sets with as many primes as others.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Halve",
+          "task": "Take these away and divide by 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the numbers 1 to 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-general-14": {
+    "practiceCard": "expected-value",
+    "insight": "Look at one digit alone.",
+    "check": "0 + 1 + 1 + 2 + 2 + 3 + 3 + 4 + 4 + 5 = 25.",
+    "diagnostic": {
+      "question": "Which step in finding the shortest way for one digit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One digit",
+          "task": "How many flicks for each difference?",
+          "card": "expected-value"
+        },
+        "recognition": {
+          "label": "Average",
+          "task": "Divide by 10."
+        },
+        "carelessness": {
+          "label": "Four digits",
+          "task": "The averages add up.",
+          "card": "indicator-variables"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a lock with the digits 0 to 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-general-19": {
+    "practiceCard": "an-minus-bn",
+    "insight": "Write the numbers as 10ᵏ + 1.",
+    "check": "11 and 1001 = 7 · 11 · 13 are not coprime, but 11 and 101 are.",
+    "diagnostic": {
+      "question": "Which step in finding when two of the numbers have a common factor needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The form",
+          "task": "101 = 10² + 1."
+        },
+        "starting": {
+          "label": "Odd exponents",
+          "task": "x + 1 divides xᵘ + 1 for odd u.",
+          "card": "an-minus-bn"
+        },
+        "recognition": {
+          "label": "The power of 2",
+          "task": "Compare it in both exponents.",
+          "card": "gcd-power-minus-one"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Which powers of 2 are at most 2025?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the 100 smallest elementary integers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-general-21": {
+    "practiceCard": "power-of-a-point",
+    "insight": "Find the powers of B and D for the circle.",
+    "check": "49 − 21 = 28 and 25 − 21 = 4.",
+    "diagnostic": {
+      "question": "Which step in using the circle and the whole numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lengths",
+          "task": "P is the midpoint of BD."
+        },
+        "recognition": {
+          "label": "Two powers",
+          "task": "For D and for B.",
+          "card": "power-of-a-point"
+        },
+        "timing": {
+          "label": "Whole numbers",
+          "task": "Factor AB² − AD².",
+          "card": "difference-of-squares"
+        },
+        "carelessness": {
+          "label": "The triangle",
+          "task": "Which pair is possible?",
+          "card": "triangle-inequality"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with PQ = 5 and QD = 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

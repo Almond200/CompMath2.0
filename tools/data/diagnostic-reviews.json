@@ -157292,5 +157292,605 @@
       "elo": 1200,
       "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
     }
+  },
+  "2024-smt-discrete-3": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 256 sets: 216 are distinguishing.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-smt-geometry-9": {
+    "subject": "geometry",
+    "verification": "A computer calculated the volume of the solid with the 12 corners: the ratio is 1.0515668.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2800,
+      "elo": 2800,
+      "reason": "Keep 2800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-smt-general-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 8 + 10 + 12 = 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 900,
+      "elo": 900,
+      "reason": "Keep 900: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-smt-general-3": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all five-digit numbers: 252.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2024/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Keep 1100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-smt-general-4": {
+    "subject": "number theory",
+    "verification": "A computer tested all numbers up to 100: 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2024/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Keep 1600: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-smt-general-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand at the corner (8, 8) and the point (8, 0).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Keep 1100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-smt-general-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 2 · 1012 = 2024.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2024/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Keep 1700: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-smt-general-9": {
+    "subject": "number theory",
+    "verification": "A computer factored all numbers up to 200: 26.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2024/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-smt-general-10": {
+    "subject": "algebra",
+    "verification": "A computer added the 20 different values: 5530.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2024/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-smt-general-14": {
+    "subject": "number theory",
+    "verification": "A computer tried all bases up to 99: the minimum is 9 + 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2024/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-smt-general-20": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: 8 · 3/84 = 2/7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2024/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-smt-general-21": {
+    "subject": "number theory",
+    "verification": "A computer went through all 90 divisors: 84 do not divide 2023.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-smt-general-25": {
+    "subject": "number theory",
+    "verification": "A computer calculated 59 of the powers: only the remainders 256 and 1312.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2024/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2700,
+      "elo": 2700,
+      "reason": "Keep 2700: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-smt-algebra-2": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all sets of five amounts: only 1, 2, 3, 4, 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Keep 1700: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-smt-algebra-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand: (y² − 36)(y² − 4) = y⁴ − 40y² + 144.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-smt-algebra-9": {
+    "subject": "algebra",
+    "verification": "A computer added 30 terms: 0.00871215252, the same value.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2800,
+      "elo": 2800,
+      "reason": "Keep 2800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-smt-discrete-1": {
+    "subject": "number theory",
+    "verification": "A computer tried all orders: 107 is the only prime.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-smt-discrete-2": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 243 words: 63.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-smt-discrete-5": {
+    "subject": "combinatorics",
+    "verification": "A computer averaged all pairs: 5/4 for one axis.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-smt-discrete-6": {
+    "subject": "combinatorics",
+    "verification": "A computer added all remainders: 2024.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2500,
+      "elo": 2500,
+      "reason": "Keep 2500: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-smt-discrete-8": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 40320 orders: the average is 157/40.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Keep 2600: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-smt-geometry-5": {
+    "subject": "geometry",
+    "verification": "Checked by hand: (4/5)² + (3/5)² = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-smt-geometry-6": {
+    "subject": "geometry",
+    "verification": "A computer calculated the area: 5.290898 = 54√6/25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Keep 2600: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-smt-geometry-8": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 97 + 36 = 133.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2700,
+      "elo": 2700,
+      "reason": "Keep 2700: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-smt-general-3": {
+    "subject": "combinatorics",
+    "verification": "A computer listed the numbers: from 23154 to 51324.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-smt-general-8": {
+    "subject": "number theory",
+    "verification": "A computer tested all n: the sum is 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Keep 1500: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-smt-general-12": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 256 subsets: 93.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Keep 1600: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-smt-general-14": {
+    "subject": "combinatorics",
+    "verification": "A computer calculated the average: 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-smt-general-19": {
+    "subject": "number theory",
+    "verification": "A computer compared all pairs of exponents up to 39 with this rule.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2025/general-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-smt-general-21": {
+    "subject": "geometry",
+    "verification": "A computer built the triangle 7, 5, 8 in coordinates: AC = 9.165151 = 2√21.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
   }
 }
