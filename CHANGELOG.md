@@ -4,6 +4,8 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 
 **CHMMC 2010 to 2026: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 119 CHMMC problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 18 geometry problems got a figure. No answer and no rating changed.
 
+**Solutions on their own page: all of Pascal (Claude, 2026-12-29; asked for by the owner).** The 197 problems of the Pascal Contest (1998 to 2025) that were solved only in a textbook, and their copies in the Cayley and Fermat Contests, now have a solution, a follow-up for mistakes and a register entry on their own page.
+
 **CMIMC 2016 to 2022: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 147 CMIMC problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 32 geometry problems got a figure. No answer and no rating changed.
 
 **Solutions on their own page: SMT 2024 and 2025, the last of SMT (Claude, 2026-12-29; asked for by the owner).** The last 30 SMT problems that were solved only in a textbook now have a solution, a follow-up for mistakes and a register entry on their own page, and 3 of them have a new figure. Now every SMT problem of 2011 to 2025 has its own solution.
