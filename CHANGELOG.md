@@ -4,6 +4,10 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 
 **AHSME 1954 to 1962: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 233 AHSME problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 34 geometry problems got a figure. No answer and no rating changed.
 
+**Solutions on their own page: PUMaC 2008, the last of PUMaC (Claude, 2026-12-29; asked for by the owner).** The last 27 PUMaC problems that were solved only in a textbook (all from 2008, with their copies in the other division) now have a solution, a follow-up for mistakes and a register entry on their own page, and 3 problems have a new figure. Now every PUMaC problem of 2008 to 2025 has its own solution.
+
+**Solutions on their own page: PUMaC 2009 and 2010 (Claude, 2026-12-29; asked for by the owner).** 60 PUMaC problems of 2009 to 2011 (with their copies in the other division) that were solved only in a textbook now have a solution, a follow-up for mistakes and a register entry on their own page, and 3 problems have a new figure.
+
 **Lost not-equal signs in five more AHSME solutions (Claude, 2026-12-29; asked for by the owner).** Five solutions merged today showed a line break in place of a not-equal sign. They are fixed, and the tool that made them now stops on a line break inside a formula.
 
 **AHSME 1962 to 1971: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 219 AHSME problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 34 geometry problems got a figure. No answer and no rating changed.
@@ -15,6 +19,8 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 **Solutions on their own page: PUMaC 2013 (Claude, 2026-12-29; asked for by the owner).** 21 PUMaC problems of 2013 (with their copies in the other division) that were solved only in a textbook now have a solution, a follow-up for mistakes and a register entry on their own page, and 6 geometry problems have a new figure. The tool that adds solutions no longer replaces the reason written down for a rating when the rating stays.
 
 **Four AHSME solutions show ≠ again (Claude, 2026-12-29; asked for by the owner).** In the new solutions of 1980 AHSME 28, 1976 AHSME 25 and 1975 AHSME 2 and 19 (PR #994), a lost backslash turned "≠ 1" or "≠ 0" into "e1" or "e0". GitHub's convention scan caught it. The mathematics did not change.
+
+**The jumps check no longer fails on a busy machine (Claude, 2026-12-29; asked for by the owner).** After a click it could look before the app had heard of the new address, see the old page, and stop waiting too early. `tools/check-jumps.cjs` now waits for the change of page first; what a jump must do is unchanged. The app did not change.
 
 **The accessibility check no longer fails now and then (Claude, 2026-12-29; asked for by the owner).** After a Ctrl+click it read the new tab's address before the tab had left its blank page, so it failed on some GitHub runs and passed on others. It now waits for the address, and still fails if the tab opens the wrong page. The app did not change. The other red check, a line too wide for a phone in Algebra III, chapter 2 (since PR #983), was repaired in PR #991.
 

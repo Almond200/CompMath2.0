@@ -8967,34 +8967,70 @@
   },
   "2008-pumac-division-a-algebra-9": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "p = -(x^3-3x+1) + 5x(x-1) has p(2) = -7, p(3) = -11 and p(10) = 521.",
+    "verification": "A computer tested x³ − 5x² + 2x + 1: it has the values −7, −11 and 521, and q(x) = q(1/(1 − x)) for x from 2 to 19.",
     "sources": [
       "https://pumac.princeton.edu/s/PUMaC2008_AlgebraSol.pdf",
-      "https://pumac.princeton.edu/s/PUMaC2008_AlgebraSol-4b87.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2008_AlgebraSol-4b87.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2008_AlgebraA.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Keep 2600: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
   },
   "2008-pumac-division-a-combinatorics-5": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The 18 partitions of 8 into at most five parts give 18*120 = 2160.",
+    "verification": "A computer listed the sets of five different amounts: 18 sets, so 2160 ways.",
     "sources": [
-      "https://pumac.princeton.edu/s/PUMaC2008_CombinatoricsSol.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2008_CombinatoricsSol.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2008_CombinatoricsA.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
   },
   "2008-pumac-division-b-combinatorics-7": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The 10 partitions of 6 into at most five parts give 10*120 = 1200.",
+    "verification": "A computer listed the sets of five different amounts: 10 sets, so 1200 ways.",
     "sources": [
-      "https://pumac.princeton.edu/s/PUMaC2008_CombinatoricsSol-49yr.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2008_CombinatoricsSol-49yr.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2008_CombinatoricsB.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1720,
+      "elo": 1720,
+      "reason": "Keep 1720: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
   },
   "2008-pumac-division-a-geometry-5": {
     "subject": "geometry",
@@ -9089,36 +9125,72 @@
   },
   "2008-pumac-division-a-number-theory-6": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The interval for 1003 terms ends at 2016030 and the next starts at 2016032, so 2016031 + 6027 = 2022058.",
+    "verification": "A computer marked all numbers that can be written: 2022058 is the largest one missing.",
     "sources": [
       "https://pumac.princeton.edu/s/PUMaC2008_NumberTheorySol.pdf",
-      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheorySol-j4w8.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheorySol-j4w8.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheoryA.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2060,
+      "elo": 2060,
+      "reason": "Keep 2060: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
   },
   "2008-pumac-division-a-number-theory-10": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "1/3+1/5+...+1/15 = 1.0218, so 5 terms fail by size (0.878) and 7 need casework; the published nine-term sum is 1.",
+    "verification": "A computer added the nine fractions (exactly 1) and searched all sums with 3, 5 and 7 terms: none is 1.",
     "sources": [
       "https://pumac.princeton.edu/s/PUMaC2008_NumberTheorySol.pdf",
-      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheorySol-j4w8.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheorySol-j4w8.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheoryA.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2570,
+      "elo": 2570,
+      "reason": "Keep 2570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
   },
   "2009-pumac-division-a-combinatorics-7": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "2*91/6 = 91/3, and the floor of 10 times that is 303.",
+    "verification": "A computer tested the same rule with the numbers 1 to 15: the average of the second smallest is 16/3 = 2 · 16/6. For 90 it is 2 · 91/6 = 91/3.",
     "sources": [
       "https://pumac.princeton.edu/s/PUMaC2009_CombinatoricsASol.pdf",
-      "https://pumac.princeton.edu/s/PUMaC2009_CombinatoricsBSol.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2009_CombinatoricsBSol.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2009_CombinatoricsA.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1590,
+      "elo": 1590,
+      "reason": "Keep 1590: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
   },
   "2009-pumac-division-a-geometry-3": {
     "subject": "geometry",
@@ -9145,14 +9217,26 @@
   },
   "2009-pumac-division-a-number-theory-4": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "216 - 125 = 91 = 30 + 61 and -125 + 216 = 91 = 30 + 61; 6 - 5 = 1.",
+    "verification": "A computer tried all x and y from −400 to 400: only (6, 5) and (−5, −6).",
     "sources": [
       "https://pumac.princeton.edu/s/PUMaC2009_NumberTheoryASol.pdf",
-      "https://pumac.princeton.edu/s/PUMaC2009_NumberTheoryBSol.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2009_NumberTheoryBSol.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2009_NumberTheoryA.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2020,
+      "elo": 2020,
+      "reason": "Keep 2020: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
   },
   "2010-pumac-division-a-algebra-4": {
     "subject": "algebra",
@@ -9246,13 +9330,25 @@
   },
   "2010-pumac-division-a-number-theory-7": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "2*2 + 3*3 + 5*5 + 67*67 = 4527.",
+    "verification": "Checked by hand: the squares 4, 9, 25 and 4489 add up to 4527.",
     "sources": [
-      "https://pumac.princeton.edu/s/PUMaC2010_NumberTheoryASol.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2010_NumberTheoryASol.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2010_NumberTheoryA.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 3450,
+      "elo": 3450,
+      "reason": "Keep 3450: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
   },
   "2010-duke-math-meet-individual-9": {
     "subject": "combinatorics",
@@ -9333,13 +9429,25 @@
   },
   "2011-pumac-division-b-number-theory-2": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "b = 9 gives b + 6 = 15 and 9 + 15 = 24 = 4!.",
+    "verification": "A computer tried n up to 11: only n = 4 gives a square.",
     "sources": [
-      "https://pumac.princeton.edu/s/PUMaC2011_NumberTheoryBSol.pdf"
-    ]
+      "https://pumac.princeton.edu/s/PUMaC2011_NumberTheoryBSol.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2011_NumberTheoryB.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1720,
+      "elo": 1720,
+      "reason": "Keep 1720: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
   },
   "2011-smt-general-21": {
     "subject": "geometry",
@@ -146900,6 +147008,1587 @@
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
       "figure": "done"
+    }
+  },
+  "2011-pumac-division-a-number-theory-7": {
+    "subject": "number theory",
+    "verification": "A computer followed the rules modulo 216 up to g₂₀₁₁: 34.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 3360,
+      "elo": 3360,
+      "reason": "Keep 3360: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2011-pumac-division-b-number-theory-1": {
+    "subject": "number theory",
+    "verification": "A computer factored the number: 2¹² · 3² · 7 · 31.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2011_NumberTheoryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2011-pumac-division-b-number-theory-7": {
+    "subject": "number theory",
+    "verification": "A computer tried all k up to 1000: 2, 14, 84 and 492.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2680,
+      "elo": 2680,
+      "reason": "Keep 2680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-a-algebra-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 2⁴ = 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1070,
+      "elo": 1070,
+      "reason": "Keep 1070: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-a-algebra-2": {
+    "subject": "algebra",
+    "verification": "A computer added the terms: 2077.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1850,
+      "elo": 1850,
+      "reason": "Keep 1850: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-a-algebra-5": {
+    "subject": "algebra",
+    "verification": "A computer found the three roots and added the squares: 68.0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2450,
+      "elo": 2450,
+      "reason": "Keep 2450: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-a-algebra-6": {
+    "subject": "algebra",
+    "verification": "A computer inserted the numbers: f(75) − f(51) = 1230 and f(100) = 3825.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-a-algebra-7": {
+    "subject": "algebra",
+    "verification": "A computer multiplied the sines: p = 192.0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2820,
+      "elo": 2820,
+      "reason": "Keep 2820: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-b-algebra-2": {
+    "subject": "number theory",
+    "verification": "A computer tested all primes up to 37: 3, 7, 13, 19, 31 and 37 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_AlgebraB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-b-algebra-3": {
+    "subject": "algebra",
+    "verification": "A computer compared both sides: 6.725024.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_AlgebraB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1820,
+      "elo": 1820,
+      "reason": "Keep 1820: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-b-algebra-7": {
+    "subject": "algebra",
+    "verification": "A computer followed the rule up to f(2010): it ends in 51.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_AlgebraB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2350,
+      "elo": 2350,
+      "reason": "Keep 2350: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-a-combinatorics-1": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all 625 orders: 320.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-a-combinatorics-3": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the formula n² − n + 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1880,
+      "elo": 1880,
+      "reason": "Keep 1880: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-a-combinatorics-5": {
+    "subject": "combinatorics",
+    "verification": "A computer placed the rooks row by row: 8 is the maximum, with 8100 ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2750,
+      "elo": 2750,
+      "reason": "Keep 2750: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-a-combinatorics-8": {
+    "subject": "combinatorics",
+    "verification": "A computer added all the binomial coefficients: the remainder is 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3500,
+      "elo": 3500,
+      "reason": "Keep 3500: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-b-combinatorics-1": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all 40320 orders: 14400.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_CombinatoricsB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1620,
+      "elo": 1620,
+      "reason": "Keep 1620: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-b-geometry-1": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 14 · 180/7 = 360.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: Only the angle at one corner is used, and it needs no picture"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_GeometryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Keep 1180: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-b-geometry-2": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the line goes through (5/3, 0).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_GeometryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1620,
+      "elo": 1620,
+      "reason": "Keep 1620: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-b-geometry-8": {
+    "subject": "geometry",
+    "verification": "A computer calculated both forms: 10.7331.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2820,
+      "elo": 2820,
+      "reason": "Keep 2820: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-a-number-theory-1": {
+    "subject": "number theory",
+    "verification": "A computer tested the numbers in turn: n = 5 is the first.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_NumberTheoryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Keep 1600: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-a-number-theory-2": {
+    "subject": "number theory",
+    "verification": "A computer tried all n up to 28: only 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_NumberTheoryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1880,
+      "elo": 1880,
+      "reason": "Keep 1880: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-a-number-theory-4": {
+    "subject": "number theory",
+    "verification": "A computer tried n up to 2999: only 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_NumberTheoryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-a-number-theory-5": {
+    "subject": "number theory",
+    "verification": "A computer searched all x up to 39 and y up to 59: 596 is the smallest.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_NumberTheoryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2520,
+      "elo": 2520,
+      "reason": "Keep 2520: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-a-number-theory-6": {
+    "subject": "number theory",
+    "verification": "A computer reduced the fraction with all digits: 9091/9901.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2750,
+      "elo": 2750,
+      "reason": "Keep 2750: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-a-number-theory-8": {
+    "subject": "number theory",
+    "verification": "A computer tried a up to 199: 3, 20 and 119.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_NumberTheoryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2900,
+      "elo": 2900,
+      "reason": "Keep 2900: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-b-number-theory-1": {
+    "subject": "number theory",
+    "verification": "A computer counted the divisors of 1 to 17: 12 has the most.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_NumberTheoryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1240,
+      "elo": 1240,
+      "reason": "Keep 1240: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-b-number-theory-2": {
+    "subject": "number theory",
+    "verification": "A computer added the digits: 900.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_NumberTheoryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1410,
+      "elo": 1410,
+      "reason": "Keep 1410: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-pumac-division-b-number-theory-8": {
+    "subject": "number theory",
+    "verification": "A computer counted with the last digits of the powers: the remainder is 503.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_NumberTheoryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3180,
+      "elo": 3180,
+      "reason": "Keep 3180: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-algebra-1": {
+    "subject": "algebra",
+    "verification": "A computer inserted 7, −7 and −5: only 7 gives 0 three times.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-algebra-2": {
+    "subject": "algebra",
+    "verification": "A computer inserted √2 + √3: 1.41421.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2150,
+      "elo": 2150,
+      "reason": "Keep 2150: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-algebra-3": {
+    "subject": "algebra",
+    "verification": "A computer tried 100,000 random choices: none is over 810, and x₁₀ = 90 gives 810.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-algebra-4": {
+    "subject": "algebra",
+    "verification": "A computer tried all angles up to 120° in steps of 0.01°: only 120° works.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 3180,
+      "elo": 3180,
+      "reason": "Keep 3180: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-algebra-5": {
+    "subject": "algebra",
+    "verification": "A computer looked for the smallest value for n up to 39: only 2, 4, 6 and 8 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2520,
+      "elo": 2520,
+      "reason": "Keep 2520: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-algebra-6": {
+    "subject": "algebra",
+    "verification": "A computer tested the three functions for all h and k from −9 to 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2820,
+      "elo": 2820,
+      "reason": "Keep 2820: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-algebra-7": {
+    "subject": "algebra",
+    "verification": "A computer went through all c: the sums go from 7 to 3577.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3080,
+      "elo": 3080,
+      "reason": "Keep 3080: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-algebra-8": {
+    "subject": "algebra",
+    "verification": "A computer searched for the largest t from random starts: 1.25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 3550,
+      "elo": 3550,
+      "reason": "Keep 3550: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-b-algebra-1": {
+    "subject": "algebra",
+    "verification": "A computer added the three numbers: 4038096.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_AlgebraB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Keep 1430: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-b-algebra-2": {
+    "subject": "algebra",
+    "verification": "A computer took 99 nested roots: y² − y − 3 = 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-combinatorics-1": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all 128 subsets: 34.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-combinatorics-2": {
+    "subject": "number theory",
+    "verification": "A computer calculated the bounds: 1093 for 7 weights and 3280 for 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1950,
+      "elo": 1950,
+      "reason": "Keep 1950: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-combinatorics-3": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all 1024 strings: 72.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1850,
+      "elo": 1850,
+      "reason": "Keep 1850: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-combinatorics-5": {
+    "subject": "combinatorics",
+    "verification": "A computer tried n up to 2999 in the last equation: only 4 and 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3270,
+      "elo": 3270,
+      "reason": "Keep 3270: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-combinatorics-8": {
+    "subject": "combinatorics",
+    "verification": "A computer sorted all 2187 colorings: 198.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3180,
+      "elo": 3180,
+      "reason": "Keep 3180: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-b-combinatorics-1": {
+    "subject": "combinatorics",
+    "verification": "A computer followed the rule for seven passes: 42.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_CombinatoricsB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Keep 1650: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-geometry-1": {
+    "subject": "geometry",
+    "verification": "Checked by hand: sin 30° = 1/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1490,
+      "elo": 1490,
+      "reason": "Keep 1490: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-geometry-4": {
+    "subject": "geometry",
+    "verification": "A computer used coordinates: 30.0°.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1720,
+      "elo": 1720,
+      "reason": "Keep 1720: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-geometry-7": {
+    "subject": "geometry",
+    "verification": "A computer built the pentagon for x = 3 and x = 4: the area is 9 each time.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-geometry-8": {
+    "subject": "geometry",
+    "verification": "A computer compared the sines: both sides are 2.53209 for 60°.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2900,
+      "elo": 2900,
+      "reason": "Keep 2900: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-b-geometry-2": {
+    "subject": "geometry",
+    "verification": "A computer calculated 60 · 216/81 = 160.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: Only the three sides are used, in a formula"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_GeometryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1330,
+      "elo": 1330,
+      "reason": "Keep 1330: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-number-theory-1": {
+    "subject": "number theory",
+    "verification": "A computer calculated 17! = 355687428096000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1490,
+      "elo": 1490,
+      "reason": "Keep 1490: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-number-theory-2": {
+    "subject": "number theory",
+    "verification": "A computer tried all pairs below 60: only (1, 1).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-number-theory-3": {
+    "subject": "number theory",
+    "verification": "A computer tried all primes below 60: only 719.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1850,
+      "elo": 1850,
+      "reason": "Keep 1850: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-number-theory-7": {
+    "subject": "number theory",
+    "verification": "A computer tried all denominators up to 2009: 229/366.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_NumberTheoryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1950,
+      "elo": 1950,
+      "reason": "Keep 1950: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-a-number-theory-8": {
+    "subject": "number theory",
+    "verification": "A computer tried k up to 63: 1, 3, 7, 15 and 31 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_NumberTheoryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3180,
+      "elo": 3180,
+      "reason": "Keep 3180: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-b-number-theory-1": {
+    "subject": "number theory",
+    "verification": "A computer tried all x and y from −20 to 20: 12 pairs.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_NumberTheoryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Keep 1430: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-pumac-division-b-number-theory-2": {
+    "subject": "number theory",
+    "verification": "Checked by hand: the first sums are 1, 3, 9 and 33, and from there on the last digit is 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_NumberTheoryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-a-algebra-3": {
+    "subject": "number theory",
+    "verification": "A computer found the greatest common divisor of all values from 17 to 2009: 120.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-a-algebra-4": {
+    "subject": "algebra",
+    "verification": "A computer compared the ends for n up to 7: there is a solution up to n = 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1620,
+      "elo": 1620,
+      "reason": "Keep 1620: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-a-algebra-6": {
+    "subject": "algebra",
+    "verification": "A computer found the largest root: 12.6179.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1620,
+      "elo": 1620,
+      "reason": "Keep 1620: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-a-algebra-7": {
+    "subject": "algebra",
+    "verification": "A computer inserted all six numbers: both sides are equal.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_AlgebraA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2250,
+      "elo": 2250,
+      "reason": "Keep 2250: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-b-algebra-4": {
+    "subject": "algebra",
+    "verification": "A computer tried many x: the values go from −1/2 to 1/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_AlgebraB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1410,
+      "elo": 1410,
+      "reason": "Keep 1410: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-b-algebra-5": {
+    "subject": "algebra",
+    "verification": "A computer factored both polynomials and found the three roots.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_AlgebraB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1820,
+      "elo": 1820,
+      "reason": "Keep 1820: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-a-combinatorics-1": {
+    "subject": "combinatorics",
+    "verification": "A computer listed the numbers from 100 to 999: 225.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-a-combinatorics-3": {
+    "subject": "combinatorics",
+    "verification": "A computer tested the rule for 0 to 8 in place of 2009.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1490,
+      "elo": 1490,
+      "reason": "Keep 1490: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-a-combinatorics-4": {
+    "subject": "combinatorics",
+    "verification": "A computer factored the sum with five terms, and calculated 2008 · 2009/2 = 2017036.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2150,
+      "elo": 2150,
+      "reason": "Keep 2150: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-a-combinatorics-10": {
+    "subject": "combinatorics",
+    "verification": "A computer listed the orders for 1 to 7 cows: 1, 2, 5, 14, 42, 132, 429.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_CombinatoricsA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2250,
+      "elo": 2250,
+      "reason": "Keep 2250: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-b-combinatorics-4": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all pairs on a 4 × 5 board: exactly the 100 pairs with two colors work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_CombinatoricsB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2250,
+      "elo": 2250,
+      "reason": "Keep 2250: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-a-geometry-3": {
+    "subject": "geometry",
+    "verification": "A computer built both polygons in coordinates: 0.0717968 = 7 − 4√3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1880,
+      "elo": 1880,
+      "reason": "Keep 1880: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-a-geometry-4": {
+    "subject": "geometry",
+    "verification": "A computer walked around the circle: S passes a whole number 12 times.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-b-geometry-4": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the two radii add up to √3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: The solution uses only the distance of two points in a cube"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Keep 1430: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-a-number-theory-1": {
+    "subject": "number theory",
+    "verification": "A computer added the four numbers: 196.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheoryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1240,
+      "elo": 1240,
+      "reason": "Keep 1240: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-a-number-theory-3": {
+    "subject": "number theory",
+    "verification": "A computer calculated the number modulo large powers: 4018 factors 7 and 2009 factors 41.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheoryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Keep 2600: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-a-number-theory-5": {
+    "subject": "number theory",
+    "verification": "A computer worked down the towers modulo 100: 77, 76, 79 and 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheoryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-a-number-theory-7": {
+    "subject": "number theory",
+    "verification": "A computer tried n in turn: 50 is the first.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheoryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1850,
+      "elo": 1850,
+      "reason": "Keep 1850: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-a-number-theory-8": {
+    "subject": "number theory",
+    "verification": "A computer tried all primes below 400: only 2, 29, 31.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheoryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2020,
+      "elo": 2020,
+      "reason": "Keep 2020: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-a-number-theory-9": {
+    "subject": "number theory",
+    "verification": "A computer tried all numbers up to 39: 8 solutions.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheoryA.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-b-number-theory-1": {
+    "subject": "number theory",
+    "verification": "A computer added the six numbers: the remainder is 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheoryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Keep 1100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-pumac-division-b-number-theory-5": {
+    "subject": "number theory",
+    "verification": "A computer tried all n from 0 to 720: 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheoryB.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1720,
+      "elo": 1720,
+      "reason": "Keep 1720: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
     }
   },
   "1962-ahsme-18": {

@@ -12219,4 +12219,50 @@
     return planeFig({ pts: { A, B, O, P, T, u: [3.6, h + 6.6], d: [3.6, h - 6.6], U: [6, h + 6.6], V: [6, h - 6.6] }, quiet: ["u", "d", "U", "V"], circles: [[O, 6]], segs: [["A", "B", DIM, 2], ["O", "T", FNT, 1.4, "5 4"], ["u", "d", DIM, 1.6], ["U", "V", ACC, 2]], mark: ["T"], place: { P: [12, 12], T: [14, 4], A: [-12, 4], B: [-3, 17] }, lens: [["O", "T", "6", 1, 12], ["A", "B", "5", -1, 14]],
       cap: "Each set L(c) is a line perpendicular to AB. The blue one touches the circle.", ok: eq(dist(O, A), 6) && eq(dist(O, P), 6) }, 420, 400, 30);
   })();
+
+  PROB["2010-pumac-division-a-combinatorics-3"] = PROB["2010-pumac-division-b-combinatorics-4"] = (() => {
+    const c = [0, 1, 2].map(k => onC([0, 0], 0.62, 90 + 120 * k)), hit = [], new_ = c[2];
+    [c[0], c[1]].forEach(p => { const m = mid(p, new_), d = dist(p, new_) / 2, h = Math.sqrt(1 - d * d), u = perp(norm(sub(new_, p))); hit.push(add(m, mul(u, h)), add(m, mul(u, -h))); });
+    const pts = {}; hit.forEach((p, i) => { pts["H" + i] = p; });
+    return planeFig({ pts, quiet: Object.keys(pts), circles: [[c[0], 1, DIM, 1.8], [c[1], 1, DIM, 1.8], [new_, 1, ACC, 2.2]], more: at => hit.map(p => dot(at(p), ACC, 4)), cap: "The third circle has 4 crossings, so 4 arcs. It adds 4 regions.", ok: hit.every(p => eq(dist(p, new_), 1)) }, 420, 320, 26);
+  })();
+
+  PROB["2010-pumac-division-b-geometry-2"] = (() => {
+    const A = [1, 2], B = [3, 4], C = [1, -2], P = [5 / 3, 0], L = [-0.3, 0], R = [4.3, 0], F = [1, 0];
+    return planeFig({ pts: { A, B, C, P, L, R, F }, names: { C: "A′" }, quiet: ["L", "R", "F"], segs: [["L", "R", DIM, 1.6], ["A", "C", FNT, 1.4, "5 4"], ["A", "P", ACC, 2], ["C", "B", ACC, 2]], right: [["F", "R", "A"]], mark: ["P"], place: { P: [14, 16], C: [-12, 10] }, more: at => [txt(add(at([4.3, 0]), [-4, 17]), "x", DIM, 13)],
+      cap: "The path from A over P to B is as long as the segment A′B.", ok: eq(dist(A, P), dist(C, P)) && eq(dist(C, P) + dist(P, B), dist(C, B)) }, 420, 390, 30);
+  })();
+
+  PROB["2009-pumac-division-a-geometry-8"] = (() => {
+    const s = d => Math.sin(d * Math.PI / 180), r = d => d * Math.PI / 180, B = [0, 0], C = [s(50), 0], A = mul([Math.cos(r(80)), Math.sin(r(80))], s(50));
+    const M = lineInt(A, add(A, rotv(sub(B, A), r(10))), B, add(B, rotv(sub(A, B), -r(20))));
+    return planeFig({ pts: { A, B, C, M }, polys: [["A B C", DIM]], segs: [["A", "M", ACC, 1.8], ["B", "M", ACC, 1.8], ["C", "M", ACC, 1.8]], mark: ["M"], arcs: [["A", "B", "M", 104, "10°"], ["A", "M", "C", 34, "40°"], ["B", "M", "A", 44, "20°"], ["B", "C", "M", 24, "60°"], ["C", "A", "M", 40, "30°"], ["C", "M", "B", 62, "20°"]], place: { M: [-14, 4] },
+      cap: "The angles at the corners, with ∠MBC = 60°.", ok: Math.abs(Math.atan2(M[1], M[0]) - r(60)) < 1e-9 && Math.abs(Math.atan2(M[1], C[0] - M[0]) - r(20)) < 1e-9 }, 420, 420, 30);
+  })();
+
+  PROB["2008-pumac-division-b-combinatorics-4"] = (() => {
+    const R = 6, C = 7, x0 = 98, y0 = 34, s = 32, at = (r, c) => [x0 + s * (c + 0.5), y0 + s * (r + 0.5)], P = [];
+    for (let c = 0; c < C; c++) P.push([0, c]);
+    for (let r = 1; r < R; r++) for (let k = 0; k < C - 1; k++) P.push([r, r % 2 ? C - 1 - k : 1 + k]);
+    for (let r = R - 1; r > 0; r--) P.push([r, 0]);
+    const cells = []; for (let r = 0; r < R; r++) for (let c = 0; c < C; c++) cells.push(poly([[c, r], [c + 1, r], [c + 1, r + 1], [c, r + 1]].map(([a, b]) => [x0 + s * a, y0 + s * b]), FNT, 1, (r + c) % 2 ? ACCS : "none"));
+    const ok = P.length === R * C && new Set(P.map(String)).size === R * C && P.every((p, i) => { const q = P[(i + 1) % P.length]; return Math.abs(p[0] - q[0]) + Math.abs(p[1] - q[1]) === 1; });
+    return wrap(420, 270, [...cells, poly(P.map(([r, c]) => at(r, c)), ACC, 2.4), dot(at(0, 0), GLD, 4.5), cap(420, 270, "The closed route through all squares, on a board with 6 rows and 7 columns." + MM(ok))]);
+  })();
+
+  PROB["2008-pumac-division-a-geometry-3"] = (() => {
+    const O = [0, 0], pts = { O }, v = [], N = "ABCDEFGHIJKL"; for (let i = 0; i < 12; i++) { pts[N[i]] = onC(O, 1, 105 - 30 * i); v.push(N[i]); }
+    const I = v.map((n, i) => lineInt(pts[n], pts[N[(i + 5) % 12]], pts[N[(i + 1) % 12]], pts[N[(i + 6) % 12]])), F = foot(O, pts.A, pts.F), M = mid(pts.A, pts.B);
+    pts.f = F; pts.m = M;
+    return planeFig({ pts, quiet: ["f", "m"], polys: [[v.join(" "), DIM]], segs: [...v.map((n, i) => [n, N[(i + 5) % 12], FNT, 1]), ["A", "F", ACC, 1.8], ["O", "m", GLD, 1.8], ["O", "f", ACC, 1.8]], right: [["m", "B", "O"], ["f", "A", "O"]], mark: ["O"], place: { O: [-10, 14] }, more: at => [poly(I.map(at), ACC, 1.6, ACCS)],
+      cap: "The distances from O to the side AB and to the line AF.", ok: eq(dist(O, F) / dist(O, M), 2 - Math.sqrt(3)) }, 420, 400, 30);
+  })();
+
+  PROB["2008-pumac-division-a-geometry-4"] = PROB["2008-pumac-division-b-geometry-7"] = (() => {
+    const O = [0, 0], R = Math.sqrt(200), F = [5, 5], G = [-5, -5], U = [10, 10], V = [-10, -10], W = [10, -10], X = [-10, 10], S = 30, a = 15, b = Math.sqrt(225 - 50), el = t => { const p = a * Math.cos(t), q = b * Math.sin(t), h = Math.SQRT1_2; return [h * (p - q), h * (p + q)]; };
+    let t = 0; for (let i = 0; i <= 90000; i++) if (Math.hypot(...el(i * Math.PI / 180000)) >= R) t = i * Math.PI / 180000;
+    const hit = [t, Math.PI - t, Math.PI + t, -t].map(el), P = hit[0];
+    return planeFig({ pts: { F, G, U, V, W, X, P }, names: { F: "F₁", G: "F₂", U: "28.3", V: "28.3", W: "31.6", X: "31.6" }, circles: [[O, R]], segs: [["P", "F", ACC, 1.8], ["P", "G", ACC, 1.8]], mark: ["P"], place: { U: [22, -6], V: [-22, 12], W: [22, 12], X: [-22, -6], P: [6, -10] },
+      more: at => [pline(Array.from({ length: 121 }, (_, i) => at(el(i * Math.PI / 60))), GLD, 1.4), ...hit.map(p => dot(at(p), ACC, 4))], cap: "The circle and the points with the sum 30: one on each of the four arcs.", ok: Math.abs(dist(P, F) + dist(P, G) - 30) < 1e-3 && Math.abs(Math.hypot(...P) - R) < 1e-2 }, 420, 400, 40);
+  })();
 })();
