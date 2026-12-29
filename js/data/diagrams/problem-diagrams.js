@@ -11980,4 +11980,70 @@
     return wrap(420, 320, [poly(h, ACC, 2, ACCS), ...E.map(([a, b]) => seg(pj(V[a]), pj(V[b]), DIM, a === back || b === back ? 1.4 : 2, a === back || b === back ? "5 4" : "")), seg(pj([1, -1, 1]), pj([-1, 1, -1]), GLD, 1.6, "5 4"), ...h.map(p => dot(p, ACC, 3)),
       cap(420, 320, "The plane through the center, perpendicular to a space diagonal, cuts the cube in a regular hexagon." + MM(hex.every(p => p[0] - p[1] + p[2] === 0)))]);
   })();
+
+  PROB["2012-pumac-division-a-combinatorics-4"] = PROB["2012-pumac-division-b-combinatorics-6"] = (() => {
+    const pts = {}, q = []; for (let i = 0; i < 7; i++) for (let j = 0; j < 7; j++) { pts["g" + i + j] = [i, j]; q.push("g" + i + j); }
+    const S = [[0, 1], [2, 2], [3, 5], [6, 6]];
+    return planeFig({ pts, quiet: q, more: at => [...q.map(n => dot(at(pts[n]), FNT, 2.2)), ...S.map(p => dot(at(p), ACC, 4.5)), ...[0, 2, 3, 6].map(x => txt(add(at([x, 0]), [0, 20]), String(x), DIM, 12)), ...[1, 2, 5, 6].map(y => txt(add(at([0, y]), [-16, 4]), String(y), DIM, 12))],
+      cap: "A set of four points: the x values 0, 2, 3, 6 and the y values 1, 2, 5, 6.", ok: S.every((p, i) => !i || (p[0] > S[i - 1][0] && p[1] > S[i - 1][1])) }, 420, 330, 40);
+  })();
+
+  PROB["2012-pumac-division-a-geometry-4"] = PROB["2012-pumac-division-b-geometry-6"] = (() => {
+    const a = 1 + Math.sqrt(5), b = Math.sqrt(2 + 2 * Math.sqrt(5)), F = [2, 0], G = [-2, 0], P = [2, 2], Q = [-2, 2], R = [-2, -2], S = [2, -2], L = [-a, 0], K = [a, 0], T = [0, b], U = [0, -b];
+    return planeFig({ pts: { F, G, P, Q, R, S, K, L, T, U }, names: { F: "F₁", G: "F₂" }, quiet: ["Q", "R", "S", "K", "L", "T", "U"], polys: [["P Q R S", DIM]], segs: [["P", "G", ACC, 1.8]], mark: ["F", "G", "P"], place: { F: [14, 4], G: [-14, 4], P: [10, -8] },
+      more: at => [pline(Array.from({ length: 121 }, (_, i) => at([a * Math.cos(i * Math.PI / 60), b * Math.sin(i * Math.PI / 60)])), DIM, 2)], lens: [["F", "P", "2", -1, 12], ["F", "S", "2", 1, 12], ["P", "G", "2√5", 1, 14]],
+      cap: "The square in the ellipse, with two sides through the foci.", ok: eq(4 / a / a + 4 / b / b, 1) && eq(dist(P, F) + dist(P, G), 2 * a) }, 420, 340, 30);
+  })();
+
+  PROB["2012-pumac-division-a-geometry-7"] = (() => {
+    const O = [0, 0], R = 12.5, w = s => 2 * Math.asin(s / 25) * 180 / Math.PI, t = 200, A = onC(O, R, t), B = onC(O, R, t + w(7)), C = onC(O, R, t + w(7) + w(15)), D = onC(O, R, t + w(7) + w(15) + w(24)), X = lineInt(A, C, B, D);
+    return planeFig({ pts: { A, B, C, D, O, X }, quiet: ["X"], circles: [[O, R]], polys: [["A B C D", DIM]], segs: [["A", "C", ACC, 1.8], ["B", "D", ACC, 1.8]], right: [["X", "A", "B"]], mark: ["O"], lens: [["A", "B", "7", -1, 12], ["B", "C", "15", 1, 12], ["C", "D", "24", 1, 13], ["D", "A", "20", 1, 13]],
+      cap: "The quadrilateral in the plane of the two diagonals. Its diagonals are perpendicular.", ok: eq(dist(D, A), 20) && Math.abs((C[0] - A[0]) * (D[0] - B[0]) + (C[1] - A[1]) * (D[1] - B[1])) < 1e-6 }, 420, 380, 30);
+  })();
+
+  PROB["2012-pumac-division-b-geometry-2"] = (() => {
+    const O = [0, 0], A = [12, 0], B = [12, 6], C = [0, 6], E = [0, 12], F = [-6, 12], G = [-6, 0], d = Math.hypot(12, 6), a0 = Math.atan2(6, 12) * 180 / Math.PI;
+    const arc = Array.from({ length: 46 }, (_, i) => onC(O, d, a0 + 2 * i));
+    return planeFig({ pts: { O, A, B, C, E, F, G, T: onC(O, d, 90) }, quiet: ["A", "B", "C", "E", "F", "G", "T"], segs: [["O", "B", ACC, 1.8, "5 4"], ["O", "F", ACC, 1.8, "5 4"]], polys: [["O A B C", DIM], ["O E F G", DIM]], right: [["O", "B", "F"]], mark: ["O"], place: { O: [0, 18] }, lens: [["O", "B", "d", -1, 13], ["O", "F", "d", 1, 13], ["A", "B", "6", -1, 12], ["O", "A", "L", -1, 14]],
+      more: at => [poly([O, ...arc].map(at), ACC, 1.6, ACCS)], cap: "The rectangle before and after the turn, and the quarter disk with the radius d.", ok: eq(d * d, 180) }, 420, 330, 34);
+  })();
+
+  PROB["2012-pumac-division-b-geometry-3"] = (() => {
+    const O = [0, 0], pts = { O }, v = [], m = []; for (let i = 0; i < 12; i++) { pts["V" + i] = onC(O, 1, 30 * i + 75); v.push("V" + i); }
+    for (let i = 0; i < 12; i++) { pts["M" + i] = mid(pts["V" + i], pts["V" + (i + 11) % 12]); m.push("M" + i); }
+    return planeFig({ pts, names: { V0: "P", M0: "M" }, quiet: v.concat(m).filter(n => n !== "V0" && n !== "M0"), polys: [[v.join(" "), DIM], [m.join(" "), ACC, ACCS, 1.6]], segs: [["O", "V0", DIM, 1.6], ["O", "M0", ACC, 1.6]], right: [["M0", "O", "V0"]], mark: ["O", "M0"], place: { V0: [2, -9], M0: [-14, -5], O: [0, 18] }, arcs: [["O", "V0", "M0", 60, "15°"]],
+      cap: "The polygon A and, inside it, the polygon B of the midpoints.", ok: eq(dist(O, pts.M0) ** 2, (2 + Math.sqrt(3)) / 4) }, 420, 370, 30);
+  })();
+
+  PROB["2011-pumac-division-a-geometry-2"] = PROB["2011-pumac-division-b-geometry-6"] = (() => {
+    const h = Math.sqrt(1575), pj = ([x, y, z]) => [80 + 3.1 * y + 0.55 * x, 205 + 0.95 * x - 3 * z], P = { M: [0, 0, 0], N: [0, 80, 0], D: [-60, 80, 0], C: [60, 80, 0], H: [0, 45, 0], S: [0, 45, h] }, g = {};
+    Object.keys(P).forEach(k => { g[k] = pj(P[k]); });
+    const d3 = (a, b) => Math.hypot(...[0, 1, 2].map(i => P[a][i] - P[b][i]));
+    return wrap(420, 310, [poly([g.M, g.D, g.C], DIM, 2, ACCS), seg(g.S, g.M, DIM), seg(g.S, g.D, DIM), seg(g.S, g.C, DIM), seg(g.M, g.N, DIM, 1.6), seg(g.S, g.N, DIM, 1.6), seg(g.S, g.H, ACC, 2, "5 4"), ...Object.entries({ M: [-14, 4], N: [14, 6], D: [8, -8], C: [12, 10], H: [0, 18], S: [-4, -10] }).map(([k, o]) => dot(g[k], k === "H" ? ACC : DIM, 3) + txt(add(g[k], o), k, k === "H" ? ACC : DIM, 13)),
+      txt(add(mid(g.S, g.D), [6, -10]), "80", DIM, 12), txt(add(mid(g.S, g.M), [-14, -6]), "60", DIM, 12), txt(add(mid(g.C, g.N), [14, 4]), "60", DIM, 12), cap(420, 310, "The folded paper. S is above the point H on the line MN." + MM(eq(d3("S", "M"), 60) && eq(d3("S", "D"), 80)))]);
+  })();
+
+  PROB["2011-pumac-division-a-geometry-4"] = (() => {
+    const [A, B, C] = triABC(17, 21, 15), I = incenterOf(A, B, C), O = circumcenterOf(I, B, C), P = lerp(A, C, 15 / 21);
+    return planeFig({ pts: { A, B, C, I, P }, circles: [[O, dist(O, I)]], polys: [["A B C", DIM]], segs: [["A", "I", FNT, 1.6, "5 4"], ["I", "B", ACC, 1.8], ["I", "P", ACC, 1.8]], mark: ["I", "P"], lens: [["A", "B", "15", 1, 13], ["A", "P", "15", -1, 13], ["P", "C", "6", -1, 13]], place: { I: [-12, 12] },
+      cap: "P is the mirror image of B in the line AI.", ok: eq(dist(P, O), dist(I, O)) && eq(dist(P, C), 6) }, 420, 470, 30);
+  })();
+
+  PROB["2011-pumac-division-a-geometry-6"] = PROB["2011-pumac-division-b-geometry-8"] = (() => {
+    const O = [0, 0], Q = [5, 0], A = [3.6, 4.8], B = [3.6, -4.8], P = onC(Q, 5, 20), M = secondHit(O, A, P), N = secondHit(O, B, P), S = mid(M, N);
+    return planeFig({ pts: { O, A, B, P, M, N, S }, circles: [[O, 6], [Q, 5], [O, 3.6, GLD, 1.4]], segs: [["P", "M", DIM, 1.8], ["P", "B", DIM, 1.8], ["M", "N", ACC, 2], ["O", "S", ACC, 1.6], ["O", "A", DIM, 1.4]], right: [["S", "O", "N"]], mark: ["S"], place: { O: [-11, 8], A: [4, -11], B: [4, 17] }, lens: [["O", "A", "6", 1, 12]],
+      cap: "The chord MN always has the same length, so S moves on the inner circle.", ok: Math.abs(dist(M, N) - 9.6) < 1e-6 && Math.abs(dist(O, S) - 3.6) < 1e-6 }, 420, 330, 30);
+  })();
+
+  PROB["2011-pumac-division-a-geometry-7"] = (() => {
+    const [A, B, C] = triABC(5, 4, 2), X = lerp(A, B, 3.5), Y = lerp(A, C, 2.25), M = mid(C, X), N = mid(B, Y);
+    return planeFig({ pts: { A, B, C, X, Y, M, N }, names: { X: "C′", Y: "B′" }, polys: [["B C N M", ACC, ACCS]], segs: [["A", "X", DIM], ["A", "Y", DIM], ["C", "X", FNT, 1.5, "5 4"], ["B", "Y", FNT, 1.5, "5 4"], ["B", "M", ACC, 2], ["C", "N", ACC, 2]], right: [["M", "C", "B"], ["N", "B", "C"]], mark: ["M", "N"], place: { M: [0, 18], N: [0, 18] }, lens: [["A", "B", "2", 1, 12], ["A", "C", "4", -1, 12], ["B", "C", "5", 1, 12]],
+      cap: "C′ and B′ are the mirror images of C and B in the external bisectors.", ok: eq(dist(B, X), 5) && eq(dist(C, Y), 5) }, 420, 360, 34);
+  })();
+
+  PROB["2011-pumac-division-b-geometry-4"] = (() => {
+    const h = Math.sqrt(36 - 6.25), A = [-2.5, 0], B = [2.5, 0], O = [0, h], P = [3.6, h - 4.8], F = [3.6, 0], T = [6, h];
+    return planeFig({ pts: { A, B, O, P, T, u: [3.6, h + 6.6], d: [3.6, h - 6.6], U: [6, h + 6.6], V: [6, h - 6.6] }, quiet: ["u", "d", "U", "V"], circles: [[O, 6]], segs: [["A", "B", DIM, 2], ["O", "T", FNT, 1.4, "5 4"], ["u", "d", DIM, 1.6], ["U", "V", ACC, 2]], mark: ["T"], place: { P: [12, 12], T: [14, 4], A: [-12, 4], B: [-3, 17] }, lens: [["O", "T", "6", 1, 12], ["A", "B", "5", -1, 14]],
+      cap: "Each set L(c) is a line perpendicular to AB. The blue one touches the circle.", ok: eq(dist(O, A), 6) && eq(dist(O, P), 6) }, 420, 400, 30);
+  })();
 })();
