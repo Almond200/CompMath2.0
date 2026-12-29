@@ -295206,5 +295206,2806 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2009-arml-individual-2": {
+    "practiceCard": "digit-manipulation",
+    "insight": "The first digits of N, 4N and 5N become last digits.",
+    "check": "79, 316 and 395 become 97, 613 and 593, and all three are prime.",
+    "diagnostic": {
+      "question": "Which step in finding the largest N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First digits",
+          "task": "Which first digits are possible?",
+          "card": "digit-manipulation"
+        },
+        "recognition": {
+          "label": "Go down",
+          "task": "Why are 80 to 99 impossible?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Test the next number."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is 17 such a number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-arml-individual-3": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Count the teams with two of one color and one of the other.",
+    "check": "2 and 5: C(7, 3) - C(5, 3) - 0 = 35 - 10 = 25.",
+    "diagnostic": {
+      "question": "Which step in finding the number of students needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Teams",
+          "task": "How many teams have both colors?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Write the condition as a product."
+        },
+        "carelessness": {
+          "label": "Cases",
+          "task": "Which divisors of 50 can n - 2 be?",
+          "card": "factor-pair-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for 3 blue and 3 red jerseys?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-arml-individual-7": {
+    "practiceCard": "digit-manipulation",
+    "insight": "The difference depends only on A - B.",
+    "check": "40 - 04 = 36 = 6^2, 90 - 09 = 81 = 9^2, 54 - 45 = 9 = 3^2.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Difference",
+          "task": "Write r - s with A and B.",
+          "card": "digit-manipulation"
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "When is 9 times a number a square?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many pairs are there for each difference?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there with A and B not 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-arml-individual-8": {
+    "practiceCard": "binomial-row-sums",
+    "insight": "All the numbers have the same absolute value.",
+    "check": "k = 3: (0,0,0), (1,1,1) and three with two -1s: 5 = 2^2 + 1.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal size",
+          "task": "What can you say about the squares of the numbers?"
+        },
+        "recognition": {
+          "label": "Size",
+          "task": "Which sizes are possible?"
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "How many -1s may there be? How many tuples is that?",
+          "card": "binomial-row-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What happens for k = 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-arml-individual-10": {
+    "practiceCard": "de-moivre",
+    "insight": "Put the three alphas on one side and take tangents.",
+    "check": "x = 0.1861: 6 times 0.18402 + 4 times 0.50937 = 3.1416.",
+    "diagnostic": {
+      "question": "Which step in finding x^2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "Write the equation as 3 alpha = pi/2 - 2 beta."
+        },
+        "recognition": {
+          "label": "Tangents",
+          "task": "Write tan 3 alpha and cot 2 beta with x.",
+          "card": "de-moivre"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve the equation for x^2."
+        },
+        "timing": {
+          "label": "Choose",
+          "task": "Which of the two values is too large?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x if 2 arctan x + 2 arctan x = pi?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-individual-1": {
+    "practiceCard": "difference-of-squares-rep",
+    "insight": "Look at the squares modulo 4.",
+    "check": "7 = 16 - 9, 8 = 9 - 1, 12 = 16 - 4, 24 = 25 - 1.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Modulo 4",
+          "task": "What can a difference of two squares leave modulo 4?",
+          "card": "difference-of-squares-rep"
+        },
+        "recognition": {
+          "label": "Others",
+          "task": "How do you write odd numbers and multiples of 4?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Which numbers below 25 are left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In how many ways is 24 a difference of two squares of positive integers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-individual-2": {
+    "practiceCard": "bounding-diophantine",
+    "insight": "Find the tens digit first.",
+    "check": "23^2 + 28^2 = 529 + 784 = 1313.",
+    "diagnostic": {
+      "question": "Which step in finding A + B + C needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tens digit",
+          "task": "Which tens digits are possible?",
+          "card": "bounding-diophantine"
+        },
+        "recognition": {
+          "label": "Remainders",
+          "task": "What do the squares leave modulo 3 and 8?",
+          "card": "squares-mod-small"
+        },
+        "carelessness": {
+          "label": "Try",
+          "task": "Test the few numbers that are left."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is (2C)^2 - (2B)^2, with the digits read as numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-individual-4": {
+    "practiceCard": "vietas-general",
+    "insight": "Use the sum of the roots.",
+    "check": "Sum 1/2 + 1/2 - 2 = -1, and 4.5^2 times 7 = 141.75.",
+    "diagnostic": {
+      "question": "Which step in finding T(5) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "What is the sum of the roots?",
+          "card": "vietas-general"
+        },
+        "recognition": {
+          "label": "Angle",
+          "task": "Simplify the sum. What is the square of the sine?",
+          "card": "pythagorean-identities"
+        },
+        "carelessness": {
+          "label": "Value",
+          "task": "Write T(x) as a product and put in 5.",
+          "card": "factor-remainder-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are B and C?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-individual-6": {
+    "practiceCard": "casework-method",
+    "insight": "Exactly one pair of the four values must be equal.",
+    "check": "cos x = 0.618 gives x = 51.83 and 308.17. sin x = 0.618 gives x = 38.17 and 141.83.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of all x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Which pairs of the four values can be equal?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Tan and cot",
+          "task": "For which x are they equal? Which of these work?",
+          "card": "common-angle-values"
+        },
+        "carelessness": {
+          "label": "Mixed pairs",
+          "task": "Solve sin x = cot x and cos x = tan x."
+        },
+        "timing": {
+          "label": "Add",
+          "task": "Add the values in pairs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many such x are there?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-individual-7": {
+    "practiceCard": "linear-elimination",
+    "insight": "Take differences twice, so the arithmetic part disappears.",
+    "check": "a = 0.5, 5.5, 10.5, 15.5, 20.5 and b = 0.5, -1.5, 4.5, -13.5, 40.5: the sums are 1, 4, 15, 2, 61.",
+    "diagnostic": {
+      "question": "Which step in finding c_5 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Differences",
+          "task": "What happens to the arithmetic part when you take differences twice?",
+          "card": "linear-elimination"
+        },
+        "recognition": {
+          "label": "Ratio",
+          "task": "What is the ratio of the second differences?"
+        },
+        "carelessness": {
+          "label": "Back",
+          "task": "Go back from the second differences to c_5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is c_6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-individual-9": {
+    "practiceCard": "determinant-geometric",
+    "insight": "Write the area with the quotient a/b.",
+    "check": "(5, 24) and (6, 20): 5 times 20 - 6 times 24 = -44.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Area",
+          "task": "Write the area with the coordinates of A and B.",
+          "card": "determinant-geometric"
+        },
+        "recognition": {
+          "label": "Quotient",
+          "task": "Replace m and n and use r = a/b."
+        },
+        "carelessness": {
+          "label": "Closest",
+          "task": "Which two divisors of 120 have the quotient closest to 1?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum for 60 in place of 120?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-individual-10": {
+    "practiceCard": "base-conversion",
+    "insight": "The last four digits fix the number modulo 16 and modulo 625.",
+    "check": "The string 0001 gives 625 + 9376 = 10001, so the number 1.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder of the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two remainders",
+          "task": "What do the four digits say modulo 16 and 625?",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "One number",
+          "task": "How do you get a number from two remainders?",
+          "card": "crt"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "How often is each digit 1 over all 16 strings?"
+        },
+        "timing": {
+          "label": "Remainder",
+          "task": "Work out the sum modulo 10000."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which number belongs to the string 0010?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-individual-1": {
+    "practiceCard": "constructive-counting",
+    "insight": "A number gains a digit when its first digit is at least 5.",
+    "check": "6455 times 2 = 12910, and 5 + 50 + 500 + 1456 = 2011.",
+    "diagnostic": {
+      "question": "Which step in finding N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First digit",
+          "task": "Which numbers gain a digit when doubled?"
+        },
+        "recognition": {
+          "label": "Short numbers",
+          "task": "How many are there with 1, 2 and 3 digits?",
+          "card": "constructive-counting"
+        },
+        "carelessness": {
+          "label": "Place",
+          "task": "Which four-digit number is it?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 556th such number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-individual-3": {
+    "practiceCard": "exponent-laws",
+    "insight": "The middle term is the fifth root of the product.",
+    "check": "4/17 = 0.2353, 2, 17: 17/2 = 8.5 and 2/0.2353 = 8.5.",
+    "diagnostic": {
+      "question": "Which step in finding the second term needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Middle",
+          "task": "Write the product with the middle term.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Pair",
+          "task": "What is the product of the second and the fourth term?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the common ratio?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-individual-5": {
+    "practiceCard": "basic-probability",
+    "insight": "Write the condition as a product.",
+    "check": "y = 2: x = 32, 32/64. y = 33: x = 1, 1/33.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of all y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Probability",
+          "task": "Write the probability with x orange marbles.",
+          "card": "basic-probability"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "Turn the equation into a product equal to 32."
+        },
+        "carelessness": {
+          "label": "Divisors",
+          "task": "Add over all divisors.",
+          "card": "sum-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many orange marbles are there for y = 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-individual-8": {
+    "practiceCard": "vertex-form",
+    "insight": "Find the vertex of the parabola first.",
+    "check": "f(5) = -2/9 times 3 times (-3) = 2 and f(2) = 0, so f(f(5)) = 0.",
+    "diagnostic": {
+      "question": "Which step in finding f(0) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Roots",
+          "task": "What does f(f(x)) = 0 say about f(x)?"
+        },
+        "recognition": {
+          "label": "One solution",
+          "task": "What does it mean that only x = 5 works?",
+          "card": "vertex-form"
+        },
+        "carelessness": {
+          "label": "Other root",
+          "task": "Find the second root of f."
+        },
+        "timing": {
+          "label": "Factor",
+          "task": "Which value has f(5)? Check both cases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(10)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-individual-10": {
+    "practiceCard": "ptolemys-theorem",
+    "insight": "Use Ptolemy's theorem, but find the order of the points first.",
+    "check": "r = 23.41, AC = 41.31: 37 times 23.41 = 866.2 and 7 times 23.41 + 17 times 41.31 = 866.2.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Radii",
+          "task": "Which two distances are equal to the radius?"
+        },
+        "recognition": {
+          "label": "Order",
+          "task": "In which order do the four points lie on the circle?"
+        },
+        "carelessness": {
+          "label": "Ptolemy",
+          "task": "Find AC with the radius.",
+          "card": "ptolemys-theorem"
+        },
+        "timing": {
+          "label": "Angle",
+          "task": "Compare the triangles AOC and ABC."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle AOC in degrees?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-individual-1": {
+    "practiceCard": "factor-out-factorial",
+    "insight": "Take out 13!.",
+    "check": "14 times 15 - 1 = 209 = 11 times 19.",
+    "diagnostic": {
+      "question": "Which step in finding the largest prime divisor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Common factor",
+          "task": "What do both factorials share?",
+          "card": "factor-out-factorial"
+        },
+        "recognition": {
+          "label": "Rest",
+          "task": "Factor the number that is left."
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Which prime is the largest?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest prime divisor of 12! - 10!?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-individual-4": {
+    "practiceCard": "completing-the-square",
+    "insight": "Complete both squares.",
+    "check": "83^2 - 79^2 = 648 = 166 + 474 + 8.",
+    "diagnostic": {
+      "question": "Which step in finding the largest p + q needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "Complete the squares with p and with q.",
+          "card": "completing-the-square"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "What follows if two squares are equal?",
+          "card": "difference-of-squares"
+        },
+        "carelessness": {
+          "label": "Primes",
+          "task": "Which are the largest two-digit primes with this difference?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible p + q?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-individual-5": {
+    "practiceCard": "vietas-general",
+    "insight": "The zeros lie symmetrically around 0.",
+    "check": "The zeros are -6.708, -2.236, 2.236, 6.708, and (5)(45) = 225, 5 + 45 = 50.",
+    "diagnostic": {
+      "question": "Which step in finding j needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "What is the sum of the four zeros?",
+          "card": "vietas-general"
+        },
+        "recognition": {
+          "label": "Names",
+          "task": "Write the zeros with one letter."
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Multiply out and compare the constant term."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is j if 225 is replaced by 144?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-individual-6": {
+    "practiceCard": "floor-basics",
+    "insight": "Start with the last number: it must be at least 2.",
+    "check": "The numbers are 4096, 64, 16, 8, 5, 4, 3, 2.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Order",
+          "task": "How do the eight numbers compare? What does \"distinct\" mean for them?",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Last is 1",
+          "task": "Why can the last number not be 1?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Bound",
+          "task": "How large is the sixth root at least?"
+        },
+        "timing": {
+          "label": "Test",
+          "task": "Check this n."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the numbers stay distinct for n = 4097?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-individual-7": {
+    "practiceCard": "factor-out-factorial",
+    "insight": "Look at even and odd n separately.",
+    "check": "1007 = 19 times 53, and 503! has both factors. 1009 is prime.",
+    "diagnostic": {
+      "question": "Which step in counting the integers n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Write",
+          "task": "Write 2012!! with a power of 2 and a factorial.",
+          "card": "factor-out-factorial"
+        },
+        "recognition": {
+          "label": "Even",
+          "task": "For which even n does n!! divide it?"
+        },
+        "carelessness": {
+          "label": "Odd",
+          "task": "For which odd n? Which prime stops it?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many n are there for 12!! in place of 2012!!?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-individual-8": {
+    "practiceCard": "polar-form",
+    "insight": "Write z with its length and angle.",
+    "check": "The sides 1 and 1 and the angle 108.9 degrees: the area is sin 108.9 = 0.946 = 35/37 and the diagonal has the square 1.351.",
+    "diagnostic": {
+      "question": "Which step in finding d^2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Shape",
+          "task": "Which sides and which angle does the parallelogram have?",
+          "card": "polar-form"
+        },
+        "recognition": {
+          "label": "Area",
+          "task": "What does the area say about the angle?",
+          "card": "trig-area"
+        },
+        "carelessness": {
+          "label": "Diagonal",
+          "task": "Find the square of the diagonal with the law of cosines.",
+          "card": "am-gm"
+        },
+        "timing": {
+          "label": "Smallest",
+          "task": "When is it smallest?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest value of |z - 1/z|^2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-individual-9": {
+    "practiceCard": "independent-events",
+    "insight": "Each small cube hides three of its six faces.",
+    "check": "1/2 times 1/2 times 1/2 times 1/2 = 1/16.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Painted",
+          "task": "How many small cubes have paint, and on how many faces?"
+        },
+        "recognition": {
+          "label": "Hidden",
+          "task": "How many faces of a small cube are hidden in the new cube?"
+        },
+        "carelessness": {
+          "label": "Together",
+          "task": "Multiply the four probabilities.",
+          "card": "independent-events"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability if two opposite faces are painted?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-individual-1": {
+    "practiceCard": "placing-digits-extremes",
+    "insight": "Make the number as long as possible, then the digits as large as possible from the left.",
+    "check": "1, 0, 1, 1, 2, 3, 6, 9: 1 + 0 = 1, 0 + 1 = 1, 1 + 1 = 2, 1 + 2 = 3, 2 + 3 = 5 and 3 + 6 = 9.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Length",
+          "task": "How do the smallest possible digits grow?"
+        },
+        "recognition": {
+          "label": "First digits",
+          "task": "Which first digits still allow eight digits?"
+        },
+        "carelessness": {
+          "label": "Last digits",
+          "task": "Where can you choose a larger digit?",
+          "card": "placing-digits-extremes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest fibbish number with three digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-individual-4": {
+    "practiceCard": "bounding-diophantine",
+    "insight": "Look at how large the factorials can be.",
+    "check": "5! ... 7! + 6! + 2! = 5040 + 720 + 2 = 5762.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Size",
+          "task": "Which digits are possible at most?",
+          "card": "bounding-diophantine"
+        },
+        "recognition": {
+          "label": "One 7",
+          "task": "How large is the sum with one 7?"
+        },
+        "carelessness": {
+          "label": "Second digit",
+          "task": "Try 6 as another digit.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which three-digit numbers are the sum of the factorials of all their digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-individual-5": {
+    "practiceCard": "digit-count",
+    "insight": "Write both numbers as powers of 10.",
+    "check": "400000.48/30000.30 = 13.33.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers",
+          "task": "Write both numbers as powers of 10. What are X and Y?",
+          "card": "digit-count"
+        },
+        "recognition": {
+          "label": "Logarithms",
+          "task": "Find log X and log Y to base 10."
+        },
+        "carelessness": {
+          "label": "Quotient",
+          "task": "Between which integers is the quotient?",
+          "card": "change-of-base"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many digits does 100^(10^3) have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-individual-7": {
+    "practiceCard": "factor-pair-counting",
+    "insight": "Use the two points to leave only one letter.",
+    "check": "a = 3: b = -30, and 3 times 225 - 30 times 15 = 225.",
+    "diagnostic": {
+      "question": "Which step in counting the functions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Points",
+          "task": "What do the two points say about c and b?"
+        },
+        "recognition": {
+          "label": "Root",
+          "task": "Which root is not 0? Write it with a."
+        },
+        "carelessness": {
+          "label": "Divisors",
+          "task": "For which a is it an integer?",
+          "card": "factor-pair-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the roots for a = 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-individual-9": {
+    "practiceCard": "unknown-base",
+    "insight": "Write both numbers with b.",
+    "check": "53 + 6 = 59 and 9 times 53 + 7 = 484 = 22^2.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest base needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Write",
+          "task": "Write 16 and 97 in base b as sums.",
+          "card": "unknown-base"
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "Which squares leave 7 modulo 9?",
+          "card": "squares-mod-small"
+        },
+        "carelessness": {
+          "label": "Try",
+          "task": "Test the candidates in order."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next base that works?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-individual-1": {
+    "practiceCard": "age-problems",
+    "insight": "Give the last two digits of the year one name.",
+    "check": "2014 - 1938 = 76 = 2 times 38.",
+    "diagnostic": {
+      "question": "Which step in finding the year needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Name",
+          "task": "Write the year of birth with the number k of the last two digits."
+        },
+        "recognition": {
+          "label": "Age",
+          "task": "Write the age in 2014 with k.",
+          "card": "age-problems"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve the equation."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In which year is the same true for someone born in 1950?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-individual-2": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Compare both results and cancel.",
+    "check": "25 triples with A = 0, 25 with C = 1, 5 with both: 45/125 = 9/25.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Set both results equal and simplify."
+        },
+        "recognition": {
+          "label": "When",
+          "task": "For which A and C is it true?",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Find the probability of the opposite.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for the numbers 1 to 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-individual-3": {
+    "practiceCard": "uniform-overcount",
+    "insight": "Only the places of the boys have to be chosen.",
+    "check": "720/(6 times 6) = 20.",
+    "diagnostic": {
+      "question": "Which step in counting the lineups needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fixed orders",
+          "task": "Which orders are fixed?",
+          "card": "uniform-overcount"
+        },
+        "recognition": {
+          "label": "Places",
+          "task": "What do you still have to choose?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many lineups are there if only the order of the boys is fixed?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-individual-4": {
+    "practiceCard": "law-of-cosines",
+    "insight": "Find b cos C and c cos B with the law of cosines.",
+    "check": "The altitude: 289 - 121 = 168 and 169 - 1 = 168.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First term",
+          "task": "Write b cos C with the three sides.",
+          "card": "law-of-cosines"
+        },
+        "recognition": {
+          "label": "Second term",
+          "task": "Do the same for c cos B."
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "What cancels?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-individual-6": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Compare the exponents of 19, 53 and 107.",
+    "check": "214n = 2 times 107 times 19^2 times 53: 2 times 2 times 3 times 2 = 24. 2014n = 2 times 19^3 times 53^2: 2 times 4 times 3 = 24.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor 214 and 2014. Which primes matter?",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "Equation",
+          "task": "Write the condition with the exponents b, c, d."
+        },
+        "carelessness": {
+          "label": "Simple case",
+          "task": "Solve it for d = 0.",
+          "card": "sfft"
+        },
+        "timing": {
+          "label": "Other cases",
+          "task": "Why is n larger if 107 divides n?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many divisors does 214n have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-individual-7": {
+    "practiceCard": "base-conversion",
+    "insight": "Below 196 the number has two digits in both bases.",
+    "check": "105 = 5 times 20 + 5 = 7 times 14 + 7.",
+    "diagnostic": {
+      "question": "Which step in finding N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Length",
+          "task": "How many digits has a number below 196 in base 20 and in base 14?",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "Form",
+          "task": "Which numbers have two equal digits in base 20? In base 14?",
+          "card": "palindromes"
+        },
+        "carelessness": {
+          "label": "Common",
+          "task": "What is the smallest number with both forms?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is 210 a palindrome in both bases?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-individual-8": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Call angle A t. The exterior angle gives an isosceles triangle.",
+    "check": "2t = 75.52, t = 37.76 and sin t = 0.6124 = sqrt(6)/4.",
+    "diagnostic": {
+      "question": "Which step in finding sin A needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles",
+          "task": "What is the angle ABD, if BDC = 2A?",
+          "card": "isosceles-triangle"
+        },
+        "recognition": {
+          "label": "Triangle",
+          "task": "Which three sides has the triangle BDC?"
+        },
+        "carelessness": {
+          "label": "Half angle",
+          "task": "Find cos 2A and then sin A.",
+          "card": "half-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length of AB?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-individual-9": {
+    "practiceCard": "lucas-theorem",
+    "insight": "Write 1000 and k in base 7.",
+    "check": "980 = 2600 in base 7, and all its digits are allowed.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base 7",
+          "task": "Write 1000 in base 7."
+        },
+        "recognition": {
+          "label": "Digits",
+          "task": "When is the binomial a multiple of 7?",
+          "card": "lucas-theorem"
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "Which is the largest k with a digit that is too large?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many k is C(1000, k) not a multiple of 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-individual-10": {
+    "practiceCard": "pairing-to-bound",
+    "insight": "Let m be the smallest value of g. Then every other value has a lower bound with m.",
+    "check": "m = 61: g(14) = 196 + 1 - 61 = 136. The least sum is 2495 for m = 51 to 61.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum of g(14) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Smallest value",
+          "task": "What does the smallest value m say about g(k)?"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "What happens to the sum when m grows by 1?",
+          "card": "pairing-to-bound"
+        },
+        "carelessness": {
+          "label": "Range",
+          "task": "For which m is the sum smallest?"
+        },
+        "timing": {
+          "label": "Choose",
+          "task": "Which of these m gives the smallest g(14)?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest possible g(14)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-arml-individual-1": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "The factor 7 must come from a or from b.",
+    "check": "6^7 times 7^1 = 279936 times 7, and 279936 = 2^7 times 3^7.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor 2016.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Seven",
+          "task": "Which of a and b can have the factor 7?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "Find the smallest sum in each case."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is a = 7, b = 6, c = 4 enough?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-arml-individual-3": {
+    "practiceCard": "floor-basics",
+    "insight": "Pair each odd number with the next even number.",
+    "check": "At 2, 4, ... the floors change only at 16, 256 and 1296: 1/2, 3/4, 5/6.",
+    "diagnostic": {
+      "question": "Which step in finding the quotient needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Pair the floors for 2j - 1 and 2j. When are they equal?",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Changes",
+          "task": "At which even numbers do they differ?"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Multiply the fractions that are left."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value if the last numbers are 1295 and 1296?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-arml-individual-4": {
+    "practiceCard": "casework-method",
+    "insight": "Put the small numbers in last.",
+    "check": "1, 2, 3, ... works: 2 ≤ 2, 3 ≤ 4.",
+    "diagnostic": {
+      "question": "Which step in counting the permutations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rules",
+          "task": "Which numbers may follow each number?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Large ones",
+          "task": "In how many ways can you arrange 3, 4, 5, 6?"
+        },
+        "carelessness": {
+          "label": "Put in 2",
+          "task": "Where can the 2 go?"
+        },
+        "timing": {
+          "label": "Put in 1",
+          "task": "Where can the 1 go?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number for 1 to 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-arml-individual-7": {
+    "practiceCard": "casework-method",
+    "insight": "Try each side as the hypotenuse.",
+    "check": "sin^2 x = 0.2929 and tan^2 x = 0.4142 add to 0.7071 = cos^2 x. The area is 0.174.",
+    "diagnostic": {
+      "question": "Which step in finding the least area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cases",
+          "task": "Which side can be the hypotenuse?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Equation",
+          "task": "Write the Pythagorean theorem in each case with one letter.",
+          "card": "pythagorean-identities"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Which solutions lie between 0 and 1?"
+        },
+        "timing": {
+          "label": "Areas",
+          "task": "Compare the areas."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x in degrees, rounded?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-arml-individual-10": {
+    "practiceCard": "difference-of-squares",
+    "insight": "The number is x^2 - x + 1 with x = 1024.",
+    "check": "13 times 61 times 1321 = 793 times 1321 = 1047553.",
+    "diagnostic": {
+      "question": "Which step in finding the largest prime divisor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rewrite",
+          "task": "Join 13^4 and 172^2. What do you get in powers of 2?",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Factor of a power",
+          "task": "Which number of the form 2^n + 1 is it a factor of?",
+          "card": "an-minus-bn"
+        },
+        "carelessness": {
+          "label": "Primes",
+          "task": "Which primes can divide it?"
+        },
+        "timing": {
+          "label": "Divide",
+          "task": "Divide by the small ones. Is the rest prime?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which primes divide 2^10 + 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-arml-individual-1": {
+    "practiceCard": "exponent-laws",
+    "insight": "Look at even and odd k separately.",
+    "check": "9^9 = 3^18 = (3^9)^2.",
+    "diagnostic": {
+      "question": "Which step in counting the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even",
+          "task": "Why is k^k a square for even k?",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Odd",
+          "task": "For which odd k is it a square?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count both kinds."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there up to 100^100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-arml-individual-3": {
+    "practiceCard": "subtract-and-factor",
+    "insight": "Subtract the two equations for the common root.",
+    "check": "r = 1: a = 25, b = 37. r = 12: a = 14, b = 15.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract",
+          "task": "What do you get when you subtract the equations?",
+          "card": "subtract-and-factor"
+        },
+        "recognition": {
+          "label": "Integer",
+          "task": "Why is the common root an integer?"
+        },
+        "carelessness": {
+          "label": "Divisors",
+          "task": "Which integers can it be?",
+          "card": "vietas-quadratic"
+        },
+        "timing": {
+          "label": "Different",
+          "task": "Do different roots give different pairs?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there for 25 and 36?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-arml-individual-4": {
+    "practiceCard": "triple-angle",
+    "insight": "Where is D? Then the whole angle at B is three times the small one.",
+    "check": "theta = 11.31 degrees, 3 theta = 33.93 and 5 tan 33.93 = 3.364.",
+    "diagnostic": {
+      "question": "Which step in finding AD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Place",
+          "task": "Is D between A and C or beyond C?"
+        },
+        "recognition": {
+          "label": "Angle",
+          "task": "How large is the angle DBA?"
+        },
+        "carelessness": {
+          "label": "Tangent",
+          "task": "Find the tangent of the triple angle.",
+          "card": "triple-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is AE if E on the ray has angle EBC equal to angle CBA?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-arml-individual-9": {
+    "practiceCard": "factor-out-factorial",
+    "insight": "Take out 8!, then look at the pairs of divisors.",
+    "check": "5040^2 = 25401600 = 40320 times 630.",
+    "diagnostic": {
+      "question": "Which step in finding the median needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Take out 8! and factor the rest.",
+          "card": "factor-out-factorial"
+        },
+        "recognition": {
+          "label": "Middle",
+          "task": "Which divisor is in the middle if the number is a square?",
+          "card": "product-of-divisors"
+        },
+        "carelessness": {
+          "label": "Root",
+          "task": "Find the square root."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the median of the divisors of 24?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-arml-individual-1": {
+    "practiceCard": "sfft",
+    "insight": "Do not multiply out. Group the products.",
+    "check": "2018 + 2812 = 4830 and 517 + 666 = 1183.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest prime factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Group",
+          "task": "Which sum appears twice?",
+          "card": "sfft"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Factor both numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest prime factor of 1183?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-arml-individual-2": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Look at the exponents of 2 and 5 separately.",
+    "check": "b = 1 gives a = 20^9. b = 2^12 gives a^2 = 5^18.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor 20^18.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Exponents",
+          "task": "Write an equation for the exponents of 2 and one for 5."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the solutions and multiply."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there for 20^6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-arml-individual-3": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Sort the digits by their remainders modulo 3.",
+    "check": "1, 4, 7 have the sum 12. 1, 2, 3 have the sum 6.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rule",
+          "task": "When is a number a multiple of 3?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Classes",
+          "task": "Sort the digits 1 to 9 by remainder."
+        },
+        "carelessness": {
+          "label": "Sets",
+          "task": "Which sets of three work? In how many orders?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many such two-digit numbers are there?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-arml-individual-5": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Put one letter for the floor and one for the power.",
+    "check": "x = 1.585: floor 2.585 = 2 and 2^1.585 = 3. x = 2.524: floor 3.524 = 3 and 3^2.524 = 16.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Quadratic",
+          "task": "Put t for the power. What is t?",
+          "card": "substitute-repeated-block"
+        },
+        "recognition": {
+          "label": "Test m",
+          "task": "For which m does x lie between m - 1 and m?",
+          "card": "floor-basics"
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "Multiply the two logarithms."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the two values, rounded to two places?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-arml-individual-7": {
+    "practiceCard": "circle-basics",
+    "insight": "Draw the disk and the two lines that cut it.",
+    "check": "25.13 + 12 = 37.13, a little less than the whole circle, 37.70.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Shapes",
+          "task": "What does each condition mean?",
+          "card": "circle-basics"
+        },
+        "recognition": {
+          "label": "Lower bound",
+          "task": "Does the lower bound cut off a piece?"
+        },
+        "carelessness": {
+          "label": "Chords",
+          "task": "How long are the chords and how large are the arcs?",
+          "card": "special-right-triangles"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of S?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-arml-individual-3": {
+    "practiceCard": "product-of-divisors",
+    "insight": "The divisors form pairs with the product n.",
+    "check": "1, 2, 3, 4, 6, 8, 12, 24: four pairs with the product 24.",
+    "diagnostic": {
+      "question": "Which step in finding the least n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "What is the product of all divisors of n?",
+          "card": "product-of-divisors"
+        },
+        "recognition": {
+          "label": "Number",
+          "task": "How many divisors must n have?",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "Compare the smallest numbers of each form."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the least n for n^3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-arml-individual-4": {
+    "practiceCard": "basic-probability",
+    "insight": "Look at the three pairs of opposite faces.",
+    "check": "18 of the 64 colorings work: 18/64 = 9/32.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corners",
+          "task": "Which faces meet at a corner?"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "What does \"no corner with three red faces\" say about the pairs?"
+        },
+        "carelessness": {
+          "label": "Probability",
+          "task": "Find the probability of the opposite.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of the 64 colorings have a completely red pair and a completely blue pair?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-arml-individual-7": {
+    "practiceCard": "permutations-combinations",
+    "insight": "R is the smallest digit.",
+    "check": "252 times 6 = 1512.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Smallest",
+          "task": "Which place has the smallest digit?"
+        },
+        "recognition": {
+          "label": "Choose",
+          "task": "How many sets of five digits are there?"
+        },
+        "carelessness": {
+          "label": "Sides",
+          "task": "In how many ways can you share the other four digits?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there with M < A < R and R > T > Y, if M may be 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-arml-individual-9": {
+    "practiceCard": "bounding-diophantine",
+    "insight": "Cancel c! and look at the few factors that are left.",
+    "check": "2! 5! = 240 = 15 times 16, and 2 + 5 + 14 + 16 = 37.",
+    "diagnostic": {
+      "question": "Which step in finding abcd needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cancel",
+          "task": "What is left when you divide by c!?"
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "How large can c and d be?",
+          "card": "bounding-diophantine"
+        },
+        "carelessness": {
+          "label": "Cases",
+          "task": "Go through d - c = 1, 2, 3, ...",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is 3! 5! 7! = 10! true?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-arml-individual-10": {
+    "practiceCard": "double-angle",
+    "insight": "Take out the common factor and rewrite 1 + sin 6.",
+    "check": "0.2079 times 0.4067 times 0.6691 times 1.1045 = 0.0625.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Common factor",
+          "task": "Take out what both products share."
+        },
+        "recognition": {
+          "label": "Double angle",
+          "task": "Write 1 + sin 6 with cos 42.",
+          "card": "double-angle"
+        },
+        "carelessness": {
+          "label": "Products",
+          "task": "Turn the products into sums.",
+          "card": "product-sum"
+        },
+        "timing": {
+          "label": "Special angles",
+          "task": "Use cos 36 and cos 72."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is cos 36 times cos 72?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-arml-local-individual-5": {
+    "practiceCard": "floor-basics",
+    "insight": "Only the gaps up to the next integers matter.",
+    "check": "In a computer trial with 200000 random triples the share was 0.168.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Gaps",
+          "task": "Write x as an integer minus a gap.",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Condition",
+          "task": "What does the equation say about the three gaps?"
+        },
+        "carelessness": {
+          "label": "Volume",
+          "task": "What part of the unit cube is that?",
+          "card": "geometric-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for two numbers x and y?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-arml-local-individual-6": {
+    "practiceCard": "digit-occurrences",
+    "insight": "Add place by place.",
+    "check": "The average is 652.8 for 100 numbers.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Count",
+          "task": "How often does each digit stand in each place?",
+          "card": "digit-occurrences"
+        },
+        "recognition": {
+          "label": "Places",
+          "task": "Add the hundreds, then the tens and the ones."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of all two-digit rotatable numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-arml-local-individual-7": {
+    "practiceCard": "casework-method",
+    "insight": "Where can the 7 stand?",
+    "check": "15 times 3 + 15 times 3 = 90.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Largest",
+          "task": "In which places can the 7 stand?"
+        },
+        "recognition": {
+          "label": "First case",
+          "task": "Choose the numbers for one side. What is fixed then?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Second case",
+          "task": "Do the same for the other place."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for _ < _ > _ < _ with 1 to 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-arml-local-individual-8": {
+    "practiceCard": "double-angle",
+    "insight": "The step doubles the angle.",
+    "check": "2^12 = 4096 and 4 times 4095 = 16380 = 91 times 180.",
+    "diagnostic": {
+      "question": "Which step in finding the period needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle",
+          "task": "What does one step do to the angle?",
+          "card": "double-angle"
+        },
+        "recognition": {
+          "label": "Equal",
+          "task": "When are two tangents equal?"
+        },
+        "carelessness": {
+          "label": "Powers of 2",
+          "task": "For which k is 2^k - 1 a multiple of 45?",
+          "card": "multiplicative-order"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the period for s_0 = tan 20?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-arml-local-individual-9": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Find the smallest numbers with 1, 4, 9, 16, 25, 36 divisors.",
+    "check": "1, 6, 36, 120, 1296, 1260.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Forms",
+          "task": "Which forms can a number with n^2 divisors have?",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "List",
+          "task": "Find a_1, a_2, a_3, ..."
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Where does the sequence go down for the first time?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest number with 10 divisors?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-arml-local-individual-10": {
+    "practiceCard": "double-angle",
+    "insight": "Write the arithmetic sequence with the middle term.",
+    "check": "cos theta = 0.9306: 0.9306 - 0.8059 = 0.1247, about 1/8.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write the condition with the middle term."
+        },
+        "recognition": {
+          "label": "Double angles",
+          "task": "Write everything with theta.",
+          "card": "double-angle"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide by sin theta. What is left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is sin(theta) sin(2 theta)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-local-individual-2": {
+    "practiceCard": "angle-chasing",
+    "insight": "Two lines cross. Compare the two triangles at that point.",
+    "check": "71 + 49 + 60 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the angle FGC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Crossing",
+          "task": "Where do AC and DF cross?"
+        },
+        "recognition": {
+          "label": "First triangle",
+          "task": "Find the angle at the crossing in the triangle with F and H.",
+          "card": "angle-chasing"
+        },
+        "carelessness": {
+          "label": "Second triangle",
+          "task": "Use the same angle in the triangle with G and C."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle D?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-local-individual-4": {
+    "practiceCard": "gcd-lcm-product",
+    "insight": "The square of the common divisor divides the product.",
+    "check": "330 times 990 = 326700.",
+    "diagnostic": {
+      "question": "Which step in finding the largest gcd needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Names",
+          "task": "Write both numbers with the common divisor g.",
+          "card": "gcd-lcm-product"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Factor 326700.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "carelessness": {
+          "label": "Square",
+          "task": "What is the largest square that divides it?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the least common multiple of 330 and 990?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-local-individual-5": {
+    "practiceCard": "geometric-series",
+    "insight": "Compare the chances of winning in one round.",
+    "check": "T = 7: 42 against 40. T = 6: 36 against 40.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest T needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Round",
+          "task": "What are the chances of winning in one round?"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "What must be true for a chance of at least 1/2?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is Thomas' probability for T = 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-local-individual-6": {
+    "practiceCard": "vietas-general",
+    "insight": "The middle solution is a third of the sum.",
+    "check": "The solutions are -3/4, 1/2 and 7/4.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Middle",
+          "task": "What is the sum of the solutions? What is the middle one?",
+          "card": "vietas-general"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "Write the product with the step d."
+        },
+        "carelessness": {
+          "label": "Difference",
+          "task": "How far apart are the smallest and the largest?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the products of two solutions?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-local-individual-7": {
+    "practiceCard": "infinite-nest",
+    "insight": "What does \"nothing changes\" say about N?",
+    "check": "12.62^3 = 2010 and 2010 times 12.62 = 25366 = 12.62^4.",
+    "diagnostic": {
+      "question": "Which step in finding the floor of N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write that N does not change.",
+          "card": "infinite-nest"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Which power of N is 2010?"
+        },
+        "carelessness": {
+          "label": "Between",
+          "task": "Between which integers is N?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the floor of N if only one square root is taken?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-local-individual-8": {
+    "practiceCard": "reduction-identities",
+    "insight": "Write the cotangent as a tangent.",
+    "check": "(1.1107)^2 = 1.2337 = pi^2/8, so sin 2x = 0.2337.",
+    "diagnostic": {
+      "question": "Which step in finding sin 2x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One function",
+          "task": "Write the cotangent as a tangent.",
+          "card": "reduction-identities"
+        },
+        "recognition": {
+          "label": "Angles",
+          "task": "When are two tangents equal? Which case is possible?"
+        },
+        "carelessness": {
+          "label": "Square",
+          "task": "Square the sum of sine and cosine."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is sin x + cos x, rounded?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-arml-local-individual-9": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "Write the difference with A - D and B - C.",
+    "check": "3192 - 2913 = 279 and 3452 - 2543 = 909.",
+    "diagnostic": {
+      "question": "Which step in finding the difference of the extreme values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Difference",
+          "task": "Write x with the digits.",
+          "card": "numeral-as-polynomial"
+        },
+        "recognition": {
+          "label": "Outer digits",
+          "task": "Which value must A - D have?"
+        },
+        "carelessness": {
+          "label": "Inner digits",
+          "task": "Between which values is B - C?",
+          "card": "digit-manipulation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x for 5674?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-local-individual-2": {
+    "practiceCard": "linear-elimination",
+    "insight": "Two conditions give two equations.",
+    "check": "9/15 = 3/5 and 6/12 = 1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equations",
+          "task": "Write both conditions with n and d."
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Put one equation into the other.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What do you get when you add 13 to both?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-local-individual-3": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Try the values of A.",
+    "check": "405 = 81 times 5.",
+    "diagnostic": {
+      "question": "Which step in finding N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write the condition as an equation."
+        },
+        "recognition": {
+          "label": "Try",
+          "task": "Which A give a digit B?",
+          "card": "divisibility-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the prime factorization of 306?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-local-individual-5": {
+    "practiceCard": "square-of-sum",
+    "insight": "Square the sum.",
+    "check": "sin 2x = 0.5625, cos 2x = 0.8268: the squares add to 1.",
+    "diagnostic": {
+      "question": "Which step in finding cos 2x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Square the sum. What is sin 2x?",
+          "card": "square-of-sum"
+        },
+        "recognition": {
+          "label": "Cosine",
+          "task": "Find cos 2x up to the sign.",
+          "card": "pythagorean-identities"
+        },
+        "carelessness": {
+          "label": "Sign",
+          "task": "Which sign is right for this x?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is cos x - sin x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-local-individual-6": {
+    "practiceCard": "binomial-theorem",
+    "insight": "How often must 2/x be taken?",
+    "check": "x^4 divided by x^4 is 1: two factors 3x^2 and four factors 2/x.",
+    "diagnostic": {
+      "question": "Which step in finding the constant term needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Power",
+          "task": "What is the power of x if 2/x is taken k times?",
+          "card": "binomial-theorem"
+        },
+        "recognition": {
+          "label": "Zero",
+          "task": "For which k is it 0?"
+        },
+        "carelessness": {
+          "label": "Term",
+          "task": "Work out the term."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the coefficient of x^3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-local-individual-7": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "From 10! on, the last two digits are 0.",
+    "check": "1! + ... + 9! = 409113.",
+    "diagnostic": {
+      "question": "Which step in finding the tens digit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Late terms",
+          "task": "What are the last two digits of 10!, 11!, ...?"
+        },
+        "recognition": {
+          "label": "Add",
+          "task": "Add the last two digits of the first nine factorials.",
+          "card": "last-digit-patterns"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the hundreds digit?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-local-individual-9": {
+    "practiceCard": "working-backwards",
+    "insight": "Work backwards from the last step.",
+    "check": "127 = 1111111 in binary, 7 = 111, 3 = 11.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Last step",
+          "task": "What is the smallest m with b(m) > 1?",
+          "card": "working-backwards"
+        },
+        "recognition": {
+          "label": "Before",
+          "task": "How large must a number with that many ones be?",
+          "card": "base-conversion"
+        },
+        "carelessness": {
+          "label": "Again",
+          "task": "Do it once more."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest n with b(b(n)) > 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-arml-local-individual-10": {
+    "practiceCard": "binomial-theorem",
+    "insight": "Add the same power with a minus sign.",
+    "check": "247.935 + 0.065 = 248.",
+    "diagnostic": {
+      "question": "Which step in finding the ceiling needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Partner",
+          "task": "Which similar number removes the square roots?"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "What is the sum of both fourth powers?",
+          "card": "binomial-theorem"
+        },
+        "carelessness": {
+          "label": "Size",
+          "task": "How large is the partner?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ceiling of (sqrt 5 + sqrt 3)^2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-local-individual-1": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write both ends as squares.",
+    "check": "25^2 = 625 and 32^2 = 1024.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "Write 5^4 and 4^5 as squares.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many integers are between the roots?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many k have 4^3 <= k^2 <= 3^4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-local-individual-3": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Each set of four numbers has one increasing order.",
+    "check": "15/1296 = 0.0116.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sets",
+          "task": "How many increasing orders does a set of four numbers have?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "Divide by the number of all results.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for three rolls?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-local-individual-5": {
+    "practiceCard": "partial-fractions",
+    "insight": "Split each term into a difference.",
+    "check": "The first five terms: 0.3333 + 0.125 + 0.0667 + 0.0417 + 0.0286 = 0.595.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "Write a term as a difference of two fractions.",
+          "card": "partial-fractions"
+        },
+        "recognition": {
+          "label": "Cancel",
+          "task": "Which parts are left?",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 1/(1*4) + 1/(2*5) + 1/(3*6) + ...?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-local-individual-7": {
+    "practiceCard": "floor-basics",
+    "insight": "Cut the region into layers of height 1.",
+    "check": "15.5 + 14 + 11.5 + 8 + 4.5 + 2 + 0.5 = 56. The average height is 3.5.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Layers",
+          "task": "Over which points does the layer number k stand?",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Areas",
+          "task": "Find the areas for k = 1 to 7.",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the areas."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the volume with 2 in place of 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-arml-local-individual-9": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Find a multiple of 7 and a multiple of 11 that are close together.",
+    "check": "20 times 21 times 22 = 9240 = 77 times 120.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors",
+          "task": "Which primes must the product contain?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Close",
+          "task": "Which multiples of 7 and 11 differ by at most 2?"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "Take the smallest product with them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is n for the product 21 * 22 * 23?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-local-individual-1": {
+    "practiceCard": "only-even-prime",
+    "insight": "One of the primes must be even.",
+    "check": "2 + 5 + 43 = 50.",
+    "diagnostic": {
+      "question": "Which step in finding the largest p needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parity",
+          "task": "Can all three primes be odd?",
+          "card": "only-even-prime"
+        },
+        "recognition": {
+          "label": "Largest",
+          "task": "Which prime below 48 leaves a prime?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest p for the sum 40?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-local-individual-3": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Work out the first terms.",
+    "check": "72, 12, 6, 4, 3, 2, 2, ...: 97 + 30 = 127.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divisors",
+          "task": "How many divisors does 72 have?",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "Go on",
+          "task": "When does the sequence stop changing?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the first ten terms?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-local-individual-7": {
+    "practiceCard": "log-rules",
+    "insight": "Find the numbers where f changes.",
+    "check": "f(16): 4, 2, 1. So only 4 and 2 are larger than 1, and f(16) = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Steps",
+          "task": "For which n are one, two or three steps larger than 1?",
+          "card": "log-rules"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many n have each value?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add up."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(65537)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-arml-local-individual-10": {
+    "practiceCard": "floor-basics",
+    "insight": "Only the two floors a and b matter at first.",
+    "check": "a = 2, b = 3: x = 2.72 gives 20.1, y = 3.7 gives 13.7. The sum is 5.",
+    "diagnostic": {
+      "question": "Which step in finding all sums needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bounds",
+          "task": "Between which powers does x^b lie?",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "First condition",
+          "task": "Which a does each b allow?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Second condition",
+          "task": "Which pairs also fit the other condition?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which x and y belong to a = 1, b = 13?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-local-individual-1": {
+    "practiceCard": "abs-value-graphing",
+    "insight": "Find the corners: there one absolute value is 0.",
+    "check": "The shoelace formula for (1,0), (2,2), (-1,0), (-2,-2): |2 + 2 + 2 + 2|/2 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corners",
+          "task": "Where is one of the absolute values 0?",
+          "card": "abs-value-graphing"
+        },
+        "recognition": {
+          "label": "Shape",
+          "task": "Which shape do the corners make?"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Cut it along the x-axis.",
+          "card": "shoelace-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area for 2|x - y| + |y| <= 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-local-individual-2": {
+    "practiceCard": "divisibility-rules",
+    "insight": "A multiple of 225 is a multiple of 25 and of 9.",
+    "check": "2014425/225 = 8953 and 2014875/225 = 8955.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "Which two rules replace the rule for 225?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Last digits",
+          "task": "Which B are possible?"
+        },
+        "carelessness": {
+          "label": "Digit sum",
+          "task": "Which A fits each B?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is 2015550 a multiple of 225?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-local-individual-4": {
+    "practiceCard": "trig-area",
+    "insight": "Write both areas with the sine of the angle.",
+    "check": "sin 120 = sin 60 = 0.866.",
+    "diagnostic": {
+      "question": "Which step in finding theta needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Areas",
+          "task": "Write both areas with two sides and the angle.",
+          "card": "trig-area"
+        },
+        "recognition": {
+          "label": "Double angle",
+          "task": "Solve sin 2 theta = sin theta.",
+          "card": "double-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is OW + CW divided by 2014?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-local-individual-6": {
+    "practiceCard": "conjugate-root-theorems",
+    "insight": "Put the root into the equation.",
+    "check": "The roots are 2 - i, 2 + i and -4: the products of two add to 5 - 16 = -11.",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers",
+          "task": "Work out the square and the cube of 2 - i."
+        },
+        "recognition": {
+          "label": "Parts",
+          "task": "What must the real part be?",
+          "card": "conjugate-root-theorems"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the third root?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-local-individual-7": {
+    "practiceCard": "estimating-answers",
+    "insight": "Find the size of N, then its last digit.",
+    "check": "43^2 = 1849 and 1849^3 = 6321363049.",
+    "diagnostic": {
+      "question": "Which step in finding N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Size",
+          "task": "Between which tens is N?",
+          "card": "estimating-answers"
+        },
+        "recognition": {
+          "label": "Last digit",
+          "task": "Which last digits give a 9?",
+          "card": "last-digit-patterns"
+        },
+        "carelessness": {
+          "label": "Choose",
+          "task": "Compare with 45^6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the last digit of 47^6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-arml-local-individual-9": {
+    "practiceCard": "casework-method",
+    "insight": "Work backwards from the last round.",
+    "check": "32/256 + 96/256 + 54/256 = 182/256.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Last round",
+          "task": "What is the chance with one round left?"
+        },
+        "recognition": {
+          "label": "Round before",
+          "task": "What is the chance with two rounds left?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "First flip",
+          "task": "How likely is each number of heads?",
+          "card": "binomial-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability with only two rounds?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
