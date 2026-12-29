@@ -11593,4 +11593,63 @@
     return planeFig({ pts: { A, B, C, D, E, F, P }, polys: [["A B C", DIM]], segs: [["A", "D", FNT, 1.4], ["B", "E", DIM, 1.6], ["C", "F", FNT, 1.4], ["A", "P", ACC, 2], ["C", "P", ACC, 2]], mark: ["P"], place: { D: [-3, 18], P: [-9, -7] }, lens: [["A", "P", "42", 1, 12], ["A", "F", "28", 1, 12], ["F", "B", "35", 1, 12], ["B", "D", "45", 1, 14]],
       cap: "The altitudes and the point P on BE.", ok: eq(dist(P, C), 14) }, 420, 330, 30);
   })();
+
+  PROB["2015-pumac-division-a-geometry-1"] = PROB["2015-pumac-division-b-geometry-3"] = (() => {
+    const O = [0, 0], pts = { O }; for (let i = 0; i < 12; i++) pts["V" + i] = onC(O, 4, 30 * i - 15);
+    const v = Array.from({ length: 12 }, (_, i) => "V" + i);
+    return planeFig({ pts, quiet: v, circles: [[O, 4, FNT, 1.6]], polys: [[v.join(" "), DIM], ["O V2 V3", ACC, ACCS]], segs: v.map(n => ["O", n, FNT, 1]).concat([["O", "V2", ACC, 1.8], ["O", "V3", ACC, 1.8]]), mark: ["O"], place: { O: [-12, 14] }, arcs: [["O", "V2", "V3", 26, "30°"]], lens: [["O", "V2", "4", -1, 11], ["O", "V3", "4", 1, 11]],
+      cap: "The dodecagon in the circle, cut into 12 equal triangles.", ok: eq(12 * 0.5 * 16 * Math.sin(Math.PI / 6), 48) }, 420, 360, 24);
+  })();
+
+  PROB["2015-pumac-division-a-geometry-2"] = PROB["2015-pumac-division-b-geometry-4"] = (() => {
+    const O = [0, 0], q = Math.sqrt(3), pts = { P: O, A: [-1, 1], B: [1, 1], C: [1, -1], D: [-1, -1], U: [-1, 2.45], V: [1, 2.45], K: [-1, q], L: [1, q] };
+    const reach = at => poly([[-1, 1], ...Array.from({ length: 31 }, (_, i) => at2(120 - 2 * i)), [1, 1]].map(at), ACC, 1.8, ACCS), at2 = a => onC(O, 2, a);
+    return planeFig({ pts, quiet: ["A", "B", "C", "D", "U", "V", "K", "L"], segs: [["A", "U", DIM, 1.6], ["B", "V", DIM, 1.6], ["P", "K", ACC, 1.6, "5 4"], ["P", "L", ACC, 1.6, "5 4"]], polys: [["A B C D", DIM, "none", 2]], mark: ["P"], place: { P: [0, 18] }, arcs: [["P", "K", "L", 22, "60°"]], lens: [["P", "K", "2", 1, 11], ["P", "L", "2", -1, 11]],
+      more: at => [reach(at), txt(add(at([1, -0.6]), [40, 4]), "top face", DIM, 12), txt(add(at([1, 2.15]), [40, 4]), "side face", DIM, 12)], cap: "One side face, unfolded next to the top face. The leash reaches the shaded part of it.", ok: eq(Math.hypot(1, q), 2) }, 420, 380, 24);
+  })();
+
+  PROB["2015-pumac-division-a-geometry-3"] = PROB["2015-pumac-division-b-geometry-5"] = (() => {
+    const O = [0, 0], A = onC(O, 5, 195), B = onC(O, 5, 75), C = onC(O, 5, 35), D = onC(O, 5, -5), c = add(C, add(norm(sub(B, C)), norm(sub(D, C)))), P = lineInt(C, c, A, D);
+    return planeFig({ pts: { A, B, C, D, P }, circles: [[O, 5]], polys: [["A B C D", DIM]], segs: [["C", "P", ACC, 2], ["B", "P", GLD, 1.8]], mark: ["P"], place: { P: [0, 18] }, arcs: [["A", "D", "B", 26, "40°"], ["D", "C", "A", 20, "80°"], ["C", "B", "P", 16, "70°"], ["C", "P", "D", 20, "70°"]],
+      cap: "CP bisects the angle BCD.", ok: eq(Math.acos(dot2(sub(B, P), sub(D, P))) * 180 / Math.PI, 60) }, 420, 380, 30);
+    function dot2(a, b) { return (a[0] * b[0] + a[1] * b[1]) / Math.hypot(...a) / Math.hypot(...b); }
+  })();
+
+  PROB["2015-pumac-division-a-geometry-4"] = PROB["2015-pumac-division-b-geometry-6"] = (() => {
+    const r = (Math.sqrt(6) - 1) / 10, h = Math.sqrt(6) / 3, R = 1 / Math.sqrt(3), base = [205, 325, 85].map(a => [...onC([0, 0], R, a), -h / 4]), V = [...base, [0, 0, 3 * h / 4]], s = 1 - 2 * Math.sqrt(6) * r, C = V.map(v => v.map(x => x * s));
+    const e = 0.3, k = 330, pj = ([x, y, z]) => [210 + k * x, 208 - k * (z * Math.cos(e) + y * Math.sin(e))], W = V.map(pj), c = C.map(pj), hid = (i, j) => i === 2 || j === 2;
+    const pairs = [[0, 1], [0, 2], [1, 2], [0, 3], [1, 3], [2, 3]];
+    return wrap(420, 390, [...pairs.map(([i, j]) => seg(W[i], W[j], DIM, hid(i, j) ? 1.4 : 2, hid(i, j) ? "5 4" : "")), ...[2, 0, 1, 3].map(i => circ(c[i], r * k, FNT, 1.6, i === 2 ? "none" : ACCS)),
+      ...pairs.map(([i, j]) => seg(c[i], c[j], ACC, hid(i, j) ? 1.2 : 1.8, hid(i, j) ? "4 4" : "")), ...c.map(p => dot(p, ACC, 3)), cap(420, 390, "The four centers are the corners of a smaller tetrahedron with the edge 2r." + MM(eq(s, 2 * r)))]);
+  })();
+
+  PROB["2015-pumac-division-a-geometry-8"] = (() => {
+    const [A, B, C] = triABC(46 / 7, 10, 8), I = incenterOf(A, B, C), D = foot(I, B, C), E = foot(I, C, A), F = foot(I, A, B), P = secondHit(I, D, A), t = add(P, perp(sub(P, I))), M = lineInt(P, t, A, B), N = lineInt(P, t, A, C), Q = lineInt(A, D, E, F);
+    return planeFig({ pts: { A, B, C, D, E, F, P, M, N, Q }, circles: [[I, dist(I, D)]], polys: [["A B C", DIM]], segs: [["A", "D", FNT, 1.6], ["E", "F", FNT, 1.6], ["M", "N", ACC, 2]], mark: ["P", "M", "N"], place: { D: [0, 18], E: [13, 2], F: [-12, 2], P: [-10, -5], M: [-13, 0], N: [13, -2], Q: [-10, 15] },
+      cap: "MN touches the incircle at P, and Q is the crossing of AD and EF.", ok: Math.abs(dist(A, N) - 4) < 1e-3 && Math.abs(dist(A, M) - 40 / 9) < 1e-3 }, 420, 440, 30);
+  })();
+
+  PROB["2014-pumac-division-a-geometry-3"] = PROB["2014-pumac-division-b-geometry-4"] = (() => {
+    const O = [0, 0], B = [-9, -12], C = [9, -12], M = [0, -12], A = onC(O, 15, 60), G = mul(add(add(A, B), C), 1 / 3), H = [0, A[1]];
+    return planeFig({ pts: { A, B, C, O, M, G, H }, quiet: ["H"], circles: [[O, 15]], polys: [["A B C", DIM], ["O M G", ACC, ACCS]], segs: [["O", "A", DIM, 1.8], ["A", "M", DIM, 1.6], ["O", "H", FNT, 1.2, "4 4"], ["H", "A", FNT, 1.2, "4 4"]], right: [["M", "C", "O"], ["H", "O", "A"]], mark: ["O", "G"], place: { M: [0, 18], O: [-12, 2], G: [13, 6] }, arcs: [["O", "H", "A", 24, "30°"]], lens: [["O", "M", "12", 1, 12], ["O", "A", "15", -1, 13], ["B", "M", "9", -1, 12]],
+      cap: "The triangle OMG is a third of the triangle OMA.", ok: eq(dist(O, B), 15) && eq(Math.abs(M[0] * G[1] - M[1] * G[0]) / 2, 15) }, 420, 400, 30);
+  })();
+
+  PROB["2014-pumac-division-a-geometry-5"] = PROB["2014-pumac-division-b-geometry-6"] = (() => {
+    const A = [0, 0], N = [5, 0], B = [10, 0], H = [7.5, 0], K = [5, Math.sqrt(39)], M = mul(K, 14 / 8), C = sub(mul(M, 2), B), I = mul(K, 1.5), D = lineInt(B, K, A, C), L = [M[0], 0];
+    return planeFig({ pts: { A, B, C, D, H, I, K, L, M, N }, polys: [["A B C", DIM]], segs: [["A", "M", ACC, 2], ["B", "D", DIM, 1.6], ["C", "H", DIM, 1.6], ["K", "N", FNT, 1.4, "5 4"], ["M", "L", FNT, 1.4, "5 4"]], right: [["N", "B", "K"], ["H", "B", "C"], ["L", "B", "M"]], mark: ["I", "K", "M"], place: { B: [12, 6], N: [0, 18], H: [0, 18], L: [0, 18], K: [-12, -2], I: [-11, -3], M: [12, -3] }, lens: [["A", "K", "8", 1, 12], ["K", "B", "8", -1, 11]],
+      cap: "The perpendiculars from K, I and M to AB are parallel.", ok: eq(dist(A, K), 8) && eq(dist(B, K), 8) && eq(dist(K, M), 6) && eq(dist(A, I), 12) }, 420, 470, 30);
+  })();
+
+  PROB["2014-pumac-division-a-geometry-8"] = PROB["2014-pumac-division-b-geometry-8"] = (() => {
+    const O = [0, 0], g = a => [7 * Math.cos(a), 7 * Math.sin(a)], A = g(-35.197), B = g(70.958), C = g(0.25744), D = g(0), E = lineInt(A, B, C, D), F = lineInt(D, A, C, B), X = foot(F, O, E);
+    return planeFig({ pts: { A, B, C, D, E, F, O, X }, quiet: ["X"], circles: [[O, 7]], segs: [["A", "E"], ["D", "E"], ["A", "F"], ["B", "F"], ["O", "E", ACC, 1.8], ["O", "F", ACC, 1.8], ["F", "X", GLD, 1.8, "5 4"]], right: [["X", "O", "F"]], mark: ["O"], more: at => [txt(add(at(lerp(O, F, 0.35)), [0, 18]), "14", DIM, 12)], lens: [["O", "E", "13", 1, 12], ["O", "X", "49/13", -1, 20]],
+      cap: "The line through F perpendicular to OE is the polar of E.", ok: Math.abs(dist(O, E) - 13) < 0.02 && Math.abs(dist(O, F) - 14) < 0.02 && Math.abs(dist(O, X) - 49 / 13) < 0.02 }, 420, 420, 30);
+  })();
+
+  PROB["2014-pumac-division-b-geometry-3"] = (() => {
+    const [A, B, C] = triABC(9, 7, 7.8), D = lerp(A, B, 1 / 3), E = lerp(A, C, 1 / 3), P = lineInt(B, E, C, D);
+    return planeFig({ pts: { A, B, C, D, E, P }, polys: [["A B C", DIM], ["B P C", ACC, ACCS, 1.6]], segs: [["B", "E", DIM, 1.8], ["C", "D", DIM, 1.8], ["A", "P", FNT, 1.4, "5 4"]], mark: ["P"], place: { P: [0, 18] }, more: at => [[mul(add(add(B, P), C), 1 / 3), "12", 14], [mul(add(add(B, P), D), 1 / 3), "x", 4], [mul(add(add(C, P), E), 1 / 3), "x", 4], [mul(add(add(A, P), D), 1 / 3), "u", 4], [mul(add(add(A, P), E), 1 / 3), "v", 4]].map(([p, s, d]) => txt(add(at(p), [0, d]), s, DIM, 13)),
+      cap: "The five parts of the triangle. The broken line AP cuts the quadrilateral into u and v.", ok: eq(dist(B, P), 3 * dist(P, E)) }, 420, 310, 28);
+  })();
 })();

@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Solutions on their own page: PUMaC 2013 to 2015 (Claude, 2026-12-29; asked for by the owner).** 52 PUMaC problems of 2013 to 2015 (with their copies in the other division) that were solved only in a textbook now have a solution, a follow-up for mistakes and a register entry on their own page, and 9 geometry problems have a new figure.
+
 **AHSME 1982 to 1994: solutions on the problem pages (Claude, 2026-12-28; asked for by the owner).** 264 AHSME problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 20 geometry problems got a figure. No answer and no rating changed.
 
 **Solutions on their own page: PUMaC 2016 to 2019 (Claude, 2026-12-28; asked for by the owner).** Most PUMaC problems of 2016 to 2019 that were solved only in a textbook now have a solution, a follow-up for mistakes and a register entry on their own page, and 11 geometry problems have a new figure.
