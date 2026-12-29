@@ -12488,28 +12488,38 @@
   },
   "2002-cayley-contest-22": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "75 has the odd divisors 1, 3, 5, 15, 25, 75; one of the six ways is 75 alone, so 5 remain (E).",
-    "sources": [],
+    "verification": "A computer listed all sums: 5.",
     "ratingReview": {
       "previous": 600,
       "elo": 1650,
       "reason": "600 to 1650. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2017-cayley-contest-25": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Pairs of consecutive prime powers with x + 1 ≤ n ≤ 2x − 1: x = 31 gives 50 to 61 (12), x = 127 gives 128 to 253 (126), x = 256 gives 257 to 511 (255); 393 (A).",
-    "sources": [],
+    "verification": "A computer tested the definition for n from 3 to 79, and the rule with prime powers up to 2017: 393.",
     "ratingReview": {
       "previous": 1200,
       "elo": 2450,
       "reason": "1200 to 2450. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2004-fermat-contest-15": {
@@ -171012,6 +171022,4026 @@
       "previous": 2300,
       "elo": 2300,
       "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-cayley-contest-6": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 8 · 21 = 168.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-cayley-contest-7": {
+    "subject": "algebra",
+    "verification": "Checked by hand: √256 = 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-cayley-contest-11": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 2025 + 91 = 2116.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-cayley-contest-14": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: the four groups make 200.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-cayley-contest-17": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 5 · 20 = 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-cayley-contest-22": {
+    "subject": "number theory",
+    "verification": "A computer tested all numbers from 2401 to 2599: 11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2025/2025CayleyContest.html"
+    ],
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-cayley-contest-23": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 24 + 16 + 12 + 44 = 96.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2025/2025CayleyContest.html"
+    ],
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-cayley-contest-3": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the angle sum.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-cayley-contest-7": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 0.1667 + 0.3333 = 0.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-cayley-contest-8": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 128 · 128 = 16384.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-cayley-contest-16": {
+    "subject": "algebra",
+    "verification": "Checked by hand: √(1/64) = 1/8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-cayley-contest-17": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: 4 · 5 · 5 · 5 = 500.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-cayley-contest-18": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the point (2, 5) is on the new line.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: One point is enough to find the new line"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-cayley-contest-22": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 1.2 < 2 and 50 < 50.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: Only the slopes to the two endpoints are needed"
+    },
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2024/2024CayleyContest.html"
+    ],
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2024-cayley-contest-24": {
+    "subject": "number theory",
+    "verification": "A computer listed the values: 92.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2023-cayley-contest-10": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: 10/32 = 5/16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2023-cayley-contest-11": {
+    "subject": "number theory",
+    "verification": "Checked by hand for all five choices.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2023-cayley-contest-13": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 119² = 14161.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2023-cayley-contest-18": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 1620 + 1300 = 2920.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2023-cayley-contest-21": {
+    "subject": "number theory",
+    "verification": "Checked by hand: the six divisors make 93.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2023/2023CayleyContest.html"
+    ],
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2023-cayley-contest-24": {
+    "subject": "combinatorics",
+    "verification": "A computer followed all games: 7/16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2023/2023CayleyContest.html"
+    ],
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2023-cayley-contest-25": {
+    "subject": "number theory",
+    "verification": "A computer counted all sets: 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2023/2023CayleyContest.html"
+    ],
+    "ratingReview": {
+      "previous": 2220,
+      "elo": 2220,
+      "reason": "Keep 2220: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-cayley-contest-2": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 7 · 17 = 119.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-cayley-contest-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand on the printed graph: 0 to 3 and 8 to 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-cayley-contest-8": {
+    "subject": "number theory",
+    "verification": "Checked by hand with all four rectangles.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-cayley-contest-9": {
+    "subject": "algebra",
+    "verification": "Checked by hand: (3 + 5)/(3 − 5) = −4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-cayley-contest-11": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 60 g cost 1.80 dollars.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-cayley-contest-14": {
+    "subject": "combinatorics",
+    "verification": "A computer counted: 280.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-cayley-contest-17": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: 5 shirts in two colours are at least 3 + 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-cayley-contest-20": {
+    "subject": "number theory",
+    "verification": "A computer tried all n up to 399: the smallest sum is 720.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-cayley-contest-21": {
+    "subject": "number theory",
+    "verification": "A computer listed the solutions: y = 71, 51, 31, 11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2022/2022CayleyContest.html"
+    ],
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-cayley-contest-24": {
+    "subject": "geometry",
+    "verification": "Checked by hand in two ways: with the triangle and with the side of the hexagon.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2022/2022CayleyContest.html"
+    ],
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-cayley-contest-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = −1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 670,
+      "elo": 670,
+      "reason": "Keep 670: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-cayley-contest-9": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 16 = 8 · 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-cayley-contest-14": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the new line y = −2x − 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: Only one point is reflected"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-cayley-contest-16": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 5 · 9 = 45.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 950,
+      "elo": 950,
+      "reason": "Keep 950: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-cayley-contest-20": {
+    "subject": "number theory",
+    "verification": "A computer counted: 113.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-cayley-contest-23": {
+    "subject": "combinatorics",
+    "verification": "A computer added all pairs: 55 of 441.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-cayley-contest-12": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 1 + 3 + 7 = 11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-cayley-contest-13": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 8² = 64 = 2⁶ fits the same rule.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-cayley-contest-17": {
+    "subject": "number theory",
+    "verification": "Checked by hand: all three products are 200.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-cayley-contest-19": {
+    "subject": "number theory",
+    "verification": "A computer listed the scores: 6 are missing.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-cayley-contest-20": {
+    "subject": "number theory",
+    "verification": "A computer counted: 2625.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-cayley-contest-22": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 3 · QR = 4 · 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-cayley-contest-23": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all arrangements: 254.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-cayley-contest-24": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 200 − 141.42 = 58.58.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-cayley-contest-25": {
+    "subject": "number theory",
+    "verification": "A computer tested all n up to 20 000: 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2140,
+      "elo": 2140,
+      "reason": "Keep 2140: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-cayley-contest-6": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the point (0, 4).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: Only the number at the end of the equation changes"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-cayley-contest-13": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 663 + 792 + 587 = 2042.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-cayley-contest-14": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand with the full grid.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-cayley-contest-17": {
+    "subject": "geometry",
+    "verification": "Checked by hand in two ways: 150.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-cayley-contest-19": {
+    "subject": "algebra",
+    "verification": "Checked by hand: the four powers make 4180.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-cayley-contest-21": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 102 564 · 4 = 410 256.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-cayley-contest-22": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all ways: 0 with three buses, 216 with four.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-cayley-contest-24": {
+    "subject": "number theory",
+    "verification": "A computer listed the products: 85.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-cayley-contest-8": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 2 · 3 + 1 = 7 and 4 · 3 − 5 = 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: The condition is only that two heights are equal"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-cayley-contest-13": {
+    "subject": "number theory",
+    "verification": "Checked by hand: x = 0, −2, 2, −4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-cayley-contest-16": {
+    "subject": "algebra",
+    "verification": "Checked by hand in two ways: 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-cayley-contest-17": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = −3, y = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-cayley-contest-21": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all fillings: 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-cayley-contest-22": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 10 + 3 + 1 = 14 and 6 + 1 = 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-cayley-contest-24": {
+    "subject": "combinatorics",
+    "verification": "A computer found the smallest n: 1413.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-cayley-contest-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 25 · 12 = 300.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-cayley-contest-13": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 825 + 825 + 25 = 1675.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-cayley-contest-16": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 30, y = 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-cayley-contest-17": {
+    "subject": "number theory",
+    "verification": "A computer tried all factorings: 52.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-cayley-contest-18": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 42 − 24 + 1 = 19.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-cayley-contest-21": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand with an example for x = 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-cayley-contest-24": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the sequences: 42.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-cayley-contest-6": {
+    "subject": "geometry",
+    "verification": "Checked by hand: (9 − 7)/(3 − 2) = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: The slope gives one equation"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-cayley-contest-9": {
+    "subject": "algebra",
+    "verification": "Checked by hand: the eleventh number is 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-cayley-contest-10": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand in two ways: 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-cayley-contest-13": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 5/24 is about 0.208.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-cayley-contest-14": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 100 + 2 · 10 = 120.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-cayley-contest-15": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 5 · 2016 = 10080.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-cayley-contest-22": {
+    "subject": "algebra",
+    "verification": "Checked by hand with rounded numbers.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-cayley-contest-25": {
+    "subject": "combinatorics",
+    "verification": "A computer repeated the table: 199 776.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-cayley-contest-12": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 3/2 · (−2) = −3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: Only the slope is needed"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-cayley-contest-13": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: 17 + 8 + 11 = 36.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-cayley-contest-19": {
+    "subject": "number theory",
+    "verification": "A computer counted: 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-cayley-contest-20": {
+    "subject": "number theory",
+    "verification": "Checked by hand: n = −2 gives 32 and n = 3 gives 243.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-cayley-contest-21": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 3, 11 and 15 give the averages 6, 8 and 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-cayley-contest-23": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: 3.5 of 10 hours.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-cayley-contest-24": {
+    "subject": "combinatorics",
+    "verification": "A computer counted: 5, 36 and 180.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-cayley-contest-3": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the angle sum.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-cayley-contest-7": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 1.2 · 1.5 = 1.8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-cayley-contest-10": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the input 40.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-cayley-contest-18": {
+    "subject": "number theory",
+    "verification": "A computer tested all a: only a = 5, b = 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-cayley-contest-20": {
+    "subject": "number theory",
+    "verification": "A computer tested all four-digit numbers: only 1471.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-cayley-contest-21": {
+    "subject": "geometry",
+    "verification": "Checked by hand on the printed figure.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-cayley-contest-22": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 120 orders: 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-cayley-contest-23": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: 2 · 60/360 = 1/3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-cayley-contest-24": {
+    "subject": "number theory",
+    "verification": "A computer tested all n up to 100: 11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-cayley-contest-4": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 3 · 74 = 222.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-cayley-contest-7": {
+    "subject": "algebra",
+    "verification": "Checked by hand: both sides are 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-cayley-contest-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 1/3 + 1/6 = 1/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-cayley-contest-9": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the sides are 5, 12 and 13.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-cayley-contest-14": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: 1023 + 2187 = 3210.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-cayley-contest-16": {
+    "subject": "number theory",
+    "verification": "A computer calculated the difference: it ends in 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-cayley-contest-17": {
+    "subject": "geometry",
+    "verification": "Checked by hand: every part of PQ and PR is used once.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-cayley-contest-18": {
+    "subject": "number theory",
+    "verification": "A computer tested all two-digit numbers: 15, 21, 35.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-cayley-contest-21": {
+    "subject": "number theory",
+    "verification": "A computer tested all digits: only 8, 9, 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-cayley-contest-24": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 4608 − 2592 = 2016.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2140,
+      "elo": 2140,
+      "reason": "Keep 2140: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2012-cayley-contest-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2012-cayley-contest-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 2 · 3 · 4 = 24 and 3 · 4 · 5 = 60.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2012-cayley-contest-9": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: the four groups make 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2012-cayley-contest-13": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 9 · 55 = 495.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2012-cayley-contest-14": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the angle sum.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2012-cayley-contest-18": {
+    "subject": "algebra",
+    "verification": "Checked by hand: the five integers make 2012.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2012-cayley-contest-20": {
+    "subject": "number theory",
+    "verification": "A computer tested all smaller numbers: 25569.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2012-cayley-contest-21": {
+    "subject": "number theory",
+    "verification": "A computer tested all pairs: only x = 23, y = 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2012-cayley-contest-25": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 2 · 5 = 10 has the digit sum 1 = 10 − 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2011-cayley-contest-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2011-cayley-contest-7": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2011-cayley-contest-13": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 1481 + 4451 = 5932.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2011-cayley-contest-16": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: 7 gumballs without 3 of one colour are possible.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2011-cayley-contest-18": {
+    "subject": "number theory",
+    "verification": "A computer tested all x: the remainder is always 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2011-cayley-contest-19": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the angle sum.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2011-cayley-contest-20": {
+    "subject": "number theory",
+    "verification": "A computer tested all n up to 100: 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2011-cayley-contest-21": {
+    "subject": "algebra",
+    "verification": "A computer solved the system: x = 2/3, y = 1/6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2011-cayley-contest-25": {
+    "subject": "combinatorics",
+    "verification": "A computer simulated 400 000 pairs: 0.437, and 7/16 = 0.4375.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2140,
+      "elo": 2140,
+      "reason": "Keep 2140: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-cayley-contest-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 1/2.667 = 0.375.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-cayley-contest-9": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the x-intercepts are −1, −8, 4, −2 and 4/3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: Only the two intercepts of each line are compared"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-cayley-contest-11": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 15 · 16 = 240.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-cayley-contest-14": {
+    "subject": "number theory",
+    "verification": "A computer tested all pairs: 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-cayley-contest-17": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 24, 25, 30, 33 and 35 fit the picture.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-cayley-contest-18": {
+    "subject": "geometry",
+    "verification": "Checked by hand with x = 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-cayley-contest-19": {
+    "subject": "combinatorics",
+    "verification": "A computer counted: 350.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-cayley-contest-20": {
+    "subject": "algebra",
+    "verification": "A computer compared the numbers for n = 15 and n = 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-cayley-contest-21": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the visible parts are a rectangle and a trapezoid, and together with the triangle 32 they make 136.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-cayley-contest-24": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: 100/1764 = 25/441.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2010-cayley-contest-25": {
+    "subject": "number theory",
+    "verification": "A computer added all powers: the last digit is 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-cayley-contest-8": {
+    "subject": "number theory",
+    "verification": "Checked by hand with 1 · 2 · 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-cayley-contest-11": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 150 + 30 = 180.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-cayley-contest-14": {
+    "subject": "number theory",
+    "verification": "A computer tested all sums: 19.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-cayley-contest-19": {
+    "subject": "combinatorics",
+    "verification": "A computer counted: 272.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2009-cayley-contest-22": {
+    "subject": "algebra",
+    "verification": "Checked by hand with a = 2.5, b = 0.5, c = 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-cayley-contest-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-cayley-contest-5": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 6 · 8714 = 52 284.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-cayley-contest-9": {
+    "subject": "number theory",
+    "verification": "Checked by hand: the choices give 45, 45.5, 90, 5 and 72.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-cayley-contest-10": {
+    "subject": "algebra",
+    "verification": "Checked by hand on the printed graph.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-cayley-contest-11": {
+    "subject": "number theory",
+    "verification": "A computer listed all pairs: only d = 4, q = 9 fits.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-cayley-contest-15": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 37 · 15 = 555.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-cayley-contest-16": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the angle sums.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-cayley-contest-18": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 22 + 66 + 12 = 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-cayley-contest-22": {
+    "subject": "number theory",
+    "verification": "A computer added all numbers: the digit sum is 58.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2008-cayley-contest-25": {
+    "subject": "combinatorics",
+    "verification": "A computer calculated the average: 392.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2140,
+      "elo": 2140,
+      "reason": "Keep 2140: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2007-cayley-contest-10": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 2 · 10 + 4 = 24 and 2 · 24 + 4 = 52.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2007-cayley-contest-13": {
+    "subject": "geometry",
+    "verification": "Checked by hand in two ways: 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2007-cayley-contest-14": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2007-cayley-contest-17": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: both cases for the speaker give different types.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2007-cayley-contest-20": {
+    "subject": "algebra",
+    "verification": "Checked by hand: n = 9 gives equality, so 8 is the largest.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2007-cayley-contest-21": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: the nine matches TP, TQ, TR, TS, TW, SQ, SR, SW, RW fit all numbers.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2007-cayley-contest-22": {
+    "subject": "number theory",
+    "verification": "Checked by hand with all six divisors.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2007-cayley-contest-24": {
+    "subject": "number theory",
+    "verification": "Checked by hand: the three factorings give 1337, 1777 and 1781 numbers.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2006-cayley-contest-7": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2006-cayley-contest-10": {
+    "subject": "algebra",
+    "verification": "Checked by hand in two ways: 84.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2006-cayley-contest-11": {
+    "subject": "geometry",
+    "verification": "Checked by hand in two ways: 54.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2006-cayley-contest-14": {
+    "subject": "algebra",
+    "verification": "Checked by hand for all five expressions.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2006-cayley-contest-15": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 397 · 83 = 32 951.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2006-cayley-contest-21": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 1 + 6/19 = 25/19.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2006-cayley-contest-22": {
+    "subject": "number theory",
+    "verification": "A computer tested all numbers: 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2006-cayley-contest-24": {
+    "subject": "combinatorics",
+    "verification": "A computer listed the losing piles up to 39.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2005-cayley-contest-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand with a = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2005-cayley-contest-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2005-cayley-contest-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand: −12/8 = −3/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2005-cayley-contest-14": {
+    "subject": "number theory",
+    "verification": "A computer tested all x: 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2005-cayley-contest-15": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand on the printed figure.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2005-cayley-contest-17": {
+    "subject": "algebra",
+    "verification": "Checked by hand: both are 10³⁰⁰.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2005-cayley-contest-19": {
+    "subject": "geometry",
+    "verification": "Checked by hand: √585 is about 24.19.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2005-cayley-contest-21": {
+    "subject": "number theory",
+    "verification": "A computer tested all a: 5 combinations.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2005-cayley-contest-24": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the height 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2005-cayley-contest-25": {
+    "subject": "number theory",
+    "verification": "A computer tested all a up to 100: the sum is 620.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2140,
+      "elo": 2140,
+      "reason": "Keep 2140: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2004-cayley-contest-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 17, y = 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2004-cayley-contest-9": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 34² = 1156.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2004-cayley-contest-15": {
+    "subject": "geometry",
+    "verification": "Checked by hand with x = 20 and y = 60.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2004-cayley-contest-16": {
+    "subject": "combinatorics",
+    "verification": "A computer counted: 9 of 36.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2004-cayley-contest-17": {
+    "subject": "algebra",
+    "verification": "Checked by hand with 8 and 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2004-cayley-contest-18": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all ways: at most 9 edges.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2004-cayley-contest-25": {
+    "subject": "number theory",
+    "verification": "A computer tested all x: 44, 50, 60.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2003-cayley-contest-3": {
+    "subject": "number theory",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 620,
+      "elo": 620,
+      "reason": "Keep 620: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2003-cayley-contest-9": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 2/5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2003-cayley-contest-11": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 1 111 111 000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2003-cayley-contest-15": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the angle sum.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2003-cayley-contest-16": {
+    "subject": "algebra",
+    "verification": "Checked by hand with 2 and 1 in place of 2003 and 2002: 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2003-cayley-contest-18": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 512 − 16 = 496.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2003-cayley-contest-19": {
+    "subject": "number theory",
+    "verification": "A computer tested all numbers: only the digits 3, 5, 6, 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2003-cayley-contest-22": {
+    "subject": "geometry",
+    "verification": "Checked by hand: ABC has the area 300, and 48 + 144 + 2 · 54 = 300.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2003-cayley-contest-23": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 1960 − 360 = 1600.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2003-cayley-contest-24": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all sets: 72.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2003-cayley-contest-25": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the printed angle of 20°.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2002-cayley-contest-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2002-cayley-contest-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the equation of the line.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: Only one step along the line is needed"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2002-cayley-contest-11": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 4 · 8/2 = 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2002-cayley-contest-14": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 14 · 3 = 42.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2002-cayley-contest-15": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand with the list of the five paths.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2002-cayley-contest-16": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 598 · 600 = 358 800.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2002-cayley-contest-17": {
+    "subject": "combinatorics",
+    "verification": "A computer counted: 81.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2002-cayley-contest-19": {
+    "subject": "algebra",
+    "verification": "A computer calculated the number: 74.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2002-cayley-contest-23": {
+    "subject": "geometry",
+    "verification": "Checked by hand in two ways: 960.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2002-cayley-contest-25": {
+    "subject": "geometry",
+    "verification": "A computer tested k from −50 to 50: only −2 and 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: The work is done with the two equations only"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2001-cayley-contest-9": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2001-cayley-contest-11": {
+    "subject": "number theory",
+    "verification": "Checked by hand with N = 49 and N = 109.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2001-cayley-contest-13": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 258 is in both sequences.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2001-cayley-contest-16": {
+    "subject": "algebra",
+    "verification": "A computer tested the integers: 0, 1, 2, 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2001-cayley-contest-17": {
+    "subject": "geometry",
+    "verification": "Checked by hand: PA = √(1 + 4 + 4) = 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2001-cayley-contest-18": {
+    "subject": "number theory",
+    "verification": "A computer tested all 32 numbers: 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2001-cayley-contest-21": {
+    "subject": "geometry",
+    "verification": "Checked by hand with P = (1, 8) and P = (0, 3).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: The line of the midpoints comes from the coordinates alone"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2000-cayley-contest-6": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 9 999 999 998 has the digit sum 89.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2000-cayley-contest-20": {
+    "subject": "number theory",
+    "verification": "Checked by hand with the example.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2000-cayley-contest-25": {
+    "subject": "algebra",
+    "verification": "Checked by hand: both pairs fit both equations.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Keep 1930: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "1999-cayley-contest-2": {
+    "subject": "number theory",
+    "verification": "Checked by hand.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "1999-cayley-contest-13": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 26 · 126 = 3276.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "1999-cayley-contest-14": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: the four numbers make 61.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "1999-cayley-contest-17": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 25558 is smaller than 44555.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "1999-cayley-contest-22": {
+    "subject": "geometry",
+    "verification": "Checked by hand: T is 78.75 from P, and 131.25 + 68.75 = 200.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "1999-cayley-contest-24": {
+    "subject": "algebra",
+    "verification": "Checked by hand: all five values give 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "1998-cayley-contest-7": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 55 + 55 + 70 = 180.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "1998-cayley-contest-11": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 7, y = 12, z = 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "1998-cayley-contest-14": {
+    "subject": "number theory",
+    "verification": "Checked by hand: x = 34 gives y = −2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "1998-cayley-contest-17": {
+    "subject": "number theory",
+    "verification": "Checked by hand: N = 490³.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "1998-cayley-contest-21": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 1, 2 and 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
     }
   },
   "2009-arml-individual-2": {

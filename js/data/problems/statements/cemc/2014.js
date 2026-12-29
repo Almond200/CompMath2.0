@@ -91,7 +91,7 @@ What is the average (mean) number of hamburgers eaten per student?
 What is the perimeter of the resulting figure?
 
 (A) $6\pi+12$  (B) $9\pi+12$  (C) $9\pi+18$  (D) $27\pi+12$  (E) $27\pi+24$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2014/2014CayleyContest.html" },
-"2014-cayley-contest-18": { s: String.raw`At the post office, Sonita bought some 2 stamps and she bought ten times as many 1 stamps as 2 stamps. She also bought some 5 stamps. She did not buy any other stamps. The total value of the stamps that she bought was 100 . How many stamps did Sonita buy in total?
+"2014-cayley-contest-18": { s: String.raw`At the post office, Sonita bought some $\$2$ stamps and she bought ten times as many $\$1$ stamps as $\$2$ stamps. She also bought some $\$5$ stamps. She did not buy any other stamps. The total value of the stamps that she bought was $\$100$. How many stamps did Sonita buy in total?
 
 (A) $66$  (B) $30$  (C) $44$  (D) $63$  (E) $62$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2014/2014CayleyContest.html" },
 "2014-cayley-contest-19": { s: String.raw`Two different numbers are randomly selected from the set $\{-3,-1,0,2,4\}$ and then multiplied together. What is the probability that the product of the two numbers chosen is 0?
