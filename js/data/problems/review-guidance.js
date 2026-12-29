@@ -307634,5 +307634,6907 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2024-fermat-contest-6": {
+    "insight": "Between which integers are the two roots?",
+    "check": "4² = 16 and 7² = 49.",
+    "diagnostic": {
+      "question": "Which step in comparing the roots with integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lower end",
+          "task": "√15 is between 3 and 4."
+        },
+        "recognition": {
+          "label": "Upper end",
+          "task": "√50 is between 7 and 8."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "4, 5, 6, 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for √10 and √90."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-9": {
+    "practiceCard": "inscribed-angle-theorem",
+    "insight": "Which segments in the figure are radii?",
+    "check": "The angle AOB is 130°, and 130° + 50° = 180°.",
+    "diagnostic": {
+      "question": "Which step in seeing the isosceles triangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Radii",
+          "task": "OA = OB, so two angles are 25°."
+        },
+        "carelessness": {
+          "label": "Exterior angle",
+          "task": "Add the two angles.",
+          "card": "inscribed-angle-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle OBC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-10": {
+    "insight": "Which chairs are left for Pedro?",
+    "check": "2 of 4 chairs.",
+    "diagnostic": {
+      "question": "Which step in counting the chairs that are left needs practice?",
+      "choices": {
+        "starting": {
+          "label": "David",
+          "task": "He has the middle chair."
+        },
+        "carelessness": {
+          "label": "Pedro",
+          "task": "Two of the four other chairs are beside David."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability if David sits at the end of the row?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-13": {
+    "insight": "What is the constant term of (x + m)(x + n)?",
+    "check": "1 · (−12), 2 · (−6), 3 · (−4) and 4 · (−3).",
+    "diagnostic": {
+      "question": "Which step in finding the constant term needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Constant term",
+          "task": "mn = −12."
+        },
+        "carelessness": {
+          "label": "Divisors",
+          "task": "Which choice does not divide 12?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the possible values of m + n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-16": {
+    "insight": "Which products can be made in only one way?",
+    "check": "The rows are 7, 2, 4 and 3, 9, 5 and 1, 6, 8.",
+    "diagnostic": {
+      "question": "Which step in finding the numbers in the second row needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First column",
+          "task": "Only 1, 3, 7."
+        },
+        "recognition": {
+          "label": "Second row",
+          "task": "Only 3, 5, 9."
+        },
+        "timing": {
+          "label": "Second column",
+          "task": "The 9 is in the middle."
+        },
+        "carelessness": {
+          "label": "N",
+          "task": "2 and 6 are left. Which one is at the top?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Fill in the whole grid."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-17": {
+    "insight": "Compare two variables with each condition.",
+    "check": "a = 1, b = 2, d = 3, c = 5, e = 4 fits all four conditions.",
+    "diagnostic": {
+      "question": "Which step in comparing c with each of the others needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First two",
+          "task": "a < b < c."
+        },
+        "recognition": {
+          "label": "Third",
+          "task": "c = b + d, so d < c."
+        },
+        "carelessness": {
+          "label": "Fourth",
+          "task": "b is larger than a, so e is smaller than c."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can a be equal to d?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-18": {
+    "practiceCard": "square-of-sum",
+    "insight": "Square the first equation.",
+    "check": "9x² + 4y² + 12xy = 468 − 432 = 36.",
+    "diagnostic": {
+      "question": "Which step in squaring the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "9x² + 12xy + 4y² = 36.",
+          "card": "square-of-sum"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "The second equation."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 3x − 2y?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-20": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "How much of the cone is under water?",
+    "check": "41/96 is a little less than 1/2 = 48/96.",
+    "diagnostic": {
+      "question": "Which step in finding the part of the cone under water needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The cone",
+          "task": "1/12 of the cylinder."
+        },
+        "recognition": {
+          "label": "Dry part",
+          "task": "A small cone with half of all lengths.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Water",
+          "task": "Half of the cylinder minus the wet part of the cone."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same if the water stands at the full height."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-23": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Write all lengths with x = DE and y = BE.",
+    "check": "x = 50, y² = 11 900, BC = 238: 50 · 238 = 11 900.",
+    "diagnostic": {
+      "question": "Which step in using the two similar triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Names",
+          "task": "DE = x, BE = AC = y, BC = 288 − x."
+        },
+        "recognition": {
+          "label": "Right triangle",
+          "task": "x² + y² = 120²."
+        },
+        "timing": {
+          "label": "Similar",
+          "task": "x : y = y : (288 − x).",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "x² + y² = 288x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length of AB?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-fermat-contest-24": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Which numbers of divisors between 100 and 110 are possible?",
+    "check": "582 912 = 288 · 2024, and 9 · 3 · 2 · 2 = 108.",
+    "diagnostic": {
+      "question": "Which step in sorting by the number of divisors needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The form",
+          "task": "Exponents plus 1, multiplied.",
+          "card": "number-of-divisors"
+        },
+        "starting": {
+          "label": "Possible numbers",
+          "task": "102, 104, 105 and 108."
+        },
+        "recognition": {
+          "label": "108",
+          "task": "Factors 9, 3, 2, 2 are a good choice."
+        },
+        "timing": {
+          "label": "The others",
+          "task": "Show that they give larger numbers."
+        },
+        "carelessness": {
+          "label": "Digit sum",
+          "task": "Add the digits of 582912."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which multiple of 2024 is the smallest with exactly 48 divisors?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-3": {
+    "insight": "What are the first and the last integer?",
+    "check": "13 − 3 + 1 = 11.",
+    "diagnostic": {
+      "question": "Which step in leaving out the ends needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ends",
+          "task": "2 and 14 do not count."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "From 3 to 13."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many integers satisfy 2 ≤ x < 14?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-7": {
+    "insight": "How many arrows hit the center?",
+    "check": "16 = 10 + 5 + 1, 11 = 5 + 5 + 1, 7 = 5 + 1 + 1, 20 = 10 + 5 + 5.",
+    "diagnostic": {
+      "question": "Which step in listing all totals needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cases",
+          "task": "Three, two, one or no arrow in the center."
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Which choice is missing?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many different totals are possible with two arrows?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-11": {
+    "insight": "When is a bulb on at the end?",
+    "check": "4 + 2 + 2 + 2 + 1 + 1 = 12 bulbs.",
+    "diagnostic": {
+      "question": "Which step in counting the flips of each bulb needs practice?",
+      "choices": {
+        "starting": {
+          "label": "On",
+          "task": "An odd number of flips."
+        },
+        "recognition": {
+          "label": "Flips",
+          "task": "How many of 2, 3 and 4 divide the number?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "One or three flips."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 24 lightbulbs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-12": {
+    "insight": "Draw a line from the origin to each point.",
+    "check": "The highest point C shows the most money, not the best pay per hour.",
+    "diagnostic": {
+      "question": "Which step in comparing slopes and not heights needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pay per hour",
+          "task": "Money divided by time."
+        },
+        "recognition": {
+          "label": "In the graph",
+          "task": "The slope of the line from the origin."
+        },
+        "carelessness": {
+          "label": "Steepest",
+          "task": "Compare A with C."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Who was paid the least per hour?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-13": {
+    "insight": "Multiply out the left side.",
+    "check": "(x + 2)(x + 6) = x² + 8x + 12.",
+    "diagnostic": {
+      "question": "Which step in comparing the coefficients needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Constant term",
+          "task": "2t = 12."
+        },
+        "carelessness": {
+          "label": "Coefficient of x",
+          "task": "2 + t."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for (x + 3)(x + t) = x² + bx + 15."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-14": {
+    "insight": "Go backward from 9:20.",
+    "check": "One quarter, then one half, then full: two doublings.",
+    "diagnostic": {
+      "question": "Which step in going backward in time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One minute earlier",
+          "task": "It was half full."
+        },
+        "carelessness": {
+          "label": "One more minute",
+          "task": "It was one-quarter full."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "At what time was it one-sixteenth full?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-15": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "Find the least common multiple first.",
+    "check": "10 920 = 12 · 910 = 13 · 840 = 14 · 780 = 15 · 728.",
+    "diagnostic": {
+      "question": "Which step in finding the least common multiple needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "12 = 2² · 3, 14 = 2 · 7, 15 = 3 · 5.",
+          "card": "lcm-common-multiples"
+        },
+        "recognition": {
+          "label": "Multiple",
+          "task": "2² · 3 · 5 · 7 · 13 = 5460."
+        },
+        "carelessness": {
+          "label": "Five digits",
+          "task": "The first multiple from 10 000 on."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest five-digit multiple?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-17": {
+    "insight": "Sort the opponents into two groups.",
+    "check": "4/35 + 15/28 = 16/140 + 75/140 = 91/140.",
+    "diagnostic": {
+      "question": "Which step in weighting the two groups needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Groups",
+          "task": "2/7 and 5/7."
+        },
+        "recognition": {
+          "label": "Multiply",
+          "task": "2/7 · 2/5 and 5/7 · 3/4."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Common denominator 140."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability if only one of the 7 players is strong?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-21": {
+    "insight": "What is the product of the legs?",
+    "check": "9² + 12² = 15² and 9 · 12/2 = 54.",
+    "diagnostic": {
+      "question": "Which step in testing the pairs of factors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Area",
+          "task": "ab = 108."
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "There are six."
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "a² + b² must be a square."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the area 84."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-22": {
+    "practiceCard": "exponent-laws",
+    "insight": "Subtract the first equation from the third.",
+    "check": "8 + 64 + 2187 = 2259, 512 + 6561 = 7073, 8 + 64 + 6561 = 6633.",
+    "diagnostic": {
+      "question": "Which step in finding z by subtracting needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract",
+          "task": "3^z − 3^(z − 1) is 2 · 3^(z − 1)."
+        },
+        "recognition": {
+          "label": "z",
+          "task": "3⁷ = 2187.",
+          "card": "exponent-laws"
+        },
+        "timing": {
+          "label": "x and y",
+          "task": "2ˣ + 2ʸ = 72 and x + y = 9."
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "3 · 6 · 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which other solution does the system have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-23": {
+    "practiceCard": "work-rates",
+    "insight": "Which part of the anthill does each ant build in one minute?",
+    "check": "1/56 + 1/42 = 3/168 + 4/168 = 1/24.",
+    "diagnostic": {
+      "question": "Which step in adding the work of one minute needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One minute",
+          "task": "1/s + 1/(s − 14) = 1/24.",
+          "card": "work-rates"
+        },
+        "recognition": {
+          "label": "Multiply",
+          "task": "s² − 62s + 336 = 0."
+        },
+        "carelessness": {
+          "label": "Two solutions",
+          "task": "Which one is possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same if they need 20 minutes together and the difference is 9 minutes."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-24": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "How are 59, 118 and 177 connected with 1, 2 and 3?",
+    "check": "With t = 0: f(9) = 3555 and f(−5) = 1385, and the sum is 4940.",
+    "diagnostic": {
+      "question": "Which step in finding a polynomial with the zeros 1, 2 and 3 needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Pattern",
+          "task": "f(x) = 59x for x = 1, 2, 3."
+        },
+        "starting": {
+          "label": "Zeros",
+          "task": "f(x) − 59x has three known zeros.",
+          "card": "factor-remainder-theorem"
+        },
+        "recognition": {
+          "label": "Values",
+          "task": "Write f(9) and f(−5) with t."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "t cancels."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for f(10) + f(−6)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-fermat-contest-25": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Of which numbers must a term be a multiple?",
+    "check": "34 + 60 · 33 = 2014, and the next place 2074 is too large.",
+    "diagnostic": {
+      "question": "Which step in finding the distance between the multiples of 9 needs practice?",
+      "choices": {
+        "concept": {
+          "label": "45",
+          "task": "A term must be a multiple of 5 and 9."
+        },
+        "starting": {
+          "label": "Multiples of 5",
+          "task": "Every fifth place, from 4 on."
+        },
+        "recognition": {
+          "label": "Multiples of 9",
+          "task": "Every twelfth place, from 10 on.",
+          "card": "periodic-sequences"
+        },
+        "timing": {
+          "label": "Both",
+          "task": "The first common place is 34."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Every 60 places, up to 2025."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of the terms are multiples of 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-5": {
+    "insight": "Which digits are A, B, C and D?",
+    "check": "0 + 6 = 6.",
+    "diagnostic": {
+      "question": "Which step in putting in the digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "2, 0, 2, 3."
+        },
+        "carelessness": {
+          "label": "Two products",
+          "task": "Then add."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the output for 9999?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-6": {
+    "insight": "How many choices are there for one door?",
+    "check": "BBB, BBG, BGB, BGG, GBB, GBG, GGB, GGG.",
+    "diagnostic": {
+      "question": "Which step in multiplying the choices needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One door",
+          "task": "Two choices."
+        },
+        "carelessness": {
+          "label": "Three doors",
+          "task": "Multiply."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In how many ways are exactly two doors gold?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-7": {
+    "insight": "How many packs and bags does he need?",
+    "check": "12 + 16 = 28.",
+    "diagnostic": {
+      "question": "Which step in rounding up needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Juice",
+          "task": "17 boxes from packs of 3."
+        },
+        "recognition": {
+          "label": "Apples",
+          "task": "17 apples from bags of 5."
+        },
+        "carelessness": {
+          "label": "Cost",
+          "task": "6 · 2 + 4 · 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the cost for 22 players?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-10": {
+    "insight": "Let AB = 1. How long is AC?",
+    "check": "AB = 1, BC = 4, CD = 2.",
+    "diagnostic": {
+      "question": "Which step in finding BC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "AB = 1",
+          "task": "Then AC = 5."
+        },
+        "recognition": {
+          "label": "Subtract",
+          "task": "BC = 5 − 1."
+        },
+        "carelessness": {
+          "label": "CD",
+          "task": "Half of BC."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is AB : AD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-13": {
+    "insight": "Take out x + 2.",
+    "check": "12 · 5 = 60.",
+    "diagnostic": {
+      "question": "Which step in factoring out the bracket needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "(a + b)(x + 2) = 60."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "By a + b = 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a + b = 15."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-17": {
+    "practiceCard": "sum-of-divisors",
+    "insight": "Factor 1184 into primes.",
+    "check": "63 + 63 · 37 = 63 + 2331 = 2394.",
+    "diagnostic": {
+      "question": "Which step in listing the divisors in two groups needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "2⁵ · 37."
+        },
+        "recognition": {
+          "label": "Powers of 2",
+          "task": "1 + 2 + 4 + 8 + 16 + 32.",
+          "card": "sum-of-divisors"
+        },
+        "carelessness": {
+          "label": "With 37",
+          "task": "Multiply by 1 + 37."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the divisors of 496?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-19": {
+    "insight": "Write 4y with x.",
+    "check": "x = 9, y = −17: 2 · 81 − 136 = 26.",
+    "diagnostic": {
+      "question": "Which step in getting one variable only needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide by 2",
+          "task": "4y = 13 − x²."
+        },
+        "recognition": {
+          "label": "Four times the difference",
+          "task": "4(x − y) = (x + 2)² − 17."
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Four times each choice plus 17 must be a square."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a pair with x − y = 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-20": {
+    "practiceCard": "trailing-zeros",
+    "insight": "When does the number of zeros grow by more than 1?",
+    "check": "4 + 2 = 6, 10 + 2 = 12, 16 + 2 = 18, 22 + 2 = 24, 28 + 3 = 31.",
+    "diagnostic": {
+      "question": "Which step in finding the numbers of zeros that are left out needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors 5",
+          "task": "They decide the number of zeros.",
+          "card": "trailing-zeros"
+        },
+        "recognition": {
+          "label": "Jumps",
+          "task": "At multiples of 25 the number grows by 2."
+        },
+        "timing": {
+          "label": "125",
+          "task": "Here it grows by 3."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Take the missing numbers away from 30."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which numbers from 31 to 40 are left out?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-22": {
+    "insight": "Write the right side as one fraction.",
+    "check": "y/x is about 1.618, x/y is about 0.618, and 2.236² is about 5.",
+    "diagnostic": {
+      "question": "Which step in getting the difference of y/x and x/y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One fraction",
+          "task": "(y − x)/(xy)."
+        },
+        "recognition": {
+          "label": "Crosswise",
+          "task": "xy = y² − x²."
+        },
+        "timing": {
+          "label": "Divide by xy",
+          "task": "y/x − x/y = 1."
+        },
+        "carelessness": {
+          "label": "Square",
+          "task": "The square of the sum is larger by 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is y/x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-23": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Count for each digit sum from 7 to 11.",
+    "check": "28 + 36 + 45 + 54 + 61 = 224.",
+    "diagnostic": {
+      "question": "Which step in counting the lists of three digits with a fixed sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First digit",
+          "task": "Take 1 off, so that all can be 0."
+        },
+        "recognition": {
+          "label": "Lists",
+          "task": "Three numbers with the sum s − 1.",
+          "card": "stars-and-bars"
+        },
+        "timing": {
+          "label": "Bounds",
+          "task": "Which lists have a number that is too large?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Five digit sums."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for digit sums from 3 to 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-24": {
+    "insight": "Draw the diagonal BD.",
+    "check": "7 + 91 + 49 + 77 = 224 and 7 · 91/2 + 49 · 77/2 = 318.5 + 1886.5 = 2205.",
+    "diagnostic": {
+      "question": "Which step in writing three equations with the two right triangles needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Names",
+          "task": "BC = 7, and x, y, z for the others."
+        },
+        "starting": {
+          "label": "Hypotenuse",
+          "task": "Both triangles share BD."
+        },
+        "recognition": {
+          "label": "Perimeter and area",
+          "task": "Two more equations."
+        },
+        "timing": {
+          "label": "Put together",
+          "task": "y² + z² = (y + z)² − 2yz."
+        },
+        "carelessness": {
+          "label": "Sum of squares",
+          "task": "Twice the square of BD."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length of BD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-fermat-contest-10": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write both sides with 2 and 3 only.",
+    "check": "4⁸ = 2¹⁶.",
+    "diagnostic": {
+      "question": "Which step in writing the powers with primes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Left side",
+          "task": "6⁵ = 2⁵ · 3⁵.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Right side",
+          "task": "4ˣ = 2²ˣ."
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Exponents of 2 and of 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 2⁷ · 12³."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-fermat-contest-12": {
+    "insight": "Try d = 1 and e = 2.",
+    "check": "d = 1, e = 2: 2, 4, 1 and 3.",
+    "diagnostic": {
+      "question": "Which step in using the rules for odd and even needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sums",
+          "task": "odd + odd is even, and even + odd is odd."
+        },
+        "carelessness": {
+          "label": "Products",
+          "task": "Only odd · odd is odd."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What about d · d + e?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-fermat-contest-15": {
+    "practiceCard": "periodic-sequences",
+    "insight": "What happens in two steps?",
+    "check": "15, 18, 23, 26, 31: two steps add 8.",
+    "diagnostic": {
+      "question": "Which step in seeing that the two rules alternate needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Alternate",
+          "task": "odd to even, and even to odd.",
+          "card": "periodic-sequences"
+        },
+        "recognition": {
+          "label": "Two steps",
+          "task": "They add 8."
+        },
+        "carelessness": {
+          "label": "51 steps",
+          "task": "25 pairs and one more step."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a = 16."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-fermat-contest-16": {
+    "insight": "Which numbers divide 111 − 6?",
+    "check": "7, 15, 21, 35, 105.",
+    "diagnostic": {
+      "question": "Which step in remembering that n is larger than the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract",
+          "task": "n divides 105."
+        },
+        "recognition": {
+          "label": "Larger than 6",
+          "task": "The remainder is smaller than n."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "The divisors greater than 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 100 with the remainder 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-fermat-contest-17": {
+    "practiceCard": "linear-elimination",
+    "insight": "Split the surface into the ends and the side.",
+    "check": "4 · 150 + 2 · 150 = 900.",
+    "diagnostic": {
+      "question": "Which step in finding how each part grows needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two parts",
+          "task": "E + M = 300."
+        },
+        "recognition": {
+          "label": "Double radius",
+          "task": "4E + 2M = 900.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Double height",
+          "task": "E + 2M."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the surface area if both are doubled?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-fermat-contest-20": {
+    "practiceCard": "telescoping",
+    "insight": "Write the first few terms and look what cancels.",
+    "check": "k = 1998: the sum is 1.5 − 0.00100025 = 1.49899975.",
+    "diagnostic": {
+      "question": "Which step in finding the four fractions that are left needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cancel",
+          "task": "Only the first two and the last two fractions are left.",
+          "card": "telescoping"
+        },
+        "recognition": {
+          "label": "Condition",
+          "task": "1/(k + 1) + 1/(k + 2) > 1/1000."
+        },
+        "carelessness": {
+          "label": "Largest k",
+          "task": "Compare with 2 · 1/2000."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 1.49."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-fermat-contest-21": {
+    "insight": "How large are the three bags together at least and at most?",
+    "check": "M = 7: 1 + 6, 2 + 5, 3 + 4. M = 25: 15 + 10, 14 + 11, 13 + 12.",
+    "diagnostic": {
+      "question": "Which step in finding the bounds for M needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Smallest",
+          "task": "Six bars weigh at least 21 kg."
+        },
+        "recognition": {
+          "label": "Largest",
+          "task": "Six bars weigh at most 75 kg."
+        },
+        "timing": {
+          "label": "Examples",
+          "task": "Give bars for each M."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "From 7 to 25."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for four bags."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-fermat-contest-22": {
+    "practiceCard": "angle-addition",
+    "insight": "How far to the side does the lower 100 cm side go?",
+    "check": "146.97² + 30² is about 150².",
+    "diagnostic": {
+      "question": "Which step in finding the right triangle for the side of 150 cm needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lower side",
+          "task": "20 up and √9600 to the side."
+        },
+        "recognition": {
+          "label": "Turn",
+          "task": "For the perpendicular side, up and sideways are exchanged."
+        },
+        "timing": {
+          "label": "Factor",
+          "task": "150 is 1.5 times 100."
+        },
+        "carelessness": {
+          "label": "Height",
+          "task": "20 + 60√6, then subtract 100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the height of the fourth corner?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-fermat-contest-23": {
+    "insight": "Add the two equations.",
+    "check": "k = 3: x = 52, y = 33: 468 + 132 = 600 and 156 − 132 = 24.",
+    "diagnostic": {
+      "question": "Which step in using the conditions for y, too needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add",
+          "task": "(9 + k)x = 624."
+        },
+        "recognition": {
+          "label": "y is an integer",
+          "task": "x is a multiple of 4."
+        },
+        "timing": {
+          "label": "y is positive",
+          "task": "x is at most 66."
+        },
+        "carelessness": {
+          "label": "Divisors",
+          "task": "(k + 9)t = 156 with t up to 15."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 24 replaced by 36."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-fermat-contest-25": {
+    "insight": "Work with the remainders on division by 5.",
+    "check": "1 + 1024 + 2048 = 3073.",
+    "diagnostic": {
+      "question": "Which step in writing all remainders with two of them needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Remainders",
+          "task": "0 has one entry, and every other remainder has two."
+        },
+        "starting": {
+          "label": "Opposite squares",
+          "task": "Their remainders add up to 0 or 5."
+        },
+        "recognition": {
+          "label": "Two free ones",
+          "task": "a and b fix all others."
+        },
+        "timing": {
+          "label": "Zeros",
+          "task": "How many of a, b, a + b, 2a + b are 0?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "2 choices for each entry that is not 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same if the entries go from 1 to 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-fermat-contest-4": {
+    "insight": "Simplify the bottom first.",
+    "check": "x = 1: 4/3.",
+    "diagnostic": {
+      "question": "Which step in simplifying before putting in the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bottom",
+          "task": "x + 2x = 3x."
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is (5x − x)/(x + 7x) for x = 2021?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-fermat-contest-5": {
+    "insight": "What is a number called that cannot be split into two factors?",
+    "check": "53 = 7 · 7 + 4.",
+    "diagnostic": {
+      "question": "Which step in testing which number is prime needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Prime",
+          "task": "Only a prime cannot be written like this."
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Divide by 2, 3, 5 and 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which numbers from 50 to 60 are prime?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-fermat-contest-8": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "Write both integers with their digits.",
+    "check": "71 − 17 = 54.",
+    "diagnostic": {
+      "question": "Which step in writing the numbers with their digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "10a + b and 10b + a.",
+          "card": "numeral-as-polynomial"
+        },
+        "recognition": {
+          "label": "Subtract",
+          "task": "9(b − a)."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "54 : 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which original integers are possible?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-fermat-contest-9": {
+    "insight": "What is the equation of the new line?",
+    "check": "2 · 1 − 2 = 0.",
+    "diagnostic": {
+      "question": "Which step in translating the line needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Up",
+          "task": "Add 4 to y."
+        },
+        "carelessness": {
+          "label": "x-intercept",
+          "task": "Put in y = 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "By how much must the first line go up so that the x-intercept is 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-fermat-contest-11": {
+    "insight": "Look at the ones: what can R be?",
+    "check": "175 + 395 = 570.",
+    "diagnostic": {
+      "question": "Which step in following the carries needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ones",
+          "task": "2R ends in 0, and R is not 0."
+        },
+        "recognition": {
+          "label": "Tens",
+          "task": "7 + 9 + 1."
+        },
+        "carelessness": {
+          "label": "Hundreds",
+          "task": "P + 3 + 1 = 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the sum be with P = 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-fermat-contest-12": {
+    "insight": "For which n is n² a multiple of 9?",
+    "check": "9, 36, 81, 144, 225, 324.",
+    "diagnostic": {
+      "question": "Which step in finding which n work needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor 3",
+          "task": "n² has it only if n has it."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Multiples of 3 up to 20."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of them are divisible by 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-fermat-contest-15": {
+    "insight": "Should a be small or large?",
+    "check": "45 · 44 + 41 = 2021.",
+    "diagnostic": {
+      "question": "Which step in finding the largest possible a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One letter",
+          "task": "a + b = 2021 − 44a."
+        },
+        "recognition": {
+          "label": "Largest a",
+          "task": "b must be at least 1."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "44 and 41."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest possible value of a + b?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-fermat-contest-16": {
+    "insight": "Which factorials are odd?",
+    "check": "2 − 1 = 1, 6 − 1 = 5, 24 − 1 = 23, 120 − 1 = 119.",
+    "diagnostic": {
+      "question": "Which step in seeing that a must be 1 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Last digits",
+          "task": "1, 2, 6, 4, then always 0."
+        },
+        "recognition": {
+          "label": "Odd",
+          "task": "Only for a = 1."
+        },
+        "carelessness": {
+          "label": "Subtract 1",
+          "task": "Which last digits appear?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which even last digits are possible?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-fermat-contest-21": {
+    "insight": "Write 12 with the factors 2 and 3.",
+    "check": "f(4) = 10, and f(4) + f(3) = 17.",
+    "diagnostic": {
+      "question": "Which step in splitting 12 into factors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors",
+          "task": "12 = 2 · 2 · 3."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "f(2) + f(2) + f(3)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(1)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-fermat-contest-22": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "How high is the cone?",
+    "check": "27/32 = 20.25/24.",
+    "diagnostic": {
+      "question": "Which step in finding the painted part of the lateral surface needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Height",
+          "task": "3, 4, 5."
+        },
+        "recognition": {
+          "label": "Unpainted part",
+          "task": "A cone with half of all lengths.",
+          "card": "similar-figures-ratios"
+        },
+        "timing": {
+          "label": "Painted",
+          "task": "3/4 of 15π, and the base 9π.",
+          "card": "cone-formulas"
+        },
+        "carelessness": {
+          "label": "Fraction",
+          "task": "Divide by 24π."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a paint depth of 1 cm."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-fermat-contest-23": {
+    "practiceCard": "triangular-numbers",
+    "insight": "Count the unshaded dots.",
+    "check": "Figure 3: 1 + 3 + 3 + 2 = 9 shaded dots.",
+    "diagnostic": {
+      "question": "Which step in counting all dots and the unshaded dots needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All dots",
+          "task": "A triangle with 2ⁿ dots in a side.",
+          "card": "triangular-numbers"
+        },
+        "recognition": {
+          "label": "Unshaded dots",
+          "task": "Three times as many at each step."
+        },
+        "timing": {
+          "label": "Shaded",
+          "task": "Subtract."
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "n = 8 and n = 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest n with at least 1 000 000 shaded dots?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-fermat-contest-25": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Count ordered triples first.",
+    "check": "For 2² alone: 6 ordered triples, all with two equal numbers (1, 1, 4 and 1, 2, 2), and 6 − 3 · 2 = 0.",
+    "diagnostic": {
+      "question": "Which step in taking away the triples with two equal numbers needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Ordered triples",
+          "task": "The order x < y < z comes at the end."
+        },
+        "starting": {
+          "label": "One prime",
+          "task": "Its two factors are shared in 6 ways.",
+          "card": "stars-and-bars"
+        },
+        "recognition": {
+          "label": "Two equal numbers",
+          "task": "Their square divides the product."
+        },
+        "timing": {
+          "label": "Different numbers",
+          "task": "Subtract 3 · 2⁸."
+        },
+        "carelessness": {
+          "label": "Order",
+          "task": "Divide by 6, then take the remainder."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the product 2² · 3² · 5²."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-fermat-contest-3": {
+    "practiceCard": "square-of-sum",
+    "insight": "Multiply out the square.",
+    "check": "x = 3: 16 − 9 = 7 = 2 · 3 + 1.",
+    "diagnostic": {
+      "question": "Which step in squaring the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "x² + 2x + 1.",
+          "card": "square-of-sum"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "x² cancels."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Simplify (x + 2)² − x²."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-fermat-contest-7": {
+    "insight": "What is the sum of the five angles?",
+    "check": "5 · 36 = 180.",
+    "diagnostic": {
+      "question": "Which step in using the straight angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "A straight angle has 180°."
+        },
+        "carelessness": {
+          "label": "Average",
+          "task": "Divide by 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average if there are six angles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-fermat-contest-10": {
+    "insight": "Which factors does 29 have?",
+    "check": "29 · (29 − 28) = 29.",
+    "diagnostic": {
+      "question": "Which step in using that 29 is prime needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Prime",
+          "task": "Only 1 · 29."
+        },
+        "recognition": {
+          "label": "Which is s?",
+          "task": "s is the larger factor."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "29 + 28."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for s(s − t) = 15."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-fermat-contest-15": {
+    "insight": "Which parts of N are odd?",
+    "check": "x = 1, y = −1, z = 1 gives 3 − 4 + 5 = 4.",
+    "diagnostic": {
+      "question": "Which step in testing the values of N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Odd and even",
+          "task": "odd + even + odd is even."
+        },
+        "recognition": {
+          "label": "Values",
+          "task": "List all eight."
+        },
+        "carelessness": {
+          "label": "Statements",
+          "task": "Test each of the four."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for N = 3x + 4y + 7z."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-fermat-contest-19": {
+    "insight": "Which products give x²?",
+    "check": "m = −2/3: 3 · 4/9 − 4/3 + 1 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the three products with x² needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Products",
+          "task": "3 · m²x², 2x · mx and x² · 1."
+        },
+        "recognition": {
+          "label": "Equation",
+          "task": "3m² + 2m + 1 = 1."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "m(3m + 2) = 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which m is the coefficient of x equal to 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-fermat-contest-20": {
+    "insight": "How many odd faces are there after the dot is removed?",
+    "check": "78/162 = 13/27.",
+    "diagnostic": {
+      "question": "Which step in finding the number of odd faces in each case needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Dots",
+          "task": "There are 27."
+        },
+        "recognition": {
+          "label": "From an odd face",
+          "task": "2 odd faces are left."
+        },
+        "timing": {
+          "label": "From an even face",
+          "task": "4 faces are odd."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Weight both cases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the faces 1, 2, 3, 4, 5, 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-fermat-contest-21": {
+    "insight": "What is the product of two opposite numbers?",
+    "check": "1 · 36 · 72 = 2592.",
+    "diagnostic": {
+      "question": "Which step in noticing the pair that is not allowed needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Opposite numbers",
+          "task": "2592 : 36 = 72."
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "Six pairs, but one has the number 36 again."
+        },
+        "carelessness": {
+          "label": "Largest sum",
+          "task": "Take the four best pairs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible sum?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-fermat-contest-22": {
+    "practiceCard": "symmetric-polynomial-strategies",
+    "insight": "Write everything with (x + y)² and xy.",
+    "check": "s = 729, p = 180: 729 + 180 = 909 and 2187 − 900 = 1287.",
+    "diagnostic": {
+      "question": "Which step in writing the equations with the sum and the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "New letters",
+          "task": "s = (x + y)² and p = xy.",
+          "card": "symmetric-polynomial-strategies"
+        },
+        "recognition": {
+          "label": "Two equations",
+          "task": "s + p = 909 and 3s − 5p = 1287."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "8s = 5832."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are x and y?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-fermat-contest-23": {
+    "insight": "Put bx + a into f.",
+    "check": "f(−x − 1) = −(−x − 1) − 1 = x.",
+    "diagnostic": {
+      "question": "Which step in comparing the coefficients needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Put in",
+          "task": "a(bx + a) + b."
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "ab = 1 and a² + b = 0."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "a³ = −1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for f(bx − a) = x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-fermat-contest-25": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Fix x. Where can y and z be?",
+    "check": "1/3 − 1/24 = 7/24, and 2 · 7/24 = 7/12.",
+    "diagnostic": {
+      "question": "Which step in seeing the solid that the points form needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fix x",
+          "task": "y and z are less than x + 1/2."
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "Its side grows from 1/2 to 1."
+        },
+        "timing": {
+          "label": "Pyramid",
+          "task": "A large pyramid without its top."
+        },
+        "carelessness": {
+          "label": "Double",
+          "task": "The other half of x gives the same volume."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that only |x − y| is less than 1/2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-fermat-contest-2": {
+    "insight": "Compare the two brackets.",
+    "check": "x = 1, y = 2: 60 − 57 = 3.",
+    "diagnostic": {
+      "question": "Which step in seeing that both brackets are equal needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal",
+          "task": "x + y = y + x."
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "20 − 19 = 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Simplify 5(x − y) + 5(y − x)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-fermat-contest-8": {
+    "insight": "Factor all three numbers into primes.",
+    "check": "2⁷ · 3⁵ = 6⁵ · 4.",
+    "diagnostic": {
+      "question": "Which step in finding which prime sets the limit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "8 = 2³, 48 = 2⁴ · 3, 81 = 3⁴."
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "2⁷ · 3⁵."
+        },
+        "carelessness": {
+          "label": "Smaller exponent",
+          "task": "Each 6 needs one 2 and one 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest k for 12ᵏ?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-fermat-contest-10": {
+    "insight": "Find the nearest integers below and above 30 000.",
+    "check": "30 000 − 28 753 = 1247 and 32 578 − 30 000 = 2578.",
+    "diagnostic": {
+      "question": "Which step in comparing both sides of 30 000 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Below",
+          "task": "2, then the digits from large to small."
+        },
+        "recognition": {
+          "label": "Above",
+          "task": "3, then the digits from small to large."
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Which is nearer?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which of these integers is nearest to 50 000?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-fermat-contest-19": {
+    "insight": "For which x is 2x + 1 = 63?",
+    "check": "1, 3, 7, 15, 31, 63: five steps, and 243 · 6 = 1458.",
+    "diagnostic": {
+      "question": "Which step in going back from 63 to 1 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Back",
+          "task": "63, 31, 15, 7, 3, 1."
+        },
+        "recognition": {
+          "label": "Each step",
+          "task": "The value is multiplied by 3."
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "3⁵ · 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(0)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-fermat-contest-20": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Join the center to the vertices.",
+    "check": "The side is 2√3, and √3/4 · 12 = 3√3.",
+    "diagnostic": {
+      "question": "Which step in finding the right triangle with the hypotenuse 2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three triangles",
+          "task": "Each has two sides 2 and the angle 120°."
+        },
+        "recognition": {
+          "label": "Altitude",
+          "task": "1 and √3.",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Three times √3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area for the radius 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-fermat-contest-24": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "What must be true for the sum and the product of the solutions?",
+    "check": "r = −30: x² + 23x + 57 = 0 has the solutions of about −2.8 and −20.2.",
+    "diagnostic": {
+      "question": "Which step in finding all three conditions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum and product",
+          "task": "r + 7 and r + 87.",
+          "card": "vietas-quadratic"
+        },
+        "recognition": {
+          "label": "Signs",
+          "task": "Sum negative, product positive."
+        },
+        "timing": {
+          "label": "Two solutions",
+          "task": "The discriminant is positive."
+        },
+        "carelessness": {
+          "label": "Together",
+          "task": "−87 < r < −23."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which r are both solutions positive and different?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-fermat-contest-4": {
+    "insight": "Between which integers are the two numbers?",
+    "check": "0.71 and 9.33.",
+    "diagnostic": {
+      "question": "Which step in placing the two numbers between integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lower end",
+          "task": "5/7 is between 0 and 1."
+        },
+        "recognition": {
+          "label": "Upper end",
+          "task": "28/3 = 9 1/3."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "From 1 to 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many integers are between −5/7 and 28/3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-fermat-contest-14": {
+    "practiceCard": "reflection-coordinates",
+    "insight": "Move one point of the line.",
+    "check": "y = x − 5 gives −2 for x = 3.",
+    "diagnostic": {
+      "question": "Which step in moving the line needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One point",
+          "task": "(0, 0) moves to (3, −2).",
+          "card": "reflection-coordinates"
+        },
+        "carelessness": {
+          "label": "y-intercept",
+          "task": "Go back to x = 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the x-intercept of the new line?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-fermat-contest-17": {
+    "insight": "Find the three sides of the triangle MPN.",
+    "check": "10 − 10 · 4/5 = 2.",
+    "diagnostic": {
+      "question": "Which step in using the law of cosines needs practice?",
+      "choices": {
+        "starting": {
+          "label": "PM and PN",
+          "task": "Right triangles with the legs 2 and 1."
+        },
+        "recognition": {
+          "label": "MN",
+          "task": "A right triangle with the legs 1 and 1."
+        },
+        "carelessness": {
+          "label": "Law of cosines",
+          "task": "Solve for the cosine."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the triangle MPN?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-fermat-contest-18": {
+    "practiceCard": "denesting-radicals",
+    "insight": "Square both sides.",
+    "check": "(2 + √3)² = 7 + 4√3 = 7 + √48.",
+    "diagnostic": {
+      "question": "Which step in comparing the parts with and without a root needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "m² + n + 2m√n.",
+          "card": "denesting-radicals"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "m² + n = 7 and m²n = 12."
+        },
+        "carelessness": {
+          "label": "Find m and n",
+          "task": "4 is the square."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for √(14 + √180)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-fermat-contest-20": {
+    "insight": "When is the product 0, and when is it negative?",
+    "check": "With the factors x − 2, x − 4, x − 6 only: x = 1, 2, 4, 5, 6.",
+    "diagnostic": {
+      "question": "Which step in following the sign from one odd number to the next needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even numbers",
+          "task": "The product is 0 for 1009 of them."
+        },
+        "recognition": {
+          "label": "x = 1",
+          "task": "1009 negative factors."
+        },
+        "timing": {
+          "label": "Next odd number",
+          "task": "One factor changes its sign."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Every second odd number up to 2017."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the factors up to x − 2020."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-fermat-contest-21": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Write the first eight terms with x and y.",
+    "check": "x = 3, y = 8: 3, 10, 8, −1, −8, −6, 3, 10 with the sum 6 for six terms.",
+    "diagnostic": {
+      "question": "Which step in finding the terms until they repeat needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rule",
+          "task": "The next term is the last minus the one before plus 1."
+        },
+        "recognition": {
+          "label": "Period",
+          "task": "Six terms, with the sum 6.",
+          "card": "periodic-sequences"
+        },
+        "timing": {
+          "label": "Divide",
+          "task": "2018 = 336 · 6 + 2."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "2016 and the first two terms."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the first 2020 terms?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-fermat-contest-22": {
+    "insight": "Where do the line and the parabola meet?",
+    "check": "k = 2: P = (−2, 4), Q = (8, 64), and 16 · 10/2 = 80.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the triangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Meet",
+          "task": "x² − 3kx − 4k² = 0."
+        },
+        "recognition": {
+          "label": "Points",
+          "task": "x = −k and x = 4k."
+        },
+        "timing": {
+          "label": "Area",
+          "task": "Cut the triangle along the y-axis."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "10k³ = 80."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the area 270."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-fermat-contest-23": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "Put in x = −b.",
+    "check": "b = −5: a = 2, and (x − 2)(x − 6) + 3 = (x − 3)(x − 5).",
+    "diagnostic": {
+      "question": "Which step in choosing a value for x that makes one side 0 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Put in",
+          "task": "x = −b makes the right side 0.",
+          "card": "factor-remainder-theorem"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "(b + a)(b + 6) = −3."
+        },
+        "timing": {
+          "label": "Four cases",
+          "task": "b + 6 is 1, −1, 3 or −3."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "The four values of b."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 3 replaced by 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-fermat-contest-24": {
+    "practiceCard": "complementary-counting",
+    "insight": "How can the four green pucks be spread?",
+    "check": "3 + 24 + 36 + 18 = 81 ways for the green pucks.",
+    "diagnostic": {
+      "question": "Which step in sorting by the largest number in a green bucket needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Green first",
+          "task": "They decide how many pucks the others may have."
+        },
+        "starting": {
+          "label": "Four, or three and one",
+          "task": "Which red results are bad?",
+          "card": "complementary-counting"
+        },
+        "recognition": {
+          "label": "Two, one, one",
+          "task": "No other bucket may have two."
+        },
+        "timing": {
+          "label": "Two and two",
+          "task": "No green bucket is alone at the top."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Common denominator 243."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that a red bucket contains more pucks than each of the others?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-fermat-contest-25": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "Write all three numbers with r = 11…1.",
+    "check": "k = 2: 7777 − 33 = 7744 = 88². k = 3: 111 111 − 222 = 110 889 = 333².",
+    "diagnostic": {
+      "question": "Which step in writing the equation with r needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Repunit",
+          "task": "r = 11…1 with k digits, and 10ᵏ = 9r + 1.",
+          "card": "numeral-as-polynomial"
+        },
+        "starting": {
+          "label": "Divide by r",
+          "task": "r(9P − R²) = Q − 2P."
+        },
+        "recognition": {
+          "label": "Large k",
+          "task": "Both sides must be 0."
+        },
+        "timing": {
+          "label": "Small k",
+          "task": "Look at k = 2 and k = 1 alone."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "8 + 3 + 2 · 2016."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for k ≤ 100."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-fermat-contest-5": {
+    "insight": "Does the parabola open upward or downward?",
+    "check": "x = 1 and x = −1 both give y = 2.",
+    "diagnostic": {
+      "question": "Which step in reading the direction and the vertex from the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Direction",
+          "task": "−2 is negative."
+        },
+        "carelessness": {
+          "label": "Vertex",
+          "task": "Put in x = 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the sketch of y = 2x² − 4 look like?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-fermat-contest-7": {
+    "insight": "Put the solution into the equation.",
+    "check": "x² − 2x + 1 = (x − 1)².",
+    "diagnostic": {
+      "question": "Which step in using that a solution fits the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Put in",
+          "task": "1 + a + 1 = 0."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "a = −2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a if x = 3 is a solution."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-fermat-contest-8": {
+    "insight": "Which common denominator fits 2n and 4n?",
+    "check": "1/6 + 1/12 = 3/12.",
+    "diagnostic": {
+      "question": "Which step in adding the fractions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Common denominator",
+          "task": "2/(4n) + 1/(4n)."
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "4n = 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve 1/(3n) + 1/(6n) = 1/4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-fermat-contest-9": {
+    "insight": "How many full days are 100 hours?",
+    "check": "Monday 1 p.m. to Friday 1 p.m. is 96 hours, and 4 more hours make 100.",
+    "diagnostic": {
+      "question": "Which step in splitting 100 hours into days needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Days",
+          "task": "100 = 4 · 24 + 4."
+        },
+        "recognition": {
+          "label": "Four days back",
+          "task": "Monday, 5 p.m."
+        },
+        "carelessness": {
+          "label": "Four hours back",
+          "task": "1 p.m."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What time was it 200 hours before 5 p.m. on Friday?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-fermat-contest-12": {
+    "insight": "What are the smallest and the largest such integers?",
+    "check": "2 + 8 · 10 = 82.",
+    "diagnostic": {
+      "question": "Which step in counting the integers from 218 to 299 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Range",
+          "task": "218 to 299."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "The last minus the first plus 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of them are smaller than 217?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-fermat-contest-13": {
+    "insight": "Go from Q over R to the y-axis.",
+    "check": "The line y = 8 − 2x goes through (4, 0) and (2, 4).",
+    "diagnostic": {
+      "question": "Which step in finding the point P needs practice?",
+      "choices": {
+        "starting": {
+          "label": "From Q to R",
+          "task": "2 to the left and 4 up."
+        },
+        "recognition": {
+          "label": "On to P",
+          "task": "The same step again."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Half of 4 · 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area for R = (1, 6)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-fermat-contest-18": {
+    "practiceCard": "floor-equation",
+    "insight": "Between which numbers is ⌊x⌋ · x if ⌊x⌋ = 8?",
+    "check": "71/8 = 8.875, and 8 · 8.875 = 71.",
+    "diagnostic": {
+      "question": "Which step in finding the whole part needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Range",
+          "task": "From k² up to k(k + 1).",
+          "card": "floor-equation"
+        },
+        "recognition": {
+          "label": "36",
+          "task": "k = 6."
+        },
+        "timing": {
+          "label": "71",
+          "task": "k = 8."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "6 + 71/8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is there a number z with ⌊z⌋ · z = 73?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-fermat-contest-20": {
+    "practiceCard": "exponent-laws",
+    "insight": "Which n divides both exponents?",
+    "check": "5 · 5 = 25 and 8 · 5 = 40.",
+    "diagnostic": {
+      "question": "Which step in finding the common divisor of the exponents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponents",
+          "task": "n divides 25 and 40.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "n",
+          "task": "Only 5."
+        },
+        "carelessness": {
+          "label": "m",
+          "task": "2⁵ · 3⁸."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 2¹² · 3¹⁸ and the largest possible n."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-fermat-contest-21": {
+    "insight": "What is T? Then look at the tens.",
+    "check": "9604 + 9604 = 19208, 9703 + 9703 = 19406, 9802 + 9802 = 19604.",
+    "diagnostic": {
+      "question": "Which step in finding the carries needs practice?",
+      "choices": {
+        "concept": {
+          "label": "T",
+          "task": "It is a carry."
+        },
+        "starting": {
+          "label": "Tens",
+          "task": "2Y ends in Y again."
+        },
+        "recognition": {
+          "label": "Thousands",
+          "task": "W must be 9."
+        },
+        "timing": {
+          "label": "Ones",
+          "task": "2Z = V without a carry."
+        },
+        "carelessness": {
+          "label": "Hundreds",
+          "task": "Test X = 5, 6, 7, 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many different solutions does the sum have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-fermat-contest-23": {
+    "insight": "Multiply both equations by c and add them.",
+    "check": "a = 96, b = 60, c = 12: 96 + 5 = 101, 8 + 60 = 68, 156/12 = 13.",
+    "diagnostic": {
+      "question": "Which step in adding the equations needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Without fractions",
+          "task": "Multiply by c."
+        },
+        "starting": {
+          "label": "Add",
+          "task": "(a + b)(c + 1) = 169c."
+        },
+        "recognition": {
+          "label": "No common factor",
+          "task": "c + 1 divides 169."
+        },
+        "timing": {
+          "label": "Two cases",
+          "task": "k is 13 or 1."
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Why is 1 not possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are a, b and c?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-fermat-contest-24": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "What is the opposite of the event?",
+    "check": "1024 − 128 + 7 = 903.",
+    "diagnostic": {
+      "question": "Which step in counting the case of both only once needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Opposite",
+          "task": "A team wins all, or a team loses all."
+        },
+        "starting": {
+          "label": "Winner",
+          "task": "At most one team can win all games."
+        },
+        "recognition": {
+          "label": "Loser",
+          "task": "The same probability."
+        },
+        "timing": {
+          "label": "Both",
+          "task": "13 games are fixed.",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "From 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for four teams."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-fermat-contest-8": {
+    "insight": "Square both sides.",
+    "check": "√256 = 16 and 25 − 16 = 9.",
+    "diagnostic": {
+      "question": "Which step in undoing the roots one after the other needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First square",
+          "task": "25 − √n = 9."
+        },
+        "recognition": {
+          "label": "The inner root",
+          "task": "√n = 16."
+        },
+        "carelessness": {
+          "label": "Second square",
+          "task": "n = 16²."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve √(10 + √n) = 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-fermat-contest-14": {
+    "practiceCard": "averages-to-totals",
+    "insight": "What is the sum of the four numbers?",
+    "check": "5 + 21 = 12 + 14 = 26.",
+    "diagnostic": {
+      "question": "Which step in using both bounds needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "4 · 13 = 52, so a + b = 26.",
+          "card": "averages-to-totals"
+        },
+        "recognition": {
+          "label": "a",
+          "task": "Less than 13, because a < b."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "a from 5 to 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the average 12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-fermat-contest-18": {
+    "insight": "Write x − y and xy with s = x + y.",
+    "check": "s = 3: x − y = 27, xy = −180, so x = 15, y = −12, and 3 + 27 − 180 = −150.",
+    "diagnostic": {
+      "question": "Which step in connecting the sum, the difference and the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One letter",
+          "task": "x − y = 9s and xy = −60s."
+        },
+        "recognition": {
+          "label": "Connection",
+          "task": "(x + y)² − (x − y)² = 4xy."
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "80s² = 240s, and s is not 0."
+        },
+        "carelessness": {
+          "label": "Value",
+          "task": "−50s."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are x and y?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-fermat-contest-21": {
+    "insight": "How many marbles are in Box 2 after the first step?",
+    "check": "6/40 + 5/40 = 11/40.",
+    "diagnostic": {
+      "question": "Which step in following the marble from box to box needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Box 1",
+          "task": "Gold or black, 1/2 each."
+        },
+        "recognition": {
+          "label": "Box 2",
+          "task": "Four marbles. How many are gold?"
+        },
+        "timing": {
+          "label": "Into Box 3",
+          "task": "Gold with 3/8, black with 5/8."
+        },
+        "carelessness": {
+          "label": "Box 3",
+          "task": "Weight both cases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that all three chosen marbles are gold?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-fermat-contest-22": {
+    "practiceCard": "completing-the-square",
+    "insight": "Sort the parts with x and with y.",
+    "check": "x = 5, y = 0: 64 + 8 + 16 + 16 = 104.",
+    "diagnostic": {
+      "question": "Which step in completing the square needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Separate",
+          "task": "x and y do not influence each other."
+        },
+        "recognition": {
+          "label": "x part",
+          "task": "5(x − 5)² + 80.",
+          "card": "completing-the-square"
+        },
+        "timing": {
+          "label": "y part",
+          "task": "3y² + 24."
+        },
+        "carelessness": {
+          "label": "Minimum",
+          "task": "Both squares are 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for (x − 1)² + 2(x − 4)²."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-fermat-contest-24": {
+    "practiceCard": "floor-multiples",
+    "insight": "Take all k with the same whole part m of the root.",
+    "check": "m = 2: 4, 6, 8 with the sum 18 = 3 · 2 · 3.",
+    "diagnostic": {
+      "question": "Which step in finding the multiples of m in each block needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Blocks",
+          "task": "From m² to m² + 2m the whole part is m.",
+          "card": "floor-multiples"
+        },
+        "starting": {
+          "label": "Multiples",
+          "task": "Three in each block."
+        },
+        "recognition": {
+          "label": "Sum of a block",
+          "task": "3m(m + 1)."
+        },
+        "timing": {
+          "label": "Difference",
+          "task": "It is a difference of two products of three numbers."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Only 999 · 1000 · 1001 is left."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for k up to 99."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-fermat-contest-25": {
+    "insight": "Which numbers of A cannot be together with 5?",
+    "check": "Chain 1, 3, 9, 27: the choices 1 and 9, 1 and 27, 3 and 27.",
+    "diagnostic": {
+      "question": "Which step in splitting the set into chains needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Chains",
+          "task": "k, 3k, 9k, … with k not a multiple of 3."
+        },
+        "starting": {
+          "label": "Odd length",
+          "task": "Only one largest choice."
+        },
+        "recognition": {
+          "label": "Even length",
+          "task": "m + 1 choices for 2m members."
+        },
+        "timing": {
+          "label": "Count chains",
+          "task": "Two, four or six members."
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "2³⁰² · 3³³ · 4⁴."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the set from 1 to 27."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-fermat-contest-6": {
+    "insight": "Look at the triangle NMZ.",
+    "check": "22° + 55° + 103° = 180°.",
+    "diagnostic": {
+      "question": "Which step in finding the angle at Z needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right angle",
+          "task": "At M, because of the rectangle."
+        },
+        "recognition": {
+          "label": "Angle at Z",
+          "task": "90° − 68°."
+        },
+        "carelessness": {
+          "label": "Angle at X",
+          "task": "Angle sum of the large triangle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle XPN?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-fermat-contest-11": {
+    "insight": "How many choices has each digit?",
+    "check": "27 = 3 · 9: nine integers for each first digit.",
+    "diagnostic": {
+      "question": "Which step in multiplying the choices needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One digit",
+          "task": "3 choices, and a digit may be used again."
+        },
+        "carelessness": {
+          "label": "Three digits",
+          "task": "Multiply."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of them have three different digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-fermat-contest-14": {
+    "practiceCard": "same-base-area-ratio",
+    "insight": "Take MS as the base of the triangle.",
+    "check": "Half of the square is PQS, and half of this is QMS.",
+    "diagnostic": {
+      "question": "Which step in finding the height for the base MS needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base",
+          "task": "MS is half of the side."
+        },
+        "recognition": {
+          "label": "Height",
+          "task": "The distance from Q to the line PS."
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "1 to 4.",
+          "card": "same-base-area-ratio"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio if PM is twice as long as MS?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-fermat-contest-17": {
+    "insight": "Multiply by a − b.",
+    "check": "a = 2, b = 1: 3/1 = 3.",
+    "diagnostic": {
+      "question": "Which step in getting rid of the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "a + b = 3a − 3b."
+        },
+        "recognition": {
+          "label": "Collect",
+          "task": "4b = 2a."
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "Divide by b."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the value 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-fermat-contest-18": {
+    "practiceCard": "quadratic-formula",
+    "insight": "When does a quadratic equation have only one solution?",
+    "check": "k = 2: x² + 4x + 4 = (x + 2)². k = 5: x² + 10x + 25 = (x + 5)².",
+    "diagnostic": {
+      "question": "Which step in writing the discriminant needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Discriminant",
+          "task": "It is 0.",
+          "card": "quadratic-formula"
+        },
+        "recognition": {
+          "label": "Simplify",
+          "task": "k² − 7k + 10 = 0."
+        },
+        "carelessness": {
+          "label": "Factor",
+          "task": "Two values of k."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for x² + 2kx + 5k − 6 = 0."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-fermat-contest-19": {
+    "insight": "Where does the line y = mx + b meet the x-axis?",
+    "check": "8 + 12 + 16 = 36.",
+    "diagnostic": {
+      "question": "Which step in writing the x-intercepts with the slope needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One line",
+          "task": "x = −b/m."
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "−9/m = 36."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "m = −9/36."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the sum −18."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-fermat-contest-20": {
+    "practiceCard": "fermats-little-theorem",
+    "insight": "Take out the smaller power.",
+    "check": "a = 4: the factor 1 + a is 5.",
+    "diagnostic": {
+      "question": "Which step in factoring out the power needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "a²⁰¹⁴(1 + a)."
+        },
+        "recognition": {
+          "label": "Prime 5",
+          "task": "It divides a or a + 1."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "From 1 to 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a²⁰¹⁵ − a²⁰¹⁴."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-fermat-contest-21": {
+    "practiceCard": "geometric-series",
+    "insight": "At which tosses can Amina win?",
+    "check": "Bert: 1/4 + 1/16 + 1/64 = 21/64, nobody: 1/64, and 42/64 + 21/64 + 1/64 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the probability of each toss needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tosses",
+          "task": "1, 3 and 5."
+        },
+        "recognition": {
+          "label": "First tail",
+          "task": "Only heads before it."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "1/2 + 1/8 + 1/32.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that Bert wins?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-fermat-contest-23": {
+    "practiceCard": "completing-the-square",
+    "insight": "Write the left side as a sum of two squares.",
+    "check": "x = 6, y = 36: 180 − 864 + 12 + 1296 = 624.",
+    "diagnostic": {
+      "question": "Which step in completing the squares needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Squares",
+          "task": "(y − 2x)² + (x + 1)² = 625.",
+          "card": "completing-the-square"
+        },
+        "starting": {
+          "label": "Sums of two squares",
+          "task": "0 and 25, 7 and 24, 15 and 20."
+        },
+        "recognition": {
+          "label": "Conditions",
+          "task": "v is positive, and u is at least −x."
+        },
+        "timing": {
+          "label": "List",
+          "task": "Go through all values of v."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Seven pairs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which solutions have x > y?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-fermat-contest-25": {
+    "practiceCard": "multiplicative-order",
+    "insight": "Which denominators give a repeating part of length 6?",
+    "check": "1/7 = 0.142857… has length 6, 1/11 = 0.09… has length 2, 1/37 = 0.027… has length 3.",
+    "diagnostic": {
+      "question": "Which step in counting the fractions with a given denominator needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Denominators",
+          "task": "They divide 10ʲ · 999 999."
+        },
+        "starting": {
+          "label": "No square factor",
+          "task": "They divide 1 111 110."
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "The fractions k/L, each once."
+        },
+        "timing": {
+          "label": "Shorter lengths",
+          "task": "Take away lengths 1, 2 and 3."
+        },
+        "carelessness": {
+          "label": "Digits",
+          "task": "F, then G = F + 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for length 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-fermat-contest-4": {
+    "insight": "List the pairs with the product 24.",
+    "check": "8 · 3 = 24 and 8 − 3 = 5.",
+    "diagnostic": {
+      "question": "Which step in testing the pairs of factors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "There are four."
+        },
+        "carelessness": {
+          "label": "Difference 5",
+          "task": "8 and 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the difference 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-fermat-contest-11": {
+    "insight": "Write 9a and 6a with b.",
+    "check": "a = 2, b = 3: (18 + 24)/12 = 42/12 = 7/2.",
+    "diagnostic": {
+      "question": "Which step in replacing a by b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Top",
+          "task": "9a = 6b."
+        },
+        "recognition": {
+          "label": "Bottom",
+          "task": "6a = 4b."
+        },
+        "carelessness": {
+          "label": "Cancel b",
+          "task": "14/4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is (3a + b)/b?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-fermat-contest-12": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write 100⁴ as a power of 10.",
+    "check": "10³ · 10⁵ = 10⁸.",
+    "diagnostic": {
+      "question": "Which step in writing both sides with the base 10 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base 10",
+          "task": "100⁴ = 10⁸.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Exponents",
+          "task": "x + 5 = 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve 10ˣ · 10⁵ = 1000⁴."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-fermat-contest-13": {
+    "practiceCard": "stars-and-bars",
+    "insight": "List them, first the ones with two digits.",
+    "check": "12, 21, 30, 102, 111, 120, 201, 210, 300.",
+    "diagnostic": {
+      "question": "Which step in listing the integers in order needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two digits",
+          "task": "Three integers."
+        },
+        "recognition": {
+          "label": "Three digits",
+          "task": "Sort by the first digit.",
+          "card": "stars-and-bars"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "3 + 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the digit sum 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-fermat-contest-18": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "How far is R to the right of P and above P?",
+    "check": "4 · 1620 + 1620 = 8100.",
+    "diagnostic": {
+      "question": "Which step in finding the right triangle with the hypotenuse PR needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Side s",
+          "task": "PQ = QS = SR = s."
+        },
+        "recognition": {
+          "label": "Right triangle",
+          "task": "2s to the right and s up.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "5s² = 8100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length of PS?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-fermat-contest-20": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Which small triangles are equilateral?",
+    "check": "5 + 25 + 5 = 35 and 5 + 20 + 5 = 30.",
+    "diagnostic": {
+      "question": "Which step in seeing the equilateral triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equilateral",
+          "task": "PST, SQV and TUR.",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "One letter",
+          "task": "ST = x, and the others are 30 − x."
+        },
+        "timing": {
+          "label": "Sum",
+          "task": "60 − x = 35."
+        },
+        "carelessness": {
+          "label": "VU",
+          "task": "Take QV and UR away from 30."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the sum 40."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-fermat-contest-25": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "What do the slope and the length say about the two points?",
+    "check": "k = 2: m = 7 and n = (4 + 436)/20 = 22.",
+    "diagnostic": {
+      "question": "Which step in collecting the conditions in one equation needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Distances",
+          "task": "5 to the side and 12 in height."
+        },
+        "starting": {
+          "label": "Slope",
+          "task": "r + t = (m + 12)/5.",
+          "card": "vietas-quadratic"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "One equation with m and n."
+        },
+        "timing": {
+          "label": "Simplify",
+          "task": "20n = (m − 5)² + 436."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "m − 5 ends in 2 or 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for n ≤ 100."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-fermat-contest-7": {
+    "insight": "Multiply out the left side.",
+    "check": "(x + 3)(x + 8) = x² + 11x + 24.",
+    "diagnostic": {
+      "question": "Which step in comparing the coefficients needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Constant term",
+          "task": "8a = 24."
+        },
+        "recognition": {
+          "label": "Coefficient of x",
+          "task": "b = a + 8."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "3 + 11."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for (x + a)(x + 6) = x² + bx + 30."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-fermat-contest-13": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write 512 and 64 as powers of 2.",
+    "check": "9 · 160 = 1440 = 6 · 240.",
+    "diagnostic": {
+      "question": "Which step in using the base 2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base 2",
+          "task": "512 = 2⁹ and 64 = 2⁶.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Exponents",
+          "task": "9x = 1440."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve 8ˣ = 32¹²⁰."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-fermat-contest-15": {
+    "insight": "Take away the one extra raisin.",
+    "check": "8 · 11 + 12 = 100.",
+    "diagnostic": {
+      "question": "Which step in finding the divisor of 99 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal cookies",
+          "task": "99 raisins are shared equally."
+        },
+        "recognition": {
+          "label": "Divisor",
+          "task": "Which number from 5 to 10 divides 99?"
+        },
+        "carelessness": {
+          "label": "Larger cookie",
+          "task": "One more raisin."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 134 raisins and 15 to 20 cookies."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-fermat-contest-18": {
+    "insight": "What is the whole part of 17/3?",
+    "check": "5 + 1/(1 + 1/2) = 5 + 2/3 = 17/3.",
+    "diagnostic": {
+      "question": "Which step in turning the fraction over needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Whole part",
+          "task": "5, and 2/3 is left."
+        },
+        "recognition": {
+          "label": "Turn over",
+          "task": "n + 1/p = 3/2."
+        },
+        "carelessness": {
+          "label": "Whole part again",
+          "task": "n = 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 30/7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-fermat-contest-19": {
+    "insight": "Which numbers cannot be chosen?",
+    "check": "1 · 3 · 4 · 6 · 8 · 9 = 5184 = 72² and 1 · 2 · 3 · 4 · 6 · 9 = 1296 = 36².",
+    "diagnostic": {
+      "question": "Which step in finding the numbers that are left out needs practice?",
+      "choices": {
+        "starting": {
+          "label": "5 and 7",
+          "task": "They are left out."
+        },
+        "recognition": {
+          "label": "One more",
+          "task": "The rest is 2⁷ · 3⁴."
+        },
+        "timing": {
+          "label": "Square",
+          "task": "Leave out 2 or 8."
+        },
+        "carelessness": {
+          "label": "Roots",
+          "task": "72 and 36."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for choosing seven numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-fermat-contest-20": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Let PT = x. How long is PS?",
+    "check": "119² + 120² = 14 161 + 14 400 = 169².",
+    "diagnostic": {
+      "question": "Which step in finding PT with the small right triangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal sides",
+          "task": "PS = x + 50."
+        },
+        "recognition": {
+          "label": "Right triangle PTS",
+          "task": "Solve for x.",
+          "card": "pythagorean-theorem"
+        },
+        "timing": {
+          "label": "Height of PQR",
+          "task": "390 and 150 give 360."
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Large triangle minus small triangle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the perimeter of the quadrilateral?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-fermat-contest-22": {
+    "practiceCard": "linear-elimination",
+    "insight": "How many coins do both get together in one race?",
+    "check": "Megan: 9 · 4 + 2 · 3 = 42. Shana: 2 · 4 + 9 · 3 = 35.",
+    "diagnostic": {
+      "question": "Which step in factoring the total number of coins needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One race",
+          "task": "x + y coins."
+        },
+        "recognition": {
+          "label": "All races",
+          "task": "(number of races) · (x + y) = 77."
+        },
+        "timing": {
+          "label": "Two cases",
+          "task": "7 and 11 in some order.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Shana",
+          "task": "2x + wy = 35."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same if Megan has 38 coins and Shana 27."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-fermat-contest-24": {
+    "practiceCard": "cevian-area-ratio",
+    "insight": "Find the area of the triangle STV first.",
+    "check": "660 + 120 + 60 = 840.",
+    "diagnostic": {
+      "question": "Which step in reading a ratio of lengths from two ratios of areas needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Tool",
+          "task": "The same top, so areas are like the bases.",
+          "card": "cevian-area-ratio"
+        },
+        "starting": {
+          "label": "Inside",
+          "task": "[STV] = 44, cut into 20 and 24."
+        },
+        "recognition": {
+          "label": "QT : TS",
+          "task": "Two ways to write it give 6."
+        },
+        "timing": {
+          "label": "PT : TV",
+          "task": "Two ways to write it give 5/2."
+        },
+        "carelessness": {
+          "label": "Three pieces",
+          "task": "Around the point T."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the triangle PQR?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-fermat-contest-25": {
+    "practiceCard": "difference-of-squares",
+    "insight": "When are two sums of two powers of 2 equal?",
+    "check": "k = 15: (m, n) = (4, 1) and (8, 7).",
+    "diagnostic": {
+      "question": "Which step in comparing the exponents needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Binary form",
+          "task": "The two exponents are fixed by the sum."
+        },
+        "starting": {
+          "label": "Order",
+          "task": "One order would make k even."
+        },
+        "recognition": {
+          "label": "Equation",
+          "task": "k = (m − n)(m + n).",
+          "card": "difference-of-squares"
+        },
+        "timing": {
+          "label": "Two factorings",
+          "task": "k has 4 or 5 divisors.",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "List all odd numbers below 100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many odd k below 100 is there exactly one pair?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-fermat-contest-14": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Which factor do both parts have?",
+    "check": "x = 5: 1 · 3 + 3 · (−1) = 0.",
+    "diagnostic": {
+      "question": "Which step in taking out the common factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "(x − 2)(2x − 10) = 0."
+        },
+        "recognition": {
+          "label": "Roots",
+          "task": "2 and 5."
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "2 · 5.",
+          "card": "vietas-quadratic"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the roots?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-fermat-contest-17": {
+    "practiceCard": "exponent-laws",
+    "insight": "Divide by the smallest power.",
+    "check": "With small exponents: (3 + 3)/(1 + 9) = 6/10.",
+    "diagnostic": {
+      "question": "Which step in dividing by the common power needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Smallest power",
+          "task": "3²⁰¹⁰.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "6/10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 2 in place of 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-fermat-contest-18": {
+    "insight": "How many digits are needed at least?",
+    "check": "3 · 8 · 8 · 9 = 1728.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest first digit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "2⁶ · 3³."
+        },
+        "recognition": {
+          "label": "Four digits",
+          "task": "9 · 9 · 9 is too small."
+        },
+        "timing": {
+          "label": "First digit",
+          "task": "1 and 2 are not possible."
+        },
+        "carelessness": {
+          "label": "The rest",
+          "task": "576 = 8 · 8 · 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the product 2592."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-fermat-contest-21": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Subtract the two equations.",
+    "check": "x + y = 7 and x² + y² = 63 give xy = (49 − 63)/2 = −7, and x² − 7x − 7 = 0 fits x² = 8x + (7 − x).",
+    "diagnostic": {
+      "question": "Which step in factoring the difference of the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract",
+          "task": "(x − y)(x + y) = 7(x − y).",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "x + y = 7."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "9(x + y)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 5 in place of 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-fermat-contest-22": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Add the distances QS and SR.",
+    "check": "18, 24, 30 is 6 times 3, 4, 5.",
+    "diagnostic": {
+      "question": "Which step in seeing that S lies on the road from Q to R needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right angle",
+          "task": "7, 24, 25.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "On one line",
+          "task": "7 + 18 = 25."
+        },
+        "carelessness": {
+          "label": "PR",
+          "task": "A right triangle with the legs 24 and 18."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the triangle PQR?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-fermat-contest-4": {
+    "insight": "Square both sides.",
+    "check": "√625 = 25.",
+    "diagnostic": {
+      "question": "Which step in undoing the root needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "25² = 625."
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve √(n − 9) = 15."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-fermat-contest-12": {
+    "insight": "Where is the axis of symmetry?",
+    "check": "y = −2(x + 1)(x − 4): x = 0 gives 8, and x = 3 gives 8.",
+    "diagnostic": {
+      "question": "Which step in using the symmetry of the parabola needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Axis",
+          "task": "Halfway between −1 and 4."
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "0 and 3 are equally far from it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the height of the highest point?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-fermat-contest-14": {
+    "insight": "Look for an example with an odd average.",
+    "check": "4 and 8 have the average 6, 8 and 20 the average 14.",
+    "diagnostic": {
+      "question": "Which step in finding counterexamples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counterexamples",
+          "task": "One is enough for each wrong choice."
+        },
+        "carelessness": {
+          "label": "Reason",
+          "task": "(4a + 4b)/2 = 2(a + b)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is the average of three multiples of 4 always even, if it is an integer?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-fermat-contest-17": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write the left side as a square.",
+    "check": "1/(1/8)² = 64.",
+    "diagnostic": {
+      "question": "Which step in splitting the exponent needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "3²ˣ = (3ˣ)².",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Root",
+          "task": "3ˣ = 8, because it is positive."
+        },
+        "carelessness": {
+          "label": "Negative exponent",
+          "task": "1 over 3ˣ."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 3³ˣ?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-fermat-contest-20": {
+    "practiceCard": "vietas-general",
+    "insight": "Compare ac with b².",
+    "check": "r = 3/2: 24, 36, 54 has the sum 114 and the product 46 656.",
+    "diagnostic": {
+      "question": "Which step in seeing that the product is b³ needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "ac = b², so abc = b³."
+        },
+        "recognition": {
+          "label": "Cube root",
+          "task": "36³ = 46 656."
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "114 − 36."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are a and c?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-fermat-contest-5": {
+    "practiceCard": "exponent-laws",
+    "insight": "Split the power.",
+    "check": "x = 4: 2⁷ = 128.",
+    "diagnostic": {
+      "question": "Which step in splitting the exponent needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "2ˣ · 2³.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "16 · 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 2²ˣ⁻¹?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-fermat-contest-7": {
+    "insight": "What does the exterior angle of a triangle equal?",
+    "check": "72° + 38° + 70° = 180°.",
+    "diagnostic": {
+      "question": "Which step in using the exterior angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exterior angle",
+          "task": "110 = 3x + (x + 14)."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "4x = 96."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the three angles of the triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-fermat-contest-10": {
+    "insight": "Bring everything to one side and factor.",
+    "check": "x = 1/2: 2/4 = 1/2 and 9/2 − 4 = 1/2.",
+    "diagnostic": {
+      "question": "Which step in factoring the quadratic needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One side",
+          "task": "2x² − 9x + 4 = 0."
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "x − 4 is one factor."
+        },
+        "carelessness": {
+          "label": "The other root",
+          "task": "2x = 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve 3x² = 10x − 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-fermat-contest-12": {
+    "insight": "Write k with the remainder 3.",
+    "check": "k = 10: 30 = 4 · 7 + 2.",
+    "diagnostic": {
+      "question": "Which step in sharing the 9 left-over candies again needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Form",
+          "task": "k = 7q + 3."
+        },
+        "recognition": {
+          "label": "Three times",
+          "task": "21q + 9."
+        },
+        "carelessness": {
+          "label": "Share again",
+          "task": "9 = 7 + 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are left over from 5k candies?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-fermat-contest-14": {
+    "insight": "What if every person had caught at least three fish?",
+    "check": "2 + 3 + 3 + 3 = 1 + 2 + 4 + 4 = 1 + 1 + 1 + 8 = 11.",
+    "diagnostic": {
+      "question": "Which step in finding counterexamples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counterexamples",
+          "task": "Remove four choices."
+        },
+        "carelessness": {
+          "label": "Reason",
+          "task": "4 · 3 = 12 is more than 11."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which statement must be true for 13 fish?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-fermat-contest-15": {
+    "insight": "What is √100?",
+    "check": "120 − 82 + 1 = 39.",
+    "diagnostic": {
+      "question": "Which step in squaring the inequality needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bounds",
+          "task": "√p is between 9 and 11."
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "p is between 81 and 121."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Without both ends."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for √64."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-fermat-contest-16": {
+    "insight": "Factor 2010 into primes.",
+    "check": "67 · 30 = 2010.",
+    "diagnostic": {
+      "question": "Which step in choosing factors that are close together needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "2 · 3 · 5 · 67."
+        },
+        "recognition": {
+          "label": "The 67",
+          "task": "It belongs to one factor."
+        },
+        "carelessness": {
+          "label": "Closest pair",
+          "task": "67 and 30."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for ab = 2015."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-fermat-contest-17": {
+    "practiceCard": "same-base-area-ratio",
+    "insight": "Cut the quadrilateral along TU.",
+    "check": "7.5/3 + 7.5/3 = 5.",
+    "diagnostic": {
+      "question": "Which step in comparing triangles with the same height needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two triangles",
+          "task": "STU and QTU."
+        },
+        "recognition": {
+          "label": "Bases",
+          "task": "TU is a third of PR.",
+          "card": "same-base-area-ratio"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "A third of the rectangle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the triangle PTQ?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-fermat-contest-19": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Draw the segment PR.",
+    "check": "27 + 13² = 27 + 169 = 196 = 14².",
+    "diagnostic": {
+      "question": "Which step in drawing PR and finding two right triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Draw PR",
+          "task": "It meets the line QS at M in a right angle."
+        },
+        "recognition": {
+          "label": "Triangle PMS",
+          "task": "MS = 3 and PM² = 27.",
+          "card": "equilateral-triangle-facts"
+        },
+        "timing": {
+          "label": "Triangle PMT",
+          "task": "MT = 13.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "13 − 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the figure PQRT?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-fermat-contest-21": {
+    "insight": "Write all differences with d = z − y.",
+    "check": "y = 0, z = 1, x = −10: (−11)/(−1) = 11.",
+    "diagnostic": {
+      "question": "Which step in writing x − z with the other differences needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One letter",
+          "task": "z − y = d, so x − y = −10d."
+        },
+        "recognition": {
+          "label": "x − z",
+          "task": "The difference of both."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "−11d by −d."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the value 4 in place of −10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-fermat-contest-24": {
+    "practiceCard": "multinomial-theorem",
+    "insight": "What does the number on a sphere count?",
+    "check": "Fourth layer: m = 3 gives 27 − 24 + 3 = 6, and the internal sphere has the number 2 + 2 + 2 = 6.",
+    "diagnostic": {
+      "question": "Which step in turning the numbers into words with three letters needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Ways",
+          "task": "The number on a sphere counts the ways from the top."
+        },
+        "starting": {
+          "label": "Words",
+          "task": "Each way is a word with a, b, c.",
+          "card": "multinomial-theorem"
+        },
+        "recognition": {
+          "label": "Internal",
+          "task": "All three letters appear."
+        },
+        "timing": {
+          "label": "Count",
+          "task": "All words minus those with one or two letters."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "For m from 1 to 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a tetrahedron with five layers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-fermat-contest-25": {
+    "practiceCard": "generating-function-method",
+    "insight": "Write every factor with 1 − x, 1 − x², 1 − x³ and so on.",
+    "check": "a = 23 > 3 + 11 + 6 = 20, b = 13 > 9 + 3 = 12, e = 11 > c = 9.",
+    "diagnostic": {
+      "question": "Which step in finding the exponents one after the other needs practice?",
+      "choices": {
+        "concept": {
+          "label": "New form",
+          "task": "Only factors 1 − xᵏ.",
+          "card": "generating-function-method"
+        },
+        "starting": {
+          "label": "First exponent",
+          "task": "The term −2x gives A = 2."
+        },
+        "recognition": {
+          "label": "Next ones",
+          "task": "Each unwanted power fixes one exponent."
+        },
+        "timing": {
+          "label": "Up to x⁶",
+          "task": "B, C, D, E, F are 1, 2, 3, 6, 9."
+        },
+        "carelessness": {
+          "label": "Back",
+          "task": "Find c, d, f, e, b and then a."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the exponents be if 1 − x were left?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-fermat-contest-3": {
+    "insight": "Which angle of the triangle is vertical to x°?",
+    "check": "30° + 55° + 95° = 180°.",
+    "diagnostic": {
+      "question": "Which step in using the exterior angle and the vertical angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exterior angle",
+          "task": "125° = 30° + angle at S."
+        },
+        "carelessness": {
+          "label": "Vertical angles",
+          "task": "They are equal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 40° at P."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-fermat-contest-5": {
+    "practiceCard": "exponent-laws",
+    "insight": "To what does the exponent −1 belong?",
+    "check": "4 · 1/2 = 2.",
+    "diagnostic": {
+      "question": "Which step in working in the right order needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bracket",
+          "task": "2, and 2⁻¹ = 1/2.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Multiply",
+          "task": "4 · 1/2."
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "1 − 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 1 − (4(3 − 1))⁻¹?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-fermat-contest-7": {
+    "insight": "Add the four squares.",
+    "check": "4 · 32² = 4096 = 64².",
+    "diagnostic": {
+      "question": "Which step in simplifying the root needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add",
+          "task": "4n²."
+        },
+        "recognition": {
+          "label": "Root",
+          "task": "2n."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "2n = 64."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for nine squares."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-fermat-contest-11": {
+    "insight": "Try one example first.",
+    "check": "m = 1, n = 2: 4/5 is greater than 1/2.",
+    "diagnostic": {
+      "question": "Which step in comparing both fractions with 1 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Example",
+          "task": "It removes four choices."
+        },
+        "recognition": {
+          "label": "Distance to 1",
+          "task": "(n − m)/n and (n − m)/(n + 3)."
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "The larger bottom gives the smaller number."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What happens for m > n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-fermat-contest-12": {
+    "practiceCard": "stars-and-bars",
+    "insight": "What is the sum of the last three digits?",
+    "check": "7 · 6/2 = 21.",
+    "diagnostic": {
+      "question": "Which step in counting the ways for the last two digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "The three digits have the sum 5.",
+          "card": "stars-and-bars"
+        },
+        "recognition": {
+          "label": "Fix one digit",
+          "task": "6 − b ways for the others."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "6 + 5 + 4 + 3 + 2 + 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same between 7000 and 8000."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-fermat-contest-13": {
+    "insight": "Which integers divide 6?",
+    "check": "x = 0, 1, 2, 5, −2, −3, −4, −7.",
+    "diagnostic": {
+      "question": "Which step in remembering the negative divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Condition",
+          "task": "x + 1 divides 6."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Positive and negative divisors."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 12/(x + 1)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-fermat-contest-19": {
+    "practiceCard": "exponent-laws",
+    "insight": "Replace 15 by a power of 2.",
+    "check": "32 = 2⁵.",
+    "diagnostic": {
+      "question": "Which step in putting one equation into the other needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Put in",
+          "task": "15 = 2ˣ.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Power of a power",
+          "task": "(2ˣ)ʸ = 2ˣʸ."
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "32 = 2⁵."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 3ˣ = 7 and 7ʸ = 81."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-fermat-contest-21": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Write the two numbers with one letter.",
+    "check": "120 : 80 = 3 : 2.",
+    "diagnostic": {
+      "question": "Which step in finding the bound and an example needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One letter",
+          "task": "3k and 2k."
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "3k is at most 120."
+        },
+        "carelessness": {
+          "label": "Example",
+          "task": "Everybody who eats cake eats ice cream, too.",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest number of people who ate both, if everybody ate something and 90 ate ice cream?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-fermat-contest-22": {
+    "insight": "Find the area of the whole figure.",
+    "check": "The middle piece: 48 − 16 − 16 = 16.",
+    "diagnostic": {
+      "question": "Which step in finding which side each line meets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Area",
+          "task": "48, so 16 for each piece."
+        },
+        "recognition": {
+          "label": "Upper line",
+          "task": "It meets PQ, and a triangle is cut off."
+        },
+        "timing": {
+          "label": "Lower line",
+          "task": "It meets RS, and a trapezoid is cut off."
+        },
+        "carelessness": {
+          "label": "Slopes",
+          "task": "9/8 and 1/4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which slope has a line through O that cuts the figure into two equal parts?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-5": {
+    "insight": "By which number is 18 divided to get 2?",
+    "check": "18/9 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the root first needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Root",
+          "task": "√x = 9."
+        },
+        "carelessness": {
+          "label": "Square",
+          "task": "9²."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve 20/√x = 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-7": {
+    "insight": "Try p = 1 and q = 2.",
+    "check": "p = 1, q = 2: 8, 7, 6, 14, 2.",
+    "diagnostic": {
+      "question": "Which step in using the rules for odd and even needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Products",
+          "task": "Only odd · odd is odd."
+        },
+        "carelessness": {
+          "label": "Sums",
+          "task": "odd + even is odd."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which one is odd if p is even and q is odd?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-11": {
+    "insight": "Put the first equation into the second.",
+    "check": "2 + 3/3 = 3.",
+    "diagnostic": {
+      "question": "Which step in using the value of 1/x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "x = 1/2."
+        },
+        "recognition": {
+          "label": "Second",
+          "task": "3/y = 1."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "1/2 + 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is xy?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-17": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Call the smaller integer n.",
+    "check": "100² − 99² = 1 · 199.",
+    "diagnostic": {
+      "question": "Which step in writing the difference of the two squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Difference",
+          "task": "(n + 1)² − n² = 2n + 1.",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "2n + 1 = 199."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "99² + 100²."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the difference 47."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-22": {
+    "insight": "Set the two equations equal.",
+    "check": "k = 32: x² = 32 and y = 0. k = −4: x = 0 and y = 4.",
+    "diagnostic": {
+      "question": "Which step in finding both conditions for k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Common point",
+          "task": "x² = 8(k + 4)/9."
+        },
+        "recognition": {
+          "label": "They meet",
+          "task": "k is at least −4."
+        },
+        "timing": {
+          "label": "Height",
+          "task": "y = 4 − (k + 4)/9 is at least 0."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "From −4 to 32."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the height at least 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-fermat-contest-24": {
+    "insight": "Which values can the smallest of the three numbers have?",
+    "check": "1/2 + 1/5 + 1/20 = 3/4 and 1/3 + 1/4 + 1/6 = 3/4.",
+    "diagnostic": {
+      "question": "Which step in finding the bounds for the smallest number needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Order first",
+          "task": "Let a be the smallest."
+        },
+        "starting": {
+          "label": "Bounds",
+          "task": "a is 2, 3 or 4."
+        },
+        "recognition": {
+          "label": "a = 2",
+          "task": "(b − 4)(c − 4) = 16."
+        },
+        "timing": {
+          "label": "a = 3 and a = 4",
+          "task": "Only a few b are possible."
+        },
+        "carelessness": {
+          "label": "Orders",
+          "task": "6, 3 or 1 for each solution."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the sum 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-4": {
+    "insight": "Square first.",
+    "check": "−50 − 1 = −51.",
+    "diagnostic": {
+      "question": "Which step in working in the right order needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "(−5)² = 25."
+        },
+        "recognition": {
+          "label": "Multiply",
+          "task": "−2 · 25."
+        },
+        "carelessness": {
+          "label": "Fraction",
+          "task": "5/(−5) = −1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value for x = 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-5": {
+    "practiceCard": "exponent-laws",
+    "insight": "What does a negative exponent mean?",
+    "check": "1 + 0.5 = 1.5.",
+    "diagnostic": {
+      "question": "Which step in using negative exponents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Negative exponent",
+          "task": "1 over the power.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "1 + 1/2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 2⁻² + 4⁻¹?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-7": {
+    "insight": "Write 42 as a product of three numbers in all ways.",
+    "check": "2 · 7 · 3 = 42 and 2 + 7 = 9.",
+    "diagnostic": {
+      "question": "Which step in listing the products needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Products",
+          "task": "There are five."
+        },
+        "carelessness": {
+          "label": "Sum 9",
+          "task": "Test two of the three numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the sum 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-9": {
+    "insight": "What is x + 3?",
+    "check": "1/(1/2) = 2 and 1/(5/2) = 2/5.",
+    "diagnostic": {
+      "question": "Which step in turning the fraction over needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Turn over",
+          "task": "x + 3 = 1/2."
+        },
+        "recognition": {
+          "label": "Add 2",
+          "task": "x + 5 = 5/2."
+        },
+        "carelessness": {
+          "label": "Turn over again",
+          "task": "2/5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 1/(x + 4)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-13": {
+    "insight": "Which numbers can be next to 0?",
+    "check": "7 + 6 = 13, 6 + 1 = 7, 1 + 4 = 5, 4 + 7 = 11.",
+    "diagnostic": {
+      "question": "Which step in beginning with the neighbors of 0 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Neighbors of 0",
+          "task": "They are primes: 5 and 7."
+        },
+        "recognition": {
+          "label": "R and M",
+          "task": "R is also next to 2."
+        },
+        "timing": {
+          "label": "Q",
+          "task": "It is next to 3."
+        },
+        "carelessness": {
+          "label": "P and N",
+          "task": "P is next to 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Could 0 and 3 be exchanged?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-14": {
+    "insight": "Write the condition as an inequality.",
+    "check": "a = 5, b = 1: 6.25 > 5. a = 4, b = 1: 5 is not greater than 5.",
+    "diagnostic": {
+      "question": "Which step in working with \"greater than\" needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Condition",
+          "task": "1.25a > 5b."
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "a > 4b."
+        },
+        "carelessness": {
+          "label": "Smallest values",
+          "task": "b = 1 and a = 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for an increase of 50%."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-17": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Draw the perpendiculars from A and C to the x-axis.",
+    "check": "AB² = 4² + 2² = 20 and BC² = 2² + 4² = 20.",
+    "diagnostic": {
+      "question": "Which step in finding the two congruent triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Perpendiculars",
+          "task": "P = (2, 0) and Q = (8, 0)."
+        },
+        "recognition": {
+          "label": "Congruent",
+          "task": "The same angles and AB = BC."
+        },
+        "carelessness": {
+          "label": "Place of B",
+          "task": "PB = QC = 4.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for A = (1, 3) and C = (9, 5)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-20": {
+    "insight": "Which signs do a and c have?",
+    "check": "y = −x² − x + 2 has such a graph: c − a = 3.",
+    "diagnostic": {
+      "question": "Which step in finding the sign of b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "a",
+          "task": "The parabola opens downward."
+        },
+        "recognition": {
+          "label": "c",
+          "task": "The point on the y-axis."
+        },
+        "timing": {
+          "label": "b",
+          "task": "The vertex is left of the y-axis."
+        },
+        "carelessness": {
+          "label": "Choices",
+          "task": "Find the sign of each."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which signs would a parabola have that opens upward with its vertex at the right, below the x-axis?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-21": {
+    "insight": "Write both sums with m.",
+    "check": "3 · 675 = 2025 = 45² and 5 · 675 = 3375 = 15³.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest exponents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sums",
+          "task": "3m and 5m."
+        },
+        "recognition": {
+          "label": "Exponent of 3",
+          "task": "Odd and a multiple of 3."
+        },
+        "timing": {
+          "label": "Exponent of 5",
+          "task": "Even, and one more is a multiple of 3."
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "27 · 25."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same if 3m is a cube and 5m is a square."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-fermat-contest-24": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "How high is R compared with Q?",
+    "check": "q is about −2.414, r is about 3.414: q² = 5.83 and r² = 11.66.",
+    "diagnostic": {
+      "question": "Which step in using that Q is the midpoint needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Common points",
+          "task": "q + r = 1 and qr = −p.",
+          "card": "vietas-quadratic"
+        },
+        "recognition": {
+          "label": "Midpoint",
+          "task": "r² = 2q²."
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "r = −√2 · q."
+        },
+        "carelessness": {
+          "label": "y-intercept",
+          "task": "p = −qr."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same if QR is three times as long as PQ."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-7": {
+    "insight": "What is true for the exponents of a perfect square?",
+    "check": "8 · 5 · 10 = 400 = 20².",
+    "diagnostic": {
+      "question": "Which step in making all exponents even needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponents",
+          "task": "2³ and 5¹ are odd."
+        },
+        "carelessness": {
+          "label": "One more each",
+          "task": "p = 2 · 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for √(2³ · 3² · 7 · p)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-11": {
+    "insight": "Write a and b with c.",
+    "check": "c = 1, b = 2, a = 6: 4/(−1) = −4.",
+    "diagnostic": {
+      "question": "Which step in writing all letters with c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "b",
+          "task": "2c."
+        },
+        "recognition": {
+          "label": "a",
+          "task": "3b = 6c."
+        },
+        "carelessness": {
+          "label": "Fraction",
+          "task": "4c over −c."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is (a + b)/(b + c)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-12": {
+    "practiceCard": "exponent-laws",
+    "insight": "Divide both sides by 9.",
+    "check": "16 · 729 = 11 664 = 9 · 1296.",
+    "diagnostic": {
+      "question": "Which step in collecting equal exponents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "3⁶ : 9 = 3⁴."
+        },
+        "carelessness": {
+          "label": "Same exponent",
+          "task": "2⁴ · 3⁴ = 6⁴.",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 2⁷ · 3⁴ = 8 · 6ˣ."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-16": {
+    "practiceCard": "circle-basics",
+    "insight": "Which part of the rectangle is the circle?",
+    "check": "r is about 3.39, and π · 11.46 is about 36.",
+    "diagnostic": {
+      "question": "Which step in seeing that the circle is half of the rectangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rectangle",
+          "task": "8 · 9 = 72."
+        },
+        "recognition": {
+          "label": "Half",
+          "task": "The circle has the area 36.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Radius",
+          "task": "The root of 36/π."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius if the shaded region is twice the circle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-17": {
+    "insight": "Which sum does the 13 give?",
+    "check": "5, 2, 6, 13, 21, 40, 74.",
+    "diagnostic": {
+      "question": "Which step in using that p + q is known needs practice?",
+      "choices": {
+        "starting": {
+          "label": "p + q",
+          "task": "13 − 5 = 8."
+        },
+        "recognition": {
+          "label": "r",
+          "task": "p + q + 13."
+        },
+        "carelessness": {
+          "label": "x",
+          "task": "13 + 21 + 40."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are p and q?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-19": {
+    "practiceCard": "shared-angle-area-ratio",
+    "insight": "Cut the hexagon into the triangle ABC and six other pieces.",
+    "check": "1 + 3 · 1 + 3 · 3 = 13.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the pieces next to the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corners",
+          "task": "Three triangles congruent to ABC.",
+          "card": "shared-angle-area-ratio"
+        },
+        "recognition": {
+          "label": "Sides",
+          "task": "A triangle twice as large minus ABC."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "1 + 3 + 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio if each side is extended by twice its length?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-24": {
+    "insight": "Add the three fractions on the left.",
+    "check": "11/264 = 1/24.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add",
+          "task": "11/(6a)."
+        },
+        "recognition": {
+          "label": "Condition",
+          "task": "b(b − 2) is a multiple of 6."
+        },
+        "carelessness": {
+          "label": "Try",
+          "task": "b = 3, 4, 5, 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next possible value of a + b?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-fermat-contest-25": {
+    "insight": "Look at the plane through the axis of one cone and the center of the sphere.",
+    "check": "R = 38.49: 57.74 − 16.04 = 41.70, and 41.70 · 12/13 = 38.49.",
+    "diagnostic": {
+      "question": "Which step in finding the right triangle at the point of contact needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Plane",
+          "task": "Cut through the axis of a cone and of the sphere."
+        },
+        "starting": {
+          "label": "Distance",
+          "task": "CM is 2/3 of an altitude."
+        },
+        "recognition": {
+          "label": "At the height of O",
+          "task": "How wide is the cone there?"
+        },
+        "timing": {
+          "label": "Contact",
+          "task": "A right triangle like 50, 120, 130."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "18R = 12 · CM."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for cones with the radius 30 and the height 40."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-3": {
+    "insight": "Find the top and the bottom alone.",
+    "check": "15 : 10 = 1.5.",
+    "diagnostic": {
+      "question": "Which step in multiplying the fractions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Top",
+          "task": "3 + 12."
+        },
+        "carelessness": {
+          "label": "Bottom",
+          "task": "6 + 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is (4a + 9b)/(2a + 3b)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-4": {
+    "insight": "Square both sides.",
+    "check": "4 + 9 + 36 = 49 = 7².",
+    "diagnostic": {
+      "question": "Which step in undoing the root needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "13 + x² = 49."
+        },
+        "carelessness": {
+          "label": "Root",
+          "task": "x² = 36."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve √(16 + x²) = 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-6": {
+    "practiceCard": "periodic-sequences",
+    "insight": "What is the sum of one block of four?",
+    "check": "501 · 10 + 1 = 5011.",
+    "diagnostic": {
+      "question": "Which step in counting the full blocks needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Block",
+          "task": "1 + 2 + 3 + 4 = 10.",
+          "card": "periodic-sequences"
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "2005 = 501 · 4 + 1."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "5010 and one more term."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the first 2007 terms?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-7": {
+    "insight": "Which angle do both comparisons use?",
+    "check": "62° + 41° + 77° = 180°.",
+    "diagnostic": {
+      "question": "Which step in writing all angles with one letter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One letter",
+          "task": "x, x + 21 and x + 36."
+        },
+        "carelessness": {
+          "label": "Angle sum",
+          "task": "3x + 57 = 180."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the other two angles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-15": {
+    "insight": "When is a product 0?",
+    "check": "x = 4: 0 · 22 = 0.",
+    "diagnostic": {
+      "question": "Which step in looking at both cases needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Second factor",
+          "task": "It can be 0 itself."
+        },
+        "carelessness": {
+          "label": "First factor",
+          "task": "x = 4 gives the other value."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the two values of x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-20": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Draw the altitude from A.",
+    "check": "x = 4: sides 5, 5, 6, altitude 4, area 12 = 2 · 3 · 2.",
+    "diagnostic": {
+      "question": "Which step in finding the altitude needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Altitude",
+          "task": "It halves the base."
+        },
+        "recognition": {
+          "label": "Right triangle",
+          "task": "x − 1, h and x + 1.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "(x − 1) · h."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which x is the triangle equilateral?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-21": {
+    "practiceCard": "exponent-laws",
+    "insight": "When is a power with a negative base positive?",
+    "check": "1 + 1/9 = 10/9.",
+    "diagnostic": {
+      "question": "Which step in choosing the exponents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Signs",
+          "task": "Even exponents give positive powers.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Exponents",
+          "task": "−2 and −4."
+        },
+        "timing": {
+          "label": "Bases",
+          "task": "−1 and −3."
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Which base gets which exponent?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible value?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-23": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "What shape does the cut have?",
+    "check": "12√3 = 20.78, and 48 + 20.78 = 68.78.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the cut needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "√(2² + 2²)."
+        },
+        "recognition": {
+          "label": "Hexagon",
+          "task": "Six equilateral triangles.",
+          "card": "regular-hexagon-area"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Half of the surface and the cut."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the side length 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-24": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Compare the averages of the two sums.",
+    "check": "10 · 32 = 320 and 7 · 32 = 224.",
+    "diagnostic": {
+      "question": "Which step in seeing that the averages are equal needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Number of terms",
+          "task": "n − 1 is a multiple of 6."
+        },
+        "starting": {
+          "label": "Average",
+          "task": "The same for both sums and the whole sequence.",
+          "card": "arithmetic-series"
+        },
+        "recognition": {
+          "label": "Ratio",
+          "task": "(3k + 1) : (2k + 1) = 10 : 7."
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "k = 3."
+        },
+        "carelessness": {
+          "label": "Whole sum",
+          "task": "19 terms with the average 32."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the terms that are in both partial sums?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-7": {
+    "insight": "Factor the top and the bottom.",
+    "check": "(0.04 − 4)/(0.04 − 0.4) = (−3.96)/(−0.36) = 11.",
+    "diagnostic": {
+      "question": "Which step in simplifying before putting in the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "x − 2 is in both."
+        },
+        "recognition": {
+          "label": "Cancel",
+          "task": "(x + 2)/x."
+        },
+        "carelessness": {
+          "label": "Put in",
+          "task": "1 + 2 · 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value for x = 1/3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-18": {
+    "insight": "Where is the axis of each parabola?",
+    "check": "(2x − 5)(x − 3/2) = 2x² − 8x + 7.5 = 2(x − 2)² − 0.5.",
+    "diagnostic": {
+      "question": "Which step in finding the axis from the zeros needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First form",
+          "task": "The axis is x = 2."
+        },
+        "recognition": {
+          "label": "Second form",
+          "task": "The zeros are 5/2 and b."
+        },
+        "carelessness": {
+          "label": "Middle",
+          "task": "(5/2 + b)/2 = 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are a and c?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-22": {
+    "practiceCard": "digit-count",
+    "insight": "Collect the factors 10.",
+    "check": "k = 307: 128 and then 300 zeros.",
+    "diagnostic": {
+      "question": "Which step in collecting the factors 10 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tens",
+          "task": "2ᵏ · 5³⁰⁰ = 2^(k − 300) · 10³⁰⁰.",
+          "card": "digit-count"
+        },
+        "recognition": {
+          "label": "Three digits",
+          "task": "The smallest power of 2 is 128."
+        },
+        "carelessness": {
+          "label": "Digit sum",
+          "task": "1 + 2 + 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 304 digits."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-24": {
+    "practiceCard": "finite-differences",
+    "insight": "Which degree must f have?",
+    "check": "f(x) = 2x³/3 + x² − x/6: f(2) − f(0) = 16/3 + 4 − 1/3 = 9 = (2 · 2 − 1)².",
+    "diagnostic": {
+      "question": "Which step in comparing the coefficients needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Degree",
+          "task": "The difference has one degree less, so f has degree 3."
+        },
+        "starting": {
+          "label": "Differences",
+          "task": "Work out x³, x² and x.",
+          "card": "finite-differences"
+        },
+        "recognition": {
+          "label": "x²",
+          "task": "6k = 4."
+        },
+        "timing": {
+          "label": "x",
+          "task": "−12k + 4p = −4."
+        },
+        "carelessness": {
+          "label": "Constant term",
+          "task": "8k − 4p + 2q = 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for f(x) − f(x − 1) = x²."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-fermat-contest-5": {
+    "insight": "Which part of the mass is left?",
+    "check": "20% of 275 is 55, and 275 − 55 = 220.",
+    "diagnostic": {
+      "question": "Which step in taking the percentage of the original mass needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Left",
+          "task": "80% of the original mass."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "220 : 0.8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What was the mass before if 180 kg were left?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-fermat-contest-11": {
+    "insight": "How many routes lead from A to Y?",
+    "check": "Through X: 2 · 1 + 2 · 3 = 8.",
+    "diagnostic": {
+      "question": "Which step in counting the routes to each point needs practice?",
+      "choices": {
+        "starting": {
+          "label": "To X and Y",
+          "task": "2 and 3."
+        },
+        "recognition": {
+          "label": "To B",
+          "task": "2 + 3 · 3."
+        },
+        "carelessness": {
+          "label": "Without X",
+          "task": "Take away 3 routes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the route passes through Y?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-fermat-contest-13": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Factor the exponent.",
+    "check": "x = 2, y = −1: 4 − 1 = 3.",
+    "diagnostic": {
+      "question": "Which step in factoring the difference of the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponent",
+          "task": "(x + y)(x − y) = 1 · 3.",
+          "card": "difference-of-squares"
+        },
+        "carelessness": {
+          "label": "Power",
+          "task": "2³."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 2^(xy)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-fermat-contest-14": {
+    "insight": "Which angle is next to the 125° angle on the line QRM?",
+    "check": "55 + 55 + 70 = 180.",
+    "diagnostic": {
+      "question": "Which step in using the exterior angle of the small triangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "At R",
+          "task": "180° − 125° = 55°."
+        },
+        "recognition": {
+          "label": "At P",
+          "task": "The exterior angle is a° + 55°."
+        },
+        "carelessness": {
+          "label": "Triangle APN",
+          "task": "The angle sum gives a + b."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 130° in place of 125°."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-fermat-contest-15": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "Write both perimeters.",
+    "check": "3 · 20 = 60 = 4 · 15.",
+    "diagnostic": {
+      "question": "Which step in finding what t must be a multiple of needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Perimeters",
+          "task": "3t = 4s."
+        },
+        "carelessness": {
+          "label": "Multiple of 4",
+          "task": "Test the choices.",
+          "card": "lcm-common-multiples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a triangle and a regular hexagon."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-fermat-contest-20": {
+    "practiceCard": "quadratic-formula",
+    "insight": "Find the discriminant.",
+    "check": "a = 1, b = 2, c = 4: y = x² + 2x + 4 = (x + 1)² + 3.",
+    "diagnostic": {
+      "question": "Which step in using b² = ac needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Geometric",
+          "task": "b² = ac."
+        },
+        "recognition": {
+          "label": "Discriminant",
+          "task": "It is negative.",
+          "card": "quadratic-formula"
+        },
+        "carelessness": {
+          "label": "Side",
+          "task": "a is positive."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What changes if b is negative?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-fermat-contest-21": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Write the terms until one comes back.",
+    "check": "Terms 7, 10, 13, … are 4, and 100 = 7 + 31 · 3.",
+    "diagnostic": {
+      "question": "Which step in counting from the start of the repeating part needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Terms",
+          "task": "Go on until 4 appears again."
+        },
+        "recognition": {
+          "label": "Period",
+          "task": "4, 2, 1 from the 7th term on.",
+          "card": "periodic-sequences"
+        },
+        "carelessness": {
+          "label": "Steps",
+          "task": "100 − 7 = 93 is a multiple of 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 2000th term?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-fermat-contest-23": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "How far apart are the centers of two neighboring faces?",
+    "check": "54 + 10 = 64, 10 + 90 = 100, 90 + 54 = 144.",
+    "diagnostic": {
+      "question": "Which step in writing the distance of two centers needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Edges",
+          "task": "a, b, c."
+        },
+        "starting": {
+          "label": "Two centers",
+          "task": "Half of one edge and half of another.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Three equations",
+          "task": "a² + b² = 64, and so on."
+        },
+        "timing": {
+          "label": "Add",
+          "task": "a² + b² + c² = 154."
+        },
+        "carelessness": {
+          "label": "Volume",
+          "task": "The root of the product of the squares."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length of the diagonal of the box?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-fermat-contest-24": {
+    "practiceCard": "base-conversion",
+    "insight": "How often can each power of x be used?",
+    "check": "1458 + 486 + 54 + 3 + 2 = 2003.",
+    "diagnostic": {
+      "question": "Which step in writing 2003 in base 3 needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Squares",
+          "task": "Each power x to the 3ᵏ is used 0, 1 or 2 times."
+        },
+        "starting": {
+          "label": "Base 3",
+          "task": "2003 has only one such form.",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "Digits",
+          "task": "2, 2, 0, 2, 0, 1, 2."
+        },
+        "timing": {
+          "label": "Coefficients",
+          "task": "Twice gives 4ᵏ, once gives 2 · 2ᵏ."
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Add the exponents of 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the coefficient of x¹⁰?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-fermat-contest-25": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Which two numbers must be squares?",
+    "check": "n = 97: 97 + 2112 = 47² and 388 + 2112 = 50².",
+    "diagnostic": {
+      "question": "Which step in turning the two squares into a product needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Conditions",
+          "task": "n + 2112 and n + 528 are squares."
+        },
+        "starting": {
+          "label": "Subtract",
+          "task": "(a − c)(a + c) = 1584.",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Even factors",
+          "task": "uv = 396."
+        },
+        "timing": {
+          "label": "Pairs",
+          "task": "9 pairs of divisors."
+        },
+        "carelessness": {
+          "label": "Positive n",
+          "task": "c must be at least 23."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest possible n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-fermat-contest-4": {
+    "insight": "Test each statement.",
+    "check": "2 has only the divisors 1 and 2.",
+    "diagnostic": {
+      "question": "Which step in remembering that 2 is a prime needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Test",
+          "task": "Go through all five."
+        },
+        "carelessness": {
+          "label": "Prime 2",
+          "task": "It is the only even prime."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest odd prime?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-fermat-contest-11": {
+    "insight": "What is the slope of the line?",
+    "check": "y = 2x − 2: 14 − 2 = 12.",
+    "diagnostic": {
+      "question": "Which step in finding the slope needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Slope",
+          "task": "2 up for 1 to the right."
+        },
+        "carelessness": {
+          "label": "Go on",
+          "task": "7 steps from the first point."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which x is the height 20?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-fermat-contest-12": {
+    "insight": "What is the largest square below 1000?",
+    "check": "31 − 10 + 1 = 22.",
+    "diagnostic": {
+      "question": "Which step in counting the roots needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First and last",
+          "task": "10² = 100 and 31² = 961."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "From 10 to 31."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many four-digit integers are perfect squares?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-fermat-contest-16": {
+    "insight": "Take out c + d from two terms at a time.",
+    "check": "17 · 4 = 68.",
+    "diagnostic": {
+      "question": "Which step in factoring by grouping needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Group",
+          "task": "a(c + d) + b(c + d)."
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "a + b = 68 : 4."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "17 + 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for ac + ad + bc + bd = 45 and a + b = 9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-fermat-contest-19": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write the right side with 2 and 3.",
+    "check": "3 + 10 = 13.",
+    "diagnostic": {
+      "question": "Which step in splitting the power of 6 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "8 = 2³ and 6¹⁰ = 2¹⁰ · 3¹⁰.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "a = 13 and b = 10."
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "b − a."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 2ᵃ · 3ᵇ = 9 · 12⁵."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-fermat-contest-23": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Write the sum of the new list in two ways.",
+    "check": "45 + 120 + 54 = 219 = 7.3 · 30.",
+    "diagnostic": {
+      "question": "Which step in solving the equation in integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "45 + 8m + 9k.",
+          "card": "averages-to-totals"
+        },
+        "recognition": {
+          "label": "Equation",
+          "task": "7m + 17k = 207."
+        },
+        "timing": {
+          "label": "Try k",
+          "task": "207 − 17k must be a multiple of 7."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "6 + 15."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the average 7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-fermat-contest-4": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Which area do both rectangles share?",
+    "check": "40 + 36 = 76, and 76 − 3 = 73.",
+    "diagnostic": {
+      "question": "Which step in taking away the common part once needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two rectangles",
+          "task": "40 and 36."
+        },
+        "recognition": {
+          "label": "Common part",
+          "task": "2 · 1.5 = 3."
+        },
+        "carelessness": {
+          "label": "Subtract once",
+          "task": "It is counted twice.",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area that lies in only one rectangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-fermat-contest-5": {
+    "insight": "Which angle is the smallest?",
+    "check": "120° + 40° + 20° = 180°.",
+    "diagnostic": {
+      "question": "Which step in writing all angles with the smallest one needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One letter",
+          "task": "C = x, B = 2x, A = 6x."
+        },
+        "carelessness": {
+          "label": "Angle sum",
+          "task": "9x = 180°."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for A = 2B and B = 3C."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-fermat-contest-11": {
+    "practiceCard": "exponent-laws",
+    "insight": "Split off a power of 10 whose exponent is a multiple of 4.",
+    "check": "6700⁴ is about 2.015 · 10¹⁵.",
+    "diagnostic": {
+      "question": "Which step in splitting off the right power of 10 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "2001 · 10¹².",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Power of 10",
+          "task": "Its fourth root is 1000."
+        },
+        "carelessness": {
+          "label": "Fourth root of 2001",
+          "task": "Take the square root two times."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the square root of the number about?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-fermat-contest-16": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Which angles are at D on the line AC?",
+    "check": "A = 60°, C = 30°: 60° + 75° + 45° = 180°.",
+    "diagnostic": {
+      "question": "Which step in writing the two base angles with A and C needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Isosceles triangles",
+          "task": "Two base angles at D.",
+          "card": "isosceles-triangle"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "A + C = 90°."
+        },
+        "carelessness": {
+          "label": "Straight line",
+          "task": "Subtract from 180°."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle XDY if the angle at B is 100°?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-fermat-contest-23": {
+    "practiceCard": "linear-recurrence",
+    "insight": "Which number stays the same under the rule?",
+    "check": "n = 1: 10 + 4 = 14. n = 2: −50 + 4 = −46 = 24 − 70.",
+    "diagnostic": {
+      "question": "Which step in finding the fixed number and the factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fixed number",
+          "task": "c = 24 − 5c.",
+          "card": "linear-recurrence"
+        },
+        "recognition": {
+          "label": "Distance",
+          "task": "It is multiplied by −5."
+        },
+        "timing": {
+          "label": "Formula",
+          "task": "4 + 10 · (−5)ⁿ⁻¹."
+        },
+        "carelessness": {
+          "label": "Exponent n",
+          "task": "Change the factor 10 into −2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for t₁ = 5 and tₖ = 12 − 3tₖ₋₁."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-fermat-contest-6": {
+    "insight": "Which number was in the calculator?",
+    "check": "√81 = 9 and 81² = 6561.",
+    "diagnostic": {
+      "question": "Which step in finding the first number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First number",
+          "task": "√x = 9, so x = 81."
+        },
+        "carelessness": {
+          "label": "Right key",
+          "task": "Square it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same if the answer was 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-fermat-contest-10": {
+    "insight": "Work from the inside.",
+    "check": "x = −9: −9(−9 · (−8) + 2) + 3 = −9 · 74 + 3 = −663, and −729 + 81 − 9 − 6 = −663.",
+    "diagnostic": {
+      "question": "Which step in multiplying out the brackets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Inside",
+          "task": "x(x + 1) + 2 = x² + x + 2."
+        },
+        "recognition": {
+          "label": "Multiply",
+          "task": "By x, then add 3."
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "2x + 3 = x − 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve x(x(x + 2) + 1) + 5 = x³ + 2x² + 3x − 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-fermat-contest-12": {
+    "practiceCard": "trailing-zeros",
+    "insight": "How many factors 2 and 5 are there?",
+    "check": "6 + 7 = 13 and 2 · 5 = 10.",
+    "diagnostic": {
+      "question": "Which step in counting the factors 2, too needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors 5",
+          "task": "15⁶ and 55⁷ give 13."
+        },
+        "recognition": {
+          "label": "Factors 2",
+          "task": "Only 28⁵ gives them."
+        },
+        "carelessness": {
+          "label": "Pairs",
+          "task": "The smaller number decides.",
+          "card": "trailing-zeros"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 15⁶ · 28⁸ · 55⁷."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-fermat-contest-16": {
+    "practiceCard": "multiset-permutations",
+    "insight": "Which pairs can the first and the last digit be?",
+    "check": "The six pairs: 2 and 2, two times 2 and 3, two times 2 and 5, 3 and 5.",
+    "diagnostic": {
+      "question": "Which step in counting equally likely pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "6 for the two places.",
+          "card": "multiset-permutations"
+        },
+        "recognition": {
+          "label": "Even sum",
+          "task": "Both even or both odd."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "2 by 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the digits 2, 2, 3, 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-fermat-contest-18": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Factor P² − Q².",
+    "check": "With 1 in place of 2000: P = 10/3, Q = 8/3 and (100 − 64)/9 = 4.",
+    "diagnostic": {
+      "question": "Which step in factoring the difference of the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "(P + Q)(P − Q).",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Sum and difference",
+          "task": "2 · 3²⁰⁰⁰ and 2 · 3⁻²⁰⁰⁰."
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "The powers of 3 cancel."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is P² + Q²?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-fermat-contest-20": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "Of which numbers must e be a multiple?",
+    "check": "5 · 12 = 4 · 15 = 3 · 20 = 2 · 30 = 60.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest e needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiple",
+          "task": "e is a multiple of 2, 3, 4 and 5.",
+          "card": "lcm-common-multiples"
+        },
+        "recognition": {
+          "label": "Values",
+          "task": "Divide 60 by 5, 4, 3, 2."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Do not forget the factors 2, 3, 4, 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 4a = 3b = 2c = d and a + 2b + 3c + 4d = k."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2000-fermat-contest-25": {
+    "insight": "Look at one half of the cube, on one side of the first plane.",
+    "check": "7/48 + 17/48 = 1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the volume of the smaller piece needs practice?",
+      "choices": {
+        "concept": {
+          "label": "First plane",
+          "task": "Two halves with the volume 1/2."
+        },
+        "starting": {
+          "label": "Second plane",
+          "task": "It cuts the middle square along a diagonal."
+        },
+        "recognition": {
+          "label": "Small piece",
+          "task": "Two parallel right triangles with the legs 1/2 and 1."
+        },
+        "timing": {
+          "label": "Pyramid",
+          "task": "A pyramid without its tip."
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "7/48 and 17/48."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio if the first plane is moved to one third of the edge BG?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-fermat-contest-4": {
+    "insight": "How many turns of 90° make a complete revolution?",
+    "check": "3 · 4 · 3 mm = 36 mm.",
+    "diagnostic": {
+      "question": "Which step in finding the depth for a complete revolution needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One revolution",
+          "task": "4 · 3 mm = 12 mm."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "36 by 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How deep is the screw after 5 1/4 revolutions?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-fermat-contest-5": {
+    "insight": "Which number has the fifth power −1?",
+    "check": "(5 − 6)⁵ = −1.",
+    "diagnostic": {
+      "question": "Which step in taking the fifth root needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fifth root",
+          "task": "5 − 3x = −1."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "3x = 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve (7 − 2x)³ = −8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-fermat-contest-12": {
+    "practiceCard": "same-base-area-ratio",
+    "insight": "Which height do the triangles share?",
+    "check": "The height is 6, and 8 · 6/2 = 24.",
+    "diagnostic": {
+      "question": "Which step in comparing the bases needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Same height",
+          "task": "The areas are like the bases.",
+          "card": "same-base-area-ratio"
+        },
+        "carelessness": {
+          "label": "Part",
+          "task": "8 of 20."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the triangle ADC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-fermat-contest-15": {
+    "practiceCard": "square-of-sum",
+    "insight": "Which kinds of terms are there?",
+    "check": "(a + b + c)² has 3 squares and 3 products: 6 terms.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs of letters needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "One for each letter."
+        },
+        "recognition": {
+          "label": "Products",
+          "task": "One for each pair of letters.",
+          "card": "square-of-sum"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "9 + 36."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for ten letters."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-fermat-contest-17": {
+    "insight": "Draw the segment AD.",
+    "check": "25 · 24/2 = 300 = 40 · 15/2.",
+    "diagnostic": {
+      "question": "Which step in writing the area in two ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two triangles",
+          "task": "ABD and ADC, both with the base 25."
+        },
+        "recognition": {
+          "label": "Area of ABC",
+          "task": "The altitude is 15."
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "25 · (DE + DF)/2 = 300."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is DE + DF for AB = AC = 13 and BC = 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-fermat-contest-18": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Write the left side as one fraction.",
+    "check": "P = 3, Q = 2: 3/2 − 2/3 = 5/6 = (3 + 2)/6.",
+    "diagnostic": {
+      "question": "Which step in factoring the difference of the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One fraction",
+          "task": "(P² − Q²)/(PQ).",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "P + Q is positive, so P − Q = 1."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Pairs from 1 to 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 2(P + Q) in place of P + Q."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-fermat-contest-20": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Calculate the first three terms.",
+    "check": "x = 2: −1, 1/2, 2, −1, … and (2 − 1)/2 = 1/2.",
+    "diagnostic": {
+      "question": "Which step in simplifying the double fractions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Second term",
+          "task": "(x − 1)/x."
+        },
+        "recognition": {
+          "label": "Third term",
+          "task": "x comes back.",
+          "card": "periodic-sequences"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "107 = 35 · 3 + 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 300th term?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-fermat-contest-22": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Can both a and c be negative?",
+    "check": "41 + (−49) = −8 and 41 · (−49) = −2009.",
+    "diagnostic": {
+      "question": "Which step in seeing that two negative numbers give a large product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "a",
+          "task": "Its size is largest for 1 and 48.",
+          "card": "vietas-quadratic"
+        },
+        "recognition": {
+          "label": "c",
+          "task": "Positive values are small, but negative ones are large."
+        },
+        "timing": {
+          "label": "Bounds",
+          "task": "m and n are between −50 and 50."
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "(−49) · (−2009)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible value of ac?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1999-fermat-contest-25": {
+    "practiceCard": "polynomial-division",
+    "insight": "Split off the integer 2.",
+    "check": "n = 4: (32 − 40 − 4)/3 = −4. n = 7: (98 − 70 − 4)/24 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the few values of n that must be tested needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Split",
+          "task": "The value is 2 minus a fraction.",
+          "card": "polynomial-division"
+        },
+        "starting": {
+          "label": "Zero",
+          "task": "n = −5 makes the fraction 0."
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "Otherwise the top must be at least as large as the bottom."
+        },
+        "timing": {
+          "label": "Candidates",
+          "task": "−1, 0, 2, 4, 5, 6, 7."
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Five values work."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for (n² + 1)/(n − 1)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-fermat-contest-5": {
+    "insight": "Which number is p, and which is q?",
+    "check": "49 − 6 = 43.",
+    "diagnostic": {
+      "question": "Which step in putting the numbers in the right places needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "7² = 49."
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "2 · 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 3 ⊗ 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-fermat-contest-6": {
+    "practiceCard": "exponent-laws",
+    "insight": "Split off one factor 6.",
+    "check": "6²/3 = 12 = 2 · 6.",
+    "diagnostic": {
+      "question": "Which step in splitting off one factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "6³⁰ = 6 · 6²⁹.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "6 : 3 = 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a half of 6³⁰?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-fermat-contest-15": {
+    "insight": "Should z be large or small?",
+    "check": "5 · (−3) − 8 = −23.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Test the four pairs of ends."
+        },
+        "recognition": {
+          "label": "z",
+          "task": "It is subtracted, so take the largest."
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "−15 − 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest value of w?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

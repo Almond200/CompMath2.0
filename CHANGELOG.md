@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Solutions on their own page: all of Fermat (Claude, 2026-12-29; asked for by the owner).** The 243 problems of the Fermat Contest (1998 to 2025) that were solved only in a textbook now have a solution, a follow-up for mistakes and a register entry on their own page. Five have a new figure.
+
 **BmMT 2012 to 2025: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 116 BmMT problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 6 geometry problems got a figure. No answer and no rating changed.
 
 **ARML and ARML Local 2009 to 2019: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 92 ARML and ARML Local problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 7 geometry problems got a figure. No answer and no rating changed.
