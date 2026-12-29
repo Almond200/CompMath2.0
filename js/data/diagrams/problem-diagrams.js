@@ -12784,4 +12784,10 @@
     return planeFig({ pts, polys: [["A B C D", DIM, ACCS]], segs: [["A", "C", FNT, 1.3, "5 4"], ["B", "D", FNT, 1.3, "5 4"], ["P", "A", ACC, 1.8], ["P", "C", ACC, 1.8], ["P", "B", GLD, 1.8], ["P", "D", GLD, 1.8]], mark: ["P"], lens: [["P", "D", "9", 1]], more: (at, k, G) => [txt(add(lerp(G.B, G.P, 0.3), [-10, 4]), "4", DIM, 12)],
       cap: "The pyramid with the equal diagonals of the base.", ok: eq(D3("P", "B"), 4) && eq(D3("P", "D"), 9) && eq(D3("P", "A") * D3("P", "C"), 18) }, 420, 260, 30);
   })();
+
+  PROB["2009-pascal-contest-24"] = (() => {
+    const w = 10 * Math.SQRT2, A = [-w, -10], B = [w, -10], C = [w, 10], D = [-w, 10], O = [0, 0], r = 10 * Math.sqrt(3) - 10, k = 20 * Math.SQRT2;
+    return planeFig({ pts: { A, B, C, D, O, p: [-k, -20], q: [k, -20], s: [k, 20], t: [-k, 20] }, quiet: ["A", "B", "C", "D", "O", "p", "q", "s", "t"], polys: [["p q s t", FNT], ["A B C D", FNT, "none", 1.3, "5 4"]], circles: [[A, 10, DIM, 1.6], [B, 10, DIM, 1.6], [C, 10, DIM, 1.6], [D, 10, DIM, 1.6], [O, r, ACC, 1.8, ACCS]], segs: [["A", "C", GLD, 2]],
+      more: at => [...[A, B, C, D, O].map(q => dot(at(q), DIM, 3)), txt(at([-0.6, 3.2]), "r + 10", GLD, 12), txt(at([w + 3.4, 3.5]), "20", DIM, 12)], cap: "A cut through the cube that contains four of the centers.", ok: eq(dist(O, C), r + 10) }, 420, 320, 22);
+  })();
 })();
