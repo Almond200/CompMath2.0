@@ -14075,41 +14075,28 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-cmimc-number-theory-6": {
     "practiceCard": "crt",
-    "insight": "Split 2016 = 2⁵·3²·7 by the Chinese remainder theorem. Modulo each prime power, a^m ≡ a for some m > 1 exactly when a is 0 or a unit there, so count those residues and multiply.",
-    "check": "That count, 17·7·7 = 833, includes a = 0 and a = 1, which the problem excludes: 831.",
+    "insight": "Split 2016 into its prime powers.",
+    "check": "833 - 2 = 831.",
     "diagnostic": {
       "question": "Which step in counting the tasty residues needs practice?",
       "choices": {
-        "concept": {
-          "label": "Splitting a modulus into prime powers",
-          "task": "Use the Chinese remainder theorem to explain why a residue modulo 72 is the same as a pair of residues modulo 8 and modulo 9.",
+        "starting": {
+          "label": "Split",
+          "task": "Which three numbers can you treat one by one?",
           "card": "crt"
         },
-        "starting": {
-          "label": "Seeing which residues modulo a prime power work",
-          "task": "Modulo 8, list the a with a^m ≡ a for some m > 1. Explain why a = 2, 4 and 6 fail.",
-          "card": "eulers-totient"
-        },
         "recognition": {
-          "label": "Counting the units modulo each prime power",
-          "task": "Find φ(32), φ(9) and φ(7), and say why each unit works with m = 1 + φ.",
-          "card": "eulers-totient"
+          "label": "Fail",
+          "task": "Why does a = 2 fail modulo 32?"
         },
         "carelessness": {
-          "label": "Keeping a = 0 and a = 1 in the count",
-          "task": "Reread the range 1 < a < n and say which of the counted residues it leaves out."
-        },
-        "timing": {
-          "label": "Checking residues one at a time",
-          "task": "Do the count for n = 12 by the prime-power rule, then check it by listing all a from 2 to 11."
-        },
-        "connect": {
-          "label": "I understood the steps but could not connect them.",
-          "task": "Write the condition modulo 32, 9 and 7 separately, count the good residues for each, then multiply and remove a = 0 and a = 1."
+          "label": "Count",
+          "task": "How many remainders work for each?",
+          "card": "eulers-totient"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "If you tested a directly, compare your count with (1 + φ(32))(1 + φ(9))(1 + φ(7)) and find which two residues differ."
+          "task": "How many tasty residues does 12 have?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -25986,28 +25973,32 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-cmimc-combinatorics-6": {
     "practiceCard": "casework-method",
-    "insight": "Ignore the ones. A 2 is both prime and even, so it moves both counts at once.",
-    "check": "The last roll is prime in two ways: the twentieth prime comes first, or the second even number is a 2.",
+    "insight": "Find the probability that the last roll is 4 or 6.",
+    "check": "31789157162171/95367431640625 is about 0.33333347, a little more than 1/3.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
       "choices": {
         "starting": {
-          "label": "Sorting the faces",
-          "task": "Sort the faces into prime only, even only, both and neither."
+          "label": "Kinds",
+          "task": "Which three kinds of rolls matter?"
         },
-        "concept": {
-          "label": "Splitting by the last roll",
-          "task": "Find the chance of each way in which the last roll is prime.",
+        "recognition": {
+          "label": "Not prime",
+          "task": "What is true before a last roll of 4 or 6?",
           "card": "casework-method"
         },
-        "carelessness": {
-          "label": "Counting early ends",
-          "task": "Include the games that end when a 2 is the second even number.",
+        "timing": {
+          "label": "Two cases",
+          "task": "Was the first even number a 2 or not?",
           "card": "binomial-probability"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add both sums and subtract from 1."
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Solve the problem for the second prime or the second even number."
+          "task": "What is the probability if he stops only at the second even number?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -271912,6 +271903,4485 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "What is the path of the centroid of the triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-algebra-2": {
+    "practiceCard": "log-substitution",
+    "insight": "Write everything with t, the logarithm of x with base 2.",
+    "check": "t = 2.828: 1.5 times 2.828 = 4.243 and 12/2.828 = 4.243.",
+    "diagnostic": {
+      "question": "Which step in finding abc needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rename",
+          "task": "Write all six logarithms with t.",
+          "card": "log-substitution"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Find t."
+        },
+        "carelessness": {
+          "label": "Value",
+          "task": "Find t + 1/t.",
+          "card": "change-of-base"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x for the positive value of t?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-algebra-3": {
+    "practiceCard": "two-variable-identities",
+    "insight": "Divide above and below by l. Everything then depends on l + 1/l.",
+    "check": "s = -37/12: (s + 2)/(s - 1) = (-13)/(-49) = 13/49.",
+    "diagnostic": {
+      "question": "Which step in finding the second fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Combine",
+          "task": "Write the first fraction with s = l + 1/l.",
+          "card": "two-variable-identities"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Find s."
+        },
+        "carelessness": {
+          "label": "Target",
+          "task": "Cancel 1 + l in the second fraction and use s again."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is l^2 + 1/l^2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-algebra-4": {
+    "practiceCard": "am-gm",
+    "insight": "Multiply a + b by 18/a + 8/b, which is 1.",
+    "check": "a = 30, b = 20: 18/30 + 8/20 = 0.6 + 0.4 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Line",
+          "task": "Write the condition that the line goes through the point."
+        },
+        "recognition": {
+          "label": "Multiply",
+          "task": "Multiply a + b by an expression that equals 1."
+        },
+        "carelessness": {
+          "label": "Bound",
+          "task": "Use the inequality of the means.",
+          "card": "am-gm"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest sum for the point (9, 4)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-algebra-5": {
+    "practiceCard": "add-all-equations",
+    "insight": "Add the two equations.",
+    "check": "x = -7: 49 - 105 + 32 = -24. y = -24: 576 - 1176 + 593 = -7.",
+    "diagnostic": {
+      "question": "Which step in finding the common point needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add",
+          "task": "Add the equations and collect all terms on one side.",
+          "card": "add-all-equations"
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "Complete both squares.",
+          "card": "completing-the-square"
+        },
+        "carelessness": {
+          "label": "Zero",
+          "task": "When is a sum of two squares zero?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which circle do you get if 593 is replaced by 592?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-algebra-6": {
+    "practiceCard": "complex-bash",
+    "insight": "Divide all three numbers by omega.",
+    "check": "4 times 2016^2 = 4032^2 = 16257024, and 1 + 16257021 + 2 = 16257024.",
+    "diagnostic": {
+      "question": "Which step in finding lambda needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "Which triangle do 1, omega and lambda form?",
+          "card": "complex-bash"
+        },
+        "recognition": {
+          "label": "Top",
+          "task": "Write omega with lambda.",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "Size",
+          "task": "Use |omega| = 2016 and solve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is lambda for |omega| = 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-algebra-7": {
+    "practiceCard": "linear-elimination",
+    "insight": "Multiply out: each pair product appears twice in the sum of the three equations.",
+    "check": "143 + 150 + 169 = 462 and 26^2 = 676.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest sum of squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Add the three equations. What is the sum of all pair products?",
+          "card": "linear-elimination"
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "Write the sum of the squares with s = a + b + c + d."
+        },
+        "carelessness": {
+          "label": "Bound",
+          "task": "Which equation gives the best bound for s?",
+          "card": "am-gm"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What bounds for s do the other two equations give?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-combinatorics-1": {
+    "practiceCard": "multiset-permutations",
+    "insight": "Count how often each letter appears.",
+    "check": "4 + 2 times 5 = 14 letters, and COLORFUL TARTAN has 8 + 6 = 14.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Letters",
+          "task": "Which letters appear once and which twice?",
+          "card": "multiset-permutations"
+        },
+        "carelessness": {
+          "label": "Choices",
+          "task": "Which letters give a choice?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there if the bags look the same?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-combinatorics-2": {
+    "practiceCard": "independent-events",
+    "insight": "Look at one person first.",
+    "check": "1/2 + 1/4 = 3/4.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One",
+          "task": "When does one coin end as tails?"
+        },
+        "carelessness": {
+          "label": "Six",
+          "task": "The six people are independent.",
+          "card": "independent-events"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability if everyone may flip tails a third time?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-combinatorics-3": {
+    "practiceCard": "binomial-probability",
+    "insight": "Give each number of orange markers its weight.",
+    "check": "1 + 6 + 9 + 4 = 20.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cases",
+          "task": "How likely are 0, 1, 2 and 3 orange markers?",
+          "card": "binomial-probability"
+        },
+        "recognition": {
+          "label": "Draw",
+          "task": "How likely is orange in each case?"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Compare the good weights with all weights.",
+          "card": "conditional-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that all four markers are orange?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-combinatorics-6": {
+    "practiceCard": "symmetry-probability",
+    "insight": "Read the order of the slips backwards.",
+    "check": "5/9 - 5/39 = 65/117 - 15/117 = 50/117.",
+    "diagnostic": {
+      "question": "Which step in finding the probability that Shen wins needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Backwards",
+          "task": "What do the last slips become?",
+          "card": "symmetry-probability"
+        },
+        "recognition": {
+          "label": "Lose",
+          "task": "In which two cases does Shen lose?"
+        },
+        "carelessness": {
+          "label": "Overlap",
+          "task": "Subtract the case that is counted twice."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability without the extra slip?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-combinatorics-7": {
+    "practiceCard": "indicator-variables",
+    "insight": "When is person k safe?",
+    "check": "Two people: safe are 2 or 1, each with 1/2, so 1.5 = 1 + 1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Person k",
+          "task": "What stops person k?"
+        },
+        "recognition": {
+          "label": "First",
+          "task": "How likely is it that person k goes before all lower numbers?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the probabilities of all eight.",
+          "card": "indicator-variables"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the expected number for three people?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-computer-science-1": {
+    "practiceCard": "casework-method",
+    "insight": "Split by the value of a.",
+    "check": "There are 8 triples. False are a = false with (T, F), (F, T), (F, F): 3.",
+    "diagnostic": {
+      "question": "Which step in counting the triples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "True",
+          "task": "How many triples have a true?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "False",
+          "task": "What must b and c be when a is false?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many triples make a and (b or c) true?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-geometry-3": {
+    "practiceCard": "same-base-area-ratio",
+    "insight": "The areas give the ratios on the sides.",
+    "check": "AB = 6 root 3, AC = 8 root 3: half the product is 72.",
+    "diagnostic": {
+      "question": "Which step in finding BC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Areas",
+          "task": "In which ratio does P cut AC?",
+          "card": "same-base-area-ratio"
+        },
+        "recognition": {
+          "label": "Bisector",
+          "task": "What does this say about AB and BC?",
+          "card": "angle-bisector-theorem"
+        },
+        "carelessness": {
+          "label": "Shape",
+          "task": "Which triangle has the sides 3, 4, 5?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius of the incircle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-geometry-5": {
+    "practiceCard": "space-diagonal",
+    "insight": "Add the squares of the four diagonals.",
+    "check": "Unit cube: four diagonals with square 3, and 12/4 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Diagonals",
+          "task": "Write the four diagonals with the three edges.",
+          "card": "space-diagonal"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Which terms cancel in the sum of the squares?",
+          "card": "apollonius-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the longest diagonal of a box with x^2 + y^2 + z^2 = 371 and right angles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-geometry-6": {
+    "practiceCard": "orthocenter-properties",
+    "insight": "Find the right angles at A and C.",
+    "check": "429^2 + 700^2 = 184041 + 490000 = 674041 = 821^2.",
+    "diagnostic": {
+      "question": "Which step in finding AC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Circle",
+          "task": "Which circle goes through A, C, P and D?"
+        },
+        "recognition": {
+          "label": "Sine",
+          "task": "Write AC with the diameter and the angle B."
+        },
+        "carelessness": {
+          "label": "Orthocenter",
+          "task": "Write PB with the same angle.",
+          "card": "orthocenter-properties"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sine of the angle B?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-geometry-7": {
+    "practiceCard": "thales-theorem",
+    "insight": "Draw the circle with the diameter BC.",
+    "check": "a = 59: r^2 = (3481 - 289)/8 = 399, and 118/236 times 3192/4 = 399.",
+    "diagnostic": {
+      "question": "Which step in finding BC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Circle",
+          "task": "On which circle do X and Y lie?",
+          "card": "thales-theorem"
+        },
+        "recognition": {
+          "label": "Right angle",
+          "task": "Write MI with a and r."
+        },
+        "timing": {
+          "label": "Contact",
+          "task": "Write MI again with the point where the incircle touches BC."
+        },
+        "carelessness": {
+          "label": "Heron",
+          "task": "Write r^2 with the three sides."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-number-theory-1": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write both readings as an equation.",
+    "check": "x/y = 100/199: 100 + 0.50251 = 100.50251 and 200 times 0.50251 = 100.50251.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write the mixed fraction as twice the product."
+        },
+        "carelessness": {
+          "label": "Factors",
+          "task": "What do 100 and 199 have in common?",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x/y if the mixed fraction is three times the product?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-number-theory-3": {
+    "practiceCard": "multiplicative-order",
+    "insight": "Factor out the smaller power of 2.",
+    "check": "a = 5, b = 11: 2048 - 32 = 2016.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "What must a be so that 32 divides the number?"
+        },
+        "recognition": {
+          "label": "Period",
+          "task": "Which powers of 2 leave the remainder 1 for 63?",
+          "card": "multiplicative-order"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many b belong to each a?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there for b up to 50?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-number-theory-5": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Factor the difference of the squares.",
+    "check": "5 + 4 = 9 and 16 + 9 = 25.",
+    "diagnostic": {
+      "question": "Which step in finding all n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "What kind of numbers are r - q and r + q?",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Even",
+          "task": "What happens for q = 2?",
+          "card": "only-even-prime"
+        },
+        "carelessness": {
+          "label": "Odd",
+          "task": "Which three neighbors appear when q is odd?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which primes belong to n = 1 and which to n = 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-number-theory-7": {
+    "practiceCard": "modular-inverse",
+    "insight": "Multiply by p to get a quadratic.",
+    "check": "269^2 - 25 times 269 + 1 = 65637 = 143 times 459.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest prime needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Quadratic",
+          "task": "Clear the inverse.",
+          "card": "modular-inverse"
+        },
+        "recognition": {
+          "label": "Roots",
+          "task": "Find the roots modulo 11 and modulo 13."
+        },
+        "carelessness": {
+          "label": "Combine",
+          "task": "Which four classes modulo 143 do you get?",
+          "card": "crt"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the inverse of 269 modulo 143?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-number-theory-8": {
+    "practiceCard": "primitive-roots",
+    "insight": "First sum over x for each y.",
+    "check": "6 times 12 = 72 = 71 + 1.",
+    "diagnostic": {
+      "question": "Which step in finding m modulo 71 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers",
+          "task": "What is the sum of the y-th powers modulo 71?",
+          "card": "primitive-roots"
+        },
+        "recognition": {
+          "label": "Left",
+          "task": "Which y is left?"
+        },
+        "carelessness": {
+          "label": "Factorial",
+          "task": "Find 67! from 70!.",
+          "card": "wilsons-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 68! modulo 71?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-number-theory-9": {
+    "practiceCard": "euclids-lemma",
+    "insight": "Multiply by ab and complete the squares.",
+    "check": "n = 5: a = 6, b = 2: 36 + 4 = 40 = 5 times 8.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Clear",
+          "task": "Write the equation without fractions and complete the squares."
+        },
+        "recognition": {
+          "label": "Halve",
+          "task": "Turn the sum into s^2 + r^2 = n^2."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Which n are hypotenuses of a right triangle with integer sides?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which a and b belong to n = 13?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-number-theory-10": {
+    "practiceCard": "multiplicative-functions",
+    "insight": "Use lcm times gcd = product.",
+    "check": "343 times 42 = 14406 = 6 times 49^2, and 60000 = 6 times 100^2.",
+    "diagnostic": {
+      "question": "Which step in finding m needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Write the lcm with the gcd."
+        },
+        "recognition": {
+          "label": "Factors",
+          "task": "Split k into powers of 2, powers of 5 and the rest.",
+          "card": "multiplicative-functions"
+        },
+        "carelessness": {
+          "label": "Square",
+          "task": "Which primes have odd exponents in the fraction?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(2)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-algebra-1": {
+    "practiceCard": "linear-elimination",
+    "insight": "Call the numbers 2k and 3k.",
+    "check": "390 to 300 is 13 to 10, and 400 to 600 is 2 to 3.",
+    "diagnostic": {
+      "question": "Which step in finding the number of animals left needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Start",
+          "task": "Write the numbers with k."
+        },
+        "recognition": {
+          "label": "After",
+          "task": "Write the numbers after the move."
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "Solve for k.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many animals were there at first?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-algebra-2": {
+    "practiceCard": "defined-operation",
+    "insight": "Look at the reciprocal of the result.",
+    "check": "2 with 4: 8/6 = 4/3, and 1/2 + 1/4 = 3/4.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reciprocal",
+          "task": "What is 1 over x circle y?",
+          "card": "defined-operation"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Add the powers of one half."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value for the numbers 3, 9, 27 and so on without end?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-algebra-3": {
+    "practiceCard": "comparing-coefficients",
+    "insight": "Which degree does the left side have?",
+    "check": "P(1) = 1010, P(1010) = 1010^2 + 1010 + 1008, and the difference is 2018 = 1 + 1 + 2016.",
+    "diagnostic": {
+      "question": "Which step in finding P(1) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lead",
+          "task": "What must the first coefficient be?"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "Compare the coefficients on both sides.",
+          "card": "comparing-coefficients"
+        },
+        "carelessness": {
+          "label": "Insert",
+          "task": "Put in x = 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is P(P(0))?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-algebra-6": {
+    "practiceCard": "conjugate-root-theorems",
+    "insight": "Pair each root with its conjugate.",
+    "check": "u = v = 0.866: uv = 0.75 and 24 + 12 times 1.732 = 44.78.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Which quadratic factor belongs to a conjugate pair?",
+          "card": "conjugate-root-theorems"
+        },
+        "recognition": {
+          "label": "Single",
+          "task": "Which real root must P have?"
+        },
+        "timing": {
+          "label": "Values",
+          "task": "Write P(1) and P(2) with two numbers u and v."
+        },
+        "carelessness": {
+          "label": "Bound",
+          "task": "When is u + v smallest for a fixed product?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest possible value of P(2)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-algebra-7": {
+    "practiceCard": "newtons-sums",
+    "insight": "Find a + b + c from the first two equations.",
+    "check": "32 = 36 - 4 and 122 = 128 - 6. 21/7 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding abc needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "Write a^2/(b + c) with S and a/(b + c)."
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "Do the same with the cubes."
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "Rewrite the first equation with 4 - a.",
+          "card": "newtons-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a^3 + b^3 + c^3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-algebra-8": {
+    "practiceCard": "casework-method",
+    "insight": "Compare k^2 with a quadratic that is zero at two neighbors.",
+    "check": "Ten 5s and five 6s: 250 + 180 = 430. Seven 1s, one 3, seven 10s: 7 + 9 + 700 = 716.",
+    "diagnostic": {
+      "question": "Which step in finding M - m needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Least",
+          "task": "Use (k - 5)(k - 6). For which k is it zero?"
+        },
+        "recognition": {
+          "label": "Greatest",
+          "task": "Use (k - 1)(10 - k). What does each number cost?"
+        },
+        "carelessness": {
+          "label": "Cases",
+          "task": "How many numbers other than 1 and 10 can there be?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is M if the second sum is 78?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-combinatorics-3": {
+    "practiceCard": "binomial-probability",
+    "insight": "Look at the position every two seconds.",
+    "check": "342/1024 = 171/512, close to 1/3.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Where can Annie be after an even number of seconds?"
+        },
+        "recognition": {
+          "label": "Step",
+          "task": "What happens to p in two seconds?"
+        },
+        "carelessness": {
+          "label": "Repeat",
+          "task": "Do the step five times.",
+          "card": "binomial-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability after 12 seconds?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-combinatorics-4": {
+    "practiceCard": "complementary-counting",
+    "insight": "Say for each topping where it goes: first, second, both or neither.",
+    "check": "211 + 325 = 536 and (536 - 6)/2 + 6 = 271.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs of pizzas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ordered",
+          "task": "Count with no topping on both and with exactly one.",
+          "card": "complementary-counting"
+        },
+        "recognition": {
+          "label": "Same",
+          "task": "When are the two pizzas equal?"
+        },
+        "carelessness": {
+          "label": "Halve",
+          "task": "Which pairs are counted twice?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for three toppings?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-combinatorics-5": {
+    "practiceCard": "complementary-counting",
+    "insight": "Count the colorings with a red triangle.",
+    "check": "3003 - 1320 + 90 = 1773.",
+    "diagnostic": {
+      "question": "Which step in counting the colorings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "How many ways are there to choose five segments?"
+        },
+        "recognition": {
+          "label": "One",
+          "task": "How many ways contain a given red triangle?",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Two",
+          "task": "When do two red triangles fit into five segments?",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many colorings with four red segments have no red triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-combinatorics-6": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Find the value of each situation, from the best to the worst.",
+    "check": "10 = (10 + 10 + 12 + 16)/4 - 2 = 12 - 2.",
+    "diagnostic": {
+      "question": "Which step in finding the expected amount needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Four",
+          "task": "What is a 4 worth when the other die is small?",
+          "card": "states-recursion-prob"
+        },
+        "recognition": {
+          "label": "Three",
+          "task": "What is a 3 worth when the other die is small?"
+        },
+        "timing": {
+          "label": "Small",
+          "task": "What are two small dice worth?"
+        },
+        "carelessness": {
+          "label": "Average",
+          "task": "Add the values of all 16 first rolls.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What should Boris do if a reroll costs 3 dollars and he has a 4 and a 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-combinatorics-8": {
+    "practiceCard": "grid-paths",
+    "insight": "Draw the numbers as a ladder with two rows.",
+    "check": "k = 4: (1 + 3/4)/2 = 7/8 and 1/4 + 3/8 = 5/8.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ladder",
+          "task": "Which numbers are neighbors?",
+          "card": "grid-paths"
+        },
+        "recognition": {
+          "label": "Situations",
+          "task": "What must you remember about the way so far?"
+        },
+        "timing": {
+          "label": "Steps",
+          "task": "Write both chances with those of the next column.",
+          "card": "states-recursion-prob"
+        },
+        "carelessness": {
+          "label": "Back",
+          "task": "Work down from column 6 to column 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability of reaching 5 if the numbers go only up to 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-combinatorics-9": {
+    "practiceCard": "permutation-cycle-structure",
+    "insight": "What happens to one cycle of people?",
+    "check": "1 + 15 + 45 + 15 + 90 + 90 = 256.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Turn",
+          "task": "What does one turn do to the arrangement?"
+        },
+        "recognition": {
+          "label": "Lengths",
+          "task": "Which cycle lengths end in order?",
+          "card": "permutation-cycle-structure"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the arrangements for each type."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for three people?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-computer-science-4": {
+    "practiceCard": "round-robin-tournaments",
+    "insight": "Read each arrow as a win.",
+    "check": "Three vertices: 8 graphs, 2 of them cycles, and 3! = 6.",
+    "diagnostic": {
+      "question": "Which step in counting the graphs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Best",
+          "task": "Can the vertex with the most wins lose?",
+          "card": "round-robin-tournaments"
+        },
+        "recognition": {
+          "label": "Repeat",
+          "task": "Take it away and look at the rest."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the rankings.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many graphs with four vertices have no 3-cycle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-geometry-1": {
+    "practiceCard": "triangle-similarity",
+    "insight": "Which angle of the large triangle equals the angle ABD?",
+    "check": "117 + 42 + 21 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Match",
+          "task": "Which corners belong together?",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Write all angles with one letter.",
+          "card": "angle-chasing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle ADB?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-geometry-4": {
+    "practiceCard": "tangent-facts",
+    "insight": "Write the tangent plane with the point of contact.",
+    "check": "k = 4/21: (8/21)^2 + (4/21)^2 + (19/21)^2 = (64 + 16 + 361)/441 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding z0 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Plane",
+          "task": "Which direction is perpendicular to the plane?",
+          "card": "tangent-facts"
+        },
+        "recognition": {
+          "label": "Line",
+          "task": "What does z = 0 give?"
+        },
+        "carelessness": {
+          "label": "Sphere",
+          "task": "Use that the point lies on the sphere."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far is the center of the sphere from the line 2x + y = 10 in the plane z = 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-geometry-5": {
+    "practiceCard": "orthogonal-circles",
+    "insight": "Write all three sides with the two radii.",
+    "check": "49 + 121 = 170 and 4 times 20 = 80.",
+    "diagnostic": {
+      "question": "Which step in finding the tangent needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "Find the right angles and write AB^2, AC^2 and BC^2.",
+          "card": "orthogonal-circles"
+        },
+        "recognition": {
+          "label": "Cosine",
+          "task": "Which terms cancel in the law of cosines?"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Use the area for the sine."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the tangent if the area is 17/2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-geometry-6": {
+    "practiceCard": "cyclic-equal-angles",
+    "insight": "Which special point of triangle APQ is C?",
+    "check": "60 + 80 + 40 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the difference of the angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles",
+          "task": "Find the angles at A, B and D.",
+          "card": "cyclic-equal-angles"
+        },
+        "recognition": {
+          "label": "Center",
+          "task": "What do the line AC and the angle PCQ say about C?"
+        },
+        "carelessness": {
+          "label": "Halves",
+          "task": "Find the angles at P and Q in the triangles APD and AQB.",
+          "card": "angle-chasing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the angles of the triangle PCQ?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-geometry-7": {
+    "practiceCard": "common-tangent-lengths",
+    "insight": "Find the radius of the large circle first.",
+    "check": "2/9 + 7/9 = 1 and 18 times 2 root 14/9 = 4 root 14.",
+    "diagnostic": {
+      "question": "Which step in finding XY needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Centers",
+          "task": "Write the distances of the centers from P with the half angle.",
+          "card": "common-tangent-lengths"
+        },
+        "recognition": {
+          "label": "Middle",
+          "task": "Where does the internal tangent cut the line of centers?"
+        },
+        "timing": {
+          "label": "Arc",
+          "task": "Which point of the circumcircle is the midpoint of the two centers?"
+        },
+        "carelessness": {
+          "label": "Angle",
+          "task": "Find the sine of the half angle and then XY."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the perimeter of the triangle PXY?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-geometry-8": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The distances of B and C from the directrix are 23 and 27.",
+    "check": "5^2 + 504 = 529 = 23^2 and 15^2 + 504 = 729 = 27^2.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Foot",
+          "task": "Find BD and the height.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Directrix",
+          "task": "How far are B, C and D from the directrix?",
+          "card": "parabola-focus-directrix"
+        },
+        "carelessness": {
+          "label": "Point",
+          "task": "Where does the line AD meet the directrix?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far is A from the directrix, up to the sign of c?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-number-theory-1": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "The sum is odd. What does this say about the two numbers?",
+    "check": "125 + 32 = 157.",
+    "diagnostic": {
+      "question": "Which step in finding the two divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Odd",
+          "task": "Which divisors are odd?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Subtract each from 157."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which two different divisors have the sum 41?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-number-theory-2": {
+    "practiceCard": "gcd-lcm-product",
+    "insight": "Write both numbers with their gcd.",
+    "check": "8 and 13: 104 - 1 = 103. 103 and 206: 206 - 103 = 103.",
+    "diagnostic": {
+      "question": "Which step in finding the sums needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Write the lcm with g, x and y.",
+          "card": "gcd-lcm-product"
+        },
+        "carelessness": {
+          "label": "Prime",
+          "task": "Which two values can g have?",
+          "card": "factor-pair-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the sums if the difference is 13?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-number-theory-3": {
+    "practiceCard": "modular-basics",
+    "insight": "Which of the three sums are even?",
+    "check": "1, 1, 2: 2 times 3 times 3 = 18, not divisible by 4.",
+    "diagnostic": {
+      "question": "Which step in counting the triples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parity",
+          "task": "How many of the numbers have the same parity?",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Pair",
+          "task": "Count the pairs whose sum is not divisible by 4."
+        },
+        "carelessness": {
+          "label": "Third",
+          "task": "Count the third number and its place.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many triples are there for numbers from 1 to 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-number-theory-5": {
+    "practiceCard": "p-adic-valuation",
+    "insight": "Multiply both fractions by K.",
+    "check": "f(2) = 1 and f(3) = 3: the difference is 2 = 2 times phi(2).",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "What is the gcd of Km and Kn?",
+          "card": "p-adic-valuation"
+        },
+        "recognition": {
+          "label": "Integers",
+          "task": "Which pairs of integers does f(K) count?",
+          "card": "gcd-lcm-product"
+        },
+        "carelessness": {
+          "label": "New",
+          "task": "Which pairs are new for K = 2017?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(13) - f(12)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-number-theory-6": {
+    "practiceCard": "modular-basics",
+    "insight": "By how much does a swap change the number?",
+    "check": "7 times 141078 = 987546.",
+    "diagnostic": {
+      "question": "Which step in finding the largest N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Change",
+          "task": "Write the change with a, b and the places."
+        },
+        "recognition": {
+          "label": "Rules",
+          "task": "When is the change divisible by 7?",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "Start with 987 and test in falling order.",
+          "card": "divisibility-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest such number with two digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-number-theory-7": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Divide D(n) by n.",
+    "check": "D(4) = 1 times 2 + 2 times 1 = 4. D(27) = 27 times 3/3 = 27.",
+    "diagnostic": {
+      "question": "Which step in finding all n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Quotient",
+          "task": "What happens to D(n)/n for a product?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Equation",
+          "task": "Write the condition with the exponents and the primes."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Why must each prime divide its exponent?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is D(1000)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-number-theory-8": {
+    "practiceCard": "eulers-criterion",
+    "insight": "Factor b^2 + c^2 modulo 2017.",
+    "check": "p = 5: (5 - 1)(5 - 5) = 0, and squares of 1 to 4 are 1 and 4, with no three adding to 0 modulo 5.",
+    "diagnostic": {
+      "question": "Which step in finding N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Which number has the square -1?",
+          "card": "eulers-criterion"
+        },
+        "recognition": {
+          "label": "All",
+          "task": "Count all triples, zeros included."
+        },
+        "carelessness": {
+          "label": "Zeros",
+          "task": "Take away the triples with a zero."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number for p = 13?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-number-theory-9": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Write p^3 as a difference of two squares.",
+    "check": "78^2 = 6084 = 12168/2 and 23^3 = 12167.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest prime needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Which two factors have the product p^3?",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Second",
+          "task": "Why does the case p times p^2 fail?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "For which prime is half of p^3 + 1 a square?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are a and b?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-number-theory-10": {
+    "practiceCard": "legendres-formula",
+    "insight": "Write g(n) with n! and the binomial coefficients.",
+    "check": "n = 3: 6, 2, 2, 6 have the gcd 2 = 24/12. n = 4: 24, 6, 4 have the gcd 2 = 120/60.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Binomials",
+          "task": "How is k!(n - k)! connected with n! and a binomial coefficient?",
+          "card": "legendres-formula"
+        },
+        "recognition": {
+          "label": "Lcm",
+          "task": "Find the lcm of a row of Pascal's triangle."
+        },
+        "carelessness": {
+          "label": "Step",
+          "task": "When does the lcm of 1 to m grow by the factor m?",
+          "card": "lcm-common-multiples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is g(6)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-algebra-2": {
+    "practiceCard": "square-of-sum",
+    "insight": "It is a difference of two squares.",
+    "check": "4.690 times 4.243 = 19.90 and 6 times 3.317 = 19.90.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Write the expression as a product."
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "Find the square of x - 1/x.",
+          "card": "square-of-sum"
+        },
+        "carelessness": {
+          "label": "Sign",
+          "task": "Is x - 1/x positive?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value for 0 < x < 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-algebra-3": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Write u for the inner P(x).",
+    "check": "1 - u = 1 + 2 - 1.732 = 1.268 = 3 - 1.732.",
+    "diagnostic": {
+      "question": "Which step in finding the product of the real solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Inner",
+          "task": "Which two values can P(x) have?",
+          "card": "substitute-repeated-block"
+        },
+        "recognition": {
+          "label": "Real",
+          "task": "For which value are there real solutions x?"
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "Read the product from the equation.",
+          "card": "vietas-quadratic"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product of all four solutions, real or not?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-algebra-5": {
+    "practiceCard": "add-all-equations",
+    "insight": "Multiply each equation by its own letter.",
+    "check": "abc = -3: a = -2/k, b = -1/k, c = 4/k have the sum 1/k and the product 8/k^3.",
+    "diagnostic": {
+      "question": "Which step in finding a + b + c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "Which term do all three equations then share?"
+        },
+        "recognition": {
+          "label": "Add",
+          "task": "Add the three equations.",
+          "card": "add-all-equations"
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "Write a, b and c with k and use abc again.",
+          "card": "substitute-repeated-block"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is c?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-algebra-7": {
+    "practiceCard": "roots-of-unity",
+    "insight": "Write each term with a root of unity z.",
+    "check": "A computer gives 403.6 for the sum, and 2018/5 = 403.6.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Term",
+          "task": "What is |5 + z|^2?",
+          "card": "roots-of-unity"
+        },
+        "recognition": {
+          "label": "Real part",
+          "task": "Which simple fraction has this term as its real part?"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Use the derivative of t^n - 1 divided by t^n - 1.",
+          "card": "partial-fractions"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for the four fourth roots of unity?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-algebra-8": {
+    "practiceCard": "sign-chart",
+    "insight": "P(x) always lies between the two given polynomials.",
+    "check": "At x = -1: F = -1 + 2 + 1 = 2 and G = -2 - 5 + 4 = -3.",
+    "diagnostic": {
+      "question": "Which step in finding P(-1) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Between",
+          "task": "What does the inequality say about P(x)?",
+          "card": "sign-chart"
+        },
+        "recognition": {
+          "label": "Meet",
+          "task": "At how many points are F and G equal?"
+        },
+        "carelessness": {
+          "label": "Factor",
+          "task": "Write P - F with G - F and use P(0).",
+          "card": "factor-remainder-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is P(1)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-algebra-9": {
+    "practiceCard": "generating-function-method",
+    "insight": "The coefficients read the same backwards.",
+    "check": "For the exponent 1: 1 + 9 + 1 = 11, the middle coefficient of (x^2 - 3x + 1)^2.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Mirror",
+          "task": "Which coefficient of P^2 is the sum of the squares?",
+          "card": "generating-function-method"
+        },
+        "recognition": {
+          "label": "Prime",
+          "task": "What is a 2017th power modulo 2017?"
+        },
+        "carelessness": {
+          "label": "Last",
+          "task": "Which products give x^2018?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder for x^2 - 5x + 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-combinatorics-1": {
+    "practiceCard": "truth-tellers-logic",
+    "insight": "Split by the place of the banana.",
+    "check": "1 + 1 + 19 = 21.",
+    "diagnostic": {
+      "question": "Which step in counting the positions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "Who must speak if the banana is in the first forty?",
+          "card": "truth-tellers-logic"
+        },
+        "recognition": {
+          "label": "Last",
+          "task": "What about the last forty?"
+        },
+        "carelessness": {
+          "label": "Middle",
+          "task": "Which places are left, and do they all fit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many positions are there if the fruit in the middle says \"I am an apple\"?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-combinatorics-2": {
+    "practiceCard": "constructive-counting",
+    "insight": "Write in each cell of a 3 by 3 grid the layer with the white cube.",
+    "check": "6 times 2 = 12.",
+    "diagnostic": {
+      "question": "Which step in counting the arrangements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Grid",
+          "task": "What do the rows and columns of the grid contain?"
+        },
+        "recognition": {
+          "label": "First",
+          "task": "How many first rows are there?",
+          "card": "constructive-counting"
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "How many ways are there to complete the grid?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for a 2 by 2 by 2 cube with four white cubes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-combinatorics-3": {
+    "practiceCard": "grid-paths",
+    "insight": "Which device does she reach first?",
+    "check": "84 + 36 + 160 = 280.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "None",
+          "task": "Count the paths that avoid both points.",
+          "card": "grid-paths"
+        },
+        "recognition": {
+          "label": "Lower",
+          "task": "What happens after reaching (2, 2)?"
+        },
+        "carelessness": {
+          "label": "Upper",
+          "task": "How many paths reach (3, 3) without (2, 2)?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there if she wants to reach (4, 4)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-combinatorics-5": {
+    "practiceCard": "symmetry-probability",
+    "insight": "How likely is one card in the final pile?",
+    "check": "15/105 = 1/7 and 1 + 48/7 = 55/7.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number of cards needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Card",
+          "task": "When is a card X in the final pile?"
+        },
+        "recognition": {
+          "label": "Seven",
+          "task": "Which other cards matter for X?",
+          "card": "symmetry-probability"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the probabilities of all cards."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the expected number without the jokers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-combinatorics-7": {
+    "practiceCard": "recursive-counting",
+    "insight": "Cut the circle and look at the off bulbs around the cut.",
+    "check": "108 = 56 + 29 + 15 + 8.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Row",
+          "task": "Count the strings in a row first.",
+          "card": "recursive-counting"
+        },
+        "recognition": {
+          "label": "Cut",
+          "task": "How many off bulbs can lie around the cut?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Multiply and add the four cases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for five bulbs?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-combinatorics-8": {
+    "practiceCard": "multiplicative-order",
+    "insight": "Write all remainders modulo 13 as powers of 2.",
+    "check": "5 times 25/46 = 125/46 and 3/2 + 28/23 = 125/46.",
+    "diagnostic": {
+      "question": "Which step in finding the probability that Fred wins needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers",
+          "task": "Which exponents belong to 3, 5, 8, 9, 12 and 10?",
+          "card": "multiplicative-order"
+        },
+        "recognition": {
+          "label": "Split",
+          "task": "What do the steps do to e modulo 3 and modulo 4?"
+        },
+        "timing": {
+          "label": "Symmetry",
+          "task": "Which positions have equal or opposite chances?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Write two equations with two unknown chances.",
+          "card": "states-recursion-prob"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is Fred's chance if x starts with 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-computer-science-2": {
+    "practiceCard": "linear-recurrence",
+    "insight": "Count the calls for small n first.",
+    "check": "1 + 109 + 67 = 177.",
+    "diagnostic": {
+      "question": "Which step in counting the recursive calls needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rule",
+          "task": "Write the number of calls for n with those for n - 1 and n - 2.",
+          "card": "linear-recurrence"
+        },
+        "carelessness": {
+          "label": "Table",
+          "task": "Go up to n = 10 and take away the first call."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How often is FIB(1) called?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-computer-science-5": {
+    "practiceCard": "indicator-variables",
+    "insight": "All 49 differences have the same average.",
+    "check": "Numbers 1 to 3: differences 1, 1, 2 have the average 4/3 = (3 + 1)/3.",
+    "diagnostic": {
+      "question": "Which step in finding the expected value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One",
+          "task": "What is the average of one difference?",
+          "card": "indicator-variables"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "How many pairs differ by at least j?"
+        },
+        "carelessness": {
+          "label": "All",
+          "task": "Multiply by the number of differences.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest possible locality for 4 addresses?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-computer-science-7": {
+    "practiceCard": "order-statistics",
+    "insight": "The numbers cut the segment into 101 parts.",
+    "check": "One number: the average is T/2, and alpha = 2 = (1 + 1)/1.",
+    "diagnostic": {
+      "question": "Which step in finding alpha needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parts",
+          "task": "What is the expected length of each part?",
+          "card": "order-statistics"
+        },
+        "recognition": {
+          "label": "Largest",
+          "task": "What is the expected value of the largest number?"
+        },
+        "carelessness": {
+          "label": "Scale",
+          "task": "Choose alpha.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which alpha is right for 9 calls?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-geometry-1": {
+    "practiceCard": "angle-chasing",
+    "insight": "Draw the line from A through P.",
+    "check": "Triangle PBC: 180 - (B - 20) - (C - 15) = (180 - B - C) + 35.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Line",
+          "task": "Which line cuts both angles into two parts?"
+        },
+        "carelessness": {
+          "label": "Exterior",
+          "task": "Use the exterior angles of two triangles.",
+          "card": "angle-chasing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle BPC if the angle BAC is 60 degrees?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-geometry-2": {
+    "practiceCard": "angle-bisector-theorem",
+    "insight": "In which ratio does Q cut AB?",
+    "check": "0.5858 - 0.4142 = 0.1716 = 3 - 2.8284.",
+    "diagnostic": {
+      "question": "Which step in finding the length needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ratio",
+          "task": "Write AQ with PA and PB.",
+          "card": "angle-bisector-theorem"
+        },
+        "recognition": {
+          "label": "Move",
+          "task": "What happens to AQ when P moves from D to C?"
+        },
+        "carelessness": {
+          "label": "Ends",
+          "task": "Find AQ for both ends."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where is Q when P is the midpoint of CD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-geometry-3": {
+    "practiceCard": "law-of-sines",
+    "insight": "The new triangle is similar to the old one.",
+    "check": "Height 4 on the side 7: 3^2 + 4^2 = 25 and 4^2 + 4^2 = 32. The area is 14.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Similar",
+          "task": "What is sin A divided by a?",
+          "card": "law-of-sines"
+        },
+        "recognition": {
+          "label": "Old",
+          "task": "Find the area and the diameter of the circumscribed circle."
+        },
+        "carelessness": {
+          "label": "Scale",
+          "task": "Divide the area by the square of the diameter."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area for the sides 3, 4 and 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-geometry-4": {
+    "practiceCard": "composing-rotations",
+    "insight": "Look at the two triangles with the side PQ, where Q = f(P).",
+    "check": "s = 2.732: 0.866 times 2.732 = 2.366, and 1.366 is half of s. The difference is 1.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangles",
+          "task": "What kind of triangles are APQ and BPQ?",
+          "card": "composing-rotations"
+        },
+        "recognition": {
+          "label": "Side",
+          "task": "On which side of PQ do A and B lie?"
+        },
+        "carelessness": {
+          "label": "Length",
+          "task": "Find PQ from AB = 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the distance if g also turns counterclockwise?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-geometry-5": {
+    "practiceCard": "distance-3d",
+    "insight": "Two of the four areas are equal. What does this say about X?",
+    "check": "u = 1/3, a = -1/2: 1/2 + 1/3 = 5/6 and (1/3)(5/2) = 5/6.",
+    "diagnostic": {
+      "question": "Which step in finding the height of T0 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Areas",
+          "task": "Write the four areas with h."
+        },
+        "recognition": {
+          "label": "Place",
+          "task": "On which line does X lie?",
+          "card": "distance-3d"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Write two equations with a and u."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far is X from the origin?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-geometry-6": {
+    "practiceCard": "tangent-circles",
+    "insight": "Compare the triangles OKL and O X1 X2.",
+    "check": "R is about 27.17: 4 times 15.17 times 12.17 = 738 = 27.17^2.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Centers",
+          "task": "Where are the centers of the two circles?",
+          "card": "tangent-circles"
+        },
+        "recognition": {
+          "label": "Tangent",
+          "task": "Find the distance of the two centers.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Angle",
+          "task": "Use the law of cosines in both triangles."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is R if the two circles both have the radius 12 and the lengths stay the same?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-geometry-7": {
+    "practiceCard": "power-of-a-point",
+    "insight": "Compare the areas of the triangles BDE and CDE.",
+    "check": "100/4 - 108/4 = -2 and 4 times 2 = 8. 121/4 - 108/4 = 13/4 and 4 times 13/4 = 13.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Areas",
+          "task": "Which two triangles have the ratio BX to XC?"
+        },
+        "recognition": {
+          "label": "Sines",
+          "task": "Why are the angles at B and C the same or supplementary?"
+        },
+        "carelessness": {
+          "label": "Chords",
+          "task": "Write the products of the chords with the angles of AB and AC."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio for AB = 11 and AC = 11?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-geometry-10": {
+    "practiceCard": "euler-distance-theorem",
+    "insight": "Where is the center of the reflected circle?",
+    "check": "r = 4, s = 32: area 128. And abc/(4R) = 16 times 544/68 = 128.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Excenter",
+          "task": "How far is the excenter from the center of the circumcircle?",
+          "card": "euler-distance-theorem"
+        },
+        "recognition": {
+          "label": "Mirror",
+          "task": "How does the distance change after the reflection?"
+        },
+        "timing": {
+          "label": "Radii",
+          "task": "Compare the two radii with the half angle.",
+          "card": "exradii"
+        },
+        "carelessness": {
+          "label": "Sides",
+          "task": "Find a and half the perimeter."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the other two sides?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-number-theory-1": {
+    "practiceCard": "linear-elimination",
+    "insight": "Write a with b and c, and put it into the second equation.",
+    "check": "8/(9 - 5) = 2 and 9/(8 - 5) = 3.",
+    "diagnostic": {
+      "question": "Which step in finding |c| needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Combine",
+          "task": "Remove a from the two equations.",
+          "card": "linear-elimination"
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "What does 5b = -9c say about b and c?",
+          "card": "euclids-lemma"
+        },
+        "carelessness": {
+          "label": "Common",
+          "task": "Which k is possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a + b + c?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-number-theory-2": {
+    "practiceCard": "casework-method",
+    "insight": "Test small n first. Then factor k^2 - 1.",
+    "check": "n = 4: 3 times 16 + 1 = 49 = 7^2.",
+    "diagnostic": {
+      "question": "Which step in finding all n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small",
+          "task": "Test the negative numbers and 0 to 4.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Write (n - 1) 2^n as (k - 1)(k + 1)."
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "How large must the two factors be?",
+          "card": "squeeze-between-squares"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which n make n 2^(n + 1) + 1 a perfect square?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-number-theory-3": {
+    "practiceCard": "modular-basics",
+    "insight": "One of the two numbers is odd.",
+    "check": "111 = 8 times 13 + 7 and 112 = 16 times 7.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Odd",
+          "task": "Which odd numbers are in S?",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Next",
+          "task": "Is the odd number n or n + 1?"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "Which multiple of 8 in S is smallest?",
+          "card": "sum-of-three-squares"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-number-theory-5": {
+    "practiceCard": "binomial-row-sums",
+    "insight": "Start with the largest number and always take as much as fits.",
+    "check": "1991 + 27 = 2018 and 5050 + 22 - 51 = 5021.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Values",
+          "task": "What is the binomial coefficient for m = k - 1, k and k + 1?",
+          "card": "binomial-row-sums"
+        },
+        "recognition": {
+          "label": "Top",
+          "task": "How many steps with k + 1 fit?"
+        },
+        "timing": {
+          "label": "Ones",
+          "task": "How many ones are still needed?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the numbers m.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the m for 100 in place of 2018?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-number-theory-6": {
+    "practiceCard": "eulers-totient",
+    "insight": "Write n divided by phi(n) as a product over the primes.",
+    "check": "phi(18) = 6 and phi(64) = 32.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Quotient",
+          "task": "Which fraction belongs to each prime?",
+          "card": "eulers-totient"
+        },
+        "recognition": {
+          "label": "Odd primes",
+          "task": "How many odd primes can n have?"
+        },
+        "carelessness": {
+          "label": "List",
+          "task": "Which odd prime works? List all numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which n below 100 is n = 3 phi(n)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-number-theory-7": {
+    "practiceCard": "repeating-decimals",
+    "insight": "The period is the smallest k with 16^k = 1 modulo q.",
+    "check": "2^11 = 2048 = 67 times 30 + 38, 2^22 = 38^2 = 1444 = 67 times 21 + 37.",
+    "diagnostic": {
+      "question": "Which step in finding the largest period needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Period",
+          "task": "What is the period in terms of powers of 16?",
+          "card": "repeating-decimals"
+        },
+        "recognition": {
+          "label": "Powers of 2",
+          "task": "How is it connected with the powers of 2?",
+          "card": "multiplicative-order"
+        },
+        "timing": {
+          "label": "Example",
+          "task": "Find the period for q = 67."
+        },
+        "carelessness": {
+          "label": "Bound",
+          "task": "Why can't it be larger?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the period of 1/67 in base 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-number-theory-8": {
+    "practiceCard": "modular-basics",
+    "insight": "How large can r be compared with 249?",
+    "check": "27 + 1331 + 6859 = 8217 = 33 times 249.",
+    "diagnostic": {
+      "question": "Which step in finding r needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Size",
+          "task": "Compare the sum of the cubes with r^2(p + q + r)."
+        },
+        "recognition": {
+          "label": "List",
+          "task": "Which primes r are left?"
+        },
+        "carelessness": {
+          "label": "Search",
+          "task": "Compare the values of t^3 - 249t.",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the quotient for 2, 3 and 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cmimc-number-theory-9": {
+    "practiceCard": "geometric-series",
+    "insight": "Write 1/(5^n + 1) as a geometric series.",
+    "check": "1/6 + 1/26 + 2/126 + 2/626 + 4/3126 = 0.22548, close to 65/288 = 0.22569.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Expand",
+          "task": "Write each fraction as a series in 1/5.",
+          "card": "geometric-series"
+        },
+        "recognition": {
+          "label": "Collect",
+          "task": "Which coefficient belongs to the m-th power?",
+          "card": "totient-divisor-sum"
+        },
+        "carelessness": {
+          "label": "Odd",
+          "task": "Add m x^m over the odd m."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum with 5^n - 1 in the denominator?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-algebra-and-number-theory-2": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "What must n be if f(n) is large?",
+    "check": "2520 is divisible by 1 to 10, and 2520/11 is not an integer.",
+    "diagnostic": {
+      "question": "Which step in finding the largest value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divisors",
+          "task": "Which numbers divide n if f(n) = 11?"
+        },
+        "carelessness": {
+          "label": "Lcm",
+          "task": "Which lcm still fits below 3000?",
+          "card": "lcm-common-multiples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(12)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-algebra-and-number-theory-3": {
+    "practiceCard": "comparing-coefficients",
+    "insight": "Write P with the letters a, b and c and compare.",
+    "check": "c = 1: P(0) = -1, P(1) = -1 and P(2) = 1 are the coefficients of x^2 - x - 1.",
+    "diagnostic": {
+      "question": "Which step in finding P(-1) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Compare",
+          "task": "What are P(1) and P(2) in terms of a, b and c?",
+          "card": "comparing-coefficients"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Write a and b with c.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Insert",
+          "task": "Use P(3) = 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is P(2)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-algebra-and-number-theory-4": {
+    "practiceCard": "gcd-power-minus-one",
+    "insight": "When does 3 divide both numbers?",
+    "check": "n = 6: gcd(6, 63) = 3. n = 60: 2^60 - 1 is divisible by 5, so the gcd is at least 15.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three",
+          "task": "Which n give the factor 3 and not 9?",
+          "card": "gcd-power-minus-one"
+        },
+        "recognition": {
+          "label": "Others",
+          "task": "After how many steps do the powers of 2 repeat modulo 5, 7, 11 and 13?",
+          "card": "multiplicative-order"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Take away the numbers that fail and add the rest."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which n up to 50 have the gcd 21?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-algebra-and-number-theory-5": {
+    "practiceCard": "hensel-lifting",
+    "insight": "Find the root modulo 7 first and then improve it.",
+    "check": "3^2 - 2 = 7, 10^2 - 2 = 98 = 2 times 49 and 108^2 - 2 = 11662 = 34 times 343.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Seven",
+          "task": "Which x have the square 2 modulo 7?"
+        },
+        "recognition": {
+          "label": "Improve",
+          "task": "Write x = 3 + 7t and go to 49.",
+          "card": "hensel-lifting"
+        },
+        "carelessness": {
+          "label": "Again",
+          "task": "Write x = 10 + 49s and go to 343. Compare with the other root."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the other root modulo 343?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-algebra-and-number-theory-7": {
+    "practiceCard": "totient-divisor-sum",
+    "insight": "For which k does the floor change?",
+    "check": "f(2) - f(1) = (4 + 1) - 1 = 4, and the rule gives 1 times 3 + 1 times 1 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Change",
+          "task": "Which k change the floor from 2018 to 2019?"
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "By how much does the square grow?"
+        },
+        "carelessness": {
+          "label": "Divisors",
+          "task": "Add over the four divisors.",
+          "card": "totient-divisor-sum"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(p) - f(p - 1) for a prime p?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-algebra-and-number-theory-8": {
+    "practiceCard": "roots-of-unity",
+    "insight": "Write x and iy with z and 1/z.",
+    "check": "For 3 in place of 2019 the roots are 2, -1 + 0.866i and -1 - 0.866i: -4 times 1.75 = -7 = -(1 + 27)/4.",
+    "diagnostic": {
+      "question": "Which step in finding Q(-2) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Root",
+          "task": "Write 2x + iy with z."
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Factor -2 minus this root.",
+          "card": "roots-of-unity"
+        },
+        "carelessness": {
+          "label": "Products",
+          "task": "Find the products of z + 1 and 3z + 1 over all roots."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is Q(2)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-algebra-and-number-theory-9": {
+    "practiceCard": "fermats-little-theorem",
+    "insight": "Write b_n as a power of b_1.",
+    "check": "F(6) = 8, F(8) = 21 and F(14) = 377 = 13 times 29.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers",
+          "task": "Which exponents appear in b_n?"
+        },
+        "recognition": {
+          "label": "Sums",
+          "task": "Write a_n modulo 29 with a geometric sum."
+        },
+        "timing": {
+          "label": "Conditions",
+          "task": "Which numbers must divide F_k?",
+          "card": "fermats-little-theorem"
+        },
+        "carelessness": {
+          "label": "Index",
+          "task": "For which k are the Fibonacci numbers divisible by 4, 7 and 29?",
+          "card": "pisano-periods"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is k for 11 in place of 29?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-algebra-and-number-theory-10": {
+    "practiceCard": "eulers-totient",
+    "insight": "Look at the constant term first.",
+    "check": "n = 9: 1, 2, 4, 5, 7, 8 have the pair products adding up to 285 (half of 27^2 - 159), and 285 = 9 times 31 + 6.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Constant",
+          "task": "For which n is the product of the numbers k equal to -1?",
+          "card": "eulers-totient"
+        },
+        "recognition": {
+          "label": "Primes",
+          "task": "Why do all primes work?"
+        },
+        "timing": {
+          "label": "Doubled",
+          "task": "Look at n = 2p^a modulo 2."
+        },
+        "carelessness": {
+          "label": "Squares",
+          "task": "Look at 9, 25, 27 and 49 modulo p^2.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which numbers from 51 to 60 work?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-combinatorics-and-computer-science-1": {
+    "practiceCard": "basic-probability",
+    "insight": "When is the product not a multiple of 4?",
+    "check": "1/16 + 2/16 = 3/16 and 1 - 3/16 = 13/16.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "None",
+          "task": "How likely are four odd numbers?",
+          "card": "basic-probability"
+        },
+        "recognition": {
+          "label": "One",
+          "task": "How likely are one 2 and three odd numbers?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "Subtract from 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the product is a multiple of 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-combinatorics-and-computer-science-2": {
+    "practiceCard": "graph-coloring",
+    "insight": "Split the vertices into two sets of four.",
+    "check": "48 + 48 + 18 = 114.",
+    "diagnostic": {
+      "question": "Which step in counting the colorings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sets",
+          "task": "Which vertices are not joined by an edge?",
+          "card": "graph-coloring"
+        },
+        "recognition": {
+          "label": "First",
+          "task": "How many colors can the first set use?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Second",
+          "task": "How many choices has each vertex of the other set?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there to color a square's four vertices like this?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-combinatorics-and-computer-science-3": {
+    "practiceCard": "casework-method",
+    "insight": "Count the pairs a and b.",
+    "check": "a = 7: 49 and 56 fit, 63 does not.",
+    "diagnostic": {
+      "question": "Which step in counting the triples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Which condition is left for a and b?"
+        },
+        "carelessness": {
+          "label": "Split",
+          "task": "Count the values of b for each a.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many triples are there for the limit 20?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-combinatorics-and-computer-science-7": {
+    "practiceCard": "mobius-inversion",
+    "insight": "When do two words have a common power?",
+    "check": "010 and 010010 have the common power 010010.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Common",
+          "task": "What do x and y have in common if x^a = y^b?"
+        },
+        "recognition": {
+          "label": "Basic",
+          "task": "How many words of each length are not powers?",
+          "card": "mobius-inversion"
+        },
+        "carelessness": {
+          "label": "Pairs",
+          "task": "How many powers has each basic word in L?",
+          "card": "necklace-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for the length limit 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-combinatorics-and-computer-science-9": {
+    "practiceCard": "double-counting",
+    "insight": "Count the corners where two lines of different companies meet.",
+    "check": "14 times 49 + 48 = 734 and 734/2 = 367.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number of loops needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corners",
+          "task": "How many mixed corners has a triangle?",
+          "card": "double-counting"
+        },
+        "recognition": {
+          "label": "City",
+          "task": "How many mixed pairs of lines can one city have?"
+        },
+        "timing": {
+          "label": "Parity",
+          "task": "Can all 15 cities have 7 lines of each company?"
+        },
+        "carelessness": {
+          "label": "Example",
+          "task": "Find a plan that reaches the bound.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest number for 6 cities?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-geometry-2": {
+    "practiceCard": "perpendicular-bisector-locus",
+    "insight": "On which lines do the two centers lie?",
+    "check": "-1/2 to 3/2 is a distance of 2.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest length needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lines",
+          "task": "Which points are equally far from X and Y?",
+          "card": "perpendicular-bisector-locus"
+        },
+        "recognition": {
+          "label": "Distance",
+          "task": "How far apart are the two lines?"
+        },
+        "carelessness": {
+          "label": "Equal",
+          "task": "For which W is this distance reached?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length if WY makes an angle of 45 degrees with the line?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-geometry-4": {
+    "practiceCard": "plane-intercept-form",
+    "insight": "Put A0 at the origin and the three edges on the axes.",
+    "check": "36/180 + 15/180 + 20/180 = 71/180.",
+    "diagnostic": {
+      "question": "Which step in finding s needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Plane",
+          "task": "Write the plane through A1, A2 and A3.",
+          "card": "plane-intercept-form"
+        },
+        "carelessness": {
+          "label": "Corner",
+          "task": "Where is the corner G0 of the cube?",
+          "card": "coordinate-bash"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is s if all three edges have the length 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-geometry-5": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Put the trapezoid in a coordinate system.",
+    "check": "TS = (3, 6) and AH = (8, -4): 24 - 24 = 0, so TS is perpendicular to AH.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Height",
+          "task": "How high is the trapezoid?",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Orthocenter",
+          "task": "Find the crossing of two altitudes.",
+          "card": "orthocenter-properties"
+        },
+        "carelessness": {
+          "label": "Cut",
+          "task": "Cut the quadrilateral along AH."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of triangle MSH?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-geometry-7": {
+    "practiceCard": "incircle-tangent-lengths",
+    "insight": "Use equal tangents to find AX + AY.",
+    "check": "56 times 65/196 = 130/7 and 567/7 - 520/7 = 47/7.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tangent",
+          "task": "How long are the tangents from A?",
+          "card": "incircle-tangent-lengths"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "Write XY with the tangents from X and Y.",
+          "card": "pitots-theorem"
+        },
+        "carelessness": {
+          "label": "Cosine",
+          "task": "Use the law of cosines twice."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the triangle AXY?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-cmimc-geometry-10": {
+    "practiceCard": "rotation-90",
+    "insight": "Two quarter-turns make a half-turn.",
+    "check": "B1A = (9, -0.32) and B1C = (-0.32, -9): equal and perpendicular. The area is about 26.9.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Turns",
+          "task": "What do quarter-turns about B1 and C1 do to C and A?",
+          "card": "rotation-90"
+        },
+        "recognition": {
+          "label": "Center",
+          "task": "Where is the midpoint of BC?"
+        },
+        "timing": {
+          "label": "Points",
+          "task": "Use the lengths 7 and 11 to find B and C."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Find A and then the area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is BC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cmimc-algebra-and-number-theory-2": {
+    "practiceCard": "vietas-general",
+    "insight": "One of the two roots must be a double root.",
+    "check": "(x + 1.5)^2 (x - 3) = x^3 - 6.75x - 6.75.",
+    "diagnostic": {
+      "question": "Which step in finding c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Double",
+          "task": "Write the polynomial with a double root r and a root s."
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "Compare all coefficients.",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Write c with r in two ways.",
+          "card": "factor-remainder-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many real roots are there for c = -7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cmimc-algebra-and-number-theory-4": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Factor P(s) - P(c).",
+    "check": "t = 2.847 and 0.351: the squares are 8.107 and 0.123, together 8.23 = 206/25 - 0.01.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Which factor does the difference have?"
+        },
+        "recognition": {
+          "label": "Equal",
+          "task": "What follows from s = c?"
+        },
+        "timing": {
+          "label": "Product",
+          "task": "What does 16sc = 5 say about the tangent?",
+          "card": "substitute-repeated-block"
+        },
+        "carelessness": {
+          "label": "Squares",
+          "task": "Add the squares of the two roots."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for P(x) = 16x^3 - 20x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cmimc-algebra-and-number-theory-5": {
+    "practiceCard": "gcd-power-minus-one",
+    "insight": "When does f(m) divide f(n)?",
+    "check": "f(1) = 5 divides f(3) = 35, but f(2) = 13 and f(4) = 97 are new primes.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Odd",
+          "task": "What happens when n has an odd factor?",
+          "card": "gcd-power-minus-one"
+        },
+        "recognition": {
+          "label": "Powers",
+          "task": "Suppose a prime divides f(2^k) and an earlier value. What follows?",
+          "card": "multiplicative-order"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the powers of 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which earlier value has a common factor with f(12)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cmimc-algebra-and-number-theory-7": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Pair the factors: 1 with 8, 2 with 7, 4 with 5.",
+    "check": "25 + 13.856 = 38.856 and the root is 6.23. For w = -6.93: 25 - 27.7 is negative.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Which pairs give the same terms with x?",
+          "card": "substitute-repeated-block"
+        },
+        "recognition": {
+          "label": "Cubic",
+          "task": "Try multiples of root 3 for w."
+        },
+        "carelessness": {
+          "label": "Back",
+          "task": "Which w gives real x? Find the difference.",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the two real solutions?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cmimc-algebra-and-number-theory-8": {
+    "practiceCard": "mobius-inversion",
+    "insight": "Take logarithms, so that the product becomes a sum.",
+    "check": "f(4) = 1/(f(1) f(2)) = 1/f(2), which need not be 1. f(8) = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Logs",
+          "task": "Write the condition as a sum over the divisors."
+        },
+        "recognition": {
+          "label": "Invert",
+          "task": "Write g(n) with the values at the primes.",
+          "card": "mobius-inversion"
+        },
+        "timing": {
+          "label": "Kinds",
+          "task": "For which n can a term be different from 0?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count both kinds up to 100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the maximum for n up to 20?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cmimc-algebra-and-number-theory-9": {
+    "practiceCard": "cubes-minus-3abc",
+    "insight": "Factor the expression.",
+    "check": "p = 7: 3 times 7 - 3 = 18 pairs.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Use the rule for three cubes minus three times the product.",
+          "card": "cubes-minus-3abc"
+        },
+        "recognition": {
+          "label": "First",
+          "task": "How many pairs make the first factor 0?"
+        },
+        "timing": {
+          "label": "Second",
+          "task": "Complete the square. Is -3 a square modulo p?"
+        },
+        "carelessness": {
+          "label": "Both",
+          "task": "Which pairs were counted twice?",
+          "card": "sum-zero-identities"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there for p = 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cmimc-combinatorics-and-computer-science-1": {
+    "practiceCard": "handshake-lemma",
+    "insight": "Start with the player who played the most games.",
+    "check": "1 + 2 + 3 + 4 + 2 = 12 = 2 times 6 games.",
+    "diagnostic": {
+      "question": "Which step in counting Eugene's games needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Most",
+          "task": "Whom did Daniel play?"
+        },
+        "recognition": {
+          "label": "Fewest",
+          "task": "What does this say about Albert?"
+        },
+        "carelessness": {
+          "label": "Next",
+          "task": "Whom did Clara and Bassim play?",
+          "card": "handshake-lemma"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many games were played in all?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cmimc-combinatorics-and-computer-science-2": {
+    "practiceCard": "permutations-combinations",
+    "insight": "How many answers are right if i of his True answers are right?",
+    "check": "i = 3: 3 True and 2 False answers are right, together 5.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ways",
+          "task": "How many ways are there to place five True answers?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Right",
+          "task": "Write the number of right answers with i."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the ways for i = 3, 4 and 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the expected number of right answers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cmimc-combinatorics-and-computer-science-6": {
+    "practiceCard": "tree-basics",
+    "insight": "How many bridges does each island need?",
+    "check": "8 times 3 / 2 = 12.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number of bridges needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Island",
+          "task": "Why are two bridges not enough for an island?"
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "How many bridges are there at least?",
+          "card": "tree-basics"
+        },
+        "carelessness": {
+          "label": "Example",
+          "task": "Find a plan with 12 bridges and check it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest number for 4 islands?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cmimc-combinatorics-and-computer-science-7": {
+    "practiceCard": "graph-coloring",
+    "insight": "Take one vertex and sort the others by their edge to it.",
+    "check": "4 vertices: groups of 2 and 2 give 2 marked edges, and each triangle has one.",
+    "diagnostic": {
+      "question": "Which step in finding the least number of edges needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Groups",
+          "task": "Split the vertices by the edges at one vertex.",
+          "card": "graph-coloring"
+        },
+        "recognition": {
+          "label": "Edges",
+          "task": "Which other edges must be marked?"
+        },
+        "carelessness": {
+          "label": "Least",
+          "task": "Which group sizes give the fewest marked edges?",
+          "card": "dimension-arguments"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the least number for 5 vertices?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cmimc-geometry-2": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Find BC first.",
+    "check": "4/9 = 4/9 and 27/8 = 9 times 3/8. 4 - 3.375 = 0.625.",
+    "diagnostic": {
+      "question": "Which step in finding FX needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Large",
+          "task": "Compare the triangles AEF and ACB.",
+          "card": "similar-figures-ratios"
+        },
+        "recognition": {
+          "label": "Second",
+          "task": "Compare the triangles DEX and DCB.",
+          "card": "intercept-theorem"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Take EX away from EF."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is FX if D is the midpoint of AC and E is the midpoint of DC, with EF = 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cmimc-geometry-3": {
+    "practiceCard": "same-base-area-ratio",
+    "insight": "In which ratio does P cut BX?",
+    "check": "4.5 + 3 = 7.5 and 2 times 7.5 = 15.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ratio",
+          "task": "Compare the two given triangles.",
+          "card": "same-base-area-ratio"
+        },
+        "recognition": {
+          "label": "Similar",
+          "task": "Which two triangles at P are similar?",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "Double",
+          "task": "Which part of the rectangle is triangle ABC?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the quadrilateral APXD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cmimc-geometry-5": {
+    "practiceCard": "homothety-monge",
+    "insight": "Look at the two coordinates one by one.",
+    "check": "76 goes to 39, then 28, then 20, then 20.",
+    "diagnostic": {
+      "question": "Which step in finding x + y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Height",
+          "task": "What happens to y in each step?",
+          "card": "homothety-monge"
+        },
+        "recognition": {
+          "label": "Back",
+          "task": "How do you undo one step?"
+        },
+        "carelessness": {
+          "label": "Four",
+          "task": "Undo the four steps for x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where does the point (13, 0) go?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cmimc-geometry-6": {
+    "practiceCard": "cyclic-equal-angles",
+    "insight": "Show that AB is a diameter of the large circle.",
+    "check": "459 = 9 times 51, and the root is about 21.4, a little more than 17.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the radii needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Diameter",
+          "task": "Which line is the perpendicular bisector of PQ?",
+          "card": "cyclic-equal-angles"
+        },
+        "recognition": {
+          "label": "Half chords",
+          "task": "How far are A and B from the line MP?"
+        },
+        "timing": {
+          "label": "Height",
+          "task": "How far is P from AB?"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Use r^2 + s^2 and rs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the difference of the radii?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cmimc-geometry-8": {
+    "practiceCard": "parabola-focus-directrix",
+    "insight": "Put the ellipse in a coordinate system with half of d equal to 1.",
+    "check": "c = 0.6228: 81 times 0.15047 - 34 times 0.38792 + 1 = 12.19 - 13.19 + 1 = 0.",
+    "diagnostic": {
+      "question": "Which step in finding the eccentricity needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Curves",
+          "task": "Write the equations of the ellipse and the parabola.",
+          "card": "parabola-focus-directrix"
+        },
+        "recognition": {
+          "label": "Tangents",
+          "task": "Where do the two tangents meet?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Put the point X into both equations. Which solution is possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far is the vertex of the parabola from its directrix, with this c?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-cmimc-geometry-10": {
+    "practiceCard": "isosceles-tetrahedron",
+    "insight": "Put the tetrahedron into a box.",
+    "check": "P = 9.646, Z = 14.928: P times Z = 144 and P + 9Z = 144.",
+    "diagnostic": {
+      "question": "Which step in finding the circumradius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Box",
+          "task": "What are the edges of the tetrahedron in the box?",
+          "card": "isosceles-tetrahedron"
+        },
+        "recognition": {
+          "label": "Equations",
+          "task": "Write the volume and the area of a face with X, Y and Z."
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "Find XY and Z from X + Y = 9."
+        },
+        "carelessness": {
+          "label": "Radius",
+          "task": "Use the formula with the three sides and the area.",
+          "card": "circumradius-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the other two sides of the triangle, squared and added?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-algebra-and-number-theory-division-1-1": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Write the divisor with its prime factors.",
+    "check": "60 = 4 times 3 times 5 has 3 times 2 times 2 = 12 divisors.",
+    "diagnostic": {
+      "question": "Which step in counting the divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Write 12! and the divisor as products of primes."
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How is the number of divisors found?",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Cases",
+          "task": "Is there a prime other than 2 and 3?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of them divide 10!?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-algebra-and-number-theory-division-1-2": {
+    "practiceCard": "squares-mod-small",
+    "insight": "When do two pigeons share a hole?",
+    "check": "55^2 - 52^2 = 321, 30^2 - 16^2 = 644, 56^2 - 39^2 = 1615 = 5 times 323.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Share",
+          "task": "Factor the difference of the two squares.",
+          "card": "squares-mod-small"
+        },
+        "recognition": {
+          "label": "Small",
+          "task": "Which pigeons share a hole for n up to 320?",
+          "card": "pigeonhole"
+        },
+        "timing": {
+          "label": "Next",
+          "task": "Find a pair for 321 to 325."
+        },
+        "carelessness": {
+          "label": "Works",
+          "task": "Why is there no pair for 326?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest n for 2 pigeons?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-algebra-and-number-theory-division-1-3": {
+    "practiceCard": "two-variable-identities",
+    "insight": "Write everything with a + b and ab.",
+    "check": "s = 4, p = -3: 9 + 22 + 1 = 32. s = -4, p = 5: 25 + 6 + 1 = 32.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rename",
+          "task": "Write both equations with s = a + b and p = ab.",
+          "card": "two-variable-identities"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Find both pairs s and p."
+        },
+        "carelessness": {
+          "label": "Fourth",
+          "task": "Find a^4 + b^4 for each pair.",
+          "card": "symmetric-polynomial-strategies"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which pair are a and b real?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-algebra-and-number-theory-division-1-5": {
+    "practiceCard": "finite-differences",
+    "insight": "Give the long sum a name, g(i).",
+    "check": "Degree 2 in place of 42: 1, -2, 4 and then 3 times 4 + 3 times 2 + 1 = 19 = 27 - 8.",
+    "diagnostic": {
+      "question": "Which step in finding f(2021) - f(0) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "Which terms cancel in g(43) - g(0)?"
+        },
+        "recognition": {
+          "label": "Next",
+          "task": "How do you find g(43) from g(0) to g(42)?",
+          "card": "finite-differences"
+        },
+        "carelessness": {
+          "label": "Binomial",
+          "task": "Which power gives the sum?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is g(43) if g(i) = 2^i?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-algebra-and-number-theory-division-1-6": {
+    "practiceCard": "eulers-theorem",
+    "insight": "Factor 22499.",
+    "check": "7499 times 22499 = 168720001, which ends in 0001.",
+    "diagnostic": {
+      "question": "Which step in finding the last four digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Remainder",
+          "task": "Find the remainder modulo 149 and modulo 151.",
+          "card": "eulers-theorem"
+        },
+        "recognition": {
+          "label": "Exact",
+          "task": "What must you subtract so that the division is exact?"
+        },
+        "timing": {
+          "label": "Powers",
+          "task": "Write the bases as 150 + 1 and 150 - 1.",
+          "card": "binomial-theorem"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Find the inverse of 22499 modulo 10000."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder of the numerator for 22499?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-algebra-and-number-theory-division-1-7": {
+    "practiceCard": "legendres-formula",
+    "insight": "For each prime, compare its number in n and in 2021!.",
+    "check": "337: 337(1 + 2 + 3 + 4 + 5) = 5055 = 5 times 1011. 17: 118 + 6 = 124 factors in 2021!.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the primes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Count",
+          "task": "How many factors p are in n and in 2021!?",
+          "card": "legendres-formula"
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "Why is every ratio at least 1011?"
+        },
+        "timing": {
+          "label": "Day",
+          "task": "Which primes can fail on day 1012?"
+        },
+        "carelessness": {
+          "label": "Check",
+          "task": "Work out the ratio for 2, 3, 7, 17 and 337.",
+          "card": "p-adic-valuation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "On which day does the prime 2 fail?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-algebra-and-number-theory-division-2-1": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "Where do the three factors 5 come from?",
+    "check": "875 times 87 times 8 = 609000.",
+    "diagnostic": {
+      "question": "Which step in finding N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fives",
+          "task": "Why must C be 5?",
+          "card": "numeral-as-polynomial"
+        },
+        "recognition": {
+          "label": "Twos",
+          "task": "Which part must be divisible by 8?"
+        },
+        "carelessness": {
+          "label": "List",
+          "task": "Which numbers ending in 5 are divisible by 125?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which other numbers work if zeros are allowed?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-algebra-and-number-theory-division-2-2": {
+    "practiceCard": "quadratic-formula",
+    "insight": "Compare the equations for a and for b^2.",
+    "check": "a = 0.618: 0.382 + 0.618 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rename",
+          "task": "Write the second equation with t = b^2."
+        },
+        "recognition": {
+          "label": "Root",
+          "task": "How many positive roots are there?",
+          "card": "quadratic-formula"
+        },
+        "carelessness": {
+          "label": "Replace",
+          "task": "Replace b^2 by a."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is b^4 + a?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-algebra-and-number-theory-division-2-4": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Sort the sums by the largest exponent.",
+    "check": "1, then 3, 5, 7, 9 for c = 0 and 1.",
+    "diagnostic": {
+      "question": "Which step in finding the 101st number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Count",
+          "task": "How many sums have the largest exponent c?",
+          "card": "stars-and-bars"
+        },
+        "recognition": {
+          "label": "Negative",
+          "task": "Which sum with negative exponents is an integer?"
+        },
+        "carelessness": {
+          "label": "Position",
+          "task": "Which place does the number have among those with c = 7?",
+          "card": "base-conversion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 11th smallest number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-algebra-and-number-theory-division-2-7": {
+    "practiceCard": "multiplicative-functions",
+    "insight": "Only the powers of 2 and 3 in n matter.",
+    "check": "n = 3: sigma(9) = 13 is less than sigma(3) + sigma(6) = 4 + 12. n = 12: 91 is at least 28 + 60.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "Write n with its powers of 2 and 3.",
+          "card": "multiplicative-functions"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "Which simple inequality is left?",
+          "card": "sum-of-divisors"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count for b = 0, 1, 2 and 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of the numbers up to 100 work?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-combinatorics-and-computer-science-division-1-1": {
+    "practiceCard": "stars-and-bars",
+    "insight": "How many groups of neighboring numbers are there?",
+    "check": "1, 2, 5, 6, 9 has the groups 2, 2 and 1.",
+    "diagnostic": {
+      "question": "Which step in counting the selections needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Groups",
+          "task": "How many groups do the five balls form?"
+        },
+        "recognition": {
+          "label": "Places",
+          "task": "Where can the groups stand among the other 10 balls?",
+          "card": "stars-and-bars"
+        },
+        "carelessness": {
+          "label": "Sizes",
+          "task": "Which sizes can the groups have?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many selections have exactly three differences equal to 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-combinatorics-and-computer-science-division-1-2": {
+    "practiceCard": "indicator-variables",
+    "insight": "Which squares are neighbors of both clicked squares?",
+    "check": "440/1895 = 88/379, about 0.23.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Regions",
+          "task": "Count the shared squares, the others near each click and the rest."
+        },
+        "recognition": {
+          "label": "None",
+          "task": "How many boards have no shared mine?"
+        },
+        "timing": {
+          "label": "One",
+          "task": "How many boards have one shared mine?"
+        },
+        "carelessness": {
+          "label": "Center",
+          "task": "In what part of them is it the center?",
+          "card": "indicator-variables"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that one of the three shared squares is a mine?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-combinatorics-and-computer-science-division-1-3": {
+    "practiceCard": "modular-basics",
+    "insight": "What does the zero change?",
+    "check": "123456 with 0 fails: 3 + 4 = 7. 132645 has the sums 1, 4, 6, 5, 2 and is good.",
+    "diagnostic": {
+      "question": "Which step in counting the strings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Zero",
+          "task": "Can the zero stand at an end?"
+        },
+        "recognition": {
+          "label": "Remove",
+          "task": "What must be true for the other six digits?"
+        },
+        "timing": {
+          "label": "Sums",
+          "task": "Write the condition with the sums of the first digits.",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the words that start with 1.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many strings are there for 01234 with 5 in place of 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-combinatorics-and-computer-science-division-1-4": {
+    "practiceCard": "binomial-probability",
+    "insight": "What does the product of the three numbers count?",
+    "check": "Three rolls: the product is 1 with the probability 6/36 and else 0, and 3 times 2 times 1/36 = 6/36.",
+    "diagnostic": {
+      "question": "Which step in finding the expected value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triples",
+          "task": "Which triples of rolls does the product count?"
+        },
+        "recognition": {
+          "label": "One",
+          "task": "How likely is it that a given triple has these colors?",
+          "card": "binomial-probability"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Multiply by the number of triples."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the expected value of red faces times blue faces?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-combinatorics-and-computer-science-division-1-6": {
+    "practiceCard": "symmetry-probability",
+    "insight": "Write A with the sum and the difference of the two numbers.",
+    "check": "C = 137846528820: 10 + 1.114 = 11.114.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Count",
+          "task": "How many outcomes have A at least B?",
+          "card": "symmetry-probability"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "Add A + B over these outcomes."
+        },
+        "timing": {
+          "label": "Difference",
+          "task": "Add A - B over these outcomes.",
+          "card": "vandermonde"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide by the number of outcomes.",
+          "card": "conditional-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for one coin each?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-combinatorics-and-computer-science-division-1-7": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Turn the tuple into a set of 16 different numbers.",
+    "check": "Two numbers from 0 to 2: 6 tuples, even sums 00, 02, 11, 22, and (6 + 2)/2 = 4.",
+    "diagnostic": {
+      "question": "Which step in counting the tuples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Set",
+          "task": "Which numbers do you add to make the tuple strictly increasing?",
+          "card": "stars-and-bars"
+        },
+        "recognition": {
+          "label": "Match",
+          "task": "Which change turns an even sum into an odd one?"
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "Which sets have no partner?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many tuples have an odd sum?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-combinatorics-and-computer-science-division-2-2": {
+    "practiceCard": "counting-functions",
+    "insight": "Draw the types as points and the functions as arrows.",
+    "check": "A to B, B to A, A to C, C to B, B to C, C to A uses all six.",
+    "diagnostic": {
+      "question": "Which step in counting the orders needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Draw",
+          "task": "Which arrows start at each point?"
+        },
+        "recognition": {
+          "label": "First",
+          "task": "Why is it enough to look at one first arrow?",
+          "card": "counting-functions"
+        },
+        "carelessness": {
+          "label": "Branch",
+          "task": "Follow all ways after the arrow from A to B."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many orders are there for two types and two functions?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-combinatorics-and-computer-science-division-2-5": {
+    "practiceCard": "expected-value",
+    "insight": "How does one flip change Bill's expected money?",
+    "check": "With 1 and 1 dollars the rule gives 1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Flip",
+          "task": "What is the average change in one flip?",
+          "card": "expected-value"
+        },
+        "recognition": {
+          "label": "End",
+          "task": "Which amounts can Bill have at the end?"
+        },
+        "carelessness": {
+          "label": "Equation",
+          "task": "Write the expected amount at the end.",
+          "card": "gamblers-ruin"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that Jeff wins?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-geometry-division-1-2": {
+    "practiceCard": "inscribed-angle-theorem",
+    "insight": "Show that BD is also 17.",
+    "check": "8^2 + 15^2 = 289 and 120 + 144.5 = 264.5.",
+    "diagnostic": {
+      "question": "Which step in finding the largest area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Circle",
+          "task": "On which circle around B does D lie?",
+          "card": "inscribed-angle-theorem"
+        },
+        "recognition": {
+          "label": "Cut",
+          "task": "Which of the triangles BCD and BAD is fixed?"
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "When is the other one largest?",
+          "card": "trig-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest area for CD = 17?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-geometry-division-1-3": {
+    "practiceCard": "incenter-excenter-lemma",
+    "insight": "Where is the center of the circle through B, I and C?",
+    "check": "6 is less than 11.22, which is less than 26, so the triangle exists.",
+    "diagnostic": {
+      "question": "Which step in finding BC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Center",
+          "task": "On which circle do B, C, N and P lie?",
+          "card": "incenter-excenter-lemma"
+        },
+        "recognition": {
+          "label": "Ptolemy",
+          "task": "Write PB with BC."
+        },
+        "timing": {
+          "label": "Angle",
+          "task": "Find the cosine of A in triangle BPC."
+        },
+        "carelessness": {
+          "label": "Side",
+          "task": "Use the law of cosines in triangle ABC.",
+          "card": "angle-bisector-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length of PB?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-geometry-division-1-4": {
+    "practiceCard": "law-of-cosines",
+    "insight": "Find six isosceles triangles with the legs s.",
+    "check": "s = 4.696: 7/9.391 = 0.745, 0.852 and 0.958 are the sines of 48.2, 58.4 and 73.4 degrees. The sum is 180.",
+    "diagnostic": {
+      "question": "Which step in finding the side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangles",
+          "task": "Which angles of the hexagon are equal?"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "What do the three different angles add up to?"
+        },
+        "carelessness": {
+          "label": "Radius",
+          "task": "Which triangle has the circumradius s?",
+          "card": "law-of-cosines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the hexagon?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-cmimc-geometry-division-1-5": {
+    "practiceCard": "tangent-circles",
+    "insight": "Compare the tangents from X to the two small circles.",
+    "check": "x = 9/7: (30/7)^2 + y^2 = 36 and (19/7)^2 + y^2 = 25 both give y^2 = 864/49.",
+    "diagnostic": {
+      "question": "Which step in finding PQ needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Line",
+          "task": "Which line is XC?",
+          "card": "tangent-circles"
+        },
+        "recognition": {
+          "label": "Center",
+          "task": "Where is the center of the large circle?",
+          "card": "stewarts-theorem"
+        },
+        "carelessness": {
+          "label": "Chord",
+          "task": "Use its distance from the line."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far is the center O from C?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cmimc-algebra-and-number-theory-division-1-1": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Which number from 1 to 10 can be the only one missing?",
+    "check": "22 + 4 + 7 = 33.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Missing",
+          "task": "Which numbers can be missing alone?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Multiples",
+          "task": "Of which number must n be a multiple in each case?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the 4-digit multiples and take away those of 2520.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many 4-digit numbers have all 10 divisors?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cmimc-combinatorics-and-computer-science-division-1-2": {
+    "practiceCard": "linear-recurrence",
+    "insight": "Look at the differences of neighboring terms.",
+    "check": "d = 4: 1, 5, 3, 4 has 4 terms, and then 3.5 is no integer.",
+    "diagnostic": {
+      "question": "Which step in finding M + N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Differences",
+          "task": "How does each difference follow from the one before?",
+          "card": "linear-recurrence"
+        },
+        "recognition": {
+          "label": "Longest",
+          "task": "Which power of 2 must divide the first difference?",
+          "card": "p-adic-valuation"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many first terms are possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is M + N for the limit 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cmimc-combinatorics-and-computer-science-division-1-3": {
+    "practiceCard": "derangements",
+    "insight": "What happens to the next dish when a dish moves to the right?",
+    "check": "1 + 8 + 20 + 16 + 2 = 47.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Move",
+          "task": "Dish i moves right. What can dish i + 1 do?",
+          "card": "derangements"
+        },
+        "recognition": {
+          "label": "Turn",
+          "task": "When does the whole table turn?"
+        },
+        "carelessness": {
+          "label": "Pairs",
+          "task": "Count the ways to choose separate neighboring pairs.",
+          "card": "circular-permutations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for 4 people?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cmimc-geometry-division-1-5": {
+    "practiceCard": "center-distance-formulas",
+    "insight": "Find the angle A from AO and AH.",
+    "check": "AO = AH = 13 and an angle OAH = |B - C|: cos = (338 - 100)/338 = 119/169.",
+    "diagnostic": {
+      "question": "Which step in finding OH needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle",
+          "task": "Write AH with the circumradius and the angle A."
+        },
+        "recognition": {
+          "label": "Sides",
+          "task": "Find a and b + c with the incircle."
+        },
+        "timing": {
+          "label": "Squares",
+          "task": "Find the sum of the squares of the sides."
+        },
+        "carelessness": {
+          "label": "Distance",
+          "task": "Use the formula for OH.",
+          "card": "center-distance-formulas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is OI?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cmimc-geometry-division-1-6": {
+    "practiceCard": "power-of-a-point",
+    "insight": "Show that AB bisects an angle of triangle APQ.",
+    "check": "Bisector: 7.5 times 5 - 3 times 2 = 31.5 and 5.61^2 = 31.5.",
+    "diagnostic": {
+      "question": "Which step in finding AB needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal",
+          "task": "Why is CP = CQ?",
+          "card": "power-of-a-point"
+        },
+        "recognition": {
+          "label": "Bisector",
+          "task": "Which angle does AB cut in half?"
+        },
+        "timing": {
+          "label": "Isosceles",
+          "task": "Use the center of the large circle to find two equal angles."
+        },
+        "carelessness": {
+          "label": "Length",
+          "task": "Use the formula for the length of a bisector.",
+          "card": "radical-axis"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the cosine of the angle APQ?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cmimc-geometry-division-1-7": {
+    "practiceCard": "angle-bisector-theorem",
+    "insight": "The ratio AI to ID gives b + c compared with a.",
+    "check": "a^2 = 90.67: 1.5 times 90.67 = 136 and 136 - 72 = 64.",
+    "diagnostic": {
+      "question": "Which step in finding the square of BC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ratio",
+          "task": "Write AI : ID with the sides.",
+          "card": "angle-bisector-theorem"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "Find bc from AI = 3."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Add the formulas for BI^2 and CI^2.",
+          "card": "stewarts-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is b^2 + c^2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cmimc-geometry-division-2-6": {
+    "practiceCard": "centroid-division",
+    "insight": "Write each centroid as an average of three points.",
+    "check": "5 + 2 + 6 = 13, 6 + 5 + 2 = 13 and 2 + 6 + 5 = 13.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Average",
+          "task": "Write the three conditions as equations.",
+          "card": "centroid-division"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Write X, Y and Z with A, B and C.",
+          "card": "barycentric-coordinates"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Compare the areas with a determinant."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the centroid of the triangle XYZ?"
         },
         "none": {
           "label": "None of these describes my difficulty."

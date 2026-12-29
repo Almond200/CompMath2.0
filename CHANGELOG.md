@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**CMIMC 2016 to 2022: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 147 CMIMC problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 32 geometry problems got a figure. No answer and no rating changed.
+
 **AHSME 1950 to 1954: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 150 AHSME problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 26 geometry problems got a figure. No answer and no rating changed.This finishes AHSME.
 
 **Solutions on their own page: SMT 2011 to 2020, first part (Claude, 2026-12-29; asked for by the owner).** 94 SMT problems from 2011 to early 2020 that were solved only in a textbook (and their copies in other rounds) now have a solution, a follow-up for mistakes and a register entry on their own page, and 14 of them have a new figure.
