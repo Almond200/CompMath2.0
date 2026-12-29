@@ -48,7 +48,7 @@ What is next, in the owner's order:
 - HMMT February: all years, 1998 to 2026 (463 problems), 2026-12-28.
 - HMMT November: all years, 2011 to 2026 (202 problems), 2026-12-28.
 - BMT: all years, 2013 to 2025 (124 problems), 2026-12-28.
-- AHSME: 384 of 1,230 problems, from 1999 back to 1982.
+- AHSME: 628 of 1,230 problems, from 1999 back to 1971.
 
 Ratings that look way off are listed in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md), for the owner; none is changed.
 
