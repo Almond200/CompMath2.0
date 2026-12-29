@@ -52,6 +52,7 @@ What is next, in the owner's order:
 - CMIMC: all 147 problems, 2016 to 2022, 2026-12-29.
 - CHMMC: all 119 problems, 2010 to 2026, 2026-12-29.
 - MMATHS and Girls in Math at Yale: all 121 problems, 2014 to 2026, 2026-12-29.
+- Duke Math Meet: all 70 problems, 2007 to 2022, 2026-12-29.
 
 Ratings that look way off are listed in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md), for the owner; none is changed.
 
@@ -80,7 +81,6 @@ Notes and drafts that are not in the repository are in the files of the owner's 
 - HMMT: all 525 problems (February 1998 to 2026 and November 2011 to 2025).
 - BMT: 83 of 83 problems (2013 to 2025).
 - AHSME 1950 to 1992: all 519 problems, 2026-12-27.
-- Duke Math Meet: all 66 problems, 2026-12-27.
 
 The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior and MATHCOUNTS National; the 2026 BMT, BmMT and MMATHS have no official solutions yet.
 
