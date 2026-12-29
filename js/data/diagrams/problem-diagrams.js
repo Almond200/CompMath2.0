@@ -12602,4 +12602,23 @@
     return planeFig({ pts: { a: [-R, -R], b: [R, R] }, quiet: ["a", "b"], more: at => [...Array.from({ length: 8 }, (_, i) => seg(at(ends[i]), at(ends[i + 8]), i % 2 ? GLD : FNT, 1.3, "5 4")), ...curves.map(c => pline(c.map(at), ACC, 2))],
       cap: "The curve has eight equal parts, and there are eight lines of symmetry.", ok: curves.every(c => c.length > 100) }, 420, 420, 22);
   })();
+
+  PROB["2025-smt-geometry-5"] = (() => {
+    const O = [0, 0], C = [1.28, 0.96], m = mul(C, 0.5), u = mul(perp(norm(C)), 0.6), A = add(m, u), B = sub(m, u);
+    return planeFig({ pts: { O, A, B, C }, circles: [[O, 1, FNT, 1.4]], polys: [["O A C B", DIM], ["A B C", ACC, ACCS]], segs: [["O", "C", GLD, 1.6, "5 4"]], lens: [["O", "A", "1"], ["O", "B", "1", -1]],
+      cap: "OACB is a rhombus with the side 1 and the diagonal 8/5.", ok: eq(dist(O, A), 1) && eq(dist(O, B), 1) && eq(dist(A, B), 1.2) && eq(dist(O, C), 1.6) }, 420, 360, 30);
+  })();
+
+  PROB["2025-smt-geometry-6"] = (() => {
+    const p = 1.2, A = [0, 0], F = [p, 0], y = Math.sqrt(6) * p, B = [1.5 * p, y], C = [1.5 * p, -y], M = [1.5 * p, 0], par = Array.from({ length: 81 }, (_, i) => { const t = -3.6 + 7.2 * i / 80; return [t * t / (4 * p), t]; });
+    return planeFig({ pts: { A, B, C, F, a: [0, 3.6], b: [2.8, -3.6] }, quiet: ["a", "b"], polys: [["A B C", DIM, ACCS]], segs: [["F", "B", GLD, 1.8]], lens: [["F", "B", "3", -1, 10]], mark: ["F"], place: { A: [-12, 4], F: [-2, 18], B: [13, 12], C: [13, -4] },
+      more: at => [pline(par.map(at), ACC, 1.8)], cap: "The focus F is the centroid of the triangle ABC.", ok: eq(dist(F, B), 3) && eq((2 * B[0]) / 3, p) }, 420, 420, 30);
+  })();
+
+  PROB["2025-smt-geometry-8"] = (() => {
+    const w = 8.4, d = 4.2, a2 = ((Math.sqrt(133) + Math.sqrt(61)) / 2) ** 2, x = (w * w + a2 - 16) / (2 * w), y = (d * d + a2 - 81) / (2 * d), z = Math.sqrt(a2 - x * x - y * y), S = { A: [0, 0, 0], B: [w, 0, 0], C: [w, d, 0], D: [0, d, 0], P: [x, y, z] }, pr = q => [q[0] + 0.45 * q[1], q[2] * 1 + 0.5 * q[1]], pts = {}, D3 = (m, n) => Math.hypot(...S[m].map((v, i) => v - S[n][i]));
+    Object.keys(S).forEach(n => { pts[n] = pr(S[n]); });
+    return planeFig({ pts, polys: [["A B C D", DIM, ACCS]], segs: [["A", "C", FNT, 1.3, "5 4"], ["B", "D", FNT, 1.3, "5 4"], ["P", "A", ACC, 1.8], ["P", "C", ACC, 1.8], ["P", "B", GLD, 1.8], ["P", "D", GLD, 1.8]], mark: ["P"], lens: [["P", "D", "9", 1]], more: (at, k, G) => [txt(add(lerp(G.B, G.P, 0.3), [-10, 4]), "4", DIM, 12)],
+      cap: "The pyramid with the equal diagonals of the base.", ok: eq(D3("P", "B"), 4) && eq(D3("P", "D"), 9) && eq(D3("P", "A") * D3("P", "C"), 18) }, 420, 260, 30);
+  })();
 })();
