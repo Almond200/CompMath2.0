@@ -11579,13 +11579,26 @@
   },
   "2017-duke-math-meet-individual-3": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "C(12,4) = 495.",
+    "verification": "A computer tried all four-digit numbers: 495.",
     "sources": [
-      "https://dukemathmeet.org/2017/indiv_sol.pdf"
-    ]
+      "https://dukemathmeet.org/2017/indiv_sol.pdf",
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2017_Indiv.pdf"
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   },
   "2018-cmimc-combinatorics-4": {
     "subject": "combinatorics",
@@ -169531,6 +169544,1473 @@
       "judged": false,
       "previous": 2000,
       "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2007-duke-math-meet-individual-3": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2007_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2007-duke-math-meet-individual-5": {
+    "subject": "algebra",
+    "verification": "A computer added the grains with exact numbers: 128/255.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2007_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2007-duke-math-meet-individual-6": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2008-duke-math-meet-individual-2": {
+    "subject": "number theory",
+    "verification": "A computer tried k = 1, 2, 3, ...: the first is 72.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2008_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2008-duke-math-meet-individual-5": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2008_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2008-duke-math-meet-individual-8": {
+    "subject": "number theory",
+    "verification": "A computer added all terms: the last two digits are 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2009-duke-math-meet-individual-1": {
+    "subject": "number theory",
+    "verification": "A computer tried the primes up to 60: only 19 works.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2009_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2009-duke-math-meet-individual-3": {
+    "subject": "number theory",
+    "verification": "A computer tried all digits: only N = 89 works.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2009_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2009-duke-math-meet-individual-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2009_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2009-duke-math-meet-individual-5": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2009_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2009-duke-math-meet-individual-8": {
+    "subject": "algebra",
+    "verification": "A computer worked out the expression for a from -6 to 6: the smallest value is 13 at a = -1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2009-duke-math-meet-individual-10": {
+    "subject": "algebra",
+    "verification": "A computer did 400 steps: all entries come to 6.66667.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2009_individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2500,
+      "elo": 2500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-duke-math-meet-individual-3": {
+    "subject": "number theory",
+    "verification": "A computer worked out the gcd: 318.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2012_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-duke-math-meet-individual-4": {
+    "subject": "combinatorics",
+    "verification": "A computer worked out all sums: 9 is best.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2012_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-duke-math-meet-individual-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-duke-math-meet-individual-6": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2012_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-duke-math-meet-individual-8": {
+    "subject": "number theory",
+    "verification": "A computer tried m from 2 to 11: the smallest value is 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-duke-math-meet-individual-9": {
+    "subject": "combinatorics",
+    "verification": "A computer built all sums of the two sets: 0 to 2012, with 45 elements in each set.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2012_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-duke-math-meet-individual-10": {
+    "subject": "number theory",
+    "verification": "A computer tested n = 1 to 100: 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2800,
+      "elo": 2800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-duke-math-meet-individual-1": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2013_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-duke-math-meet-individual-4": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2013_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-duke-math-meet-individual-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-duke-math-meet-individual-7": {
+    "subject": "number theory",
+    "verification": "A computer tried all ten pairs: 7 work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2013_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-duke-math-meet-individual-8": {
+    "subject": "number theory",
+    "verification": "A computer tested all 190 numbers: 33 are multiples of 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2013_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-duke-math-meet-individual-9": {
+    "subject": "number theory",
+    "verification": "A computer tried all placements of the five weights: 1 to 100 all come up.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2013_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-duke-math-meet-individual-1": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2014_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-duke-math-meet-individual-3": {
+    "subject": "number theory",
+    "verification": "A computer tried all three-digit numbers: the largest is 598.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-duke-math-meet-individual-4": {
+    "subject": "combinatorics",
+    "verification": "A computer tried n = 4, 5, 6, ...: the first is 25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2014_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-duke-math-meet-individual-6": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2014_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-duke-math-meet-individual-1": {
+    "subject": "algebra",
+    "verification": "A computer looked at x from -3 to 3: the smallest value is 1.5625.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2015_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-duke-math-meet-individual-2": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 3125 passwords: 1441.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2015_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-duke-math-meet-individual-4": {
+    "subject": "number theory",
+    "verification": "A computer tried 1, 2, 3, ...: the first is 1089.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2015_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-duke-math-meet-individual-5": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2015_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-duke-math-meet-individual-6": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all ways for 1 to 3, 1 to 7 and 1 to 8: all even numbers up to the largest come up.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2015_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-duke-math-meet-individual-7": {
+    "subject": "number theory",
+    "verification": "A computer worked out 34^2 modulo 77 and the sum: 1 and 71.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2015_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-duke-math-meet-individual-8": {
+    "subject": "combinatorics",
+    "verification": "A computer added the medians of all 511 subsets: 2555.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2015_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-duke-math-meet-individual-10": {
+    "subject": "number theory",
+    "verification": "A computer tried a up to 39 and b up to 29: 6 triples.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2500,
+      "elo": 2500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-duke-math-meet-individual-2": {
+    "subject": "number theory",
+    "verification": "A computer counted the divisors of 2336: 12 positive ones.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2016_indiv.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-duke-math-meet-individual-3": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2016_indiv.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-duke-math-meet-individual-4": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2016_indiv.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-duke-math-meet-individual-5": {
+    "subject": "combinatorics",
+    "verification": "A computer placed 400000 random points in the square around the circle: 37.6 percent of those in the circle were closest to A.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2016_indiv.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-duke-math-meet-individual-6": {
+    "subject": "number theory",
+    "verification": "A computer tried all a below 100 with all b: the largest is 81.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2016_indiv.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-duke-math-meet-individual-8": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2016_indiv.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-duke-math-meet-individual-1": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2017_Indiv.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 800,
+      "elo": 800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-duke-math-meet-individual-2": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all triples: 49.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2017_Indiv.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-duke-math-meet-individual-5": {
+    "subject": "combinatorics",
+    "verification": "A computer tried the grids of size 2, 3 and 4: the minimum is 3, 4 and 6, the first whole number that is at least 4n/3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-duke-math-meet-individual-8": {
+    "subject": "algebra",
+    "verification": "A computer went through the rule for 20 terms: they repeat after 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-duke-math-meet-individual-9": {
+    "subject": "algebra",
+    "verification": "A computer put the number into the polynomial: 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2017_Indiv.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-duke-math-meet-individual-1": {
+    "subject": "number theory",
+    "verification": "A computer tried n from -500 to 499: -8, -4, -2 and 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2018_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-duke-math-meet-individual-3": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 1140 choices: 800 are good.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2018_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-duke-math-meet-individual-5": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 210 picks: 85 are good.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2018_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-duke-math-meet-individual-6": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2018_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-duke-math-meet-individual-7": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-duke-math-meet-individual-9": {
+    "subject": "number theory",
+    "verification": "A computer tested the exponents of all prime factors for each n: 680.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2018_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-duke-math-meet-individual-10": {
+    "subject": "combinatorics",
+    "verification": "A computer worked out the number of free cells times 2: 48392.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2018_Individual.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2900,
+      "elo": 2900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-duke-math-meet-individual-1": {
+    "subject": "algebra",
+    "verification": "A computer worked out the expression: 64000000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1000,
+      "elo": 1000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-duke-math-meet-individual-6": {
+    "subject": "algebra",
+    "verification": "A computer added the 98 terms with exact fractions: T = 67/6600.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-duke-math-meet-individual-8": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/DMM_2019_Individual_Round.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-duke-math-meet-individual-3": {
+    "subject": "number theory",
+    "verification": "A computer tried all even numbers below 2020: only 666 works.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/DMM_2020_Problems_And_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-duke-math-meet-individual-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-duke-math-meet-individual-5": {
+    "subject": "number theory",
+    "verification": "A computer tried all n below 100000: only 2500 works.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/DMM_2020_Problems_And_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2020-duke-math-meet-individual-6": {
+    "subject": "algebra",
+    "verification": "A computer multiplied 59 factors: 7.16228 = 4 + sqrt 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-duke-math-meet-individual-2": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/DMM_2021_Individual_Round.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-duke-math-meet-individual-3": {
+    "subject": "algebra",
+    "verification": "A computer worked out the expression: 384.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/DMM_2021_Individual_Round.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-duke-math-meet-individual-4": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the subsets by their remainder: 32768.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/DMM_2021_Individual_Round.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-duke-math-meet-individual-8": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/DMM_2021_Individual_Round.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-duke-math-meet-individual-3": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-duke-math-meet-individual-6": {
+    "subject": "number theory",
+    "verification": "A computer went through all games: the smallest last number is 1173.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/Individual%20Round.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-duke-math-meet-individual-9": {
+    "subject": "algebra",
+    "verification": "A computer followed the sequence for 60 steps: 1/5 works, and starts that differ from it by 10^(-9) fail.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/Individual%20Round.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
       "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
     }
   }

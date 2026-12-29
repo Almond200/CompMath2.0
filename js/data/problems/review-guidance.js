@@ -25897,27 +25897,27 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-duke-math-meet-individual-3": {
     "practiceCard": "stars-and-bars",
-    "insight": "Once the four digits are chosen, their order is fixed. The first digit cannot be 0, so no digit is 0.",
-    "check": "The digits come from 1 to 9 and may repeat. The count is 495.",
+    "insight": "The digits that are used fix the number.",
+    "check": "12 times 11 times 10 times 9/24 = 495.",
     "diagnostic": {
       "question": "Which step in counting the numbers needs practice?",
       "choices": {
-        "recognition": {
-          "label": "Choosing instead of ordering",
-          "task": "Explain why each choice of digits gives exactly one number."
+        "starting": {
+          "label": "Zero",
+          "task": "Can the digit 0 occur?"
         },
-        "concept": {
-          "label": "Counting with repetition",
-          "task": "Count the ways to choose 4 digits from 9 if repeats are allowed.",
-          "card": "stars-and-bars"
+        "recognition": {
+          "label": "Fixed order",
+          "task": "What do you need to know to write down the number?"
         },
         "carelessness": {
-          "label": "Leaving out zero",
-          "task": "Decide whether 0 can appear at all."
+          "label": "Count",
+          "task": "Count the ways to share 4 places among 9 digits.",
+          "card": "stars-and-bars"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Count the two-digit numbers of this kind by listing."
+          "task": "How many 4-digit numbers have strictly increasing digits?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -293055,6 +293055,2151 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "What is the expected value for 10 points?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-duke-math-meet-individual-3": {
+    "practiceCard": "cauchy-schwarz",
+    "insight": "Find a bound for the square of x + y.",
+    "check": "(0.7071 + 0.7071)^2 = 2, and (0.6 + 0.8)^2 = 1.96.",
+    "diagnostic": {
+      "question": "Which step in finding pq needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bound",
+          "task": "How large can (x + y)^2 be?",
+          "card": "cauchy-schwarz"
+        },
+        "recognition": {
+          "label": "Equality",
+          "task": "For which x and y is the bound reached?"
+        },
+        "carelessness": {
+          "label": "Both ends",
+          "task": "What are the largest and the smallest value?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest value of 3x + 4y?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-duke-math-meet-individual-5": {
+    "practiceCard": "geometric-series",
+    "insight": "Look at one row at a time.",
+    "check": "First row: 128 of 1 + 2 + 4 + ... + 128 = 255.",
+    "diagnostic": {
+      "question": "Which step in finding the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One row",
+          "task": "What is the sum of a row whose first number is x?",
+          "card": "geometric-series"
+        },
+        "recognition": {
+          "label": "Last square",
+          "task": "What is on its last square?"
+        },
+        "carelessness": {
+          "label": "All rows",
+          "task": "Why is the fraction the same for the whole board?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which fraction of the grains is on the bottom row?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-duke-math-meet-individual-6": {
+    "practiceCard": "functional-substitution",
+    "insight": "Put in 2, 1/2 and -1, which form a cycle.",
+    "check": "-23/24 + 26/24 + 93/24 = 96/24 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding f(2) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cycle",
+          "task": "Where do the two maps send 2?",
+          "card": "functional-substitution"
+        },
+        "recognition": {
+          "label": "Equations",
+          "task": "Write the equation for the three numbers."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve the system for f(2).",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(-1)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-duke-math-meet-individual-2": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Look at the exponents of 2 and 3 in k.",
+    "check": "2 times 72 = 144 = 12^2 and 3 times 72 = 216 = 6^3.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponents",
+          "task": "Write k = 2^a 3^b. What does 2k say about a and b?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Cube",
+          "task": "What does 3k say about them?"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "Which are the smallest a and b?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest k for which 2k is a cube and 3k is a square?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-duke-math-meet-individual-5": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Look at the lists after the pairs are made.",
+    "check": "24 lists for each person, and the partner is first or second in 12 of them.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One person",
+          "task": "How likely is the partner first or second on one list?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "All eight",
+          "task": "Why may you multiply?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that everybody gets the first choice?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-duke-math-meet-individual-8": {
+    "practiceCard": "weighted-binomial-sums",
+    "insight": "Find a short form for the sum first.",
+    "check": "n = 3: 1 times 3 + 2 times 3 + 3 times 1 = 12 = 3 times 2^2.",
+    "diagnostic": {
+      "question": "Which step in finding the last two digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Short form",
+          "task": "Write k times C(n, k) with n in front.",
+          "card": "weighted-binomial-sums"
+        },
+        "recognition": {
+          "label": "Modulo 4",
+          "task": "What is left modulo 4?"
+        },
+        "carelessness": {
+          "label": "Modulo 25",
+          "task": "How do the powers of 2 repeat modulo 25?"
+        },
+        "timing": {
+          "label": "Combine",
+          "task": "Which number below 100 fits both?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the last two digits for 10 in place of 2008?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-duke-math-meet-individual-1": {
+    "practiceCard": "mean-median-mode",
+    "insight": "Compare each prime with 12.",
+    "check": "5 + 7 + 11 + 13 + 17 + 19 = 72 = 6 times 12.",
+    "diagnostic": {
+      "question": "Which step in finding p needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Too small",
+          "task": "By how much are 5, 7 and 11 below 12?",
+          "card": "mean-median-mode"
+        },
+        "recognition": {
+          "label": "Too large",
+          "task": "Which primes above 12 make up for this?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average up to p = 23?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-duke-math-meet-individual-3": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "Write the number N with its digits.",
+    "check": "8 + 81 = 89, and 98 - 89 = 9.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "Write N = 10a + b and use the condition.",
+          "card": "numeral-as-polynomial"
+        },
+        "recognition": {
+          "label": "Nine",
+          "task": "Which digit b makes b(b - 1) a multiple of 9?"
+        },
+        "carelessness": {
+          "label": "Scores",
+          "task": "Find both scores."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the solution be if a = 0 were allowed?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-duke-math-meet-individual-4": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "The remainder is a linear polynomial.",
+    "check": "At x = -1: -x = 1, at x = -2: -x = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Form",
+          "task": "What does the remainder look like for a divisor of degree 2?"
+        },
+        "recognition": {
+          "label": "Values",
+          "task": "Which two values of P do you know?",
+          "card": "factor-remainder-theorem"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Find the two coefficients."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder if the given remainders are 3 and 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-duke-math-meet-individual-5": {
+    "practiceCard": "reflect-across-the-line",
+    "insight": "Reflect the castle in the rivers, the last one first.",
+    "check": "The real path: (0, 9), (0.75, 10), (8.25, 0), (10, 2.33), (8, 5): 1.25 + 12.5 + 2.92 + 3.33 = 20.",
+    "diagnostic": {
+      "question": "Which step in finding the shortest distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Last river",
+          "task": "Reflect the castle in the last river.",
+          "card": "reflect-across-the-line"
+        },
+        "recognition": {
+          "label": "Other rivers",
+          "task": "Reflect the new point in the other two rivers."
+        },
+        "carelessness": {
+          "label": "Straight",
+          "task": "Find the length of the straight way."
+        },
+        "timing": {
+          "label": "Order",
+          "task": "Does it meet the rivers in the right order?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the shortest distance if the last river is not visited?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-duke-math-meet-individual-8": {
+    "practiceCard": "vietas-general",
+    "insight": "Write the expression with sums of squares.",
+    "check": "a = -1: 16 - 2 + 6 + 1 - 8 = 13.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Expand",
+          "task": "Multiply out the three squares."
+        },
+        "recognition": {
+          "label": "Roots",
+          "task": "Find the sum of the squares of the roots.",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "Reciprocals",
+          "task": "Which polynomial has the reciprocals as roots?"
+        },
+        "timing": {
+          "label": "Minimum",
+          "task": "Write the result as a square plus a number.",
+          "card": "newtons-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value for a = 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-duke-math-meet-individual-10": {
+    "practiceCard": "linear-recurrence",
+    "insight": "Look for a sum that no step changes.",
+    "check": "After the first step: 7 + 2 times 8 + 3 times 17/3 = 40.",
+    "diagnostic": {
+      "question": "Which step in finding N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Order",
+          "task": "Which entry is replaced next, and which was replaced last?"
+        },
+        "recognition": {
+          "label": "Fixed sum",
+          "task": "Which multiples of the three entries have a sum that stays the same?",
+          "card": "linear-recurrence"
+        },
+        "carelessness": {
+          "label": "Limit",
+          "task": "What is this sum when all entries are N?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is N for the start (3, 3, 9)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-duke-math-meet-individual-3": {
+    "practiceCard": "euclidean-algorithm",
+    "insight": "Subtract the smaller number from the larger one.",
+    "check": "318 times 334 = 106212 and 318 times 667 = 212106.",
+    "diagnostic": {
+      "question": "Which step in finding the gcd needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract",
+          "task": "What is the difference of the two numbers?",
+          "card": "euclidean-algorithm"
+        },
+        "recognition": {
+          "label": "Again",
+          "task": "Subtract once more."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Does the small number divide the other one?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the lcm of the two numbers, as a product?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-duke-math-meet-individual-4": {
+    "practiceCard": "casework-method",
+    "insight": "Multiply each sum by its probability.",
+    "check": "9 times 6 = 54 is the largest of 7 times 6, 8 times 6, 9 times 6, 10 times 5, 11 times 4.",
+    "diagnostic": {
+      "question": "Which step in finding the best number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ways",
+          "task": "How many of the 48 rolls give each sum?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Gain",
+          "task": "What is the expected gain for the number s?",
+          "card": "expected-value"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Compare the numbers from 8 to 11."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the best number for two six-sided dice?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-duke-math-meet-individual-5": {
+    "practiceCard": "log-rules",
+    "insight": "Find the product of sine and cosine first.",
+    "check": "0.2 times 1.1832 = 0.23664 = 5.9161/25.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Logarithm",
+          "task": "Write the condition as one logarithm.",
+          "card": "log-rules"
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "Find the square of sin x + cos x.",
+          "card": "square-of-sum"
+        },
+        "carelessness": {
+          "label": "Factor",
+          "task": "Take sin x cos x out of the expression."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is sin 2x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-duke-math-meet-individual-6": {
+    "practiceCard": "regular-tetrahedron",
+    "insight": "Cut the tetrahedron into four pyramids from the center of the sphere.",
+    "check": "The radius 1.2247 is a quarter of the height 4.899.",
+    "diagnostic": {
+      "question": "Which step in finding the volume of the sphere needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Height",
+          "task": "Find the height of the tetrahedron.",
+          "card": "regular-tetrahedron"
+        },
+        "recognition": {
+          "label": "Radius",
+          "task": "Connect the volume, the surface and the radius.",
+          "card": "insphere-radius"
+        },
+        "carelessness": {
+          "label": "Sphere",
+          "task": "Find the volume of the sphere.",
+          "card": "sphere-formulas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius of the sphere through all four vertices?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-duke-math-meet-individual-8": {
+    "practiceCard": "squares-mod-small",
+    "insight": "Work modulo 8.",
+    "check": "32 - 25 = 7, 128 - 121 = 7.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Modulo 8",
+          "task": "What can -n^2 leave modulo 8?",
+          "card": "squares-mod-small"
+        },
+        "recognition": {
+          "label": "Four",
+          "task": "Why is k = 4 impossible?"
+        },
+        "carelessness": {
+          "label": "Seven",
+          "task": "Find m and n for k = 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which k are possible if m = 1 is allowed?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-duke-math-meet-individual-9": {
+    "practiceCard": "bound-and-construct",
+    "insight": "Compare the number of sums with n^2.",
+    "check": "44^2 = 1936, 45^2 = 2025, 1968 + 44 = 2012.",
+    "diagnostic": {
+      "question": "Which step in finding the least n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bound",
+          "task": "How many sums can there be at most?",
+          "card": "bound-and-construct"
+        },
+        "recognition": {
+          "label": "Blocks",
+          "task": "Which sums do you get with A = 0 to 44 and multiples of 45?"
+        },
+        "carelessness": {
+          "label": "Last part",
+          "task": "Which element completes the list?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the least n for the numbers 0 to 99?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-duke-math-meet-individual-10": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Group the divisors d and n/d.",
+    "check": "n = 9: 13 and 4 + 9 = 13, equal. n = 6: 12 and 2.10 + 9.80 = 11.90, too small.",
+    "diagnostic": {
+      "question": "Which step in counting the integers n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Move",
+          "task": "Bring the term with the number of divisors to the left.",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "What does a pair d, n/d give?",
+          "card": "sum-of-divisors"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "What does the pair 1, n give alone?"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "Which n have no other pair?",
+          "card": "am-gm"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many such n are there up to 200?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-duke-math-meet-individual-1": {
+    "practiceCard": "only-even-prime",
+    "insight": "One of the primes must be 2.",
+    "check": "2^2 + 1 = 5 and 2 + 2 + 5 = 9.",
+    "diagnostic": {
+      "question": "Which step in finding p + q + r needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even",
+          "task": "Why must p be 2?",
+          "card": "only-even-prime"
+        },
+        "recognition": {
+          "label": "Odd q",
+          "task": "What is 2^q + 1 modulo 3 for odd q?"
+        },
+        "carelessness": {
+          "label": "Left",
+          "task": "Which q is left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Are there primes with p^q - 1 = r?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-duke-math-meet-individual-4": {
+    "practiceCard": "conditional-probability",
+    "insight": "Find out which phone was probably tried first.",
+    "check": "0.5 + 0.1667 = 0.6667.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First phone",
+          "task": "How likely does each phone fail?",
+          "card": "conditional-probability"
+        },
+        "recognition": {
+          "label": "After it",
+          "task": "Which phone was it, with which probability?",
+          "card": "bayes-theorem"
+        },
+        "carelessness": {
+          "label": "Second phone",
+          "task": "Find the probability in both cases and add."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability if the first phone did work?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-duke-math-meet-individual-5": {
+    "practiceCard": "lagranges-identity",
+    "insight": "Two expressions have squares that add to 1.",
+    "check": "48/49 + 1/49 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding ac + bd needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Identity",
+          "task": "Add the squares of ac + bd and ad - bc.",
+          "card": "lagranges-identity"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "What does this give with the first two equations?"
+        },
+        "carelessness": {
+          "label": "Sign",
+          "task": "Why is ac + bd positive?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is (a + c)^2 + (b + d)^2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-duke-math-meet-individual-7": {
+    "practiceCard": "bezouts-identity",
+    "insight": "The gcd decides which numbers can be written.",
+    "check": "3 and 8: 3 times 2 + 0 = 6. 16 and 18: the gcd 2 divides 6. 8 and 16: only multiples of 8.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Condition",
+          "task": "Which numbers can ac + bd be?",
+          "card": "bezouts-identity"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "For which pairs does the gcd not divide 6?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count all pairs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for 4 in place of 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-duke-math-meet-individual-8": {
+    "practiceCard": "multiplicative-order",
+    "insight": "Take out the smaller power of 2.",
+    "check": "2 + 16 = 18 = 2 times 9 and 1 + 8 = 9.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Count",
+          "task": "How many numbers are in S?"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Take out 2^i. When is the rest a multiple of 9?",
+          "card": "multiplicative-order"
+        },
+        "carelessness": {
+          "label": "Differences",
+          "task": "How many pairs have the difference 3, 9 or 15?",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for 3 in place of 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-duke-math-meet-individual-9": {
+    "practiceCard": "base-conversion",
+    "insight": "Each weight can go left, right or stay off.",
+    "check": "100 = 81 + 27 - 9 + 1.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum number of weights needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ways",
+          "task": "How many placements are there for 4 weights?"
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "How many different positive weights can this give?"
+        },
+        "carelessness": {
+          "label": "Example",
+          "task": "Which five weights are enough?",
+          "card": "base-conversion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many weights are needed up to 40 kilograms?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-duke-math-meet-individual-1": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "Find the time between two rings of each bell.",
+    "check": "30 = 3 times 10 = 5 times 6.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Each bell",
+          "task": "How many minutes lie between two rings?"
+        },
+        "recognition": {
+          "label": "Both",
+          "task": "Which is the first common multiple?",
+          "card": "lcm-common-multiples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How often do both ring together in 24 hours?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-duke-math-meet-individual-3": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "Write the two-digit numbers with their digits.",
+    "check": "9 times 58 = 522 and 8 times 59 + 50 = 522.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "Write the equation with a, b and c.",
+          "card": "numeral-as-polynomial"
+        },
+        "recognition": {
+          "label": "Simplify",
+          "task": "Which product do you get?"
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "Which a, b, c give the largest number?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest such number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-duke-math-meet-individual-4": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Cut a row of n objects into four parts.",
+    "check": "24 times 23 times 22/6 = 2024.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Row",
+          "task": "How can you see the four numbers in a row of n objects?",
+          "card": "stars-and-bars"
+        },
+        "recognition": {
+          "label": "Formula",
+          "task": "What is s(n)?"
+        },
+        "carelessness": {
+          "label": "Try",
+          "task": "Which n is the first with more than 2014?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is s(n) if zeros are allowed?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-duke-math-meet-individual-6": {
+    "practiceCard": "geometric-probability",
+    "insight": "Draw the two places as a point in a square.",
+    "check": "1/9.87 = 0.101.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Which square stands for all pairs of places?",
+          "card": "geometric-probability"
+        },
+        "recognition": {
+          "label": "Corners",
+          "task": "Where is the distance at least pi - 1?"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide the areas."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the distance is at most 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-duke-math-meet-individual-1": {
+    "practiceCard": "completing-the-square",
+    "insight": "Look for a square of a quadratic.",
+    "check": "x = -1/2: 1/16 - 1/4 + 3/4 - 1 + 2 = 25/16.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Compare the expression with (x^2 + x + 1)^2."
+        },
+        "recognition": {
+          "label": "Inside",
+          "task": "What is the least value of x^2 + x + 1?",
+          "card": "completing-the-square"
+        },
+        "carelessness": {
+          "label": "Together",
+          "task": "What is the minimum of the whole expression?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which x is the expression equal to 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-duke-math-meet-individual-2": {
+    "practiceCard": "binomial-theorem",
+    "insight": "Count the passwords with one, three and five ones.",
+    "check": "1441 + 1684 = 3125, all passwords.",
+    "diagnostic": {
+      "question": "Which step in counting the passwords needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exactly k",
+          "task": "How many passwords have exactly k ones?",
+          "card": "binomial-theorem"
+        },
+        "recognition": {
+          "label": "Odd",
+          "task": "Which k count?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the three numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many passwords have an even number of 1s?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-duke-math-meet-individual-4": {
+    "practiceCard": "digit-manipulation",
+    "insight": "Find the first and the last digit first.",
+    "check": "9 times 1089 = 9801.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First digit",
+          "task": "Why does N begin with 10 or 11?"
+        },
+        "recognition": {
+          "label": "Last digit",
+          "task": "What is the last digit of N?",
+          "card": "digit-manipulation"
+        },
+        "carelessness": {
+          "label": "Short numbers",
+          "task": "Why are two and three digits impossible?"
+        },
+        "timing": {
+          "label": "Four digits",
+          "task": "Find the missing digit."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest number that is one quarter of its reverse?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-duke-math-meet-individual-5": {
+    "practiceCard": "uniform-overcount",
+    "insight": "Only the order of sock and shoe on each foot matters.",
+    "check": "5040/4 = 1260.",
+    "diagnostic": {
+      "question": "Which step in counting the orders needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "How many orders of seven things are there?"
+        },
+        "recognition": {
+          "label": "Feet",
+          "task": "In which part of them is the left sock before the left shoe?",
+          "card": "uniform-overcount"
+        },
+        "carelessness": {
+          "label": "Both",
+          "task": "Do the same for the right foot.",
+          "card": "multiset-permutations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many orders are there if the shirt must come before the sweater, too?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-duke-math-meet-individual-6": {
+    "practiceCard": "invariants-coloring",
+    "insight": "See what stays the same: whether the sum is even or odd.",
+    "check": "With 1 to 7 the last number can be 0, 2, 4 or 6.",
+    "diagnostic": {
+      "question": "Which step in counting the possibilities needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even",
+          "task": "How does the sum change in one step?",
+          "card": "invariants-coloring"
+        },
+        "recognition": {
+          "label": "Range",
+          "task": "Which numbers are possible at most?"
+        },
+        "carelessness": {
+          "label": "Reach",
+          "task": "How can you reach each of these even numbers?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many possibilities are there for 1 to 2013?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-duke-math-meet-individual-7": {
+    "practiceCard": "modular-basics",
+    "insight": "Find 34^2 modulo 77.",
+    "check": "34 times 15 = 510, 510 + 23 = 533, 533 - 462 = 71.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers",
+          "task": "What are the powers of 34 modulo 77?",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Places",
+          "task": "At which places are the digits of A and of B?",
+          "card": "numeral-as-polynomial"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Put both digit sums together."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x if the digits of B come first in each pair?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-duke-math-meet-individual-8": {
+    "practiceCard": "fx-pairing",
+    "insight": "Pair each subset with its mirror image.",
+    "check": "{1, 2, 4} has the median 2, and {9, 8, 6} has the median 8.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the medians needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Mirror",
+          "task": "What happens to the median if every x becomes 10 - x?",
+          "card": "fx-pairing"
+        },
+        "recognition": {
+          "label": "Add",
+          "task": "What do the medians of a subset and its mirror image add to?"
+        },
+        "carelessness": {
+          "label": "Total",
+          "task": "How many nonempty subsets are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for 1 to 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-duke-math-meet-individual-10": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Write the product as (c - 3)(c + 3).",
+    "check": "16 + 9 = 25, 27 + 9 = 36, 72 + 9 = 81, 216 + 9 = 225, 432 + 9 = 441, 2592 + 9 = 2601 = 51^2.",
+    "diagnostic": {
+      "question": "Which step in counting the triples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Bring 9 to the other side and factor.",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "No factor 3",
+          "task": "What happens if 3 does not divide c?"
+        },
+        "carelessness": {
+          "label": "Factor 3",
+          "task": "Write c = 3e and look at even and odd e.",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Neighbors",
+          "task": "Which powers of 2 and 3 are neighbors?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are a and b for c = 51?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-duke-math-meet-individual-2": {
+    "practiceCard": "sfft",
+    "insight": "Add a number so that the left side is a product.",
+    "check": "a = -15, b = 2316: -300 + 37056 = 36756 and 2016 + 34740 = 36756.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Bring ab to the left and complete the product.",
+          "card": "sfft"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Factor the number on the right."
+        },
+        "carelessness": {
+          "label": "Divisors",
+          "task": "How many positive and negative divisors are there?",
+          "card": "factor-pair-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs have positive a and b?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-duke-math-meet-individual-3": {
+    "practiceCard": "functional-substitution",
+    "insight": "Look at the powers of 2 first.",
+    "check": "f(2) = 2016 + 1 = 2017, f(4) = 2017 + 2 = 2019, so f(3) = 2018.",
+    "diagnostic": {
+      "question": "Which step in finding f(2016) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers",
+          "task": "Find f(2), f(4), f(8) and a rule.",
+          "card": "functional-substitution"
+        },
+        "recognition": {
+          "label": "Between",
+          "task": "By how much does f grow from 2^k to 2^(k+1), and in how many steps?"
+        },
+        "carelessness": {
+          "label": "Rule",
+          "task": "What does this say about each step?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(2016) if f(1) = 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-duke-math-meet-individual-4": {
+    "practiceCard": "descartes-circle-theorem",
+    "insight": "Use the curvatures of the four circles.",
+    "check": "(43/126 + 91/126)^2 = 1.1310, and 2(2/49 + 1/324 + 169/324) = 1.1310.",
+    "diagnostic": {
+      "question": "Which step in finding m + n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Curvatures",
+          "task": "Write down the curvatures of the three circles.",
+          "card": "descartes-circle-theorem"
+        },
+        "recognition": {
+          "label": "Formula",
+          "task": "Find the two values for the fourth one."
+        },
+        "carelessness": {
+          "label": "Choose",
+          "task": "Which value belongs to a circle that touches from outside?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius of the circle around the three circles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-duke-math-meet-individual-5": {
+    "practiceCard": "perpendicular-bisector-locus",
+    "insight": "The region is a sector of the circle.",
+    "check": "The arcs AB and AC are 120 and 150 degrees or the other way round: 60 + 75 = 135.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Closer",
+          "task": "Which lines bound the region of points closer to A?",
+          "card": "perpendicular-bisector-locus"
+        },
+        "recognition": {
+          "label": "Sector",
+          "task": "Where do these lines meet? What shape is the region?"
+        },
+        "carelessness": {
+          "label": "Angle",
+          "task": "Find its angle from the arcs AB and AC.",
+          "card": "inscribed-angle-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for the vertex with 75 degrees?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-duke-math-meet-individual-6": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Show first that a and b are both squares.",
+    "check": "81 - 64 = 17 and 81 times 64 = 5184 = 72^2.",
+    "diagnostic": {
+      "question": "Which step in finding the largest a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Common factor",
+          "task": "Which common factors can a and b have?"
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "What are a and b if they have no common factor?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "carelessness": {
+          "label": "Neighbors",
+          "task": "How far apart are the two roots?"
+        },
+        "timing": {
+          "label": "Largest",
+          "task": "Which square below 100 gives a prime?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next smaller a?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-duke-math-meet-individual-8": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Write the area with the three distances.",
+    "check": "3 times 0.72 + 4 times 0.96 + 5 times 1.2 = 2.16 + 3.84 + 6 = 12, and 0.5184 + 0.9216 + 1.44 = 2.88.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Area",
+          "task": "Cut the triangle into three triangles at O.",
+          "card": "area-by-pieces"
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "Compare the sum of squares with this equation.",
+          "card": "cauchy-schwarz"
+        },
+        "carelessness": {
+          "label": "Equality",
+          "task": "For which distances is the bound reached? Is there such a point?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum of OD + OE + OF?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-duke-math-meet-individual-1": {
+    "practiceCard": "binomial-row-sums",
+    "insight": "An odd number of elements means one or three.",
+    "check": "1 + 4 + 6 + 4 + 1 = 16, and half of it is 8.",
+    "diagnostic": {
+      "question": "Which step in counting the subsets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sizes",
+          "task": "Which odd sizes are possible?"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many subsets are there of each size?",
+          "card": "binomial-row-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many subsets of the 9 letters in DUKEBLUES (as nine cards) have an odd size?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-duke-math-meet-individual-2": {
+    "practiceCard": "coefficient-extraction",
+    "insight": "Choose one power from each of the three factors.",
+    "check": "13 + 11 + 9 + 7 + 5 + 3 + 1 = 49 = 7^2.",
+    "diagnostic": {
+      "question": "Which step in finding the coefficient needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponents",
+          "task": "Which exponents a, b, c must be counted?",
+          "card": "coefficient-extraction"
+        },
+        "recognition": {
+          "label": "One a",
+          "task": "How many pairs b, c are there for a fixed a?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add for a = 0, 2, ..., 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the coefficient of x^13?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-duke-math-meet-individual-5": {
+    "practiceCard": "pigeonhole-argument",
+    "insight": "Compare the number of squares with the number of rows and columns they meet.",
+    "check": "8 squares in four pairs: each pair meets 3 rows and columns, and 4 times 3 = 12.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Groups",
+          "task": "Join squares in the same row or column. How many rows and columns does a group of j squares meet?",
+          "card": "pigeonhole-argument"
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "How large is j at least? What does this say for all squares?"
+        },
+        "carelessness": {
+          "label": "Example",
+          "task": "Find 8 squares that work.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum for a 9 by 9 grid?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-duke-math-meet-individual-8": {
+    "practiceCard": "triple-angle",
+    "insight": "The fraction with the cosines is always 1.",
+    "check": "a = 2: cos 6 = 0.9602, and cos 2 (2 cos 4 - 1) = -0.4161 times (-2.3073) = 0.9602.",
+    "diagnostic": {
+      "question": "Which step in finding 2018 times a_2017 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fraction",
+          "task": "Simplify the fraction with the cosines.",
+          "card": "triple-angle"
+        },
+        "recognition": {
+          "label": "Rule",
+          "task": "Which simple rule is left?"
+        },
+        "carelessness": {
+          "label": "Period",
+          "task": "Write down the first eight terms.",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a_2018?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-duke-math-meet-individual-9": {
+    "practiceCard": "binomial-theorem",
+    "insight": "Square twice to remove the roots.",
+    "check": "alpha = 6.2513: 1527.16 - 1563.16 + 36 = 0.",
+    "diagnostic": {
+      "question": "Which step in finding f(10) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Square the number and isolate the root that is left.",
+          "card": "binomial-theorem"
+        },
+        "recognition": {
+          "label": "Quartic",
+          "task": "Which equation of degree 4 do you get?"
+        },
+        "carelessness": {
+          "label": "Smaller",
+          "task": "Why is no smaller degree possible?",
+          "card": "conjugate-root-theorems"
+        },
+        "timing": {
+          "label": "Value",
+          "task": "Put in 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(10) for sqrt 2 + sqrt 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-duke-math-meet-individual-1": {
+    "practiceCard": "polynomial-division",
+    "insight": "Divide the polynomials first.",
+    "check": "f(2) = (24 + 28 - 24 + 2)/5 = 6 and f(-2) = (-24 + 28 + 24 + 2)/(-3) = -10.",
+    "diagnostic": {
+      "question": "Which step in finding all n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "Divide the top by the bottom.",
+          "card": "polynomial-division"
+        },
+        "recognition": {
+          "label": "Cancel",
+          "task": "What is left of the remainder?"
+        },
+        "carelessness": {
+          "label": "Divisors",
+          "task": "When is 5/(n + 3) an integer?",
+          "card": "reduce-divisibility-constant"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the four values f(n)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-duke-math-meet-individual-3": {
+    "practiceCard": "non-adjacent-selection",
+    "insight": "Count the choices with neighbors and take them away.",
+    "check": "The other way: after the first student, 120 of 171 pairs are good, and 120/171 = 40/57.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "How many choices of three students are there?"
+        },
+        "recognition": {
+          "label": "Three together",
+          "task": "In how many ways do three sit side by side?"
+        },
+        "carelessness": {
+          "label": "Two together",
+          "task": "In how many ways do exactly two sit side by side?",
+          "card": "non-adjacent-selection"
+        },
+        "timing": {
+          "label": "Subtract",
+          "task": "Find the good choices.",
+          "card": "circular-permutations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for 10 students?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-duke-math-meet-individual-5": {
+    "practiceCard": "complementary-counting",
+    "insight": "Count the choices without red or without blue.",
+    "check": "85/210 = 0.405.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "In how many ways can Zion pick 4 balls?"
+        },
+        "recognition": {
+          "label": "Missing",
+          "task": "How many picks have no red ball, and how many no blue ball?",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Both",
+          "task": "Which picks are counted twice?",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability of exactly 1 red and 1 blue ball?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-duke-math-meet-individual-6": {
+    "practiceCard": "angle-addition",
+    "insight": "The angle ACD is a difference of two angles at C.",
+    "check": "The angles are 63.43 and 26.57 degrees, and the sine of 36.87 degrees is 0.6.",
+    "diagnostic": {
+      "question": "Which step in finding BC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tangents",
+          "task": "Find the tangents of ACB and DCB."
+        },
+        "recognition": {
+          "label": "Difference",
+          "task": "Write the tangent of ACD with them.",
+          "card": "angle-addition"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve for BC."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which BC is the angle ACD largest?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-duke-math-meet-individual-7": {
+    "practiceCard": "infinite-nest",
+    "insight": "The fraction contains itself.",
+    "check": "Stopping early: 1, 0.6667, 0.75, 0.7273, 0.7333, and sqrt 3 - 1 = 0.7321.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Repeat",
+          "task": "Where does the same fraction start again?",
+          "card": "infinite-nest"
+        },
+        "recognition": {
+          "label": "Equation",
+          "task": "Write an equation for x."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Which solution is positive?",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value if 1 and 2 change places everywhere?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-duke-math-meet-individual-9": {
+    "practiceCard": "exponent-laws",
+    "insight": "A power is a cube if its exponent or its base allows it.",
+    "check": "3^2016 = (3^672)^3 and 8^2011 = (2^2011)^3.",
+    "diagnostic": {
+      "question": "Which step in counting the cubes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Form",
+          "task": "Write the numbers with base n. What is the exponent?"
+        },
+        "recognition": {
+          "label": "Exponent",
+          "task": "For which n is the exponent a multiple of 3?",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Base",
+          "task": "Which other n work?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many perfect squares are in the set?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-duke-math-meet-individual-10": {
+    "practiceCard": "modular-basics",
+    "insight": "Some cells are free, and all others are then fixed.",
+    "check": "24196 = 2018^2 - 2008 times 2016.",
+    "diagnostic": {
+      "question": "Which step in finding log_3 n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Remainders",
+          "task": "Why do only the remainders modulo 9 matter?",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Corner",
+          "task": "Which cells are the bottom right corner of a rectangle?"
+        },
+        "carelessness": {
+          "label": "Forced",
+          "task": "In which order can you fill the grid so that these cells are forced?",
+          "card": "dimension-arguments"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many cells are free?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is log_3 n if every 3 by 11 rectangle is used in place of 11 by 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-duke-math-meet-individual-1": {
+    "practiceCard": "binomial-theorem",
+    "insight": "The expression is a cube of a difference.",
+    "check": "818 - 418 = 400.",
+    "diagnostic": {
+      "question": "Which step in finding N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pattern",
+          "task": "Compare with the formula for (a - b)^3.",
+          "card": "binomial-theorem"
+        },
+        "recognition": {
+          "label": "Letters",
+          "task": "What are a and b here?"
+        },
+        "carelessness": {
+          "label": "Cube",
+          "task": "Find the cube."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 103^3 - 9 times 103^2 + 27 times 103 - 27?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-duke-math-meet-individual-6": {
+    "practiceCard": "partial-fractions",
+    "insight": "Split each term so that neighbors cancel.",
+    "check": "First term: 1/6 + 3/6 = 4/6.",
+    "diagnostic": {
+      "question": "Which step in finding m + n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Term",
+          "task": "Write the kth term with k."
+        },
+        "recognition": {
+          "label": "Split",
+          "task": "Write k + 3 as k + 3 and cancel in one part.",
+          "card": "partial-fractions"
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "What is left when both parts are added up?",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum if it goes on forever?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-duke-math-meet-individual-8": {
+    "practiceCard": "power-of-a-point",
+    "insight": "Look at the point where the line AB meets the x-axis.",
+    "check": "105 times 420 = 44100 = 210^2, and 420 - 105 = 315.",
+    "diagnostic": {
+      "question": "Which step in finding AB needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Point M",
+          "task": "Where does the line AB meet the x-axis? What are its tangents to both circles?",
+          "card": "power-of-a-point"
+        },
+        "recognition": {
+          "label": "Middle",
+          "task": "Why is M the middle of PQ?",
+          "card": "radical-axis"
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "Compare MA and MB with the heights 12 and 3."
+        },
+        "timing": {
+          "label": "Length",
+          "task": "Find MB and then AB."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is AB if A lies on y = 27?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-duke-math-meet-individual-3": {
+    "practiceCard": "crt",
+    "insight": "Fulfill the three conditions one after the other.",
+    "check": "666 = 7 times 95 + 1 = 11 times 60 + 6 = 13 times 51 + 3.",
+    "diagnostic": {
+      "question": "Which step in finding the number of candies needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First two",
+          "task": "Find n modulo 77."
+        },
+        "recognition": {
+          "label": "Third",
+          "task": "Find n modulo 1001.",
+          "card": "crt"
+        },
+        "carelessness": {
+          "label": "Even",
+          "task": "Which candidate below 2020 is even?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer if the number is odd?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-duke-math-meet-individual-4": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Divide the rule by mn.",
+    "check": "f(4) = 2 + 2 = 4 and 4/4 = 1 = 2/2.",
+    "diagnostic": {
+      "question": "Which step in finding f(n)/n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "Which rule does g(n) = f(n)/n follow?"
+        },
+        "recognition": {
+          "label": "Primes",
+          "task": "What is g of a prime and of a prime power?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the four parts."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(100)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-duke-math-meet-individual-5": {
+    "practiceCard": "euclids-lemma",
+    "insight": "Write the condition so that a product must be a square.",
+    "check": "r^2 = 4 + 404/2500 = 4.1616 = 2.04^2.",
+    "diagnostic": {
+      "question": "Which step in finding the integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Solve for r",
+          "task": "Call the value n and write r^2 with n."
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "Which product must be a perfect square?"
+        },
+        "carelessness": {
+          "label": "Factor",
+          "task": "Write a difference of two squares equal to 101^2.",
+          "card": "euclids-lemma"
+        },
+        "timing": {
+          "label": "Cases",
+          "task": "Which factors are possible?",
+          "card": "factor-pair-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is r?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-duke-math-meet-individual-6": {
+    "practiceCard": "quadratic-formula",
+    "insight": "Use the equation of alpha to simplify the top.",
+    "check": "The first factors are 3.5811, 1.7208 and 1.1325. Their product is 6.98.",
+    "diagnostic": {
+      "question": "Which step in finding 10m + n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Which quadratic equation has the root 3 + sqrt 10?",
+          "card": "quadratic-formula"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Write one factor as a single fraction and simplify the top."
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "What is left of the first K factors?",
+          "card": "telescoping"
+        },
+        "timing": {
+          "label": "Limit",
+          "task": "What happens for large K?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product without the first factor?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-duke-math-meet-individual-2": {
+    "practiceCard": "expected-value",
+    "insight": "Add the expected values for the bottom and the four walls.",
+    "check": "41 times 41 inner squares with 1, 4 times 41 edge squares with 2 and 4 corners with 3: 1681 + 328 + 12 = 2021 = 47 times 43.",
+    "diagnostic": {
+      "question": "Which step in finding m + n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bottom",
+          "task": "How often does the cube touch the bottom?"
+        },
+        "recognition": {
+          "label": "One wall",
+          "task": "How likely does it touch one given wall?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the five expected values.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average for a 10 by 10 by 1 tray?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-duke-math-meet-individual-3": {
+    "practiceCard": "binomial-theorem",
+    "insight": "Use the number in the middle, 2025.",
+    "check": "With t = 0: 256 - 4 times 16 + 0 - 4 times 16 + 256 = 384.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Middle",
+          "task": "Write all five numbers with t = 2025."
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "Add (t + h)^4 and (t - h)^4.",
+          "card": "binomial-theorem"
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "Which terms are left?",
+          "card": "finite-differences"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value if the steps are 1 in place of 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-duke-math-meet-individual-4": {
+    "practiceCard": "base-conversion",
+    "insight": "The numbers 1, 2, 4, 8, 16 can correct any sum.",
+    "check": "1 + 2 + 4 + 8 + 16 = 31, and 20 - 5 = 15.",
+    "diagnostic": {
+      "question": "Which step in counting the subsets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Special numbers",
+          "task": "Which sums can you make with 1, 2, 4, 8 and 16?",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "Others",
+          "task": "Choose from the other 15 numbers in any way."
+        },
+        "carelessness": {
+          "label": "Correct",
+          "task": "How many ways are there to reach the remainder 10 then?",
+          "card": "bijection-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many subsets leave the remainder 11?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-duke-math-meet-individual-8": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "Separate the even and the odd powers.",
+    "check": "P(x) = x^2 + 2x - 12: P(-5) = 25 - 10 - 12 = 3, P(5) = 23, P(2) = -4, P(-2) = -12.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even part",
+          "task": "What do P(5) + P(-5) and P(2) + P(-2) depend on?"
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "By which number is E(25) - E(4) divisible?",
+          "card": "factor-remainder-theorem"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "Which value of E(4) is closest to 0?"
+        },
+        "timing": {
+          "label": "Example",
+          "task": "Find a polynomial with this value."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible value of |P(-2) - P(2)|?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-duke-math-meet-individual-3": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Multiply the top by 2022 - 1.",
+    "check": "With 2022 replaced by x and three factors: (1 + x)(1 + x^2)(1 + x^4) = 1 + x + ... + x^7.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Top",
+          "task": "Multiply it by x - 1. What happens step by step?",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Bottom",
+          "task": "Write the geometric sum as a fraction.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Compare both."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is (1 + 2)(1 + 4)(1 + 16)(1 + 256)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-duke-math-meet-individual-6": {
+    "practiceCard": "base-conversion",
+    "insight": "Look at the numbers in base 2.",
+    "check": "1, 9, 73, 293, 1173: 8 + 1, 72 + 1, 292 + 1, 1172 + 1.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest last number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base 2",
+          "task": "What do the two steps do to the binary digits?",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "Length",
+          "task": "How many digits does the last number have at least?"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "Which blocks fill the digits, and in which order?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest last number if he stops at x > 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-duke-math-meet-individual-9": {
+    "practiceCard": "first-order-recurrence",
+    "insight": "Find a formula for a_n.",
+    "check": "1/5, 2/5, 4/5, 8/5: -3/5 + 1 = 2/5 and -6/5 + 2 = 4/5.",
+    "diagnostic": {
+      "question": "Which step in finding a_0 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One solution",
+          "task": "Which multiple of 2^n fits the rule?",
+          "card": "first-order-recurrence"
+        },
+        "recognition": {
+          "label": "All solutions",
+          "task": "What is added to it in general?"
+        },
+        "carelessness": {
+          "label": "Increasing",
+          "task": "What does the part with (-3)^n do for large n?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which a_0 makes the sequence increasing for a_(n+1) = -3a_n + 4^n?"
         },
         "none": {
           "label": "None of these describes my difficulty."

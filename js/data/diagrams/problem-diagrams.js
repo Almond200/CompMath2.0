@@ -7404,6 +7404,38 @@
     return planeFig({ pts: { A, B, C, D, E, F, G, P, R, T }, polys: [["A B C", DIM, ACCS], ["C D G", DIM, ACCS], ["E F P", GLD, GLDS]], circles: [[P, p, ACC, 1.8]], segs: [["B", "R", DIM, 1.6], ["R", "T", DIM, 1.6], ["T", "G", DIM, 1.6]], right: [["B", "A", "C"], ["D", "C", "G"], ["T", "R", "D"]], lens: [["A", "B", "1", 1, 9]], place: { E: [1, -8], A: [-10, 5], P: [0, -9] }, cap: "P is the center of the excircle. E and F are incenters.", ok: eq(dist(P, foot(P, A, C)), p) && eq(Math.abs((F[0] - E[0]) * (P[1] - E[1]) - (F[1] - E[1]) * (P[0] - E[0])) / 2, 1 + Math.SQRT2) }, 420, 420, 20);
   })();
 
+  // ---- Duke from the textbooks ----
+
+  PROB["2009-duke-math-meet-individual-5"] = (() => {
+    const S = [0, 9], K = [8, 5], a = [-1.5, 10], b = [12, 10], c = [-1.5, 0], d = [12, 0], e = [10, -1.5], f = [10, 11.5], p = [4, 10], q = [6, 0], r = [10, 3];
+    return planeFig({ pts: { S, K, a, b, c, d, e, f, p, q, r }, names: { S: "(0,9)", K: "(8,5)" }, quiet: ["a", "b", "c", "d", "e", "f", "p", "q", "r"], segs: [["a", "b", GRN, 1.9], ["c", "d", "var(--purple)", 1.9], ["e", "f", GLD, 1.9], ["S", "p", ACC, 1.7, "5 4"], ["p", "q", ACC, 1.7, "5 4"], ["q", "r", ACC, 1.7, "5 4"], ["r", "K", ACC, 1.7, "5 4"]], more: at => [txt(at([0.2, 10.5]), "y = 10", undefined, 13), txt(at([0.2, -0.9]), "y = 0", undefined, 13), txt(at([11.3, 7]), "x = 10", undefined, 13)], place: { S: [0, 18], K: [-18, 12] }, cap: "One possible path (dashed), not the shortest one", ok: true }, 420, 400);
+  })();
+
+  PROB["2012-duke-math-meet-individual-6"] = (() => {
+    const p = (x, y, z) => [x + 0.35 * y, z + 0.32 * y], h = 2 * Math.sqrt(6), A = p(-3, -Math.sqrt(3), 0), B = p(3, -Math.sqrt(3), 0), C = p(0, 2 * Math.sqrt(3), 0), D = p(0, 0, h), O = p(0, 0, h / 4);
+    return planeFig({ pts: { A, B, C, D, O }, quiet: ["A", "B", "C", "D", "O"], circles: [[O, h / 4, GLD, 1.8, GLDS]], segs: [["A", "B", DIM, 1.8], ["A", "D", DIM, 1.8], ["B", "D", DIM, 1.8], ["B", "C", DIM, 1.8], ["C", "D", DIM, 1.8], ["A", "C", FNT, 1.6, "5 4"]], lens: [["A", "B", "6", 1, 14]], cap: "", ok: true }, 370, 340);
+  })();
+
+  PROB["2016-duke-math-meet-individual-4"] = (() => {
+    const r = 18 / 13, z = Math.sqrt((7 + r) ** 2 - 49), a = [-7, 0], b = [7, 0], c = [0, 24], d = [0, z];
+    return planeFig({ pts: { a, b, c, d }, quiet: ["a", "b", "c", "d"], circles: [[a, 7, DIM, 1.8, "none"], [b, 7, DIM, 1.8, "none"], [c, 18, DIM, 1.8, "none"], [d, r, ACC, 1.8, ACCS]], more: at => [txt(at(a), "7", undefined, 14), txt(at(b), "7", undefined, 14), txt(at(c), "18", undefined, 14)], cap: "The radii are written in the circles. The blue circle has the radius r.", ok: eq(dist(c, d), 18 + r) }, 360, 440);
+  })();
+
+  PROB["2016-duke-math-meet-individual-5"] = (() => {
+    const O = [0, 0], A = onC(O, 5, 90), B = onC(O, 5, 210), C = onC(O, 5, 300);
+    return planeFig({ pts: { A, B, C, O }, circles: [[O, 5, ACC, 1.7, ACCS]], polys: [["A B C", DIM, "none"]], arcs: [["A", "B", "C", 30, "45°"], ["B", "C", "A", 26, "75°"], ["C", "A", "B", 26, "60°"]], place: { A: [0, -11], B: [-12, 8], C: [8, 16], O: [12, -4] }, cap: "", ok: true }, 370, 370);
+  })();
+
+  PROB["2018-duke-math-meet-individual-6"] = (() => {
+    const B = [0, 0], A = [0, 4], C = [2.6, 0], D = [0, 1];
+    return planeFig({ pts: { A, B, C, D }, polys: [["A C D", "none", ACCS], ["A B C", DIM, "none"]], segs: [["C", "D", ACC, 1.8]], right: [["B", "A", "C"]], arcs: [["C", "A", "D", 34, ""]], lens: [["A", "D", "3", -1, 13], ["D", "B", "1", -1, 13]], place: { A: [0, -11], B: [-11, 8], C: [12, 8], D: [12, -8] }, cap: "Not to scale", ok: true }, 290, 350);
+  })();
+
+  PROB["2019-duke-math-meet-individual-8"] = (() => {
+    const t = 1.5, k = 2 * Math.sqrt(t * t + 9), A = [4 * t, 12], B = [t, 3], P = [-k, 0], Q = [k, 0], M = [0, 0], c = x => { const r = ((4 * t - x) ** 2 + 144) / 24; return [[x, r], r]; }, [O1, r1] = c(-k), [O2, r2] = c(k), l = [-k - 4, 0], m = [k + 4, 0], u = [-9, 12], v = [15, 12], w = [15, 3], y = [-9, 3];
+    return planeFig({ pts: { A, B, P, Q, M, l, m, u, v, w, y }, quiet: ["M", "l", "m", "u", "v", "w", "y"], circles: [[O1, r1, GLD, 1.7, "none"], [O2, r2, ACC, 1.7, "none"]], segs: [["l", "m", DIM, 1.8], ["u", "v", FNT, 1.4, "5 4"], ["y", "w", FNT, 1.4, "5 4"], ["A", "B", DIM, 1.8]], more: at => [txt(at([14.4, 12.7]), "y = 12", undefined, 13), txt(at([14.4, 3.7]), "y = 3", undefined, 13), txt(at([-13, r1 + 3]), "C₁", undefined, 14), txt(at([k + 1, r2 + 2]), "C₂", undefined, 14)], place: { A: [10, -8], B: [-12, -5], P: [0, 18], Q: [0, 18] }, cap: "Not to scale", ok: eq(dist(O1, B), r1) && eq(dist(O2, B), r2) }, 440, 420);
+  })();
+
   // ==== end: HMMT, AHSME, BMT and Duke ====
 
   // ==== begin: CMIMC to UMD ====
