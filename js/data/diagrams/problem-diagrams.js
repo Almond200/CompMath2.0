@@ -13803,4 +13803,9 @@
     const s = 6, T = [0, s + 3], G = [0, s], C = [-3, s], D = [3, s], E = [3, 0], F = [-3, 0], S = [0, -3], P = [-3 * (s + 6) / 3, -3];
     return planeFig({ pts: { T, G, C, D, E, F, S, P }, quiet: ["D", "E", "F"], polys: [["C D E F", DIM, ACCS, 2]], segs: [["T", "S", GLD, 1.7], ["S", "P", GLD, 1.7], ["T", "P", ACC, 1.8, "5 4"]], right: [["G", "T", "C"], ["S", "T", "P"]], place: { T: [11, -5], G: [11, -7], C: [-11, -5], S: [11, 11], P: [-10, 10] }, lens: [["T", "G", "30", -1, 13], ["C", "G", "s/2", 1, 11], ["P", "S", "1485", 1, 14]], cap: "The line of sight from the tree T touches the corner C. (Not to scale)", ok: eq((C[0] - T[0]) * (P[1] - T[1]), (C[1] - T[1]) * (P[0] - T[0])) }, 360, 330, 24);
   })();
+
+  PROB["2002-columbus-state-tournament-17"] = (() => {
+    const A = [0, 0], B = [10, 0], C = lineInt(A, onC(A, 1, 60), B, onC(B, 1, 132)), I = incenterOf(A, B, C);
+    return planeFig({ pts: { A, B, C, I }, polys: [["A B C", DIM, ACCS]], segs: [["A", "I", GLD, 1.8], ["B", "I", GLD, 1.8], ["C", "I", FNT, 1.5, "5 4"]], place: { A: [-10, 10], B: [10, 10], C: [0, -10], I: [12, -7] }, cap: "In the triangle AIB the angles at A and B are half of 60° and half of 48°.", ok: eq(Math.acos(((A[0] - I[0]) * (B[0] - I[0]) + (A[1] - I[1]) * (B[1] - I[1])) / dist(A, I) / dist(B, I)) * 180 / Math.PI, 126) }, 360, 330, 24);
+  })();
 })();
