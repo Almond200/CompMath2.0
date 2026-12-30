@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**MATHCOUNTS National 2025: our own solutions (Claude, 2026-12-30; asked for by the owner).** The 48 problems of the 2025 National competition (Sprint, Target and Team rounds) now have a solution in our own words, a follow-up for mistakes and a register entry. The questions stay on the linked papers. Five problems have a figure of our own.
+
 **UMD 1998 to 2006: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 108 UMD problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 5 geometry problems got a figure. No answer and no rating changed.
 
 **UMD 2006 to 2011: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 75 UMD problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 4 geometry problems got a figure. No answer and no rating changed.

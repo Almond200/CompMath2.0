@@ -13914,4 +13914,25 @@
     const O = [0, 0], r = 2 * Math.SQRT2, A = [-2, 2], B = [2, 2], C = [2, -2], D = [-2, -2], M = [0, r], N = [0, -r], H = [0, 2];
     return planeFig({ pts: { A, B, C, D, M, N, H }, quiet: ["H"], circles: [[O, r, FNT, 1.6]], polys: [["A B C D", DIM, "none"], ["M A N", ACC, ACCS]], right: [["A", "M", "N"]], lens: [["A", "H", "2", -1, 11]], ok: eq(dist(A, M) * dist(A, N), 8 * Math.SQRT2) }, 320, 330, 26);
   })();
+
+  PROB["2025-mathcounts-national-sprint-12"] = (() => {
+    const W = [-4, -1], X = [-1, 3], Y = [2, -1], Z = [-1, -3], M = [-1, -1];
+    return planeFig({ pts: { W, X, Y, Z, M }, quiet: ["M"], polys: [["W X Y Z", DIM, ACCS]], segs: [["W", "Y", GLD, 2], ["X", "Z", GLD, 2]], right: [["M", "Y", "X"]], lens: [["W", "M", "3", -1, 12], ["M", "Y", "3", -1, 12], ["X", "M", "4", 1, 12], ["M", "Z", "2", -1, 12]], cap: "Both diagonals have length 6.", ok: eq(dist(X, Z) * dist(W, Y) / 2, 18) }, 340, 340, 30);
+  })();
+  PROB["2025-mathcounts-national-sprint-19"] = (() => {
+    const M = [0, 0], A = [0, 8], T = [8, 8], H = [8, 0], L = [2, 10], F = [10, 2], U = [4, 8], V = [8, 4];
+    return planeFig({ pts: { M, A, T, H, L, F, U, V }, polys: [["A U V H", ACC, ACCS], ["M A T H", DIM, "none"], ["H A L F", DIM, "none"]], segs: [["A", "H", GLD, 2]], quiet: ["U", "V"], cap: "The line LF cuts triangle ATH through the midpoints of AT and TH.", ok: eq(dist(A, H) * dist(A, L), 32) && eq(dist(A, U), 4) }, 340, 340, 28);
+  })();
+  PROB["2025-mathcounts-national-sprint-26"] = (() => {
+    const A = [0, 0], B = [0, 5], C = [5, 5], D = [5, 0], E = [5, 35 / 12], F = [12, 0], O = [2, 2], P = [2, 0], Q = [0, 2], T = foot(O, B, F);
+    return planeFig({ pts: { A, B, C, D, E, F, P, Q, T }, quiet: ["P", "Q", "T"], circles: [[O, 2, ACC, 1.8, ACCS]], polys: [["A B C D", DIM, "none"]], segs: [["A", "D", DIM, 1.6], ["B", "F", GLD, 2], ["D", "F", DIM, 1.6, "5 4"]], lens: [["A", "Q", "2", -1, 12], ["Q", "B", "3", -1, 12], ["B", "T", "3", -1, 12], ["A", "P", "2", 1, 12], ["D", "F", "7", -1, 12]], place: { E: [12, -8] }, cap: "The circle is the incircle of triangle ABF with sides 5, 12, 13.", ok: eq(dist(O, T), 2) && eq(dist(B, F), 13) }, 520, 260, 30);
+  })();
+  PROB["2025-mathcounts-national-target-8"] = (() => {
+    const u = Math.sqrt(120), v = Math.sqrt(240), r = (-(u + v) + Math.sqrt((u + v) ** 2 + 1080)) / 2, C = [0, 0], A = [0, u + r], B = [v + r, 0], P = [0, r], Q = [r, 0], X = lerp(A, B, 6 / 30), Y = lerp(A, B, 20 / 30), O = [r, r];
+    return planeFig({ pts: { A, B, C, P, Q, X, Y }, circles: [[O, r, ACC, 1.8, ACCS]], polys: [["A B C", DIM, "none"]], segs: [["P", "C", DIM, 1.6], ["C", "Q", DIM, 1.6], ["A", "P", GLD, 2.2], ["B", "Q", GLD, 2.2]], right: [["C", "A", "B"]], lens: [["A", "P", "√120", 1, 20], ["Q", "B", "√240", 1, 14], ["P", "C", "r", 1, 12], ["C", "Q", "r", 1, 14]], place: { X: [12, -8], Y: [12, -8] }, ok: eq(dist(A, B), 30) && eq(dist(O, X), r) && eq(dist(O, Y), r) }, 440, 360, 46);
+  })();
+  PROB["2025-mathcounts-national-team-10"] = (() => {
+    const s = 2244 ** 0.25, x = s / 2 + 78 / s ** 3, y = s / 2 + 738 / s ** 3, A = [0, 0], B = [s, 0], C = [s, s], D = [0, s], H = [s - y, x], K = [s - y, 0], L = [s, x];
+    return planeFig({ pts: { A, B, C, D, H, K, L }, quiet: ["K", "L"], polys: [["A B C D", DIM, ACCS]], segs: [["K", "H", GLD, 2], ["H", "L", GLD, 2]], right: [["K", "H", "B"], ["L", "H", "C"]], lens: [["K", "H", "x", 1, 11]], place: { H: [-10, -8] }, cap: "The base from above; H is the point below the apex E.", ok: eq((1600 / s ** 2 - x * x), (2500 / s ** 2 - y * y)) }, 330, 340, 30);
+  })();
 })();
