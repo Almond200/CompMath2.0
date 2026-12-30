@@ -349619,5 +349619,2561 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2013-columbus-state-tournament-40": {
+    "practiceCard": "herons-formula",
+    "insight": "What are the sides of the triangle?",
+    "check": "3 · 11 · 61 = 2013.",
+    "diagnostic": {
+      "question": "Which step in seeing the radii in Heron's formula needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "14, 64 and 72."
+        },
+        "recognition": {
+          "label": "Heron",
+          "task": "s = 75, and the other factors are the radii.",
+          "card": "herons-formula"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "3 · 11 · 61 = 2013."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area for the radii 1, 2 and 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-columbus-state-tournament-42": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Draw the radii to the points of tangency.",
+    "check": "a = 1, b = 3: sin θ = 1/2 and cos θ = 2√3/4 = √3/2.",
+    "diagnostic": {
+      "question": "Which step in finding the sine of the angle first needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Radii",
+          "task": "a = OP sin θ and b = OQ sin θ."
+        },
+        "recognition": {
+          "label": "Subtract",
+          "task": "b − a = (a + b) sin θ.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Cosine",
+          "task": "(a + b)² − (b − a)² = 4ab."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which ratio b : a belongs to θ = 30°?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-columbus-state-tournament-48": {
+    "insight": "Factor the right side.",
+    "check": "165² + 198² = 27,225 + 39,204 = 66,429 = 33 · 2013.",
+    "diagnostic": {
+      "question": "Which step in seeing that both numbers are multiples of 33 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "3² · 11² · 61."
+        },
+        "recognition": {
+          "label": "Remainders",
+          "task": "Both numbers are multiples of 3 and of 11."
+        },
+        "carelessness": {
+          "label": "Small case",
+          "task": "61 = 25 + 36."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for x² + y² = 9 · 13."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-columbus-state-tournament-49": {
+    "practiceCard": "sfft",
+    "insight": "Clear the denominators and factor.",
+    "check": "m = 11, n = 231: 10/11 + 21/231 = 10/11 + 1/11 = 1.",
+    "diagnostic": {
+      "question": "Which step in checking the negative factors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "10n + 21m = mn."
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "(m − 10)(n − 21) = 210.",
+          "card": "sfft"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "2 · 2 · 2 · 2 divisors."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs of integers are there if m and n may be negative?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-2": {
+    "insight": "Which factorials end in 0?",
+    "check": "6! = 720 and 8! = 40,320.",
+    "diagnostic": {
+      "question": "Which step in knowing that 0! is 1 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Large terms",
+          "task": "They end in 0."
+        },
+        "carelessness": {
+          "label": "Small terms",
+          "task": "1 + 2 + 24."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the last digit of 1! + 3! + 5! + … + 2011!?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-3": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Which right angle does the point F give?",
+    "check": "4√3 is the space diagonal of a cube with the side 4.",
+    "diagnostic": {
+      "question": "Which step in finding the right angle at A needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right angle",
+          "task": "FA is perpendicular to the plane of ABCD."
+        },
+        "carelessness": {
+          "label": "Triangle",
+          "task": "FC² = 16 + 32.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle between FC and the plane of ABCD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-4": {
+    "practiceCard": "expected-value",
+    "insight": "Weight each win with its probability.",
+    "check": "0.1 + 0.4 + 0.3 + 0.2 = 1.",
+    "diagnostic": {
+      "question": "Which step in weighting each value with its probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Products",
+          "task": "0, 2, 3 and 5.",
+          "card": "expected-value"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a fair price for two games?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-6": {
+    "practiceCard": "sum-of-divisors",
+    "insight": "Factor 2012.",
+    "check": "1 + 2 + 4 + 503 + 1006 + 2012 = 3528.",
+    "diagnostic": {
+      "question": "Which step in writing the sum as a product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "2² · 503."
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "(1 + 2 + 4)(1 + 503).",
+          "card": "sum-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the reciprocals of the divisors of 2012?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-8": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "What does the remainder 20 say about a value of P?",
+    "check": "26 · 1 − 6 = 20.",
+    "diagnostic": {
+      "question": "Which step in choosing the x that fits both numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Values",
+          "task": "P(3) = 20, and Q(4) is wanted.",
+          "card": "factor-remainder-theorem"
+        },
+        "recognition": {
+          "label": "Insert",
+          "task": "x = 5."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "26 · Q(4) = 26."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is Q(4) if the first remainder is 46?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-10": {
+    "insight": "Factor the numerator and the denominator.",
+    "check": "x = 10: 992/96 = 10.33, and 10 + 4/12 = 10.33.",
+    "diagnostic": {
+      "question": "Which step in seeing that x = 2 is only a hole needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "x − 2 cancels."
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "x + 4/(x + 2)."
+        },
+        "carelessness": {
+          "label": "Lines",
+          "task": "x = −2 and y = x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the asymptotes of (x³ + 8)/(x² − 4)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-11": {
+    "insight": "Write all three powers with the base 2.",
+    "check": "n = 1: 256 + 1024 + 512 = 1792 = 7 · 256.",
+    "diagnostic": {
+      "question": "Which step in taking out the smallest power of 2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base 2",
+          "task": "Exponents 6n + 2, 6n + 4 and 6n + 3."
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "7 times a square."
+        },
+        "carelessness": {
+          "label": "Smallest x",
+          "task": "7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which x makes xN a cube for n = 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-12": {
+    "insight": "Which numbers can you still choose?",
+    "check": "7 − 3 = 4 free numbers.",
+    "diagnostic": {
+      "question": "Which step in fixing the numbers of A first needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fixed",
+          "task": "1, 3 and 4 belong to the subset."
+        },
+        "carelessness": {
+          "label": "Free",
+          "task": "Two choices for each of 2, 5, 6, 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many subsets of B contain no number of A?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-15": {
+    "practiceCard": "inscribed-angle-theorem",
+    "insight": "Draw the diagonal BD and compare the inscribed angles.",
+    "check": "The arcs over AB and CD are different, so the parallel sides have different lengths.",
+    "diagnostic": {
+      "question": "Which step in using equal inscribed angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles",
+          "task": "∠ABD = ∠BDC.",
+          "card": "inscribed-angle-theorem"
+        },
+        "recognition": {
+          "label": "Parallel",
+          "task": "AB is parallel to CD."
+        },
+        "carelessness": {
+          "label": "Only one pair",
+          "task": "Otherwise it is a rectangle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why is every trapezoid in a circle isosceles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-16": {
+    "practiceCard": "denesting-radicals",
+    "insight": "Square x.",
+    "check": "3.256 − 1.842 is about 1.414.",
+    "diagnostic": {
+      "question": "Which step in squaring x first needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "x² = 14 − 12 = 2.",
+          "card": "denesting-radicals"
+        },
+        "recognition": {
+          "label": "Bracket",
+          "task": "x³ = 2x, so it is −2."
+        },
+        "carelessness": {
+          "label": "Power",
+          "task": "2²⁰¹² = 4¹⁰⁰⁶."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is √(7 + √13) + √(7 − √13)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-19": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Name the root and factor.",
+    "check": "361 − 37 = 324 = 18².",
+    "diagnostic": {
+      "question": "Which step in including the negative number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "(n − k)(n + k) = 37.",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Prime",
+          "task": "Only 1 · 37."
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "19 and −19."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product for 21 in place of 37?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-21": {
+    "practiceCard": "binomial-theorem",
+    "insight": "What is the sum of a row in Pascal's triangle?",
+    "check": "1 + 3 + 3 + 1 = 8 and 1 + 4 + 6 + 4 + 1 = 16.",
+    "diagnostic": {
+      "question": "Which step in knowing the sum of a row needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Row sum",
+          "task": "2ⁿ.",
+          "card": "binomial-theorem"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "2 · 2ⁿ − 2ⁿ."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of (−1)ᵏ C(n, k)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-26": {
+    "insight": "Calculate the side for a nice angle at the center.",
+    "check": "√(2 − √3) is about 0.518, and 2 sin 15° is about 0.518.",
+    "diagnostic": {
+      "question": "Which step in calculating the side from the angle at the center needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle",
+          "task": "360°/12 = 30°."
+        },
+        "recognition": {
+          "label": "Height",
+          "task": "1/2 and √3/2."
+        },
+        "carelessness": {
+          "label": "Side",
+          "task": "AB² = 2 − √3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the side of the regular octagon in the unit circle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-28": {
+    "practiceCard": "trapezoid-parallelogram-areas",
+    "insight": "Which triangles do the diagonals make with the bases?",
+    "check": "The height is 3 + 1 = 4, and (6 + 2)/2 · 4 = 16.",
+    "diagnostic": {
+      "question": "Which step in finding the length of a diagonal needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangles",
+          "task": "Right and isosceles."
+        },
+        "recognition": {
+          "label": "Diagonal",
+          "task": "3√2 + √2."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Half of 4√2 · 4√2.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area for the bases a and b?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-31": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "What is the height of the cylinder and of the cone?",
+    "check": "2/3 + 4/3 = 2: the cone and the sphere together fill the cylinder.",
+    "diagnostic": {
+      "question": "Which step in using the height 2r needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cylinder and cone",
+          "task": "2πr³ and a third of it.",
+          "card": "prism-pyramid-volumes"
+        },
+        "recognition": {
+          "label": "Sphere",
+          "task": "4/3 πr³.",
+          "card": "sphere-formulas"
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "Multiply by 3/2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio of the surface areas of the sphere and the cylinder?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-33": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Write the season as a word.",
+    "check": "C(10, 5) · C(5, 3) = 252 · 10 = 2520.",
+    "diagnostic": {
+      "question": "Which step in dividing by the arrangements of equal letters needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Word",
+          "task": "5 W, 3 D and 2 L."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "10!/(5! 3! 2!).",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In how many of these seasons is the last game a win?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-42": {
+    "insight": "Which second equation do you get for 1/x?",
+    "check": "x = 2: f(2) = −4/15 and f(1/2) = −(1/2 + 8)/15 = −17/30, so f(2) − 4f(1/2) = −4/15 + 34/15 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the formula for f needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Second equation",
+          "task": "Put 1/x in place of x."
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "f(x) = −(x + 4/x)/15."
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "x + 4/x is at least 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(1)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-43": {
+    "practiceCard": "telescoping",
+    "insight": "Factor the denominator.",
+    "check": "k = 1: 1/(√2 + 2) is about 0.293, and 1 − 1/√2 is about 0.293.",
+    "diagnostic": {
+      "question": "Which step in writing each term as a difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "√k · √(k + 1) · (√k + √(k + 1))."
+        },
+        "recognition": {
+          "label": "Difference",
+          "task": "1/√k − 1/√(k + 1)."
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "Only the ends are left.",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Up to which k must we add to get the sum 9/10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-46": {
+    "insight": "For which x is the root between 2.5 and 3.5?",
+    "check": "x = 21/16: √(6.25) = 2.5. x = 45/16: √(12.25) = 3.5.",
+    "diagnostic": {
+      "question": "Which step in choosing the nearer end needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bounds",
+          "task": "The root lies between 2.5 and 3.5."
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "x from 21/16 to 45/16."
+        },
+        "carelessness": {
+          "label": "Distance",
+          "task": "11/16 is less than 13/16."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which δ belongs to 1 in place of 0.5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-47": {
+    "insight": "Which remainders do squares leave on division by 8?",
+    "check": "2012 = 8 · 251 + 4 and 503 = 8 · 62 + 7.",
+    "diagnostic": {
+      "question": "Which step in working with remainders on division by 8 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "They leave 0, 1 or 4."
+        },
+        "recognition": {
+          "label": "All even",
+          "task": "Two odd squares do not fit."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "503 leaves 7, and this is not possible."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is 2013 a sum of three squares?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-48": {
+    "practiceCard": "floor-basics",
+    "insight": "Write x with the denominator 10.",
+    "check": "The odd numbers 1, 3, 697 and 699 are missing: 701 − 4 = 697.",
+    "diagnostic": {
+      "question": "Which step in finding which numbers k are missing needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rewrite",
+          "task": "k = 5n + 2m."
+        },
+        "recognition": {
+          "label": "Which k",
+          "task": "351 even and 346 odd numbers."
+        },
+        "carelessness": {
+          "label": "Average",
+          "task": "35."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How large is the sum if n and m go only to 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-columbus-state-tournament-50": {
+    "insight": "Where can the center of the coin lie?",
+    "check": "1 − π/(2√3) is about 0.093.",
+    "diagnostic": {
+      "question": "Which step in finding the region for the center needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Center",
+          "task": "More than 1/2 away from each vertex."
+        },
+        "recognition": {
+          "label": "Sectors",
+          "task": "Together half a circle."
+        },
+        "carelessness": {
+          "label": "Quotient",
+          "task": "π/8 divided by √3/4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for a coin of diameter 1/2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-2": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write the number with the base 2.",
+    "check": "16² = 256 = 2⁸, and a quarter of it is 64 = 2⁶.",
+    "diagnostic": {
+      "question": "Which step in subtracting the exponents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base 2",
+          "task": "2⁶⁴⁰.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Quarter",
+          "task": "Subtract 2 from the exponent."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is half of 4¹⁰⁰?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-3": {
+    "practiceCard": "denesting-radicals",
+    "insight": "Multiply by both denominators.",
+    "check": "x − √2 = (√3 − √2)/2 and x − √3 = −(√3 − √2)/2: both sides are −1.",
+    "diagnostic": {
+      "question": "Which step in taking the root on both sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "(x − √2)² = (x − √3)²."
+        },
+        "recognition": {
+          "label": "Signs",
+          "task": "The numbers are opposite."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "2x = √3 + √2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve (x − a)/(x − b) = (x − b)/(x − a)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-5": {
+    "insight": "Factor both differences of squares.",
+    "check": "x = y = a = 1, b = 2: −5/−1 · (3/4)/5 = 3/4, and (E) gives 1 · 3/4.",
+    "diagnostic": {
+      "question": "Which step in factoring a difference of squares with negative exponents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First part",
+          "task": "(2y − 3x)/(xy)."
+        },
+        "recognition": {
+          "label": "Second part",
+          "task": "−(a + b)/(a²b²)."
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "The signs cancel."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Simplify (x⁻² − y⁻²)/(x⁻¹ − y⁻¹)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-6": {
+    "insight": "Write both sides with the denominator x² − 4.",
+    "check": "x = −4: −1/6 − 1/2 = −2/3 and 8/(4 − 16) = −2/3.",
+    "diagnostic": {
+      "question": "Which step in keeping the sign of the denominator needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Left side",
+          "task": "2x/(x² − 4)."
+        },
+        "recognition": {
+          "label": "Right side",
+          "task": "−8/(x² − 4)."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "2x = −8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What happens with −4 in place of 8 on the right side?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-8": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Start with the exterior angle.",
+    "check": "8 · 135° = 1080° = 6 · 180°.",
+    "diagnostic": {
+      "question": "Which step in using the sum of the exterior angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exterior angle",
+          "task": "360°/8.",
+          "card": "polygon-angle-sums"
+        },
+        "carelessness": {
+          "label": "Interior angle",
+          "task": "180° − 45°."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which regular polygon has interior angles of 150°?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-9": {
+    "practiceCard": "symmetric-polynomial-strategies",
+    "insight": "Square a + b and a − b.",
+    "check": "a = 1, b = 5 + 2√6 is about 9.9: 10.9/(−8.9) is about −1.22.",
+    "diagnostic": {
+      "question": "Which step in finding the sign of the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "12ab and 8ab.",
+          "card": "symmetric-polynomial-strategies"
+        },
+        "recognition": {
+          "label": "Quotient",
+          "task": "3/2."
+        },
+        "carelessness": {
+          "label": "Sign",
+          "task": "a − b is negative."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a² + b² = 3ab."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-14": {
+    "practiceCard": "reciprocal-power-sums",
+    "insight": "Cube the given sum.",
+    "check": "x² + 1/x² = 14, and 4 · 14 − 4 = 52.",
+    "diagnostic": {
+      "question": "Which step in subtracting the middle terms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cube",
+          "task": "64."
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "3 · 4 = 12.",
+          "card": "reciprocal-power-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x⁴ + 1/x⁴?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-15": {
+    "practiceCard": "telescoping",
+    "insight": "Split each fraction into two.",
+    "check": "k = 1: (√2 − 1)/√2 = 1 − 1/√2.",
+    "diagnostic": {
+      "question": "Which step in seeing what cancels needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "1/√k − 1/√(k + 1)."
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "Only the ends are left.",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Up to which number must we add to get the sum 9/10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-16": {
+    "insight": "Look at blocks of four numbers.",
+    "check": "The first block 0, 1, 2, 3 has 2 and 3, the last one 2008 to 2011 has 2010 and 2011.",
+    "diagnostic": {
+      "question": "Which step in counting the blocks needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Blocks",
+          "task": "503 blocks of four."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Two in each block."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the numbers in the set?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-17": {
+    "insight": "Which number must x be a multiple of?",
+    "check": "x = 1407 and y = 603: 4221 = 4221 and the sum is 2010.",
+    "diagnostic": {
+      "question": "Which step in seeing that x is a multiple of 7 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiples",
+          "task": "x = 7k and y = 3k."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "10k."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which values can x − y have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-19": {
+    "insight": "Subtract the sum up to n − 1.",
+    "check": "f(1) + f(2) = 1 + 7 = 8 = 2³.",
+    "diagnostic": {
+      "question": "Which step in getting one term from two sums needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract",
+          "task": "n³ − (n − 1)³."
+        },
+        "carelessness": {
+          "label": "Simplify",
+          "task": "3n² − 3n + 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which function belongs to the sums n² + n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-20": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Count how often each letter appears.",
+    "check": "20 · 3 = 60.",
+    "diagnostic": {
+      "question": "Which step in dividing by the arrangements of equal letters needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Letters",
+          "task": "3 P, 2 E and 1 R."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "720/12.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In how many of these are the three P next to each other?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-21": {
+    "insight": "Look at even and odd numbers n separately.",
+    "check": "9⁹ = 3¹⁸ is a square, and 3³ = 27 is not.",
+    "diagnostic": {
+      "question": "Which step in finding the odd numbers that work needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even n",
+          "task": "All 50 numbers."
+        },
+        "recognition": {
+          "label": "Odd n",
+          "task": "Only squares."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "50 + 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many of these n is nⁿ a cube?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-22": {
+    "practiceCard": "telescoping",
+    "insight": "Remove the roots from the denominators.",
+    "check": "S₃ = √4 − 1 = 1.",
+    "diagnostic": {
+      "question": "Which step in seeing what cancels needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rewrite",
+          "task": "√(k + 1) − √k."
+        },
+        "recognition": {
+          "label": "Cancel",
+          "task": "Sₙ = √(n + 1) − 1.",
+          "card": "telescoping"
+        },
+        "carelessness": {
+          "label": "Condition",
+          "task": "n + 1 is at least 101²."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest n with Sₙ at least 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-23": {
+    "practiceCard": "sfft",
+    "insight": "Give the denominators names.",
+    "check": "u = 2, v = 4022: 1/2 + 1/2 = 1.",
+    "diagnostic": {
+      "question": "Which step in removing the pair with a zero denominator needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Names",
+          "task": "1/u + 2011/v = 1."
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "(u − 1)(v − 2011) = 2011.",
+          "card": "sfft"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "u = v = 0 is not allowed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many solutions are there with 2013 in place of the 2011 in the numerator?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-24": {
+    "practiceCard": "binomial-theorem",
+    "insight": "From how many factors do we take x⁵?",
+    "check": "C(10, 7) = C(10, 3) = 10 · 9 · 8/6 = 120.",
+    "diagnostic": {
+      "question": "Which step in finding how many factors give x⁵ needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Power",
+          "task": "35 = 5 · 7."
+        },
+        "carelessness": {
+          "label": "Choose",
+          "task": "7 of 10 factors.",
+          "card": "binomial-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the coefficient of x³⁶?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-25": {
+    "practiceCard": "sum-of-two-squares",
+    "insight": "Which remainders do squares leave on division by 4?",
+    "check": "1, 4, 9, 16 leave 1, 0, 1, 0.",
+    "diagnostic": {
+      "question": "Which step in working with remainders on division by 4 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "They leave 0 or 1."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Never 3.",
+          "card": "sum-of-two-squares"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is 2010 a sum of two squares?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-26": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Write the sum with the number of terms.",
+    "check": "From −1004 to 1006 there are 2011 numbers.",
+    "diagnostic": {
+      "question": "Which step in allowing a negative first number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "k(2a + k − 1) = 4022.",
+          "card": "arithmetic-series"
+        },
+        "recognition": {
+          "label": "Divisor",
+          "task": "k = 2011."
+        },
+        "carelessness": {
+          "label": "First number",
+          "task": "2a = 2 − 2010."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write 2011 as a sum of 4022 consecutive integers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-27": {
+    "insight": "Divide the numerator by n + 1.",
+    "check": "2/1, 6/(−1), 6/3 and 18/(−3) are integers.",
+    "diagnostic": {
+      "question": "Which step in including the negative divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "The remainder is 3."
+        },
+        "carelessness": {
+          "label": "Divisors",
+          "task": "1, −1, 3 and −3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many n is (n² + 5)/(n + 1) an integer?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-30": {
+    "practiceCard": "herons-formula",
+    "insight": "What are the sides of the triangle?",
+    "check": "The triangle 13, 14, 15 has the height 12 over 14: 14 · 12/2 = 84.",
+    "diagnostic": {
+      "question": "Which step in seeing the radii in Heron's formula needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "13, 15 and 14."
+        },
+        "recognition": {
+          "label": "Heron",
+          "task": "s = 21 and the factors 6, 7, 8.",
+          "card": "herons-formula"
+        },
+        "carelessness": {
+          "label": "Root",
+          "task": "√7056."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius of the incircle of ABC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-33": {
+    "practiceCard": "sophie-germain",
+    "insight": "Factor the difference of squares.",
+    "check": "n = 1: 49 − 36 = 13. n = 3: 225 − 196 = 29.",
+    "diagnostic": {
+      "question": "Which step in factoring and using that one factor must be 1 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "(n² − 4n + 4)(n² + 4n + 8)."
+        },
+        "recognition": {
+          "label": "One factor",
+          "task": "(n − 2)² = 1."
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "13 and 29 are prime."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is N for n = 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-37": {
+    "practiceCard": "conditional-probability",
+    "insight": "How many leaking basements do you expect from each constructor?",
+    "check": "0.34 + 0.41 + 0.25 = 1.",
+    "diagnostic": {
+      "question": "Which step in dividing by all leaking basements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Leaks",
+          "task": "2, 2.4 and 1.5."
+        },
+        "carelessness": {
+          "label": "Share of A",
+          "task": "2 of 5.9.",
+          "card": "conditional-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for constructor B?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-39": {
+    "practiceCard": "complementary-counting",
+    "insight": "What is the probability of no double five?",
+    "check": "1 − 0.494 = 0.506.",
+    "diagnostic": {
+      "question": "Which step in using the opposite event needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Opposite",
+          "task": "No double five in n throws.",
+          "card": "complementary-counting"
+        },
+        "recognition": {
+          "label": "Condition",
+          "task": "(35/36)ⁿ is less than 0.5."
+        },
+        "carelessness": {
+          "label": "Calculate",
+          "task": "24 is not enough, 25 is."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many throws of one die are needed for a five with more than 0.5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-41": {
+    "practiceCard": "am-gm",
+    "insight": "Which brackets belong together?",
+    "check": "a = b = 2, c = d = 5: 4 · 4 · 10 · 10 = 1600.",
+    "diagnostic": {
+      "question": "Which step in pairing the brackets by the conditions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pair",
+          "task": "a with c and b with d."
+        },
+        "recognition": {
+          "label": "Multiply out",
+          "task": "20 + 5a + 2c."
+        },
+        "carelessness": {
+          "label": "Bound",
+          "task": "5a + 2c is at least 20.",
+          "card": "am-gm"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest value for ac = bd = 40?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-42": {
+    "practiceCard": "angle-addition",
+    "insight": "Take the tangent of the sum.",
+    "check": "x = 3: 71.57° + 9.46° = 81.03°, and arctan(6.333) is 81.03°.",
+    "diagnostic": {
+      "question": "Which step in checking that the sum is an acute angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Formula",
+          "task": "(tan α + tan β)/(1 − tan α tan β).",
+          "card": "angle-addition"
+        },
+        "recognition": {
+          "label": "Denominator",
+          "task": "1 − 1/2."
+        },
+        "carelessness": {
+          "label": "Range",
+          "task": "A positive tangent means an acute angle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which formula belongs to arctan x + arctan(1/x)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-44": {
+    "practiceCard": "fermats-little-theorem",
+    "insight": "Which remainder does k²⁰¹¹ leave?",
+    "check": "For 3: 1³ + 2³ = 9 is a multiple of 3.",
+    "diagnostic": {
+      "question": "Which step in replacing the powers by the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fermat",
+          "task": "k²⁰¹¹ becomes k.",
+          "card": "fermats-little-theorem"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "1005 · 2011."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder with the exponent 2010 in place of 2011?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-45": {
+    "insight": "What is the average of the vertices?",
+    "check": "23 · 26 = 598 and 27 · 22 = 594.",
+    "diagnostic": {
+      "question": "Which step in replacing the vertices by the center needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Center",
+          "task": "It is the average of the vertices."
+        },
+        "recognition": {
+          "label": "Sums",
+          "task": "503 · 26 and 503 · 22."
+        },
+        "carelessness": {
+          "label": "Insert",
+          "task": "503 · 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for f(P) = 23x − 27y + 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-columbus-state-tournament-46": {
+    "practiceCard": "symmetric-polynomial-strategies",
+    "insight": "Multiply the two given sums.",
+    "check": "81 = (10 + √19)(10 − √19).",
+    "diagnostic": {
+      "question": "Which step in seeing that x, y and z must be equal needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "√(100 − 19) = 9."
+        },
+        "recognition": {
+          "label": "Equal",
+          "task": "9 is the smallest possible value, so x = y = z.",
+          "card": "symmetric-polynomial-strategies"
+        },
+        "carelessness": {
+          "label": "Insert",
+          "task": "a = (10 + √19)/3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-3": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write the roots as fractions in the exponents.",
+    "check": "9/6 − 1 = 1/2 and 5/6 − 8/6 = −1/2.",
+    "diagnostic": {
+      "question": "Which step in subtracting the exponents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponents",
+          "task": "a¹ᐟ² · b⁻¹ᐟ².",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Insert",
+          "task": "√(π/√2)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which power of a/b is the sixth root of a⁹b⁵ divided by the cube root of a²b⁵?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-4": {
+    "practiceCard": "symmetric-polynomial-strategies",
+    "insight": "Square x + y and x − y.",
+    "check": "200 + 2 · 50 = 300 and 200 − 2 · 50 = 100.",
+    "diagnostic": {
+      "question": "Which step in finding both squares from the given numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "300 and 100.",
+          "card": "symmetric-polynomial-strategies"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x⁴ + y⁴?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-6": {
+    "insight": "Which number must stand in the given formula to get f(x)?",
+    "check": "f(3) = 3/2, and 27/18 = 3/2.",
+    "diagnostic": {
+      "question": "Which step in inserting x/3 and not 3x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Insert",
+          "task": "x/3 in place of x."
+        },
+        "carelessness": {
+          "label": "Simplify",
+          "task": "Multiply above and below by 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(x + 3)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-11": {
+    "insight": "Set the two expressions for y equal.",
+    "check": "x = 2: 4 = 8 − 4.",
+    "diagnostic": {
+      "question": "Which step in writing the equation as a square needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "(x − 2)² = k + 4."
+        },
+        "carelessness": {
+          "label": "One solution",
+          "task": "The right side is 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which k are there no solutions?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-12": {
+    "practiceCard": "percent-change",
+    "insight": "Write both changes as factors.",
+    "check": "x = 25, y = 20: 5/500 = 0.01.",
+    "diagnostic": {
+      "question": "Which step in writing percent changes as factors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors",
+          "task": "(1 + x/100)(1 − y/100) = 1.",
+          "card": "percent-change"
+        },
+        "recognition": {
+          "label": "Multiply out",
+          "task": "(x − y)/100 = xy/10,000."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "1/100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which y belongs to x = 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-13": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "Take out the smallest power.",
+    "check": "343 − 49 + 7 − 1 = 300.",
+    "diagnostic": {
+      "question": "Which step in taking out the smallest power needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "7⁸⁰⁴² · 300."
+        },
+        "carelessness": {
+          "label": "Two digits",
+          "task": "A multiple of 100 ends in 00."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the last two digits of 7⁸⁰⁴²?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-14": {
+    "practiceCard": "legendres-formula",
+    "insight": "Which prime factor decides?",
+    "check": "402/5 = 80 rest 2, 80/5 = 16, 16/5 = 3 rest 1.",
+    "diagnostic": {
+      "question": "Which step in counting the higher powers of 5 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor 5",
+          "task": "It is rarer than 2."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "402 + 80 + 16 + 3.",
+          "card": "legendres-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest n for which n! has exactly 501 zeros?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-15": {
+    "practiceCard": "sum-of-two-squares",
+    "insight": "What do squares leave on division by 3?",
+    "check": "2010 = 3 · 670, and 670 is not a multiple of 3.",
+    "diagnostic": {
+      "question": "Which step in choosing the right divisor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Remainders",
+          "task": "Squares leave 0 or 1."
+        },
+        "recognition": {
+          "label": "Both",
+          "task": "x and y are multiples of 3."
+        },
+        "carelessness": {
+          "label": "Contradiction",
+          "task": "9 does not divide 2010.",
+          "card": "sum-of-two-squares"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is 2009 a sum of two squares?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-16": {
+    "insight": "Which segment in a box is the longest?",
+    "check": "21² = 441, 7² = 49, 39² = 1521.",
+    "diagnostic": {
+      "question": "Which step in comparing the squares of the diagonals needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Longest segment",
+          "task": "The space diagonal."
+        },
+        "carelessness": {
+          "label": "Squares",
+          "task": "Four times 2010 and once 2011."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which of the boxes has the largest volume?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-22": {
+    "insight": "Write the k-th number with k.",
+    "check": "k = 49: 2058/49 = 42.",
+    "diagnostic": {
+      "question": "Which step in splitting the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "2009/k + 1."
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "2009 = 7² · 41."
+        },
+        "carelessness": {
+          "label": "Divisors",
+          "task": "3 · 2 = 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest integer in the set?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-24": {
+    "practiceCard": "telescoping",
+    "insight": "Write each bracket as one fraction.",
+    "check": "3/2 · 4/3 · 5/4 = 5/2.",
+    "diagnostic": {
+      "question": "Which step in seeing what cancels needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fractions",
+          "task": "(k + 1)/k."
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "2011 above and 2 below are left.",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is (1 − 1/2)(1 − 1/3) … (1 − 1/2010)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-25": {
+    "practiceCard": "apollonius-theorem",
+    "insight": "Is there a right angle in this triangle?",
+    "check": "The three squares add up to 3/4 of 9 + 16 + 25 = 50, which is 37.5.",
+    "diagnostic": {
+      "question": "Which step in finding the three right triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Medians to the legs",
+          "task": "13 and 73/4."
+        },
+        "recognition": {
+          "label": "Median to the hypotenuse",
+          "task": "25/4.",
+          "card": "apollonius-theorem"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "75/2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the squares of the medians in an equilateral triangle with the side 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-26": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "What are the diagonals of the large square?",
+    "check": "2.732²/2 is about 3.73.",
+    "diagnostic": {
+      "question": "Which step in calculating the area from the diagonals needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Diagonal",
+          "task": "1 + √3.",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Half of the square of the diagonal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio if the triangles point inward?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-28": {
+    "insight": "What do you know if the schools are open?",
+    "check": "A holiday without snow fits the statement, but not D.",
+    "diagnostic": {
+      "question": "Which step in telling the contrapositive from the converse needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Open schools",
+          "task": "Then there is no snow."
+        },
+        "carelessness": {
+          "label": "Others",
+          "task": "Schools can close for other reasons."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the contrapositive of “If a number ends in 0, it is a multiple of 5”?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-30": {
+    "practiceCard": "expected-value",
+    "insight": "What are the probabilities of a gain and of a loss?",
+    "check": "18/38 − 20/38 = −1/19.",
+    "diagnostic": {
+      "question": "Which step in counting the green numbers as a loss needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Probabilities",
+          "task": "18/38 and 20/38."
+        },
+        "carelessness": {
+          "label": "Expected value",
+          "task": "−2/38.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What do you lose on average in 100 games?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-32": {
+    "practiceCard": "telescoping",
+    "insight": "How does f change if the number grows by 2?",
+    "check": "f(3) = f(1) + 1 = 1 and f(5) = f(3) + 2 = 3.",
+    "diagnostic": {
+      "question": "Which step in adding all the differences needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Steps",
+          "task": "From 1, 3, 5, … to 2011.",
+          "card": "telescoping"
+        },
+        "recognition": {
+          "label": "Differences",
+          "task": "1, 2, 3, …, 1005."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "1005 · 1006/2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(−1)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-33": {
+    "practiceCard": "am-gm",
+    "insight": "What is the smallest value of x² + 1/x²?",
+    "check": "x = y = z = 1: 1 + 2 + 3 + 1 + 2 + 3 = 12.",
+    "diagnostic": {
+      "question": "Which step in seeing that 12 is the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bound",
+          "task": "x² + 1/x² is at least 2.",
+          "card": "am-gm"
+        },
+        "recognition": {
+          "label": "Together",
+          "task": "2 + 4 + 6 = 12."
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "Each number is 1 or −1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many triples are there with 11 in place of 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-36": {
+    "practiceCard": "telescoping",
+    "insight": "Factor the denominator.",
+    "check": "f(1) = 1/12 = 1/3 − 1/4.",
+    "diagnostic": {
+      "question": "Which step in writing each term as a difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Difference",
+          "task": "1/(x + 2) − 1/(x + 3)."
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "1/3 − 1/2013 is left.",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which number does the sum approach?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-38": {
+    "practiceCard": "law-of-cosines",
+    "insight": "Use the Law of Cosines at the angle A.",
+    "check": "1350 + 960 = 2310 and 1350 · 960 = 1,296,000.",
+    "diagnostic": {
+      "question": "Which step in choosing the acute triangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "x² − 2310x + 1,296,000 = 0.",
+          "card": "law-of-cosines"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "1350 and 960."
+        },
+        "carelessness": {
+          "label": "Acute",
+          "task": "x² must be more than 1,296,000."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which kind of triangle belongs to 960?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-39": {
+    "practiceCard": "euclidean-algorithm",
+    "insight": "Divide k² + 4 by k + 5.",
+    "check": "k = 24: 580/29 = 20.",
+    "diagnostic": {
+      "question": "Which step in finding the common factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "The remainder is 29.",
+          "card": "euclidean-algorithm"
+        },
+        "recognition": {
+          "label": "Condition",
+          "task": "29 divides k + 5."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "24, 53, …, 1996."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which k is the fraction itself an integer?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-40": {
+    "practiceCard": "angle-addition",
+    "insight": "Can the sum be 0 for all x?",
+    "check": "x = 0: sin 60° + sin 240° = 0.",
+    "diagnostic": {
+      "question": "Which step in seeing that a wave also has negative values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Opposite",
+          "task": "Angles that differ by π."
+        },
+        "recognition": {
+          "label": "Value",
+          "task": "π/3 + π."
+        },
+        "carelessness": {
+          "label": "Others",
+          "task": "A sine wave with negative values.",
+          "card": "angle-addition"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which a is sin x + cos(a + x) always 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-44": {
+    "practiceCard": "menelaus-theorem",
+    "insight": "Draw a parallel to BN through M.",
+    "check": "B = (0, 0), C = (4, 0), A = (0, 4): D = (1, 2) and N = (4/3, 8/3), so DN : DB = 1/3 : 1.",
+    "diagnostic": {
+      "question": "Which step in using the midpoint line twice needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parallel",
+          "task": "MK is half of BN."
+        },
+        "recognition": {
+          "label": "Again",
+          "task": "DN is half of MK."
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "1/4 to 3/4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In which ratio does N divide AC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-45": {
+    "practiceCard": "conditional-probability",
+    "insight": "Imagine 1000 people.",
+    "check": "9 + 99 = 108.",
+    "diagnostic": {
+      "question": "Which step in including the healthy people with a wrong result needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sick",
+          "task": "9 of 10 are found."
+        },
+        "recognition": {
+          "label": "Healthy",
+          "task": "99 of 990 get a wrong result."
+        },
+        "carelessness": {
+          "label": "Share",
+          "task": "9 of 108.",
+          "card": "conditional-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability if 10% of the population have the disease?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-47": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Factor the differences of squares.",
+    "check": "d = 501, c = 502, b = 503, a = 504: the sum is 2010.",
+    "diagnostic": {
+      "question": "Which step in comparing the two equations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Two differences of squares.",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "a = b + 1 and c = d + 1."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "d from 1 to 501."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the smallest and the largest value of a?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-48": {
+    "practiceCard": "inscribed-angle-theorem",
+    "insight": "Which circle has the central angle ADB?",
+    "check": "147² − 140² = 21,609 − 19,600 = 2009.",
+    "diagnostic": {
+      "question": "Which step in seeing that C lies on the circle around D needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Circle",
+          "task": "The center is D and the radius 147."
+        },
+        "recognition": {
+          "label": "Point C",
+          "task": "It sees AB under half the angle.",
+          "card": "inscribed-angle-theorem"
+        },
+        "carelessness": {
+          "label": "Chords",
+          "task": "7 · 287."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product if DE = 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-50": {
+    "insight": "Sort the terms by the powers of m.",
+    "check": "m = 0: y = 4x² + 4x + 2 gives 2 for x = −1. m = 2: 8 − 8 + 2 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the x that removes m needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sort",
+          "task": "m²(x² + x) − 4m(x + 1) + 4x² + 4x + 2."
+        },
+        "recognition": {
+          "label": "Remove m",
+          "task": "x = −1."
+        },
+        "carelessness": {
+          "label": "Point",
+          "task": "(−1, 2)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which point do all lines y = mx − 3m + 5 have in common?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-columbus-state-tournament-2": {
+    "practiceCard": "exponent-laws",
+    "insight": "Multiply above and below by the same power.",
+    "check": "x = 2 with small exponents: (1/2 − 1/8)/(1/4 − 1/16) = 0.375/0.1875 = 2.",
+    "diagnostic": {
+      "question": "Which step in choosing the right power needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "By x²⁰¹⁰.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "x² − 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value if all minus signs become plus signs?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-columbus-state-tournament-3": {
+    "practiceCard": "vietas-general",
+    "insight": "Multiply by both denominators.",
+    "check": "x = 9: 1/3 and 8/6 − 1 = 1/3. x = −1: −3 and −2 − 1 = −3.",
+    "diagnostic": {
+      "question": "Which step in checking that both solutions are allowed needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "By x(x − 3)."
+        },
+        "recognition": {
+          "label": "Quadratic",
+          "task": "x² − 8x − 9 = 0."
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "−9.",
+          "card": "vietas-general"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the solutions?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-columbus-state-tournament-8": {
+    "insight": "Calculate f(f(x)) first.",
+    "check": "x = 5: 1/4, then −4/3, then −3/7, and (2 − 5)/(10 − 3) = −3/7.",
+    "diagnostic": {
+      "question": "Which step in simplifying the double fractions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Twice",
+          "task": "(x − 1)/(2 − x)."
+        },
+        "carelessness": {
+          "label": "Three times",
+          "task": "(2 − x)/(2x − 3)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f applied four times?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-columbus-state-tournament-10": {
+    "practiceCard": "handshakes-diagonals",
+    "insight": "How many diagonals start at one vertex?",
+    "check": "A square: 4 · 1/2 = 2 diagonals.",
+    "diagnostic": {
+      "question": "Which step in not counting each diagonal twice needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One vertex",
+          "task": "12 − 3 = 9 diagonals."
+        },
+        "carelessness": {
+          "label": "Halve",
+          "task": "108/2.",
+          "card": "handshakes-diagonals"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which polygon has 35 diagonals?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-columbus-state-tournament-12": {
+    "practiceCard": "vietas-general",
+    "insight": "Which sums do the coefficients give?",
+    "check": "The roots 1, 2, 3 of x³ − 6x² + 11x − 6: 36 − 22 = 14 = 1 + 4 + 9.",
+    "diagnostic": {
+      "question": "Which step in getting the squares from the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coefficients",
+          "task": "Sum −k and pairs h.",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "Square",
+          "task": "k² − 2h."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 1/a + 1/b + 1/c?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-columbus-state-tournament-13": {
+    "insight": "Look at the straight parts and the arcs separately.",
+    "check": "31 + 12.57 = 43.57 is more than 31.",
+    "diagnostic": {
+      "question": "Which step in seeing that the arcs make a full circle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Straight parts",
+          "task": "31."
+        },
+        "carelessness": {
+          "label": "Arcs",
+          "task": "One circle with the radius 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is the belt around four such circles at the corners of a square with the side 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-columbus-state-tournament-14": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Factor each difference of squares.",
+    "check": "5² − 4² + 3² − 2² = 14 = 2 + 3 + 4 + 5.",
+    "diagnostic": {
+      "question": "Which step in turning the squares into a simple sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "2009 + 2008 and so on.",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "1004 · 2011."
+        },
+        "carelessness": {
+          "label": "Factor",
+          "task": "Only 2² is in it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 10² − 9² + 8² − 7² + … + 2² − 1²?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-columbus-state-tournament-15": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "Insert x = 1 and x = −1.",
+    "check": "(x + 1)²(x − 1) = x³ + x² − x − 1.",
+    "diagnostic": {
+      "question": "Which step in factoring the polynomial needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Insert",
+          "task": "2A + B + C = 0 and C = B."
+        },
+        "recognition": {
+          "label": "Coefficients",
+          "task": "B = C = −A."
+        },
+        "carelessness": {
+          "label": "Factor",
+          "task": "A(x + 1)²(x − 1).",
+          "card": "factor-remainder-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the double root if the second coefficient is −A?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-columbus-state-tournament-16": {
+    "practiceCard": "digit-sum-carries",
+    "insight": "Split 1001 into 1000 + 1.",
+    "check": "1001 · 1111 = 1,112,111 with the digit sum 8 = 2 · 4.",
+    "diagnostic": {
+      "question": "Which step in seeing that nothing is carried needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "1000M + M."
+        },
+        "recognition": {
+          "label": "No carry",
+          "task": "The digits are 1 or 2.",
+          "card": "digit-sum-carries"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "1111 + 1111."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the digit sum of 999 · M?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-columbus-state-tournament-18": {
+    "practiceCard": "binomial-theorem",
+    "insight": "How often must we take the second term?",
+    "check": "1 − 1004 = −1003.",
+    "diagnostic": {
+      "question": "Which step in finding the exponent of a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponent",
+          "task": "2009 − 3k/2."
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "k = 2008."
+        },
+        "carelessness": {
+          "label": "Coefficient",
+          "task": "C(2009, 2008) with a plus sign.",
+          "card": "binomial-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is there a term without a?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-columbus-state-tournament-20": {
+    "practiceCard": "inverse-trig-identities",
+    "insight": "Which values does 3x − 1 take?",
+    "check": "x = 2/3: cos⁻¹ 1 = 0 gives 1. x = 0: cos⁻¹(−1) = π gives 4.",
+    "diagnostic": {
+      "question": "Which step in going from the inside to the outside needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Inside",
+          "task": "From −1 to 1."
+        },
+        "recognition": {
+          "label": "Inverse cosine",
+          "task": "From 0 to π.",
+          "card": "inverse-trig-identities"
+        },
+        "carelessness": {
+          "label": "Outside",
+          "task": "From 1 to 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the range with sin⁻¹ in place of cos⁻¹?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-columbus-state-tournament-22": {
+    "practiceCard": "polar-coordinates",
+    "insight": "Write the cosecant with a sine.",
+    "check": "θ = 90°: r = 1/sin 150° = 2, the point (0, 2).",
+    "diagnostic": {
+      "question": "Which step in using the sum formula needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sine",
+          "task": "r sin(θ + π/3) = 1."
+        },
+        "recognition": {
+          "label": "Expand",
+          "task": "y/2 + √3x/2 = 1."
+        },
+        "carelessness": {
+          "label": "Replace",
+          "task": "x = r cos θ and y = r sin θ.",
+          "card": "polar-coordinates"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which line is r = sec θ?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
