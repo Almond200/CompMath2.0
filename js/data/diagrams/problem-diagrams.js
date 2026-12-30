@@ -13867,4 +13867,21 @@
     const A = [0, 0], B = [10, 0], C = lineInt(A, onC(A, 1, 60), B, onC(B, 1, 132)), I = incenterOf(A, B, C);
     return planeFig({ pts: { A, B, C, I }, polys: [["A B C", DIM, ACCS]], segs: [["A", "I", GLD, 1.8], ["B", "I", GLD, 1.8], ["C", "I", FNT, 1.5, "5 4"]], place: { A: [-10, 10], B: [10, 10], C: [0, -10], I: [12, -7] }, cap: "In the triangle AIB the angles at A and B are half of 60° and half of 48°.", ok: eq(Math.acos(((A[0] - I[0]) * (B[0] - I[0]) + (A[1] - I[1]) * (B[1] - I[1])) / dist(A, I) / dist(B, I)) * 180 / Math.PI, 126) }, 360, 330, 24);
   })();
+
+  PROB["2026-mathcounts-chapter-sprint-20"] = (() => {
+    const M = [0, 0], A = [-10, 0], B = [0, 3], C = [10, 0], D = [0, -3];
+    return planeFig({ pts: { A, B, C, D, M }, quiet: ["A", "B", "C", "D", "M"], polys: [["A B C D", DIM, ACCS]], segs: [["A", "C", FNT, 1.5], ["B", "D", FNT, 1.5], ["B", "C", GLD, 2.2]], right: [["M", "C", "B"]], lens: [["M", "B", "3", 1, 11], ["M", "C", "10", -1, 13]], ok: eq(dist(B, C) ** 2, 109) }, 400, 170, 24);
+  })();
+  PROB["2026-mathcounts-chapter-sprint-28"] = (() => {
+    const s = 1, P = [0.5, 0.5], Q = [-0.5, 0.5], R = [-0.5, -0.5], S = [0.5, -0.5], h = 0.5 + Math.sqrt(3) / 2, r = v => rotv(v, Math.PI / 4), A = r([0, h]), B = r([h, 0]), C = r([0, -h]), D = r([-h, 0]), [p, q, t, u] = [P, Q, R, S].map(r);
+    return planeFig({ pts: { A, B, C, D, p, q, t, u }, quiet: ["p", "q", "t", "u"], polys: [["A B C D", DIM, "none"], ["A p q", DIM, ACCS], ["B p u", DIM, ACCS], ["C u t", DIM, ACCS], ["D t q", DIM, ACCS]], segs: [["B", "D", GLD, 1.8, "5 4"]], cap: "The diagonal: two heights of 5√3 and the side 10 of the inner square", ok: eq(dist(B, D), 1 + Math.sqrt(3)) && eq(dist(A, B), dist(B, C)) }, 320, 330, 26);
+  })();
+  PROB["2026-mathcounts-state-sprint-19"] = (() => {
+    const O = [0, 0], [A, B, C, D, E, F] = [240, 180, 120, 60, 0, 300].map(d => onC(O, 2, d)), P = mid(A, B), Q = mid(C, D), R = mid(E, F);
+    return planeFig({ pts: { A, B, C, D, E, F, P, Q, R }, polys: [["A B C D E F", DIM, "none"], ["P Q R", ACC, ACCS]], segs: [["B", "C", GLD, 2.2], ["A", "D", GLD, 1.8, "5 4"]], cap: "PQ is the average of BC = 2 and AD = 4.", ok: eq(dist(P, Q), 3) && eq(dist(Q, R), 3) }, 330, 330, 26);
+  })();
+  PROB["2026-mathcounts-state-sprint-26"] = (() => {
+    const O = [0, 0], r = 2 * Math.SQRT2, A = [-2, 2], B = [2, 2], C = [2, -2], D = [-2, -2], M = [0, r], N = [0, -r], H = [0, 2];
+    return planeFig({ pts: { A, B, C, D, M, N, H }, quiet: ["H"], circles: [[O, r, FNT, 1.6]], polys: [["A B C D", DIM, "none"], ["M A N", ACC, ACCS]], right: [["A", "M", "N"]], lens: [["A", "H", "2", -1, 11]], ok: eq(dist(A, M) * dist(A, N), 8 * Math.SQRT2) }, 320, 330, 26);
+  })();
 })();

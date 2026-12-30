@@ -366519,6 +366519,2086 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     }
   },
+  "2026-mathcounts-chapter-sprint-1": {
+    "insight": "Which operation comes first in the second bracket?",
+    "check": "7 · 2 = 14 and 12 + 2 = 14.",
+    "diagnostic": {
+      "question": "Which step in multiplying before adding needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First bracket",
+          "task": "14."
+        },
+        "carelessness": {
+          "label": "Second bracket",
+          "task": "Multiply first, then add."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value of (7 × 2) − 3 × (4 + 2)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-2": {
+    "insight": "How many more does each classmate get?",
+    "check": "25 − 15 = 10.",
+    "diagnostic": {
+      "question": "Which step in comparing the two plans needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One classmate",
+          "task": "2 more."
+        },
+        "carelessness": {
+          "label": "All",
+          "task": "5 times 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many more are needed if a sixth classmate comes, too?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-3": {
+    "insight": "Which digits are prime?",
+    "check": "The digits 2 and 5 are prime.",
+    "diagnostic": {
+      "question": "Which step in knowing that 1 is not a prime number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Prime digits",
+          "task": "2, 3, 5 and 7."
+        },
+        "carelessness": {
+          "label": "Squares",
+          "task": "1, 4, 9, 16, 25."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which is the next such square?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-4": {
+    "practiceCard": "parallel-exterior-angles",
+    "insight": "Find each of the two angles.",
+    "check": "x is the exterior angle: 90° + 30° = 120°.",
+    "diagnostic": {
+      "question": "Which step in using the straight line and the angle sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Straight line",
+          "task": "x = 180° − 60°."
+        },
+        "recognition": {
+          "label": "Triangle",
+          "task": "y = 90° − 60°.",
+          "card": "parallel-exterior-angles"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "120° + 30°."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x + y if 60° is replaced by another angle z?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-5": {
+    "practiceCard": "figure-symmetries",
+    "insight": "What does such a line meet on the other side?",
+    "check": "A regular octagon has 8 lines of symmetry in total: 4 + 4.",
+    "diagnostic": {
+      "question": "Which step in not counting each line twice needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Opposite vertices",
+          "task": "One line for each pair.",
+          "card": "figure-symmetries"
+        },
+        "carelessness": {
+          "label": "Pairs",
+          "task": "8/2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many such lines does a regular pentagon have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-6": {
+    "insight": "Which number is x and which is y?",
+    "check": "The example: 2 · 4 + 3 · 1 = 11.",
+    "diagnostic": {
+      "question": "Which step in keeping the order of the two numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Insert",
+          "task": "x = 2 and y = 3."
+        },
+        "carelessness": {
+          "label": "Calculate",
+          "task": "4 + 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 3 # 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-7": {
+    "insight": "Find the other side of the rectangle.",
+    "check": "4 · 32 = 128 = 2 · 64.",
+    "diagnostic": {
+      "question": "Which step in finding the missing side from the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Area",
+          "task": "2 · 64 = 128."
+        },
+        "recognition": {
+          "label": "Other side",
+          "task": "128/4 = 32."
+        },
+        "carelessness": {
+          "label": "Perimeter",
+          "task": "Twice the sum."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest perimeter of a rectangle with this area and whole sides?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-8": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Take out the factor 3.",
+    "check": "(3 + 24) · 4 = 108.",
+    "diagnostic": {
+      "question": "Which step in finding the last multiple needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Last one",
+          "task": "24 = 3 · 8."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "3 · 36.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the numbers that are not multiples of 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-9": {
+    "insight": "Which side is the hypotenuse?",
+    "check": "In sixths the sides are 21, 20 and 29: 441 + 400 = 841.",
+    "diagnostic": {
+      "question": "Which step in choosing the two legs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Hypotenuse",
+          "task": "The longest side, 29/6."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Half of the product of the legs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is the altitude to the hypotenuse?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-10": {
+    "insight": "What are the two radii?",
+    "check": "5² − 3² = 16.",
+    "diagnostic": {
+      "question": "Which step in using radii and not diameters needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Radii",
+          "task": "5 and 3."
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "25π − 9π."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the diameter of a circle with the same area as the ring?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-11": {
+    "practiceCard": "age-problems",
+    "insight": "What stays the same when both get older?",
+    "check": "In 19 years they are 50 and 25.",
+    "diagnostic": {
+      "question": "Which step in using the difference of the ages needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Difference",
+          "task": "25 years.",
+          "card": "age-problems"
+        },
+        "carelessness": {
+          "label": "Then",
+          "task": "Madison is 25."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "When will Madison's age be two thirds of her mother's age?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-12": {
+    "practiceCard": "percent-change",
+    "insight": "What percent of x is 15?",
+    "check": "x = 75: 60 is 80% of 75, and 90 is 120% of 75.",
+    "diagnostic": {
+      "question": "Which step in seeing 15 as a percent of x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Part",
+          "task": "15 is 20% of x.",
+          "card": "percent-change"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "100% + 20%."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What percent of x + 15 is x − 15?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-13": {
+    "insight": "After how many hours does Carl's pay 250 dollars?",
+    "check": "150 + 4 · 25 = 250.",
+    "diagnostic": {
+      "question": "Which step in splitting the pay at Carl's into two parts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First hours",
+          "task": "150 dollars for 10 hours."
+        },
+        "recognition": {
+          "label": "The rest",
+          "task": "100 dollars in 4 hours."
+        },
+        "carelessness": {
+          "label": "Bertha",
+          "task": "14 · 20."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many hours do Bertha's and Carl's pay the same?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-14": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Compare the sides first.",
+    "check": "625/5625 = 1/9.",
+    "diagnostic": {
+      "question": "Which step in squaring the ratio of the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "1 : 3."
+        },
+        "carelessness": {
+          "label": "Areas",
+          "task": "1 : 9.",
+          "card": "similar-figures-ratios"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio of the perimeters?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-15": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "How much has he turned after the whole way?",
+    "check": "24 · 15° = 360°.",
+    "diagnostic": {
+      "question": "Which step in using that all turns add up to 360° needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Shape",
+          "task": "A regular polygon."
+        },
+        "recognition": {
+          "label": "Turns",
+          "task": "Together 360°.",
+          "card": "polygon-angle-sums"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "360/15."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is an interior angle of this polygon?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-16": {
+    "insight": "How much do the pies bring?",
+    "check": "200 · 12 = 2400.",
+    "diagnostic": {
+      "question": "Which step in using that both incomes are equal needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pies",
+          "task": "2400 dollars."
+        },
+        "carelessness": {
+          "label": "Cakes",
+          "task": "2400/12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many cakes does he sell if a cake costs 15 dollars?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-17": {
+    "insight": "Can the two sides be neighbors?",
+    "check": "10 + 3 + 10 + 3 = 26.",
+    "diagnostic": {
+      "question": "Which step in deciding which two sides are meant needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Neighbors",
+          "task": "They have the sum 13."
+        },
+        "recognition": {
+          "label": "Opposite sides",
+          "task": "10 each."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "10 · 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area if two sides have the sum 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-18": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Which sets of three digits have the product 18?",
+    "check": "233, 323 and 332.",
+    "diagnostic": {
+      "question": "Which step in finding all sets of digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sets",
+          "task": "1, 2, 9 and 1, 3, 6 and 2, 3, 3."
+        },
+        "carelessness": {
+          "label": "Arrange",
+          "task": "6 + 6 + 3.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many three-digit integers have the digit product 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-19": {
+    "practiceCard": "arithmetic-series",
+    "insight": "How large is one step?",
+    "check": "After 17 steps the term is 0.5, after 18 steps −1.",
+    "diagnostic": {
+      "question": "Which step in counting the first term, too needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Step",
+          "task": "−30/20 = −1.5."
+        },
+        "recognition": {
+          "label": "Condition",
+          "task": "k is at most 17."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "From 0 to 17.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the positive terms?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-20": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Find the other diagonal first.",
+    "check": "6 · 20/2 = 60.",
+    "diagnostic": {
+      "question": "Which step in using half of each diagonal needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Diagonals",
+          "task": "6 and 20."
+        },
+        "recognition": {
+          "label": "Triangle",
+          "task": "Legs 3 and 10."
+        },
+        "carelessness": {
+          "label": "Side",
+          "task": "√(9 + 100).",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far apart are two opposite sides?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-21": {
+    "practiceCard": "complementary-counting",
+    "insight": "What is the opposite?",
+    "check": "30/32 = 15/16.",
+    "diagnostic": {
+      "question": "Which step in counting the opposite needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Opposite",
+          "task": "The results alternate.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "2 of 32."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for ten tosses?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-22": {
+    "insight": "What do the two rides have in common?",
+    "check": "6 floors take 10 seconds, so the start takes 5 seconds; 33 floors take 55 seconds, and 55 + 5 = 60.",
+    "diagnostic": {
+      "question": "Which step in comparing the two rides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Floors",
+          "task": "6 and 33."
+        },
+        "recognition": {
+          "label": "Difference",
+          "task": "27 floors in 45 seconds."
+        },
+        "carelessness": {
+          "label": "Speed",
+          "task": "27/45."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long does the elevator need to start?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-23": {
+    "insight": "How many choices does each friend have?",
+    "check": "5 + 10 + 10 + 5 = 30.",
+    "diagnostic": {
+      "question": "Which step in taking away the cases with an empty group needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choices",
+          "task": "2 for each friend."
+        },
+        "carelessness": {
+          "label": "Not allowed",
+          "task": "2 cases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In how many ways can they form two groups without names?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-24": {
+    "practiceCard": "sfft",
+    "insight": "Clear the denominators and factor.",
+    "check": "1/2 + 1/6 = 2/3 and 1/3 + 1/3 = 2/3.",
+    "diagnostic": {
+      "question": "Which step in factoring with a number in front of ab needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Clear",
+          "task": "3a + 3b = 2ab."
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "(2a − 3)(2b − 3) = 9.",
+          "card": "sfft"
+        },
+        "carelessness": {
+          "label": "Products",
+          "task": "12 and 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which positive integers satisfy 1/a + 1/b = 3/5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-25": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Who is counted twice?",
+    "check": "51 + 34 − 3 + 20 = 102.",
+    "diagnostic": {
+      "question": "Which step in subtracting the students who play both needs practice?",
+      "choices": {
+        "starting": {
+          "label": "At least one",
+          "task": "n/2 + n/3 − 3.",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "n/6 = 17."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many students play only the piano?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-26": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Which sums do the coefficients give?",
+    "check": "The solutions are 2/3 and −5/2: the sum is −11/6 and the product −5/3.",
+    "diagnostic": {
+      "question": "Which step in keeping the signs right needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum and product",
+          "task": "−11/6 and −10/6.",
+          "card": "vietas-quadratic"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Minus a negative number."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is (1 − a)(1 − b)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-27": {
+    "practiceCard": "grid-paths",
+    "insight": "What must happen after the first jump?",
+    "check": "From (1, 1) to (3, 3) there are C(2, 1) = 2 paths.",
+    "diagnostic": {
+      "question": "Which step in seeing that two jumps belong together needs practice?",
+      "choices": {
+        "starting": {
+          "label": "After one jump",
+          "task": "The direction cannot change."
+        },
+        "recognition": {
+          "label": "Double jumps",
+          "task": "5 up and 5 to the right."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "C(10, 5).",
+          "card": "grid-paths"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many paths lead from (1, 1) to (12, 11)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-28": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "How long is a side of the inner square?",
+    "check": "200 + 173.2 = 373.2, and the diagonal 27.32 gives 27.32²/2 = 373.2.",
+    "diagnostic": {
+      "question": "Which step in finding the diagonal of the large square needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Inner square",
+          "task": "The side is 10.",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "Diagonal",
+          "task": "Two heights and the side."
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "The shaded part cancels."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How large is one of the four unshaded triangles at the sides of ABCD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-29": {
+    "practiceCard": "complementary-counting",
+    "insight": "How many equal digits are needed for each length?",
+    "check": "2022 has three digits 2, and 2010 has two digits 0.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers with different digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Short numbers",
+          "task": "9 and 90, all of them."
+        },
+        "recognition": {
+          "label": "Longer numbers",
+          "task": "At least two equal digits.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "The end",
+          "task": "2000 to 2026 gives 20."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many integers up to 9999 have a dominant digit?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-sprint-30": {
+    "insight": "Square twice.",
+    "check": "x is about 1.133: the two roots are about 1.532 and 0.468, together 2.",
+    "diagnostic": {
+      "question": "Which step in isolating the root before squaring again needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First square",
+          "task": "√(x⁴ − x) = 2 − x²."
+        },
+        "recognition": {
+          "label": "Second square",
+          "task": "4x² − x − 4 = 0."
+        },
+        "carelessness": {
+          "label": "Sign",
+          "task": "x is not negative."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x if the right side is 4 in place of 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-target-1": {
+    "practiceCard": "percent-change",
+    "insight": "What percent of the full price are both copies together?",
+    "check": "15 + 12 = 27.",
+    "diagnostic": {
+      "question": "Which step in writing both prices with the full price needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Together",
+          "task": "180%.",
+          "card": "percent-change"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "27/1.8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the full price if the sale takes 25% off and he pays 28 dollars?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-target-2": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "How often are the children who like all three counted?",
+    "check": "Only two flavors: 2, 4 and 1 children; 14 + 7 + 3 = 24.",
+    "diagnostic": {
+      "question": "Which step in counting the middle part the right number of times needs practice?",
+      "choices": {
+        "starting": {
+          "label": "At least two",
+          "task": "24 − 14 = 10."
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "16 counts the middle three times.",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "16 − 2x = 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many children like chocolate?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-target-3": {
+    "insight": "What do all the shaded triangles have in common?",
+    "check": "The shaded part is half of the small rectangle with the area 16.",
+    "diagnostic": {
+      "question": "Which step in adding the bases of the triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangles",
+          "task": "Equal heights, bases with the sum 8."
+        },
+        "recognition": {
+          "label": "Shaded",
+          "task": "8."
+        },
+        "carelessness": {
+          "label": "Whole",
+          "task": "10 · 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which fraction of the whole is the lower right rectangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-target-4": {
+    "practiceCard": "complementary-counting",
+    "insight": "Count the ways that need too much paint.",
+    "check": "2 + 2 walls: 3 · 6 = 18 ways. 2 + 1 + 1: 3 · 12 = 36 ways. Together 54.",
+    "diagnostic": {
+      "question": "Which step in finding all cases that are not allowed needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "81 ways.",
+          "card": "complementary-counting"
+        },
+        "recognition": {
+          "label": "Four equal walls",
+          "task": "3 ways."
+        },
+        "carelessness": {
+          "label": "Three equal walls",
+          "task": "24 ways."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways use all three colors?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-target-5": {
+    "practiceCard": "stars-and-bars",
+    "insight": "How much is missing from the largest sum?",
+    "check": "8, 8, 4: 3 ways; 8, 7, 5: 6 ways; 8, 6, 6: 3 ways; 7, 7, 6: 3 ways.",
+    "diagnostic": {
+      "question": "Which step in counting what is missing instead of the rolls needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Missing",
+          "task": "24 − 20 = 4."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "C(6, 2).",
+          "card": "stars-and-bars"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for the sum 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-target-6": {
+    "insight": "Look at one of the four right triangles.",
+    "check": "x is about 0.447: the diagonals 0.894 and 1.789 give 0.894 · 1.789/2 = 0.8.",
+    "diagnostic": {
+      "question": "Which step in writing both legs with one letter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Side",
+          "task": "1 inch."
+        },
+        "recognition": {
+          "label": "Triangle",
+          "task": "5x² = 1."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "4x²."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area if one diagonal is three times as long as the other?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-target-7": {
+    "practiceCard": "average-speed",
+    "insight": "What are the whole way and the whole time?",
+    "check": "1480/18.5 = 80 km per hour, and 80/3.6 is about 22.2.",
+    "diagnostic": {
+      "question": "Which step in changing the units needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Whole way and time",
+          "task": "1480 km in 18.5 hours.",
+          "card": "average-speed"
+        },
+        "carelessness": {
+          "label": "Units",
+          "task": "Divide km per hour by 3.6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What was the average speed on the way there?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-chapter-target-8": {
+    "practiceCard": "circular-permutations",
+    "insight": "What does the fixed seat of the chair change?",
+    "check": "Exactly none: 720 − 288 − 144 − 48 = 240 ways.",
+    "diagnostic": {
+      "question": "Which step in counting the seatings with exactly two pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Row",
+          "task": "Six seats in a row.",
+          "card": "circular-permutations"
+        },
+        "recognition": {
+          "label": "Blocks",
+          "task": "240, 96 and 48."
+        },
+        "carelessness": {
+          "label": "Exactly one",
+          "task": "720 − 288 − 144.",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In how many ways does no pair sit together?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-1": {
+    "insight": "Compare the areas first.",
+    "check": "25 · 3 = 75 and 20 · 2 = 40.",
+    "diagnostic": {
+      "question": "Which step in checking that the plots really fit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Areas",
+          "task": "3000/6 = 500."
+        },
+        "carelessness": {
+          "label": "Fit",
+          "task": "25 in a row and 20 rows."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many plots of 4 by 3 feet fit into the field?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-2": {
+    "insight": "On which days are the two clubs that he already has?",
+    "check": "Three days are left.",
+    "diagnostic": {
+      "question": "Which step in leaving out both days that are taken needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Taken days",
+          "task": "Monday and Wednesday."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "6 + 3 + 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In how many ways can he choose two more clubs on different days?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-3": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Do not calculate the squares.",
+    "check": "841 − 289 = 552 = 8 · 3 · 23.",
+    "diagnostic": {
+      "question": "Which step in factoring the difference of squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "12 · 46.",
+          "card": "difference-of-squares"
+        },
+        "carelessness": {
+          "label": "Primes",
+          "task": "2, 3 and 23, each once."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 31² − 15²."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-4": {
+    "insight": "Work backward from the end.",
+    "check": "50 − 2 = 48 and 48/2 = 24.",
+    "diagnostic": {
+      "question": "Which step in reversing the steps in the right order needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Before giving",
+          "task": "48."
+        },
+        "carelessness": {
+          "label": "Before eating",
+          "task": "50."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many did she have if she gave a third of the leftover candies away?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-5": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Factor the second equation.",
+    "check": "x = 4 and y = 1: 16 − 1 = 15.",
+    "diagnostic": {
+      "question": "Which step in finding x − y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "x − y = 3.",
+          "card": "difference-of-squares"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "2x = 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x if x² − y² = 35?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-6": {
+    "practiceCard": "absolute-value-rules",
+    "insight": "Write the condition with the larger and the smaller number.",
+    "check": "5 + 4 = 9 and 5 − 4 = 1: the difference is 8.",
+    "diagnostic": {
+      "question": "Which step in finding the smaller number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "a + b = a − b + 8.",
+          "card": "absolute-value-rules"
+        },
+        "recognition": {
+          "label": "Smaller number",
+          "task": "4."
+        },
+        "carelessness": {
+          "label": "Different",
+          "task": "The larger one is at least 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest sum if “8 more” becomes “7 more”?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-7": {
+    "insight": "Which part of an hour are three minutes?",
+    "check": "20 · 2.75 = 55.",
+    "diagnostic": {
+      "question": "Which step in changing minutes into hours needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Time",
+          "task": "1/20 of an hour."
+        },
+        "carelessness": {
+          "label": "Way",
+          "task": "55/20."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long does he need for 11 miles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-8": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "How does the amount of dough grow with the diameter?",
+    "check": "25π for 10 ounces, 64π for 25.6 ounces.",
+    "diagnostic": {
+      "question": "Which step in squaring the ratio of the diameters needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ratio",
+          "task": "1.6."
+        },
+        "carelessness": {
+          "label": "Areas",
+          "task": "2.56.",
+          "card": "similar-figures-ratios"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the diameter of a cookie from 40 ounces?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-9": {
+    "practiceCard": "mean-median-mode",
+    "insight": "Which two numbers are in the middle?",
+    "check": "1 + 1 + 2 + 3 + 5 + 8 + 13 + 21 + 34 + 55 = 143.",
+    "diagnostic": {
+      "question": "Which step in finding the median of ten numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Mean",
+          "task": "14.3.",
+          "card": "mean-median-mode"
+        },
+        "recognition": {
+          "label": "Median",
+          "task": "Between 5 and 8."
+        },
+        "carelessness": {
+          "label": "Mode",
+          "task": "1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for the first 11 numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-10": {
+    "practiceCard": "digit-sum-carries",
+    "insight": "Write the condition with the two digits.",
+    "check": "47 = 11 + 36.",
+    "diagnostic": {
+      "question": "Which step in seeing that the last digit cancels needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "10a + b = a + b + 36."
+        },
+        "recognition": {
+          "label": "First digit",
+          "task": "4."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "40 to 49."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many three-digit integers are 207 more than the sum of their digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-11": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "Which remainders do the powers of 3 leave?",
+    "check": "3³ = 27 = 5 · 5 + 2.",
+    "diagnostic": {
+      "question": "Which step in finding the cycle of the remainders needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base",
+          "task": "23 leaves 3."
+        },
+        "recognition": {
+          "label": "Cycle",
+          "task": "3, 4, 2, 1.",
+          "card": "last-digit-patterns"
+        },
+        "carelessness": {
+          "label": "Exponent",
+          "task": "23 leaves 3 on division by 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the last digit of 23²³?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-12": {
+    "insight": "Take out x.",
+    "check": "16 + 8 + 4 + 2 = 30.",
+    "diagnostic": {
+      "question": "Which step in adding the fractions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "15/8."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "30 · 8/15."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x if the sum on the left goes on forever?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-13": {
+    "insight": "Where does the line meet the two axes?",
+    "check": "2 · 3 + 0 = 6 and 0 + 6 = 6.",
+    "diagnostic": {
+      "question": "Which step in finding the two points on the axes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Axes",
+          "task": "(0, 6) and (3, 0)."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Half of 6 · 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area with 10 in place of 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-14": {
+    "insight": "How far apart are the two bounds?",
+    "check": "n = 8: 4 and 4.8. n = 6: 3 and 3.6.",
+    "diagnostic": {
+      "question": "Which step in finding from where on there is always an integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distance",
+          "task": "n/10."
+        },
+        "recognition": {
+          "label": "Large n",
+          "task": "Above 10 there is always an integer."
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Only 7 and 9 fail from 1 to 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many n are there for one half and two thirds?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-15": {
+    "insight": "Multiply out the new area.",
+    "check": "l = 30, w = 2: 28 · 6 = 168, which is less.",
+    "diagnostic": {
+      "question": "Which step in seeing which side should be long needs practice?",
+      "choices": {
+        "starting": {
+          "label": "New area",
+          "task": "52 + 4l − 2w."
+        },
+        "carelessness": {
+          "label": "Extreme case",
+          "task": "60 by 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible new area?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-16": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Which side can be the base?",
+    "check": "576 = 24², and 10, 24, 26 is a right triangle.",
+    "diagnostic": {
+      "question": "Which step in looking at both triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Altitude",
+          "task": "It halves the base.",
+          "card": "isosceles-triangle"
+        },
+        "recognition": {
+          "label": "Base 26",
+          "task": "400 − 169.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Base 20",
+          "task": "676 − 100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the areas of the two triangles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-17": {
+    "practiceCard": "complementary-counting",
+    "insight": "When does Fry serve a fourth time?",
+    "check": "With four points to win, the game has at most 7 points.",
+    "diagnostic": {
+      "question": "Which step in finding the score that leads to a seventh point needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Opposite",
+          "task": "A fourth serve means a seventh point.",
+          "card": "complementary-counting"
+        },
+        "recognition": {
+          "label": "Score",
+          "task": "3 : 3 after six points."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Four cases for k."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the game has exactly 4 points?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-18": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write 36 as a power of 6.",
+    "check": "36⁴ = 6⁸.",
+    "diagnostic": {
+      "question": "Which step in writing both sides with the same base needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base 6",
+          "task": "The exponent is 2x + 2.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "2x + 2 = 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve 27^(x + 1) = 9⁶."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-19": {
+    "insight": "How long is PQ?",
+    "check": "The areas are 9√3/4 = 3.897 and 6√3 = 10.392.",
+    "diagnostic": {
+      "question": "Which step in finding the side of the inner triangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Trapezoid",
+          "task": "PQ = (2 + 4)/2."
+        },
+        "recognition": {
+          "label": "Hexagon",
+          "task": "Six triangles with the side 2."
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "9/24."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which percent do you get if P, Q, R are the vertices A, C, E?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-20": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Treat PRO as one thing.",
+    "check": "PROBABILITY has 11 letters, and 11 − 3 + 1 = 9.",
+    "diagnostic": {
+      "question": "Which step in seeing which letters are still double needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Block",
+          "task": "9 things."
+        },
+        "carelessness": {
+          "label": "Double letters",
+          "task": "B and I, so divide by 4.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many arrangements contain BAB as a block?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-21": {
+    "insight": "Who can leave first?",
+    "check": "With 2 students every order is good: 2/2. With 3 students 4 of 6.",
+    "diagnostic": {
+      "question": "Which step in counting the good orders step by step needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Each step",
+          "task": "Only the two at the ends can go."
+        },
+        "recognition": {
+          "label": "Good orders",
+          "task": "2⁵."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "By 720."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability with an aisle at only one end?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-22": {
+    "practiceCard": "complementary-counting",
+    "insight": "Look at the sets with 0 and without 0 separately.",
+    "check": "2018 belongs to the set 0, 1, 2, 8.",
+    "diagnostic": {
+      "question": "Which step in listing all sets of digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sets with 0",
+          "task": "Five sets."
+        },
+        "recognition": {
+          "label": "Sets without 0",
+          "task": "Only 1, 2, 3, 5."
+        },
+        "carelessness": {
+          "label": "Arrange",
+          "task": "18 and 24 numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there for the sum 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-23": {
+    "practiceCard": "cycle-hunting",
+    "insight": "Which values does x² take in this interval?",
+    "check": "22² − 20² = 2 · 42 = 84.",
+    "diagnostic": {
+      "question": "Which step in changing from x to x² needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Interval",
+          "task": "From 400 to 484."
+        },
+        "recognition": {
+          "label": "Periods",
+          "task": "84/7 = 12.",
+          "card": "cycle-hunting"
+        },
+        "carelessness": {
+          "label": "One period",
+          "task": "4 crossings."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many intersections are there with y = 3.5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-24": {
+    "insight": "Look at the squares of the terms.",
+    "check": "a₄₁ = √441 = 21.",
+    "diagnostic": {
+      "question": "Which step in looking at the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "They grow by 1."
+        },
+        "carelessness": {
+          "label": "After 500 steps",
+          "task": "400 + 500 = 900."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which is the first term after a₅₀₀ that is an integer?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-25": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Which cards are the two fives?",
+    "check": "2 + 3 = 5 cards.",
+    "diagnostic": {
+      "question": "Which step in seeing that no other card is possible needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fives",
+          "task": "Two of four colors."
+        },
+        "recognition": {
+          "label": "Blue cards",
+          "task": "Three of nine."
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "6 · 84.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many combinations contain the blue 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-26": {
+    "practiceCard": "ptolemys-theorem",
+    "insight": "What is special about the triangle MAN?",
+    "check": "AM is about 2.165 and AN about 5.226: the product is about 11.31 = 8√2.",
+    "diagnostic": {
+      "question": "Which step in writing the product as twice an area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Diameter",
+          "task": "MN = 4√2."
+        },
+        "recognition": {
+          "label": "Right angle",
+          "task": "At A."
+        },
+        "carelessness": {
+          "label": "Height",
+          "task": "2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is AM² + AN²?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-27": {
+    "practiceCard": "exponent-laws",
+    "insight": "Simplify the exponent first.",
+    "check": "x is about 1.8255: 1.8255^(5.4765) is about 27.",
+    "diagnostic": {
+      "question": "Which step in splitting the exponent x + 1 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Upper exponent",
+          "task": "3x.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Power of a power",
+          "task": "(xˣ)³."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x raised to the power 2x + 1, divided by x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-28": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Take out 2 and factor differences of squares.",
+    "check": "3 · 5 · 17 · 257 = 65,535 = 2¹⁶ − 1.",
+    "diagnostic": {
+      "question": "Which step in not forgetting the prime 2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "2(2⁴⁸ − 1).",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Primes",
+          "task": "3, 5, 17 and 257.",
+          "card": "useful-factorizations"
+        },
+        "carelessness": {
+          "label": "Exponent 0",
+          "task": "2 = 2⁰ + 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which prime factors of this form does 2³³ − 2 have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-29": {
+    "practiceCard": "triangle-inequality",
+    "insight": "How long may each piece be?",
+    "check": "3 · 49 = 147 and 289 − 147 = 142.",
+    "diagnostic": {
+      "question": "Which step in finding the part where a piece is too long needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Condition",
+          "task": "Each piece is shorter than 10.",
+          "card": "triangle-inequality"
+        },
+        "recognition": {
+          "label": "One long piece",
+          "task": "(7/17)² of all cuts."
+        },
+        "carelessness": {
+          "label": "Three corners",
+          "task": "They do not overlap."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability if the first piece has 5 inches?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-sprint-30": {
+    "practiceCard": "triangular-numbers",
+    "insight": "Write n and n + 1 with the number k of the triangular number.",
+    "check": "1/6 + 1/30 + 1/90 + 1/210 + … = 0.1667 + 0.0333 + 0.0111 + 0.0048 + … goes to 0.2222.",
+    "diagnostic": {
+      "question": "Which step in writing each term as a difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "n = (k − 1)(k + 2)/2.",
+          "card": "triangular-numbers"
+        },
+        "recognition": {
+          "label": "Difference",
+          "task": "Products of three neighbors.",
+          "card": "telescoping"
+        },
+        "carelessness": {
+          "label": "Factor in front",
+          "task": "4/3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability of a triangular number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-target-1": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Which side is the hypotenuse?",
+    "check": "95.4² = 9101.16.",
+    "diagnostic": {
+      "question": "Which step in subtracting the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right angle",
+          "task": "Between the two rides."
+        },
+        "carelessness": {
+          "label": "Leg",
+          "task": "√(10,000 − 900).",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How much longer is the way with train and bus than the direct way?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-target-2": {
+    "practiceCard": "inradius-area",
+    "insight": "Connect the center with the corners.",
+    "check": "Each side is 12, and 12 · 10 = 120 (the distance of opposite sides is 10).",
+    "diagnostic": {
+      "question": "Which step in connecting the area with the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Radius",
+          "task": "5."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Half of the perimeter times the radius.",
+          "card": "inradius-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long are the diagonals of the rhombus?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-target-3": {
+    "practiceCard": "exponent-laws",
+    "insight": "Where does the 6 give the most?",
+    "check": "6² + 2⁰ = 37 and 6⁰ + 2² = 5.",
+    "diagnostic": {
+      "question": "Which step in remembering that 2⁰ is 1 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Large power",
+          "task": "2⁶ = 64."
+        },
+        "carelessness": {
+          "label": "The rest",
+          "task": "2⁰ = 1.",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest value with the numbers 3, 0, 2, 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-target-4": {
+    "insight": "Which sums can the two cards have?",
+    "check": "2 + 2 + 2 = 6 and 2 + 3 + 1 = 6.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs of cards needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cases",
+          "task": "Card sum 4 or 5."
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "6 and 16 of 630."
+        },
+        "carelessness": {
+          "label": "Die",
+          "task": "Multiply by 1/6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability of the sum 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-target-5": {
+    "practiceCard": "floor-basics",
+    "insight": "In which blocks does Q grow evenly?",
+    "check": "Q(10) = 16 + 3 = 19, as in the example.",
+    "diagnostic": {
+      "question": "Which step in working in blocks needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Blocks",
+          "task": "Up to 3, 8, 15, 24, 35.",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Block sums",
+          "task": "6, 45, 175, 486, 1100."
+        },
+        "carelessness": {
+          "label": "The end",
+          "task": "1943 is too small, 2080 is enough."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is Q(48)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-target-6": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "What do the three angles at the common vertex add up to?",
+    "check": "1/3 + 1/7 + 1/42 = 14/42 + 6/42 + 1/42 = 1/2.",
+    "diagnostic": {
+      "question": "Which step in turning the angles into an equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles",
+          "task": "Together 360°.",
+          "card": "polygon-angle-sums"
+        },
+        "recognition": {
+          "label": "Equation",
+          "task": "1/a + 1/b + 1/c = 1/2."
+        },
+        "carelessness": {
+          "label": "Extreme case",
+          "task": "3, 7 and 42."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which other polygons fit together with a triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-target-7": {
+    "practiceCard": "sphere-formulas",
+    "insight": "Write the volumes and the surface area with r.",
+    "check": "2 · 9261 = 18,522 and 42 · 441 = 18,522.",
+    "diagnostic": {
+      "question": "Which step in including both circles of the cylinder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Volumes",
+          "task": "2πr³.",
+          "card": "sphere-formulas"
+        },
+        "recognition": {
+          "label": "Surface",
+          "task": "42πr²."
+        },
+        "carelessness": {
+          "label": "Cube",
+          "task": "6 · 21²."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is r if the cylinder has no top?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mathcounts-state-target-8": {
+    "practiceCard": "expected-value",
+    "insight": "What happens after the first head?",
+    "check": "483/160 is about 3.02, a little more than the 3 flips needed on average for two heads.",
+    "diagnostic": {
+      "question": "Which step in finding when he is back at the start needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First head",
+          "task": "3/2 flips.",
+          "card": "expected-value"
+        },
+        "recognition": {
+          "label": "Next flips",
+          "task": "At most four, on average 40/27."
+        },
+        "carelessness": {
+          "label": "Back to the start",
+          "task": "With the probability 1/81.",
+          "card": "states-recursion-prob"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the expected number if it is 2 of the 3 most recent flips?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2011-umd-hsmc-part-i-22": {
     "practiceCard": "stars-and-bars",
     "insight": "Count all ordered triples first.",
