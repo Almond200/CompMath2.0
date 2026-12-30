@@ -223528,5 +223528,869 @@
       "elo": 1800,
       "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
     }
+  },
+  "2021-mathcounts-national-sprint-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 2 · 51 − 3 = 99.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 800,
+      "elo": 800,
+      "reason": "Keep 800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-2": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all ways to shade: 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1170,
+      "elo": 1170,
+      "reason": "Keep 1170: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-3": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand by listing the letters.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 930,
+      "elo": 930,
+      "reason": "Keep 930: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand in two ways: 22.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Keep 1050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 263 is one less than the record.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Keep 1050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-6": {
+    "subject": "geometry",
+    "verification": "Checked by hand in two ways: 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: three simple lines"
+    },
+    "ratingReview": {
+      "previous": 930,
+      "elo": 930,
+      "reason": "Keep 930: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-7": {
+    "subject": "number theory",
+    "verification": "Checked by hand: the average of 4 and 5 is 4.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1170,
+      "elo": 1170,
+      "reason": "Keep 1170: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-8": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 121 + 3600 = 3721.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: a right triangle with the known sides 11, 60, 61"
+    },
+    "ratingReview": {
+      "previous": 1170,
+      "elo": 1170,
+      "reason": "Keep 1170: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-9": {
+    "subject": "number theory",
+    "verification": "Checked by hand: the product is 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1170,
+      "elo": 1170,
+      "reason": "Keep 1170: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-10": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand in two ways: 225.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Keep 1050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-11": {
+    "subject": "geometry",
+    "verification": "Checked by hand by squaring: 1056.25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the two directions make a right angle"
+    },
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-12": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the first few values.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-13": {
+    "subject": "algebra",
+    "verification": "A computer tested all lists: 3, 4 and 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Keep 1430: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-14": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand with the example.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Keep 1430: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-15": {
+    "subject": "algebra",
+    "verification": "A computer tested all values: 160.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-16": {
+    "subject": "algebra",
+    "verification": "Checked by hand at the four corners.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the smallest value is at a corner of a small square, which the algebra shows"
+    },
+    "ratingReview": {
+      "previous": 1170,
+      "elo": 1170,
+      "reason": "Keep 1170: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-17": {
+    "subject": "number theory",
+    "verification": "A computer tested all triples: 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-18": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand in two ways: 45.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-19": {
+    "subject": "number theory",
+    "verification": "A computer tested all n: 900.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-20": {
+    "subject": "number theory",
+    "verification": "A computer tested all divisors: two solutions, 83 and 97.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-21": {
+    "subject": "geometry",
+    "verification": "Checked by hand by counting the regions in the drawing: 11 in one arm, 5 in the other, and one is shared.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-22": {
+    "subject": "number theory",
+    "verification": "A computer counted up: 2950 is the first.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-23": {
+    "subject": "number theory",
+    "verification": "A computer tested all choices of digits: only 713.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-24": {
+    "subject": "number theory",
+    "verification": "A computer tested x and y below 500: x is 4, 5, 12 or 25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-25": {
+    "subject": "number theory",
+    "verification": "A computer tested all 625 numbers: 369.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2110,
+      "elo": 2110,
+      "reason": "Keep 2110: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-26": {
+    "subject": "algebra",
+    "verification": "Checked by hand with decimals.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-27": {
+    "subject": "algebra",
+    "verification": "Checked by hand by putting the point into both circle equations.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the point comes from the equations; a drawing would not help"
+    },
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-28": {
+    "subject": "number theory",
+    "verification": "A computer tested all collections up to 300 cents: 192 is the smallest.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-29": {
+    "subject": "combinatorics",
+    "verification": "A computer sorted all 2520 words: number 1983.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-sprint-30": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 44² = 1936 is below 2020 and 45² = 2025 is not.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 2110,
+      "elo": 2110,
+      "reason": "Keep 2110: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-target-1": {
+    "subject": "algebra",
+    "verification": "Computed with decimals: 37.578.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 930,
+      "elo": 930,
+      "reason": "Keep 930: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-target-2": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the formula for the trapezoid: 5/24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Keep 1430: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-target-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 175 = 7 · 25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1170,
+      "elo": 1170,
+      "reason": "Keep 1170: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-target-4": {
+    "subject": "geometry",
+    "verification": "Computed with decimals: 370.8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: only the ratio of the heights is needed"
+    },
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-target-5": {
+    "subject": "number theory",
+    "verification": "A computer tested the odd numbers in order: 121275 is the first.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-target-6": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand with the example of 39 seats.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-target-7": {
+    "subject": "geometry",
+    "verification": "A computer tested all integer triangles: 103.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the bound comes from the equilateral triangle"
+    },
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-target-8": {
+    "subject": "algebra",
+    "verification": "A computer tested all sizes of the four boxes: −96.04 is the least.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-team-1": {
+    "subject": "algebra",
+    "verification": "A computer tested the large numbers: 17355.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-team-2": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all shorter strings: none works.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-team-3": {
+    "subject": "number theory",
+    "verification": "A computer tested all numbers below 300: 28.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-team-4": {
+    "subject": "number theory",
+    "verification": "A computer tested all 100 pairs: 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-team-5": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the vertices (1, −1), (3, −3), (3, 11), (1, 13).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-team-6": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 1024 walks: 126.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-team-7": {
+    "subject": "geometry",
+    "verification": "Computed with decimals: 3.3137.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: The linked paper prints one"
+    },
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-team-8": {
+    "subject": "algebra",
+    "verification": "A computer tested all ways to split 27: 17496.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-team-9": {
+    "subject": "number theory",
+    "verification": "A computer tested all small numbers: 55.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2110,
+      "elo": 2110,
+      "reason": "Keep 2110: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-mathcounts-national-team-10": {
+    "subject": "combinatorics",
+    "verification": "A computer used the recursion up to 2020: 0.181818.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
   }
 }

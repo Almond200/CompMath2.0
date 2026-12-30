@@ -376706,5 +376706,1409 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2021-mathcounts-national-sprint-1": {
+    "insight": "Undo the last step first.",
+    "check": "2 · 51 − 3 = 99.",
+    "diagnostic": {
+      "question": "Which step in undoing the steps in the right order needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Undo minus 3",
+          "task": "102."
+        },
+        "carelessness": {
+          "label": "Undo doubling",
+          "task": "51."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number if the result is 57?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-2": {
+    "insight": "Color the figure like a chessboard.",
+    "check": "Rows from the top: 4, 5, 5 and 3 squares, with 2, 3, 2 and 2 shaded.",
+    "diagnostic": {
+      "question": "Which step in showing that ten squares are too many needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Chessboard",
+          "task": "9 squares of one color."
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "8 pairs and 1 square allow at most 9."
+        },
+        "carelessness": {
+          "label": "Greatest",
+          "task": "9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest number for a full 4 by 5 rectangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-3": {
+    "insight": "Which different letters are in the word?",
+    "check": "M, A and T appear twice, so 11 − 3 = 8.",
+    "diagnostic": {
+      "question": "Which step in counting each letter once needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Letters",
+          "task": "8 different ones."
+        },
+        "carelessness": {
+          "label": "Probability",
+          "task": "8/26."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for the word GEOMETRY?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-4": {
+    "practiceCard": "digit-occurrences",
+    "insight": "List the four numbers.",
+    "check": "Each digit is twice in the tens place and twice in the ones place: 12 · 20 + 12 · 2 = 12 · 22.",
+    "diagnostic": {
+      "question": "Which step in using numbers with two equal digits, too needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Numbers",
+          "task": "44, 48, 84 and 88.",
+          "card": "digit-occurrences"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "264/12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the result with the digits 3 and 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-5": {
+    "insight": "What is the greatest total that breaks the record?",
+    "check": "68 + 3 · 65 = 263, and 6 below par gives 68 + 198 = 266.",
+    "diagnostic": {
+      "question": "Which step in breaking the record, not only equaling it needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Total",
+          "task": "At most 263."
+        },
+        "recognition": {
+          "label": "Last three",
+          "task": "At most 195."
+        },
+        "carelessness": {
+          "label": "Below par",
+          "task": "72 − 65."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many below par on average if the first round was 72?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-6": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "Where do the lines meet?",
+    "check": "It is a right triangle with legs √2: area 1.",
+    "diagnostic": {
+      "question": "Which step in finding the three vertices needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Vertices",
+          "task": "(0, 0), (1, 1) and (1, −1)."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Base 2 and height 1.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area with the line x = 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-7": {
+    "insight": "Write the number as A + B/10.",
+    "check": "(4 + 5)/2 = 4.5.",
+    "diagnostic": {
+      "question": "Which step in writing the decimal with its digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "A + B/10 = (A + B)/2."
+        },
+        "recognition": {
+          "label": "Simplify",
+          "task": "5A = 4B."
+        },
+        "carelessness": {
+          "label": "Digits",
+          "task": "4 and 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which A.B is a third of the sum of its digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-8": {
+    "practiceCard": "pythagorean-triples",
+    "insight": "How long is the diameter AC?",
+    "check": "3721 is odd, so the fraction cannot be reduced.",
+    "diagnostic": {
+      "question": "Which step in halving for the radius and for the semicircle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Diameter",
+          "task": "61.",
+          "card": "pythagorean-triples"
+        },
+        "recognition": {
+          "label": "Semicircle",
+          "task": "3721π/8.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "3721 + 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a + b for the legs 7 and 24?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-9": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Which absolute values can the three numbers have?",
+    "check": "(−3)(−1)(1) = 3, a prime.",
+    "diagnostic": {
+      "question": "Which step in using negative integers, too needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Absolute values",
+          "task": "1, 1 and a prime."
+        },
+        "recognition": {
+          "label": "Signs",
+          "task": "1, −1 and the negative of the prime."
+        },
+        "carelessness": {
+          "label": "Equal steps",
+          "task": "−3, −1, 1.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which sequences have a product that is the negative of a prime?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-10": {
+    "practiceCard": "complementary-counting",
+    "insight": "How many pairs of meat and condiment are allowed?",
+    "check": "All sandwiches: 240, and 15 of them have ham and mayonnaise.",
+    "diagnostic": {
+      "question": "Which step in leaving out only the one bad pair needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Meat and condiment",
+          "task": "16 − 1 = 15.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Bread and cheese",
+          "task": "Times 15."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there if ham also may not go with one of the cheeses?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-11": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "What angle do the two directions make?",
+    "check": "156.25 + 900 = 1056.25 = 32.5².",
+    "diagnostic": {
+      "question": "Which step in seeing the right angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right angle",
+          "task": "Northwest and southwest."
+        },
+        "recognition": {
+          "label": "Legs",
+          "task": "12.5 and 30."
+        },
+        "carelessness": {
+          "label": "Hypotenuse",
+          "task": "2.5 · 13.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far apart are they after 40 minutes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-12": {
+    "insight": "What happens to the square of the number?",
+    "check": "The numbers are √9, √10, √11, ..., √144.",
+    "diagnostic": {
+      "question": "Which step in watching the square of the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One press",
+          "task": "The square goes up by 1."
+        },
+        "carelessness": {
+          "label": "Difference",
+          "task": "144 − 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many presses are needed from 1 to 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-13": {
+    "practiceCard": "mean-median-mode",
+    "insight": "What is the sum of the five integers?",
+    "check": "Other lists work, too, like 2, 3, 3, 5, 5 with two modes, which is not allowed, but only one good list is needed for each median.",
+    "diagnostic": {
+      "question": "Which step in finding an example for each median needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "18.",
+          "card": "mean-median-mode"
+        },
+        "concept": {
+          "label": "Medians",
+          "task": "3, 4 and 5 are possible."
+        },
+        "recognition": {
+          "label": "Too small",
+          "task": "Median 2 gives at most 16."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the possible medians for the mean 4.2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-14": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "How often is each student counted in 450 + 400 + 300?",
+    "check": "75 students counted two extra times give exactly 150.",
+    "diagnostic": {
+      "question": "Which step in counting students with three courses twice too often needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Total",
+          "task": "1150 course places for 1000 students.",
+          "card": "inclusion-exclusion"
+        },
+        "recognition": {
+          "label": "Extra",
+          "task": "2t ≤ 150."
+        },
+        "carelessness": {
+          "label": "Example",
+          "task": "t = 75 works."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest number if 550 take calculus?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-15": {
+    "insight": "Which signs give a positive product?",
+    "check": "−4 − 4 + 10 = 2.",
+    "diagnostic": {
+      "question": "Which step in using two negative numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Signs",
+          "task": "Two negative, one positive."
+        },
+        "recognition": {
+          "label": "Largest positive",
+          "task": "10, so the others add up to −8."
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "16 · 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest product if the sum is 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-16": {
+    "insight": "Which of the two variables has more effect?",
+    "check": "The four corners (±1, 0), (0, ±1) give 2, −2, 3 and −3.",
+    "diagnostic": {
+      "question": "Which step in putting everything into y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Estimate",
+          "task": "2x + 3y ≥ −3(|x| + |y|)."
+        },
+        "carelessness": {
+          "label": "Equality",
+          "task": "x = 0 and y = −1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest value of 5x − 2y?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-17": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Write the equation as a product of three numbers.",
+    "check": "The factor pairs for a: 28 has 6 factors, and 1, 2, 4, 7, 14, 28 leave 6, 4, 2, 3, 2, 1 choices: 18.",
+    "diagnostic": {
+      "question": "Which step in sharing the two equal factors 2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "abc = 2² · 7."
+        },
+        "concept": {
+          "label": "Share",
+          "task": "6 ways for 2² and 3 ways for 7.",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "18."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many triples are there for 36?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-18": {
+    "practiceCard": "multinomial-theorem",
+    "insight": "What do the exponents add up to?",
+    "check": "For i = 0 to 8 there are 9, 8, ..., 1 choices for j: together 45.",
+    "diagnostic": {
+      "question": "Which step in allowing exponents 0 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Terms",
+          "task": "Exponents with sum 8.",
+          "card": "multinomial-theorem"
+        },
+        "carelessness": {
+          "label": "Stars and bars",
+          "task": "C(10, 2).",
+          "card": "stars-and-bars"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many terms does (u + v + w + x)^5 have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-19": {
+    "practiceCard": "squares-mod-small",
+    "insight": "Factor out n and test the remainders.",
+    "check": "n = 2 gives 8 + 4 + 2 = 14, n = 4 gives 64 + 16 + 4 = 84.",
+    "diagnostic": {
+      "question": "Which step in testing all seven remainders needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "n(n² + n + 1)."
+        },
+        "concept": {
+          "label": "Remainders",
+          "task": "0, 2 and 4 work.",
+          "card": "squares-mod-small"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "3 in each block of 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many n from 1 to 2100 make n² + n + 1 divisible by 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-20": {
+    "practiceCard": "gcd-lcm-product",
+    "insight": "Which numbers can b be?",
+    "check": "16 · 12 = 192, 12 · 30 = 360, 30 · 25 = 750; 8 · 24 = 192, 24 · 15 = 360, 15 · 50 = 750.",
+    "diagnostic": {
+      "question": "Which step in using the greatest common divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divisors",
+          "task": "b divides 24 and c divides 30.",
+          "card": "gcd-lcm-product"
+        },
+        "concept": {
+          "label": "Two cases",
+          "task": "b = 12 or 24."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "83 + 97."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest common divisor of all possible sums?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-21": {
+    "insight": "How often can one line enter the figure?",
+    "check": "In a convex figure there are 4 pieces: 1 + 4 + 6 = 11.",
+    "diagnostic": {
+      "question": "Which step in letting each line go through both arms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rule",
+          "task": "1 + pieces + crossing points."
+        },
+        "recognition": {
+          "label": "Greatest numbers",
+          "task": "8 pieces and 6 crossing points."
+        },
+        "carelessness": {
+          "label": "Example",
+          "task": "15 regions."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the maximum for three lines?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-22": {
+    "insight": "In which blocks are the numbers that start with 2?",
+    "check": "Up to 2950 there are 1 + 10 + 100 + 951 = 1062 = 0.36 · 2950.",
+    "diagnostic": {
+      "question": "Which step in setting up the equation for each block needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Blocks",
+          "task": "1, 10, 100, ... numbers with leading digit 2."
+        },
+        "concept": {
+          "label": "Small N",
+          "task": "No integer solution up to 1999."
+        },
+        "carelessness": {
+          "label": "Block from 2000",
+          "task": "N − 1888 = 0.36N."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is N for exactly 50%?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-23": {
+    "practiceCard": "digit-occurrences",
+    "insight": "What is the sum of all six numbers?",
+    "check": "137 + 173 + 317 + 371 + 731 = 1729.",
+    "diagnostic": {
+      "question": "Which step in comparing the digit sum with s needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Six numbers",
+          "task": "222 times the digit sum.",
+          "card": "digit-occurrences"
+        },
+        "concept": {
+          "label": "Values of s",
+          "task": "Only s = 11 fits."
+        },
+        "carelessness": {
+          "label": "Number",
+          "task": "713."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which number was forgotten if the sum is 1986?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-24": {
+    "practiceCard": "sfft",
+    "insight": "Clear the fractions and factor.",
+    "check": "x = 5, y = 12: 1/5 + 1/12 + 1/60 = 18/60 = 3/10.",
+    "diagnostic": {
+      "question": "Which step in factoring after multiplying by 3 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Clear",
+          "task": "10x + 10y + 10 = 3xy."
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "(3x − 10)(3y − 10) = 130.",
+          "card": "sfft"
+        },
+        "concept": {
+          "label": "Pairs",
+          "task": "2 · 65 and 5 · 26."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "4 + 25 + 5 + 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the solutions if the right side is 1/2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-25": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Which exponents can a number in A have?",
+    "check": "One bracket is not 3 with probability 4/5, and (4/5)^4 = 256/625.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers without a bracket 3 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Set A",
+          "task": "Four exponents from 0 to 4."
+        },
+        "recognition": {
+          "label": "Factors",
+          "task": "The product of the exponents plus 1.",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Complement",
+          "task": "1 − 256/625."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the number of factors is odd?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-26": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Write both equations with the sum and the product.",
+    "check": "s ≈ 2.464 and p ≈ 0.536: s² − 2p ≈ 6.071 − 1.072 = 5.",
+    "diagnostic": {
+      "question": "Which step in using x² + y² = s² − 2p needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum and product",
+          "task": "p = 3 − s.",
+          "card": "vietas-quadratic"
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "s² − 2p = 5."
+        },
+        "carelessness": {
+          "label": "Complete the square",
+          "task": "(s + 1)² = 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is xy?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-27": {
+    "insight": "Find m from the first equation and put it into the second.",
+    "check": "a + b = a(1 − 3/7) = 4a/7 = 4 · 27/29.",
+    "diagnostic": {
+      "question": "Which step in removing m and n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Remove m",
+          "task": "a² + b² = 12a + 10b."
+        },
+        "recognition": {
+          "label": "Remove n",
+          "task": "a² + b² = 6a − 4b."
+        },
+        "timing": {
+          "label": "Subtract",
+          "task": "b = −3a/7."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "a = 189/29."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the values of m and n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-28": {
+    "insight": "Take away the coins that both have. What is left?",
+    "check": "11 · 7 + 5 · 23 = 77 + 115 = 192.",
+    "diagnostic": {
+      "question": "Which step in comparing the coins with 12 cents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Common coins",
+          "task": "Leave them out."
+        },
+        "recognition": {
+          "label": "Average 12",
+          "task": "5a = 11b, so a = 11 and b = 5."
+        },
+        "carelessness": {
+          "label": "Value",
+          "task": "16 · 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest value for coins of 5, 10 and 25 cents?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-29": {
+    "practiceCard": "multiset-permutations",
+    "insight": "How many words begin with each earlier letter?",
+    "check": "All words: 2520; from N on there are 720 left, and 1983 is between 1800 and 2160.",
+    "diagnostic": {
+      "question": "Which step in counting words with two letters E left only half needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First letter",
+          "task": "720 + 3 · 360 = 1800.",
+          "card": "multiset-permutations"
+        },
+        "recognition": {
+          "label": "Second letter",
+          "task": "120 + 60 = 180."
+        },
+        "concept": {
+          "label": "Fifth letter",
+          "task": "2 words before."
+        },
+        "carelessness": {
+          "label": "Next word",
+          "task": "1982 + 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is word 1984?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-sprint-30": {
+    "practiceCard": "incircle-tangent-lengths",
+    "insight": "Write the sides with the three tangent lengths.",
+    "check": "r = 44 needs z = 1936 · 121/84 ≈ 2789.",
+    "diagnostic": {
+      "question": "Which step in letting the third tangent length grow needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tangents",
+          "task": "20, 101 and z.",
+          "card": "incircle-tangent-lengths"
+        },
+        "recognition": {
+          "label": "Two areas",
+          "task": "r² = 2020z/(121 + z).",
+          "card": "herons-formula"
+        },
+        "carelessness": {
+          "label": "Limit",
+          "task": "r² < 2020."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest integer radius for AD = 10 and DB = 40?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-target-1": {
+    "insight": "How do you change meters per second into kilometers per hour?",
+    "check": "10 m/s is 36 km/h.",
+    "diagnostic": {
+      "question": "Which step in multiplying by 3.6 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Speed",
+          "task": "100/9.58 m/s."
+        },
+        "carelessness": {
+          "label": "Change units",
+          "task": "Times 3.6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the speed for 200 meters in 19.19 seconds?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-target-2": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "Cut the hexagon into small equal triangles.",
+    "check": "The rows of the hexagon have 5, 7, 7 and 5 triangles: 24.",
+    "diagnostic": {
+      "question": "Which step in finding the length of the lower side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small triangles",
+          "task": "24 in the hexagon.",
+          "card": "regular-hexagon-area"
+        },
+        "recognition": {
+          "label": "Trapezoid",
+          "task": "Sides 2 and 3, one row high."
+        },
+        "carelessness": {
+          "label": "Fraction",
+          "task": "5 of 24."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What fraction is between the midpoint segment and the long diagonal?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-target-3": {
+    "insight": "Write the value before and after.",
+    "check": "10 pennies and 3 nickels: 25 cents become 175 cents.",
+    "diagnostic": {
+      "question": "Which step in multiplying the old value by 7 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Values",
+          "task": "p + 5n and 10p + 25n."
+        },
+        "recognition": {
+          "label": "Equation",
+          "task": "3p = 10n."
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "10 to 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio if the value is multiplied by 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-target-4": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "How does the volume change when all lengths are multiplied by k?",
+    "check": "The ratio 87/69 ≈ 1.26, and 1.26³ ≈ 2.",
+    "diagnostic": {
+      "question": "Which step in using the cube of the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Heights",
+          "task": "69 and 87 inches."
+        },
+        "recognition": {
+          "label": "Volume",
+          "task": "The cube of 87/69.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Weight",
+          "task": "185 · 2.0045."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How much would a person of 6 feet weigh by this rule?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-target-5": {
+    "practiceCard": "number-of-divisors",
+    "insight": "How many exponents can be odd?",
+    "check": "121275 has 3 · 3 · 3 · 2 = 54 factors, and 54 is not a multiple of 4.",
+    "diagnostic": {
+      "question": "Which step in allowing one exponent to be 1 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponents",
+          "task": "At most one is odd.",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "Smallest primes",
+          "task": "3, 5, 7 and 11."
+        },
+        "carelessness": {
+          "label": "Exponent 1",
+          "task": "For the greatest prime."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the least even number with these properties?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-target-6": {
+    "insight": "How large can the gaps be without room for the next group?",
+    "check": "39 = 19 + 5 · 4 seats fail for the group of 5.",
+    "diagnostic": {
+      "question": "Which step in looking at every group, not only the largest needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Condition",
+          "task": "s + k(g − 1) + 1 seats."
+        },
+        "concept": {
+          "label": "Every group",
+          "task": "9, 14, 28, 19, 40, 31 and 27."
+        },
+        "carelessness": {
+          "label": "Greatest",
+          "task": "40."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many seats are needed if the group of 5 comes first?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-target-7": {
+    "practiceCard": "law-of-sines",
+    "insight": "Which triangle in a circle has the greatest perimeter?",
+    "check": "The sides 34, 34, 35 are all near 20√3 ≈ 34.6.",
+    "diagnostic": {
+      "question": "Which step in testing a triangle with perimeter 103 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bound",
+          "task": "60√3 ≈ 103.9.",
+          "card": "law-of-sines"
+        },
+        "recognition": {
+          "label": "Candidate",
+          "task": "34, 34, 35.",
+          "card": "triangle-inequality"
+        },
+        "carelessness": {
+          "label": "Radius",
+          "task": "19.8 < 20."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest perimeter for the radius 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-target-8": {
+    "insight": "Make one box very large and the other very small.",
+    "check": "2/101 − 99/101 = −97/101 ≈ −0.9604.",
+    "diagnostic": {
+      "question": "Which step in choosing the large boxes on different days needs practice?",
+      "choices": {
+        "starting": {
+          "label": "At least one",
+          "task": "Each box of Jody has a red button."
+        },
+        "recognition": {
+          "label": "Saturday",
+          "task": "1 of 1 against 99 of 100."
+        },
+        "concept": {
+          "label": "Sunday",
+          "task": "1 of 100 against 0 of 1."
+        },
+        "carelessness": {
+          "label": "Difference",
+          "task": "−97/101."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the least value if a box holds at most 10 buttons?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-team-1": {
+    "insight": "Which number should be the smallest one?",
+    "check": "c = 98 gives 196 · 88 = 17248.",
+    "diagnostic": {
+      "question": "Which step in deciding which number is c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small number",
+          "task": "d = 10."
+        },
+        "recognition": {
+          "label": "Large numbers",
+          "task": "97, 98 and 99."
+        },
+        "carelessness": {
+          "label": "Closest factors",
+          "task": "195 · 89."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest value for one-digit numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-team-2": {
+    "insight": "In how many separate places must there be an A?",
+    "check": "AA B C AA C B AA: an A is between the two Bs and between the two Cs.",
+    "diagnostic": {
+      "question": "Which step in finding the three places with As needs practice?",
+      "choices": {
+        "starting": {
+          "label": "B and C",
+          "task": "At least two of each."
+        },
+        "recognition": {
+          "label": "Places for A",
+          "task": "Left, middle and right, two As each."
+        },
+        "carelessness": {
+          "label": "Example",
+          "task": "AABCAACBAA."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum for at least three Cs?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-team-3": {
+    "practiceCard": "perfect-square-divisors",
+    "insight": "Which exponents are possible in the prime factorization?",
+    "check": "Not squares: 8, 32, 72, 128, 200, 288, 27, 108, 243, 125, 216.",
+    "diagnostic": {
+      "question": "Which step in counting each number only once needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponents",
+          "task": "No prime with exponent 1.",
+          "card": "perfect-square-divisors"
+        },
+        "concept": {
+          "label": "By the cube",
+          "task": "17, 6, 3, 1 and 1."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "28."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are less than 500?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-team-4": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Work out the sum with A and B left open.",
+    "check": "A = 0, B = 1: 187 = 17 · 11.",
+    "diagnostic": {
+      "question": "Which step in leaving out the case where B would be 10 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "182 + 8A + 5B."
+        },
+        "recognition": {
+          "label": "Modulo 11",
+          "task": "B ≡ 1 + 5A.",
+          "card": "divisibility-rules"
+        },
+        "concept": {
+          "label": "All A",
+          "task": "Only A = 4 fails."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which pairs have A = B?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-team-5": {
+    "practiceCard": "picks-theorem-general",
+    "insight": "Which steps lead from one point of S to another?",
+    "check": "Half of the parallelogram, a triangle, has area 14 = 28(3/2 − 1).",
+    "diagnostic": {
+      "question": "Which step in finding the area of the smallest parallelogram needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Grid",
+          "task": "Steps (2, −2) and (0, 14)."
+        },
+        "recognition": {
+          "label": "Parallelogram",
+          "task": "Area 28."
+        },
+        "carelessness": {
+          "label": "Pick",
+          "task": "At least 28(4/2 − 1).",
+          "card": "picks-theorem-general"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest area of a triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-team-6": {
+    "practiceCard": "multinomial-theorem",
+    "insight": "What must be true for the steps east and west?",
+    "check": "252 = C(10, 5), which also counts these walks.",
+    "diagnostic": {
+      "question": "Which step in taking only half of the walks needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Condition",
+          "task": "East equals west.",
+          "card": "multinomial-theorem"
+        },
+        "concept": {
+          "label": "Cases",
+          "task": "32 + 160 + 60 = 252."
+        },
+        "recognition": {
+          "label": "Symmetry",
+          "task": "Half of them end north."
+        },
+        "carelessness": {
+          "label": "Probability",
+          "task": "126/1024."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability after three miles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-team-7": {
+    "practiceCard": "regular-octagon",
+    "insight": "Cut the octagon out of one square.",
+    "check": "The octagon contains the circle with radius 1, and 3.31 is a little more than π.",
+    "diagnostic": {
+      "question": "Which step in making all eight sides equal needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corners",
+          "task": "Legs x and hypotenuse x√2."
+        },
+        "recognition": {
+          "label": "Equal sides",
+          "task": "x = 2 − √2.",
+          "card": "regular-octagon"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "4 − 2x²."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area for squares with side 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-team-8": {
+    "practiceCard": "am-gm",
+    "insight": "Which product would be best without the unique mode?",
+    "check": "4 + 7 · 3 + 2 = 27.",
+    "diagnostic": {
+      "question": "Which step in keeping one number greater than all others needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum 27",
+          "task": "Threes give the largest products.",
+          "card": "am-gm"
+        },
+        "concept": {
+          "label": "Greatest count",
+          "task": "m = 3, 4, 5, 6 give 12288, 17496, 14580, 13122."
+        },
+        "carelessness": {
+          "label": "Best",
+          "task": "4 · 3^7 · 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest product for a list of 12 numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-team-9": {
+    "practiceCard": "perfect-square-divisors",
+    "insight": "What do two opposite faces have in common?",
+    "check": "2 · 3 · 6 = 36, and changing 2 to 8 multiplies by 4.",
+    "diagnostic": {
+      "question": "Which step in seeing that opposite numbers have a square as ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Opposite faces",
+          "task": "k · x² and k · y².",
+          "card": "perfect-square-divisors"
+        },
+        "recognition": {
+          "label": "Three classes",
+          "task": "klm is a square."
+        },
+        "concept": {
+          "label": "Best classes",
+          "task": "2, 3 and 6."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "5 · 11."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product of all six numbers in the best cube?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-mathcounts-national-team-10": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "What part of all numbers does Emmitt hit on a long walk?",
+    "check": "The recursion p(n) = (p(n − 3) + p(n − 8))/2 settles down at 2/11.",
+    "diagnostic": {
+      "question": "Which step in using the average length of a hop needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Average hop",
+          "task": "5.5 units."
+        },
+        "recognition": {
+          "label": "Far away",
+          "task": "Every number is equally likely.",
+          "card": "states-recursion-prob"
+        },
+        "carelessness": {
+          "label": "Percent",
+          "task": "2/11."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would it be for hops of 3 or 4 units?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

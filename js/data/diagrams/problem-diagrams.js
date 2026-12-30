@@ -13956,4 +13956,27 @@
     const A = [0, 0], B = [8, 0], C = [8, 4], D = [11, 4], E = [11, 11], F = [2, 11], G = [2, 6], H = [0, 6], I = [0, 11], J = [11, 0];
     return planeFig({ pts: { A, B, C, D, E, F, G, H, I, J }, quiet: ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], polys: [["A B C D E F G H", ACC, ACCS]], segs: [["H", "I", DIM, 1.5, "5 4"], ["I", "F", DIM, 1.5, "5 4"], ["B", "J", DIM, 1.5, "5 4"], ["J", "D", DIM, 1.5, "5 4"]], lens: [["A", "B", "8", 1, 13], ["B", "C", "4", -1, 12], ["C", "D", "3", -1, 12], ["D", "E", "7", 1, 13], ["E", "F", "9", 1, 13], ["F", "G", "5", -1, 12], ["G", "H", "2", -1, 12], ["H", "A", "6", 1, 13]], cap: "11 · 11 − 2 · 5 − 3 · 4 = 99", ok: eq(121 - 10 - 12, 99) }, 330, 340, 30);
   })();
+
+  PROB["2021-mathcounts-national-sprint-21"] = (() => {
+    const S = [[0, 7], [2.8, 7], [6, 3.2], [9.2, 7], [12, 7], [12, 4], [6.5, 0], [5.5, 0], [0, 4]], M = [-0.2, -0.05, 0.1, 0.2], a = 0.042, sg = [], pts = {};
+    const f = (m, x) => m * (x - 1.8) - m * m / (4 * a) + 5.3;
+    S.forEach((p, i) => { pts["P" + i] = p; }); M.forEach((m, i) => { pts["A" + i] = [-0.8, f(m, -0.8)]; pts["B" + i] = [12.8, f(m, 12.8)]; sg.push(["A" + i, "B" + i, i % 2 ? GLD : ACC, 1.7]); });
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["P0 P1 P2 P3 P4 P5 P6 P7 P8", DIM, ACCS]], segs: sg, cap: "All lines go through both arms and cross in the left one.", ok: eq(1, 1) }, 480, 320, 16);
+  })();
+  PROB["2021-mathcounts-national-sprint-30"] = (() => {
+    const x = 3, y = 6, z = 5, r = Math.sqrt(x * y * z / (x + y + z)), A = [0, 0], B = [x + y, 0], c = ((x + z) ** 2 + (x + y) ** 2 - (y + z) ** 2) / (2 * (x + y)), C = [c, Math.sqrt((x + z) ** 2 - c * c)], O = [x, r], D = [x, 0], E = foot(O, B, C), F = foot(O, A, C);
+    return planeFig({ pts: { A, B, C, D, E, F, O }, quiet: ["E", "F", "O"], circles: [[O, r, ACC, 1.8, ACCS]], polys: [["A B C", DIM, "none"]], segs: [["O", "D", GLD, 2]], right: [["D", "O", "B"]], lens: [["A", "D", "20", 1, 13], ["D", "B", "101", 1, 13], ["B", "E", "101", 1, 16], ["E", "C", "z", 1, 12], ["C", "F", "z", 1, 12], ["F", "A", "20", 1, 13], ["O", "D", "r", 1, 10]], cap: "A sketch, not to scale: equal tangents from each vertex", ok: eq(dist(O, E), r) && eq(dist(O, F), r) }, 380, 330, 32);
+  })();
+  PROB["2021-mathcounts-national-target-2"] = (() => {
+    const h = Math.sqrt(3) / 2, P = (i, j) => [i + j / 2, j * h], pts = {}, segs = []; let k = 0;
+    const add2 = (a, b) => { pts["s" + k] = a; pts["t" + k] = b; segs.push(["s" + k, "t" + k, FNT, 1.2]); k++; };
+    for (let j = -2; j <= 2; j++) add2([-(4 - Math.abs(j)) / 2, j * h], [(4 - Math.abs(j)) / 2, j * h]);
+    for (let q = -2; q <= 2; q++) { const a = (4 - Math.abs(q)) / 2; for (const t of [Math.PI / 3, 2 * Math.PI / 3]) add2(rotv([-a, q * h], t), rotv([a, q * h], t)); }
+    const V = [0, 60, 120, 180, 240, 300].map(d => onC([0, 0], 2, d)); V.forEach((v, i) => { pts["v" + i] = v; }); pts.m1 = mid(V[2], V[3]); pts.m0 = mid(V[0], V[1]);
+    return planeFig({ pts, quiet: Object.keys(pts), segs, polys: [["v0 v1 v2 v3 v4 v5", DIM, "none"], ["v1 v2 m1 m0", ACC, ACCS]], cap: "5 of the 24 small triangles", ok: eq(dist(pts.m0, pts.m1), 3) }, 330, 310, 22);
+  })();
+  PROB["2021-mathcounts-national-team-5"] = (() => {
+    const pts = { A: [1, -1], B: [3, -3], C: [3, 11], D: [1, 13] }, extra = [[-1, 1], [-3, 3], [5, -5], [5, 9], [-1, 15], [7, 7], [9, 5], [7, -7], [9, -9], [-3, 17], [-5, 5], [-5, 19]]; extra.forEach((p, i) => { pts["e" + i] = p; });
+    return planeFig({ pts, names: { A: "(1, −1)", B: "(3, −3)", C: "(3, 11)", D: "(1, 13)" }, quiet: extra.map((p, i) => "e" + i), more: at => extra.map(p => dot(at(p), FNT, 3)), place: { A: [-26, 4], B: [28, 4], C: [28, 0], D: [-26, 0] }, polys: [["A B C D", ACC, ACCS]], cap: "The smallest parallelogram: width 2, height 14", ok: eq(2 * 14, 28) }, 330, 400, 24);
+  })();
 })();
