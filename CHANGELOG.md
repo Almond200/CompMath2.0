@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**UMD 1998 to 2006: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 108 UMD problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 5 geometry problems got a figure. No answer and no rating changed.
+
 **UMD 2006 to 2011: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 75 UMD problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 4 geometry problems got a figure. No answer and no rating changed.
 
 **MATHCOUNTS 2026: our own solutions (Claude, 2026-12-30; asked for by the owner).** The contests that the app only links to now get solutions, too. The first 76 are the MATHCOUNTS Chapter and State problems of 2026 (Sprint and Target rounds): each has a solution in our own words, a follow-up for mistakes and a register entry. The questions themselves stay on the linked papers. Four problems have a figure of our own.
