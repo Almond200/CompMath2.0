@@ -11360,6 +11360,56 @@
     return planeFig({ pts: { A, B, C, X, Y }, names: { X: "A′", Y: "B′" }, polys: [["A B C", DIM, ACCS]], circles: [[I, I[1], GLD, 1.8, "none"]], segs: [["X", "Y", ACC, 2]], place: { A: [-11, 10], B: [12, 10], C: [0, -11], X: [-14, -2], Y: [14, -2] }, cap: "The figure is not to scale.", ok: true }, 360, 330);
   })();
 
+  // ---- Lehigh 2017 to 2020 from the textbooks ----
+
+  PROB["2020-lehigh-math-contest-11"] = (() => {
+    const h = 8 * Math.sqrt(2) / 3, x = Math.sqrt(36 - h * h), B = [0, 0], C = [8, 0], A = [x, h], D = [x + 2, h];
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C D", DIM, ACCS]], lens: [["A", "B", "6", 1, 14], ["A", "D", "2", 1, 14], ["D", "C", "4", 1, 14], ["B", "C", "8", 1, 17]], place: { A: [-6, -11], D: [8, -10], B: [-11, 10], C: [12, 10] }, cap: "", ok: eq(dist(D, C), 4) }, 420, 280);
+  })();
+
+  PROB["2019-lehigh-math-contest-17"] = (() => {
+    const p = { a: [1, 0], b: [2, 0], c: [1, 4], d: [0, 4], e: [0, 2], f: [0, 3], g: [4, 4], h: [4, 3], u: [-0.4, 0], v: [4.7, 0], s: [0, -0.4], t: [0, 4.8] };
+    const at1 = (P, Q, R, S) => lineInt(p[P], p[Q], p[R], p[S]);
+    p.k = at1("a", "d", "e", "h"); p.l = at1("b", "c", "e", "h"); p.m = at1("b", "c", "f", "g"); p.n = at1("a", "d", "f", "g");
+    return planeFig({ pts: p, quiet: Object.keys(p), segs: [["u", "v", FNT, 1.3], ["s", "t", FNT, 1.3]], polys: [["k l m n", "none", ACCS], ["a b c d", DIM, "none"], ["e f g h", ACC, "none"]], more: at => [["(1, 0)", 1, 0, -4, 17], ["(2, 0)", 2, 0, 8, 17], ["(1, 4)", 1, 4, 16, -9], ["(0, 4)", 0, 4, -22, 0], ["(0, 2)", 0, 2, -22, 4], ["(0, 3)", 0, 3, -22, 4], ["(4, 4)", 4, 4, 8, -11], ["(4, 3)", 4, 3, 8, 17]].map(q => { const z = at([q[1], q[2]]); return txt([z[0] + q[3], z[1] + q[4]], q[0], undefined, 13); }), cap: "", ok: true }, 420, 400);
+  })();
+
+  PROB["2019-lehigh-math-contest-25"] = (() => {
+    const B = [0, 0], C = [8, 0], D = [4, 0], b = 105 * Math.PI / 180, c = 8 * Math.sin(Math.PI / 6) / Math.sin(Math.PI / 4), A = [c * Math.cos(b), c * Math.sin(b)];
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C", DIM, ACCS]], segs: [["A", "D", DIM, 1.8]], arcs: [["A", "B", "D", 46, "30°"], ["A", "D", "C", 62, "15°"]], more: at => [[B, D], [D, C]].map(s => { const m = at(mid(s[0], s[1])); return `<path d="M${m[0]} ${m[1] - 6}V${m[1] + 6}" stroke="${GLD}" stroke-width="2"/>`; }), place: { A: [0, -11], B: [-11, 10], C: [12, 10], D: [0, 18] }, cap: "D is the midpoint of BC.", ok: true }, 420, 320);
+  })();
+
+  PROB["2019-lehigh-math-contest-27"] = (() => {
+    const R = Math.sqrt(21) / 3, u = 360 * Math.asin(0.5 / R) / Math.PI, v = 120 - u, O = [0, 0], t = 215;
+    const A = onC(O, R, t), B = onC(O, R, t - u), C = onC(O, R, t - 2 * u), D = onC(O, R, t - 3 * u), E = onC(O, R, t - 3 * u - v), F = onC(O, R, t - 3 * u - 2 * v);
+    return planeFig({ pts: { A, B, C, D, E, F }, polys: [["A B C D E F", DIM, ACCS]], circles: [[O, R, GLD, 1.8, "none"]], lens: [["A", "B", "1", 1, 12], ["B", "C", "1", 1, 12], ["C", "D", "1", 1, 12], ["D", "E", "2", -1, 13], ["E", "F", "2", -1, 13], ["F", "A", "2", -1, 13]], cap: "", ok: eq(dist(D, E), 2) && eq(dist(F, A), 2) }, 370, 370);
+  })();
+
+  PROB["2019-lehigh-math-contest-32"] = (() => {
+    const A = [0, 0], C = [4, 0], B = [2, 2 * Math.sqrt(3)], O = circumcenterOf(A, B, C), R = dist(O, A), P = onC(O, R, 252);
+    return planeFig({ pts: { A, B, C, P }, polys: [["A B C", DIM, ACCS]], circles: [[O, R, GLD, 1.8, "none"]], segs: [["B", "P", ACC, 2], ["A", "P", DIM, 1.6], ["P", "C", DIM, 1.6]], lens: [["A", "B", "4", 1, 12]], place: { A: [-12, 6], B: [0, -11], C: [12, 6], P: [-4, 18] }, cap: "", ok: true }, 360, 390);
+  })();
+
+  PROB["2018-lehigh-math-contest-10"] = (() => {
+    const T = [0, 10], F0 = [0, 0], P = [10, 0], Q = [10 * Math.sqrt(3), 0];
+    return planeFig({ pts: { T, F0, P, Q }, quiet: ["T", "F0", "P", "Q"], polys: [["T F0 Q", DIM, ACCS]], segs: [["T", "P", DIM, 1.8]], right: [["F0", "T", "Q"]], arcs: [["P", "F0", "T", 30, "45°"], ["Q", "F0", "T", 44, "30°"]], lens: [["P", "Q", "20", 1, 17], ["T", "F0", "h", 1, 13]], cap: "", ok: true }, 420, 280);
+  })();
+
+  PROB["2018-lehigh-math-contest-27"] = (() => {
+    const A = [0, 0], C = [2.2, 0], t = 1.25, B = [6.6 * Math.cos(t), 6.6 * Math.sin(t)], D = add(B, mul(sub(C, B), 0.75)), M = mid(A, D), P = lineInt(B, M, A, C);
+    return planeFig({ pts: { A, B, C, D, M, P }, names: { M: "M" }, polys: [["A B C", DIM, ACCS]], segs: [["A", "D", ACC, 1.8], ["B", "P", DIM, 1.8]], place: { A: [-11, 10], B: [0, -11], C: [12, 10], D: [13, 2], M: [14, 10], P: [0, 18] }, cap: "M is the midpoint of AD. The figure is not to scale.", ok: true }, 330, 420);
+  })();
+
+  PROB["2017-lehigh-math-contest-2"] = (() => {
+    const C = [0, 0], A = [8, 0], h = 8 * Math.tan(Math.PI / 9), B = [0, h], D = [h * Math.tan(35 * Math.PI / 180), 0];
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C", DIM, ACCS]], segs: [["B", "D", ACC, 1.8]], right: [["C", "A", "B"]], arcs: [["A", "C", "B", 58, "20°"]], place: { A: [12, 10], B: [0, -11], C: [-11, 10], D: [0, 18] }, cap: "BD cuts the angle B in half.", ok: true }, 430, 230);
+  })();
+
+  PROB["2017-lehigh-math-contest-16"] = (() => {
+    const A = [0, 0], C = [10, 0], F = [4, 0], B = [2.5, 7], D = mid(B, F), E = lineInt(A, D, B, C);
+    return planeFig({ pts: { A, B, C, D, E, F }, polys: [["A B C", DIM, ACCS]], segs: [["B", "F", DIM, 1.8], ["A", "E", ACC, 1.8]], lens: [["A", "F", "2", 1, 16], ["F", "C", "3", 1, 16]], place: { A: [-11, 10], B: [0, -11], C: [12, 10], D: [12, 10], E: [10, -8], F: [0, 18] }, cap: "D is the midpoint of BF. The numbers 2 and 3 show a ratio.", ok: true }, 420, 330);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
