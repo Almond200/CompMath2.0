@@ -13720,4 +13720,10 @@
     const B = [0, 0], C = [10, 0], A = [3.4, 7], M = mid(B, C), D = mid(A, M), N = lineInt(B, D, A, C), K = mid(N, C);
     return planeFig({ pts: { A, B, C, M, D, N, K }, polys: [["A B C", DIM, ACCS]], segs: [["A", "M", DIM, 1.6], ["B", "N", ACC, 1.9], ["M", "K", GLD, 1.9, "5 4"]], place: { A: [-2, -10], B: [-10, 9], C: [10, 9], M: [0, 15], D: [-9, -9], N: [11, -6], K: [11, -6] }, cap: "MK is parallel to BN: it is half of BN and twice DN.", ok: eq(dist(D, N) * 3, dist(D, B)) && eq(dist(M, K) * 2, dist(B, N)) }, 380, 310, 24);
   })();
+
+  PROB["2006-columbus-state-tournament-31"] = (() => {
+    // not to scale: s = 6, tree 3 above the wall, so P lies at x = -(s/2) * (s + 6) / 3
+    const s = 6, T = [0, s + 3], G = [0, s], C = [-3, s], D = [3, s], E = [3, 0], F = [-3, 0], S = [0, -3], P = [-3 * (s + 6) / 3, -3];
+    return planeFig({ pts: { T, G, C, D, E, F, S, P }, quiet: ["D", "E", "F"], polys: [["C D E F", DIM, ACCS, 2]], segs: [["T", "S", GLD, 1.7], ["S", "P", GLD, 1.7], ["T", "P", ACC, 1.8, "5 4"]], right: [["G", "T", "C"], ["S", "T", "P"]], place: { T: [11, -5], G: [11, -7], C: [-11, -5], S: [11, 11], P: [-10, 10] }, lens: [["T", "G", "30", -1, 13], ["C", "G", "s/2", 1, 11], ["P", "S", "1485", 1, 14]], cap: "The line of sight from the tree T touches the corner C. (Not to scale)", ok: eq((C[0] - T[0]) * (P[1] - T[1]), (C[1] - T[1]) * (P[0] - T[0])) }, 360, 330, 24);
+  })();
 })();
