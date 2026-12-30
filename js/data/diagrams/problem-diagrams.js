@@ -13422,4 +13422,76 @@
     const p = (x, y, z) => [x + 0.45 * y, z + 0.35 * y], a = 7, b = 5, c = 5, A = p(0, 0, 0), B = p(a, 0, 0), C = p(a, b, 0), E = p(0, 0, c), F = p(a, 0, c), G = p(a, b, c), H = p(0, b, c), D = p(0, b, 0), Y = p(a / 2, 0, c / 2), Z = p(a, b / 2, c / 2), X = p(a / 2, b / 2, c);
     return planeFig({ pts: { A, B, C, D, E, F, G, H, X, Y, Z }, quiet: ["A", "B", "C", "D", "E", "F", "G", "H"], polys: [["X Y Z", GLD, GLDS]], segs: ["A B", "B C", "C G", "G F", "F B", "F E", "E A", "E H", "H G"].map(s => [...s.split(" "), DIM, 1.8]).concat(["A D", "D C", "D H"].map(s => [...s.split(" "), FNT, 1.4, "5 4"])), mark: ["X", "Y", "Z"], place: { X: [0, -10], Y: [-12, 6], Z: [12, 4] }, lens: [["A", "B", "a", -1, 14], ["B", "C", "b", -1, 14], ["C", "G", "c", -1, 13]], cap: "X, Y and Z are the centers of the top, front and right faces.", ok: true }, 360, 300, 36);
   })();
+
+  PROB["2010-utah-state-math-contest-junior-14"] = (() => {
+    const p = (o, x, y, z) => [o + x + 0.42 * y, z + 0.34 * y], pts = {}, quiet = [], segs = [], polys = [];
+    const sel = [[["100", "110", "111", "101"], ACC, ACCS], [["000", "100", "111", "011"], GLD, GLDS], [["100", "010", "001"], ACC, ACCS]];
+    sel.forEach(([v, c, f], i) => {
+      const n = s => "abc"[i] + s; [0, 1].forEach(x => [0, 1].forEach(y => [0, 1].forEach(z => { const k = n(`${x}${y}${z}`); pts[k] = p(i * 2, x, y, z); quiet.push(k); })));
+      polys.push([v.map(n).join(" "), c, f]);
+      ["000 100", "100 101", "101 001", "001 000", "100 110", "110 111", "111 101", "001 011", "011 111"].forEach(s => { const [q, r] = s.split(" "); segs.push([n(q), n(r), DIM, 1.7]); });
+      ["000 010", "010 110", "010 011"].forEach(s => { const [q, r] = s.split(" "); segs.push([n(q), n(r), FNT, 1.4, "5 4"]); });
+    });
+    return planeFig({ pts, quiet, polys, segs, cap: "A face, a plane through two opposite edges, and a plane through three corners", ok: sel.length === 3 }, 460, 190, 22);
+  })();
+  PROB["2010-utah-state-math-contest-senior-8"] = (() => {
+    const P = [4, 16], Q = [24, 26], S = [7, 10], R = add(Q, sub(S, P));
+    return planeFig({ pts: { P, Q, R, S }, polys: [["P Q R S", DIM, ACCS]], right: [["P", "Q", "S"]], mark: ["P"], names: { P: "P (4, 16)", Q: "Q (24, 26)", S: "S (7, y)" }, place: { P: [-22, -12], Q: [0, -12], R: [16, 6], S: [0, 19] }, lens: [["P", "Q", "10√5", 1, 14], ["P", "S", "3√5", -1, 20]], cap: "The rectangle PQRS", ok: eq(dist(P, Q) * dist(P, S), 150) }, 400, 280, 44);
+  })();
+  PROB["2010-utah-state-math-contest-senior-20"] = (() => {
+    const h = Math.sqrt(15), A = [0, h], B = [-1, 0], C = [1, 0], M = [0, 0], r = 8 / h, O = [0, h - r];
+    return planeFig({ pts: { A, B, C, M, O }, quiet: ["M"], circles: [[O, r, FNT, 1.6]], polys: [["A B C", ACC, ACCS]], segs: [["A", "M", GLD, 1.8, "5 4"]], right: [["M", "A", "C"]], place: { O: [13, 5], B: [-9, 14], C: [9, 14], A: [0, -9] }, lens: [["B", "A", "4", -1, 11], ["A", "C", "4", -1, 11], ["M", "C", "1", 1, 10], ["M", "B", "1", -1, 10]], cap: "The triangle with its height √15 and its circle", ok: eq(dist(O, B), r) }, 320, 320, 32);
+  })();
+  PROB["2011-utah-state-math-contest-junior-15"] = (() => {
+    const O = [0, 0], V = [0, 1, 2, 3, 4, 5].map(k => onC(O, 2, 60 * k)), [A, B, C, D, E, F] = V, M = mid(B, C), r = Math.sqrt(3);
+    return planeFig({ pts: { A, B, C, D, E, F, O, M }, quiet: ["A", "B", "C", "D", "E", "F", "M"], circles: [[O, 2, FNT, 1.6], [O, r, ACC, 1.8, ACCS]], polys: [["A B C D E F", DIM]], segs: [["O", "B", GLD, 1.8], ["O", "C", GLD, 1.8], ["O", "M", GLD, 1.8, "5 4"]], right: [["M", "O", "C"]], place: { O: [0, 16] }, lens: [["O", "B", "s", -1, 11], ["B", "C", "s", 1, 9]], cap: "The hexagon with the two circles and one of its six triangles", ok: eq(dist(O, M), r) }, 330, 340, 26);
+  })();
+  PROB["2011-utah-state-math-contest-senior-31"] = (() => {
+    const C = [2, 3], el = Array.from({ length: 73 }, (_, i) => { const t = i * Math.PI / 36; return [2 + 2 * Math.cos(t), 3 + 3 * Math.sin(t)]; });
+    return planeFig({ pts: { C, U: [0, 3], V: [2, 0], a: [-1, 0], b: [5, 0], c: [0, -1], d: [0, 6.6] }, quiet: ["U", "V", "a", "b", "c", "d"], segs: [["a", "b", FNT, 1.5], ["c", "d", FNT, 1.5], ["C", "U", GLD, 1.8, "5 4"], ["C", "V", GLD, 1.8, "5 4"]], more: at => [pline(el.map(at), ACC, 2)], names: { C: "(h, k)" }, place: { C: [6, -10] }, lens: [["U", "C", "2", 1, 10], ["C", "V", "3", 1, 11]], cap: "One of the four positions of the ellipse", ok: eq(el[36][0], 0) && eq(el[54][1], 0) }, 300, 340, 24);
+  })();
+  PROB["2015-utah-state-math-contest-junior-12"] = (() => {
+    const p = (x, y, z) => [x + 0.42 * y, z + 0.34 * y], pts = {}, quiet = [];
+    [0, 2].forEach(x => [0, 2].forEach(y => [0, 2].forEach(z => { pts[`c${x}${y}${z}`] = p(x, y, z); quiet.push(`c${x}${y}${z}`); })));
+    const H = [[1, 0, 0], [0, 0, 1], [0, 1, 2], [1, 2, 2], [2, 2, 1], [2, 1, 0]]; H.forEach((h, i) => { pts["h" + i] = p(...h); quiet.push("h" + i); });
+    const s = (l, c, w, d) => l.map(t => { const [a, b] = t.split(" "); return ["c" + a, "c" + b, c, w, d]; });
+    return planeFig({ pts, quiet, polys: [["h0 h1 h2 h3 h4 h5", GLD, GLDS]], segs: [...s(["000 200", "200 202", "202 002", "002 000", "200 220", "220 222", "222 202", "002 022", "022 222"], DIM, 1.8), ...s(["000 020", "020 220", "020 022"], FNT, 1.4, "5 4")], cap: "The plane through the midpoints of six edges cuts all six faces.", ok: H.every(h => h[0] - h[1] + h[2] === 1) }, 340, 300, 28);
+  })();
+  PROB["2015-utah-state-math-contest-senior-9"] = PROB["2015-utah-state-math-contest-junior-12"];
+  PROB["2015-utah-state-math-contest-junior-26"] = (() => {
+    const at = (x, y) => [180 + x, 30 + y], r = 90, h = 210, e = 0.24, el = (k, dash, half) => { const [x, y] = at(0, h * k), a = r * k, b = a * e; return `<path d="M ${x - a} ${y} A ${a} ${b} 0 0 ${half ? 0 : 1} ${x + a} ${y}" fill="none" stroke="${half ? DIM : FNT}" stroke-width="1.7"${dash ? ' stroke-dasharray="5 4"' : ""}/>`; };
+    const q = k => [at(-r * k, h * k), at(r * k, h * k)], [a, b] = q(1 / 3), [c, d] = q(2 / 3), k1 = 1 / 3, k2 = 2 / 3;
+    const band = `<path d="M ${a.join(" ")} A ${r * k1} ${r * k1 * e} 0 0 0 ${b.join(" ")} L ${d.join(" ")} A ${r * k2} ${r * k2 * e} 0 0 1 ${c.join(" ")} Z" fill="${ACCS}" stroke="${ACC}" stroke-width="1.8"/>`;
+    return wrap(360, 300, [band, ...[k1, k2, 1].flatMap(k => [el(k, true, false), el(k, false, true)]), seg(at(0, 0), q(1)[0], DIM, 2), seg(at(0, 0), q(1)[1], DIM, 2), txt(add(at(50, h / 6), [10, 0]), "1/27", DIM, 13), txt(add(at(78, h / 2), [14, 0]), "7/27", ACC, 13), txt(add(at(110, h * 5 / 6), [18, 0]), "19/27", DIM, 13), cap(360, 300, "Three cones with the same vertex: the parts of the volume" + MM(eq(1 + 7 + 19, 27)))]);
+  })();
+  PROB["2015-utah-state-math-contest-senior-24"] = PROB["2015-utah-state-math-contest-junior-26"];
+  PROB["2016-utah-state-math-contest-junior-39"] = (() => {
+    const p = (x, y, z) => [y - 0.42 * x, z - 0.3 * x], pts = {}, quiet = [], put = (n, v) => { pts[n] = p(...v); quiet.push(n); };
+    [["X", 0], ["Y", 1], ["Z", 2]].forEach(([n, i]) => [1, -1].forEach(s => { const v = [0, 0, 0]; v[i] = 3 * s; put("L" + n + (s > 0 ? "p" : "m"), v); const w = [0, 0, 0]; w[i] = s; put("S" + n + (s > 0 ? "p" : "m"), w); }));
+    [1, -1].forEach(x => [1, -1].forEach(y => [1, -1].forEach(z => put(`c${x}${y}${z}`, [x, y, z]))));
+    const E = (o, c, w, back) => ["Xp Yp", "Xp Ym", "Xp Zp", "Xp Zm", "Yp Zp", "Yp Zm", "Ym Zp", "Ym Zm", "Xm Yp", "Xm Ym", "Xm Zp", "Xm Zm"].map(t => { const [a, b] = t.split(" "); return [o + a, o + b, c, w, t.startsWith("Xm") ? "5 4" : ""]; });
+    const cube = []; [1, -1].forEach(a => [1, -1].forEach(b => { cube.push([`c1${a}${b}`, `c-1${a}${b}`], [`c${a}1${b}`, `c${a}-1${b}`], [`c${a}${b}1`, `c${a}${b}-1`]); }));
+    return planeFig({ pts, quiet, segs: [...E("L", DIM, 1.8), ...cube.map(([a, b]) => [a, b, ACC, 1.5]), ...E("S", GLD, 1.8)], cap: "The large octahedron, the cube (blue) and the small octahedron (gold)", ok: [0, 1, 2].every(i => eq(([3, 0, 0][i] + [0, 3, 0][i] + [0, 0, 3][i]) / 3, 1)) }, 400, 400, 24);
+  })();
+  PROB["2016-utah-state-math-contest-senior-36"] = PROB["2016-utah-state-math-contest-junior-39"];
+  PROB["2017-utah-state-math-contest-junior-5"] = (() => {
+    const A = [7, 3], B = [12, 3], C = [7, 15], D = [12, 15];
+    return planeFig({ pts: { A, B, C, D, l: [4, 15], m: [15, 15] }, quiet: ["l", "m"], polys: [["A B C", ACC, ACCS], ["A B D", GLD, GLDS]], segs: [["l", "m", FNT, 1.5, "5 4"]], right: [["A", "B", "C"], ["B", "A", "D"]], names: { A: "(7, 3)", B: "(12, 3)", C: "c = 0", D: "c = 5" }, place: { A: [-12, 18], B: [14, 18], C: [-4, -10], D: [4, -10] }, cap: "The third vertex lies on the dashed line y = 15.", ok: eq(dist(A, B), 5) && eq(dist(A, C), 12) }, 330, 340, 36);
+  })();
+  PROB["2018-utah-state-math-contest-senior-36"] = (() => {
+    const O = [0, 0], s = Math.SQRT2, A = [s, 0], B = [0, s], T = mid(A, B);
+    return planeFig({ pts: { O, A, B, T, a: [1.85, s - 1.85], b: [s - 1.85, 1.85] }, quiet: ["a", "b"], circles: [[O, 1, DIM, 1.8]], polys: [["O A B", FNT, ACCS, 1.4]], segs: [["a", "b", ACC, 2], ["O", "T", GLD, 1.8]], right: [["T", "O", "A"]], mark: ["T"], names: { A: "(a, 0)", B: "(0, a)" }, place: { O: [-11, 12], A: [24, -6], B: [26, -6], T: [10, -8] }, lens: [["O", "T", "1", 1, 10]], cap: "The radius to T is the height of the triangle.", ok: eq(dist(O, T), 1) }, 330, 320, 26);
+  })();
+  PROB["2019-utah-state-math-contest-junior-22"] = (() => {
+    const p = (x, y, z) => [x + 0.45 * y, z + 0.3 * y], b = 230, h = Math.sqrt(219 * 219 - b * b / 2), A = p(0, 0, 0), B = p(b, 0, 0), C = p(b, b, 0), D = p(0, b, 0), M = p(b / 2, b / 2, 0), T = p(b / 2, b / 2, h);
+    return planeFig({ pts: { A, B, C, D, M, T }, polys: [["T M B", GLD, GLDS]], segs: [["A", "B", DIM, 1.9], ["B", "C", DIM, 1.9], ["C", "D", FNT, 1.4, "5 4"], ["D", "A", FNT, 1.4, "5 4"], ["T", "A", DIM, 1.9], ["T", "B", DIM, 1.9], ["T", "C", DIM, 1.9], ["T", "D", FNT, 1.4, "5 4"]], right: [["M", "T", "B"]], mark: ["M"], place: { A: [-10, 12], B: [10, 13], C: [12, 4], D: [-10, -6], M: [-12, 8], T: [0, -10] }, lens: [["A", "B", "230", -1, 15], ["T", "M", "h", 1, 11], ["T", "B", "219", -1, 18]], cap: "The gold triangle has the height h and half a diagonal as legs.", ok: eq(Math.hypot(h, b * Math.SQRT1_2), 219) }, 400, 290, 34);
+  })();
+  PROB["2020-utah-state-math-contest-junior-20"] = (() => {
+    const T = [0, 12], M = [0, 0], A = [-5, 0], B = [5, 0], ring = s => Array.from({ length: 37 }, (_, i) => { const t = s * i * Math.PI / 36; return [5 * Math.cos(t), 1.3 * Math.sin(t)]; });
+    return planeFig({ pts: { T, M, A, B, z: [0, -1.4] }, quiet: ["T", "M", "A", "B", "z"], polys: [["T M B", FNT, ACCS, 1.4]], segs: [["T", "A", DIM, 2], ["T", "B", ACC, 2]], more: at => [pline(ring(-1).map(at), DIM, 2), pline(ring(1).map(at), FNT, 1.4)], right: [["M", "T", "B"]], lens: [["T", "M", "12", -1, 13], ["M", "B", "5", 1, 9], ["T", "B", "13", -1, 14]], cap: "The slant height 13 from the radius 5 and the height 12", ok: eq(Math.hypot(5, 12), 13) }, 320, 330, 28);
+  })();
+  PROB["2020-utah-state-math-contest-junior-21"] = (() => {
+    const O = [0, 0], P = [-5, 5], M = [1, 3], Q = [7, 1];
+    return planeFig({ pts: { P, M, Q, O, a: [-0.7, -2.1], b: [2.6, 7.8], x: [-6, 0], y: [8, 0], u: [0, -2.1], v: [0, 7.8] }, quiet: ["a", "b", "x", "y", "u", "v", "O"], segs: [["x", "y", FNT, 1.4], ["u", "v", FNT, 1.4], ["a", "b", ACC, 2], ["P", "Q", GLD, 1.8]], right: [["M", "P", "b"]], mark: ["M"], names: { P: "P (−5, 5)", M: "(1, 3)", Q: "Q" }, place: { M: [26, -2], P: [10, -11], Q: [0, -10] }, cap: "The line y = 3x halves PQ at a right angle.", ok: eq(dist(P, M), dist(M, Q)) && eq(dist(P, O), dist(Q, O)) }, 400, 300, 24);
+  })();
 })();
