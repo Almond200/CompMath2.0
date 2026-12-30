@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Lehigh 2017 to 2021: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 78 Lehigh problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 9 geometry problems got a figure. No answer and no rating changed.
+
 **Lehigh 2021 to 2026 2021 to 2026: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 76 Lehigh 2021 to 2026 problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 10 geometry problems got a figure. No answer and no rating changed.
 
 **Two more rows of links as bullet lists (Claude, 2026-12-30; asked for by the owner).** On a card's page, the rows of the Contest profile that name cards or topics (Common methods, Common patterns, Related Methods, Related Patterns, Topics) list one link to a line, and so does the Cards row on the page of a topic with few problems. On the results of a set in Practice and Arena, each "Topic to revisit" lists its missed, retried and unanswered problems below it.
