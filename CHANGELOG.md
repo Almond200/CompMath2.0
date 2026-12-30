@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**UMD 2006 to 2011: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 75 UMD problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 4 geometry problems got a figure. No answer and no rating changed.
+
 **UMD 2011 to 2016: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 77 UMD problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 6 geometry problems got a figure. No answer and no rating changed.
 
 **UMD 2016 to 2022: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 81 UMD problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 8 geometry problems got a figure. No answer and no rating changed.
