@@ -2,6 +2,12 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**One rule for the hover boxes, and clearer links to the textbooks (Claude, 2026-12-30; asked for by the owner).**
+- *Problems:* a hover box that doesn't show the problem's text now always says its subject. It named the contest again for the 2,475 problems without a tagged card. The subject is the one that the problem page files it under, where it used to be worked out from the cards and named another subject for about 1,300 problems. In a textbook, and on an open problem in Practice or Arena, the box no longer repeats an AMC or AIME problem that stands right below the link.
+- *Textbook sections:* a link to a section, such as A2.1.1 under "Sections that lead here", shows its title, its first sentences and its place in the book. A link to a chapter shows the chapter's title and number of sections. Links to figures, theorems, Examples and problems have no box.
+- *Study a concept more* is a bullet list.
+- *"Full solution in the textbook"* reads "Another solution in the textbook", since neither solution is fuller. It says "Solution in the textbook" while the page has no other solution.
+
 **Solutions on their own page: all of Fermat (Claude, 2026-12-29; asked for by the owner).** The 243 problems of the Fermat Contest (1998 to 2025) that were solved only in a textbook now have a solution, a follow-up for mistakes and a register entry on their own page. Five have a new figure.
 
 **BmMT 2012 to 2025: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 116 BmMT problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 6 geometry problems got a figure. No answer and no rating changed.
