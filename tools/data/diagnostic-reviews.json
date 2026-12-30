@@ -210914,5 +210914,1392 @@
       "elo": 1370,
       "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
     }
+  },
+  "2026-umd-hsmc-part-i-3": {
+    "subject": "algebra",
+    "verification": "A computer multiplied the roots: 210.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-umd-hsmc-part-i-4": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-umd-hsmc-part-i-5": {
+    "subject": "combinatorics",
+    "verification": "A computer formed both sets: 96 elements.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-umd-hsmc-part-i-10": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: a box with all its measures given"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-umd-hsmc-part-i-11": {
+    "subject": "number theory",
+    "verification": "A computer worked out the power modulo 9: 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-umd-hsmc-part-i-12": {
+    "subject": "number theory",
+    "verification": "A computer worked out all sums: 23 is the largest that is missing.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-umd-hsmc-part-i-13": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 64 sequences: 20 are good.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-umd-hsmc-part-i-14": {
+    "subject": "number theory",
+    "verification": "A computer squared the number with 250 digits: 2250.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-umd-hsmc-part-i-15": {
+    "subject": "algebra",
+    "verification": "A computer added the terms: A and B are 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-umd-hsmc-part-i-16": {
+    "subject": "geometry",
+    "verification": "A computer measured the angle with coordinates: 15 degrees.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-umd-hsmc-part-i-18": {
+    "subject": "number theory",
+    "verification": "A computer counted the factors of all numbers from 1 on: 45360 is the first with 100.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-umd-hsmc-part-i-20": {
+    "subject": "geometry",
+    "verification": "A computer tested the triangle 5, 12, 13: only ab gives the area 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-umd-hsmc-part-i-21": {
+    "subject": "algebra",
+    "verification": "A computer worked out the terms: a_100 = 5050.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-umd-hsmc-part-i-22": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-umd-hsmc-part-i-23": {
+    "subject": "combinatorics",
+    "verification": "A computer worked out all piles up to 2026: 507.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-umd-hsmc-part-i-24": {
+    "subject": "algebra",
+    "verification": "A computer added the logarithms of all factors: exactly 507 times log 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2026-umd-hsmc-part-i-25": {
+    "subject": "geometry",
+    "verification": "A computer measured the distances for this circle: 12.25 = 16 - r and 13.75 = 10 + r.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-umd-hsmc-part-i-1": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: one equation for the radius"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 800,
+      "elo": 800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-umd-hsmc-part-i-3": {
+    "subject": "number theory",
+    "verification": "A computer divided 311 by 99: 3.141414...",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1000,
+      "elo": 1000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-umd-hsmc-part-i-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-umd-hsmc-part-i-6": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-umd-hsmc-part-i-8": {
+    "subject": "algebra",
+    "verification": "A computer tried x = 0 to 19: equal at 7 and 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-umd-hsmc-part-i-10": {
+    "subject": "combinatorics",
+    "verification": "A computer multiplied the factors: 19275223968000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-umd-hsmc-part-i-11": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-umd-hsmc-part-i-12": {
+    "subject": "number theory",
+    "verification": "A computer tried x below 3000 and y below 1000: only even a appear.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-umd-hsmc-part-i-14": {
+    "subject": "number theory",
+    "verification": "A computer tried all x and y: 39.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-umd-hsmc-part-i-15": {
+    "subject": "number theory",
+    "verification": "A computer listed all powers: 41.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-umd-hsmc-part-i-16": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all strings up to length 12: 49.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-umd-hsmc-part-i-17": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-umd-hsmc-part-i-18": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the pairs of seats: 4 of 28.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-umd-hsmc-part-i-20": {
+    "subject": "algebra",
+    "verification": "A computer worked out the largest sine from a to 2a: 0.5 for a = 13 pi/12, and it found no larger a up to 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-umd-hsmc-part-i-23": {
+    "subject": "number theory",
+    "verification": "A computer worked out the product with fractions: 9/5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-umd-hsmc-part-i-25": {
+    "subject": "algebra",
+    "verification": "A computer worked out f(1) to f(900): the smallest value is 0, the largest is 1, and 40 are 1/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-umd-hsmc-part-i-3": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: three distances from the origin"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 900,
+      "elo": 900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-umd-hsmc-part-i-4": {
+    "subject": "number theory",
+    "verification": "A computer went through the squares: 576.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 800,
+      "elo": 800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-umd-hsmc-part-i-5": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 800,
+      "elo": 800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-umd-hsmc-part-i-7": {
+    "subject": "geometry",
+    "verification": "A computer tried all boxes: the volume is always 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: only the equation for two faces counts"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-umd-hsmc-part-i-8": {
+    "subject": "number theory",
+    "verification": "A computer tried all primes below 100: 11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-umd-hsmc-part-i-13": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 125 functions: 45.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-umd-hsmc-part-i-15": {
+    "subject": "number theory",
+    "verification": "A computer tried all factors of 2025: 16 different a.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-umd-hsmc-part-i-16": {
+    "subject": "number theory",
+    "verification": "A computer tried all four-digit numbers: 26.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-umd-hsmc-part-i-18": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-umd-hsmc-part-i-19": {
+    "subject": "combinatorics",
+    "verification": "A computer colored the four groups in all ways: 36 use all three colors.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-umd-hsmc-part-i-20": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all seatings: 4/15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-umd-hsmc-part-i-22": {
+    "subject": "algebra",
+    "verification": "A computer listed both families with fractions and tested each: 134 different solutions.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-umd-hsmc-part-i-23": {
+    "subject": "algebra",
+    "verification": "A computer counted the factorizations for all pairs (m, n): 188.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-umd-hsmc-part-i-25": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-umd-hsmc-part-i-2": {
+    "subject": "algebra",
+    "verification": "A computer made all 100 jumps: 298.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-umd-hsmc-part-i-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 800,
+      "elo": 800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-umd-hsmc-part-i-7": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-umd-hsmc-part-i-8": {
+    "subject": "number theory",
+    "verification": "A computer tried all primes: 11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-umd-hsmc-part-i-12": {
+    "subject": "algebra",
+    "verification": "A computer tested a = 1.7: the value is 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-umd-hsmc-part-i-13": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: a figure would show the special triangle and so the answer"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-umd-hsmc-part-i-14": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-umd-hsmc-part-i-15": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-umd-hsmc-part-i-16": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all integers from 123 to 789: 180.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1600,
+      "elo": 1600,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-umd-hsmc-part-i-17": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-umd-hsmc-part-i-18": {
+    "subject": "number theory",
+    "verification": "A computer tried a and b from -500 to 500: 3 triples.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-umd-hsmc-part-i-19": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-umd-hsmc-part-i-21": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-umd-hsmc-part-i-22": {
+    "subject": "algebra",
+    "verification": "A computer worked out the last digit of the power of 2: 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-umd-hsmc-part-i-23": {
+    "subject": "geometry",
+    "verification": "A computer put the angles in: the sides are 1 and 2, and the area is 0.6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-umd-hsmc-part-i-24": {
+    "subject": "number theory",
+    "verification": "A computer added the carries of all 100 additions with this rule: 294.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-umd-hsmc-part-i-1": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 800,
+      "elo": 800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-umd-hsmc-part-i-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-umd-hsmc-part-i-3": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the rabbit goes along the legs of a right triangle with given lengths"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 800,
+      "elo": 800,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-umd-hsmc-part-i-4": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1000,
+      "elo": 1000,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-umd-hsmc-part-i-6": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-umd-hsmc-part-i-9": {
+    "subject": "algebra",
+    "verification": "A computer put 1, 2, 3 and -6 into the polynomial: always 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-umd-hsmc-part-i-10": {
+    "subject": "number theory",
+    "verification": "A computer checked 44 times 44 + 2 = 1938.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-umd-hsmc-part-i-11": {
+    "subject": "algebra",
+    "verification": "A computer looked for changes of sign from 0 to 2 pi: 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-umd-hsmc-part-i-12": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: a figure would show the special triangle and so the answer"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-umd-hsmc-part-i-13": {
+    "subject": "geometry",
+    "verification": "A computer worked out BD for legs of length 1: 0.5858 with the angle bisector theorem and with choice (B).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   }
 }

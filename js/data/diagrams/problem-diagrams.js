@@ -11667,6 +11667,38 @@
     return planeFig({ pts: { O, A, B, P }, quiet: ["O", "A", "B", "P"], circles: [[O, 4, DIM, 1.8, "none"], [A, 1, DIM, 1.8, "none"], [B, 3, DIM, 1.8, "none"], [P, r, ACC, 2, ACCS]], more: at => [dot(at(A)), dot(at(B)), txt([at(A)[0], at(A)[1] - 14], "1", undefined, 14), txt([at(B)[0], at(B)[1] - 14], "3", undefined, 14)], cap: "The large circle has the radius 4.", ok: eq(dist(A, P), 1 + r) && eq(dist(B, P), 3 + r) }, 350, 370);
   })();
 
+  // ---- UMD 2022 to 2026 from the textbooks ----
+
+  PROB["2026-umd-hsmc-part-i-16"] = (() => {
+    const A = [0, 0], B = onC(A, 10, -110), C = onC(A, 10, -70), bc = dist(B, C), D = add(B, mul(norm(sub(A, B)), bc));
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C", DIM, ACCS]], segs: [["C", "D", ACC, 1.8]], arcs: [["A", "B", "C", 26, "40°"]], place: { A: [0, -12], B: [-11, 10], C: [11, 10], D: [-13, 0] }, cap: "AB = AC and BD = BC.", ok: eq(dist(B, D), bc) }, 320, 390);
+  })();
+
+  PROB["2026-umd-hsmc-part-i-20"] = (() => {
+    const A = [0, 0], B = [8, 0], C = [0, 6], I = [2, 2], T = foot(I, B, C);
+    return planeFig({ pts: { A, B, C, T }, quiet: ["T"], polys: [["A B C", DIM, ACCS]], circles: [[I, 2, ACC, 1.8, "none"]], right: [["A", "B", "C", 11]], lens: [["C", "T", "a", 1, 14], ["T", "B", "b", 1, 14]], more: at => [dot(at(T))], place: { A: [-11, 10], B: [12, 10], C: [-11, -8] }, cap: "", ok: true }, 390, 310);
+  })();
+
+  PROB["2024-umd-hsmc-part-i-25"] = (() => {
+    const s = 6 * Math.sqrt(3), P = onC([0, 0], 6, 90), Q = onC([0, 0], 6, 210), R = onC([0, 0], 6, 330), O = [0, 0], K = [15, 0], X = add(P, mul(sub(R, P), 0.35)), Y = onC(K, 2, 120), M = mid(X, Y);
+    return planeFig({ pts: { P, Q, R, O, K, X, Y, M }, quiet: ["P", "Q", "R", "O", "K"], polys: [["P Q R", DIM, "none"]], circles: [[K, 2, DIM, 1.8, "none"]], segs: [["O", "K", FNT, 1.3, "5 4"], ["X", "Y", ACC, 1.8]], place: { X: [10, -10], Y: [4, -12], M: [0, -12] }, more: at => [dot(at(O)), dot(at(K)), txt(add(at([9.5, 0]), [0, 15]), "15", undefined, 14)], cap: "The side of the triangle is 6√3, and the radius is 2.", ok: eq(dist(P, Q), s) }, 430, 270);
+  })();
+
+  PROB["2023-umd-hsmc-part-i-17"] = (() => {
+    const A = [3.5, 7], B = [0, 0], C = [10, 0], D = mid(B, C), E = mid(C, A), F = mid(A, B);
+    return planeFig({ pts: { A, B, C, D, E, F }, quiet: ["D", "E", "F"], polys: [["A B C", DIM, ACCS]], segs: [["A", "D", ACC, 1.8], ["B", "E", ACC, 1.8], ["C", "F", ACC, 1.8]], more: at => [dot(at(D)), dot(at(E)), dot(at(F))], place: { A: [0, -12], B: [-11, 10], C: [12, 10] }, cap: "The blue lines are the medians.", ok: true }, 400, 310);
+  })();
+
+  PROB["2023-umd-hsmc-part-i-23"] = (() => {
+    const g = Math.atan(0.5) * 180 / Math.PI, B = [0, 0], a = Math.sqrt(1 + 4 - 4 * 0.8), C = [a, 0], A = onC(B, 1, g + 90);
+    return planeFig({ pts: { A, B, C }, polys: [["A B C", DIM, ACCS]], lens: [["A", "B", "1", 1, 14], ["A", "C", "2", -1, 14]], place: { A: [-4, -12], B: [-6, 14], C: [12, 8] }, cap: "The angle at B is 90° larger than the angle at C.", ok: eq(dist(A, C), 2) }, 400, 260);
+  })();
+
+  PROB["2022-umd-hsmc-part-i-13"] = (() => {
+    const A = [0, 0], B = [6, 0], C = [0, 6], D = [6 * (Math.SQRT2 - 1), 0];
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C", DIM, ACCS]], segs: [["C", "D", ACC, 1.8]], right: [["A", "B", "C", 11]], arcs: [["C", "A", "D", 34, ""], ["C", "D", "B", 42, ""]], place: { A: [-11, 10], B: [12, 10], C: [-11, -8], D: [0, 17] }, cap: "The two angles at C are equal.", ok: true }, 360, 360);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {

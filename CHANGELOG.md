@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**UMD 2022 to 2026: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 73 UMD problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 6 geometry problems got a figure. No answer and no rating changed.
+
 **Solutions on their own page: Columbus State 2005 to 2009 (Claude, 2026-12-30; asked for by the owner).** 88 more problems of the Columbus State Tournament (2009 back to 2005) that were solved only in a textbook now have a solution, a follow-up for mistakes and a register entry on their own page. One has a new figure.
 
 **Lehigh 1999 to 2006: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 87 Lehigh problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 4 geometry problems got a figure. No answer and no rating changed.
