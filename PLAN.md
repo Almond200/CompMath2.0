@@ -66,6 +66,7 @@ What is next, in the owner's order:
 - UMD 2022 to 2026: all 73 problems, 2026-12-30.
 - UMD 2016 to 2022: all 81 problems, 2026-12-30.
 - UMD 2011 to 2016: all 77 problems, 2026-12-30.
+- UMD 2006 to 2011: all 75 problems, 2026-12-30.
 
 Ratings that look way off are listed in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md), for the owner; none is changed.
 
