@@ -258,7 +258,7 @@ tools/practice-set.js          writes problem entries from a JSON file of edits
 tools/add-tag.js               adds a card to problems and to their AMC 10/12 twins
 tools/few-tags.js              problems by number of cards cited, with strategies and LIVE hints
 tools/practice-gaps.js         cards under two practice problems (--check is a gate)
-tools/check-problems.sh        the eleven quick problem-data checks; run it before merging problem data
+tools/check-problems.sh        the twelve quick checks for problem data, and that textbook math fits a phone; run it before merging problem data
 tools/import-live-ratings.py   takes LIVE's ratings for AMC, AIME and AHSME problems
 tools/hmmt-results.py          rates HMMT problems from the official solve counts
 tools/rescale-ratings.py       the one-time move of ten contests' estimates to the AMC scale (--undo puts them back)

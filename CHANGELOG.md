@@ -8,6 +8,14 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 - *Study a concept more* is a bullet list.
 - *"Full solution in the textbook"* reads "Another solution in the textbook", since neither solution is fuller. It says "Solution in the textbook" while the page has no other solution.
 
+**Calgary Junior 2004 to 2025: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 63 Calgary Junior problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 0 geometry problems got a figure. No answer and no rating changed.
+
+**MBMT 2016 to 2026: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 225 MBMT problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 24 geometry problems got a figure. No answer and no rating changed.
+
+**The written reasons for 3,060 ratings are back (Claude, 2026-12-30; asked for by the owner).** While solutions were added from December 27 to 29, the tool replaced the written reason for a rating with a shorter one, although the rating itself stayed. The older and fuller reasons are back, and so are 47 rating notes in the review register. No rating changed. The tool has kept reasons by itself since PR 993.
+
+**The quick check before merging problems now measures width too (Claude, 2026-12-30; asked for by the owner).** `tools/check-problems.sh` also runs `check-display-width.cjs`, about one second, because a solution corrected in a textbook left a line too wide for a phone (PR #983) and nothing noticed before the merge. CHECKS.md no longer says that the script runs the chapters' verify scripts, which it never did.
+
 **Solutions on their own page: all of Fermat (Claude, 2026-12-29; asked for by the owner).** The 243 problems of the Fermat Contest (1998 to 2025) that were solved only in a textbook now have a solution, a follow-up for mistakes and a register entry on their own page. Five have a new figure.
 
 **BmMT 2012 to 2025: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 116 BmMT problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 6 geometry problems got a figure. No answer and no rating changed.

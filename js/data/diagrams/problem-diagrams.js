@@ -11187,6 +11187,127 @@
     return planeFig({ pts: { A, B, T, X, O, K, e }, quiet: ["O", "K", "e"], circles: [[O, 20, ACC, 1.7, "none"], [K, 13, GLD, 1.7, "none"]], segs: [["A", "B", DIM, 1.8], ["X", "e", DIM, 1.8]], more: at => [txt(at([O[0], O[1] + 1]), "20", undefined, 14), txt(at([K[0], K[1] + 1]), "13", undefined, 14)], place: { A: [0, 18], B: [0, 18], X: [0, 18], T: [16, 2] }, cap: "The radii are written in the circles.", ok: eq(dist(O, K), 33) && eq(dist(X, T), L / 2) }, 430, 340);
   })();
 
+  // ---- MBMT from the textbooks ----
+
+  PROB["2025-mbmt-upper-geometry-7"] = (() => {
+    const R = 289 / 16, O = [0, R - 8], B = [-15, 0], C = [15, 0], P = [0, -8], Y = [0, 0], A = onC(O, R, 112), X = lineInt(A, P, B, C);
+    return planeFig({ pts: { A, B, C, P, X, Y }, circles: [[O, R, ACC, 1.6, "none"]], polys: [["A B C", DIM, "none"], ["B P C", "none", ACCS]], segs: [["A", "P", DIM, 1.6], ["B", "P", DIM, 1.6], ["P", "C", DIM, 1.6], ["P", "Y", GLD, 1.8]], right: [["Y", "P", "C"]], place: { A: [-8, -11], B: [-13, 4], C: [13, 4], P: [0, 18], X: [-10, -8], Y: [10, -8] }, cap: "BC = 30 and PY = 8", ok: eq(dist(O, B), R) }, 380, 400);
+  })();
+
+  PROB["2025-mbmt-upper-geometry-8"] = (() => {
+    const A = [5, 12], B = [0, 0], C = [14, 0], I = [6, 4], g = (p, q, r) => [(p[0] + q[0] + r[0]) / 3, (p[1] + q[1] + r[1]) / 3], P = g(I, B, C), Q = g(I, C, A), S = g(I, A, B);
+    return planeFig({ pts: { A, B, C, I, P, Q, S }, quiet: ["P", "Q", "S"], polys: [["A B C", DIM, "none"], ["P Q S", ACC, ACCS]], segs: [["I", "A", FNT, 1.4, "5 4"], ["I", "B", FNT, 1.4, "5 4"], ["I", "C", FNT, 1.4, "5 4"]], lens: [["A", "B", "13", 1, 14], ["B", "C", "14", 1, 16], ["C", "A", "15", 1, 14]], more: at => [dot(at(P)), dot(at(Q)), dot(at(S))], place: { A: [0, -11], B: [-11, 10], C: [11, 10], I: [10, 12] }, cap: "The blue triangle joins the three centroids.", ok: true }, 400, 380);
+  })();
+
+  PROB["2024-mbmt-lower-geometry-7"] = (() => {
+    const a = Math.PI / 7, d = 4, L = d / (2 * Math.sin(a / 2)), A = [0, 0], B = [L * Math.cos(a), L * Math.sin(a)], D = [d * Math.cos(a), d * Math.sin(a)], E = [2 * d * Math.cos(a), 0], C = [L, 0];
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C", DIM, "none"]], segs: [["D", "E", DIM, 1.8], ["E", "B", DIM, 1.8]], more: at => [[A, D], [D, E], [E, B], [B, C]].map(([p, q]) => { const m = mid(p, q), u = norm(sub(q, p)), a = at([m[0] - 0.13 * u[1], m[1] + 0.13 * u[0]]), b = at([m[0] + 0.13 * u[1], m[1] - 0.13 * u[0]]); return `<path d="M${a[0]} ${a[1]}L${b[0]} ${b[1]}" stroke="${ACC}" stroke-width="2.4" fill="none"/>`; }), arcs: [["A", "B", "C", 40, ""], ["B", "E", "C", 40, ""]], place: { A: [-11, 8], B: [6, -11], C: [12, 10], D: [-6, -12], E: [0, 18] }, cap: "The four segments with a mark are equal, and so are the two marked angles.", ok: eq(dist(B, C), d) && eq(dist(B, E), d) && eq(dist(D, E), d) }, 460, 290);
+  })();
+
+  PROB["2024-mbmt-lower-geometry-8"] = PROB["2024-mbmt-upper-geometry-4"] = (() => {
+    const p = (x, y, z) => [x + 0.45 * y, z + 0.28 * y], h = Math.SQRT2, T = p(0, 0, h), U = p(0, 0, -h), a = p(-1, -1, 0), b = p(1, -1, 0), c = p(1, 1, 0), d = p(-1, 1, 0);
+    return planeFig({ pts: { T, U, a, b, c, d }, names: { T: "start", U: "end" }, quiet: ["a", "b", "c", "d"], polys: [["T a b", "none", ACCS], ["T b c", "none", ACCS]], segs: [["T", "a", DIM, 1.8], ["T", "b", DIM, 1.8], ["T", "c", DIM, 1.8], ["U", "a", DIM, 1.8], ["U", "b", DIM, 1.8], ["U", "c", DIM, 1.8], ["a", "b", DIM, 1.8], ["b", "c", DIM, 1.8], ["a", "d", FNT, 1.5, "5 4"], ["d", "c", FNT, 1.5, "5 4"], ["T", "d", FNT, 1.5, "5 4"], ["U", "d", FNT, 1.5, "5 4"]], place: { T: [0, -12], U: [0, 20] }, cap: "All edges have the length 2.", ok: true }, 350, 350);
+  })();
+
+  PROB["2024-mbmt-upper-geometry-6"] = (() => {
+    const A = [0, 0], B = [3, 0], C = [3, 2], D = [0, 2], E = [0.9, 2], I = incenterOf(A, B, E), r = I[1];
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C D", DIM, "none"], ["A B E", DIM, "none"]], circles: [[I, r, ACC, 1.8, ACCS]], lens: [["A", "B", "3", 1, 16], ["B", "C", "2", 1, 14]], place: { A: [-11, 10], B: [11, 10], C: [11, -6], D: [-11, -6], E: [0, -11] }, cap: "One possible place of E, not the best one", ok: true }, 420, 320);
+  })();
+
+  PROB["2023-mbmt-lower-geometry-7"] = PROB["2023-mbmt-upper-geometry-4"] = (() => {
+    const B = [0, 0], D = [25, 0], A = [49 / 25, 168 / 25], C = [9, -12];
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C D", DIM, ACCS]], segs: [["B", "D", ACC, 1.8]], lens: [["A", "B", "7", 1, 13], ["B", "C", "15", 1, 16], ["C", "D", "20", 1, 16], ["D", "A", "24", 1, 14], ["B", "D", "25", 1, 14]], place: { A: [-4, -11], B: [-12, 4], C: [0, 18], D: [12, 4] }, cap: "", ok: eq(dist(A, D), 24) && eq(dist(C, D), 20) }, 440, 350);
+  })();
+
+  PROB["2022-mbmt-upper-geometry-7"] = (() => {
+    const t = 40 * Math.PI / 180, B = [0, 0], C = [10, 0], D = [6 * Math.cos(t), 6 * Math.sin(t)], n = [Math.sin(t), -Math.cos(t)], w = sub(C, D), r = (w[0] ** 2 + w[1] ** 2) / (2 * (w[0] * n[0] + w[1] * n[1])), O = add(D, mul(n, r)), E = [2 * O[0] - D[0], D[1]], A = lineInt(B, D, C, E);
+    return planeFig({ pts: { A, B, C, D, E, O }, polys: [["A B C", DIM, "none"], ["D O E", "none", ACCS]], circles: [[O, r, GLD, 1.7, "none"]], segs: [["D", "E", DIM, 1.8], ["O", "D", ACC, 1.7], ["O", "E", ACC, 1.7]], arcs: [["B", "C", "A", 40, "40°"]], place: { A: [0, -11], B: [-11, 10], C: [12, 10], D: [-10, -8], E: [13, -4], O: [0, 18] }, cap: "", ok: eq(dist(O, C), r) && eq(dist(O, E), r) }, 420, 340);
+  })();
+
+  PROB["2019-mbmt-lower-geometry-3"] = (() => {
+    const p = (x, y, z) => [x + 0.15 * y, z + 0.3 * y], v = i => [1.6 * Math.cos((i * 72 - 72) * Math.PI / 180), 1.6 * Math.sin((i * 72 - 72) * Math.PI / 180)], pts = { T: p(0, 0, 3.9), U: p(0, 0, -1.7) }, segs = [], F = "5 4";
+    for (let i = 0; i < 5; i++) { pts["a" + i] = p(...v(i), 2.4); pts["b" + i] = p(...v(i), 0); }
+    const back = i => i === 2;
+    for (let i = 0; i < 5; i++) { const j = (i + 1) % 5, s = k => back(k) ? [FNT, 1.5, F] : [DIM, 1.8]; segs.push(["a" + i, "b" + i, ...s(i)]); segs.push(["U", "b" + i, ...s(i)]); segs.push(["T", "a" + i, ...s(i)]); segs.push(["a" + i, "a" + j, ...(back(i) || back(j) ? [FNT, 1.5, F] : [DIM, 1.8])]); segs.push(["b" + i, "b" + j, ...(back(i) || back(j) ? [FNT, 1.5, F] : [DIM, 1.8])]); }
+    return planeFig({ pts, quiet: Object.keys(pts), segs, cap: "Dashed edges are behind the figure.", ok: true }, 300, 400);
+  })();
+
+  PROB["2019-mbmt-lower-geometry-8"] = PROB["2019-mbmt-upper-geometry-6"] = (() => {
+    const s = 7 + 2 * Math.sqrt(111) / 3, B = [0, 0], C = [s, 0], A = [s / 2, s * Math.sqrt(3) / 2], T = [(s + 1) / 2, 0], r = ((A[0] - T[0]) ** 2 + A[1] ** 2) / (2 * A[1]), O = [T[0], r], E = add(A, mul(sub(B, A), 10 / s)), F = add(A, mul(sub(C, A), 11 / s));
+    return planeFig({ pts: { A, B, C, E, F, T }, polys: [["A B C", DIM, "none"]], circles: [[O, r, ACC, 1.8, ACCS]], lens: [["A", "E", "10", 1, 20], ["A", "F", "11", -1, 20]], place: { A: [0, -11], B: [-11, 10], C: [11, 10], E: [-13, -2], F: [13, -2], T: [0, 18] }, cap: "", ok: eq(dist(O, E), r) && eq(dist(O, F), r) }, 390, 380);
+  })();
+
+  PROB["2019-mbmt-upper-geometry-5"] = (() => {
+    const a = [0, 0], b = [1, -1], c = [3, 7];
+    return planeFig({ pts: { a, b, c }, quiet: ["a", "b", "c"], polys: [["a b c", DIM, ACCS]], lens: [["a", "b", "√2", 1, 14], ["b", "c", "2√17", 1, 24], ["c", "a", "√58", 1, 22]], cap: "", ok: eq(dist(b, c), 2 * Math.sqrt(17)) }, 260, 380);
+  })();
+
+  PROB["2018-mbmt-lower-geometry-8"] = PROB["2018-mbmt-upper-geometry-6"] = (() => {
+    const A = [0, 0], C = [10, 0], B = [0, 10 * Math.tan(20 * Math.PI / 180)], d = (10 + B[1] - dist(B, C)) / 2, D = [0, d], E = [d, d], F = [d, 0], G = foot(E, B, C);
+    return planeFig({ pts: { A, B, C, D, E, F, G }, polys: [["A D E F", ACC, ACCS], ["A B C", DIM, "none"]], segs: [["E", "G", GLD, 2], ["D", "E", GLD, 2], ["B", "E", DIM, 1.6]], right: [["G", "E", "C"]], arcs: [["C", "B", "A", 60, "20°"]], place: { A: [-10, 12], B: [-10, -6], C: [12, 8], D: [-13, 4], E: [10, 12], F: [0, 18], G: [8, -10] }, cap: "The two gold segments are equal.", ok: eq(dist(E, G), d) }, 470, 260);
+  })();
+
+  PROB["2018-mbmt-upper-geometry-5"] = (() => {
+    const C = [0, 0], B = [12, 12], P = [7, 0], Q = [17, 0], e = [19, 0];
+    return planeFig({ pts: { C, B, P, Q, e }, names: { P: "A", Q: "A′" }, quiet: ["e"], segs: [["C", "e", DIM, 1.7], ["C", "B", DIM, 1.8], ["B", "P", ACC, 1.9], ["B", "Q", GLD, 1.9]], arcs: [["C", "B", "e", 34, "45°"]], lens: [["C", "B", "12√2", 1, 22], ["B", "P", "13", -1, 13], ["B", "Q", "13", 1, 13]], place: { B: [0, -11], C: [-11, 8], P: [0, 19], Q: [0, 19] }, cap: "The two triangles share the side BC and the angle C.", ok: eq(dist(B, P), 13) }, 420, 320);
+  })();
+
+  PROB["2017-mbmt-lower-geometry-5"] = (() => {
+    const a = [0, 0], b = [6, 0], c = [6, 11], d = [0, 11], m = [3, 0], o = [17, 6], l = [11.5, 6], r = [22.5, 6], arc = [];
+    for (let t = 180; t <= 360; t += 5) arc.push(onC(o, 5.5, t));
+    return planeFig({ pts: { a, b, c, d, m, o, l, r, z: [17, 0.5] }, quiet: ["a", "b", "c", "d", "m", "o", "l", "r", "z"], polys: [["a b c d", DIM, ACCS]], segs: [["m", "b", GLD, 2], ["o", "r", GLD, 2]], more: at => [poly(arc.map(at), DIM, 1.8, "none"), dot(at(o))], lens: [["m", "b", "3", 1, 15], ["a", "d", "16", 1, 16], ["o", "r", "r", 1, 14]], cap: "Can and bowl from the side, not to scale", ok: true }, 430, 270);
+  })();
+
+  PROB["2017-mbmt-upper-geometry-4"] = (() => {
+    const A = [0, 0], B = [9, 0], C = [9, 8], D = [0, 8], W = [6, 0], X = [9, 2], Y = [3, 8], Z = [0, 4], O = [54 / 11, 32 / 11];
+    return planeFig({ pts: { A, B, C, D, W, X, Y, Z, O }, polys: [["O W B X", "none", ACCS], ["A B C D", DIM, "none"]], segs: [["W", "Y", DIM, 1.8], ["X", "Z", DIM, 1.8]], place: { A: [-10, 12], B: [10, 12], C: [10, -8], D: [-10, -8], W: [0, 18], X: [13, 4], Y: [0, -11], Z: [-13, 4], O: [-10, 14] }, cap: "AB = 9 and BC = 8", ok: eq(lineInt(W, Y, X, Z)[0], 54 / 11) }, 400, 390);
+  })();
+
+  PROB["2017-mbmt-upper-geometry-6"] = (() => {
+    const M = [0, 0], B = [-13, 0], C = [13, 0], A = onC(M, 13, 132), D = [A[0], 0];
+    return planeFig({ pts: { A, B, C, D, M }, polys: [["A B C", DIM, ACCS]], segs: [["A", "D", GLD, 1.8], ["A", "M", ACC, 1.8]], right: [["A", "B", "C"], ["D", "A", "C"]], lens: [["A", "D", "5", 1, 12], ["A", "M", "13", -1, 13]], place: { A: [0, -11], B: [-11, 10], C: [11, 10], D: [0, 18], M: [0, 18] }, cap: "Not to scale", ok: true }, 440, 270);
+  })();
+
+  PROB["2016-mbmt-lower-geometry-3"] = (() => {
+    const A = [1, Math.sqrt(3)], B = [0, 0], C = [2, 0], p = mid(A, B), q = mid(B, C), r = mid(C, A);
+    return planeFig({ pts: { A, B, C, p, q, r }, quiet: ["p", "q", "r"], polys: [["A B C", DIM, "none"], ["p q r", ACC, ACCS]], lens: [["A", "B", "2", 1, 16]], more: at => [dot(at(p)), dot(at(q)), dot(at(r))], place: { A: [0, -11], B: [-11, 10], C: [11, 10] }, cap: "", ok: true }, 330, 310);
+  })();
+
+  PROB["2016-mbmt-lower-geometry-5"] = (() => {
+    const A = [1, 0], B = [0, 1], C = [1, 3], D = [5, 2], a = [-0.6, 0], b = [5.8, 0], c = [0, -0.6], d = [0, 3.7];
+    return planeFig({ pts: { A, B, C, D, a, b, c, d }, names: { A: "A(1, 0)", B: "B(0, 1)", C: "C(1, 3)", D: "D(5, 2)" }, quiet: ["a", "b", "c", "d"], polys: [["A B C D", DIM, ACCS]], segs: [["a", "b", FNT, 1.4], ["c", "d", FNT, 1.4]], place: { A: [8, 19], B: [-28, 4], C: [8, -11], D: [6, -12] }, cap: "", ok: true }, 440, 320);
+  })();
+
+  PROB["2016-mbmt-lower-geometry-6"] = PROB["2016-mbmt-upper-geometry-1"] = (() => {
+    const O = [0, 0], A = [-15, 15], B = [15, 15], C = [15, -15], D = [-15, -15], E = [-8, 15], F = [8, 15];
+    return planeFig({ pts: { A, B, C, D, E, F, O }, quiet: ["O"], polys: [["A B C D", DIM, "none"]], circles: [[O, 17, ACC, 1.8, ACCS]], lens: [["B", "C", "30", 1, 22]], more: at => [dot(at(O))], place: { A: [-10, -8], B: [10, -8], C: [10, 14], D: [-10, 14], E: [-12, -8], F: [12, -8] }, cap: "The diameter of the circle is 34.", ok: eq(dist(O, E), 17) }, 380, 380);
+  })();
+
+  PROB["2016-mbmt-lower-geometry-7"] = PROB["2016-mbmt-upper-geometry-2"] = (() => {
+    const P = [3, 0], Q = [0, 2], R = [-3, 0], S = [0, -2], a = [-4, 0], b = [4, 0], c = [0, -2.8], d = [0, 2.8];
+    return planeFig({ pts: { P, Q, R, S, a, b, c, d }, names: { P: "3", Q: "2", R: "−3", S: "−2" }, quiet: ["a", "b", "c", "d"], polys: [["P Q R S", DIM, ACCS]], segs: [["a", "b", FNT, 1.4], ["c", "d", FNT, 1.4]], place: { P: [10, 17], Q: [13, -6], R: [-12, 17], S: [15, 14] }, cap: "", ok: true }, 400, 300);
+  })();
+
+  PROB["2016-mbmt-upper-geometry-4"] = (() => {
+    const r = 33.5, k = Math.sqrt(r * r - 100), O = [0, k], A = [-10, 0], B = [10, 0], C = [26, 0], t = 158 * Math.PI / 180, u = [Math.cos(t), Math.sin(t)], w = sub(C, O), bb = w[0] * u[0] + w[1] * u[1], cc = w[0] ** 2 + w[1] ** 2 - r * r, q = Math.sqrt(bb * bb - cc), D = add(C, mul(u, -bb - q)), e = add(C, mul(u, -bb + q));
+    return planeFig({ pts: { A, B, C, D, O, e }, quiet: ["e"], circles: [[O, r, ACC, 1.7, "none"]], segs: [["A", "C", DIM, 1.8], ["C", "e", DIM, 1.8], ["O", "A", FNT, 1.5, "5 4"]], lens: [["A", "B", "20", 1, 14], ["B", "C", "16", 1, 14]], place: { A: [-10, 14], B: [0, 18], C: [12, 6], D: [6, -10], O: [0, -10] }, cap: "One possible ray", ok: eq(dist(O, D), r) }, 390, 390);
+  })();
+
+  PROB["2016-mbmt-upper-geometry-5"] = (() => {
+    const A = [0, 4], b = [-3, 0], c = [3, 0], m = [0, 0], O = [0, 1.5];
+    return planeFig({ pts: { A, b, c, m, O }, quiet: ["b", "c", "m", "O"], polys: [["A b c", DIM, "none"]], circles: [[O, 1.5, ACC, 1.8, ACCS]], segs: [["A", "m", FNT, 1.5, "5 4"]], right: [["m", "A", "c"]], lens: [["m", "c", "3", 1, 15], ["A", "m", "4", 1, 11]], more: at => [dot(at(O))], place: { A: [0, -11] }, cap: "The cone and the sphere cut through the axis", ok: true }, 390, 320);
+  })();
+
+  PROB["2016-mbmt-upper-geometry-6"] = (() => {
+    const pts = {}; for (let i = 0; i < 4; i++) for (let j = 0; j < 3; j++) pts["p" + i + j] = [i, j];
+    return planeFig({ pts: { ...pts, l: [-0.4, -0.4], h: [3.4, 2.4] }, quiet: [...Object.keys(pts), "l", "h"], circles: [[[0.75, 1.3], 0.5, ACC, 1.8, ACCS], [[2.5, 0.52], 0.5, GLD, 1.8, "none"]], more: at => Object.values(pts).map(p => dot(at(p))), cap: "The blue disk contains a lattice point, the gold one does not.", ok: true }, 400, 310);
+  })();
+
+  PROB["2016-mbmt-upper-geometry-7"] = (() => {
+    const B = [-1, 0], C = [1, 0], A = [0, Math.sqrt(3)], D = [0, 0], P = [0.68, 0.32 * Math.sqrt(3)];
+    return planeFig({ pts: { A, B, C, D, P }, polys: [["A B C", DIM, "none"], ["B D P", ACC, ACCS]], lens: [["A", "B", "2", 1, 15]], place: { A: [0, -11], B: [-11, 10], C: [11, 10], D: [0, 18], P: [12, -4] }, cap: "One possible place of P", ok: true }, 350, 330);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
