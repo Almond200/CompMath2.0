@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**MATHCOUNTS National 2021: our own solutions (Claude, 2026-12-30; asked for by the owner).** The 48 problems of the 2021 National competition (Sprint, Target and Team rounds) now have a solution in our own words, a follow-up for mistakes and a register entry. The questions stay on the linked papers. Four problems have a figure of our own.
+
 **MATHCOUNTS National 2024: our own solutions (Claude, 2026-12-30; asked for by the owner).** The 48 problems of the 2024 National competition (Sprint, Target and Team rounds) now have a solution in our own words, a follow-up for mistakes and a register entry. The questions stay on the linked papers. Five problems have a figure of our own.
 
 **MATHCOUNTS National 2025: our own solutions (Claude, 2026-12-30; asked for by the owner).** The 48 problems of the 2025 National competition (Sprint, Target and Team rounds) now have a solution in our own words, a follow-up for mistakes and a register entry. The questions stay on the linked papers. Five problems have a figure of our own.
