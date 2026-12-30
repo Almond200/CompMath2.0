@@ -11308,6 +11308,58 @@
     return planeFig({ pts: { A, B, C, D, P }, polys: [["A B C", DIM, "none"], ["B D P", ACC, ACCS]], lens: [["A", "B", "2", 1, 15]], place: { A: [0, -11], B: [-11, 10], C: [11, 10], D: [0, 18], P: [12, -4] }, cap: "One possible place of P", ok: true }, 350, 330);
   })();
 
+  // ---- Lehigh 2021 to 2026 from the textbooks ----
+
+  PROB["2026-lehigh-math-contest-18"] = (() => {
+    const B = [0, 0], C = [7, 0], x = (25 + 49 - 64) / 14, A = [x, Math.sqrt(25 - x * x)], I = incenterOf(A, B, C), r = I[1];
+    const on = (P, Q, t) => add(P, mul(sub(Q, P), t));
+    const D = on(A, B, 0.3), E = on(A, C, 0.3), J = on(B, A, 0.2), H = on(B, C, 0.2), G = on(C, B, 0.5), F = on(C, A, 0.5);
+    return planeFig({ pts: { A, B, C, D, E, F, G, H, J }, polys: [["D E F G H J", "none", ACCS], ["A B C", DIM, "none"]], circles: [[I, r, GLD, 1.6, "none"]], segs: [["D", "E", ACC, 1.8], ["F", "G", ACC, 1.8], ["H", "J", ACC, 1.8]], place: { A: [0, -11], B: [-11, 10], C: [12, 10], D: [-12, -4], E: [10, -8], F: [10, -9], G: [0, 18], H: [0, 18], J: [-12, -4] }, cap: "", ok: eq(dist(I, foot(I, D, E)), r) && eq(dist(I, foot(I, F, G)), r) && eq(dist(I, foot(I, H, J)), r) && eq(dist(A, C), 8) }, 420, 330);
+  })();
+
+  PROB["2026-lehigh-math-contest-22"] = (() => {
+    const p = [0, 1, 2, 3, 4].map(k => onC([0, 0], 1, 90 + 72 * k)), [A, B, C, D, E] = p;
+    const a = lineInt(A, C, B, E), b = lineInt(B, D, A, C), c = lineInt(C, E, B, D), d = lineInt(D, A, C, E), e = lineInt(E, B, D, A);
+    return planeFig({ pts: { A, B, C, D, E, a, b, c, d, e }, quiet: ["A", "B", "C", "D", "E", "a", "b", "c", "d", "e"], polys: [["A B C D E", DIM, "none"], ["a b c d e", "none", ACCS]], segs: [["A", "C", ACC, 1.6], ["A", "D", ACC, 1.6], ["B", "D", ACC, 1.6], ["B", "E", ACC, 1.6], ["C", "E", ACC, 1.6]], cap: "", ok: eq(dist(a, b), dist(b, c)) }, 330, 330);
+  })();
+
+  PROB["2025-lehigh-math-contest-21"] = (() => {
+    const A = [0, 0], B = [5, 0], x = (25 + 36 - 49) / 10, C = [x, Math.sqrt(36 - x * x)], t = Math.atan(12 * Math.sqrt(6) / 55);
+    const ang = (P, Q) => Math.atan2(Q[1] - P[1], Q[0] - P[0]), dir = u => [Math.cos(u), Math.sin(u)];
+    const P = lineInt(A, add(A, dir(t)), B, add(B, dir(ang(B, C) + t))), u = ang(C, P) - ang(C, A);
+    return planeFig({ pts: { A, B, C, P }, polys: [["A B C", DIM, ACCS]], segs: [["A", "P", DIM, 1.6], ["B", "P", DIM, 1.6], ["C", "P", DIM, 1.6]], arcs: [["A", "B", "P", 40, "α"], ["B", "C", "P", 34, "α"], ["C", "A", "P", 44, "α"]], place: { A: [-11, 10], B: [12, 10], C: [0, -11], P: [2, 18] }, cap: "One way to place the sides 5, 6 and 7.", ok: Math.abs(Math.abs(u) - t) < 1e-6 }, 360, 400);
+  })();
+
+  PROB["2024-lehigh-math-contest-11"] = (() => {
+    const A = [0, 0], B = [8, 0], C = [7.5, 7.5 * Math.sqrt(3)], I = incenterOf(A, B, C), D = [I[0], 0];
+    return planeFig({ pts: { A, B, C, D }, polys: [["A B C", DIM, ACCS]], circles: [[I, I[1], GLD, 1.8, "none"]], lens: [["A", "D", "5", 1, 16], ["D", "B", "3", 1, 16]], arcs: [["A", "B", "C", 28, "60°"]], place: { A: [-11, 10], B: [12, 10], C: [0, -11], D: [0, 18] }, cap: "", ok: eq(D[0], 5) }, 330, 420);
+  })();
+
+  PROB["2024-lehigh-math-contest-21"] = (() => {
+    const O = [0, 0], M = [8, 15], P = onC(O, 3, 115), Q = onC(M, 5, 205), a = [-4, 0], b = [14, 0], c = [0, -4], d = [0, 21];
+    return planeFig({ pts: { O, M, P, Q, a, b, c, d }, names: { M: "(8, 15)" }, quiet: ["a", "b", "c", "d"], circles: [[O, 3, DIM, 1.8, "none"], [M, 5, DIM, 1.8, "none"]], segs: [["a", "b", FNT, 1.3], ["c", "d", FNT, 1.3], ["P", "Q", ACC, 2]], place: { O: [12, 14], M: [4, -12], P: [-11, -6], Q: [12, 8] }, cap: "The radii are 3 and 5.", ok: true }, 340, 430);
+  })();
+
+  PROB["2024-lehigh-math-contest-22"] = (() => {
+    const A = [0, 0], C = [17, 0], x = (81 + 289 - 100) / 34, B = [x, Math.sqrt(81 - x * x)], X = [x, -B[1]], G = [(x + 17) / 3, B[1] / 3], H = [G[0], -G[1]];
+    return planeFig({ pts: { A, B, C, X, G, H }, names: { X: "B′", H: "G′" }, polys: [["A B C", DIM, ACCS], ["A X C", DIM, "none"]], segs: [["G", "H", ACC, 2]], lens: [["A", "B", "9", -1, 13], ["B", "C", "10", -1, 13]], place: { A: [-12, 4], C: [12, 4], B: [0, -11], X: [0, 18], G: [12, -4], H: [15, 8] }, cap: "The side AC is 17 long.", ok: eq(dist(B, C), 10) }, 440, 290);
+  })();
+
+  PROB["2022-lehigh-math-contest-17"] = (() => {
+    const P = [1, 7], X = [0, 5], Y = [4, 4], a = [-1.5, 0], b = [8, 0], c = [0, -1], d = [0, 8.5], e = [-1, -1], f = [8, 8];
+    return planeFig({ pts: { P, X, Y, a, b, c, d, e, f }, names: { P: "(1, 7)" }, quiet: ["X", "Y", "a", "b", "c", "d", "e", "f"], segs: [["a", "b", FNT, 1.3], ["c", "d", DIM, 1.6], ["e", "f", DIM, 1.6], ["P", "X", ACC, 2], ["X", "Y", ACC, 2], ["Y", "P", ACC, 2]], more: at => [txt(at([7.2, 6.4]), "y = x", undefined, 14)], place: { P: [24, -8] }, cap: "One possible path. It is not the shortest one.", ok: true }, 370, 380);
+  })();
+
+  PROB["2022-lehigh-math-contest-27"] = (() => {
+    const B = [0, 0], C = [14, 0], A = [5, 12], D = [5, 0], E = foot(B, A, C), K = circumcenterOf(C, D, E);
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C", DIM, ACCS]], circles: [[K, dist(K, C), GLD, 1.8, "none"]], segs: [["A", "D", DIM, 1.6], ["B", "E", DIM, 1.6]], right: [["D", "A", "C"], ["E", "B", "C"]], lens: [["A", "B", "13", 1, 15], ["A", "C", "15", -1, 15]], place: { A: [0, -11], B: [-11, 10], C: [13, 10], D: [-6, 18], E: [8, -11] }, cap: "The side BC is 14 long.", ok: eq(dist(A, C), 15) }, 400, 380);
+  })();
+
+  PROB["2021-lehigh-math-contest-14"] = (() => {
+    const A = [0, 0], B = [9, 0], C = [3, 7], I = incenterOf(A, B, C), t = 1 - 2 * I[1] / 7, X = add(C, mul(sub(A, C), t)), Y = add(C, mul(sub(B, C), t));
+    return planeFig({ pts: { A, B, C, X, Y }, names: { X: "A′", Y: "B′" }, polys: [["A B C", DIM, ACCS]], circles: [[I, I[1], GLD, 1.8, "none"]], segs: [["X", "Y", ACC, 2]], place: { A: [-11, 10], B: [12, 10], C: [0, -11], X: [-14, -2], Y: [14, -2] }, cap: "The figure is not to scale.", ok: true }, 360, 330);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
