@@ -13636,17 +13636,24 @@
   },
   "2024-calgary-junior-math-contest-3": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "5 + 3 + 1 = 9.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
     "sources": [
-      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2024-point_sol-v2.pdf"
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2024-point_sol-v2.pdf",
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2024-v4.pdf"
     ],
     "ratingReview": {
       "previous": 400,
       "elo": 1000,
       "reason": "400 to 1000. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2019-calgary-junior-math-contest-2": {
@@ -13673,32 +13680,46 @@
   },
   "2013-calgary-junior-math-contest-9": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "8 ≡ 1 (mod 7), so the remainder is 1.",
+    "verification": "A computer worked with remainders: 1.",
     "sources": [
-      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2013_with_solutions.pdf"
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2013_with_solutions.pdf",
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2013.pdf"
     ],
     "ratingReview": {
       "previous": 600,
       "elo": 1250,
       "reason": "600 to 1250. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2022-calgary-junior-math-contest-9": {
     "subject": "combinatorics",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "The allowed pairs are 16, 25, 36, 49, 64, 81, 12, 27, 48, 75. From 4 to 5 the walks are k loops 4-8-1-6 and then 4-8-1-2-5 or 4-8-1-2-7-5, k = 0 to 23 for both: 48.",
+    "verification": "A computer followed the allowed pairs up to 100 digits: 48 numbers.",
     "sources": [
-      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2022-sol.pdf"
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2022-sol.pdf",
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2022.pdf"
     ],
     "ratingReview": {
       "previous": 1100,
       "elo": 1850,
       "reason": "1100 to 1850. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2011-pascal-contest-25": {
@@ -188660,6 +188681,1302 @@
       "judged": false,
       "previous": 1930,
       "elo": 1930,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2004-calgary-junior-math-contest-7": {
+    "subject": "algebra",
+    "verification": "A computer tried the numbers below 200: the largest is 28.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam04.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2005-calgary-junior-math-contest-2": {
+    "subject": "number theory",
+    "verification": "A computer tried all primes below 300: only 5 and 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam05.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2005-calgary-junior-math-contest-4": {
+    "subject": "number theory",
+    "verification": "A computer tried all sets of three digits: only 621.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam05.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2006-calgary-junior-math-contest-1": {
+    "subject": "number theory",
+    "verification": "A computer tried all primes below 100: only 83.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam06.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 920,
+      "elo": 920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2006-calgary-junior-math-contest-4": {
+    "subject": "algebra",
+    "verification": "A computer tried all lengths up to 30: only 21.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam06.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2006-calgary-junior-math-contest-9": {
+    "subject": "number theory",
+    "verification": "A computer divided the number: 1002 zeros.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam06.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2007-calgary-junior-math-contest-4": {
+    "subject": "combinatorics",
+    "verification": "A computer worked out all positions: 1003.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam07.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2007-calgary-junior-math-contest-8": {
+    "subject": "number theory",
+    "verification": "A computer tried all digits: A is 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2008-calgary-junior-math-contest-1": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam08.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 790,
+      "elo": 790,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2008-calgary-junior-math-contest-2": {
+    "subject": "algebra",
+    "verification": "A computer tried all X: 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam08.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 920,
+      "elo": 920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2008-calgary-junior-math-contest-3": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam08.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 920,
+      "elo": 920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2008-calgary-junior-math-contest-4": {
+    "subject": "number theory",
+    "verification": "A computer tried the numbers from 2009 on: the first is 2032.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam08.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2008-calgary-junior-math-contest-5": {
+    "subject": "algebra",
+    "verification": "A computer tried all whole sides: 49.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam08.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2008-calgary-junior-math-contest-8": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam08.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2009-calgary-junior-math-contest-1": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all subsets: at most 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam09.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 790,
+      "elo": 790,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2009-calgary-junior-math-contest-6": {
+    "subject": "number theory",
+    "verification": "A computer tried all two-digit numbers: only 45.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam09.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2009-calgary-junior-math-contest-8": {
+    "subject": "number theory",
+    "verification": "A computer added the remainders: 43.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam09.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2010-calgary-junior-math-contest-1": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam10.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 480,
+      "elo": 480,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2010-calgary-junior-math-contest-6": {
+    "subject": "algebra",
+    "verification": "A computer worked out the number: 2^97.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2010-calgary-junior-math-contest-8": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam10.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2011-calgary-junior-math-contest-4": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all orders around the table: at most 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam11.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2011-calgary-junior-math-contest-7": {
+    "subject": "number theory",
+    "verification": "A computer turned the coins: 11 are red.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/exam11.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2011-calgary-junior-math-contest-9": {
+    "subject": "number theory",
+    "verification": "A computer tried all small numbers: 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-calgary-junior-math-contest-1": {
+    "subject": "number theory",
+    "verification": "A computer tried all primes: only 2, 3 and 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/examenglish-2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 790,
+      "elo": 790,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-calgary-junior-math-contest-3": {
+    "subject": "algebra",
+    "verification": "A computer added the terms: 99.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-calgary-junior-math-contest-5": {
+    "subject": "number theory",
+    "verification": "A computer tried the leap years after 2012: the first is 2120.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/examenglish-2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2012-calgary-junior-math-contest-7": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/examenglish-2012.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-calgary-junior-math-contest-4": {
+    "subject": "number theory",
+    "verification": "A computer went back from 2012: the first is 1432.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-calgary-junior-math-contest-6": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-calgary-junior-math-contest-8": {
+    "subject": "number theory",
+    "verification": "A computer tried all two-digit numbers: 48.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2013.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-calgary-junior-math-contest-1": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr_math_examenglish_2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 510,
+      "elo": 510,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2014-calgary-junior-math-contest-3": {
+    "subject": "number theory",
+    "verification": "A computer tried all 216 results: the first missing one is 14.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr_math_examenglish_2014.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-calgary-junior-math-contest-3": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2015-final.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-calgary-junior-math-contest-3": {
+    "subject": "number theory",
+    "verification": "A computer reduced all 64 fractions: 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-calgary-junior-math-contest-4": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all bags: 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/english-exam-2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-calgary-junior-math-contest-5": {
+    "subject": "number theory",
+    "verification": "A computer tried all digits: Y is always 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-calgary-junior-math-contest-8": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/english-exam-2016.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-calgary-junior-math-contest-3": {
+    "subject": "number theory",
+    "verification": "A computer tried the primes after 13: the first is 37.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-2017-english.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-calgary-junior-math-contest-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-2017-english.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2017-calgary-junior-math-contest-6": {
+    "subject": "number theory",
+    "verification": "A computer tried 0 to 6 wins: at least 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-2017-english.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-calgary-junior-math-contest-1": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 24 orders: 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 920,
+      "elo": 920,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-calgary-junior-math-contest-2": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-calgary-junior-math-contest-3": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 24 orders: 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-calgary-junior-math-contest-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2018-calgary-junior-math-contest-8": {
+    "subject": "number theory",
+    "verification": "A computer tried all pairs: only x = 8, y = 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2018.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-calgary-junior-math-contest-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2019-v2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2019-calgary-junior-math-contest-9": {
+    "subject": "number theory",
+    "verification": "A computer tried all numbers below 60: 26.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2019-v2.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-calgary-junior-math-contest-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2021.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-calgary-junior-math-contest-6": {
+    "subject": "number theory",
+    "verification": "A computer tried all numbers below 60: 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2021.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2021-calgary-junior-math-contest-8": {
+    "subject": "number theory",
+    "verification": "A computer tried all numbers: always 17 scarves.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2021.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2022-calgary-junior-math-contest-7": {
+    "subject": "algebra",
+    "verification": "A computer put the cube root of 2 into the fraction: 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-calgary-junior-math-contest-3": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2023-v4.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2023-calgary-junior-math-contest-8": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2023-v4.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-calgary-junior-math-contest-4": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-calgary-junior-math-contest-5": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all ways: 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2024-v4.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-calgary-junior-math-contest-6": {
+    "subject": "number theory",
+    "verification": "A computer tried all numbers below 100: always 25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2024-v4.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2024-calgary-junior-math-contest-7": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2024-v4.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-calgary-junior-math-contest-2": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2025.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-calgary-junior-math-contest-5": {
+    "subject": "number theory",
+    "verification": "A computer tried all sets of five primes: 29.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2025.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2025-calgary-junior-math-contest-7": {
+    "subject": "algebra",
+    "verification": "A computer did all 2025 steps: 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2025.pdf"
+    ],
+    "ratingReview": {
+      "judged": false,
+      "previous": 1360,
+      "elo": 1360,
       "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
     }
   }

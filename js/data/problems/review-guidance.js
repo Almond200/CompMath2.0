@@ -29395,23 +29395,23 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-calgary-junior-math-contest-3": {
     "practiceCard": "pigeonhole",
-    "insight": "Think of the worst luck: all the balls of two colors come first.",
-    "check": "5 + 3 = 8 balls can miss a color, and one more cannot.",
+    "insight": "Think of the worst luck.",
+    "check": "5 + 3 = 8 balls without the third color.",
     "diagnostic": {
-      "question": "Which step in finding the number of balls needs practice?",
+      "question": "Which step in finding the minimum number needs practice?",
       "choices": {
-        "recognition": {
-          "label": "Thinking of the worst case",
-          "task": "Describe the longest run of draws that misses one color.",
+        "starting": {
+          "label": "Worst case",
+          "task": "How many balls can you take with only two colors?",
           "card": "pigeonhole"
         },
-        "carelessness": {
-          "label": "Choosing the two colors",
-          "task": "Say which two colors make the longest run."
+        "recognition": {
+          "label": "One more",
+          "task": "What color has the next ball?"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Check that 8 balls can fail, and explain why 9 cannot."
+          "task": "How many balls guarantee two of the same color?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -29447,23 +29447,23 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-calgary-junior-math-contest-9": {
     "practiceCard": "last-digit-patterns",
-    "insight": "The remainders of the powers of 2 modulo 7 repeat every three: 2, 4, 1.",
-    "check": "2013 is a multiple of 3.",
+    "insight": "Which small power of 2 leaves 1?",
+    "check": "2, 4, 1, 2, 4, 1, ...",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
       "choices": {
-        "concept": {
-          "label": "Finding the cycle",
-          "task": "Find the remainders of 2, 4, 8, 16 and 32 modulo 7.",
-          "card": "last-digit-patterns"
+        "starting": {
+          "label": "Pattern",
+          "task": "What do 2, 4, 8, 16 leave modulo 7?"
         },
-        "carelessness": {
-          "label": "Finding the place in the cycle",
-          "task": "Divide 2013 by 3."
+        "recognition": {
+          "label": "Exponent",
+          "task": "Is 2013 a multiple of 3?",
+          "card": "last-digit-patterns"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Write 2^2013 as 8 to the power 671 and use that 8 leaves 1."
+          "task": "What is the remainder of 2^2014?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -29473,31 +29473,27 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-calgary-junior-math-contest-9": {
     "practiceCard": "recursive-counting",
-    "insight": "Write which digit may follow which. The number then walks along arrows, and there is one loop: 4, 8, 1, 6 and back to 4.",
-    "check": "A number goes around the loop k times and then ends in 48125 or in 481275. That gives lengths 4k + 5 and 4k + 6.",
+    "insight": "Which digit can come after which?",
+    "check": "48125 with 5 digits, 481275 with 6, 481648125 with 9.",
     "diagnostic": {
-      "question": "Which step in counting the numbers needs practice?",
+      "question": "Which step in counting the numbers N needs practice?",
       "choices": {
         "starting": {
-          "label": "Listing the allowed pairs",
-          "task": "List the two-digit squares and three times squares."
-        },
-        "concept": {
-          "label": "Drawing the arrows",
-          "task": "Draw an arrow from each digit to those that may follow it.",
-          "card": "recursive-counting"
+          "label": "Pairs",
+          "task": "List all allowed pairs of digits."
         },
         "recognition": {
-          "label": "Finding the loop",
-          "task": "Start at 4 and follow the arrows until you return or stop."
+          "label": "Ways",
+          "task": "Which ways lead from 4 to 5? Is there a loop?",
+          "card": "recursive-counting"
         },
         "carelessness": {
-          "label": "Counting the lengths",
-          "task": "For each ending find the k that keep at most 100 digits, and include k = 0."
+          "label": "Lengths",
+          "task": "Which lengths are possible? How many are at most 100?"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "List all such numbers with at most 10 digits."
+          "task": "How many such numbers have at most 20 digits?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -320797,6 +320793,1674 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "What is the multiplicative average of 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-calgary-junior-math-contest-7": {
+    "practiceCard": "working-backwards",
+    "insight": "Go backwards from 10.",
+    "check": "28 + 2 = 30 and 30/3 = 10.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Susan",
+          "task": "Which two numbers can Susan have received?",
+          "card": "working-backwards"
+        },
+        "recognition": {
+          "label": "Sabrina",
+          "task": "Which numbers can Sam have given in each case?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-calgary-junior-math-contest-2": {
+    "practiceCard": "only-even-prime",
+    "insight": "Can both primes be odd?",
+    "check": "5 + 2 = 7 and 5 - 2 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding P and Q needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even",
+          "task": "Which of the two primes must be even?",
+          "card": "only-even-prime"
+        },
+        "recognition": {
+          "label": "Three primes",
+          "task": "Which three numbers must then be prime? What do you know about multiples of 3?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which three primes have the form n, n + 4, n + 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-calgary-junior-math-contest-4": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "Write both numbers with their digits.",
+    "check": "621 + 612 = 1233.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two largest",
+          "task": "In which order are the digits in the two largest numbers?"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "Write the sum with the digits.",
+          "card": "numeral-as-polynomial"
+        },
+        "carelessness": {
+          "label": "Try",
+          "task": "Which first digit works?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest number you can make with these cards?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-calgary-junior-math-contest-1": {
+    "practiceCard": "only-even-prime",
+    "insight": "Go through the squares.",
+    "check": "83 + 16 = 99.",
+    "diagnostic": {
+      "question": "Which step in finding the prime needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parity",
+          "task": "Is the square even or odd?",
+          "card": "only-even-prime"
+        },
+        "recognition": {
+          "label": "Try",
+          "task": "Which even square leaves a prime?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which primes and squares have the sum 20?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-calgary-junior-math-contest-4": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "What does each sentence say about the number of students?",
+    "check": "Reim: 5 before and 15 after. Bindu: 4 before and 16 after.",
+    "diagnostic": {
+      "question": "Which step in counting the students needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reim",
+          "task": "Write the length of the line with the number before Reim."
+        },
+        "recognition": {
+          "label": "Bindu",
+          "task": "Do the same for Bindu."
+        },
+        "carelessness": {
+          "label": "Both",
+          "task": "Which number up to 30 fits both?",
+          "card": "lcm-common-multiples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many students are between Reim and Bindu?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-calgary-junior-math-contest-9": {
+    "practiceCard": "small-cases-pattern",
+    "insight": "Try short numbers first.",
+    "check": "11/11 = 1, 1111/11 = 101, 111111/11 = 10101.",
+    "diagnostic": {
+      "question": "Which step in counting the zeros needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small",
+          "task": "Divide 1111 and 111111 by 11.",
+          "card": "small-cases-pattern"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "How many pairs of ones are there?"
+        },
+        "carelessness": {
+          "label": "Zeros",
+          "task": "How many zeros are between the ones of the quotient?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ones has the quotient?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-calgary-junior-math-contest-4": {
+    "practiceCard": "turn-based-games",
+    "insight": "Work backwards from 2007.",
+    "check": "After 1003 Aris can choose 1004 to 2006, and twice 1004 is 2008.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bad choices",
+          "task": "After which choices can the other player take 2007?"
+        },
+        "recognition": {
+          "label": "Next",
+          "task": "Which choice leaves only bad choices for the other player?",
+          "card": "turn-based-games"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next smaller number that wins for sure?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-calgary-junior-math-contest-8": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Split 720 into 80 and 9.",
+    "check": "37506240/720 = 52092.",
+    "diagnostic": {
+      "question": "Which step in finding A needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Last digit",
+          "task": "What must C be?"
+        },
+        "recognition": {
+          "label": "Eight",
+          "task": "Which B fits the rule for 8?",
+          "card": "divisibility-rules"
+        },
+        "carelessness": {
+          "label": "Nine",
+          "task": "Which A fits the rule for 9?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would A be for 360 in place of 720? Is it still unique?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-calgary-junior-math-contest-1": {
+    "practiceCard": "only-even-prime",
+    "insight": "Is 9 even or odd?",
+    "check": "2 + 7 = 9.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Odd sum",
+          "task": "Can both primes be odd?",
+          "card": "only-even-prime"
+        },
+        "recognition": {
+          "label": "Other",
+          "task": "What is the other prime?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product for the sum 21?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-calgary-junior-math-contest-2": {
+    "practiceCard": "proportion-properties",
+    "insight": "Multiply to get rid of the fractions.",
+    "check": "7/24 = 0.2917 and 2/7 = 0.2857. 7/25 = 0.28 is too small.",
+    "diagnostic": {
+      "question": "Which step in finding the largest X needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "Which numbers can you multiply with?",
+          "card": "proportion-properties"
+        },
+        "recognition": {
+          "label": "Integer",
+          "task": "What is the largest integer that fits?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest X for 3/7 smaller than 7/X?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-calgary-junior-math-contest-3": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Do not count the students with both twice.",
+    "check": "9 + 11 - 5 + 10 = 25.",
+    "diagnostic": {
+      "question": "Which step in counting the students needs practice?",
+      "choices": {
+        "starting": {
+          "label": "At least one",
+          "task": "How many students like at least one sport?",
+          "card": "inclusion-exclusion"
+        },
+        "recognition": {
+          "label": "Neither",
+          "task": "Add those who like neither."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many students like exactly one of the two sports?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-calgary-junior-math-contest-4": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Go through the tens one by one.",
+    "check": "2032/2 = 1016, and 2032/3 is not a whole number.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Last digit",
+          "task": "What must the last digit be if the first is 2?"
+        },
+        "recognition": {
+          "label": "Tens digit",
+          "task": "Why do 1 and 2 not work as the third digit?",
+          "card": "divisibility-rules"
+        },
+        "carelessness": {
+          "label": "Try",
+          "task": "What is the first number that works?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is 2034 such a number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-calgary-junior-math-contest-5": {
+    "practiceCard": "symmetric-polynomial-strategies",
+    "insight": "Use the sum and the squares of the sides.",
+    "check": "49 + 36 = 85 and 28 + 24 = 52.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equations",
+          "task": "Write both conditions with the sides."
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "Find ab from the square of the sum.",
+          "card": "symmetric-polynomial-strategies"
+        },
+        "carelessness": {
+          "label": "Difference",
+          "task": "Find a - b."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the larger square for 65 and 44?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-calgary-junior-math-contest-8": {
+    "practiceCard": "permutations-combinations",
+    "insight": "How many sets of four items does a menu give?",
+    "check": "C(5, 4) = 5 < 12 and C(6, 4) = 15.",
+    "diagnostic": {
+      "question": "Which step in finding the least number of items needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sets",
+          "task": "How many sets of four are there for 5 items?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "More",
+          "task": "And for 6 items?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many friends could order different sets from 7 items?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-calgary-junior-math-contest-1": {
+    "practiceCard": "non-adjacent-selection",
+    "insight": "Between two chosen numbers there must be a number left out.",
+    "check": "1, 3, 5, 7, 9.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number of integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Example",
+          "task": "Find as many as you can."
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "Why can there not be one more?",
+          "card": "non-adjacent-selection"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many can you choose from 1 to 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-calgary-junior-math-contest-6": {
+    "practiceCard": "digit-manipulation",
+    "insight": "Write both numbers with their digits.",
+    "check": "45 + 9 = 54, and 9 is 20% of 45.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "Write the number and the reversed number.",
+          "card": "digit-manipulation"
+        },
+        "recognition": {
+          "label": "Percent",
+          "task": "Write the condition as an equation."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Which digits fit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which two-digit numbers get 75% larger when the digits are reversed?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-calgary-junior-math-contest-8": {
+    "practiceCard": "periodic-sequences",
+    "insight": "She eats the remainder of the division by 4.",
+    "check": "7 times 6 + 0 + 1 = 43.",
+    "diagnostic": {
+      "question": "Which step in counting the peanuts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One day",
+          "task": "How many does she eat with 200, 201, 202 peanuts?"
+        },
+        "recognition": {
+          "label": "Pattern",
+          "task": "After how many days does it repeat?",
+          "card": "periodic-sequences"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "How many full blocks are there in 30 days?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many does she eat in 40 days?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-calgary-junior-math-contest-1": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Factor 42.",
+    "check": "2 times 3 times 7 = 42.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Which primes make 42?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Add",
+          "task": "Add them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for the product 70?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-calgary-junior-math-contest-6": {
+    "practiceCard": "exponent-laws",
+    "insight": "Take out the smallest power.",
+    "check": "7 times 2^98/14 = 2^98/2 = 2^97.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Take out",
+          "task": "Take out 2^98.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "Divide by 14 = 2 times 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is (2^10 + 2^9)/6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-calgary-junior-math-contest-8": {
+    "practiceCard": "comparing-coefficients",
+    "insight": "Put in two easy values of x.",
+    "check": "a = 6: x = 0 gives 3, x = 1 gives 9/3 = 3, x = 2 gives 18/6 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Values",
+          "task": "Put in x = 0 and x = 1."
+        },
+        "recognition": {
+          "label": "Equal",
+          "task": "Which a makes both values equal?",
+          "card": "comparing-coefficients"
+        },
+        "carelessness": {
+          "label": "Check",
+          "task": "Is it true for all x?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a for 5x^2 + a?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-calgary-junior-math-contest-4": {
+    "practiceCard": "non-adjacent-selection",
+    "insight": "Can two such people sit next to each other?",
+    "check": "Tall people in the places 2, 4, 6, 8 of nine.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Neighbors",
+          "task": "Why can two of them not be neighbors?",
+          "card": "non-adjacent-selection"
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "How many can there be at most?"
+        },
+        "carelessness": {
+          "label": "Example",
+          "task": "Find seats for that many."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest number for 12 people?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-calgary-junior-math-contest-7": {
+    "practiceCard": "number-of-divisors",
+    "insight": "How often is each coin turned?",
+    "check": "8 + 2 + 1 = 11.",
+    "diagnostic": {
+      "question": "Which step in counting the red coins needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Turns",
+          "task": "How often are the coins 1, 2, 4, 8 and 16 turned?"
+        },
+        "recognition": {
+          "label": "Even",
+          "task": "When is a coin red at the end?",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Which coins are turned 0, 2 or 4 times?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which coins are turned exactly once?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-calgary-junior-math-contest-9": {
+    "practiceCard": "bounding-diophantine",
+    "insight": "a must be a multiple of b.",
+    "check": "8, 4, 12, 3.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest a + b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "b = 1",
+          "task": "Why does b = 1 not work?"
+        },
+        "recognition": {
+          "label": "b = 2",
+          "task": "Which a work with b = 2?"
+        },
+        "carelessness": {
+          "label": "Larger b",
+          "task": "How large is a + b at least then?",
+          "card": "bounding-diophantine"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the four numbers for a = 6 and b = 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-calgary-junior-math-contest-1": {
+    "practiceCard": "only-even-prime",
+    "insight": "Can all three primes be odd?",
+    "check": "2 + 3 + 7 = 12.",
+    "diagnostic": {
+      "question": "Which step in finding the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even",
+          "task": "Which prime must be one of them?",
+          "card": "only-even-prime"
+        },
+        "recognition": {
+          "label": "Others",
+          "task": "Which two different primes give the rest?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which three different primes have the sum 14?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-calgary-junior-math-contest-3": {
+    "practiceCard": "telescoping",
+    "insight": "Work out the first two terms.",
+    "check": "2 times 1/2 = 1 and 6 times 1/6 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First terms",
+          "task": "What are the first two terms?"
+        },
+        "recognition": {
+          "label": "Every term",
+          "task": "Why is every term the same?",
+          "card": "telescoping"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many terms are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of only the brackets?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-calgary-junior-math-contest-5": {
+    "practiceCard": "calendar-problems",
+    "insight": "Look for years with the digit sum 5 first.",
+    "check": "2 + 1 + 2 + 0 = 5 and 2120 = 4 times 530.",
+    "diagnostic": {
+      "question": "Which step in finding the year needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digit sum",
+          "task": "Which years after 2012 have the digit sum 5?"
+        },
+        "recognition": {
+          "label": "Four",
+          "task": "Which of them is a multiple of 4?",
+          "card": "calendar-problems"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What was the last leap year before 2012 with the digit sum 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-calgary-junior-math-contest-7": {
+    "practiceCard": "double-counting",
+    "insight": "How many wins are there on each day?",
+    "check": "12 + 13 + 14 + 21 = 60.",
+    "diagnostic": {
+      "question": "Which step in counting Danielle's wins needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One day",
+          "task": "How many people win each day?"
+        },
+        "recognition": {
+          "label": "All days",
+          "task": "How many wins are there in 30 days?",
+          "card": "double-counting"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Take away the wins of the other three."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How often did Danielle lose?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-calgary-junior-math-contest-4": {
+    "practiceCard": "placing-digits-extremes",
+    "insight": "Can the year start with 2?",
+    "check": "1, 2, 3, 4 are the digits of 1432.",
+    "diagnostic": {
+      "question": "Which step in finding the year needs practice?",
+      "choices": {
+        "starting": {
+          "label": "2000 to 2012",
+          "task": "Why do these years not work?"
+        },
+        "recognition": {
+          "label": "1000s",
+          "task": "Which digits can go with a 1?",
+          "card": "placing-digits-extremes"
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "What is the largest such year?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next such year after 2013?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-calgary-junior-math-contest-6": {
+    "practiceCard": "working-backwards",
+    "insight": "What part is left after each gift?",
+    "check": "54 - 18 = 36, 36 - 12 = 24, 24 - 8 = 16.",
+    "diagnostic": {
+      "question": "Which step in counting the candies needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Part",
+          "task": "What part is left after one gift?"
+        },
+        "recognition": {
+          "label": "Three gifts",
+          "task": "What part is left at the end?"
+        },
+        "carelessness": {
+          "label": "Back",
+          "task": "Find the number at the start.",
+          "card": "working-backwards"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many candies did her sister get?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-calgary-junior-math-contest-8": {
+    "practiceCard": "divisibility-rules",
+    "insight": "What must the first digit do with the second one?",
+    "check": "48/4 = 12 and 48/8 = 6.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First digit",
+          "task": "When does a divide 10a + b?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Different",
+          "task": "How large can a be if the digits are different?"
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "Which number do you get for this a?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest such number that starts with 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-calgary-junior-math-contest-1": {
+    "practiceCard": "elimination-counting",
+    "insight": "Which of the numbers are prime?",
+    "check": "11 numbers, 5 primes: 6 are left.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "Which numbers in the set are prime?"
+        },
+        "recognition": {
+          "label": "Rest",
+          "task": "How many are left?",
+          "card": "elimination-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are left in the numbers from 2 to 20?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-calgary-junior-math-contest-3": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Try 2, 4, 6, 8, ... in turn.",
+    "check": "14 = 2 times 7, and no die shows a 7.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest even number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Try",
+          "task": "How do you get 2, 4, 6, 8, 10 and 12?"
+        },
+        "recognition": {
+          "label": "Next",
+          "task": "Which prime factor is a problem?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next even number that cannot be obtained?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-calgary-junior-math-contest-3": {
+    "practiceCard": "working-backwards",
+    "insight": "Go backwards from Friday.",
+    "check": "25, 40, 70, 130.",
+    "diagnostic": {
+      "question": "Which step in counting the people on Tuesday needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Undo",
+          "task": "How do you undo \"ten fewer than twice\"?",
+          "card": "working-backwards"
+        },
+        "recognition": {
+          "label": "Three days",
+          "task": "Do it for Thursday, Wednesday and Tuesday."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many people were there on Saturday?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-calgary-junior-math-contest-3": {
+    "practiceCard": "gcd-lcm-product",
+    "insight": "Which fractions with the denominator 8 are in lowest terms?",
+    "check": "8/64 = 1/8, 24/64 = 3/8, 40/64 = 5/8, 56/64 = 7/8.",
+    "diagnostic": {
+      "question": "Which step in counting the fractions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reduced",
+          "task": "By which number do you have to reduce?",
+          "card": "gcd-lcm-product"
+        },
+        "recognition": {
+          "label": "Lowest terms",
+          "task": "Which numerators are possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many have a denominator of 16?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-calgary-junior-math-contest-4": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Start with one pepper of each color.",
+    "check": "C(5, 3) = 10.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One each",
+          "task": "How many peppers are still missing?"
+        },
+        "recognition": {
+          "label": "Rest",
+          "task": "In how many ways can you choose them?",
+          "card": "stars-and-bars"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for seven peppers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-calgary-junior-math-contest-5": {
+    "practiceCard": "cryptarithms",
+    "insight": "Look at the tens column.",
+    "check": "2449 + 3495 = 5944.",
+    "diagnostic": {
+      "question": "Which step in finding Y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tens",
+          "task": "What must Y and the carry add up to?",
+          "card": "cryptarithms"
+        },
+        "recognition": {
+          "label": "Zero",
+          "task": "Can Y be 0?"
+        },
+        "carelessness": {
+          "label": "Check",
+          "task": "Find X and Z for the other value."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are X and Z?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-calgary-junior-math-contest-8": {
+    "practiceCard": "weighted-average",
+    "insight": "How far is the average from both heights?",
+    "check": "72 times 12 = 864 = 108 times 8.",
+    "diagnostic": {
+      "question": "Which step in counting the grade 7 students needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distances",
+          "task": "How far is 168 from 180 and from 160?",
+          "card": "weighted-average"
+        },
+        "recognition": {
+          "label": "Balance",
+          "task": "How must the numbers of students compare?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there if the average is 170?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-calgary-junior-math-contest-3": {
+    "practiceCard": "organized-listing",
+    "insight": "Go through the primes after 13.",
+    "check": "37 + 1 = 38 = 2 times 19.",
+    "diagnostic": {
+      "question": "Which step in finding the next integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "Which primes come after 13?",
+          "card": "organized-listing"
+        },
+        "recognition": {
+          "label": "Half",
+          "task": "Take half of the next number. When is it prime?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next one after 37?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-calgary-junior-math-contest-5": {
+    "practiceCard": "working-backwards",
+    "insight": "Call the number x and follow the steps.",
+    "check": "x = 2: 3, 4.5, 3, 1.",
+    "diagnostic": {
+      "question": "Which step in finding the answer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Steps",
+          "task": "What do you have after the first two steps?"
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "Divide both terms by 3/2."
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "What is left?",
+          "card": "working-backwards"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer if 3 is added in place of 3/2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-calgary-junior-math-contest-6": {
+    "practiceCard": "assume-all-one-kind",
+    "insight": "How many points can she get at most with few wins?",
+    "check": "2 times 9 + 4 times 8 = 50.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number of wins needs practice?",
+      "choices": {
+        "starting": {
+          "label": "No wins",
+          "task": "How many points does she get at most without a win?",
+          "card": "assume-all-one-kind"
+        },
+        "recognition": {
+          "label": "One win",
+          "task": "How much more does a win give?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest possible number of wins?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-calgary-junior-math-contest-1": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Choose the first digit first.",
+    "check": "24 - 6 = 18.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First digit",
+          "task": "Which digits can be first?"
+        },
+        "recognition": {
+          "label": "Others",
+          "task": "How many orders have the other three?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of these numbers are even?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-calgary-junior-math-contest-2": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "When is a product of two whole numbers prime?",
+    "check": "1 + 11 = 12 and 1 times 11 = 11.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Prime",
+          "task": "What must one side be?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Perimeter",
+          "task": "What is the other side?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can the perimeter be 20?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-calgary-junior-math-contest-3": {
+    "practiceCard": "complementary-counting",
+    "insight": "Which patterns of brothers and sisters are possible?",
+    "check": "2 times 2 times 2 = 8.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Patterns",
+          "task": "Write the possible patterns with B and S."
+        },
+        "recognition": {
+          "label": "People",
+          "task": "How many ways are there for each pattern?",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for three brothers and three sisters?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-calgary-junior-math-contest-4": {
+    "practiceCard": "telescoping",
+    "insight": "Subtract the two fractions.",
+    "check": "11 times 12 = 132.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract",
+          "task": "Write the difference as one fraction.",
+          "card": "telescoping"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "Which two neighbors have the product 132?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x for 1/210?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-calgary-junior-math-contest-8": {
+    "practiceCard": "extended-euclidean-algorithm",
+    "insight": "Look at remainders on division by 8.",
+    "check": "64 + 63 = 127.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Remainder",
+          "task": "What must y leave when divided by 8?",
+          "card": "extended-euclidean-algorithm"
+        },
+        "recognition": {
+          "label": "Size",
+          "task": "Which y are small enough?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are x and y for 8x + 9y = 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-calgary-junior-math-contest-4": {
+    "practiceCard": "arithmetic-series",
+    "insight": "How far does she drive in one minute?",
+    "check": "11 minutes at 60 km/h: 11 km.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One minute",
+          "task": "How many km are one minute at 10 km/h?"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "Add the eleven speeds.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide by 60."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far does she drive in the first 5 minutes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-calgary-junior-math-contest-9": {
+    "practiceCard": "pythagorean-triples",
+    "insight": "Two of the squares add up to the third.",
+    "check": "26 - 1 = 25, 10 - 1 = 9, 26 - 10 = 16.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "How are the three differences connected?"
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "What are the smallest squares that fit?",
+          "card": "pythagorean-triples"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "Which a do you take?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is another b that works with a = 1 and c = 26?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-calgary-junior-math-contest-5": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "What is the product?",
+    "check": "4 + 16 = 20 and 4 times 16 = 64 = 8^2.",
+    "diagnostic": {
+      "question": "Which step in finding the smaller integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Square the 8."
+        },
+        "recognition": {
+          "label": "Two numbers",
+          "task": "Which numbers have this sum and this product?",
+          "card": "vietas-quadratic"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the numbers for the sum 25 and the root 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-calgary-junior-math-contest-6": {
+    "practiceCard": "extended-euclidean-algorithm",
+    "insight": "Multiply by 35.",
+    "check": "10/7 - 4/5 = 22/35 and 3/7 + 1/5 = 22/35.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "Get rid of the fractions."
+        },
+        "recognition": {
+          "label": "Try",
+          "task": "For which b is 22 + 7b a multiple of 5?",
+          "card": "extended-euclidean-algorithm"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next possible a?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-calgary-junior-math-contest-8": {
+    "practiceCard": "bezouts-identity",
+    "insight": "Which prices are multiples of 17?",
+    "check": "17 times 28 + 8 times 34 + 2 times 51 = 476 + 272 + 102 = 850.",
+    "diagnostic": {
+      "question": "Which step in counting the scarves needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write the total with three numbers."
+        },
+        "recognition": {
+          "label": "Seventeen",
+          "task": "Which of the numbers are multiples of 17?",
+          "card": "bezouts-identity"
+        },
+        "carelessness": {
+          "label": "Size",
+          "task": "Which numbers of scarves are possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the other extreme: how many hats can Ruby have bought at most?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-calgary-junior-math-contest-7": {
+    "practiceCard": "exponent-laws",
+    "insight": "Multiply above and below by x^5.",
+    "check": "25/5 = 5.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "Multiply above and below by x^5.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Replace",
+          "task": "Write all powers with x^3 = 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x^6 + 1/x^3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-calgary-junior-math-contest-3": {
+    "practiceCard": "organized-listing",
+    "insight": "Go through the next years.",
+    "check": "2 + 0 + 2 + 7 = 11.",
+    "diagnostic": {
+      "question": "Which step in finding the year needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Next",
+          "task": "What are the digit sums of the next years?",
+          "card": "organized-listing"
+        },
+        "recognition": {
+          "label": "Prime",
+          "task": "Which one is the first prime?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next such year after that?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-calgary-junior-math-contest-8": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Factor 10000.",
+    "check": "16 times 625 = 10000.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Which primes has 10000?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "No zero",
+          "task": "Can one number have both primes?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the two numbers for the product 1000?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-calgary-junior-math-contest-4": {
+    "practiceCard": "tangent-chord-angle",
+    "insight": "How large are the two arcs?",
+    "check": "150/2 = 75.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Arcs",
+          "task": "How many degrees has each arc?"
+        },
+        "recognition": {
+          "label": "Center",
+          "task": "What is the angle OAB?"
+        },
+        "carelessness": {
+          "label": "Tangent",
+          "task": "What is the angle to the tangent?",
+          "card": "tangent-chord-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle for the ratio 1 : 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-calgary-junior-math-contest-5": {
+    "practiceCard": "multiset-permutations",
+    "insight": "Look at the left feet and the right feet separately.",
+    "check": "3 times (1 + 3) = 12.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Left",
+          "task": "Which foot gets the red shoe?"
+        },
+        "recognition": {
+          "label": "Right",
+          "task": "Which three right shoes does he take, and where do they go?",
+          "card": "multiset-permutations"
+        },
+        "carelessness": {
+          "label": "Together",
+          "task": "Multiply both numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways use both red shoes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-calgary-junior-math-contest-6": {
+    "practiceCard": "forced-difference-of-squares",
+    "insight": "Factor 2024 and look for a cube.",
+    "check": "8 times 11 times 23 = 2024.",
+    "diagnostic": {
+      "question": "Which step in finding a + b + c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cube",
+          "task": "Which cubes divide 2024?"
+        },
+        "recognition": {
+          "label": "Factors",
+          "task": "What can b - c and b + c be?",
+          "card": "forced-difference-of-squares"
+        },
+        "carelessness": {
+          "label": "Size",
+          "task": "Which pair keeps b below 100?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would b and c be without the limit of 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-calgary-junior-math-contest-7": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "What do you get when you add both sums?",
+    "check": "20 + 24 - 8 = 36.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "What is the sum of all eight numbers?"
+        },
+        "recognition": {
+          "label": "Twice",
+          "task": "Which numbers are counted twice in 20 + 24?",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the numbers that are only red?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-calgary-junior-math-contest-2": {
+    "practiceCard": "double-counting",
+    "insight": "Count the painted sides.",
+    "check": "3 + 8 + 5 + 4 = 20.",
+    "diagnostic": {
+      "question": "Which step in counting the coins needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "How many sides have ten coins?"
+        },
+        "recognition": {
+          "label": "Colors",
+          "task": "How many sides of each color are there?",
+          "card": "double-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many coins do not have the color yellow?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-calgary-junior-math-contest-5": {
+    "practiceCard": "only-even-prime",
+    "insight": "Can 2 be one of the primes?",
+    "check": "3 + 5 + 7 + 11 + 29 = 55.",
+    "diagnostic": {
+      "question": "Which step in finding the largest prime needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parity",
+          "task": "Why is 2 not one of them?",
+          "card": "only-even-prime"
+        },
+        "recognition": {
+          "label": "Smallest",
+          "task": "What are the smallest four other primes?"
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "What is left for the largest one?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest prime for the sum 57?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-calgary-junior-math-contest-7": {
+    "practiceCard": "cycle-hunting",
+    "insight": "Write down the first numbers.",
+    "check": "Day 1: 20, day 2: 4, day 3: 8, day 9: 8, and 2025 = 3 + 337 times 6.",
+    "diagnostic": {
+      "question": "Which step in finding the number on day 2025 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "List",
+          "task": "What are the numbers until one comes back?"
+        },
+        "recognition": {
+          "label": "Cycle",
+          "task": "How long is the cycle?",
+          "card": "cycle-hunting"
+        },
+        "carelessness": {
+          "label": "Day 2025",
+          "task": "Which place in the cycle is it?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What number does she see on day 100?"
         },
         "none": {
           "label": "None of these describes my difficulty."
