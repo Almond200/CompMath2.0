@@ -13935,4 +13935,25 @@
     const s = 2244 ** 0.25, x = s / 2 + 78 / s ** 3, y = s / 2 + 738 / s ** 3, A = [0, 0], B = [s, 0], C = [s, s], D = [0, s], H = [s - y, x], K = [s - y, 0], L = [s, x];
     return planeFig({ pts: { A, B, C, D, H, K, L }, quiet: ["K", "L"], polys: [["A B C D", DIM, ACCS]], segs: [["K", "H", GLD, 2], ["H", "L", GLD, 2]], right: [["K", "H", "B"], ["L", "H", "C"]], lens: [["K", "H", "x", 1, 11]], place: { H: [-10, -8] }, cap: "The base from above; H is the point below the apex E.", ok: eq((1600 / s ** 2 - x * x), (2500 / s ** 2 - y * y)) }, 330, 340, 30);
   })();
+
+  PROB["2024-mathcounts-national-sprint-27"] = (() => {
+    const s = 2 / Math.sqrt(3), A = [-s, s * s], B = [-s / 2, s * s / 4], C = [s / 2, s * s / 4], D = [s, s * s], E = [s / 2, 7 / 3], F = [-s / 2, 7 / 3], G = [0, 0], M = [0, 1 / 3], N = [0, 4 / 3], par = []; for (let i = -26; i <= 26; i++) par.push([i / 20, i * i / 400]);
+    return planeFig({ pts: { A, B, C, D, E, F, M, N }, quiet: ["M", "N"], polys: [["A B C D E F", ACC, ACCS]], segs: [["A", "D", GLD, 1.8, "5 4"], ["M", "N", GLD, 2]], lens: [["M", "N", "1", -1, 11]], more: at => [pline(par.map(at), DIM, 1.8)], cap: "The chord AD is twice as long as BC.", ok: eq(dist(A, B), s) && eq(dist(C, D), s) }, 320, 330, 30);
+  })();
+  PROB["2024-mathcounts-national-sprint-29"] = (() => {
+    const r = 6 * Math.sqrt(3), q = 3 * Math.sqrt(3), O = [9, 9], S = [0, 9 - q], T = [0, 9 + q], U = [9 - q, 0], V = [9 + q, 0], X = [21, 0], Y = [0, 21], Z = [0, 0], K = [0, 9], a = [], b = [], c = []; for (let i = 0; i <= 60; i++) { a.push(onC(O, r, -60 + 210 * i / 60)); b.push(onC(O, r, 210 + 30 * i / 60)); } for (let i = 0; i <= 20; i++) c.push(onC(O, r, 150 + 60 * i / 20));
+    return planeFig({ pts: { O, S, T, U, V, X, Y, Z, K }, names: { O: "(9, 9)" }, place: { O: [24, 4] }, quiet: ["S", "T", "U", "V", "X", "Y", "Z", "K"], segs: [["Z", "X", DIM, 1.6], ["Z", "Y", DIM, 1.6], ["O", "S", GLD, 2], ["O", "T", GLD, 2], ["O", "K", GLD, 1.6, "5 4"]], right: [["K", "O", "T"]], more: at => [pline(a.map(at), ACC, 2.4), pline(b.map(at), ACC, 2.4), pline(c.map(at), FNT, 1.6)], lens: [["O", "K", "9", 1, 11], ["O", "T", "6√3", 1, 16]], cap: "One quadrant: the angle at the center over the y-axis is 60°.", ok: eq(dist(O, S), r) && eq(dist(O, V), r) }, 360, 360, 26);
+  })();
+  PROB["2024-mathcounts-national-target-2"] = (() => {
+    const F = [0, 0], A = [18, 0], B = [25, 0], C = [25 - 49 / 25, -168 / 25], M = mid(F, C), D = sub(C, [18, 0]);
+    return planeFig({ pts: { A, B, C, D, F, M }, polys: [["A B C D", DIM, ACCS]], segs: [["A", "B", DIM, 1.6], ["F", "A", DIM, 1.8, "5 4"], ["F", "C", GLD, 1.8, "5 4"], ["B", "M", GLD, 2.2]], right: [["C", "B", "M"]], lens: [["F", "A", "18", -1, 13], ["A", "B", "7", -1, 13], ["B", "C", "7", -1, 12], ["D", "C", "18", 1, 14]], place: { M: [0, 18] }, ok: eq(dist(B, C), 7) && eq(dist(A, M), dist(M, D)) && eq(dist(B, M) ** 2, 193) }, 520, 200, 34);
+  })();
+  PROB["2024-mathcounts-national-target-7"] = (() => {
+    const T = [0, 0], P = [-5 / Math.SQRT2, -5 / Math.SQRT2], Q = [5 / Math.SQRT2, -5 / Math.SQRT2], L = onC(T, 5, -198), R = onC(T, 5, 18), arc = [], arc2 = []; for (let i = 0; i <= 40; i++) { arc.push(onC(T, 5, -135 + 90 * i / 40)); arc2.push(onC(T, 5, -198 + 216 * i / 40)); }
+    return planeFig({ pts: { T, P, Q, L, R }, quiet: ["L", "R"], polys: [["T P Q", DIM, ACCS]], segs: [["P", "Q", GLD, 2.4], ["T", "L", DIM, 1.4], ["T", "R", DIM, 1.4]], right: [["T", "P", "Q"]], more: at => [pline(arc2.map(at), DIM, 1.6), pline(arc.map(at), ACC, 2.4)], lens: [["T", "P", "5", 1, 12], ["T", "Q", "5", -1, 12]], cap: "The side of the cone laid flat; T is the tip.", ok: eq(dist(P, Q), 5 * Math.SQRT2) }, 380, 290, 30);
+  })();
+  PROB["2024-mathcounts-national-team-8"] = (() => {
+    const A = [0, 0], B = [8, 0], C = [8, 4], D = [11, 4], E = [11, 11], F = [2, 11], G = [2, 6], H = [0, 6], I = [0, 11], J = [11, 0];
+    return planeFig({ pts: { A, B, C, D, E, F, G, H, I, J }, quiet: ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], polys: [["A B C D E F G H", ACC, ACCS]], segs: [["H", "I", DIM, 1.5, "5 4"], ["I", "F", DIM, 1.5, "5 4"], ["B", "J", DIM, 1.5, "5 4"], ["J", "D", DIM, 1.5, "5 4"]], lens: [["A", "B", "8", 1, 13], ["B", "C", "4", -1, 12], ["C", "D", "3", -1, 12], ["D", "E", "7", 1, 13], ["E", "F", "9", 1, 13], ["F", "G", "5", -1, 12], ["G", "H", "2", -1, 12], ["H", "A", "6", 1, 13]], cap: "11 · 11 − 2 · 5 − 3 · 4 = 99", ok: eq(121 - 10 - 12, 99) }, 330, 340, 30);
+  })();
 })();
