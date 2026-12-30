@@ -4,6 +4,8 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 
 **Lehigh 2021 to 2026 2021 to 2026: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 76 Lehigh 2021 to 2026 problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 10 geometry problems got a figure. No answer and no rating changed.
 
+**Two more rows of links as bullet lists (Claude, 2026-12-30; asked for by the owner).** On a card's page, the rows of the Contest profile that name cards or topics (Common methods, Common patterns, Related Methods, Related Patterns, Topics) list one link to a line, and so does the Cards row on the page of a topic with few problems. On the results of a set in Practice and Arena, each "Topic to revisit" lists its missed, retried and unanswered problems below it.
+
 **One rule for the hover boxes, and clearer links to the textbooks (Claude, 2026-12-30; asked for by the owner).**
 - *Problems:* a hover box that doesn't show the problem's text now always says its subject. It named the contest again for the 2,475 problems without a tagged card. The subject is the one that the problem page files it under, where it used to be worked out from the cards and named another subject for about 1,300 problems. In a textbook, and on an open problem in Practice or Arena, the box no longer repeats an AMC or AIME problem that stands right below the link.
 - *Textbook sections:* a link to a section, such as A2.1.1 under "Sections that lead here", shows its title, its first sentences and its place in the book. A link to a chapter shows the chapter's title and number of sections. Links to figures, theorems, Examples and problems have no box.

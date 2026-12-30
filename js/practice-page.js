@@ -948,15 +948,16 @@ window.AppPracticePage = function (app) {
       row => localEvidence.has(key(row)) && studyItem(row)).slice(0, 3);
     return rows.map(row => {
       const item = studyItem(row), evidence = localEvidence.get(key(row));
-      const tasks = studyTasksHtml(evidence.map(({problem, task}) => [problem.ref, task])).map(task => " · " + task).join("");
-      if (row.kind === "activity") return `<p data-study-result><strong>${item.kind} to revisit</strong> · ${insightProblemLink(evidence[0].problem, reviewUrl(evidence[0].index))}${tasks}</p>`;
+      const tasks = studyTasksHtml(evidence.map(({problem, task}) => [problem.ref, task]));
+      const note = (link, lines) => `<div data-study-result><p><strong>${item.kind} to revisit</strong> · ${link}</p>${resourceList(lines)}</div>`;
+      if (row.kind === "activity") return note(insightProblemLink(evidence[0].problem, reviewUrl(evidence[0].index)), tasks);
       const groups = [["incorrect","missed"],["correct","needed a second try"],["unanswered","unanswered"]];
       const examples = groups.map(([outcome, description]) => {
         const group = evidence.filter(event => event.outcome === outcome);
         return group.length ? `${group.length} ${description}: ${group.map(event =>
           insightProblemLink(event.problem, reviewUrl(event.index))).join(", ")}` : "";
       }).filter(Boolean);
-      return `<p data-study-result><strong>${item.kind} to revisit</strong> · ${item.link} · ${examples.join(" · ")}${tasks}</p>`;
+      return note(item.link, [...examples, ...tasks]);
     }).join("");
   }
   function highestSolveHtml(outcomes, reviewUrl) {

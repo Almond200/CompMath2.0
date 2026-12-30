@@ -3900,6 +3900,7 @@ body[data-space="practice"] .practice-panel-intro, .pv-inner[data-space="practic
 .review-next p { margin: 0 0 6px; }
 .review-next .resource-list { margin: 0; }
 .insight-notes [data-result-study] { margin-bottom: 10px; }
+.insight-notes [data-study-result] + [data-study-result] { margin-top: var(--sp-2); }
 .study-update { margin: 0 0 6px; color: var(--text-dim); font-size: calc(var(--fs-sm) * var(--tx)); }
 
 .practice-review .rand-btns [aria-disabled="true"] { cursor: default; }
