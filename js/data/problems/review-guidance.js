@@ -318052,7 +318052,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2019-mbmt-lower-counting-1": {
-    "practiceCard": "counting",
+    "practiceCard": "organized-listing",
     "insight": "What are the smallest and the largest sum?",
     "check": "2, 3, 4, ..., 12.",
     "diagnostic": {
@@ -318065,7 +318065,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "recognition": {
           "label": "Count",
           "task": "How many whole numbers are there from one to the other?",
-          "card": "counting"
+          "card": "organized-listing"
         },
         "different": {
           "label": "I attempted a different approach.",
