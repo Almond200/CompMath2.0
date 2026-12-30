@@ -2147,7 +2147,6 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
 /* Its heading matches the heading above it in the same box (owner, 2026-11-08): the problem page's
    Solution and topics (the .prob-chain h4 rules) or the practice review's and textbook's (below). */
 .chain-study-h { font-size: calc(var(--fs-md) * var(--tx)); font-weight: 600; color: var(--text); margin: 0 0 var(--sp-2); }
-.chain-study-links { display: flex; flex-wrap: wrap; gap: 6px 14px; }
 .chain-study-link { font-size: inherit; color: var(--accent); }
 .chain-study-l { margin-left: 6px; font-size: 0.86em; color: var(--text-faint); }
 
@@ -3720,8 +3719,8 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 .lp-body > .body-sub:first-child, .lp-body > :first-child .body-sub:first-child { margin-top: var(--sp-1); }
 
 /* Study links follow the typography of the app's cross-references. */
-.study-links, .card-resources .resource-list, .chain-study-links { font-size: calc(var(--fs-md) * var(--tx)); line-height: 1.6; }
-.study-links, .card-resources .resource-list { overflow-wrap: anywhere; }
+.study-links, .card-resources .resource-list, .chain-study > .resource-list { font-size: calc(var(--fs-md) * var(--tx)); line-height: 1.6; }
+.study-links, .card-resources .resource-list, .chain-study > .resource-list { overflow-wrap: anywhere; }
 .practice-more summary { width: fit-content; margin: var(--sp-1) 0; font-size: calc(var(--fs-md) * var(--tx)); color: var(--accent); cursor: pointer; }
 .lesson-practice .resource-list, .topic-lessons .resource-list { font-size: calc(var(--fs-md) * var(--tx)); overflow-wrap: anywhere; }
 .study-link-sep { margin: 0 2px; color: var(--text-faint); }

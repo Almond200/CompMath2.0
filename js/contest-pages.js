@@ -956,9 +956,11 @@ window.AppContestPages = function (app) {
   }
   // A problem worked in the textbooks is solved there step by step; the link opens the page at the problem.
   // An exercise there keeps its solution closed until the reader tries it, and the line says so.
+  // It is "Another solution" beside one on the page, and plain "Solution" where the textbook has the only one.
   function bookSolutionHtml(p) {
     const at = p.textbookPlace && Textbooks.solvedAt(p.textbookPlace);
-    return at ? `<p class="chain-strategy chain-book">Full solution in the textbook (an exercise shows it after you try): <a class="chain-study-link" href="${at.href}"${at.code ? ` data-lesson-preview="${at.code}"` : ""}>${escapeAttr(at.b.title)} · ${mathHtml(at.title)}${at.code ? ` <span class="chain-study-l">${at.code}</span>` : ""}</a></p>` : "";
+    const other = p.strategy || p.solUrl && p.solKind !== "answer-key";
+    return at ? `<p class="chain-strategy chain-book">${other ? "Another solution" : "Solution"} in the textbook (an exercise shows it after you try): <a class="chain-study-link" href="${at.href}"${at.code ? ` data-lesson-preview="${at.code}"` : ""}>${escapeAttr(at.b.title)} · ${mathHtml(at.title)}${at.code ? ` <span class="chain-study-l">${at.code}</span>` : ""}</a></p>` : "";
   }
   // Study a concept more (owner, 2026-11-01): under the three columns, one link per card the problem
   // uses, to the textbook section that teaches that card, in the volume nearest the problem's level.
@@ -1040,7 +1042,7 @@ window.AppContestPages = function (app) {
     // problem, this one at the start of the lesson (owner, 2026-12-26).
     const lessons = ids.map(fid => lessonForCard(fid, volume)).filter(Boolean);
     const links = [...new Set(lessons.map(studyLessonLink))];
-    return links.length ? `<div class="chain-study"><h4 class="chain-study-h">Study a concept more</h4><div class="chain-study-links">${links.join("")}</div></div>` : "";
+    return links.length ? `<div class="chain-study"><h4 class="chain-study-h">Study a concept more</h4>${resourceList(links)}</div>` : "";
   }
   // Each solution gives its own Pattern, Method and Formulas directly below the write-up.
   function chainCardsHtml(cards) {
