@@ -11410,6 +11410,74 @@
     return planeFig({ pts: { A, B, C, D, E, F }, polys: [["A B C", DIM, ACCS]], segs: [["B", "F", DIM, 1.8], ["A", "E", ACC, 1.8]], lens: [["A", "F", "2", 1, 16], ["F", "C", "3", 1, 16]], place: { A: [-11, 10], B: [0, -11], C: [12, 10], D: [12, 10], E: [10, -8], F: [0, 18] }, cap: "D is the midpoint of BF. The numbers 2 and 3 show a ratio.", ok: true }, 420, 330);
   })();
 
+  // ---- Lehigh 2013 to 2017 from the textbooks ----
+
+  PROB["2017-lehigh-math-contest-22"] = (() => {
+    const A = [0, 0], B = [15, 0], u = Math.acos(9 / 15), P = [4 * Math.cos(u), 4 * Math.sin(u)], Q = [15 - 5 * Math.cos(u), -5 * Math.sin(u)];
+    return planeFig({ pts: { A, B, P, Q }, circles: [[A, 4, DIM, 1.8, "none"], [B, 5, DIM, 1.8, "none"]], segs: [["A", "B", FNT, 1.5, "5 4"], ["P", "Q", ACC, 2.2]], more: at => [txt(at([0, 4.7]), "radius 4", undefined, 13), txt(at([15, 5.7]), "radius 5", undefined, 13)], place: { A: [-10, 10], B: [11, 10], P: [8, -10], Q: [-8, 14] }, cap: "The centers are 15 apart. How long is PQ?", ok: eq(dist(P, Q), 12) }, 440, 280);
+  })();
+
+  PROB["2017-lehigh-math-contest-30"] = (() => {
+    const O = [0, 1], q = 2 * Math.sqrt(3), L = [-q, 3], R = [q, 3], T = [0, 5], a = [-7, 0], b = [7, 0];
+    return planeFig({ pts: { O, L, R, T, a, b }, quiet: ["O", "L", "R", "T", "a", "b"], circles: [[T, 3, FNT, 1.4, "none"], [L, 3, ACC, 2, ACCS], [R, 3, ACC, 2, ACCS], [O, 1, GLD, 2, "none"]], segs: [["a", "b", DIM, 1.8]], more: at => [dot(at(L)), dot(at(R)), dot(at(O))], cap: "The large circle at the start, on the way (gray) and at the end.", ok: eq(dist(O, L), 4) }, 430, 290);
+  })();
+
+  PROB["2017-lehigh-math-contest-39"] = (() => {
+    const C = [0, 0], A = [2, 0], B = [0, 2], M = [1, 0], R = [0, 0.85], Q = [0.75, 1.25];
+    return planeFig({ pts: { A, B, C, M, R, Q }, polys: [["A B C", DIM, "none"], ["M Q R", ACC, ACCS]], right: [["C", "A", "B"]], place: { A: [12, 10], B: [0, -11], C: [-11, 10], M: [0, 18], R: [-12, 4], Q: [10, -8] }, cap: "The legs are 2 long. This is one possible triangle, not the best one.", ok: true }, 330, 330);
+  })();
+
+  PROB["2016-lehigh-math-contest-2"] = (() => {
+    const B = [0, 0], C = [16, 0], A = [8, 6];
+    return planeFig({ pts: { A, B, C }, quiet: ["A", "B", "C"], polys: [["A B C", DIM, ACCS]], lens: [["A", "B", "10", -1, 14], ["A", "C", "10", 1, 14], ["B", "C", "16", 1, 17]], cap: "", ok: eq(dist(A, B), 10) }, 400, 210);
+  })();
+
+  PROB["2016-lehigh-math-contest-11"] = (() => {
+    const s = 1 / Math.sqrt(3), pt = { a: [0, 0], b: [3, 0], c: [3, 2], d: [0, 2], P: [0, s] };
+    const m = 2 / 3, x1 = s / m, y2 = m * (3 - x1), x3 = 3 - (2 - y2) / m;
+    pt.X = [x1, 0]; pt.Y = [3, y2]; pt.Z = [x3, 2];
+    return planeFig({ pts: pt, quiet: ["a", "b", "c", "d", "X", "Y", "Z"], polys: [["a b c d", DIM, ACCS]], segs: [["P", "X", ACC, 2], ["X", "Y", ACC, 2], ["Y", "Z", ACC, 2], ["Z", "P", ACC, 2]], lens: [["a", "b", "3", 1, 17], ["b", "c", "2", 1, 15]], place: { P: [-12, 4] }, cap: "P is the starting point.", ok: Math.abs(m * x3 + s - 2) < 1e-9 }, 420, 310);
+  })();
+
+  PROB["2016-lehigh-math-contest-36"] = (() => {
+    const B = [0, 0], C = [4, 0], x = 27 / 8, A = [x, Math.sqrt(36 - x * x)], P = [1, 0], Q = [2, 0], R = [3, 0];
+    return planeFig({ pts: { A, B, C, P, Q, R }, names: { P: "P₁", Q: "P₂", R: "P₃" }, polys: [["A B C", DIM, ACCS]], segs: [["A", "P", ACC, 1.7], ["A", "Q", ACC, 1.7], ["A", "R", ACC, 1.7]], lens: [["A", "B", "6", -1, 14], ["A", "C", "5", 1, 14]], place: { A: [0, -11], B: [-11, 10], C: [12, 10], P: [0, 18], Q: [0, 18], R: [0, 18] }, cap: "The four parts of BC are each 1 long.", ok: eq(dist(A, C), 5) }, 330, 390);
+  })();
+
+  PROB["2015-lehigh-math-contest-40"] = (() => {
+    const h = 6 * Math.sqrt(3), B = [0, 0], C = [12, 0], A = [6, h], D = [3, 0], P = add(A, mul(sub(B, A), 39 / 84)), Q = add(A, mul(sub(C, A), 39 / 60));
+    return planeFig({ pts: { A, B, C, D, P, Q }, polys: [["A B C", DIM, "none"], ["D P Q", ACC, ACCS]], lens: [["B", "D", "3", 1, 17]], place: { A: [0, -11], B: [-11, 10], C: [12, 10], D: [0, 18], P: [-12, -4], Q: [12, -4] }, cap: "The crease is PQ.", ok: eq(dist(P, A), dist(P, D)) && eq(dist(Q, A), dist(Q, D)) }, 380, 370);
+  })();
+
+  PROB["2014-lehigh-math-contest-6"] = (() => {
+    const A = [0, 0], B = [4, 0], H = [9, 0], C = [9, 12];
+    return planeFig({ pts: { A, B, C, H }, names: { H: "H" }, quiet: ["H"], polys: [["A B C", DIM, ACCS]], segs: [["A", "H", FNT, 1.5, "5 4"], ["C", "H", ACC, 1.8, "5 4"]], right: [["H", "B", "C"]], lens: [["A", "C", "15", -1, 14], ["B", "C", "13", 1, 14], ["A", "B", "4", 1, 17]], place: { A: [-11, 10], B: [0, 18], C: [0, -11] }, cap: "", ok: eq(dist(B, C), 13) }, 330, 380);
+  })();
+
+  PROB["2014-lehigh-math-contest-16"] = (() => {
+    const p = [[0, 0]]; let t = 0;
+    for (let k = 0; k < 5; k++) { const q = p[p.length - 1]; p.push([q[0] + Math.cos(t), q[1] + Math.sin(t)]); t += Math.PI / 5; }
+    const [A, B, C, D, E, F] = p, s = dist(A, F) / 2, v = mul(sub(A, F), 1 / (2 * s)), rot = (w, a) => [w[0] * Math.cos(a) - w[1] * Math.sin(a), w[0] * Math.sin(a) + w[1] * Math.cos(a)];
+    const G = add(F, mul(rot(v, -Math.PI / 3), s)), H = add(G, mul(v, s));
+    return planeFig({ pts: { A, B, C, D, E, F, G, H }, polys: [["A B C D E F G H", DIM, ACCS]], segs: [["A", "C", ACC, 1.8]], arcs: [["A", "C", "H", 22, "?"]], place: { A: [-10, 14], B: [6, 16], C: [13, 8], D: [13, 0], E: [11, -8], F: [2, -12], G: [-8, -10], H: [-13, 2] }, cap: "", ok: eq(dist(H, A), s) }, 360, 380);
+  })();
+
+  PROB["2014-lehigh-math-contest-27"] = (() => {
+    const A = [0, 0], C = [10, 0], B = [3, 7], E = [5, 0], D = add(B, mul(sub(A, B), 0.3));
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C", DIM, "none"], ["B E D", ACC, ACCS]], lens: [["B", "D", "3", -1, 13], ["D", "A", "7", -1, 13]], place: { A: [-11, 10], B: [0, -11], C: [12, 10], D: [-12, -4], E: [0, 18] }, cap: "E is the midpoint of AC. The numbers 3 and 7 show a ratio.", ok: true }, 400, 320);
+  })();
+
+  PROB["2014-lehigh-math-contest-39"] = (() => {
+    const A = [2.5, 7], B = [0, 0], C = [9, 0], P = add(A, mul(sub(B, A), 1 / 3)), N = add(A, mul(sub(C, A), 0.75)), M = mid(B, C), G = lineInt(A, M, P, N);
+    return planeFig({ pts: { A, B, C, P, N, M, G }, polys: [["A B C", DIM, ACCS]], segs: [["A", "M", ACC, 1.8], ["P", "N", GLD, 1.8]], place: { A: [0, -11], B: [-11, 10], C: [12, 10], P: [-12, -2], N: [12, -6], M: [0, 18], G: [12, -8] }, cap: "", ok: true }, 390, 330);
+  })();
+
+  PROB["2013-lehigh-math-contest-21"] = (() => {
+    const H = [0, 0], C = [0, 12], M = [4, 0], A = [5, 0], B = [3, 0];
+    const a = [7.2, 0], b = [1.4, 0], c = [4.3, 0];
+    return planeFig({ pts: { H, C, A: a, M: c, B: b }, names: { H: "H" }, quiet: ["H"], polys: [["A B C", DIM, ACCS]], segs: [["C", "M", ACC, 1.8], ["B", "H", FNT, 1.5, "5 4"], ["C", "H", FNT, 1.5, "5 4"]], right: [["H", "A", "C"]], lens: [["C", "H", "12", 1, 14], ["C", "A", "13", -1, 14]], place: { A: [12, 10], B: [2, 18], M: [0, 18], C: [0, -11] }, cap: "The figure is not to scale. CM is 4√10 long.", ok: eq(dist([5, 0], C), 13) }, 300, 400);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
