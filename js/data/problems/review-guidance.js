@@ -23581,23 +23581,23 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-lehigh-math-contest-6": {
     "practiceCard": "useful-factorizations",
-    "insight": "Group the terms in pairs. Both pairs have the factor x + 1.",
-    "check": "The other factor is x² − 2, and only one of its roots is positive.",
+    "insight": "Factor in pairs.",
+    "check": "x = 1.414: 2.828 + 2 - 2.828 - 2 = 0.",
     "diagnostic": {
-      "question": "Which step in solving the equation needs practice?",
+      "question": "Which step in listing all positive solutions needs practice?",
       "choices": {
-        "recognition": {
-          "label": "Grouping",
-          "task": "Take x² out of the first two terms and −2 out of the last two.",
+        "starting": {
+          "label": "Pairs",
+          "task": "Take out x^2 from the first two terms and -2 from the others.",
           "card": "useful-factorizations"
         },
-        "carelessness": {
-          "label": "Keeping the positive root",
-          "task": "List all three roots and check their signs."
+        "recognition": {
+          "label": "Roots",
+          "task": "Which roots are there? Which are positive?"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Test x = −1 and divide the polynomial by x + 1."
+          "task": "What are the positive solutions of x^3 + 2x^2 - 3x - 6 = 0?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -327087,6 +327087,2606 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "How many such n are there below 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-lehigh-math-contest-20": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "How many factors can there be?",
+    "check": "77 times 78 = 6006, times 79 = 474474.",
+    "diagnostic": {
+      "question": "Which step in listing the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Many",
+          "task": "Why can there not be five or more factors?",
+          "card": "last-digit-patterns"
+        },
+        "recognition": {
+          "label": "Two",
+          "task": "How can the product of two neighbors end?"
+        },
+        "carelessness": {
+          "label": "Size",
+          "task": "How large are three or four factors?",
+          "card": "estimating-answers"
+        },
+        "timing": {
+          "label": "Test",
+          "task": "Which product fits?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which three consecutive integers have the product 1716?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-lehigh-math-contest-22": {
+    "practiceCard": "common-tangent-lengths",
+    "insight": "Move the tangent to the center of one circle.",
+    "check": "9, 12, 15 is a right triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the length of the tangent needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Radii",
+          "task": "Which angle do the radii make with the tangent?"
+        },
+        "recognition": {
+          "label": "Move",
+          "task": "Move the tangent to a center. Which right triangle do you get?",
+          "card": "common-tangent-lengths"
+        },
+        "carelessness": {
+          "label": "Pythagoras",
+          "task": "Find the missing side."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length of the common external tangent?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-lehigh-math-contest-27": {
+    "practiceCard": "shared-angle-area-ratio",
+    "insight": "Cut the large triangle into ABC and three outer triangles.",
+    "check": "1 + 6 + 3 + 8 = 18.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio of the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pieces",
+          "task": "Which three triangles are outside ABC?"
+        },
+        "recognition": {
+          "label": "Angles",
+          "task": "How is the angle of each at A, B or C connected to the angle of ABC?"
+        },
+        "carelessness": {
+          "label": "Sides",
+          "task": "Compare the products of the sides.",
+          "card": "shared-angle-area-ratio"
+        },
+        "timing": {
+          "label": "Add",
+          "task": "Add all four areas."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio for BD = 2BC, CE = 2CA, AF = 2AB?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-lehigh-math-contest-29": {
+    "practiceCard": "recursive-counting",
+    "insight": "Put one letter behind a good string.",
+    "check": "Length 4: 16 - 1 = 15.",
+    "diagnostic": {
+      "question": "Which step in counting the strings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One more letter",
+          "task": "How do you get strings of length n from good ones of length n - 1?",
+          "card": "recursive-counting"
+        },
+        "recognition": {
+          "label": "Bad ones",
+          "task": "What do the new bad strings look like?"
+        },
+        "carelessness": {
+          "label": "Rule for them",
+          "task": "How many are there? What have you counted too much?",
+          "card": "inclusion-exclusion"
+        },
+        "timing": {
+          "label": "Table",
+          "task": "Go on to length 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many good strings of length 10 are there?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-lehigh-math-contest-30": {
+    "practiceCard": "rolling-without-slipping",
+    "insight": "Follow the center of the large circle.",
+    "check": "16 pi + 9 pi = 25 pi.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the region needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Path",
+          "task": "On which curve does the center move? From where to where?",
+          "card": "rolling-without-slipping"
+        },
+        "recognition": {
+          "label": "Ring",
+          "task": "Which part of a ring is covered?"
+        },
+        "carelessness": {
+          "label": "Ends",
+          "task": "What is added at the two ends?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length of the path of the center?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-lehigh-math-contest-32": {
+    "practiceCard": "legendres-formula",
+    "insight": "Put neighboring factorials into pairs.",
+    "check": "1! 2! = 2, 3! 4! = 36 times 4.",
+    "diagnostic": {
+      "question": "Which step in finding k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "What is (2i - 1)! times (2i)!, up to a square?",
+          "card": "legendres-formula"
+        },
+        "recognition": {
+          "label": "Left over",
+          "task": "What is the product of the numbers left over?"
+        },
+        "carelessness": {
+          "label": "Square",
+          "task": "Which factorial must you divide out?",
+          "card": "perfect-square-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which k works for 1! 2! 3! 4! ... 8!?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-lehigh-math-contest-34": {
+    "practiceCard": "base-conversion",
+    "insight": "Write 0, 1, 2, 3 as x + 2y with x and y equal to 0 or 1.",
+    "check": "Y = 138: X = 254. Y = 255: X = 20.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "Write the number of times with two binary digits.",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "Two numbers",
+          "task": "Which numbers X and Y do you get? What is X + 2Y?",
+          "card": "generating-function-method"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Which Y are possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for 700?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-lehigh-math-contest-37": {
+    "practiceCard": "number-of-divisors",
+    "insight": "When is x in the set S_n?",
+    "check": "180: the divisors from 13.4 on are 15, 18, 20, 30, 36, 45, 60, 90, 180. These are 9.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Condition",
+          "task": "Which two conditions must n fulfill?"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "How many of the divisors of x are at least as large as the root of x?",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "Which is the smallest number with enough divisors?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest integer in at least five of the sets?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-lehigh-math-contest-38": {
+    "practiceCard": "quadratic-forms",
+    "insight": "Write x and y with an angle.",
+    "check": "x = 0.851, y = 0.526: 0.724 + 1.789 - 0.276 = 2.236.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle",
+          "task": "Put x = cos and y = sin of one angle."
+        },
+        "recognition": {
+          "label": "Double angle",
+          "task": "Write the expression with the double angle.",
+          "card": "quadratic-forms"
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "What is the largest value of cos t + 2 sin t?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum value?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-lehigh-math-contest-39": {
+    "practiceCard": "reflect-across-the-line",
+    "insight": "Reflect the fixed vertex across the two other sides.",
+    "check": "1.054 + 1.318 + 0.791 = 3.162.",
+    "diagnostic": {
+      "question": "Which step in finding the length of the shortest side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reflect",
+          "task": "What are the images of the midpoint in the two other sides?",
+          "card": "reflect-across-the-line"
+        },
+        "recognition": {
+          "label": "Straight",
+          "task": "What is the smallest perimeter?"
+        },
+        "carelessness": {
+          "label": "Points",
+          "task": "Where does the straight line meet the two sides?"
+        },
+        "timing": {
+          "label": "Sides",
+          "task": "Find all three sides and compare."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest perimeter?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-2": {
+    "practiceCard": "herons-formula",
+    "insight": "Draw the altitude to the side 16.",
+    "check": "6, 8, 10 is a right triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Altitude",
+          "task": "Where does the altitude meet the side 16?"
+        },
+        "recognition": {
+          "label": "Length",
+          "task": "How long is it?"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Find the area. Check it with the three sides.",
+          "card": "herons-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area for the sides 10, 10 and 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-8": {
+    "practiceCard": "casework-method",
+    "insight": "Which digit should be small and which large?",
+    "check": "189/18 = 10.5, 198/18 = 11 and 179/17 = 10.53.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Candidate",
+          "task": "Which number looks best?"
+        },
+        "recognition": {
+          "label": "Proof",
+          "task": "Write that the ratio is at least this value."
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "How large can the other side be for different digits?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest ratio if digits may repeat?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-10": {
+    "practiceCard": "base-conversion",
+    "insight": "What do the two rules do to the binary digits?",
+    "check": "2016 = 11111100000 in base 2: six ones.",
+    "diagnostic": {
+      "question": "Which step in finding f(2016) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even",
+          "task": "What happens when you halve an even number?"
+        },
+        "recognition": {
+          "label": "Odd",
+          "task": "What happens at an odd number?",
+          "card": "base-conversion"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How often do you meet an odd number?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(100)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-11": {
+    "practiceCard": "reflect-across-the-line",
+    "insight": "Reflect the table instead of the ball.",
+    "check": "6^2 + 4^2 = 52 and the root of 52 is 7.21.",
+    "diagnostic": {
+      "question": "Which step in finding the length of the path needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reflect",
+          "task": "What does the path look like if you reflect the table at each wall?",
+          "card": "reflect-across-the-line"
+        },
+        "recognition": {
+          "label": "Image",
+          "task": "How far is the last image of the start, along and across?"
+        },
+        "carelessness": {
+          "label": "Length",
+          "task": "Find the length of the straight path."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length for a table 3 by 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-12": {
+    "practiceCard": "exponent-laws",
+    "insight": "Add the exponents.",
+    "check": "1 + 2 + ... + 10 = 55 = 5 times 11.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponent",
+          "task": "What is the product as a power of 10?",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "What is 1 + 2 + ... + n?",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Test n = 9 and n = 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest n for a product of more than 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-14": {
+    "practiceCard": "time-per-leg",
+    "insight": "How far do both walk together up to each meeting?",
+    "check": "Alice 1200 yards, Bill 500 + 1000 = 1500, together 2700 = 3 times 900.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First meeting",
+          "task": "How far have both walked together?",
+          "card": "time-per-leg"
+        },
+        "recognition": {
+          "label": "Second meeting",
+          "task": "How far have they walked together then?"
+        },
+        "carelessness": {
+          "label": "Alice",
+          "task": "How far has Alice walked?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio of the speeds?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-15": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Add all differences.",
+    "check": "a_2 = 8, a_3 = 15, a_4 = 26.",
+    "diagnostic": {
+      "question": "Which step in finding a_1000 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Differences",
+          "task": "What is added in step k?"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "Add 4k - 1 for k from 1 to 999.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Start",
+          "task": "Add the first term."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a_10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-16": {
+    "practiceCard": "casework-method",
+    "insight": "Sort the numbers by the remainder on division by 3.",
+    "check": "4 + 4 + 1 + 48 = 57.",
+    "diagnostic": {
+      "question": "Which step in counting the subsets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Remainders",
+          "task": "How many numbers leave 0, 1 and 2?"
+        },
+        "recognition": {
+          "label": "Fits",
+          "task": "Which remainders give a multiple of 3?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count both kinds."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there for the numbers 1 to 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-18": {
+    "practiceCard": "base-conversion",
+    "insight": "Go column by column from the right.",
+    "check": "319 + 220 = 539 and 1400 in base 7 is 343 + 196 = 539.",
+    "diagnostic": {
+      "question": "Which step in finding the value of ACB needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Units",
+          "task": "What do B and C add up to?"
+        },
+        "recognition": {
+          "label": "Middle",
+          "task": "Which C fits the middle column?"
+        },
+        "carelessness": {
+          "label": "Hundreds",
+          "task": "Find A.",
+          "card": "base-conversion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is BCC in base 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-19": {
+    "practiceCard": "modular-basics",
+    "insight": "How do the powers of 3 repeat modulo 7?",
+    "check": "3^5 = 243 = 7 times 34 + 5.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base",
+          "task": "What does 17 leave on division by 7?",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Period",
+          "task": "After how many steps do the powers repeat?"
+        },
+        "carelessness": {
+          "label": "Exponent",
+          "task": "What does the exponent leave on division by the period?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder of 17^17 on division by 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-20": {
+    "practiceCard": "am-gm",
+    "insight": "Write everything with x + 1.",
+    "check": "x = -1/2: (1 - 4 + 5)/3 = 2/3.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest positive value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Shift",
+          "task": "Put t for x + 1."
+        },
+        "recognition": {
+          "label": "Two terms",
+          "task": "Split the fraction. What is the product of the parts?"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "How small can the sum be?",
+          "card": "am-gm"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest negative value?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-21": {
+    "practiceCard": "sign-chart",
+    "insight": "Bring everything to one side.",
+    "check": "x = 1/4: 4 + 1/2 = 4.5. x = 3/4: 4/3 + 3/2 = 2.83.",
+    "diagnostic": {
+      "question": "Which step in finding the solution set needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One fraction",
+          "task": "Write the difference as one fraction and factor."
+        },
+        "recognition": {
+          "label": "Signs",
+          "task": "Where can the sign change? Which sign has each part?",
+          "card": "sign-chart"
+        },
+        "carelessness": {
+          "label": "Ends",
+          "task": "Which end points belong to the set?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the solution set of 1/x + 2x <= 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-22": {
+    "practiceCard": "centroid-division",
+    "insight": "Use coordinates. The triangle has a right angle.",
+    "check": "(25 + 144 + 169)/3 = 338/3.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Place",
+          "task": "Put the right angle at the origin."
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "Write the sum with x and y."
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "Find the best x and the best y."
+        },
+        "timing": {
+          "label": "Point",
+          "task": "Which special point is it? Is it inside?",
+          "card": "centroid-division"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum for the sides 3, 4 and 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-26": {
+    "practiceCard": "casework-method",
+    "insight": "How can the six cards be spread over the suits?",
+    "check": "88 + 216 = 304 = 16 times 19.",
+    "diagnostic": {
+      "question": "Which step in finding the largest prime factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Spread",
+          "task": "Which numbers of cards per suit are possible?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many hands has each kind?",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Factor",
+          "task": "Take out the common factor and factor the rest."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many hands of 5 cards contain every suit? Give the product."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-27": {
+    "practiceCard": "am-gm",
+    "insight": "Square the sum of the fractions.",
+    "check": "a = 2.414, b = 0.414: 0.414 + 2.414 = 2.828.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Write the square of the sum with (a - b)^2 and ab."
+        },
+        "recognition": {
+          "label": "Condition",
+          "task": "Put the condition in."
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "How small can the rest be?",
+          "card": "am-gm"
+        },
+        "timing": {
+          "label": "Example",
+          "task": "Find a and b for this value."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest value for (a - b)^2 = (ab)^3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-28": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Take the longer leg as 1.",
+    "check": "0.317 + 1 + 1.049 = 2.366 and 1 + 0.5 + 0.866 = 2.366.",
+    "diagnostic": {
+      "question": "Which step in finding the tangent needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Second triangle",
+          "task": "What are the other sides if the hypotenuse is 1?",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "First triangle",
+          "task": "Write its perimeter with the short leg x.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve for x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the hypotenuse of the first triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-29": {
+    "practiceCard": "walk-counting-dp",
+    "insight": "Write the number of paths into each square.",
+    "check": "169 = 13 times 13.",
+    "diagnostic": {
+      "question": "Which step in counting the paths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Start",
+          "task": "Which numbers belong into the top row?"
+        },
+        "recognition": {
+          "label": "Next row",
+          "task": "How do you get a number from the row above?",
+          "card": "walk-counting-dp"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the last row."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many paths lead from the top row to the square in the middle row?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-32": {
+    "practiceCard": "recursive-counting",
+    "insight": "Where does a new run begin?",
+    "check": "1 + 270/24 = 12.25.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number of runs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Begin",
+          "task": "When does a new run begin?"
+        },
+        "recognition": {
+          "label": "Two neighbors",
+          "task": "With which probability are two neighbors different?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add this for all 23 places.",
+          "card": "recursive-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average for 12 zeros and 12 ones?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-34": {
+    "practiceCard": "conjugate-root-theorems",
+    "insight": "Add the same power with a minus sign.",
+    "check": "The power is 3903.98.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Work out the square of the sum of the roots, and the same with minus."
+        },
+        "recognition": {
+          "label": "Partner",
+          "task": "What is the sum of the two sixth powers?",
+          "card": "conjugate-root-theorems"
+        },
+        "carelessness": {
+          "label": "Small",
+          "task": "How large is the power with the minus sign?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest integer larger than (sqrt 5 + sqrt 3)^4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-36": {
+    "practiceCard": "stewarts-theorem",
+    "insight": "Put BC on the x-axis.",
+    "check": "30.25 + 26.5 + 24.75 = 81.5.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Place",
+          "task": "Use coordinates with BC on the x-axis. What is x for A?"
+        },
+        "recognition": {
+          "label": "One point",
+          "task": "Write AP^2 for the point (t, 0).",
+          "card": "stewarts-theorem"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add for t = 1, 2, 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is AP_2, the length of the median?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-39": {
+    "practiceCard": "cycle-hunting",
+    "insight": "Look at the differences of neighbors.",
+    "check": "a_2 = 3 and a_3 = 4.5.",
+    "diagnostic": {
+      "question": "Which step in finding the closest integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Differences",
+          "task": "Write the rule with d = a_n - a_(n-1)."
+        },
+        "recognition": {
+          "label": "List",
+          "task": "Work out the first differences. What do you notice?",
+          "card": "cycle-hunting"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the twelve differences.",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which integer is closest to a_22?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-lehigh-math-contest-40": {
+    "practiceCard": "trig-area",
+    "insight": "Connect the point with the three corners.",
+    "check": "200 times 1.732/63 = 5.499.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Areas",
+          "task": "Which areas do the three parts have?"
+        },
+        "recognition": {
+          "label": "Whole",
+          "task": "What is the area of the triangle?",
+          "card": "trig-area"
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "Which sum is fixed? How large can the product be?",
+          "card": "am-gm"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest product for the sides 3, 4 and 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-8": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Put t for |x|.",
+    "check": "x = -3: 3 times (-2) = -6.",
+    "diagnostic": {
+      "question": "Which step in finding the product of the roots needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One letter",
+          "task": "Which equation do you get for |x|?",
+          "card": "vietas-quadratic"
+        },
+        "recognition": {
+          "label": "Back",
+          "task": "Which x belong to each value?",
+          "card": "absolute-value-rules"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Multiply all roots."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the squares of the roots?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-9": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "Write both numbers with b.",
+    "check": "24 in base 7 is 18, and 18 times 18 = 324 = 6 times 49 + 4 times 7 + 2.",
+    "diagnostic": {
+      "question": "Which step in finding the base needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Write",
+          "task": "What are 24 and 642 in base b?",
+          "card": "numeral-as-polynomial"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Solve the quadratic equation."
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Is the base larger than every digit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In which base is 13^2 = 202?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-10": {
+    "practiceCard": "basic-probability",
+    "insight": "Give each number its own weight.",
+    "check": "9/21 + 12/21 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "What is the sum of all weights?",
+          "card": "basic-probability"
+        },
+        "recognition": {
+          "label": "Even",
+          "task": "What is the sum of the even weights?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability of a prime number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-13": {
+    "practiceCard": "geometric-series",
+    "insight": "Split each fraction into two.",
+    "check": "2 + 0.583 + 0.174 = 2.757, close to 2.833.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "Write the fraction as two powers."
+        },
+        "recognition": {
+          "label": "Series",
+          "task": "Find both sums.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of (2^n + 3^n)/6^n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-16": {
+    "practiceCard": "median-minimizes-abs",
+    "insight": "Mark the three points on the number line.",
+    "check": "a = 4: f(10) = 6 + 0 + 4 = 10.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Points",
+          "task": "To which points are the three distances?"
+        },
+        "recognition": {
+          "label": "Middle",
+          "task": "Which point is in the middle?",
+          "card": "median-minimizes-abs"
+        },
+        "carelessness": {
+          "label": "Value",
+          "task": "What is the sum there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum of |x - 1| + |x - 4| + |x - 9|?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-17": {
+    "practiceCard": "complementary-counting",
+    "insight": "Count the subsets that miss B.",
+    "check": "1/2 times 1/2 times 1/2 = 1/8.",
+    "diagnostic": {
+      "question": "Which step in counting the elements of B needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Miss",
+          "task": "Which subsets have nothing in common with B?",
+          "card": "complementary-counting"
+        },
+        "recognition": {
+          "label": "Fraction",
+          "task": "Which fraction of all subsets is that for k elements?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "When is it 1/8?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which fraction meets a set with 5 elements?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-20": {
+    "practiceCard": "pythagorean-identities",
+    "insight": "The number below the bar is a square.",
+    "check": "3.732 - 0.268 = 3.464 and 3.464/4 = 0.866.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Below",
+          "task": "Why is 2 equal to 2 tan times cot here? Write a square.",
+          "card": "pythagorean-identities"
+        },
+        "recognition": {
+          "label": "Above",
+          "task": "Factor the numerator and cancel."
+        },
+        "carelessness": {
+          "label": "Values",
+          "task": "Put in tan 15 and cot 15.",
+          "card": "special-trig-values"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value for 30 degrees?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-21": {
+    "practiceCard": "time-per-leg",
+    "insight": "Give each side its own time.",
+    "check": "4/3 + 3/2 + 2/3 = 3.5 and 1/3 + 3/2 + 8/3 = 4.5.",
+    "diagnostic": {
+      "question": "Which step in finding the time for the whole way needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "How many sides are three quarters of the way?",
+          "card": "time-per-leg"
+        },
+        "recognition": {
+          "label": "Equations",
+          "task": "Write three equations."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Subtract the first two."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many minutes does the boat need for the last side?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-22": {
+    "practiceCard": "floor-basics",
+    "insight": "How far can x^2 go while [x] stays the same?",
+    "check": "1008^2 + 2015 < 1009^2 = 1008^2 + 2017.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest value of [x] needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Block",
+          "task": "Which squares are possible if [x] = k?",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Room",
+          "task": "How much larger than k^2 can [x^2] be?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Find the smallest k."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest value of [x^2] - [x]^2 for [x] = 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-24": {
+    "practiceCard": "arithmetico-geometric",
+    "insight": "Subtract a third of the sum.",
+    "check": "1 + 1.333 + 1 + 0.593 + 0.309 = 4.235.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Shift",
+          "task": "Subtract a third of the series. What is left?",
+          "card": "arithmetico-geometric"
+        },
+        "recognition": {
+          "label": "Again",
+          "task": "Do the same once more."
+        },
+        "carelessness": {
+          "label": "Series",
+          "task": "Which simple series do you get now?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of n/3^(n-1)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-25": {
+    "practiceCard": "sfft",
+    "insight": "Get rid of the fractions and factor.",
+    "check": "1/8 + 1/8 = 1/4 and 1/2 - 1/4 = 1/4.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Write the equation as a product.",
+          "card": "sfft"
+        },
+        "recognition": {
+          "label": "Divisors",
+          "task": "How many divisors has 16?",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "Which pair is not allowed?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs have x and y both positive?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-27": {
+    "practiceCard": "euclidean-algorithm",
+    "insight": "The prime also divides the differences.",
+    "check": "193499 = 179 times 1081, 180253 = 179 times 1007, 160921 = 179 times 899.",
+    "diagnostic": {
+      "question": "Which step in finding the common prime divisor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Differences",
+          "task": "Subtract neighbors."
+        },
+        "recognition": {
+          "label": "Go on",
+          "task": "Go on with the smaller numbers.",
+          "card": "euclidean-algorithm"
+        },
+        "carelessness": {
+          "label": "Prime",
+          "task": "Which odd prime is left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest common divisor of 1081 and 1007?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-29": {
+    "practiceCard": "p-adic-valuation",
+    "insight": "Look at the fractions with the most factors 3.",
+    "check": "1/81 + 1/162 = 2/162 + 1/162 = 3/162.",
+    "diagnostic": {
+      "question": "Which step in finding the largest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Most",
+          "task": "Which fractions have 81 below the bar? Add them.",
+          "card": "p-adic-valuation"
+        },
+        "recognition": {
+          "label": "Next",
+          "task": "Which have exactly 27? Add these."
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "Can the remaining 27 cancel?",
+          "card": "legendres-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest n for the sum up to 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-31": {
+    "practiceCard": "lucas-theorem",
+    "insight": "What is (x + 1)^2 if only odd coefficients count?",
+    "check": "(x + 1)^3: 1, 3, 3, 1, and 3 = 2 + 1 gives 2 times 2 = 4 odd ones.",
+    "diagnostic": {
+      "question": "Which step in counting the odd coefficients needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "Which odd coefficients has (x + 1) to a power of 2?"
+        },
+        "recognition": {
+          "label": "Split",
+          "task": "Write 2000 with powers of 2.",
+          "card": "lucas-theorem"
+        },
+        "carelessness": {
+          "label": "Multiply out",
+          "task": "How many different terms are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many odd coefficients has (x + 1)^100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-32": {
+    "practiceCard": "walk-counting-dp",
+    "insight": "How many diagonal moves are there?",
+    "check": "2 + 2 + 2 = 6 moves.",
+    "diagnostic": {
+      "question": "Which step in counting the paths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Kinds",
+          "task": "How many moves of each kind are there in six moves?"
+        },
+        "recognition": {
+          "label": "Orders",
+          "task": "In how many orders can they come?",
+          "card": "walk-counting-dp"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many paths have exactly seven moves?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-33": {
+    "practiceCard": "circle-basics",
+    "insight": "Where is the left end after 91/3 seconds?",
+    "check": "4 times 91/3 = 121 + 1/3 turns.",
+    "diagnostic": {
+      "question": "Which step in finding the x-value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Turns",
+          "task": "How many turns are made in 91/3 seconds?"
+        },
+        "recognition": {
+          "label": "Left end",
+          "task": "Where is the left end then?",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Right end",
+          "task": "Use the length of the rod.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest x-value of the right end?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-34": {
+    "practiceCard": "rationalizing",
+    "insight": "Put r for the root.",
+    "check": "x = 5: 100/5.367 = 18.63 < 19. x = 6: 144/6.789 = 21.2 > 21.",
+    "diagnostic": {
+      "question": "Which step in finding the solution set needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Allowed",
+          "task": "For which x is the left side defined?"
+        },
+        "recognition": {
+          "label": "Simplify",
+          "task": "Write the left side with r and cancel.",
+          "card": "rationalizing"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve for r and go back to x."
+        },
+        "timing": {
+          "label": "Exclude",
+          "task": "Which x must be left out?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the left side for x = 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-35": {
+    "practiceCard": "squares-mod-small",
+    "insight": "What do fourth powers leave on division by 5 and by 3?",
+    "check": "16 + 81 + 625 - 3 = 719.",
+    "diagnostic": {
+      "question": "Which step in finding p needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Five",
+          "task": "What is left on division by 5 if none of the primes is 5?",
+          "card": "squares-mod-small"
+        },
+        "recognition": {
+          "label": "Three",
+          "task": "Do the same for 3."
+        },
+        "carelessness": {
+          "label": "Last one",
+          "task": "What must the third prime be?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 2^4 + 3^4 + 7^4 - 3, and why is it not prime?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-36": {
+    "practiceCard": "handshakes-diagonals",
+    "insight": "Which pairs of vertices are not interior diagonals?",
+    "check": "Octahedron: 15 - 12 = 3 interior diagonals.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum number of interior diagonals needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "How many pairs are there? Which ones do not count?",
+          "card": "handshakes-diagonals"
+        },
+        "recognition": {
+          "label": "Triangles",
+          "task": "Cut all faces into triangles. How many edges are there?",
+          "card": "eulers-polyhedron-formula"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "What is the largest possible number?"
+        },
+        "timing": {
+          "label": "Example",
+          "task": "Which solid reaches it?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the maximum for 8 vertices?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-37": {
+    "practiceCard": "affine-transformations",
+    "insight": "Stretch the picture until the ellipse is a circle.",
+    "check": "2 pi/1.732 = 3.628, and 6 times 0.6046 = 3.628.",
+    "diagnostic": {
+      "question": "Which step in finding the largest area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Stretch",
+          "task": "What stays the same when you stretch the picture?",
+          "card": "affine-transformations"
+        },
+        "recognition": {
+          "label": "Circle",
+          "task": "Which part of a triangle can its incircle fill?"
+        },
+        "carelessness": {
+          "label": "Best",
+          "task": "For which triangle is this part largest?"
+        },
+        "timing": {
+          "label": "Area",
+          "task": "Use the area of the given triangle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest area for the sides 5, 12 and 13?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-39": {
+    "practiceCard": "complementary-counting",
+    "insight": "Count the strings without three heads in a row.",
+    "check": "1 - 274/512 = 0.465 and 1 - 504/1024 = 0.508.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Opposite",
+          "task": "What is the opposite of \"at least one string of three heads\"?",
+          "card": "complementary-counting"
+        },
+        "recognition": {
+          "label": "Rule",
+          "task": "How can such a string end?",
+          "card": "recursive-counting"
+        },
+        "carelessness": {
+          "label": "Table",
+          "task": "Compare with half of 2^n."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest n for two heads in a row?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-lehigh-math-contest-40": {
+    "practiceCard": "folded-paper",
+    "insight": "Which lengths are equal after the fold?",
+    "check": "5.571^2 + 7.8^2 - 5.571 times 7.8 = 48.4 and 6.959^2 = 48.4.",
+    "diagnostic": {
+      "question": "Which step in finding the length of the crease needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal",
+          "task": "Which segments are equal because of the fold?",
+          "card": "folded-paper"
+        },
+        "recognition": {
+          "label": "Two triangles",
+          "task": "Use the law of cosines at B and at C.",
+          "card": "law-of-cosines"
+        },
+        "carelessness": {
+          "label": "Crease",
+          "task": "Use the triangle at A."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length of the crease if D is the midpoint of BC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-2": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Both numbers contain 1001.",
+    "check": "52052 = 13 times 4004 = 2 times 26026.",
+    "diagnostic": {
+      "question": "Which step in finding the least common multiple needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Write both numbers with 1001.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Highest powers",
+          "task": "Which power of each prime do you need?",
+          "card": "gcd-lcm-product"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest common divisor of the two numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-4": {
+    "practiceCard": "exponent-laws",
+    "insight": "Add the exponents.",
+    "check": "22 times 23/2 = 253.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add",
+          "task": "What is the exponent on the left side?",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "For which n is it 253?",
+          "card": "triangular-numbers"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which n is the product 3^55?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-6": {
+    "practiceCard": "herons-formula",
+    "insight": "Find the area first.",
+    "check": "The foot is 5 from B and 9 from A: 5, 12, 13 and 9, 12, 15.",
+    "diagnostic": {
+      "question": "Which step in finding the length of the altitude needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Area",
+          "task": "Find the area from the three sides.",
+          "card": "herons-formula"
+        },
+        "recognition": {
+          "label": "Height",
+          "task": "Which height belongs to the side AB?"
+        },
+        "carelessness": {
+          "label": "Check",
+          "task": "Find the two right triangles.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the altitude from A to BC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-9": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "How often can each prime appear?",
+    "check": "{1, 2, 3, 5, 7, 11, 13, 17, 19, 23}.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number of elements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Prime",
+          "task": "What does each element other than 1 contain?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Limit",
+          "task": "How many primes are there below 25?",
+          "card": "pigeonhole"
+        },
+        "carelessness": {
+          "label": "Example",
+          "task": "Which set reaches the limit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for numbers less than 50?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-10": {
+    "practiceCard": "exponent-laws",
+    "insight": "What must be true for the exponents?",
+    "check": "x = 2^24: 2^20 and 2^21.",
+    "diagnostic": {
+      "question": "Which step in finding the minimal number of divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponents",
+          "task": "Which exponents make x^(5/6) and x^(7/8) integers?",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Smallest",
+          "task": "What is the smallest form of x?",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for x^(1/2) and x^(1/3)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-11": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Take away a multiple of n - 3.",
+    "check": "n = 4: 43/1. n = 2: 29/(-1).",
+    "diagnostic": {
+      "question": "Which step in counting the integers n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "Write the numerator with n - 3.",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Divisors",
+          "task": "Which numbers can n - 3 be?"
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "May they be negative?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many positive n is it an integer?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-12": {
+    "practiceCard": "vertex-form",
+    "insight": "Where is the lowest point?",
+    "check": "f(3) = 2 + 1 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding f(5) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lowest point",
+          "task": "What does f(2) = 1 say about the graph?",
+          "card": "vertex-form"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Use f(3) to find the first coefficient."
+        },
+        "carelessness": {
+          "label": "Value",
+          "task": "Work out f(5)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(0)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-13": {
+    "practiceCard": "difference-of-squares",
+    "insight": "How far apart are the two squares?",
+    "check": "9 + 27 = 36 and 169 + 27 = 196.",
+    "diagnostic": {
+      "question": "Which step in listing the first numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distance",
+          "task": "What is the difference of the last and the first number?"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Write it as a product.",
+          "card": "difference-of-squares"
+        },
+        "carelessness": {
+          "label": "Cases",
+          "task": "Which pairs of factors are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the first numbers for 22 consecutive integers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-14": {
+    "practiceCard": "double-counting",
+    "insight": "Can somebody sit out twice in a row?",
+    "check": "27 + 13 + 14 = 54 = 2 times 27.",
+    "diagnostic": {
+      "question": "Which step in counting Harry's games needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Total",
+          "task": "How are the numbers of games connected to all games?",
+          "card": "double-counting"
+        },
+        "recognition": {
+          "label": "Dick",
+          "task": "How many games can there be between his 13 games?"
+        },
+        "carelessness": {
+          "label": "Exact",
+          "task": "What does Tom's number say?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many games did Tom sit out?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-16": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Find the angles of the octagon.",
+    "check": "144 times 4 + 120 times 2 + 132 times 2 = 1080.",
+    "diagnostic": {
+      "question": "Which step in finding angle CAH needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Known",
+          "task": "What are the angles at B, C, D, E, G and H?",
+          "card": "polygon-angle-sums"
+        },
+        "recognition": {
+          "label": "Rest",
+          "task": "What is left for A and F?"
+        },
+        "carelessness": {
+          "label": "Triangle",
+          "task": "What is angle BAC?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is angle CAF?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-18": {
+    "practiceCard": "special-trig-values",
+    "insight": "Put u for x^2.",
+    "check": "x = 0.724, 1.618 and 1.914.",
+    "diagnostic": {
+      "question": "Which step in listing all solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Range",
+          "task": "Between which numbers is x^2?"
+        },
+        "recognition": {
+          "label": "Sine",
+          "task": "Where is the sine 1/2 or -1/2 there?",
+          "card": "special-trig-values"
+        },
+        "carelessness": {
+          "label": "Back",
+          "task": "Take the roots."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many solutions are there in [0, 3]?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-21": {
+    "practiceCard": "sign-chart",
+    "insight": "Add the two fractions.",
+    "check": "x = 4: 1/6 + 1/2 = 2/3. x = 2: 0.293 + 1.707 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the solution set needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Not allowed",
+          "task": "Which x must be left out?"
+        },
+        "recognition": {
+          "label": "Add",
+          "task": "Write one fraction and simplify."
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "When is it at most 1?",
+          "card": "sign-chart"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the solution set for >= in place of <=?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-25": {
+    "practiceCard": "circle-equation",
+    "insight": "When does the distance to F stop getting smaller?",
+    "check": "P = (2, 0) works, P = (1, 1) is just on the edge, P = (0, 1) does not.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Point Q",
+          "task": "Write Q as s times P. What is its distance to (2, 0)?"
+        },
+        "recognition": {
+          "label": "Lowest",
+          "task": "For which s is the distance smallest?"
+        },
+        "carelessness": {
+          "label": "Condition",
+          "task": "What must be true for P? Which shape is it?",
+          "card": "circle-equation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area for the point (4, 0) in place of (2, 0)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-26": {
+    "practiceCard": "recursive-counting",
+    "insight": "How can a good string end?",
+    "check": "Length 3: 010, 011, 101, 110, 111.",
+    "diagnostic": {
+      "question": "Which step in counting the strings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Last digit",
+          "task": "What can stand before a last 0?"
+        },
+        "recognition": {
+          "label": "Rule",
+          "task": "How do you get the number for length n?",
+          "card": "recursive-counting"
+        },
+        "carelessness": {
+          "label": "Ten",
+          "task": "Go on to length 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many good strings of length 10 begin with 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-27": {
+    "practiceCard": "shared-angle-area-ratio",
+    "insight": "First the median, then the point D.",
+    "check": "1/2 times 3/10 = 3/20.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio of the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Median",
+          "task": "Which part of the area has triangle ABE?"
+        },
+        "recognition": {
+          "label": "Point D",
+          "task": "Which part of BA is BD?",
+          "card": "shared-angle-area-ratio"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Multiply both parts."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio of the areas of AED and ABC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-28": {
+    "practiceCard": "derangements",
+    "insight": "Follow the first letter.",
+    "check": "D_3 = 2: 231 and 312.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First letter",
+          "task": "Where can letter 1 go?"
+        },
+        "recognition": {
+          "label": "Two cases",
+          "task": "Do letters 1 and k change places or not?",
+          "card": "derangements"
+        },
+        "carelessness": {
+          "label": "Table",
+          "task": "Go up to 5 letters."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In how many ways is exactly one letter in the correct envelope?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-32": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Add one more variable.",
+    "check": "19 times 18 times 17 times 16/24 = 3876.",
+    "diagnostic": {
+      "question": "Which step in counting the tuples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Missing",
+          "task": "What is left to 15? Give it a letter."
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many solutions has the equation with five variables?",
+          "card": "stars-and-bars"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many tuples have a sum of at most 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-34": {
+    "practiceCard": "euclidean-algorithm",
+    "insight": "Get rid of a, then of b.",
+    "check": "201^2 - 1 = 200 times 202 = 40400.",
+    "diagnostic": {
+      "question": "Which step in finding the largest greatest common divisor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Combine",
+          "task": "Which combinations contain only b, only a?",
+          "card": "euclidean-algorithm"
+        },
+        "recognition": {
+          "label": "Limit",
+          "task": "What must the common divisor divide?"
+        },
+        "carelessness": {
+          "label": "Example",
+          "task": "Find a and b that reach the limit."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest value for a + 3b and 3a + b?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-36": {
+    "practiceCard": "completing-the-square",
+    "insight": "Complete the square.",
+    "check": "5^(1/16) = 1.106: x = -3.894 or x = -6.106.",
+    "diagnostic": {
+      "question": "Which step in listing all real x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Write f(x) with (x + 5)^2.",
+          "card": "completing-the-square"
+        },
+        "recognition": {
+          "label": "Again",
+          "task": "What happens when you apply f twice?"
+        },
+        "carelessness": {
+          "label": "Four times",
+          "task": "Which equation do you get?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the solutions of f(f(x)) = 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-38": {
+    "practiceCard": "crt",
+    "insight": "n(n - 1) must be a multiple of 1000.",
+    "check": "376 + 625 = 1001.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Condition",
+          "task": "Which number must n(n - 1) be a multiple of?"
+        },
+        "recognition": {
+          "label": "Split",
+          "task": "What follows for 8 and for 125?"
+        },
+        "carelessness": {
+          "label": "Combine",
+          "task": "Which four remainders are possible?",
+          "card": "crt"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which two-digit numbers have this property for the last two digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-lehigh-math-contest-39": {
+    "practiceCard": "mass-points",
+    "insight": "Write G in two ways.",
+    "check": "9/13 + 4/13 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Vectors",
+          "task": "Write P, N and M with B and C."
+        },
+        "recognition": {
+          "label": "On AM",
+          "task": "Write G as a part of M."
+        },
+        "carelessness": {
+          "label": "On PN",
+          "task": "Which condition says that G is on PN?",
+          "card": "mass-points"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio PG : GN?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-lehigh-math-contest-1": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "Write the number with powers of 10.",
+    "check": "1010101^2 = 1020304030201.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers",
+          "task": "Write the number as a sum of powers of 10.",
+          "card": "numeral-as-polynomial"
+        },
+        "recognition": {
+          "label": "Products",
+          "task": "How many products are there in the square?",
+          "card": "binomial-theorem"
+        },
+        "carelessness": {
+          "label": "Carry",
+          "task": "Is anything carried?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the digit sum of 11111^2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-lehigh-math-contest-4": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Give each exam its weight.",
+    "check": "100, 200 and 300 questions: 75 + 162 + 255 = 492 of 600.",
+    "diagnostic": {
+      "question": "Which step in finding the percent needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Weights",
+          "task": "What is the ratio of the numbers of questions?"
+        },
+        "recognition": {
+          "label": "Average",
+          "task": "Find the average with these weights.",
+          "card": "averages-to-totals"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the percent for the first two exams together?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-lehigh-math-contest-5": {
+    "practiceCard": "euclids-lemma",
+    "insight": "Write the condition without fractions.",
+    "check": "14/7 = 2 = 5 times 2/5.",
+    "diagnostic": {
+      "question": "Which step in counting the members needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write k/7 as a multiple of 2/5."
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "Which number must divide k?",
+          "card": "euclids-lemma"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many such k are there up to 99?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are integer multiples of 1/2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-lehigh-math-contest-10": {
+    "practiceCard": "abs-value-relations",
+    "insight": "Look at x <= 0 and x > 0.",
+    "check": "1 + 1.118 + 1.118 = 3.236.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the lengths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Left",
+          "task": "What is |x| + x for x <= 0?",
+          "card": "abs-value-relations"
+        },
+        "recognition": {
+          "label": "Right",
+          "task": "Which lines do you get for x > 0?"
+        },
+        "carelessness": {
+          "label": "Ends",
+          "task": "Where do the segments end? How long are they?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the lengths if |y| <= 1 is changed to |y| <= 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-lehigh-math-contest-11": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Which prime powers give many divisors?",
+    "check": "120 = 2^3 times 3 times 5: 4 times 2 times 2 = 16.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Candidates",
+          "task": "What are the smallest numbers with 14, 15 and 16 divisors?",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "Below",
+          "task": "Why has no smaller number so many?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest number with more than 10 divisors?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-lehigh-math-contest-12": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Sort by the number of digits.",
+    "check": "9 + 81 + 648 = 738 and 738 + 56 = 794.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Up to three",
+          "task": "How many are there with one, two and three digits?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Four",
+          "task": "How must a four-digit number begin?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add all."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there from 1200 to 1299?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-lehigh-math-contest-13": {
+    "practiceCard": "geometric-series",
+    "insight": "Compare the first five terms with the next five.",
+    "check": "1 + 3 + 9 + 27 + 81 = 121 and 29524 = 244 times 121.",
+    "diagnostic": {
+      "question": "Which step in finding the common ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Blocks",
+          "task": "How are the next five terms connected to the first five?",
+          "card": "geometric-series"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Solve for the ratio."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio if 33 stands in place of 244?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-lehigh-math-contest-15": {
+    "practiceCard": "binomial-probability",
+    "insight": "How many steps go forward?",
+    "check": "20 of 64.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Half",
+          "task": "How many steps must go each way?"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many orders are there?",
+          "card": "binomial-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability to be 2 steps in front of the start?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-lehigh-math-contest-17": {
+    "practiceCard": "probability-generating-functions",
+    "insight": "Look at the number of children first.",
+    "check": "24/128 + 3/128 = 27/128.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Children",
+          "task": "Which numbers of children are possible?",
+          "card": "probability-generating-functions"
+        },
+        "recognition": {
+          "label": "Two",
+          "task": "How can two children have four children together?"
+        },
+        "carelessness": {
+          "label": "Three",
+          "task": "How can three children have four together?"
+        },
+        "timing": {
+          "label": "Add",
+          "task": "Add both cases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability of exactly one grandchild?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-lehigh-math-contest-18": {
+    "practiceCard": "reciprocal-power-sums",
+    "insight": "What is 1/x?",
+    "check": "16 - 2 = 14 and 196 - 2 = 194.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reciprocal",
+          "task": "What is x + 1/x?"
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "Find x^2 + 1/x^2.",
+          "card": "reciprocal-power-sums"
+        },
+        "carelessness": {
+          "label": "Again",
+          "task": "Square once more."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x^3 + 1/x^3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-lehigh-math-contest-21": {
+    "practiceCard": "apollonius-theorem",
+    "insight": "Use the foot of the altitude.",
+    "check": "5, 12, 13 and 4, 12, 12.65.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Foot",
+          "task": "How far are A and M from the foot of the altitude?"
+        },
+        "recognition": {
+          "label": "Side AB",
+          "task": "How long is AM, and AB?",
+          "card": "apollonius-theorem"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Find the area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length of BC?"
         },
         "none": {
           "label": "None of these describes my difficulty."

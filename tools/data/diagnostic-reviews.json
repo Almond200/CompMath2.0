@@ -10113,13 +10113,19 @@
   },
   "2013-lehigh-math-contest-6": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "(x+1)(x^2-2) = x^3 + x^2 - 2x - 2.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
     "sources": [
       "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
-    ]
+    ],
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
   },
   "2013-pumac-division-a-algebra-3": {
     "subject": "algebra",
@@ -192371,6 +192377,1367 @@
     },
     "sources": [
       "https://www.lehigh.edu/~dmd1/scan19.pdf"
+    ]
+  },
+  "2017-lehigh-math-contest-20": {
+    "subject": "number theory",
+    "verification": "A computer tried all products with six digits: only 77, 78, 79.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest17.pdf"
+    ]
+  },
+  "2017-lehigh-math-contest-22": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest17.pdf"
+    ]
+  },
+  "2017-lehigh-math-contest-27": {
+    "subject": "geometry",
+    "verification": "A computer worked out both areas from coordinates: 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2017-lehigh-math-contest-29": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 512 strings: 338.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest17.pdf"
+    ]
+  },
+  "2017-lehigh-math-contest-30": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest17.pdf"
+    ]
+  },
+  "2017-lehigh-math-contest-32": {
+    "subject": "number theory",
+    "verification": "A computer tried all k from 1 to 60: only 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest17.pdf"
+    ]
+  },
+  "2017-lehigh-math-contest-34": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all ways: 118.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest17.pdf"
+    ]
+  },
+  "2017-lehigh-math-contest-37": {
+    "subject": "number theory",
+    "verification": "A computer tried all integers: the first is 180.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest17.pdf"
+    ]
+  },
+  "2017-lehigh-math-contest-38": {
+    "subject": "algebra",
+    "verification": "A computer went along a fine grid of angles: the largest value is 2.23607.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest17.pdf"
+    ]
+  },
+  "2017-lehigh-math-contest-39": {
+    "subject": "geometry",
+    "verification": "A computer tried a fine grid for the two other vertices: the smallest perimeter is 3.1623, and the shortest side there is 0.79.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest17.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-2": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-8": {
+    "subject": "number theory",
+    "verification": "A computer tried all these numbers: 21/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-10": {
+    "subject": "algebra",
+    "verification": "A computer counted the ones of 2016 in base 2: 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-11": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-12": {
+    "subject": "algebra",
+    "verification": "A computer compared whole powers for n = 1, 2, 3, ...: the first is 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-14": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-15": {
+    "subject": "algebra",
+    "verification": "A computer worked out the sequence: 1997006.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-16": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 165 subsets: 57.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-18": {
+    "subject": "number theory",
+    "verification": "A computer tried all digits: only 319.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-19": {
+    "subject": "number theory",
+    "verification": "A computer worked out the power modulo 7: 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-20": {
+    "subject": "algebra",
+    "verification": "A computer tried a fine grid of x: the smallest positive value is 0.666667.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-21": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-22": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the reader has to find the best point, and a figure would show it"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-26": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the hands in another way (all hands without a missing suit): the same number, and its largest prime factor is 19.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-27": {
+    "subject": "algebra",
+    "verification": "A computer put the two numbers in: the condition holds and the sum is 2.82843.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-28": {
+    "subject": "geometry",
+    "verification": "A computer worked out both perimeters: equal.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: only the lengths of the sides are compared"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-29": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2016-lehigh-math-contest-32": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-34": {
+    "subject": "algebra",
+    "verification": "A computer worked out the power: 3903.9836.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-36": {
+    "subject": "geometry",
+    "verification": "A computer used coordinates: 81.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-39": {
+    "subject": "algebra",
+    "verification": "A computer worked out the sequence with fractions: 19.098.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2016-lehigh-math-contest-40": {
+    "subject": "algebra",
+    "verification": "A computer tried a fine grid of distances: the largest product is 5.4986.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest16_3.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-8": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2015-lehigh-math-contest-9": {
+    "subject": "number theory",
+    "verification": "A computer tried the bases 7 to 59: only 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-10": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-13": {
+    "subject": "algebra",
+    "verification": "A computer added 60 terms: 2.83333.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-16": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-17": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-20": {
+    "subject": "algebra",
+    "verification": "A computer put 15 degrees in: 0.866025.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-21": {
+    "subject": "algebra",
+    "verification": "A computer put the three times in: both conditions hold and the sum is 11/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-22": {
+    "subject": "algebra",
+    "verification": "A computer tried k = 1, 2, 3, ...: the first is 1008.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-24": {
+    "subject": "algebra",
+    "verification": "A computer added 79 terms: 4.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-25": {
+    "subject": "number theory",
+    "verification": "A computer tried all pairs from -99 to 98: 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-27": {
+    "subject": "number theory",
+    "verification": "A computer worked out the greatest common divisor: 179.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-29": {
+    "subject": "number theory",
+    "verification": "A computer added the fractions exactly: b is a multiple of 27 but not of 81.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-31": {
+    "subject": "combinatorics",
+    "verification": "A computer worked out all 2001 coefficients: 64 are odd.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-32": {
+    "subject": "combinatorics",
+    "verification": "A computer went step by step through the board: 90.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-33": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    }
+  },
+  "2015-lehigh-math-contest-34": {
+    "subject": "algebra",
+    "verification": "A computer tried a fine grid of x: all values from -0.5 to 5.625 work except 0, and no others.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    }
+  },
+  "2015-lehigh-math-contest-35": {
+    "subject": "number theory",
+    "verification": "A computer tried all primes below 60: only 719.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-36": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the count works for every such solid, and one picture of 13 vertices would be hard to read"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-37": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: a figure would show where the ellipse touches the sides"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-39": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all strings for n up to 10: the first is 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2015-lehigh-math-contest-40": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hsjusttest15.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-2": {
+    "subject": "number theory",
+    "verification": "A computer worked out the least common multiple: 52052.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-6": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-9": {
+    "subject": "number theory",
+    "verification": "A computer searched through the sets: at most 10 elements.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-10": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-11": {
+    "subject": "number theory",
+    "verification": "A computer tried all n from -99 to 98: 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-12": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-13": {
+    "subject": "number theory",
+    "verification": "A computer tried all squares below 9999: 9 and 169.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-14": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-16": {
+    "subject": "geometry",
+    "verification": "A computer drew the octagon with coordinates: 114 degrees.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-18": {
+    "subject": "algebra",
+    "verification": "A computer put the three numbers in: 0.25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-21": {
+    "subject": "algebra",
+    "verification": "A computer tried a fine grid of x up to 20: the values below 1 and from 3 on work.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-25": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: the reader has to find the shape of S, and a figure would show it"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-26": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 1024 strings: 144.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-27": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-28": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all 120 orders: 44.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-32": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all tuples: 3876.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-34": {
+    "subject": "number theory",
+    "verification": "A computer worked out the greatest common divisor for a = 40199 and b = 1: 40400.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-36": {
+    "subject": "algebra",
+    "verification": "A computer applied f four times to the first number with 60 digits: 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-38": {
+    "subject": "number theory",
+    "verification": "A computer tried all n below 1000: the sum is 1002.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2014-lehigh-math-contest-39": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest14numcorr.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-1": {
+    "subject": "number theory",
+    "verification": "A computer worked out the square: the digit sum is 16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-4": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-5": {
+    "subject": "number theory",
+    "verification": "A computer tried all k from 1 to 99: 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-10": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-11": {
+    "subject": "number theory",
+    "verification": "A computer counted the divisors of all numbers: the first is 120.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-12": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all numbers below 1200: 794.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-13": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-15": {
+    "subject": "combinatorics",
+    "verification": "A computer worked out 20/64 = 5/16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-17": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all cases with fractions: 27/128.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-18": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-21": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "done"
+    },
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
     ]
   }
 }

@@ -59,6 +59,7 @@ What is next, in the owner's order:
 - Calgary Junior: all 63 problems, 2004 to 2025, 2026-12-30.
 - Lehigh 2021 to 2026: all 76 problems, 2021 to 2026, 2026-12-30.
 - Lehigh 2017 to 2021: all 78 problems, 2026-12-30.
+- Lehigh 2013 to 2017: all 87 problems, 2026-12-30.
 
 Ratings that look way off are listed in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md), for the owner; none is changed.
 
