@@ -510,9 +510,11 @@ window.AppPracticePage = function (app) {
         const pending = results.filter(isPending).length, correct = results.filter(result => result === 'Correct').length;
         const status = score ? `${score.points}/${score.max} points${pending ? ' so far' : ''}` : finished
           ? pending ? `${correct} correct, ${pending} to check` : `${practiceCorrectFraction(correct, answerable.length)} correct`
-          : `${answerable.filter(id => s.answers[id]).length}/${answerable.length} answered${s.clock ? ' · ' + mockTime(practiceSessions.timeLeft(s)) + ' left' : ''}`;
+          : `${answerable.filter(id => s.answers[id]).length}/${answerable.length} answered${s.clock ? ` <span>${mockTime(practiceSessions.timeLeft(s))} left</span>` : ''}`;
         const kind = isMock(s) ? s.mock.mode === 'paper' ? 'Past paper' : 'Mock' : 'Practice';
-        return `<a class="pl-item" href="#/practice/set/${encodeURIComponent(s.id)}"><span>${escapeAttr(practiceSetLabel(s))}<small class="practice-history-meta">${kind} · ${total} problem${total === 1 ? '' : 's'} · ${new Date(s.created).toLocaleDateString()}</small></span><span class="pl-n">${status}</span></a>`;
+        // The kind and the date stand at the two ends of one line, and so do the progress and the clock,
+        // so no separator is left at a line's end. The boxes' styles: css/styles.css, "Saved sets".
+        return `<a class="pl-item" href="#/practice/set/${encodeURIComponent(s.id)}"><span class="practice-history-name">${escapeAttr(practiceSetLabel(s))}</span> <small class="practice-history-meta">${kind} · ${total} problem${total === 1 ? '' : 's'} <bdi>${new Date(s.created).toLocaleDateString()}</bdi></small> <span class="pl-n">${status}</span></a>`;
       }).join('');
       return `<div class="pl-list practice-history-list" id="${listId}">${rows}</div><button type="button" class="show-more-btn practice-history-more" aria-controls="${listId}" aria-expanded="false" hidden>Show all</button>`;
     };

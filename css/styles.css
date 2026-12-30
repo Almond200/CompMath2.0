@@ -3829,7 +3829,6 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 .practice-mark { margin-top: var(--sp-4); }
 .practice-mark input { accent-color: var(--space); }
 .practice-problem-nav { display: flex; justify-content: space-between; gap: var(--sp-3); margin-top: var(--sp-5); }
-.practice-history-meta { display: block; color: var(--text-dim); font-size: var(--fs-sm); font-weight: 400; }
 .practice-topic-search { position: relative; max-width: 420px; }
 .set-find-opt.practice-topic-option { display: block; }
 .practice-topic-name, .practice-topic-context { display: block; overflow-wrap: anywhere; }
@@ -3839,7 +3838,6 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
   .practice-session-top :is(h1, h2) { font-size: calc(var(--fs-2xl) * var(--tx)); }
   .practice-session-actions > div { width: 100%; }
   .practice-session .hp-btn { padding-inline: var(--sp-3); }
-  #past-practice-sets .pl-item { flex-wrap: wrap; }
 }
 
 /* Match Practice typography to the reference panels and Settings search. */
@@ -3963,7 +3961,14 @@ body[data-space="practice"] .sh-recent .hp-label { display: block; margin: 0 0 1
   .practice-result-row { align-items: flex-start; flex-direction: column; gap: var(--sp-2); }
 }
 
-.practice-history-list { margin-top: var(--sp-3); }
+/* Saved sets (Resume a set, Finished sets): the name has the box's full width. Under it, at the foot of
+   the box, are two lines whose parts stand at the two ends: what the set is and its date, then the
+   progress and the clock. A part that finds no room goes to the next line whole. */
+.practice-history-list { margin-top: var(--sp-3); grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); }
+.practice-history-list .pl-item { display: grid; grid-template: 1fr auto auto / minmax(0, 1fr); align-items: start; gap: 0; }
+.practice-history-name { padding-bottom: 3px; line-height: 1.4; overflow-wrap: anywhere; }
+.practice-history-list :is(.practice-history-meta, .pl-n) { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 8px; }
+.practice-history-meta { color: var(--text-dim); font-size: var(--fs-sm); font-weight: 400; }
 .practice-history-list > [hidden] { display: none; }
 
 .practice-history-more { margin-top: 10px; }
@@ -4240,7 +4245,7 @@ dialog.app-confirm { inset-block: 0 12vh; }
 .mock-clock > span { display: block; font-size: var(--fs-sm); color: var(--text-dim); }
 .mock-clock-value { font-size: var(--fs-5xl); }
 .mock-clock.is-low { color: var(--danger); }
-@media (max-width: 500px) { #resume-practice-sets .pl-item { flex-wrap: wrap; } .mock-clock-value { font-size: var(--fs-3xl); } }
+@media (max-width: 500px) { .mock-clock-value { font-size: var(--fs-3xl); } }
 
 /* Keyboard focus stays visible even on controls with custom border-only focus styles. */
 :root :is(a[href], button, input, select, textarea, [role="button"], [tabindex]:not([tabindex="-1"])):focus-visible:where(:not(
