@@ -361888,5 +361888,4635 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2022-umd-hsmc-part-i-14": {
+    "practiceCard": "alternating-sum-grouping",
+    "insight": "Pair the squares whose numbers differ by 2.",
+    "check": "5^2 - 3^2 = 16 = 2 times (3 + 5).",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Which squares fit together?",
+          "card": "alternating-sum-grouping"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "What is a difference of two such squares?",
+          "card": "difference-of-squares"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add all numbers from 3 to 2022."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum up to + 9^2 + 10^2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-umd-hsmc-part-i-15": {
+    "practiceCard": "hypergeometric",
+    "insight": "Count the good sets for each number of red balls.",
+    "check": "2 times 15 = 30 and 3 times 10 = 30.",
+    "diagnostic": {
+      "question": "Which step in finding the best number of red balls needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Good sets",
+          "task": "How many sets have one red and two green balls?",
+          "card": "hypergeometric"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "Work it out for r = 1, 2, 3, 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the best probability?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-umd-hsmc-part-i-16": {
+    "practiceCard": "figure-symmetries",
+    "insight": "Sort the inner points into three kinds.",
+    "check": "4 + 16 + 32 = 52.",
+    "diagnostic": {
+      "question": "Which step in counting the trajectories needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Kinds",
+          "task": "Which kinds of inner points are there?",
+          "card": "figure-symmetries"
+        },
+        "recognition": {
+          "label": "Jumps",
+          "task": "Where can the frog go from each kind?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Follow the numbers jump by jump.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many trajectories end after exactly 5 jumps?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-umd-hsmc-part-i-17": {
+    "practiceCard": "subtract-and-factor",
+    "insight": "Subtract the two equations.",
+    "check": "40 + 38 = 78.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract",
+          "task": "Subtract and factor.",
+          "card": "subtract-and-factor"
+        },
+        "recognition": {
+          "label": "x = 1",
+          "task": "Which pairs have the root 1?"
+        },
+        "carelessness": {
+          "label": "a = b",
+          "task": "When does the equation have a real root then?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there for the limits -10 and 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-umd-hsmc-part-i-18": {
+    "practiceCard": "product-of-divisors",
+    "insight": "Pair the factors.",
+    "check": "12: 1 times 12, 2 times 6, 3 times 4: 12^3.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "What is the product of all factors?",
+          "card": "product-of-divisors"
+        },
+        "recognition": {
+          "label": "Form",
+          "task": "Which numbers have exactly 6 factors?",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count them below 100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many n below 30 is the product equal to n^2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-umd-hsmc-part-i-19": {
+    "practiceCard": "centroid-division",
+    "insight": "Can a neutral point be outside the triangle?",
+    "check": "14 times 12 / 2 = 84 and 4 times 84 = 336.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Inside",
+          "task": "Which point inside gives three equal areas?",
+          "card": "centroid-division"
+        },
+        "recognition": {
+          "label": "Outside",
+          "task": "Which points outside do, too?",
+          "card": "same-base-area-ratio"
+        },
+        "carelessness": {
+          "label": "Polygon",
+          "task": "Which triangle do the outer points form?"
+        },
+        "timing": {
+          "label": "Area",
+          "task": "How does it compare with ABC?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area for a triangle with the sides 3, 4, 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-umd-hsmc-part-i-21": {
+    "practiceCard": "palindromic-polynomials",
+    "insight": "Divide by x^2.",
+    "check": "a = 1, b = -3/2, x = 1: 1 - 1.5 + 1 - 1.5 + 1 = 0.",
+    "diagnostic": {
+      "question": "Which step in finding the largest a + b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "Divide by x^2 and put t = x + 1/x.",
+          "card": "palindromic-polynomials"
+        },
+        "recognition": {
+          "label": "Limit",
+          "task": "How small can t be?",
+          "card": "quadratic-root-location"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Write a + b with a and t."
+        },
+        "timing": {
+          "label": "Largest",
+          "task": "Estimate both parts for t of at least 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which b belongs to a = 2 for the largest sum?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-umd-hsmc-part-i-23": {
+    "practiceCard": "an-minus-bn",
+    "insight": "Write both powers with 2.",
+    "check": "511 = 7 times 73 and 7 + 3 = 10.",
+    "diagnostic": {
+      "question": "Which step in finding a prime factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers of 2",
+          "task": "Write the number with x = 2^21."
+        },
+        "recognition": {
+          "label": "Multiply",
+          "task": "Multiply by x - 1. What do you get?",
+          "card": "an-minus-bn"
+        },
+        "carelessness": {
+          "label": "Factor",
+          "task": "Which small numbers divide 2^63 - 1?"
+        },
+        "timing": {
+          "label": "Check",
+          "task": "Does the prime divide x - 1?",
+          "card": "cyclotomic-polynomials"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which digit sums have the prime factors of 8^2 + 8 + 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-umd-hsmc-part-i-24": {
+    "practiceCard": "completing-the-square",
+    "insight": "Combine the first two equations.",
+    "check": "a = d = 12/13, b = -5/13, c = 5/13: 144/169 + 25/169 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding m + n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "Take the second equation minus twice the first.",
+          "card": "completing-the-square"
+        },
+        "recognition": {
+          "label": "Fewer letters",
+          "task": "What follows for d and c?",
+          "card": "cauchy-schwarz"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve the last equation for a."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are b, c and d for a = 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-umd-hsmc-part-i-1": {
+    "practiceCard": "proportion-properties",
+    "insight": "Dividing by a fraction means multiplying by its reciprocal.",
+    "check": "2/3 times 21/20 = 42/60 = 7/10.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Upper",
+          "task": "What is 1/2 divided by 3/4?",
+          "card": "proportion-properties"
+        },
+        "recognition": {
+          "label": "Lower",
+          "task": "What is 5/6 divided by 7/8?"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "Divide the two results."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value of (2/3) divided by (4/5)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-umd-hsmc-part-i-2": {
+    "practiceCard": "proportion-properties",
+    "insight": "How many steps are there in one mile?",
+    "check": "2112 times 2.5 = 5280.",
+    "diagnostic": {
+      "question": "Which step in estimating the number of steps needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One mile",
+          "task": "How many steps does a mile have?",
+          "card": "proportion-properties"
+        },
+        "recognition": {
+          "label": "All",
+          "task": "Multiply by the number of miles. Rounded numbers are enough."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many miles are a million steps?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-umd-hsmc-part-i-7": {
+    "practiceCard": "pigeonhole",
+    "insight": "How many different name tags are there?",
+    "check": "2 times 676 = 1352 and 3 times 676 = 2028.",
+    "diagnostic": {
+      "question": "Which step in finding the largest x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tags",
+          "task": "How many name tags are possible?"
+        },
+        "recognition": {
+          "label": "Force",
+          "task": "How many people must share a tag?",
+          "card": "pigeonhole"
+        },
+        "carelessness": {
+          "label": "Limit",
+          "task": "Can you avoid one more?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many people do you need so that 4 always have the same tag?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-umd-hsmc-part-i-9": {
+    "practiceCard": "multiset-permutations",
+    "insight": "What would the number be if all pieces were different?",
+    "check": "8 times 7! divided by 8.",
+    "diagnostic": {
+      "question": "Which step in counting the arrangements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Different",
+          "task": "How many orders do eight different pieces have?"
+        },
+        "recognition": {
+          "label": "Equal",
+          "task": "By what must you divide?",
+          "card": "multiset-permutations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many arrangements are there without the queen, on seven squares?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-umd-hsmc-part-i-11": {
+    "practiceCard": "factor-out-factorial",
+    "insight": "Factor out n!.",
+    "check": "n = 3: 6 + 24 + 120 = 150 and n = 8: 40320 times 100.",
+    "diagnostic": {
+      "question": "Which step in counting the integers n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor out n!. What is in the brackets?",
+          "card": "factor-out-factorial"
+        },
+        "recognition": {
+          "label": "Large",
+          "task": "From which n on is n! a multiple of 100?",
+          "card": "trailing-zeros"
+        },
+        "carelessness": {
+          "label": "Small",
+          "task": "Test the others. When does (n + 2)^2 help?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many n is the sum not a multiple of 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-umd-hsmc-part-i-12": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "Look at the last column.",
+    "check": "1234 in base 6 is 310 and 2512 in base 6 is 620.",
+    "diagnostic": {
+      "question": "Which step in finding the base needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Last digit",
+          "task": "What is 4 + 4, and which digit is written?"
+        },
+        "recognition": {
+          "label": "Base",
+          "task": "Which base gives this?",
+          "card": "numeral-as-polynomial"
+        },
+        "carelessness": {
+          "label": "Check",
+          "task": "Test the other columns."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In which base is 25 + 25 = 53?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-umd-hsmc-part-i-13": {
+    "practiceCard": "take-logs-linearize",
+    "insight": "Take the logarithm of both sides.",
+    "check": "x = 10^5: (10^5)^5 = 10^25.",
+    "diagnostic": {
+      "question": "Which step in estimating the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Logarithm",
+          "task": "Take the logarithm of both sides.",
+          "card": "take-logs-linearize"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Which values has log x?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add both solutions."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product of the two solutions?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-umd-hsmc-part-i-14": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "In how many ways is the cube of a prime a product of two numbers?",
+    "check": "80601 - 80200 = 401 and 80601 + 80200 = 160801 = 401^2.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors",
+          "task": "Which two factors can there be?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Difference",
+          "task": "What is their difference?",
+          "card": "difference-of-squares"
+        },
+        "carelessness": {
+          "label": "Cases",
+          "task": "Test both cases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which x fits for 78 in place of 80200?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-umd-hsmc-part-i-16": {
+    "practiceCard": "quadratic-formula",
+    "insight": "Write both discriminants.",
+    "check": "a = b = 5: 25 > 20.",
+    "diagnostic": {
+      "question": "Which step in finding all possible a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Real roots",
+          "task": "Which two inequalities must hold?",
+          "card": "quadratic-formula"
+        },
+        "recognition": {
+          "label": "Combine",
+          "task": "Square the first one and use the second."
+        },
+        "carelessness": {
+          "label": "Enough",
+          "task": "Is there a b for each a > 4?",
+          "card": "am-gm"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is there a b for a = 4.1? Name one."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-umd-hsmc-part-i-17": {
+    "practiceCard": "orthocenter-properties",
+    "insight": "Look for two congruent right triangles.",
+    "check": "A = (0, 0), B = (-1, 1), C = (2, 0): H = (-1, -3), AH = root 10 = BC.",
+    "diagnostic": {
+      "question": "Which step in finding angle BAC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Foot",
+          "task": "Draw the altitude from B. Which right triangles do you see?",
+          "card": "orthocenter-properties"
+        },
+        "recognition": {
+          "label": "Congruent",
+          "task": "Why are they congruent?",
+          "card": "triangle-congruence"
+        },
+        "carelessness": {
+          "label": "Angle",
+          "task": "What follows for the triangle with A, B and the foot?"
+        },
+        "timing": {
+          "label": "Outside",
+          "task": "Where can the foot be if it is not on the side?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is AH if angle BAC is 90 degrees?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-umd-hsmc-part-i-18": {
+    "practiceCard": "binomial-theorem",
+    "insight": "Write the sum as a cube.",
+    "check": "243 + 1 = 244 = 4 times 61.",
+    "diagnostic": {
+      "question": "Which step in finding the largest prime factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Letter",
+          "task": "Put a = 3^5. How do you write the terms?"
+        },
+        "recognition": {
+          "label": "Cube",
+          "task": "Which third power is it?",
+          "card": "binomial-theorem"
+        },
+        "carelessness": {
+          "label": "Factor",
+          "task": "Factor 244."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest prime factor of 2^12 + 3 times 2^8 + 3 times 2^4 + 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-umd-hsmc-part-i-19": {
+    "practiceCard": "finite-differences",
+    "insight": "Look at the differences.",
+    "check": "k = 100: 9999 - 9801 = 198 > 0. k = 101: 9999 - 10000 < 0.",
+    "diagnostic": {
+      "question": "Which step in counting the positive terms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Differences",
+          "task": "How do the differences change?",
+          "card": "finite-differences"
+        },
+        "recognition": {
+          "label": "Formula",
+          "task": "Write P_k with a square."
+        },
+        "carelessness": {
+          "label": "Positive",
+          "task": "For which k is it positive?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the last positive term?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-umd-hsmc-part-i-21": {
+    "practiceCard": "law-of-sines",
+    "insight": "Draw a circle around A with the radius c.",
+    "check": "10 times 1/2 = 5.",
+    "diagnostic": {
+      "question": "Which step in finding the largest b - a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ray",
+          "task": "Where can B be? How far is A from this ray?"
+        },
+        "recognition": {
+          "label": "Circle",
+          "task": "How often does the circle around A meet the ray?",
+          "card": "law-of-sines"
+        },
+        "carelessness": {
+          "label": "Limits",
+          "task": "From which c on is one of the points no longer on the ray?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is b - a for |AC| = 10 and the angle 45 degrees?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-umd-hsmc-part-i-22": {
+    "practiceCard": "reduce-divisibility-constant",
+    "insight": "Write n + 15 with n + 2.",
+    "check": "n = 11: 26^2 = 676 = 13 times 52. n = 167: 182^2 = 33124 = 169 times 196.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Shift",
+          "task": "Write n + 15 as n + 2 plus a number.",
+          "card": "reduce-divisibility-constant"
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "Which number must n + 2 divide?"
+        },
+        "carelessness": {
+          "label": "Divisors",
+          "task": "Which divisors are possible?",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which n is (n + 7)^2 a multiple of n + 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-umd-hsmc-part-i-23": {
+    "practiceCard": "pascal-parity",
+    "insight": "What is left of a square modulo 2?",
+    "check": "27 - 12 = 15.",
+    "diagnostic": {
+      "question": "Which step in counting the odd coefficients needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Which coefficients of (1 + x + x^2)^2 are odd?",
+          "card": "pascal-parity"
+        },
+        "recognition": {
+          "label": "Split",
+          "task": "Write 100 as a sum of powers of 2.",
+          "card": "lucas-theorem"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Which exponents does the product have?"
+        },
+        "timing": {
+          "label": "Twice",
+          "task": "Which exponents appear twice?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many coefficients of (1 + x + x^2)^5 are odd?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-umd-hsmc-part-i-25": {
+    "practiceCard": "polar-coordinates",
+    "insight": "Write 1/r^2 with the angle.",
+    "check": "10/2 + 10/5 = 7.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle",
+          "task": "Put x and y with the angle and the distance into the equation.",
+          "card": "polar-coordinates"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "What is 1/r^2?",
+          "card": "ellipse-properties"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "What is the sum of the squares of the cosines?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for 8 points with angles of 45 degrees?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-umd-hsmc-part-i-1": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write all with the same base.",
+    "check": "27 > 25 > 24.",
+    "diagnostic": {
+      "question": "Which step in comparing the powers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base",
+          "task": "Write each number as a power of 2.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "Which exponent is the largest?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which is larger, 9^10 or 27^7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-umd-hsmc-part-i-2": {
+    "practiceCard": "exponent-laws",
+    "insight": "What happens to the exponent?",
+    "check": "100^2 = 10^4, (10^4)^3 = 10^12 and the fourth root is 10^3.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Steps",
+          "task": "Write the three steps with exponents.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Which x gives 1000?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x if Fiona's answer is 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-umd-hsmc-part-i-3": {
+    "practiceCard": "useful-factorizations",
+    "insight": "Factor the expression.",
+    "check": "x = -1: -1 + 1 = 0. x = 1: 1 - 1 = 0.",
+    "diagnostic": {
+      "question": "Which step in counting the crossings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor x^5 - x.",
+          "card": "useful-factorizations"
+        },
+        "recognition": {
+          "label": "Zeros",
+          "task": "For which x is it 0?"
+        },
+        "carelessness": {
+          "label": "Cross",
+          "task": "Does the sign change at each zero?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many times does the graph of y = x^4 - x^2 cross the x-axis?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-umd-hsmc-part-i-6": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "How many prime factors must N have at least?",
+    "check": "100 times 104 + 3 = 10403.",
+    "diagnostic": {
+      "question": "Which step in finding the digit sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors",
+          "task": "Why does N have at least two prime factors?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Smallest",
+          "task": "Which are the two smallest primes above 100?"
+        },
+        "carelessness": {
+          "label": "Digits",
+          "task": "Multiply and add the digits."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is N if no prime factor may be less than 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-umd-hsmc-part-i-7": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "What is the angle of a regular n-gon?",
+    "check": "n = 360: 180 - 1 = 179 degrees.",
+    "diagnostic": {
+      "question": "Which step in finding the largest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle",
+          "task": "Write the angle with n.",
+          "card": "polygon-angle-sums"
+        },
+        "recognition": {
+          "label": "Integer",
+          "task": "When is it an integer?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many n of at least 3 are the angles integers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-umd-hsmc-part-i-9": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Compare the averages and the numbers of terms.",
+    "check": "68 times 50.5 = 3434 and 34 times 50.5 = 1717.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Upper",
+          "task": "How many terms are there, and what is the average?",
+          "card": "arithmetic-series"
+        },
+        "recognition": {
+          "label": "Lower",
+          "task": "The same question for the lower sum."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "What cancels?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 1 + 4 + 7 + ... + 298?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-umd-hsmc-part-i-12": {
+    "practiceCard": "casework-method",
+    "insight": "Is the last digit 0 or not?",
+    "check": "72 + 256 = 328.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Zero",
+          "task": "How many numbers end in 0?"
+        },
+        "recognition": {
+          "label": "Others",
+          "task": "How many end in 2, 4, 6 or 8?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add both cases.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many three-digit odd integers have different digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-umd-hsmc-part-i-14": {
+    "practiceCard": "reduction-identities",
+    "insight": "Write the cosine as a sine.",
+    "check": "x = 3 pi/4: the sine is 0.707, and cos(9 pi/4) = 0.707.",
+    "diagnostic": {
+      "question": "Which step in counting the angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sine",
+          "task": "Write cos 3x as a sine.",
+          "card": "reduction-identities"
+        },
+        "recognition": {
+          "label": "Cases",
+          "task": "When are two sines equal? Solve both cases."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many solutions are in the range?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many x from 0 to 2 pi is sin x = cos x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-umd-hsmc-part-i-16": {
+    "practiceCard": "triangle-congruence",
+    "insight": "Compare the triangles ABE and ADF.",
+    "check": "1 + 0.268^2 = 1.0718 and 0.433 times 1.0718 = 0.4641.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Congruent",
+          "task": "Why are ABE and ADF congruent?",
+          "card": "triangle-congruence"
+        },
+        "recognition": {
+          "label": "Angle",
+          "task": "How large is angle BAE?"
+        },
+        "carelessness": {
+          "label": "Side",
+          "task": "How long is AE?",
+          "card": "special-right-triangles"
+        },
+        "timing": {
+          "label": "Area",
+          "task": "What is the area of an equilateral triangle?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of triangle ABE?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-umd-hsmc-part-i-17": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "Write both numbers with a, b and c.",
+    "check": "800 - 784 = 16: 834 = 4 times 196 + 50.",
+    "diagnostic": {
+      "question": "Which step in finding the middle digit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write both numbers with the digits.",
+          "card": "numeral-as-polynomial"
+        },
+        "recognition": {
+          "label": "Collect",
+          "task": "Which values can 4b have?"
+        },
+        "carelessness": {
+          "label": "Cases",
+          "task": "Test the possible c.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number abc?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-umd-hsmc-part-i-19": {
+    "practiceCard": "recursive-counting",
+    "insight": "Color one column after the other.",
+    "check": "6 times 3 = 18 = 2 times 9 for two columns.",
+    "diagnostic": {
+      "question": "Which step in counting the colorings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First column",
+          "task": "How many ways has the first column?"
+        },
+        "recognition": {
+          "label": "Next",
+          "task": "How many ways has the next column?",
+          "card": "recursive-counting"
+        },
+        "carelessness": {
+          "label": "All",
+          "task": "Multiply for 100 columns."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many colorings has a 1 by 100 row?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-umd-hsmc-part-i-20": {
+    "practiceCard": "common-tangent-lengths",
+    "insight": "How far are the contact points on the line from each other?",
+    "check": "r = 4: 4 + 16 = 20. r = 100/9: 80/3 - 20/3 = 20.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the radii needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two circles",
+          "task": "How far are the contact points of two touching circles?",
+          "card": "common-tangent-lengths"
+        },
+        "recognition": {
+          "label": "Between",
+          "task": "What if the third circle is between the two?",
+          "card": "tangent-circles"
+        },
+        "carelessness": {
+          "label": "Outside",
+          "task": "What if it is on the other side of A? Or of B?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the radii if both circles have the radius 1 and |AB| = 20?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-umd-hsmc-part-i-21": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Complete the square.",
+    "check": "2.5^2 - 2 = 4.25 = 4 + 1/4.",
+    "diagnostic": {
+      "question": "Which step in finding the part after the point needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Put b = a + 1/2. What is the rule for b?"
+        },
+        "recognition": {
+          "label": "Reciprocal",
+          "task": "Write 5/2 as t + 1/t. What does squaring do?",
+          "card": "substitute-repeated-block"
+        },
+        "carelessness": {
+          "label": "Tenth",
+          "task": "What is a_10?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the part after the point of a_2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-umd-hsmc-part-i-23": {
+    "practiceCard": "casework-method",
+    "insight": "Count the jumps of each kind.",
+    "check": "1 + 5 + 10 + 10 + 5 + 1 + 30 + 20 + 5 = 87.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Place",
+          "task": "Write the last place with the numbers of jumps."
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "Which numbers of jumps reach at least 5?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Orders",
+          "task": "How many orders has each?",
+          "card": "binomial-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability to be at 10 after 5 seconds?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-umd-hsmc-part-i-25": {
+    "practiceCard": "useful-factorizations",
+    "insight": "Use the sum and the difference of x and y.",
+    "check": "(1, 0): 1 - 7 + 11 = 5. (3, 2): 27 - 8 + 18 - 12 - 12 - 63 + 20 + 33 + 2 = 5.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cubes",
+          "task": "Factor the terms of degree 3.",
+          "card": "useful-factorizations"
+        },
+        "recognition": {
+          "label": "New letters",
+          "task": "Write everything with s = x + y and d = x - y."
+        },
+        "carelessness": {
+          "label": "Factor",
+          "task": "Which three lines do you get?",
+          "card": "factor-remainder-theorem"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many points are on each line? Which are on two?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there for 0 to 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-umd-hsmc-part-i-2": {
+    "practiceCard": "bezouts-identity",
+    "insight": "Divide the equation by 3.",
+    "check": "15 times 30 + 5 times 21 = 450 + 105 = 555.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number of blocks needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write the equation and make it simple."
+        },
+        "recognition": {
+          "label": "Last digit",
+          "task": "Which last digit must b have?",
+          "card": "bezouts-identity"
+        },
+        "carelessness": {
+          "label": "Few",
+          "task": "Which solution needs the fewest blocks?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest number of blocks?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-umd-hsmc-part-i-6": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "Two of the lines are at a right angle.",
+    "check": "2 times 6 + 6 = 18 and 6 + 12 = 18.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corners",
+          "task": "Where do the lines meet?"
+        },
+        "recognition": {
+          "label": "Legs",
+          "task": "How long are the two legs?"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "What is half of their product?",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area for the line 2y + 3x = 24 in place of the third line?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-umd-hsmc-part-i-8": {
+    "practiceCard": "line-forms",
+    "insight": "One equation must be a multiple of the other.",
+    "check": "7/5 times 10 = 14 and 7/5 times b = 2.",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "By which number do you multiply the second equation?",
+          "card": "line-forms"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "Compare the numbers before x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is b?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-umd-hsmc-part-i-10": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "What happens if a factor contains 2 and 5?",
+    "check": "32 times 3125 = 100000.",
+    "diagnostic": {
+      "question": "Which step in finding m + n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "Factor 100000.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Separate",
+          "task": "Why can't 2 and 5 be in the same factor?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is m + n for 1000000?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-umd-hsmc-part-i-11": {
+    "practiceCard": "binomial-row-sums",
+    "insight": "Which numbers must be in X together?",
+    "check": "2^5 - 1 = 31.",
+    "diagnostic": {
+      "question": "Which step in counting the balanced subsets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Which numbers belong together?"
+        },
+        "recognition": {
+          "label": "Choose",
+          "task": "How many choices are there for the pairs?",
+          "card": "binomial-row-sums"
+        },
+        "carelessness": {
+          "label": "Empty",
+          "task": "Which set must be taken away?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many balanced subsets have exactly 4 elements?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-umd-hsmc-part-i-12": {
+    "practiceCard": "trig-area",
+    "insight": "Two sides are always the same.",
+    "check": "225 + 400 = 625 = 25^2.",
+    "diagnostic": {
+      "question": "Which step in finding the largest triangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Area",
+          "task": "Write the area with the sides 15 and 20 and their angle.",
+          "card": "trig-area"
+        },
+        "recognition": {
+          "label": "Largest",
+          "task": "For which angle is it the largest?"
+        },
+        "carelessness": {
+          "label": "Third side",
+          "task": "How long is the third side then?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest area of a triangle with the sides 6 and 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-umd-hsmc-part-i-13": {
+    "practiceCard": "trig-area",
+    "insight": "Compare triangles with the same height.",
+    "check": "12 times 21 = 252 = 14 times 18.",
+    "diagnostic": {
+      "question": "Which step in finding the area of DAO needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ratio",
+          "task": "What is AO : OC?",
+          "card": "trig-area"
+        },
+        "recognition": {
+          "label": "Same ratio",
+          "task": "Which other two triangles have this ratio?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Find the area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is [DAO] if [ABO] = 6, [BCO] = 9 and [CDO] = 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-umd-hsmc-part-i-14": {
+    "practiceCard": "quadratic-formula",
+    "insight": "Look at the squares of x + y and x - y.",
+    "check": "x = 3, y = 1: 27 + 3 = 30 and 4/2 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the absolute value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "Write (x + y)^2 and (x - y)^2 with xy."
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "Divide them. What cancels?",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the possible values of x/y?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-umd-hsmc-part-i-15": {
+    "practiceCard": "special-right-triangles",
+    "insight": "At which angle does the diagonal AC go up?",
+    "check": "0.5 + 0.866 = 1.366 = 1.414 times 0.9659.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Heights",
+          "task": "How high are B and D above the line?",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "C",
+          "task": "How high is C?",
+          "card": "angle-addition"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the distance for an angle of 45 degrees?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-umd-hsmc-part-i-16": {
+    "practiceCard": "bounded-diophantine-count",
+    "insight": "Turn the rectangle of points by 180 degrees.",
+    "check": "549 + 2 = 551.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rectangle",
+          "task": "Which m and n are possible at all, and how many points are that?"
+        },
+        "recognition": {
+          "label": "Turn",
+          "task": "What happens to 10m + 99n when you turn the rectangle?"
+        },
+        "carelessness": {
+          "label": "Line",
+          "task": "How many points are exactly on the line?",
+          "card": "bounded-diophantine-count"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs of nonnegative integers satisfy 2m + 5n <= 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-umd-hsmc-part-i-17": {
+    "practiceCard": "modular-inverse",
+    "insight": "Add 1 to each term.",
+    "check": "3, 7, 15, 31, 63, and 2 times 63 + 1 = 127 = 124 + 3.",
+    "diagnostic": {
+      "question": "Which step in finding the least l needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Shift",
+          "task": "What is the rule for m = n + 1?"
+        },
+        "recognition": {
+          "label": "Return",
+          "task": "What must 124 divide?",
+          "card": "modular-inverse"
+        },
+        "carelessness": {
+          "label": "Order",
+          "task": "For which l does 31 divide 2^l - 1?",
+          "card": "multiplicative-order"
+        },
+        "timing": {
+          "label": "Example",
+          "task": "Find a sequence that reaches it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the least l for 28 in place of 124?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-umd-hsmc-part-i-18": {
+    "practiceCard": "rationalizing",
+    "insight": "Factor each number a_n.",
+    "check": "a_1 = 2 times (1 - 0.7071) = 0.5858.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Put p and q for the two roots and factor."
+        },
+        "recognition": {
+          "label": "Order",
+          "task": "Which factors fit together in the product?",
+          "card": "rationalizing"
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "What is left?",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product up to a_24?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-umd-hsmc-part-i-22": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Turn a triangle around the midpoint of AB.",
+    "check": "12 times (2 + 4)/2 = 36.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the x-coordinates needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Symmetry",
+          "task": "What happens if you turn a triangle by 180 degrees around the midpoint of AB?"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many points C are there?",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "Average",
+          "task": "What is the average of all x-coordinates?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the y-coordinates?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-umd-hsmc-part-i-23": {
+    "practiceCard": "legendres-formula",
+    "insight": "Which numbers of zeros are skipped?",
+    "check": "f(24) = 4 and f(25) = 6: 5 is skipped.",
+    "diagnostic": {
+      "question": "Which step in counting the values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Last",
+          "task": "What is f(2018)?",
+          "card": "legendres-formula"
+        },
+        "recognition": {
+          "label": "Jumps",
+          "task": "Where does f grow by more than 1?",
+          "card": "trailing-zeros"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many values are skipped?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which is the second number that is skipped?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-umd-hsmc-part-i-24": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Put a and b for the two roots and look at their sum and product.",
+    "check": "x = root 5: the roots are 1.618 and -0.618, with the sum 1.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of all x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cubes",
+          "task": "What is a^3 + b^3?",
+          "card": "substitute-repeated-block"
+        },
+        "recognition": {
+          "label": "Limits",
+          "task": "Which integers can a + b be?"
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "Find ab for each and then x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a + b for x = 0? Is it an integer?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-umd-hsmc-part-i-25": {
+    "practiceCard": "factor-pair-counting",
+    "insight": "Factor the left side.",
+    "check": "u = 2, v = 1000000: x = -3499997, y = 1499999.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Write the left side as a product."
+        },
+        "recognition": {
+          "label": "Integers",
+          "task": "When are x and y integers?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many pairs of even factors are there, with both signs?",
+          "card": "factor-pair-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there for 20 in place of 2000000?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-umd-hsmc-part-i-4": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "How many pieces contain at least one of the two?",
+    "check": "75 + 15 + 10 = 100.",
+    "diagnostic": {
+      "question": "Which step in counting the pieces needs practice?",
+      "choices": {
+        "starting": {
+          "label": "At least one",
+          "task": "How many contain chocolate or marshmallow?",
+          "card": "inclusion-exclusion"
+        },
+        "recognition": {
+          "label": "Subtract",
+          "task": "Take away those with chocolate."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many contain chocolate, but no marshmallow?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-umd-hsmc-part-i-9": {
+    "practiceCard": "product-of-divisors",
+    "insight": "Pair the divisors.",
+    "check": "1 times 100, 2 times 50, 4 times 25, 5 times 20 and 10: 10^8 times 10.",
+    "diagnostic": {
+      "question": "Which step in finding the exponent needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Count",
+          "task": "How many divisors has 100?"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "What is the product of a pair?",
+          "card": "product-of-divisors"
+        },
+        "carelessness": {
+          "label": "Exponent",
+          "task": "Write the product as a power of 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the exponent for 1000?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-umd-hsmc-part-i-10": {
+    "practiceCard": "reduction-identities",
+    "insight": "Compare cos 91 with cos 89.",
+    "check": "cos 60 = 0.5 and cos 120 = -0.5.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One pair",
+          "task": "What is the cosine of 180 - k degrees?",
+          "card": "reduction-identities"
+        },
+        "recognition": {
+          "label": "All",
+          "task": "Compare the numerator and the denominator term by term."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the quotient with sines in place of cosines?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-umd-hsmc-part-i-11": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Write down some terms.",
+    "check": "336 times 6 = 2016.",
+    "diagnostic": {
+      "question": "Which step in finding a_2017 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Terms",
+          "task": "Write down eight terms."
+        },
+        "recognition": {
+          "label": "Period",
+          "task": "After how many terms does it repeat?",
+          "card": "periodic-sequences"
+        },
+        "carelessness": {
+          "label": "Remainder",
+          "task": "What does 2017 leave?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the first 2017 terms?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-umd-hsmc-part-i-12": {
+    "practiceCard": "abs-value-relations",
+    "insight": "Think of distances on the number line.",
+    "check": "(50 + 200)/2 = 125 and (10 + 200)/2 = 105.",
+    "diagnostic": {
+      "question": "Which step in counting the integers k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "Which numbers are nearer to 50 than to 200?",
+          "card": "abs-value-relations"
+        },
+        "recognition": {
+          "label": "Second",
+          "task": "Which are nearer to 200 than to 10?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the integers between."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which k has the same distance from 10 and 200?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-umd-hsmc-part-i-13": {
+    "practiceCard": "bijection-method",
+    "insight": "Can two of the numbers have the same largest odd factor?",
+    "check": "1000 numbers and 1000 odd numbers below 2000.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small",
+          "task": "Try it with the numbers 6 to 10."
+        },
+        "recognition": {
+          "label": "Once",
+          "task": "Which odd numbers appear, and how often?",
+          "card": "bijection-method"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is p(51) + p(52) + ... + p(100)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-umd-hsmc-part-i-14": {
+    "practiceCard": "recursive-counting",
+    "insight": "How can the left end be covered?",
+    "check": "34 + 55 = 89.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Left end",
+          "task": "In which two ways can the left end be covered?"
+        },
+        "recognition": {
+          "label": "Rule",
+          "task": "How do you get the next number?",
+          "card": "recursive-counting"
+        },
+        "carelessness": {
+          "label": "Ten",
+          "task": "Go on to length 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for a 2 by 12 rectangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-umd-hsmc-part-i-15": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Work with sums and not with averages.",
+    "check": "1 times 160 = 160 and 4 times 40 = 160.",
+    "diagnostic": {
+      "question": "Which step in finding the size of the common part needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sums",
+          "task": "What are the sums over X and over Y?",
+          "card": "averages-to-totals"
+        },
+        "recognition": {
+          "label": "Union",
+          "task": "How are the sums over both sets connected?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Write the equation with the size of the common part."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the size if the average over the union is 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-umd-hsmc-part-i-18": {
+    "practiceCard": "trivial-inequality",
+    "insight": "Compare x^4 with x^2.",
+    "check": "1, 0, 0, 0: both sums are 1.",
+    "diagnostic": {
+      "question": "Which step in finding the largest sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Compare",
+          "task": "How large can x^2 be? Which is larger, x^2 or x^4?",
+          "card": "trivial-inequality"
+        },
+        "recognition": {
+          "label": "Equal",
+          "task": "What must hold if both sums are equal?"
+        },
+        "carelessness": {
+          "label": "Values",
+          "task": "Which numbers are possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible value of the sum?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-umd-hsmc-part-i-20": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Which quadratic equation has the solutions a and b?",
+    "check": "c = 1: a + b = 0 and ab = 0. c = -4: a + b = -10 and ab = 25.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the limits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write the quadratic equation with the solutions a and b.",
+          "card": "vietas-quadratic"
+        },
+        "recognition": {
+          "label": "Real",
+          "task": "When are the solutions real?",
+          "card": "quadratic-formula"
+        },
+        "carelessness": {
+          "label": "Limits",
+          "task": "Which c are possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are a and b for c = 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-umd-hsmc-part-i-22": {
+    "practiceCard": "inverse-function-properties",
+    "insight": "Is f increasing?",
+    "check": "f(2) = 8 + 8 - 8 = 8 = 4 times 2.",
+    "diagnostic": {
+      "question": "Which step in finding b - a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Increasing",
+          "task": "What follows from f(u) < f(v)?"
+        },
+        "recognition": {
+          "label": "Number",
+          "task": "For which x is f(x) = -552?",
+          "card": "inverse-function-properties"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve both simpler inequalities."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which x is f(f(x)) < f(8x + 19)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-umd-hsmc-part-i-24": {
+    "practiceCard": "fx-pairing",
+    "insight": "Pair the first term with the last.",
+    "check": "f(0) = 1/3 and f(1) = 4/6 = 2/3: the sum is 1.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pair",
+          "task": "What is f(x) + f(1 - x)?",
+          "card": "fx-pairing"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many pairs are there?"
+        },
+        "carelessness": {
+          "label": "Middle",
+          "task": "What is the middle term?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum with 15 in place of 14, up to 14/15?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-umd-hsmc-part-i-3": {
+    "practiceCard": "pythagorean-identities",
+    "insight": "Write the cotangent with the tangent.",
+    "check": "7/8 divided by 1/8 = 7.",
+    "diagnostic": {
+      "question": "Which step in finding sin x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tangent",
+          "task": "What is tan x divided by cot x?"
+        },
+        "recognition": {
+          "label": "Cosine",
+          "task": "Find the square of the cosine.",
+          "card": "pythagorean-identities"
+        },
+        "carelessness": {
+          "label": "Sine",
+          "task": "Find the sine."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is cos x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-umd-hsmc-part-i-5": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Test for 4 and for 3.",
+    "check": "131172 = 12 times 10931.",
+    "diagnostic": {
+      "question": "Which step in finding y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Four",
+          "task": "Which last digits are possible?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Three",
+          "task": "What is the digit sum? Why does x not matter?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is y if the number must be divisible by 15 and y is not x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-umd-hsmc-part-i-6": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Divide by 2 again and again.",
+    "check": "32 times 63 = 2016.",
+    "diagnostic": {
+      "question": "Which step in finding ES(2016) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor 2016 into primes.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Add",
+          "task": "Add the exponents."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is ES(1024)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-umd-hsmc-part-i-8": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Which squares can be the digit sum?",
+    "check": "9 + 7 = 16 and 1 + 3 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding p + q needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Largest",
+          "task": "Begin at 99 and go down. Which is the first prime that fits?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Smallest",
+          "task": "Begin at 11 and go up."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which is the next prime above 13 that fits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-umd-hsmc-part-i-11": {
+    "practiceCard": "bounded-diophantine-count",
+    "insight": "Divide the equation by 5.",
+    "check": "8 quarters are 2 dollars, and 20 dimes are 2 dollars.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write the equation in cents and make it simple."
+        },
+        "recognition": {
+          "label": "Even",
+          "task": "Which q are possible?",
+          "card": "bounded-diophantine-count"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there for 3 dollars?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-umd-hsmc-part-i-12": {
+    "practiceCard": "derangements",
+    "insight": "Begin with the pencil of the first person.",
+    "check": "3 times (2 + 1) = 9.",
+    "diagnostic": {
+      "question": "Which step in counting the assignments needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "Which pencils can the first person get?"
+        },
+        "recognition": {
+          "label": "Second",
+          "task": "What can happen to the owner of this pencil?",
+          "card": "derangements"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Multiply the numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many such assignments are there for 5 people?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-umd-hsmc-part-i-13": {
+    "practiceCard": "law-of-cosines",
+    "insight": "Which sides form the angle BAC?",
+    "check": "81 + 175 = 256.",
+    "diagnostic": {
+      "question": "Which step in finding the sine needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cosine",
+          "task": "Use the law of cosines.",
+          "card": "law-of-cosines"
+        },
+        "recognition": {
+          "label": "Sine",
+          "task": "Find the sine from the cosine.",
+          "card": "pythagorean-identities"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-umd-hsmc-part-i-15": {
+    "practiceCard": "pythagorean-identities",
+    "insight": "Write f with one cosine.",
+    "check": "f(0) = 1, f(pi/4) = 1/2, f(pi/2) = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest period needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Complete the square of sin^2 + cos^2.",
+          "card": "pythagorean-identities"
+        },
+        "recognition": {
+          "label": "Double",
+          "task": "Write it with the angle 4x.",
+          "card": "double-angle"
+        },
+        "carelessness": {
+          "label": "Period",
+          "task": "What is the period of cos 4x?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest value of f?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-umd-hsmc-part-i-16": {
+    "practiceCard": "squeeze-between-squares",
+    "insight": "When are two neighboring squares at least 100 apart?",
+    "check": "2601 - 2500 = 101 and 2500 - 2401 = 99.",
+    "diagnostic": {
+      "question": "Which step in finding the digit sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Gap",
+          "task": "How far are m^2 and (m + 1)^2 from each other?"
+        },
+        "recognition": {
+          "label": "Smallest",
+          "task": "For which m is the gap large enough?",
+          "card": "squeeze-between-squares"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is N for 50 in place of 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-umd-hsmc-part-i-17": {
+    "practiceCard": "partial-fractions",
+    "insight": "Write each fraction as a difference.",
+    "check": "3/4 = 1 - 1/4 and 5/36 = 1/4 - 1/9.",
+    "diagnostic": {
+      "question": "Which step in finding the digit d needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "What is 1/k^2 - 1/(k + 1)^2?",
+          "card": "partial-fractions"
+        },
+        "recognition": {
+          "label": "Cancel",
+          "task": "What is left of the sum?",
+          "card": "telescoping"
+        },
+        "carelessness": {
+          "label": "Digit",
+          "task": "Work out the small rest."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the first three terms?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-umd-hsmc-part-i-19": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "What is left if you take away the two small triangles?",
+    "check": "1 - 1/36 - 25/36 = 10/36 = 5/18.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Similar",
+          "task": "Which small triangles are similar to ABC?",
+          "card": "similar-figures-ratios"
+        },
+        "recognition": {
+          "label": "Area",
+          "task": "Write the area of the parallelogram with t = BM : BC.",
+          "card": "trig-area"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve the equation. Which solution fits?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest part that the parallelogram can be?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-umd-hsmc-part-i-20": {
+    "practiceCard": "base-conversion",
+    "insight": "Write all numbers with ten binary digits.",
+    "check": "10 times 512 = 5120.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Strings",
+          "task": "Write the numbers from 0 to 1023 with ten digits 0 and 1.",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "One place",
+          "task": "How many ones are in the first place?",
+          "card": "digit-occurrences"
+        },
+        "carelessness": {
+          "label": "All",
+          "task": "Multiply by the number of places."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for i = 1 to 15?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-umd-hsmc-part-i-21": {
+    "practiceCard": "digit-sum-carries",
+    "insight": "What does adding 1 do to the digit sum?",
+    "check": "549: 9 = 5 + 4. 550: 5 = 5 + 0.",
+    "diagnostic": {
+      "question": "Which step in finding the least balanced number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even",
+          "task": "Why must the digit sum be even?",
+          "card": "digit-sum-carries"
+        },
+        "recognition": {
+          "label": "Last digit",
+          "task": "Which last digit must a have?"
+        },
+        "carelessness": {
+          "label": "Digits",
+          "task": "What are the other two digits?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is 1099 balanced? Is 1100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-umd-hsmc-part-i-23": {
+    "practiceCard": "divisibility-rules",
+    "insight": "What changes if a digit stands at a tens place?",
+    "check": "90: 45 + 9 times 5, with 52 in place of 5 + 2.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All single",
+          "task": "What is the sum if all digits stand alone?"
+        },
+        "recognition": {
+          "label": "Tens",
+          "task": "How does the sum change if a digit moves to a tens place?",
+          "card": "divisibility-rules"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Which sums are at most 100?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which are the next two sums after 99?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-umd-hsmc-part-i-24": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write all elements as powers of 2.",
+    "check": "18 - 6 + 1 = 13.",
+    "diagnostic": {
+      "question": "Which step in counting the products needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponents",
+          "task": "Which exponents belong to the elements?",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Simple",
+          "task": "Number them from 1 to 7. Which sums of three are possible?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "All",
+          "task": "Is every number between the smallest and the largest sum possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many products of two different elements are there?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-umd-hsmc-part-i-4": {
+    "practiceCard": "farey-sequences",
+    "insight": "Get rid of the fractions.",
+    "check": "5/7 = 0.714 is between 0.667 and 0.75.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "Write both inequalities without fractions."
+        },
+        "recognition": {
+          "label": "Together",
+          "task": "Which number must be between 8n and 9n?"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Test n = 1, 2, 3 and so on.",
+          "card": "farey-sequences"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest n for a fraction between 3/4 and 4/5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-umd-hsmc-part-i-7": {
+    "practiceCard": "quadratic-formula",
+    "insight": "When are both at the same altitude?",
+    "check": "9000 - 144 = 8856 and 8880 - 24 = 8856.",
+    "diagnostic": {
+      "question": "Which step in finding the time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal",
+          "task": "Set the two altitudes equal."
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Which solution fits?",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How high are they at this moment?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-umd-hsmc-part-i-8": {
+    "practiceCard": "age-problems",
+    "insight": "Write the daughter's age with r and your age.",
+    "check": "r = 1/6, s = 6/31: 25/31 divided by 5/186 = 30.",
+    "diagnostic": {
+      "question": "Which step in finding the age needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Today",
+          "task": "How old is the daughter today?"
+        },
+        "recognition": {
+          "label": "Next year",
+          "task": "Write the equation for next year.",
+          "card": "age-problems"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Collect the terms with the age."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How old is the daughter today, written with r and s?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-umd-hsmc-part-i-13": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Which part of the plates still fits?",
+    "check": "0.27 times 0.888 = 0.24.",
+    "diagnostic": {
+      "question": "Which step in finding the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "Which part of the numbers has one digit exactly twice?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Letters",
+          "task": "Which part has three different letters?"
+        },
+        "carelessness": {
+          "label": "Eliminate",
+          "task": "Multiply and subtract from 1.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which part of the numbers has three different digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-umd-hsmc-part-i-14": {
+    "practiceCard": "log-rules",
+    "insight": "Begin with the outer root.",
+    "check": "x = 10^100: log x = 100, the root is 10, its log is 1, the root is 1 and its log is 0.",
+    "diagnostic": {
+      "question": "Which step in finding the condition for x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Outer",
+          "task": "What does the outer root need?",
+          "card": "log-rules"
+        },
+        "recognition": {
+          "label": "Inside",
+          "task": "Open one step after the other."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the condition without the innermost root?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-umd-hsmc-part-i-15": {
+    "practiceCard": "perpendicular-bisector-locus",
+    "insight": "On which line is the center?",
+    "check": "49/36 + 1/36 = 50/36 = 25/18.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the circle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Line",
+          "task": "Which points have the same distance from the first two points?",
+          "card": "perpendicular-bisector-locus"
+        },
+        "recognition": {
+          "label": "Center",
+          "task": "Use the third point."
+        },
+        "carelessness": {
+          "label": "Radius",
+          "task": "Find the square of the radius.",
+          "card": "circle-equation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is the origin inside this circle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-umd-hsmc-part-i-16": {
+    "practiceCard": "arithmetic-series",
+    "insight": "What do the three conditions say about the differences?",
+    "check": "10 + 12 + 4 = 26.",
+    "diagnostic": {
+      "question": "Which step in counting the substitutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Differences",
+          "task": "What does it mean that B is the average of A and C?",
+          "card": "arithmetic-series"
+        },
+        "recognition": {
+          "label": "Steps",
+          "task": "Which differences are possible?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many first digits fit each difference?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there for three letters ABC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-umd-hsmc-part-i-17": {
+    "practiceCard": "working-backwards",
+    "insight": "Go backward from the last digit.",
+    "check": "51, 85, 68, 46, 34, 23, 92, 69, 46.",
+    "diagnostic": {
+      "question": "Which step in finding the first digit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "List",
+          "task": "Which numbers with two digits are allowed?"
+        },
+        "recognition": {
+          "label": "Backward",
+          "task": "Which digit stands before 1? And before that?",
+          "card": "working-backwards"
+        },
+        "carelessness": {
+          "label": "Period",
+          "task": "When does the pattern repeat? Where is the first digit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the first digit if n has 2016 digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-umd-hsmc-part-i-18": {
+    "practiceCard": "trig-area",
+    "insight": "Compare C with the circle over the diameter AB.",
+    "check": "AB = 2 and CH = 1 above the midpoint: CA = CB = root 2 and 2 + 2 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding the largest angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Median",
+          "task": "Compare CH with the way from C to the midpoint of AB.",
+          "card": "trig-area"
+        },
+        "recognition": {
+          "label": "Circle",
+          "task": "Is C inside or outside the circle with the diameter AB?"
+        },
+        "carelessness": {
+          "label": "Example",
+          "task": "For which triangle is the angle exactly 90 degrees?",
+          "card": "isosceles-triangle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which triangles have the angle 90 degrees at C and |CH| = half of |AB|?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-umd-hsmc-part-i-20": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Which square is near 9991?",
+    "check": "97 times 103 = 9991.",
+    "diagnostic": {
+      "question": "Which step in finding the digit sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Write the number as 10000 minus something."
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Use the difference of squares.",
+          "card": "difference-of-squares"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the prime factors of 9999?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-umd-hsmc-part-i-21": {
+    "practiceCard": "extremal-principle",
+    "insight": "Try three stones of 10 pounds.",
+    "check": "10 + 20 = 30.",
+    "diagnostic": {
+      "question": "Which step in finding the largest sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Example",
+          "task": "What happens with three stones of 10 pounds?"
+        },
+        "recognition": {
+          "label": "Best division",
+          "task": "Suppose there is more. Which division should you look at?",
+          "card": "extremal-principle"
+        },
+        "carelessness": {
+          "label": "Move",
+          "task": "What happens if you move one stone?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest sum if each stone weighs at most 4 pounds and one group always has at most 4 pounds?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-umd-hsmc-part-i-22": {
+    "practiceCard": "inverse-function-properties",
+    "insight": "What is the reciprocal of the first bracket?",
+    "check": "x = 1, y = -1: (1 + 1.414)(-1 + 1.414) = 2 - 1 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the relation of x and y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reciprocal",
+          "task": "Multiply x + root(x^2 + 1) by root(x^2 + 1) - x."
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "So what is the second bracket?",
+          "card": "inverse-function-properties"
+        },
+        "carelessness": {
+          "label": "Exact",
+          "task": "Can x and y be different from 0?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x + y if the product is (2 + root 5) in place of 1 and y = 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-umd-hsmc-part-i-23": {
+    "practiceCard": "sfft",
+    "insight": "Add 1 to both sides.",
+    "check": "6 times 10 times 12 = 720, and 720 + 60 + 72 + 120 + 28 = 1000.",
+    "diagnostic": {
+      "question": "Which step in finding a + b + c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add 1",
+          "task": "Which product do you get?",
+          "card": "sfft"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Factor 1001."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "What are a, b and c?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a + b + c for 104 in place of 1000?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-umd-hsmc-part-i-24": {
+    "practiceCard": "floor-basics",
+    "insight": "What happens to n if x grows by 1?",
+    "check": "64 + 3 = 67.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One step",
+          "task": "By how much does n grow if x grows by 1?",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Between",
+          "task": "Which values are there for x from 0 to 1?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Which remainders on division by 6 are possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many integers from 1 to 100 have the form [x] + [2x]?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-1": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write all with the base 2.",
+    "check": "3^8 = 6561 > 729.",
+    "diagnostic": {
+      "question": "Which step in comparing the powers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponents",
+          "task": "Which exponent has 2 in each case?",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "Which one is the largest?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which is larger, 2^(2^5) or (2^2)^5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-2": {
+    "practiceCard": "estimating-answers",
+    "insight": "How many seconds has a day?",
+    "check": "60 times 60 times 24 = 86400.",
+    "diagnostic": {
+      "question": "Which step in estimating the amount needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One day",
+          "task": "How many dollars does he give on one day?"
+        },
+        "recognition": {
+          "label": "Year",
+          "task": "Multiply by the number of days. Round.",
+          "card": "estimating-answers"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many dollars are a penny for every minute of the year?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-4": {
+    "practiceCard": "distance-midpoint",
+    "insight": "Put the line into the equation of the hyperbola.",
+    "check": "(4 - 3)(3 - 2) = 1 and (2 - 3)(1 - 2) = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Put in",
+          "task": "Write the equation with x only."
+        },
+        "recognition": {
+          "label": "Points",
+          "task": "Which two points do you get?"
+        },
+        "carelessness": {
+          "label": "Distance",
+          "task": "How far are they from each other?",
+          "card": "distance-midpoint"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the distance for the hyperbola (x - 3)(y - 2) = 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-6": {
+    "practiceCard": "cramers-rule",
+    "insight": "When are two lines parallel?",
+    "check": "12x + y = 3 and 12x + y = 8.",
+    "diagnostic": {
+      "question": "Which step in finding the prime needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parallel",
+          "task": "Which condition do n and p fulfill?",
+          "card": "cramers-rule"
+        },
+        "recognition": {
+          "label": "Prime",
+          "task": "Which prime is 3 times an integer?"
+        },
+        "carelessness": {
+          "label": "Check",
+          "task": "Are the two lines really different?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is p for 24x in place of 36x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-7": {
+    "practiceCard": "estimating-answers",
+    "insight": "Compare each number with 600.",
+    "check": "3.375 times 106400 = 359100 and 600^2 = 360000.",
+    "diagnostic": {
+      "question": "Which step in ordering the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A",
+          "task": "Is 200 pi more or less than 600?",
+          "card": "estimating-answers"
+        },
+        "recognition": {
+          "label": "B",
+          "task": "Take the square of B and of 600."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which is larger, 5 times the root of 3 or 3 times the root of 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-8": {
+    "practiceCard": "log-rules",
+    "insight": "Give log x a letter.",
+    "check": "log 100 = 2 and the root of 4 is 2.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Letter",
+          "task": "Write both sides with L = log x.",
+          "card": "log-rules"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Which L fits?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which x > 1 satisfies log(x^2) = (log x)^2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-9": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "The number must be a multiple of all four.",
+    "check": "1980 = 9 times 220 = 10 times 198 = 11 times 180 = 12 times 165.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiple",
+          "task": "Which numbers must divide it?",
+          "card": "lcm-common-multiples"
+        },
+        "recognition": {
+          "label": "Primes",
+          "task": "Which powers of primes do you need?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number for 8, 9 or 10 students?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-10": {
+    "practiceCard": "reduction-identities",
+    "insight": "Combine the first factor with the last.",
+    "check": "tan 30 times tan 60 = 0.577 times 1.732 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pair",
+          "task": "What is tan 10 times tan 80?",
+          "card": "reduction-identities"
+        },
+        "recognition": {
+          "label": "All",
+          "task": "How many such pairs are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product of tan 5, tan 10, ..., tan 85?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-12": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Find the height first.",
+    "check": "1/2 + 1/2 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Foot",
+          "task": "Above which point of the base is the top?"
+        },
+        "recognition": {
+          "label": "Height",
+          "task": "Find the height with a right triangle.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Volume",
+          "task": "Use the formula for a pyramid.",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the volume if all edges are 2 feet long?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-13": {
+    "practiceCard": "invariants-coloring",
+    "insight": "How does one move change the number of pieces?",
+    "check": "400 - 399 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the number of moves needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Move",
+          "task": "What happens to the number of pieces in one move?",
+          "card": "invariants-coloring"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "From which number to which number must it go?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many breaks do you need to break a bar of chocolate with 4 by 6 pieces into single pieces?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-14": {
+    "practiceCard": "cycle-hunting",
+    "insight": "Write down only the last digits.",
+    "check": "167 times 12 = 2004.",
+    "diagnostic": {
+      "question": "Which step in finding the last digit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "Write down the last digits until a pair comes back.",
+          "card": "cycle-hunting"
+        },
+        "recognition": {
+          "label": "Remainder",
+          "task": "Which place in the period has 2014?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the last digit of a_100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-15": {
+    "practiceCard": "p-adic-valuation",
+    "insight": "Count the factors 5.",
+    "check": "4 + 9 + 6 + 1 = 20.",
+    "diagnostic": {
+      "question": "Which step in counting the zeros needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fives",
+          "task": "Which sums are multiples of 5?",
+          "card": "p-adic-valuation"
+        },
+        "recognition": {
+          "label": "Often",
+          "task": "How often does each of them occur?"
+        },
+        "carelessness": {
+          "label": "Twos",
+          "task": "Are there enough factors 2?",
+          "card": "legendres-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many zeros has the product for a 5 by 5 array?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-16": {
+    "practiceCard": "abs-value-graphing",
+    "insight": "Move the region to the origin.",
+    "check": "The square has the diagonals 20 and 20: 400/2 = 200.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Move",
+          "task": "Which shape is |u| + |v| <= 10?",
+          "card": "abs-value-graphing"
+        },
+        "recognition": {
+          "label": "Area",
+          "task": "Split it into four triangles."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area for |x| + 2|y| <= 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-17": {
+    "practiceCard": "surjections",
+    "insight": "Which sizes can the three groups have?",
+    "check": "3^5 - 3 times 2^5 + 3 = 243 - 96 + 3 = 150.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sizes",
+          "task": "In which two ways can 5 be split into three positive numbers?"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "Count the ways for each case.",
+          "card": "surjections"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add them. Check with all ways minus those with an empty envelope."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for four cards?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-18": {
+    "practiceCard": "sfft",
+    "insight": "Bring everything to one side and factor.",
+    "check": "110 times 11 = 1210 = 10 times 121.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Add 100 on both sides.",
+          "card": "sfft"
+        },
+        "recognition": {
+          "label": "Signs",
+          "task": "Can both factors be negative?"
+        },
+        "carelessness": {
+          "label": "Pairs",
+          "task": "How many pairs of factors has 100?",
+          "card": "factor-pair-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there for 6 in place of 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-20": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "What is the product of the two bases?",
+    "check": "x = 2: 4 - root 15 + 4 + root 15 = 8.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "What is (4 - root 15)(4 + root 15)?"
+        },
+        "recognition": {
+          "label": "Letter",
+          "task": "Write the equation with t and 1/t.",
+          "card": "substitute-repeated-block"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Which t fit, and which x?",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many solutions are there for 2 in place of 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-23": {
+    "practiceCard": "bound-and-construct",
+    "insight": "Take all even numbers and some more.",
+    "check": "8 + 3 = 11 and 1 + 8 + 2 = 11.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number of elements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Example",
+          "task": "Which set of 11 numbers fulfills the condition?",
+          "card": "bound-and-construct"
+        },
+        "recognition": {
+          "label": "Common factors",
+          "task": "How large is a set in which every two numbers have a common factor?"
+        },
+        "carelessness": {
+          "label": "Special",
+          "task": "What if A contains 1, 5, 7, 11 or 13? What if not?",
+          "card": "pigeonhole-argument"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest number for the set from 1 to 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-24": {
+    "practiceCard": "burnsides-lemma",
+    "insight": "Which colorings does each rotation leave unchanged?",
+    "check": "70 + 4 + 6 = 80 = 8 times 10.",
+    "diagnostic": {
+      "question": "Which step in counting the colorings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fixed",
+          "task": "How many colorings does each rotation leave unchanged?",
+          "card": "burnsides-lemma"
+        },
+        "recognition": {
+          "label": "Average",
+          "task": "Add the numbers and divide by 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many colorings are there for a regular hexagon with 3 red and 3 green corners?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-umd-hsmc-part-i-25": {
+    "practiceCard": "law-of-sines",
+    "insight": "Find two equations for AC and BD.",
+    "check": "x = 1.26, y = 1.587: 2.26^2 = 5.108 and 1 + 2.52 + 1.587 = 5.107.",
+    "diagnostic": {
+      "question": "Which step in finding |AC| needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sines",
+          "task": "Compare the sines of the two angles at C.",
+          "card": "law-of-sines"
+        },
+        "recognition": {
+          "label": "Large triangle",
+          "task": "How large is angle ABD? Write the law of cosines."
+        },
+        "carelessness": {
+          "label": "Factor",
+          "task": "Put in and factor.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is BC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-umd-hsmc-part-i-3": {
+    "practiceCard": "linear-elimination",
+    "insight": "Measure everything in glasses.",
+    "check": "5 times 1/2 = 5/2 = 1/2 + 2.",
+    "diagnostic": {
+      "question": "Which step in finding the number of cups needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Jar",
+          "task": "How many glasses are a jar?"
+        },
+        "recognition": {
+          "label": "Bottle",
+          "task": "How many glasses are a bottle?"
+        },
+        "carelessness": {
+          "label": "Cup",
+          "task": "How many glasses are a cup?",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many cups are a jar?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-umd-hsmc-part-i-6": {
+    "practiceCard": "divisibility-rules",
+    "insight": "The digit sum is the number of ones.",
+    "check": "111 = 3 times 37 and 111111111 = 9 times 12345679.",
+    "diagnostic": {
+      "question": "Which step in counting the useful numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digit sum",
+          "task": "What is the digit sum of each number?"
+        },
+        "recognition": {
+          "label": "Test",
+          "task": "Use the rules for 2, 3, 4 and so on.",
+          "card": "divisibility-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is the number with 27 ones useful?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-umd-hsmc-part-i-10": {
+    "practiceCard": "tangent-facts",
+    "insight": "The tangent is perpendicular to the radius.",
+    "check": "From (0, 3) to (3, 7): 3 to the right and 4 up, the slope 4/3.",
+    "diagnostic": {
+      "question": "Which step in finding b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Radius",
+          "task": "What is the slope of the radius to the point?",
+          "card": "tangent-facts"
+        },
+        "recognition": {
+          "label": "Tangent",
+          "task": "What is the slope of the tangent?",
+          "card": "line-forms"
+        },
+        "carelessness": {
+          "label": "Axis",
+          "task": "Where does it meet the y-axis?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where does L meet the x-axis?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-umd-hsmc-part-i-12": {
+    "practiceCard": "if-then-statements",
+    "insight": "Which cards could break the rule?",
+    "check": "S and 8.",
+    "diagnostic": {
+      "question": "Which step in finding the least number of cards needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Break",
+          "task": "What would a card look like that breaks the rule?",
+          "card": "if-then-statements"
+        },
+        "recognition": {
+          "label": "Test",
+          "task": "Which of the five cards could be such a card?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which cards must you turn for \"If a card has a 3 on one side, then it has an S on the other side\"?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-umd-hsmc-part-i-13": {
+    "practiceCard": "time-per-leg",
+    "insight": "Write both times with one speed.",
+    "check": "r = 37.02: 100/27.02 = 3.70 and 100/37.02 = 2.70.",
+    "diagnostic": {
+      "question": "Which step in finding the speed needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Times",
+          "task": "How long does each of them need?",
+          "card": "time-per-leg"
+        },
+        "recognition": {
+          "label": "Equation",
+          "task": "What is the difference of the times?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Multiply by both speeds and solve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the speed for a race of 60 miles and 1 hour ahead?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-umd-hsmc-part-i-14": {
+    "practiceCard": "estimating-answers",
+    "insight": "Compare 10 with powers of 2.",
+    "check": "n = 3: 256 < 3000. n = 4: 65536 > 40000.",
+    "diagnostic": {
+      "question": "Which step in counting the integers n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Same base",
+          "task": "Between which powers of 2 is 10?",
+          "card": "estimating-answers"
+        },
+        "recognition": {
+          "label": "Exponents",
+          "task": "Which exponents must you compare?",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Large n",
+          "task": "Why does it fail for all larger n?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many positive integers n is 2^(2^n) < 10^n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-umd-hsmc-part-i-15": {
+    "practiceCard": "binomial-row-sums",
+    "insight": "How often is each number counted?",
+    "check": "S = {1, 2}: 0 + 1 + 2 + 3 = 6 = 2 times 3.",
+    "diagnostic": {
+      "question": "Which step in finding the final result needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One number",
+          "task": "In how many subsets is the number 1?",
+          "card": "binomial-row-sums"
+        },
+        "recognition": {
+          "label": "Total",
+          "task": "How much does each number add to the total?",
+          "card": "fx-pairing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the result for the set from 1 to 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-umd-hsmc-part-i-16": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Which numbers must be picked to remove 4, 9, 25 and so on?",
+    "check": "31^2 = 961 and 37^2 = 1369.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number of students needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "How can the square of a prime disappear?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "At least",
+          "task": "How many such squares are there up to 1000?"
+        },
+        "carelessness": {
+          "label": "Enough",
+          "task": "Do these primes remove all composite numbers?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many students are needed for the integers from 2 to 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-umd-hsmc-part-i-17": {
+    "practiceCard": "comparing-coefficients",
+    "insight": "What does the other factor look like?",
+    "check": "(x^2 + 2x + 1)(x - 2) = x^3 - 3x - 2: a^2 - c^2 = 1 - 4 = -3 = ab.",
+    "diagnostic": {
+      "question": "Which step in finding the true statement needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Quotient",
+          "task": "What are the first and the last term of the quotient?"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "Multiply and compare the coefficients.",
+          "card": "comparing-coefficients"
+        },
+        "carelessness": {
+          "label": "Remove d",
+          "task": "Combine the two equations."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is d, written with a and c?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-umd-hsmc-part-i-19": {
+    "practiceCard": "estimating-answers",
+    "insight": "Compare with 400^5 and 500^5.",
+    "check": "1024 with 10 zeros < 12608989261857 < 3125 with 10 zeros.",
+    "diagnostic": {
+      "question": "Which step in finding the leading digit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Size",
+          "task": "How many digits has the number?"
+        },
+        "recognition": {
+          "label": "Limits",
+          "task": "Between which fifth powers of round numbers is it?",
+          "card": "estimating-answers"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the last digit of n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-umd-hsmc-part-i-20": {
+    "practiceCard": "cryptarithms",
+    "insight": "Begin with the last column.",
+    "check": "39651 + 3641 + 3641 = 46933.",
+    "diagnostic": {
+      "question": "Which step in finding U needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ones",
+          "task": "What is E?"
+        },
+        "recognition": {
+          "label": "First column",
+          "task": "What is S? What does this say about U?"
+        },
+        "carelessness": {
+          "label": "Carries",
+          "task": "Which carries are possible in the hundreds?",
+          "card": "cryptarithms"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the word GAVE as a number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-umd-hsmc-part-i-21": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Look at (a - b)^2.",
+    "check": "2 + root 2 and 2 - root 2: the sum is 4 and the product is 2.",
+    "diagnostic": {
+      "question": "Which step in finding what cannot occur needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Difference",
+          "task": "Write (a - b)^2 with the sum and the product.",
+          "card": "vietas-quadratic"
+        },
+        "recognition": {
+          "label": "Rational",
+          "task": "What follows if a and b are rational?",
+          "card": "quadratic-formula"
+        },
+        "carelessness": {
+          "label": "Examples",
+          "task": "Find an example for each other choice."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can a be 1/2 if a + b and ab are integers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-umd-hsmc-part-i-22": {
+    "practiceCard": "casework-method",
+    "insight": "How can a plane separate the four vertices?",
+    "check": "4 + 3 = 7.",
+    "diagnostic": {
+      "question": "Which step in counting the balanced planes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "Can all four vertices be on one side?"
+        },
+        "recognition": {
+          "label": "Three and one",
+          "task": "How many planes separate one vertex from the other three?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Two and two",
+          "task": "How many separate them into pairs?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of these planes meet the edge AB?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-umd-hsmc-part-i-23": {
+    "practiceCard": "law-of-cosines",
+    "insight": "Complete the square with c^2.",
+    "check": "a = b = 1, c = 1: 1 - 4 + 3 = 0.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Write the relation with (c^2 - a^2 - b^2)^2."
+        },
+        "recognition": {
+          "label": "Root",
+          "task": "Which two cases do you get?"
+        },
+        "carelessness": {
+          "label": "Angle",
+          "task": "Compare with the law of cosines.",
+          "card": "law-of-cosines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle for c^2 = a^2 + b^2 + ab?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-umd-hsmc-part-i-5": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Use the rule for 9.",
+    "check": "5 + 5 + 8 = 18.",
+    "diagnostic": {
+      "question": "Which step in finding the digit d needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digit sum",
+          "task": "What is the digit sum with d?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Nine",
+          "task": "For which d is it a multiple of 9?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which digits d fit if the number must be a multiple of 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-umd-hsmc-part-i-7": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Where does the parabola meet the axes?",
+    "check": "a = 3: x = 1/root 3 = 0.577, base 1.155 and height 1: 1.155 times 0.866 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Points",
+          "task": "Where are the three points?"
+        },
+        "recognition": {
+          "label": "Triangle",
+          "task": "What are the base and the height?",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Which a gives an equilateral triangle?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which a is the triangle a right triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-umd-hsmc-part-i-13": {
+    "practiceCard": "reduction-identities",
+    "insight": "Which of the angles are more than 90 degrees?",
+    "check": "1.56, -2.19 and -0.14.",
+    "diagnostic": {
+      "question": "Which step in ordering the tangents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Quadrants",
+          "task": "Which tangents are positive, which negative?"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "Write tan 2 and tan 3 with small angles.",
+          "card": "reduction-identities"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where does tan 4 belong in this order?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-umd-hsmc-part-i-14": {
+    "practiceCard": "double-counting",
+    "insight": "Count how often a thesis is read, in two ways.",
+    "check": "153 times 4 = 612 = 6 times 102.",
+    "diagnostic": {
+      "question": "Which step in counting the theses needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Readers",
+          "task": "How many readings are there by the six people?",
+          "card": "double-counting"
+        },
+        "recognition": {
+          "label": "Theses",
+          "task": "How many readings has each thesis?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many theses are there if each is read by 3 people?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-umd-hsmc-part-i-15": {
+    "practiceCard": "multiset-permutations",
+    "insight": "Which letters are equal?",
+    "check": "720 / 12 = 60.",
+    "diagnostic": {
+      "question": "Which step in counting the strings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Letters",
+          "task": "How often does each letter occur?"
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "By what must you divide 6!?",
+          "card": "multiset-permutations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of them begin with B?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-umd-hsmc-part-i-16": {
+    "practiceCard": "median-minimizes-abs",
+    "insight": "Pair 1 with 4 and 2 with 3.",
+    "check": "x = 2: 1 + 0 + 1 + 2 = 4 and x = 3: 2 + 1 + 0 + 1 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding the length of the interval needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Where is |x - 1| + |x - 4| constant?",
+          "card": "median-minimizes-abs"
+        },
+        "recognition": {
+          "label": "Both",
+          "task": "Where are both pairs constant?"
+        },
+        "carelessness": {
+          "label": "Outside",
+          "task": "What happens outside?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length for the points 1, 3, 6 and 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-umd-hsmc-part-i-17": {
+    "practiceCard": "angle-chasing",
+    "insight": "Find a quadrilateral whose corners are all on the circle.",
+    "check": "x = 20: 80 + 100 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Quadrilateral",
+          "task": "Which four points of the figure are on the circle?"
+        },
+        "recognition": {
+          "label": "Angles",
+          "task": "Find two opposite angles of it from the two large triangles.",
+          "card": "angle-chasing"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "What do opposite angles add up to?",
+          "card": "inscribed-angle-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the four angles of this quadrilateral?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-umd-hsmc-part-i-18": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Write both sums as products.",
+    "check": "11 + ... + 19 = 9 times 15 = 135 and 9 + ... + 18 = 5 times 27 = 135.",
+    "diagnostic": {
+      "question": "Which step in finding the least number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Nine",
+          "task": "What form has a sum of 9 consecutive integers?",
+          "card": "arithmetic-series"
+        },
+        "recognition": {
+          "label": "Ten",
+          "task": "What form has a sum of 10?"
+        },
+        "carelessness": {
+          "label": "Both",
+          "task": "Which number fits both? Check that all are positive."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next such number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-umd-hsmc-part-i-19": {
+    "practiceCard": "truth-tellers-logic",
+    "insight": "What do David and Ethan say about each other?",
+    "check": "Adam, Bob and Ethan tell the truth.",
+    "diagnostic": {
+      "question": "Which step in finding who baked the cake needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two",
+          "task": "How many of David and Ethan tell the truth?",
+          "card": "truth-tellers-logic"
+        },
+        "recognition": {
+          "label": "Three",
+          "task": "How many of the others must tell the truth? Who?"
+        },
+        "carelessness": {
+          "label": "Cake",
+          "task": "Which child fits both statements?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which two of the five statements are false?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-umd-hsmc-part-i-20": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "What is r^2, written with r?",
+    "check": "r = 3.7016: 4.7016 times 5.7016 times (-0.2984) = -8.",
+    "diagnostic": {
+      "question": "Which step in finding what is true needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Replace",
+          "task": "Multiply the first two brackets and replace r^2.",
+          "card": "substitute-repeated-block"
+        },
+        "recognition": {
+          "label": "Again",
+          "task": "Multiply by the third bracket and replace again."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is r^3 - 11r?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-umd-hsmc-part-i-21": {
+    "practiceCard": "geometric-series",
+    "insight": "What must you put in for y to get the sum of the coefficients?",
+    "check": "1 - 2 + 4 - 8 + 16 - 32 + 64 - 128 + 256 - 512 + 1024 = 683.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the coefficients needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Put in",
+          "task": "Which y gives the sum of all coefficients?"
+        },
+        "recognition": {
+          "label": "x",
+          "task": "Which x belongs to it?"
+        },
+        "carelessness": {
+          "label": "Series",
+          "task": "Add the geometric series.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a_0? [binomial-row-sums]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-umd-hsmc-part-i-22": {
+    "practiceCard": "legendres-formula",
+    "insight": "Which prime factors does 18 need?",
+    "check": "33 + 11 + 3 + 1 = 48.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Write 18 with primes."
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many factors 3 has 100!? And how many factors 2?",
+          "card": "legendres-formula"
+        },
+        "carelessness": {
+          "label": "Limit",
+          "task": "Up to which n is there an integer?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for 12 in place of 18?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-umd-hsmc-part-i-23": {
+    "practiceCard": "tangent-circles",
+    "insight": "Connect the centers of the circles.",
+    "check": "Four equal circles: ABCD is a square.",
+    "diagnostic": {
+      "question": "Which step in finding the true statement needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Centers",
+          "task": "Where are A, B, C and D on the lines between the centers?",
+          "card": "tangent-circles"
+        },
+        "recognition": {
+          "label": "Isosceles",
+          "task": "Which triangles with two radii do you see?"
+        },
+        "carelessness": {
+          "label": "Angles",
+          "task": "Add two opposite angles of ABCD.",
+          "card": "concyclicity-tests"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the angles of ABCD if the centers form a rectangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-umd-hsmc-part-i-24": {
+    "practiceCard": "product-sum",
+    "insight": "Add the cosines of 40 and 80 degrees.",
+    "check": "0.9397 - 0.7660 + 0.5 - 0.1736 = 0.5.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pair",
+          "task": "Write cos 40 + cos 80 as a product.",
+          "card": "product-sum"
+        },
+        "recognition": {
+          "label": "Cancel",
+          "task": "What is left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is cos 10 - cos 50 - cos 70?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-umd-hsmc-part-i-25": {
+    "practiceCard": "round-robin-tournaments",
+    "insight": "Who won the game between the first and the second player?",
+    "check": "3 + 2.5 + 2 + 1.5 + 1 = 10.",
+    "diagnostic": {
+      "question": "Which step in counting the draws needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First two",
+          "task": "Who won the game between them? How many points can the first have?",
+          "card": "round-robin-tournaments"
+        },
+        "recognition": {
+          "label": "Second",
+          "task": "How many points has the second player?"
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "How are the other points shared?"
+        },
+        "timing": {
+          "label": "Draws",
+          "task": "Which games are draws?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many games did the player in third place win?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-umd-hsmc-part-i-1": {
+    "practiceCard": "bounded-diophantine-count",
+    "insight": "Which remainder must 13b leave on division by 8?",
+    "check": "6 times 8 + 4 times 13 = 48 + 52 = 100.",
+    "diagnostic": {
+      "question": "Which step in counting the coins needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write the equation with both numbers of coins."
+        },
+        "recognition": {
+          "label": "Test",
+          "task": "For which b is 100 - 13b a multiple of 8?",
+          "card": "bounded-diophantine-count"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can you pay 50 cents with these coins?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-umd-hsmc-part-i-2": {
+    "practiceCard": "linear-elimination",
+    "insight": "For which x has the first line the height 1000?",
+    "check": "13 times 77 - 1 = 1000.",
+    "diagnostic": {
+      "question": "Which step in finding b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First line",
+          "task": "Find x.",
+          "card": "linear-elimination"
+        },
+        "recognition": {
+          "label": "Second line",
+          "task": "Put x in and find b."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which b gives the height 25?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-umd-hsmc-part-i-3": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "How many answered at least one question correctly?",
+    "check": "700 + 800 + 400 + 100 = 2000.",
+    "diagnostic": {
+      "question": "Which step in counting the students needs practice?",
+      "choices": {
+        "starting": {
+          "label": "At least one",
+          "task": "Subtract those with both wrong."
+        },
+        "recognition": {
+          "label": "Both",
+          "task": "Who is counted twice in 1500 + 1200?",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many answered exactly one question correctly?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-umd-hsmc-part-i-4": {
+    "practiceCard": "quadratic-formula",
+    "insight": "Give the larger number a letter.",
+    "check": "(root 11 + 1)(root 11 - 1) = 11 - 1 = 10.",
+    "diagnostic": {
+      "question": "Which step in finding the larger number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write the product with one letter."
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "Complete the square and solve.",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the two numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-umd-hsmc-part-i-5": {
+    "practiceCard": "linear-elimination",
+    "insight": "How many wins were there before and after the last game?",
+    "check": "8 of 80 = 1/10 and 9 of 81 = 1/9.",
+    "diagnostic": {
+      "question": "Which step in counting the games needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Letter",
+          "task": "Write both numbers of wins with the number of games."
+        },
+        "recognition": {
+          "label": "Difference",
+          "task": "By how much do they differ?",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many games would it be for 1/5 before and 1/4 after?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-umd-hsmc-part-i-6": {
+    "practiceCard": "angle-chasing",
+    "insight": "AM cuts the triangle into two isosceles triangles.",
+    "check": "40 + 50 + 90 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding angle ACB needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First triangle",
+          "task": "How large is angle BAM? And angle AMC?"
+        },
+        "recognition": {
+          "label": "Second triangle",
+          "task": "How large are the equal angles in AMC?",
+          "card": "angle-chasing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How large is angle BAC, whatever angle ABC is? [thales-theorem]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-umd-hsmc-part-i-7": {
+    "practiceCard": "functional-substitution",
+    "insight": "Write 20 and 10 as products.",
+    "check": "4 + 2 = 6 = f(10) and 4 + 4 + 2 = 10 = f(20).",
+    "diagnostic": {
+      "question": "Which step in finding f(25) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two",
+          "task": "What is f(2)? Use 20 = 2 times 10.",
+          "card": "functional-substitution"
+        },
+        "recognition": {
+          "label": "Five",
+          "task": "What is f(5)?"
+        },
+        "carelessness": {
+          "label": "Square",
+          "task": "What is f(25)?",
+          "card": "log-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(1)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-umd-hsmc-part-i-14": {
+    "practiceCard": "truth-tellers-logic",
+    "insight": "Suppose that C is a Hood. What follows?",
+    "check": "A: true. B: false. C: false.",
+    "diagnostic": {
+      "question": "Which step in finding who is a Wolf needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Suppose",
+          "task": "Suppose that C tells the truth. Who else does then?",
+          "card": "truth-tellers-logic"
+        },
+        "recognition": {
+          "label": "Contradiction",
+          "task": "Does this fit A's statement?"
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "Now find A and B."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What if C says \"B is a Wolf\"?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-umd-hsmc-part-i-15": {
+    "practiceCard": "median-minimizes-abs",
+    "insight": "Think of distances on the number line.",
+    "check": "x = 0: 12 + 5 = 17.",
+    "diagnostic": {
+      "question": "Which step in finding r needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distances",
+          "task": "From which points are the distances?",
+          "card": "median-minimizes-abs"
+        },
+        "recognition": {
+          "label": "Constant",
+          "task": "Where is their sum constant, and how large is it?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the solutions for r = 19?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-umd-hsmc-part-i-17": {
+    "practiceCard": "first-order-recurrence",
+    "insight": "Add 1 to the input and to the output.",
+    "check": "202 times 4096 = 827392.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Shift",
+          "task": "What happens to x + 1 in one step?",
+          "card": "first-order-recurrence"
+        },
+        "recognition": {
+          "label": "Twelve",
+          "task": "What happens in 12 steps?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the output after 5 steps, starting with 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-umd-hsmc-part-i-19": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Write pq as a difference of squares.",
+    "check": "648^2 - 61^2 = 419904 - 3721 = 416183.",
+    "diagnostic": {
+      "question": "Which step in finding p + q needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "Write pq with half the sum and half the difference.",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Limits",
+          "task": "Which values can half the sum have?"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "For which is the difference a square?",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are p and q?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-umd-hsmc-part-i-20": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Divide by 5^(2x).",
+    "check": "x = 1: 9 - 34 + 25 = 0.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers",
+          "task": "Write all terms with 3^x and 5^x."
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "Divide by 5^(2x) and put in a letter.",
+          "card": "substitute-repeated-block"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Which values has the letter, and which x?",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many solutions has 4^x - 2 times 6^x + 9^x = 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-umd-hsmc-part-i-21": {
+    "practiceCard": "casework-method",
+    "insight": "What does E times F = F say about E?",
+    "check": "9 - 5 = 8 / 2 = 1 times 4 = 1 + 3 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "E",
+          "task": "What is E? Can F be 0?"
+        },
+        "recognition": {
+          "label": "G and D",
+          "task": "Write G with F. Which D and F are possible?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "A and B",
+          "task": "Which digits are left for A and B?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which digits from 0 to 9 are not used?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
