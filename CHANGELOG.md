@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**The text in the boxes of saved sets fits (Claude, 2026-12-30; asked for by the owner).** On Practice, the boxes under Resume a set and Finished sets look the same, but the text inside is laid out anew. The progress used to stand beside the name, so a long name such as "2024 HMMT February Algebra and Number Theory" wrapped one word to a line, the time left ran past the box's edge, and dots were left at the ends of lines. Now the name has the box's full width, and below it stand two lines: what the set is and its date, then the progress and the time left. A box is at least 250px wide instead of 230px, so that these lines fit. The rule is in CONVENTIONS §16, "Practice, mocks and review".
+
 **UMD 2011 to 2016: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 77 UMD problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 6 geometry problems got a figure. No answer and no rating changed.
 
 **UMD 2016 to 2022: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 81 UMD problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 8 geometry problems got a figure. No answer and no rating changed.

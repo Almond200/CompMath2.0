@@ -595,7 +595,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  assert.equal(await p.locator('.practice-session-actions > span').innerText(),'0 of 11 answered');
  await p.getByRole('link',{name:'Save and exit',exact:true}).click();
  const mmathsResume=p.locator(`#resume-practice-sets a[href="${mmathsRoute}"]`);
- assert.match(await mmathsResume.locator('.pl-n').innerText(),/^0\/11 answered · (?:75:00|74:5\d) left$/);
+ assert.match(await mmathsResume.locator('.pl-n').innerText(),/^0\/11 answered\s+(?:75:00|74:5\d) left$/);
  await mmathsResume.click();
  await p.locator('#finish-practice').click();
  assert.match(await dialog.innerText(),/11 unanswered problems/);
