@@ -5066,10 +5066,9 @@
       "https://www.caltechmathmeet.org/_files/ugd/006423_b54510281b29442da636c53d863ef26a.pdf"
     ],
     "ratingReview": {
-      "judged": false,
       "previous": 2100,
       "elo": 2100,
-      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+      "reason": "Unchanged. Completing the square after doubling, −1 as a residue modulo each prime factor, and a CRT count of the odd n below 100; the trap is forgetting the prime factors 43 and 47 of 2021 itself."
     },
     "steps": {
       "solved": "done",
@@ -5923,10 +5922,9 @@
     "subject": "number theory",
     "verification": "A computer tested every n from 1 to 70 and found 57 values, with the 13 failures listed here.",
     "ratingReview": {
-      "judged": false,
       "previous": 2300,
       "elo": 2300,
-      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+      "reason": "Unchanged. A case check over the n ≤ 70 with a repeated prime; the trap is treating the condition prime by prime."
     },
     "steps": {
       "solved": "done",
@@ -12456,9 +12454,9 @@
     "subject": "algebra",
     "verification": "By computer over all 1001 lists: 83.",
     "ratingReview": {
-      "previous": 2100,
+      "previous": 700,
       "elo": 2100,
-      "reason": "Keep 2100: a shuffle written as doubling."
+      "reason": "700 to 2100. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -12474,9 +12472,9 @@
     "subject": "combinatorics",
     "verification": "By hand; the chance for 0 is also 1/5 + 1/5 for the first or the second number.",
     "ratingReview": {
-      "previous": 1000,
+      "previous": 300,
       "elo": 1000,
-      "reason": "Keep 1000: pairs with one certain number."
+      "reason": "300 to 1000. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -12492,9 +12490,9 @@
     "subject": "algebra",
     "verification": "By hand: 5 + 47 + 47 = 99.",
     "ratingReview": {
-      "previous": 600,
+      "previous": 200,
       "elo": 600,
-      "reason": "Keep 600: a total without one number."
+      "reason": "200 to 600. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -12513,9 +12511,9 @@
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2022/2022CayleySolution.pdf"
     ],
     "ratingReview": {
-      "previous": 950,
+      "previous": 300,
       "elo": 950,
-      "reason": "Keep 950: two percents of unknown numbers."
+      "reason": "300 to 950. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -12531,9 +12529,9 @@
     "subject": "geometry",
     "verification": "By hand with the corners (1, 1), (5, 2) and (5, 6): 8.",
     "ratingReview": {
-      "previous": 1250,
+      "previous": 400,
       "elo": 1250,
-      "reason": "Keep 1250: two lines and a vertical line."
+      "reason": "400 to 1250. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -12585,9 +12583,9 @@
     "subject": "algebra",
     "verification": "By hand: (1, 1), (1, -1) and (0, 0) are on the graph.",
     "ratingReview": {
-      "previous": 940,
+      "previous": 200,
       "elo": 940,
-      "reason": "Keep 940: an equation that factors."
+      "reason": "200 to 940. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -12660,9 +12658,9 @@
     "subject": "number theory",
     "verification": "By computer: 2002^2002 ends in 4.",
     "ratingReview": {
-      "previous": 1020,
+      "previous": 300,
       "elo": 1020,
-      "reason": "Keep 1020: last digits in a cycle."
+      "reason": "300 to 1020. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -12678,9 +12676,9 @@
     "subject": "geometry",
     "verification": "By hand: 35 + 24 + 15 + 8 + 3 = 85.",
     "ratingReview": {
-      "previous": 1100,
+      "previous": 500,
       "elo": 1100,
-      "reason": "Keep 1100: layers that get smaller."
+      "reason": "500 to 1100. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -12768,9 +12766,9 @@
     "subject": "combinatorics",
     "verification": "By computer over a fine grid of points: 0.609.",
     "ratingReview": {
-      "previous": 2200,
+      "previous": 1100,
       "elo": 2200,
-      "reason": "Keep 2200: a discriminant as a region."
+      "reason": "1100 to 2200. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -12786,9 +12784,9 @@
     "subject": "geometry",
     "verification": "By computer for m up to 60 and n up to 400: whenever all conditions hold, n - m = 4.",
     "ratingReview": {
-      "previous": 2300,
+      "previous": 1300,
       "elo": 2300,
-      "reason": "Keep 2300: an angle bisector and a range of lengths."
+      "reason": "1300 to 2300. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -12804,9 +12802,9 @@
     "subject": "algebra",
     "verification": "By hand: 5/3 * 3/5 = 1.",
     "ratingReview": {
-      "previous": 950,
+      "previous": 300,
       "elo": 950,
-      "reason": "Keep 950: two factors with the product 1."
+      "reason": "300 to 950. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -12822,9 +12820,9 @@
     "subject": "combinatorics",
     "verification": "By computer: 20 of 36.",
     "ratingReview": {
-      "previous": 1400,
+      "previous": 400,
       "elo": 1400,
-      "reason": "Keep 1400: the opposite of no multiple of 3."
+      "reason": "400 to 1400. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -12840,9 +12838,9 @@
     "subject": "geometry",
     "verification": "By hand: the diagonals 8 and 6 give 24 too.",
     "ratingReview": {
-      "previous": 1270,
+      "previous": 500,
       "elo": 1270,
-      "reason": "Keep 1270: one rhombus."
+      "reason": "500 to 1270. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -12858,9 +12856,9 @@
     "subject": "algebra",
     "verification": "By computer: 1.9746 both ways.",
     "ratingReview": {
-      "previous": 1280,
+      "previous": 500,
       "elo": 1280,
-      "reason": "Keep 1280: 5 as a tenth of 10 halved."
+      "reason": "500 to 1280. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -12889,9 +12887,9 @@
     "subject": "geometry",
     "verification": "By hand: d = 1, side root 5, area 4.",
     "ratingReview": {
-      "previous": 1450,
+      "previous": 600,
       "elo": 1450,
-      "reason": "Keep 1450: two halves of the diagonals."
+      "reason": "600 to 1450. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -12920,9 +12918,9 @@
     "subject": "number theory",
     "verification": "By computer: 39.",
     "ratingReview": {
-      "previous": 1500,
+      "previous": 700,
       "elo": 1500,
-      "reason": "Keep 1500: one equation in whole numbers."
+      "reason": "700 to 1500. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -12938,9 +12936,9 @@
     "subject": "algebra",
     "verification": "By hand: 1% of 10000 is 100, and 0.25% of 40000 is 100.",
     "ratingReview": {
-      "previous": 1300,
+      "previous": 700,
       "elo": 1300,
-      "reason": "Keep 1300: the extra percent only."
+      "reason": "700 to 1300. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -12969,9 +12967,9 @@
     "subject": "combinatorics",
     "verification": "By computer: 45 of 252.",
     "ratingReview": {
-      "previous": 1650,
+      "previous": 800,
       "elo": 1650,
-      "reason": "Keep 1650: two below and two above."
+      "reason": "800 to 1650. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -12987,9 +12985,9 @@
     "subject": "algebra",
     "verification": "By computer: 8.",
     "ratingReview": {
-      "previous": 1700,
+      "previous": 900,
       "elo": 1700,
-      "reason": "Keep 1700: one common factor."
+      "reason": "900 to 1700. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13005,9 +13003,9 @@
     "subject": "algebra",
     "verification": "By computer: -2, -1, 1 and 3.",
     "ratingReview": {
-      "previous": 1900,
+      "previous": 900,
       "elo": 1900,
-      "reason": "Keep 1900: three ways to the value 1."
+      "reason": "900 to 1900. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13023,9 +13021,9 @@
     "subject": "algebra",
     "verification": "By computer: 10.",
     "ratingReview": {
-      "previous": 1700,
+      "previous": 1000,
       "elo": 1700,
-      "reason": "Keep 1700: one common factor."
+      "reason": "1000 to 1700. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13041,9 +13039,9 @@
     "subject": "algebra",
     "verification": "By hand: all six domains.",
     "ratingReview": {
-      "previous": 2200,
+      "previous": 1300,
       "elo": 2200,
-      "reason": "Keep 2200: one domain after another."
+      "reason": "1300 to 2200. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13059,9 +13057,9 @@
     "subject": "algebra",
     "verification": "By hand with the exponent 2: z = 0 and the three cube roots of 1.",
     "ratingReview": {
-      "previous": 2150,
+      "previous": 1400,
       "elo": 2150,
-      "reason": "Keep 2150: sizes and then roots of unity."
+      "reason": "1400 to 2150. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13077,9 +13075,9 @@
     "subject": "algebra",
     "verification": "By hand: 119 is a multiple of 7.",
     "ratingReview": {
-      "previous": 1020,
+      "previous": 800,
       "elo": 1020,
-      "reason": "Keep 1020: days counted by weeks."
+      "reason": "800 to 1020. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13095,9 +13093,9 @@
     "subject": "number theory",
     "verification": "By computer: 6.",
     "ratingReview": {
-      "previous": 1020,
+      "previous": 900,
       "elo": 1020,
-      "reason": "Keep 1020: a cycle of last digits."
+      "reason": "900 to 1020. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13113,9 +13111,9 @@
     "subject": "algebra",
     "verification": "By hand: 7 + 20 + 17 + 13.5 + 28.5 = 86.",
     "ratingReview": {
-      "previous": 1420,
+      "previous": 900,
       "elo": 1420,
-      "reason": "Keep 1420: a mean and a median by percents."
+      "reason": "900 to 1420. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13131,9 +13129,9 @@
     "subject": "combinatorics",
     "verification": "By hand: 15, also by listing the number of glazed donuts: 5 + 4 + 3 + 2 + 1.",
     "ratingReview": {
-      "previous": 1340,
+      "previous": 1000,
       "elo": 1340,
-      "reason": "Keep 1340: four equal things in three kinds."
+      "reason": "1000 to 1340. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13149,9 +13147,9 @@
     "subject": "algebra",
     "verification": "By computer: 7.",
     "ratingReview": {
-      "previous": 1450,
+      "previous": 1000,
       "elo": 1450,
-      "reason": "Keep 1450: a cycle of six with the sum 0."
+      "reason": "1000 to 1450. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13180,9 +13178,9 @@
     "subject": "combinatorics",
     "verification": "By hand: 128 - 2.",
     "ratingReview": {
-      "previous": 1330,
+      "previous": 1100,
       "elo": 1330,
-      "reason": "Keep 1330: two choices for each tourist."
+      "reason": "1100 to 1330. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13198,9 +13196,9 @@
     "subject": "algebra",
     "verification": "By hand: 1, 6, 17 have the sum 24.",
     "ratingReview": {
-      "previous": 1220,
+      "previous": 1100,
       "elo": 1220,
-      "reason": "Keep 1220: three numbers around their mean."
+      "reason": "1100 to 1220. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13229,9 +13227,9 @@
     "subject": "geometry",
     "verification": "By hand in two ways: triangle ABC has 9 root 3, and CDM has the same base and half the height.",
     "ratingReview": {
-      "previous": 1370,
+      "previous": 1300,
       "elo": 1370,
-      "reason": "Keep 1370: an area with one angle."
+      "reason": "1300 to 1370. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13247,9 +13245,9 @@
     "subject": "combinatorics",
     "verification": "By hand and by a computer simulation: 0.75.",
     "ratingReview": {
-      "previous": 1850,
+      "previous": 1600,
       "elo": 1850,
-      "reason": "Keep 1850: four equal chances out of eight signs."
+      "reason": "1600 to 1850. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13265,9 +13263,9 @@
     "subject": "algebra",
     "verification": "By hand: 2, 3, 4 for x = 3 and 2, 4, 6 for x = 17.",
     "ratingReview": {
-      "previous": 1900,
+      "previous": 1300,
       "elo": 1900,
-      "reason": "Keep 1900: three cases for the median."
+      "reason": "1300 to 1900. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13283,9 +13281,9 @@
     "subject": "geometry",
     "verification": "By hand: 12 - 60/11 = 72/11 and 72/11 over 30/11 = 12/5.",
     "ratingReview": {
-      "previous": 1680,
+      "previous": 1500,
       "elo": 1680,
-      "reason": "Keep 1680: a small cone above the cylinder."
+      "reason": "1500 to 1680. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13301,9 +13299,9 @@
     "subject": "algebra",
     "verification": "By hand and with x = 1/2: u = 13/14, and ln 27 = 3 ln 3.",
     "ratingReview": {
-      "previous": 1750,
+      "previous": 1400,
       "elo": 1750,
-      "reason": "Keep 1750: two cubes in one fraction."
+      "reason": "1400 to 1750. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13319,9 +13317,9 @@
     "subject": "geometry",
     "verification": "By a numerical integral: 1.904.",
     "ratingReview": {
-      "previous": 1900,
+      "previous": 1700,
       "elo": 1900,
-      "reason": "Keep 1900: a sector and two thin pieces."
+      "reason": "1700 to 1900. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13363,10 +13361,9 @@
       "https://mbmt.mbhs.edu/archive/2024/godel/algebra/problems.pdf"
     ],
     "ratingReview": {
-      "judged": false,
-      "previous": 1850,
+      "previous": 1200,
       "elo": 1850,
-      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+      "reason": "1200 to 1850. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13385,10 +13382,9 @@
       "https://mbmt.mbhs.edu/archive/2019/leibniz/algebra/solutions.pdf"
     ],
     "ratingReview": {
-      "judged": false,
-      "previous": 2250,
+      "previous": 1700,
       "elo": 2250,
-      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+      "reason": "1700 to 2250. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13514,10 +13510,9 @@
       "https://berkeley.mt/archives/bmmt-2021/individual-problems.pdf"
     ],
     "ratingReview": {
-      "judged": false,
-      "previous": 950,
+      "previous": 150,
       "elo": 950,
-      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+      "reason": "150 to 950. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13537,10 +13532,9 @@
       "https://berkeley.mt/archives/bmmt-2013/IF2013.pdf"
     ],
     "ratingReview": {
-      "judged": false,
-      "previous": 1000,
+      "previous": 200,
       "elo": 1000,
-      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+      "reason": "200 to 1000. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13560,10 +13554,9 @@
       "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf"
     ],
     "ratingReview": {
-      "judged": false,
-      "previous": 1150,
+      "previous": 400,
       "elo": 1150,
-      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+      "reason": "400 to 1150. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13605,10 +13598,9 @@
       "https://berkeley.mt/archives/bmmt-2015/IF2015.pdf"
     ],
     "ratingReview": {
-      "judged": false,
-      "previous": 1660,
+      "previous": 600,
       "elo": 1660,
-      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+      "reason": "600 to 1660. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13628,10 +13620,9 @@
       "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/english-exam-2016.pdf"
     ],
     "ratingReview": {
-      "judged": false,
-      "previous": 920,
+      "previous": 300,
       "elo": 920,
-      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+      "reason": "300 to 920. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13666,10 +13657,9 @@
       "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2019-v2.pdf"
     ],
     "ratingReview": {
-      "judged": false,
-      "previous": 1050,
+      "previous": 400,
       "elo": 1050,
-      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+      "reason": "400 to 1050. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
@@ -13715,9 +13705,9 @@
     "subject": "algebra",
     "verification": "By hand: the plan takes 2.5 + 4/3 hours and the motorcycle rides 345 km, also 3.83 hours; the lower bound gives the same value.",
     "ratingReview": {
-      "previous": 2050,
+      "previous": 900,
       "elo": 2050,
-      "reason": "Keep 2050: a plan to find and equal times to set up."
+      "reason": "900 to 2050. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     },
     "steps": {
       "solved": "done",
