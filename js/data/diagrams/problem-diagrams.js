@@ -13699,4 +13699,25 @@
     const A = [0, 0], B = [0, 5], C = [12, 0], M = mid(B, C);
     return planeFig({ pts: { A, B, C, M }, circles: [[M, 6.5, FNT, 1.6]], polys: [["A B C", DIM, ACCS]], segs: [["A", "M", GLD, 1.9]], right: [["A", "B", "C"]], mark: ["M"], place: { A: [-10, 13], B: [-11, -4], C: [11, 13], M: [6, -10] }, lens: [["A", "B", "5", 1, 11], ["A", "C", "12", -1, 13]], cap: "M is the center of the circle through A, B and C.", ok: eq(dist(A, M), 6.5) }, 340, 340, 24);
   })();
+
+  PROB["2012-columbus-state-tournament-15"] = (() => {
+    const O = [0, 0], A = onC(O, 5, 212), B = onC(O, 5, 328), C = onC(O, 5, 42), D = onC(O, 5, 138);
+    return planeFig({ pts: { A, B, C, D }, circles: [[O, 5, FNT, 1.6]], polys: [["A B C D", DIM, ACCS]], segs: [["A", "D", GLD, 2.4], ["B", "C", GLD, 2.4], ["B", "D", ACC, 1.7, "5 4"]], place: { A: [-10, 13], B: [10, 13], C: [10, -6], D: [-10, -6] }, cap: "Equal arcs over AD and BC make the two angles at the diagonal BD equal.", ok: eq(dist(A, D), dist(B, C)) }, 320, 330, 24);
+  })();
+  PROB["2012-columbus-state-tournament-26"] = (() => {
+    const O = [0, 0], A = [1, 0], B = onC(O, 1, 30), H = [Math.sqrt(3) / 2, 0], g = Array.from({ length: 12 }, (_, i) => onC(O, 1, 30 * i));
+    return planeFig({ pts: { O, A, B, H }, circles: [[O, 1, FNT, 1.4]], polys: [["O A B", DIM, ACCS]], segs: [["B", "H", GLD, 1.9]], right: [["H", "O", "B"]], more: at => [pline([...g, g[0]].map(at), ACC, 1.8)], place: { O: [-10, 5], A: [11, 5], B: [11, -5], H: [-2, 14] }, lens: [["O", "B", "1", 1, 10], ["B", "H", "1/2", 1, 15]], cap: "A side of the regular polygon with 12 sides", ok: eq(dist(A, B) ** 2, 2 - Math.sqrt(3)) }, 350, 360, 24);
+  })();
+  PROB["2010-columbus-state-tournament-25"] = (() => {
+    const C = [0, 0], A = [4, 0], B = [0, 3], M = mid(C, A), N = mid(C, B), P = mid(A, B);
+    return planeFig({ pts: { A, B, C, M, N, P }, polys: [["A B C", DIM, ACCS]], segs: [["B", "M", ACC, 1.8], ["A", "N", GLD, 1.8], ["C", "P", FNT, 1.8]], right: [["C", "A", "B"]], place: { A: [11, 5], B: [-4, -10], C: [-10, 10], M: [0, 16], N: [-13, 0], P: [10, -8] }, lens: [["C", "A", "4", -1, 32], ["C", "B", "3", 1, 30], ["B", "P", "5", 1, 16]], cap: "The three medians of the triangle with the sides 3, 4 and 5", ok: eq(dist(B, M) ** 2 + dist(A, N) ** 2 + dist(C, P) ** 2, 37.5) }, 380, 330, 24);
+  })();
+  PROB["2010-columbus-state-tournament-38"] = (() => {
+    const A = [0, 0], B = [23.1, 0], C = onC(A, 13.5, 60), K = onC(A, 9.6, 60);
+    return planeFig({ pts: { A, B, C, K }, polys: [["A B C", DIM, ACCS]], segs: [["B", "K", GLD, 1.8, "5 4"]], names: { K: "C′" }, place: { A: [-10, 10], B: [10, 10], C: [-2, -10], K: [-12, -4] }, lens: [["A", "B", "2310", -1, 14], ["C", "B", "2010", -1, 18]], cap: "Two triangles have the given sides and angle. Only ABC is acute.", ok: eq(dist(B, C), 20.1) && eq(dist(B, K), 20.1) }, 400, 300, 24);
+  })();
+  PROB["2010-columbus-state-tournament-44"] = (() => {
+    const B = [0, 0], C = [10, 0], A = [3.4, 7], M = mid(B, C), D = mid(A, M), N = lineInt(B, D, A, C), K = mid(N, C);
+    return planeFig({ pts: { A, B, C, M, D, N, K }, polys: [["A B C", DIM, ACCS]], segs: [["A", "M", DIM, 1.6], ["B", "N", ACC, 1.9], ["M", "K", GLD, 1.9, "5 4"]], place: { A: [-2, -10], B: [-10, 9], C: [10, 9], M: [0, 15], D: [-9, -9], N: [11, -6], K: [11, -6] }, cap: "MK is parallel to BN: it is half of BN and twice DN.", ok: eq(dist(D, N) * 3, dist(D, B)) && eq(dist(M, K) * 2, dist(B, N)) }, 380, 310, 24);
+  })();
 })();
