@@ -5023,10 +5023,7 @@
   },
   "2020-columbus-state-tournament-39": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "Found while selecting problems for A2.19. cot 3x = tan(π/2 − 3x), and tangents agree exactly when their angles differ by a multiple of π, so x/2 = π/2 − 3x + kπ, that is x = (2k+1)π/7. In [0, 2π] this gives k = 0, …, 6, seven values, but at x = π (k = 3) tan(π/2) and cot 3π are both undefined. The other six make both sides defined and equal (checked numerically to 1e-12), so the count is 6, choice (d); the stored (e) counts x = π. Cross-multiplying, sin(x/2) sin 3x = cos(x/2) cos 3x, i.e. cos(7x/2) = 0, gives the same seven candidates and the same exclusion. The route is a cofunction reduction, not a double angle, so the card is Reduction Formulas.",
+    "verification": "Checked by hand: x = π is the only one of the seven values where a side is not defined.",
     "sources": [
       "https://www.columbusstate.edu/math/_docs/tournament/2020-individual-exam.pdf"
     ],
@@ -5034,6 +5031,15 @@
       "previous": 1400,
       "elo": 1400,
       "reason": "Unchanged. One cofunction rewrite and a count of an arithmetic progression, with one trap (a point where both sides are undefined), at the level of the 1400 anchors."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2012-chmmc-fall-individual-6": {
@@ -12102,11 +12108,21 @@
   },
   "2014-columbus-state-tournament-1": {
     "subject": "number theory",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "2*19*53 = 2014 and 2^3 = 8.",
-    "sources": []
+    "verification": "Checked by hand: 1, 2, 19, 38, 53, 106, 1007, 2014.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 980,
+      "elo": 980,
+      "reason": "Keep 980: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
   },
   "2014-utah-state-math-contest-junior-20": {
     "subject": "algebra",
@@ -13010,15 +13026,20 @@
   },
   "2017-columbus-state-tournament-34": {
     "subject": "algebra",
-    "mathVerified": true,
-    "cardsReviewed": true,
-    "followUpsReviewed": true,
-    "verification": "x² − x − 2 = 0 and x > 0 give x = 2 (B).",
-    "sources": [],
+    "verification": "Checked by hand: √(2 + 2) = 2.",
     "ratingReview": {
       "previous": 800,
       "elo": 1350,
       "reason": "800 to 1350. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2008-columbus-state-tournament-33": {
@@ -200694,6 +200715,3372 @@
     "sources": [
       "https://www.lehigh.edu/~dmd1/hstest09v2.pdf"
     ]
+  },
+  "2020-columbus-state-tournament-1": {
+    "subject": "number theory",
+    "verification": "A computer counted: 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1130,
+      "elo": 1130,
+      "reason": "Keep 1130: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand with a = −1, 1 and −5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-3": {
+    "subject": "number theory",
+    "verification": "A computer counted: 503 and 200.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 2021 = 4 · 505 + 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand with m = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-6": {
+    "subject": "number theory",
+    "verification": "A computer tested n from −3000 to 3000: no prime.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-9": {
+    "subject": "algebra",
+    "verification": "A computer calculated with the roots: 1.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-10": {
+    "subject": "combinatorics",
+    "verification": "A computer compared the sets: 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-14": {
+    "subject": "geometry",
+    "verification": "Checked by hand: f(6) = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1990,
+      "reason": "Keep 1990: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-16": {
+    "subject": "algebra",
+    "verification": "Checked by hand: (6057 − 4040)/2019 = 2017/2019.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-17": {
+    "subject": "number theory",
+    "verification": "A computer listed all pairs with the difference 2020: none fits.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-20": {
+    "subject": "geometry",
+    "verification": "A computer tested all n: 66.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: Only the formula for the number of diagonals is needed"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-23": {
+    "subject": "algebra",
+    "verification": "Checked by hand with 8, 6 and 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-24": {
+    "subject": "algebra",
+    "verification": "Checked by hand with (x + 1)/(x − 1).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-25": {
+    "subject": "algebra",
+    "verification": "A computer calculated all steps: 1/12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-26": {
+    "subject": "number theory",
+    "verification": "A computer calculated the block: it ends in 421.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1990,
+      "reason": "Keep 1990: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-27": {
+    "subject": "number theory",
+    "verification": "A computer added all 120 numbers.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-29": {
+    "subject": "number theory",
+    "verification": "A computer went through all 2020 steps: 10 balls.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-30": {
+    "subject": "geometry",
+    "verification": "A computer tested all legs up to 119: only 51 of the choices.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: The sides are found by calculation"
+    },
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1990,
+      "reason": "Keep 1990: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-31": {
+    "subject": "algebra",
+    "verification": "Checked by hand with a = b = c = 1 and one other triple.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-32": {
+    "subject": "algebra",
+    "verification": "A computer tested values of x: the minimum is −4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1990,
+      "reason": "Keep 1990: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-34": {
+    "subject": "number theory",
+    "verification": "A computer tested all triples of primes up to 3000: only 2, 3, 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2240,
+      "reason": "Keep 2240: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-38": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 2020 · 2021 is a multiple of 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2170,
+      "elo": 2170,
+      "reason": "Keep 2170: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-42": {
+    "subject": "number theory",
+    "verification": "A computer tested the four sums: all are prime.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-44": {
+    "subject": "number theory",
+    "verification": "A computer tested all pairs: (16, 42) and (24, 38).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2020-columbus-state-tournament-46": {
+    "subject": "geometry",
+    "verification": "Checked by hand: both ratios fit with 8 and 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: (5/4)² − (3/4)² = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-2": {
+    "subject": "number theory",
+    "verification": "A computer tested all two-digit numbers: 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 11 + 13 = 24 and 11 · 13 = 143.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-5": {
+    "subject": "number theory",
+    "verification": "A computer factored the number: 2, 3, 7, 31.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-6": {
+    "subject": "algebra",
+    "verification": "A computer did the division: x − 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-8": {
+    "subject": "number theory",
+    "verification": "A computer calculated the block: it ends in 567.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-10": {
+    "subject": "algebra",
+    "verification": "A computer divided the polynomials: 5t² + 6t + 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-12": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the start 0.1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-13": {
+    "subject": "algebra",
+    "verification": "Checked by hand by multiplying out.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-15": {
+    "subject": "algebra",
+    "verification": "A computer multiplied out: 5 and −4425.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-19": {
+    "subject": "geometry",
+    "verification": "Checked by hand: of all pairs among the five numbers only 2 + 14 and 5 + 11 have equal sums.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1990,
+      "reason": "Keep 1990: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-20": {
+    "subject": "number theory",
+    "verification": "A computer tested all N below 500 with 6 divisors: N = 18, missing 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-24": {
+    "subject": "algebra",
+    "verification": "A computer calculated f(1009) = 1,020,100 = 1010².",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1990,
+      "reason": "Keep 1990: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-25": {
+    "subject": "algebra",
+    "verification": "A computer tested x from −4 to 4: the minimum is 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-26": {
+    "subject": "algebra",
+    "verification": "A computer calculated the steps: after four steps 1.1180 = (2φ − 1)/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2170,
+      "elo": 2170,
+      "reason": "Keep 2170: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-27": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 1 + 673 · 3 = 2020.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2170,
+      "elo": 2170,
+      "reason": "Keep 2170: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-29": {
+    "subject": "number theory",
+    "verification": "A computer tested x from 1 to 11: 7 solutions.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-30": {
+    "subject": "algebra",
+    "verification": "A computer tested values of u: the minimum is about 17.944 = 9 + 4√5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2170,
+      "elo": 2170,
+      "reason": "Keep 2170: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-35": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 2 + 2 + 8 = 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-38": {
+    "subject": "number theory",
+    "verification": "A computer tested all pairs from −60 to 60: 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-42": {
+    "subject": "number theory",
+    "verification": "A computer found n = 2593, 12,097 and 81,217 up to 1,100,000; the fourth is 2 · 1007² + 2015.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-43": {
+    "subject": "number theory",
+    "verification": "A computer tested size and parity: 65.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-44": {
+    "subject": "algebra",
+    "verification": "A computer added all terms: about 2019.9995.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1990,
+      "reason": "Keep 1990: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-46": {
+    "subject": "number theory",
+    "verification": "A computer tested y below 200 and z below 400: only 5, 49, 97.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2170,
+      "elo": 2170,
+      "reason": "Keep 2170: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2019-columbus-state-tournament-49": {
+    "subject": "geometry",
+    "verification": "Checked by hand: (54 − 42)(54 − 36) = 216 = 4 · 54.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2170,
+      "elo": 2170,
+      "reason": "Keep 2170: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-5": {
+    "subject": "algebra",
+    "verification": "A computer divided the numbers: 155 + 776i.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-6": {
+    "subject": "number theory",
+    "verification": "A computer tested all n: 9 is the largest.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-7": {
+    "subject": "number theory",
+    "verification": "A computer tested all triples up to 59: (4, 3, 2) and (5, 3, 2).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-8": {
+    "subject": "number theory",
+    "verification": "Checked by hand with 99.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-9": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = y = −1/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-10": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 4 + 8 = 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-11": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 3 and y = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-12": {
+    "subject": "number theory",
+    "verification": "A computer tested all triples of primes up to 60: only 2, 3, 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-14": {
+    "subject": "number theory",
+    "verification": "A computer tested all four-digit numbers: only 5184.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-15": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 1 + 5/21 = 26/21.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-16": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: the four probabilities add up to 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-17": {
+    "subject": "number theory",
+    "verification": "A computer tested all 24 orders: 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-19": {
+    "subject": "number theory",
+    "verification": "A computer tested all legs up to 59: only 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-21": {
+    "subject": "number theory",
+    "verification": "A computer counted the divisors of 2018²: 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-22": {
+    "subject": "number theory",
+    "verification": "A computer calculated: 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-26": {
+    "subject": "algebra",
+    "verification": "Checked by hand: f(4) = 10 in two ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-27": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = y = z = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-29": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the area: 939,120 in two ways.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-30": {
+    "subject": "algebra",
+    "verification": "A computer multiplied the values: 2017!.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-33": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-34": {
+    "subject": "algebra",
+    "verification": "Checked by hand: both ends are reached.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-36": {
+    "subject": "geometry",
+    "verification": "A computer tested x from 0 to 19: 5 points.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: The points are found by steps along the line"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-37": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 1 + 1 + 1 = 3 for the diagonal.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: One diagonal connects the three solids"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-38": {
+    "subject": "algebra",
+    "verification": "Checked by hand: both ends are reached.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-39": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 1/5 is more than 21/110.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: The solution uses only the lengths of the sides"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-42": {
+    "subject": "number theory",
+    "verification": "A computer tested the powers 1, 2, 4 and 8 in place of 2²⁰¹⁸: 8 solutions each time.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2240,
+      "reason": "Keep 2240: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-43": {
+    "subject": "number theory",
+    "verification": "A computer tested all n below 3000: only 45.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2018-columbus-state-tournament-50": {
+    "subject": "algebra",
+    "verification": "A computer counted the numbers π/4 + kπ/2 up to 2018: 1285.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2240,
+      "reason": "Keep 2240: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 4 · 504 = 2016.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 980,
+      "elo": 980,
+      "reason": "Keep 980: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-6": {
+    "subject": "algebra",
+    "verification": "A computer solved the equation: −2/3 and 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-8": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 2 · 9 = 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1130,
+      "elo": 1130,
+      "reason": "Keep 1130: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-10": {
+    "subject": "algebra",
+    "verification": "Checked by hand with a = −2017 and b = 2017.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-11": {
+    "subject": "algebra",
+    "verification": "Checked by hand: x² − 2x + 4 has these roots.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-14": {
+    "subject": "algebra",
+    "verification": "A computer multiplied out: 4x² + 8x + 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-15": {
+    "subject": "algebra",
+    "verification": "Checked by hand with s = 2 and t = 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-16": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 2017 − 2 = 2015.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-18": {
+    "subject": "algebra",
+    "verification": "Checked by hand by multiplying out.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-19": {
+    "subject": "algebra",
+    "verification": "A computer tested both values of a.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-24": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: 15 · 4 = 60.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-25": {
+    "subject": "geometry",
+    "verification": "Checked by hand with θ = 0 and θ = 90°.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: The task is to rewrite an equation"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-29": {
+    "subject": "algebra",
+    "verification": "Checked by hand with m = 0 and m = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-31": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = −1 and x = 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-36": {
+    "subject": "algebra",
+    "verification": "A computer calculated: 0.25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-40": {
+    "subject": "geometry",
+    "verification": "Checked by hand with θ = 45°.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: The equation alone gives the answer"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-42": {
+    "subject": "algebra",
+    "verification": "Checked by hand with a = b = c = d = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-44": {
+    "subject": "algebra",
+    "verification": "Checked by hand with a = b = 3 and c = d = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-45": {
+    "subject": "number theory",
+    "verification": "A computer calculated: 80.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-47": {
+    "subject": "algebra",
+    "verification": "Checked by hand with 16 and 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1990,
+      "reason": "Keep 1990: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2017-columbus-state-tournament-50": {
+    "subject": "number theory",
+    "verification": "A computer tested all triples: only 2, 4, 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2240,
+      "reason": "Keep 2240: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand at both ends.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand with k = 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 820,
+      "elo": 820,
+      "reason": "Keep 820: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-11": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 1 and x = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 980,
+      "elo": 980,
+      "reason": "Keep 980: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-13": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the exponent 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1130,
+      "elo": 1130,
+      "reason": "Keep 1130: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-15": {
+    "subject": "algebra",
+    "verification": "Checked by hand by multiplying out.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-18": {
+    "subject": "algebra",
+    "verification": "Checked by hand by inserting both values.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-21": {
+    "subject": "algebra",
+    "verification": "Checked by hand for f(1) and f(2).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-22": {
+    "subject": "number theory",
+    "verification": "A computer tested all pairs up to 59: 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-23": {
+    "subject": "algebra",
+    "verification": "Checked by hand with a = 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-24": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 0, 1 and 1.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-26": {
+    "subject": "algebra",
+    "verification": "Checked by hand: (x + 2)(x − 1)² = x³ − 3x + 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-29": {
+    "subject": "algebra",
+    "verification": "A computer calculated the bracket: −1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-32": {
+    "subject": "algebra",
+    "verification": "Checked by hand with a = 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-34": {
+    "subject": "algebra",
+    "verification": "Checked by hand: x − 1 and y − 1 are opposite numbers.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-37": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 0, 1/4 and 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-39": {
+    "subject": "algebra",
+    "verification": "Checked by hand with f(x) = 2x + 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-41": {
+    "subject": "algebra",
+    "verification": "A computer tested 101 angles: 2 cos θ.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-43": {
+    "subject": "algebra",
+    "verification": "A computer tested values of x: from 0 to 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-columbus-state-tournament-48": {
+    "subject": "geometry",
+    "verification": "Checked by hand with x = 3/2 and y = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-2": {
+    "subject": "algebra",
+    "verification": "A computer tested all factorizations: only 5, 13, 31.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the example.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-4": {
+    "subject": "number theory",
+    "verification": "A computer tested: 16, 32 and 128 divide it, 256 and 512 do not.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-5": {
+    "subject": "number theory",
+    "verification": "A computer listed the pairs: 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand with 1 and 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-10": {
+    "subject": "number theory",
+    "verification": "A computer counted: 1007.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-11": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all six arrangements: only this one works.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-13": {
+    "subject": "number theory",
+    "verification": "A computer calculated: 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-16": {
+    "subject": "algebra",
+    "verification": "Checked by hand with two lengths.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-18": {
+    "subject": "algebra",
+    "verification": "Checked by hand with a/b = (3 + √5)/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-19": {
+    "subject": "algebra",
+    "verification": "Checked by hand: (3 − 2√2)² = 17 − 12√2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-21": {
+    "subject": "algebra",
+    "verification": "Checked by hand with c = 1 and c = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-26": {
+    "subject": "geometry",
+    "verification": "A computer went around the ellipse and found 2 points.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-33": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand in two ways: 75 outfits.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-34": {
+    "subject": "combinatorics",
+    "verification": "A computer calculated: 220 − 10 = 210.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-41": {
+    "subject": "algebra",
+    "verification": "Checked by hand with θ = 210°.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-42": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = −1, 0 and 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-45": {
+    "subject": "algebra",
+    "verification": "A computer tested all prices in cents: 18.50.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-46": {
+    "subject": "algebra",
+    "verification": "A computer calculated: −1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2015-columbus-state-tournament-50": {
+    "subject": "geometry",
+    "verification": "A computer calculated: √(2 − 2 cos 135°) = √(2 + √2).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2170,
+      "elo": 2170,
+      "reason": "Keep 2170: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-2": {
+    "subject": "number theory",
+    "verification": "A computer tested all two-digit numbers: 15 and 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1130,
+      "elo": 1130,
+      "reason": "Keep 1130: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 5/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 820,
+      "elo": 820,
+      "reason": "Keep 820: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-7": {
+    "subject": "number theory",
+    "verification": "A computer counted: 81.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1130,
+      "elo": 1130,
+      "reason": "Keep 1130: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 6.70 · 0.30 is about 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 980,
+      "elo": 980,
+      "reason": "Keep 980: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-9": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 1000 and 99 do not have three digits.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-10": {
+    "subject": "algebra",
+    "verification": "Checked by hand with 14 and −7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-11": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: b goes from 10 to 50.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-14": {
+    "subject": "number theory",
+    "verification": "A computer calculated: 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-15": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the picture: 16 + 9 = 25.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-16": {
+    "subject": "algebra",
+    "verification": "Checked by hand with a = 1 and b = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1260,
+      "elo": 1260,
+      "reason": "Keep 1260: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-22": {
+    "subject": "algebra",
+    "verification": "Checked by hand with a = −1 and b = 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-25": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 65 · 48 = 3120.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-26": {
+    "subject": "algebra",
+    "verification": "Checked by hand with n = 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-29": {
+    "subject": "geometry",
+    "verification": "Checked by hand with coordinates: the midpoint (2.5, 6) has the distance 6.5 from the right angle.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-30": {
+    "subject": "number theory",
+    "verification": "A computer tested n from −50 to 50: −7, −5, 5, 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-31": {
+    "subject": "number theory",
+    "verification": "A computer tested all k: only 50.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-32": {
+    "subject": "geometry",
+    "verification": "A computer counted the points: 1, 4, 10 and 109.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-36": {
+    "subject": "number theory",
+    "verification": "A computer tested n up to 59: only 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-39": {
+    "subject": "algebra",
+    "verification": "A computer multiplied out: −1 and −2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-40": {
+    "subject": "number theory",
+    "verification": "A computer tested z up to 59: always neighbors.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-42": {
+    "subject": "algebra",
+    "verification": "Checked by hand with a = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-43": {
+    "subject": "number theory",
+    "verification": "A computer multiplied all 21 factors: 20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-45": {
+    "subject": "algebra",
+    "verification": "A computer added 100 terms: both sides are equal.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-46": {
+    "subject": "algebra",
+    "verification": "Checked by hand with 1, −1/2 and −2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-47": {
+    "subject": "number theory",
+    "verification": "A computer tested all legs: only 1710 and 1064.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-49": {
+    "subject": "geometry",
+    "verification": "A computer checked with the Law of Cosines that the angle at B is 60°.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2240,
+      "reason": "Keep 2240: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-columbus-state-tournament-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand with c = 0, 1 and 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-columbus-state-tournament-6": {
+    "subject": "algebra",
+    "verification": "A computer compared the decimals: 1.13969 on both sides.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-columbus-state-tournament-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 1 − 2 = −1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-columbus-state-tournament-11": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand with n = 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-columbus-state-tournament-14": {
+    "subject": "algebra",
+    "verification": "Checked by hand with two fractions.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-columbus-state-tournament-17": {
+    "subject": "algebra",
+    "verification": "Checked by hand with both triples.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-columbus-state-tournament-21": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = −1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-columbus-state-tournament-22": {
+    "subject": "number theory",
+    "verification": "A computer tested all digits: only a = 3 and b = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-columbus-state-tournament-23": {
+    "subject": "number theory",
+    "verification": "A computer calculated: 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-columbus-state-tournament-24": {
+    "subject": "number theory",
+    "verification": "A computer calculated: 5400/360 = 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-columbus-state-tournament-26": {
+    "subject": "algebra",
+    "verification": "A computer multiplied all factors: 0.70711.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-columbus-state-tournament-27": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-columbus-state-tournament-30": {
+    "subject": "algebra",
+    "verification": "A computer added the squares: 85,339.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-columbus-state-tournament-32": {
+    "subject": "algebra",
+    "verification": "A computer added the fractions: 20.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-columbus-state-tournament-34": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand with the equilateral triangle.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-columbus-state-tournament-35": {
+    "subject": "number theory",
+    "verification": "A computer tested all pairs: (43, 2) and (2, 7).",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-columbus-state-tournament-37": {
+    "subject": "geometry",
+    "verification": "Checked by hand with both nets: 549 is less than 585.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2013-columbus-state-tournament-39": {
+    "subject": "algebra",
+    "verification": "Checked by hand: both ends are reached.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1990,
+      "reason": "Keep 1990: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2004-columbus-state-tournament-2": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand by listing the 8 results.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 980,
+      "elo": 980,
+      "reason": "Keep 980: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2004-columbus-state-tournament-28": {
+    "subject": "algebra",
+    "verification": "Checked by hand: the solutions are 2, 4 and 6.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1580,
+      "elo": 1580,
+      "reason": "Keep 1580: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2014-columbus-state-tournament-21": {
+    "subject": "number theory",
+    "verification": "A computer tested n from 0 to 99: 0, 3, 6, 12, 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
   },
   "2009-lehigh-math-contest-25": {
     "subject": "number theory",

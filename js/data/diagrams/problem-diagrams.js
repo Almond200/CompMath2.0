@@ -13660,4 +13660,20 @@
     const O = [0, 0], P = [-5, 5], M = [1, 3], Q = [7, 1];
     return planeFig({ pts: { P, M, Q, O, a: [-0.7, -2.1], b: [2.6, 7.8], x: [-6, 0], y: [8, 0], u: [0, -2.1], v: [0, 7.8] }, quiet: ["a", "b", "x", "y", "u", "v", "O"], segs: [["x", "y", FNT, 1.4], ["u", "v", FNT, 1.4], ["a", "b", ACC, 2], ["P", "Q", GLD, 1.8]], right: [["M", "P", "b"]], mark: ["M"], names: { P: "P (−5, 5)", M: "(1, 3)", Q: "Q" }, place: { M: [26, -2], P: [10, -11], Q: [0, -10] }, cap: "The line y = 3x halves PQ at a right angle.", ok: eq(dist(P, M), dist(M, Q)) && eq(dist(P, O), dist(Q, O)) }, 400, 300, 24);
   })();
+
+  PROB["2020-columbus-state-tournament-14"] = (() => {
+    const f = x => x * x - 6 * x + 2, r7 = Math.sqrt(7), A = [3 - r7, 0], B = [3 + r7, 0], P = [0, 2], Q = [6, 2];
+    const k = (P[0] * P[0] + P[1] * P[1] - 6 * P[0] + 2) / (2 * P[1]), O = [3, k], R = dist(O, P), par = Array.from({ length: 61 }, (_, i) => { const x = -0.35 + i * 6.7 / 60; return [x, f(x)]; });
+    return planeFig({ pts: { A, B, P, Q, a: [-1.4, 0], b: [7.6, 0], c: [0, -7.4], d: [0, 6.8], u: [3, -7.4], v: [3, 6.8] }, quiet: ["A", "B", "a", "b", "c", "d", "u", "v"], circles: [[O, R, ACC, 1.8]], segs: [["a", "b", FNT, 1.4], ["c", "d", FNT, 1.4], ["u", "v", GLD, 1.6, "5 4"]], more: at => [pline(par.map(at), DIM, 2), dot(at(A), DIM, 3), dot(at(B), DIM, 3)], mark: ["Q"], names: { P: "(0, 2)", Q: "(6, 2)" }, place: { P: [-22, -4], Q: [24, -4] }, cap: "Both curves are symmetric to the dashed line x = 3.", ok: eq(dist(O, A), R) && eq(dist(O, Q), R) && eq(f(6), 2) }, 330, 400, 22);
+  })();
+  PROB["2015-columbus-state-tournament-26"] = (() => {
+    const A = [4, 0], B = [0, 3], el = Array.from({ length: 73 }, (_, i) => [4 * Math.cos(i * Math.PI / 36), 3 * Math.sin(i * Math.PI / 36)]);
+    const line = (n, x1, x2) => [[x1, (n - 3 * x1) / 4], [x2, (n - 3 * x2) / 4]], [a, b] = line(20, 1.4, 5.6), [c, d] = line(4, -4.6, 5.4), [e, g] = line(12, -1, 5);
+    const s = Math.asin(1 / 3 / Math.SQRT2), hits = [s - Math.PI / 4, Math.PI - s - Math.PI / 4].map(t => [4 * Math.cos(t), 3 * Math.sin(t)]);
+    return planeFig({ pts: { A, B, P: hits[0], "P′": hits[1], a, b, c, d, e, g }, quiet: ["a", "b", "c", "d", "e", "g"], segs: [["e", "g", DIM, 1.8], ["a", "b", GLD, 1.8, "5 4"], ["c", "d", GLD, 1.8, "5 4"]], more: at => [pline(el.map(at), ACC, 2)], mark: ["P", "P′"], place: { A: [13, 5], B: [4, -10], P: [8, 15], "P′": [2, 21] }, cap: "The two dashed lines have the distance 8/5 from the line AB. Only one meets the ellipse.", ok: hits.every(h => eq(3 * h[0] + 4 * h[1], 4)) }, 420, 330, 22);
+  })();
+  PROB["2014-columbus-state-tournament-29"] = (() => {
+    const A = [0, 0], B = [0, 5], C = [12, 0], M = mid(B, C);
+    return planeFig({ pts: { A, B, C, M }, circles: [[M, 6.5, FNT, 1.6]], polys: [["A B C", DIM, ACCS]], segs: [["A", "M", GLD, 1.9]], right: [["A", "B", "C"]], mark: ["M"], place: { A: [-10, 13], B: [-11, -4], C: [11, 13], M: [6, -10] }, lens: [["A", "B", "5", 1, 11], ["A", "C", "12", -1, 13]], cap: "M is the center of the circle through A, B and C.", ok: eq(dist(A, M), 6.5) }, 340, 340, 24);
+  })();
 })();
