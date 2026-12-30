@@ -11699,6 +11699,51 @@
     return planeFig({ pts: { A, B, C, D }, polys: [["A B C", DIM, ACCS]], segs: [["C", "D", ACC, 1.8]], right: [["A", "B", "C", 11]], arcs: [["C", "A", "D", 34, ""], ["C", "D", "B", 42, ""]], place: { A: [-11, 10], B: [12, 10], C: [-11, -8], D: [0, 17] }, cap: "The two angles at C are equal.", ok: true }, 360, 360);
   })();
 
+  // ---- UMD 2016 to 2022 from the textbooks ----
+
+  PROB["2021-umd-hsmc-part-i-21"] = (() => {
+    const C = [0, 0], A = onC(C, 10, 30), e = [15, 0];
+    return planeFig({ pts: { A, C, e }, quiet: ["e"], segs: [["C", "e", DIM, 2], ["C", "A", DIM, 2]], lens: [["C", "A", "10", -1, 14]], arcs: [["C", "e", "A", 34, "30°"]], place: { C: [-11, 10], A: [0, -12] }, cap: "B is on the ray to the right, at the distance c from A.", ok: true }, 420, 260);
+  })();
+
+  PROB["2021-umd-hsmc-part-i-25"] = (() => {
+    const O = [0, 0], a = Math.SQRT2, b = Math.sqrt(5), at0 = t => { const c = Math.cos(t), s = Math.sin(t), r = 1 / Math.sqrt(c * c / 2 + s * s / 5); return [r * c, r * s]; };
+    const pts = { O }, segs = [];
+    for (let k = 1; k <= 20; k++) { pts["A" + k] = at0((k - 1) * Math.PI / 10); segs.push(["O", "A" + k, FNT, 1.2]); }
+    const el = []; for (let i = 0; i < 180; i++) el.push([a * Math.cos(i * Math.PI / 90), b * Math.sin(i * Math.PI / 90)]);
+    return planeFig({ pts, quiet: Object.keys(pts), segs, more: at => [poly(el.map(at), DIM, 1.8, "none"), ...Object.keys(pts).filter(k => k !== "O").map(k => dot(at(pts[k]))), txt(add(at(pts.A1), [17, 5]), "A₁", undefined, 14), txt(add(at(pts.A2), [16, 0]), "A₂", undefined, 14), txt(add(at(pts.A20), [18, 8]), "A₂₀", undefined, 14)], cap: "Neighboring lines form angles of 18°.", ok: true }, 330, 440);
+  })();
+
+  PROB["2019-umd-hsmc-part-i-16"] = (() => {
+    const t = 2 - Math.sqrt(3), A = [0, 0], B = [1, 0], C = [1, 1], D = [0, 1], E = [1, t], F = [t, 1];
+    return planeFig({ pts: { A, B, C, D, E, F }, polys: [["A B C D", DIM, "none"], ["A E F", ACC, ACCS]], place: { A: [-11, 10], B: [11, 10], C: [11, -8], D: [-11, -8], E: [13, 0], F: [0, -12] }, cap: "", ok: eq(dist(A, E), dist(E, F)) }, 340, 340);
+  })();
+
+  PROB["2018-umd-hsmc-part-i-6"] = (() => {
+    const O = [0, 0], a = [-0.8, 0], b = [6.8, 0], c = [0, -0.8], d = [0, 9], P = [2, 3], Q = [2, 6], R = [4, 3], u = [2, -0.8], v = [2, 9], w = [-0.8, 3], x = [6.8, 3], y = [0, 9], z = [6, 0];
+    return planeFig({ pts: { a, b, c, d, P, Q, R, u, v, w, x, y, z }, quiet: ["a", "b", "c", "d", "P", "Q", "R", "u", "v", "w", "x", "y", "z"], polys: [["P Q R", ACC, ACCS]], segs: [["a", "b", FNT, 1.3], ["c", "d", FNT, 1.3], ["u", "v", DIM, 1.6], ["w", "x", DIM, 1.6], ["y", "z", DIM, 1.6]], more: at => [txt(add(at([2, 9]), [24, 4]), "x = 2", undefined, 14), txt(add(at([6.8, 3]), [-22, -9]), "y = 3", undefined, 14)], cap: "The slanted line is 2y + 3x = 18.", ok: true }, 360, 420);
+  })();
+
+  PROB["2018-umd-hsmc-part-i-13"] = (() => {
+    const O = [0, 0], A = [-6, 0], C = [7, 0], B = [0, -4], D = [0, 6];
+    return planeFig({ pts: { A, B, C, D, O }, polys: [["A B O", "none", ACCS], ["B C O", "none", GLDS], ["A B C D", DIM, "none"]], segs: [["A", "C", DIM, 1.5], ["B", "D", DIM, 1.5]], right: [["O", "C", "D", 10]], place: { A: [-12, 0], B: [0, 15], C: [12, 0], D: [0, -12], O: [-10, -9] }, more: at => [txt(at([-2, -1.35]), "12", undefined, 14), txt(at([2.3, -1.35]), "14", undefined, 14), txt(at([2.4, 1.8]), "21", undefined, 14)], cap: "The numbers are areas.", ok: true }, 380, 330);
+  })();
+
+  PROB["2018-umd-hsmc-part-i-15"] = (() => {
+    const A = [0, 0], B = onC(A, 1, 30), D = onC(A, 1, 120), C = add(B, D), l = [-1, 0], r = [1.4, 0];
+    return planeFig({ pts: { A, B, C, D, l, r }, quiet: ["l", "r"], polys: [["A B C D", DIM, ACCS]], segs: [["l", "r", DIM, 2]], arcs: [["A", "r", "B", 32, "30°"]], lens: [["A", "B", "1", -1, 13]], more: at => [txt(add(at(r), [-8, -9]), "ℓ", undefined, 14)], place: { A: [0, 17], B: [13, 4], C: [4, -12], D: [-12, 0] }, cap: "", ok: true }, 400, 290);
+  })();
+
+  PROB["2016-umd-hsmc-part-i-13"] = (() => {
+    const A = [0, 0], C = [6, 0], cx = 9 / 16 * 4, B = [cx, Math.sqrt(16 - cx * cx)];
+    return planeFig({ pts: { A, B, C }, polys: [["A B C", DIM, ACCS]], lens: [["A", "B", "4", -1, 13], ["B", "C", "5", -1, 13], ["A", "C", "6", 1, 14]], place: { A: [-11, 10], B: [0, -12], C: [12, 10] }, cap: "", ok: eq(dist(B, C), 5) }, 380, 280);
+  })();
+
+  PROB["2016-umd-hsmc-part-i-19"] = (() => {
+    const A = [3, 7], B = [0, 0], C = [10, 0], t = 0.27, M = [10 * t, 0], P = add(B, mul(sub(A, B), t)), Q = add(C, mul(sub(A, C), 1 - t));
+    return planeFig({ pts: { A, B, C, M, P, Q }, quiet: ["P", "Q"], polys: [["A P M Q", "none", ACCS], ["A B C", DIM, "none"]], segs: [["M", "P", ACC, 1.8], ["M", "Q", ACC, 1.8]], place: { A: [0, -12], B: [-11, 10], C: [12, 10], M: [0, 17] }, cap: "The blue lines are parallel to the sides.", ok: true }, 400, 330);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
