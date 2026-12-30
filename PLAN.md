@@ -56,6 +56,7 @@ What is next, in the owner's order:
 - ARML and ARML Local: all 92 problems, 2009 to 2019, 2026-12-29.
 - BmMT: all 116 problems, 2012 to 2025, 2026-12-29.
 - MBMT: all 225 problems, 2016 to 2026, 2026-12-30.
+- Calgary Junior: all 63 problems, 2004 to 2025, 2026-12-30.
 
 Ratings that look way off are listed in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md), for the owner; none is changed.
 
