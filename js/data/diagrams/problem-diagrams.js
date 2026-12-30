@@ -11744,6 +11744,40 @@
     return planeFig({ pts: { A, B, C, M, P, Q }, quiet: ["P", "Q"], polys: [["A P M Q", "none", ACCS], ["A B C", DIM, "none"]], segs: [["M", "P", ACC, 1.8], ["M", "Q", ACC, 1.8]], place: { A: [0, -12], B: [-11, 10], C: [12, 10], M: [0, 17] }, cap: "The blue lines are parallel to the sides.", ok: true }, 400, 330);
   })();
 
+  // ---- UMD 2011 to 2016 from the textbooks ----
+
+  PROB["2015-umd-hsmc-part-i-18"] = (() => {
+    const A = [0, 0], B = [8, 0], C = [2.8, 6.2], H = [2.8, 0];
+    return planeFig({ pts: { A, B, C, H }, polys: [["A B C", DIM, ACCS]], segs: [["C", "H", ACC, 1.8]], right: [["H", "B", "C", 10]], place: { A: [-11, 10], B: [12, 10], C: [0, -12], H: [0, 17] }, cap: "CH is at least half as long as AB.", ok: true }, 360, 330);
+  })();
+
+  PROB["2014-umd-hsmc-part-i-4"] = (() => {
+    const O = [0, 0], a = [-1.5, 0], b = [7.5, 0], c = [0, -2], d = [0, 6.2], P = [4, 3], Q = [2, 1], u = [-0.8, -1.8], v = [6.8, 5.8], l = [], r = [];
+    for (let i = 0; i <= 60; i++) { const s = Math.pow(4.2, 2 * i / 60 - 1); r.push([3 + s, 2 + 1 / s]); l.push([3 - s, 2 - 1 / s]); }
+    return planeFig({ pts: { a, b, c, d, u, v, P, Q }, quiet: ["a", "b", "c", "d", "u", "v", "P", "Q"], segs: [["a", "b", FNT, 1.3], ["c", "d", FNT, 1.3], ["u", "v", ACC, 1.8]], more: at => [`<path d="M ${l.map(at).join(" L ")}" fill="none" stroke="${DIM}" stroke-width="1.8"/>`, `<path d="M ${r.map(at).join(" L ")}" fill="none" stroke="${DIM}" stroke-width="1.8"/>`, dot(at(P)), dot(at(Q)), txt(add(at(v), [-42, 2]), "y = x − 1", undefined, 14)], cap: "The line meets the hyperbola in two points.", ok: true }, 400, 380);
+  })();
+
+  PROB["2014-umd-hsmc-part-i-12"] = (() => {
+    const A = [0, 0], B = [5, 0], C = [7, 1.8], D = [2, 1.8], T = [3.5, 0.9 + 3.54];
+    return planeFig({ pts: { A, B, C, D, T }, quiet: ["A", "B", "C", "D", "T"], polys: [["A B T", "none", ACCS], ["B C T", "none", ACCS]], segs: [["A", "B", DIM, 1.8], ["B", "C", DIM, 1.8], ["A", "D", FNT, 1.4, "5 4"], ["D", "C", FNT, 1.4, "5 4"], ["D", "T", FNT, 1.4, "5 4"], ["A", "T", DIM, 1.8], ["B", "T", DIM, 1.8], ["C", "T", DIM, 1.8]], lens: [["A", "B", "1", 1, 14]], cap: "All eight edges are 1 foot long.", ok: true }, 360, 270);
+  })();
+
+  PROB["2013-umd-hsmc-part-i-10"] = (() => {
+    const M = [7, 4], P = [3, 7], a = [-2.5, 0], b = [12.8, 0], c = [0, -2], d = [0, 11], u = [-2, 1 / 3], v = [5.7, 10.6];
+    return planeFig({ pts: { M, P, a, b, c, d, u, v }, quiet: ["a", "b", "c", "d", "u", "v", "M", "P"], segs: [["a", "b", FNT, 1.3], ["c", "d", FNT, 1.3], ["u", "v", ACC, 1.8], ["M", "P", DIM, 1.4, "5 4"]], circles: [[M, 5, DIM, 1.8, "none"]], more: at => [dot(at(M)), dot(at(P)), txt(add(at(M), [22, 16]), "(7, 4)", undefined, 14), txt(add(at(P), [-28, -4]), "(3, 7)", undefined, 14), txt(add(at(v), [12, 4]), "L", undefined, 14)], cap: "", ok: eq(dist(M, P), 5) }, 410, 370);
+  })();
+
+  PROB["2012-umd-hsmc-part-i-7"] = (() => {
+    const s = 1 / Math.sqrt(3), A = [-s, 0], B = [s, 0], C = [0, -1], a = [-1.05, 0], b = [1.05, 0], c = [0, -1.25], d = [0, 1], p = [];
+    for (let i = -30; i <= 30; i++) { const x = i / 30 * 0.8; p.push([x, 3 * x * x - 1]); }
+    return planeFig({ pts: { A, B, C, a, b, c, d }, quiet: ["a", "b", "c", "d", "A", "B", "C"], segs: [["a", "b", FNT, 1.3], ["c", "d", FNT, 1.3]], polys: [["A B C", ACC, ACCS]], more: at => [`<path d="M ${p.map(at).join(" L ")}" fill="none" stroke="${DIM}" stroke-width="1.8"/>`, dot(at(A)), dot(at(B)), dot(at(C)), txt(add(at(C), [18, 12]), "−1", undefined, 14)], cap: "", ok: true }, 330, 350);
+  })();
+
+  PROB["2011-umd-hsmc-part-i-6"] = (() => {
+    const M = [0, 0], B = [-5, 0], C = [5, 0], A = onC(M, 5, 80);
+    return planeFig({ pts: { A, B, C, M }, polys: [["A B C", DIM, ACCS]], segs: [["A", "M", ACC, 1.8]], arcs: [["B", "C", "A", 32, "40°"]], place: { A: [0, -12], B: [-11, 10], C: [12, 10], M: [0, 17] }, cap: "AM = MB = MC.", ok: true }, 390, 270);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
