@@ -11644,6 +11644,29 @@
     return planeFig({ pts: { O, Q, P, R, a, b, c, d }, names: { Q: "(4, 2)", P: "P₁", R: "P₂" }, quiet: ["O", "a", "b", "c", "d"], circles: [[O, Math.sqrt(2), DIM, 1.8, "none"]], segs: [["a", "b", FNT, 1.3], ["c", "d", FNT, 1.3], ["Q", "P", ACC, 1.8], ["Q", "R", ACC, 1.8]], place: { Q: [0, -11], P: [6, 18], R: [-10, -10] }, cap: "", ok: eq(dist(R, O), dist(P, O)) }, 420, 320);
   })();
 
+  // ---- Lehigh 1999 to 2006 from the textbooks ----
+
+  PROB["2003-lehigh-math-contest-18"] = (() => {
+    const A = [4, 9], B = [0, 0], C = [12, 0], pts = { A, B, C }, segs = [];
+    for (let k = 1; k < 6; k++) { pts["p" + k] = add(A, mul(sub(B, A), k / 6)); pts["q" + k] = add(A, mul(sub(C, A), k / 6)); segs.push(["p" + k, "q" + k, DIM, 1.5]); }
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["p5 B C q5", "none", ACCS], ["A B C", DIM, "none"]], segs, more: at => [txt(at([6, 0.72]), "33", undefined, 14)], cap: "", ok: true }, 400, 310);
+  })();
+
+  PROB["2003-lehigh-math-contest-24"] = (() => {
+    const O = [0, 0], P = onC(O, 8, 75), Q = onC(O, 8, -45), M = mid(P, Q), a = [-1.5, 0], b = [8.5, 0], c = [0, -6.5], d = [0, 8.6];
+    return planeFig({ pts: { O, P, Q, M, a, b, c, d }, quiet: ["a", "b", "c", "d"], polys: [["O P Q", DIM, ACCS]], segs: [["a", "b", FNT, 1.3], ["c", "d", FNT, 1.3], ["O", "M", ACC, 1.8]], lens: [["O", "Q", "8", 1, 13]], place: { O: [-11, 14], P: [10, -9], Q: [12, 10], M: [14, -4] }, cap: "OP and OQ are 8 long.", ok: true }, 340, 420);
+  })();
+
+  PROB["2001-lehigh-math-contest-6"] = (() => {
+    const A = [0, 0], B = [11, 0], C = [3.5, 7], D = add(C, mul(sub(A, C), 0.8)), E = add(C, mul(sub(B, C), 0.8));
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C", DIM, ACCS]], segs: [["D", "E", ACC, 1.8]], lens: [["D", "C", "4", -1, 13], ["B", "E", "2", 1, 13]], place: { A: [-11, 10], B: [12, 10], C: [0, -11], D: [-12, 0], E: [13, -4] }, cap: "DE is parallel to AB, and AC is 5 long.", ok: true }, 410, 310);
+  })();
+
+  PROB["1999-lehigh-math-contest-40"] = (() => {
+    const r = 12 / 13, x = 4 - 7 * r, y = Math.sqrt((4 - r) * (4 - r) - x * x), O = [0, 0], A = [-3, 0], B = [1, 0], P = [x, y];
+    return planeFig({ pts: { O, A, B, P }, quiet: ["O", "A", "B", "P"], circles: [[O, 4, DIM, 1.8, "none"], [A, 1, DIM, 1.8, "none"], [B, 3, DIM, 1.8, "none"], [P, r, ACC, 2, ACCS]], more: at => [dot(at(A)), dot(at(B)), txt([at(A)[0], at(A)[1] - 14], "1", undefined, 14), txt([at(B)[0], at(B)[1] - 14], "3", undefined, 14)], cap: "The large circle has the radius 4.", ok: eq(dist(A, P), 1 + r) && eq(dist(B, P), 3 + r) }, 350, 370);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
