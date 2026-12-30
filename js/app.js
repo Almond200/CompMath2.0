@@ -2944,8 +2944,7 @@
     // A column heading with a shorter wording for a phone.
     const duo = (long, short) => `<span class="pf-long">${long}</span><span class="pf-short" aria-hidden="true">${short}</span>`;
     const stat = (big, small) => `<div class="pf-stat"><b>${big}</b><span>${small}</span></div>`;
-    const dots = xs => xs.join(` <span class="pf-dot">&middot;</span> `);
-    const out = { N, all, row, duo, stat, dots, few: N < 5, tiles: {}, rows: {} };
+    const out = { N, all, row, duo, stat, few: N < 5, tiles: {}, rows: {} };
     if (!N) return out;
     const elos = probs.map(p => p.elo).filter(Number.isFinite).sort((x, y) => x - y);
     const med = elos.length ? quantile(elos, 0.5) : null;
@@ -3009,7 +3008,7 @@
   function contestProfileHtml(f, authored) {
     if (authored == null) return "";
     const probs = PROBLEMS_BY_CARD[f.id] || [];
-    const k = kindOf(f), P = profileParts(probs), { N, all, row, duo, stat, dots, few } = P;
+    const k = kindOf(f), P = profileParts(probs), { N, all, row, duo, stat, few } = P;
     const co = kind => {
       const c = {};
       probs.forEach(p => p.cards.forEach(id => {
@@ -3017,7 +3016,7 @@
       }));
       return Object.keys(c).sort((a, b) => c[b] - c[a] || a.localeCompare(b)).slice(0, 4).map(id => [id, c[id]]);
     };
-    const names = pairs => dots(pairs.map(([id, n]) => `<a class="card-link" href="#/f/${id}" data-card="${id}">${BY_ID[id].formula.name}</a> <span class="pf-sub">${n}</span>`));
+    const names = pairs => resourceList(pairs.map(([id, n]) => `<a class="card-link" href="#/f/${id}" data-card="${id}">${BY_ID[id].formula.name}</a> <span class="pf-sub">${n}</span>`));
     const rows = [];
     let stats = "";
     if (N) {
@@ -3030,7 +3029,7 @@
       const nodes = {};
       probs.forEach(p => new Set(p.tree).forEach(id => { if (TOPIC_NODES.has(id)) nodes[id] = (nodes[id] || 0) + 1; }));
       const top = Object.keys(nodes).sort((a, b) => nodes[b] - nodes[a] || TOPIC_NODES.get(a).order - TOPIC_NODES.get(b).order).slice(0, 5);
-      if (top.length && few) rows.push(row("Topics", dots(top.map(id => `<a href="${topicHash(id)}">${topicHtml(TOPIC_NODES.get(id))}</a>${N > 1 ? ` <span class="pf-sub">${nodes[id]}</span>` : ""}`))));
+      if (top.length && few) rows.push(row("Topics", resourceList(top.map(id => `<a href="${topicHash(id)}">${topicHtml(TOPIC_NODES.get(id))}</a>${N > 1 ? ` <span class="pf-sub">${nodes[id]}</span>` : ""}`))));
       else if (top.length) {
         const topMax = nodes[top[0]];
         rows.push(row("Topics", `<table class="pf-table pf-topics"><thead><tr><th scope="col" aria-label="Topic"></th><th class="pf-meter-cell"></th><th scope="col">Problems</th><th scope="col">${duo("Of its problems", "Share")}</th></tr></thead><tbody>${top.map(id => {
@@ -3084,13 +3083,13 @@
     return `<div class="rs-box rs-stats">${rows.filter(x => x[1]).map(([k, v]) => `<div class="rs-line"><span class="rs-k">${k}</span><span class="rs-v${k === "Cards" ? "" : " rs-wrap"}">${v}</span></div>`).join("")}</div>`;
   }
   function topicProfileHtml(node, probs) {
-    const P = profileParts(probs), { N, row, duo, dots, few } = P;
+    const P = profileParts(probs), { N, row, duo, few } = P;
     if (!N) return "";
     const stats = `<div class="pf-stats tp-stats">${[P.tiles.count, P.tiles.share, P.tiles.med, P.tiles.years].join("")}</div>`;
     const rows = [P.rows.contests, P.rows.difficulty, P.rows.time].filter(Boolean);
     const { cited, top } = citedCards(probs, 6);
     const link = id => `<a class="card-link" href="#/f/${id}" data-card="${id}">${BY_ID[id].formula.name}</a>`, kind = id => { const k = kindOf(BY_ID[id].formula); return k.charAt(0).toUpperCase() + k.slice(1); };
-    if (top.length && few) rows.push(row("Cards", dots(top.map(id => `${link(id)} <span class="pf-sub">${cited[id]}</span>`))));
+    if (top.length && few) rows.push(row("Cards", resourceList(top.map(id => `${link(id)} <span class="pf-sub">${cited[id]}</span>`))));
     else if (top.length) rows.push(row("Cards", `<table class="pf-table pf-topics tp-cards"><thead><tr><th scope="col" aria-label="Card"></th><th class="pf-meter-cell"></th><th scope="col">Problems</th><th scope="col">${duo("Of its problems", "Share")}</th></tr></thead><tbody>${top.map(id =>
       `<tr><th scope="row">${link(id)}<span class="pf-sub">${kind(id)}</span></th><td class="pf-meter-cell"><span class="pf-meter"><i style="width:${Math.max(2, cited[id] / cited[top[0]] * 100).toFixed(1)}%"></i></span></td><td>${cited[id].toLocaleString("en-US")}</td><td>${pfPct(cited[id] / N)}</td></tr>`).join("")}</tbody></table>`, true));
     return `<section class="tp">${stats}<div class="pp-head"><h3 class="pp-h">Topic profile</h3><button type="button" class="hp-btn hp-btn-soft tp-toggle" data-tp-toggle aria-expanded="${topicProfileOpen}" aria-controls="tp-body">${topicProfileOpen ? "Hide" : "Show"}</button></div>
