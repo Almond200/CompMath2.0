@@ -11803,6 +11803,36 @@
     return planeFig({ pts: { P, F, T, U }, quiet: ["P", "F", "T", "U"], segs: [["P", "F", DIM, 1.8], ["P", "T", DIM, 1.6], ["F", "U", FNT, 1.6], ["F", "T", ACC, 2.2]], right: [["F", "P", "T", 10]], arcs: [["P", "F", "T", 60, "15°"]], lens: [["P", "F", "200", 1, 14], ["T", "F", "H", -1, 14]], more: at => [dot(at(P)), dot(at(T))], cap: "Pooh is at the upper point.", ok: true }, 420, 240);
   })();
 
+  // ---- UMD 1998 to 2006 from the textbooks ----
+
+  PROB["2003-umd-hsmc-part-i-19"] = (() => {
+    const A = [0, 0], B = [10, 0], h = Math.sqrt(8 * 2), H = [8, 0], C = [8, h];
+    return planeFig({ pts: { A, B, C, H }, quiet: ["A", "B", "C", "H"], polys: [["A B C", DIM, ACCS]], segs: [["C", "H", ACC, 1.8]], right: [["C", "A", "B", 11], ["H", "B", "C", 9]], lens: [["A", "H", "2003", 1, 14], ["H", "B", "25", 1, 14]], cap: "The figure is not to scale.", ok: true }, 400, 240);
+  })();
+
+  PROB["2001-umd-hsmc-part-i-25"] = (() => {
+    const pts = {}, a = [], b = [];
+    for (let k = 0; k < 8; k++) { pts["P" + k] = onC([0, 0], 5, 22.5 + 45 * k); a.push("P" + k); }
+    for (let k = 0; k < 8; k++) { pts["Q" + k] = mid(pts["P" + k], pts["P" + (k + 1) % 8]); b.push("Q" + k); }
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [[a.join(" "), DIM, "none"], [b.join(" "), ACC, ACCS]], cap: "", ok: true }, 320, 320);
+  })();
+
+  PROB["2000-umd-hsmc-part-i-16"] = (() => {
+    const A = [-3, 0], B = [3, 0], C = [3, 6], D = [-3, 6], a = [-5.4, 0], b = [5.4, 0], c = [0, -1.5], d = [0, 17], p = [];
+    for (let i = -40; i <= 40; i++) { const x = i / 40 * 4.05; p.push([x, 15 - x * x]); }
+    return planeFig({ pts: { A, B, C, D, a, b, c, d }, quiet: ["A", "B", "C", "D", "a", "b", "c", "d"], segs: [["a", "b", FNT, 1.3], ["c", "d", FNT, 1.3]], polys: [["A B C D", ACC, ACCS]], more: at => [`<path d="M ${p.map(at).join(" L ")}" fill="none" stroke="${DIM}" stroke-width="1.8"/>`, txt(add(at([1.6, 12.4]), [46, -8]), "y = 15 − x²", undefined, 14)], cap: "", ok: true }, 340, 430);
+  })();
+
+  PROB["2000-umd-hsmc-part-i-19"] = (() => {
+    const A = [4, 4], B = [8, 4], P = lineInt([4, 4], [12, 0], [8, 4], [0, 0]), C = [0, 0], D = [12, 0], l = [-1, 0], r = [13, 0], u = [-1, 4], v = [13, 4], m = [12.4, 0], n = [12.4, 4];
+    return planeFig({ pts: { A, B, C, D, P, l, r, u, v, m, n }, quiet: ["l", "r", "u", "v", "m", "n"], polys: [["P A B", "none", ACCS], ["P C D", "none", ACCS]], segs: [["l", "r", DIM, 1.8], ["u", "v", DIM, 1.8], ["A", "D", ACC, 1.8], ["B", "C", ACC, 1.8], ["m", "n", FNT, 1.3, "5 4"]], lens: [["A", "B", "4", -1, 14], ["C", "D", "12", 1, 14], ["m", "n", "4", 1, 12]], place: { A: [-4, -12], B: [4, -12], C: [-4, 17], D: [0, 17], P: [22, 4] }, cap: "", ok: true }, 420, 230);
+  })();
+
+  PROB["1998-umd-hsmc-part-i-15"] = (() => {
+    const O = [0, 0], A = onC(O, 5, 90), B = onC(O, 5, 162), C = onC(O, 5, 234), D = onC(O, 5, 306), E = onC(O, 5, 18);
+    return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C D E", DIM, "none"], ["A C E", ACC, ACCS]], place: { A: [0, -12], B: [-12, 0], C: [-8, 15], D: [8, 15], E: [12, 0] }, cap: "", ok: true }, 330, 330);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
