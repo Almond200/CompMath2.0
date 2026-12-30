@@ -193,6 +193,10 @@
   }
   // The address of a reference names its target too (?at=p-brick), so a new tab or a copied link lands on it as a click does.
   const refTo = (href, anchor) => `href="${href}${/^cp-[\w-]+$/.test(anchor || "") ? "?at=" + anchor.slice(3) : ""}"${anchor ? ` data-cp-anchor="${anchor}"` : ""}`;
+  // A link to a section, or to a chapter's introduction ("" is its page), shows the app's hover box
+  // (owner, 2026-12-30). A link to a figure, a statement or a problem on a page doesn't.
+  const lessonTo = (b, ch, page) => `href="${hashFor(b, ch, page)}" data-lesson-preview="${ch.id}.${page || 0}"`;
+  const locTo = (b, r) => !r.anchor && r.ch ? lessonTo(b, r.ch, r.page) : refTo(r.href, r.anchor);
   function refHtml(id, before) {
     const label = labels[id];
     if (!label) return `[${esc(id)}]`;
@@ -235,7 +239,7 @@
   function goHtml(loc, txt) {
     const r = book && resolveLoc(book, loc);
     if (!r) return `[${esc(loc)}]`;
-    return `<a class="cp-ref" ${refTo(r.href, r.anchor)}>${txt ? txt : esc(r.label)}</a>`;
+    return `<a class="cp-ref" ${locTo(book, r)}>${txt ? txt : esc(r.label)}</a>`;
   }
 
   // ---------- text ----------
@@ -246,8 +250,8 @@
   const linkPlaces = html => html.split(/(<a [\s\S]*?<\/a>|<[^>]*>)/).map((piece, i) => i % 2 ? piece
     : piece.replace(/\b(?:(?:Section|Chapter)\s)?([AGNC][123]\.\d+)(?:\.(\d+)(?:[–-]\d+)?)?(?![\d.]*\d)/g, (m, c, s) => {
       const b = root.MATH_CURRICULUM_SHELF.books.find(x => x.chapters.some(y => y.id === c)), ch = b && b.chapters.find(y => y.id === c);
-      return ch && (!s || ch.sections[+s - 1]) ? `<a class="cp-ref" href="${hashFor(b, ch, s ? String(+s) : "")}">${m}</a>` : m;
-    }).replace(/\bSection (\d)\b(?!\.\d)(?![^<]*<\/a>)/g, (m, s) => chap && !chap.matter && chap.sections[+s - 1] ? `<a class="cp-ref" href="${hashFor(book, chap, s)}">${m}</a>` : m)).join("");
+      return ch && (!s || ch.sections[+s - 1]) ? `<a class="cp-ref" ${lessonTo(b, ch, s ? String(+s) : "")}>${m}</a>` : m;
+    }).replace(/\bSection (\d)\b(?!\.\d)(?![^<]*<\/a>)/g, (m, s) => chap && !chap.matter && chap.sections[+s - 1] ? `<a class="cp-ref" ${lessonTo(book, chap, s)}>${m}</a>` : m)).join("");
   // Bold (__text__), card links, cross-references and section links apply outside math only.
   function inline(src) {
     // Inline math keeps the punctuation that follows it on the same line.
@@ -306,7 +310,7 @@
   function refresherHtml(section, question, answer) {
     const target = root.MATH_CURRICULUM_SHELF.books.find(b => section.startsWith(b.prefix + "."));
     const link = target && resolveLoc(target, section);
-    const review = link ? '<a class="cp-ref" data-cp-review href="' + link.href + '">Review ' + section + ' · ' + esc(link.title) + '</a>' : "";
+    const review = link ? '<a class="cp-ref" data-cp-review ' + locTo(target, link) + '>Review ' + section + ' · ' + esc(link.title) + '</a>' : "";
     return '<aside class="cp-refresher" id="cp-review-' + section + '"><p><strong>Quick check</strong> ' + inline(question) + '</p>' +
       '<details><summary>Check your reasoning</summary><p>' + inline(answer) + '</p></details>' + review + '</aside>';
   }
@@ -723,7 +727,7 @@
     const r = resolveLoc(b, loc);
     if (!r) return `<span class="cp-missing">[${esc(loc)}]</span>`;
     const text = r.anchor ? r.label : r.section || (r.ch ? r.ch.id : r.label);
-    return `<a class="cp-ref" ${refTo(r.href, r.anchor)}${r.title ? ` title="${esc(plain(r.title))}"` : ""}>${esc(text)}</a>`;
+    return `<a class="cp-ref" ${locTo(b, r)}${r.anchor && r.title ? ` title="${esc(plain(r.title))}"` : ""}>${esc(text)}</a>`;
   }
   function glossaryHtml(b, M) {
     const es = (M.glossary || []).slice().map(g => ({ ...g, sort: g.term })).sort((a, c) => byName(a.term, c.term));
@@ -782,7 +786,7 @@
       return { c, rows };
     });
     const row = r => `<li><a class="cp-ref" ${refTo(hashFor(b, r.c, r.x.page), `cp-${r.x.id}`)}>${esc(r.L.labels[r.x.id])}</a> <span class="cp-ix-t">${inline(r.title)}</span>${r.L.names[r.x.id] && plain(r.L.names[r.x.id]).toLowerCase() !== plain(r.title).toLowerCase() ? ` <span class="cp-at">cited as &ldquo;${inline(r.L.names[r.x.id])}&rdquo;</span>` : ""}</li>`;
-    const byCh = chapters.map(({ c, rows }) => rows.length ? `<h3 class="lp-h3"><a class="cp-ref" href="${hashFor(b, c, "")}">${esc(c.id)}</a> ${esc(c.title)}</h3><ul class="cp-ix">${rows.map(row).join("")}</ul>` : "").join("");
+    const byCh = chapters.map(({ c, rows }) => rows.length ? `<h3 class="lp-h3"><a class="cp-ref" ${lessonTo(b, c, "")}>${esc(c.id)}</a> ${esc(c.title)}</h3><ul class="cp-ix">${rows.map(row).join("")}</ul>` : "").join("");
     const az = lettered(all.map(r => ({ ...r, sort: r.title })).sort((a, c) => byName(a.title, c.title)), list => `<ul class="cp-ix">${list.map(row).join("")}</ul>`);
     const n = k => all.filter(r => r.x.kind === k).length;
     return `<p class="learn-note">The book's ${n("theorem")} theorems, ${n("corollary")} corollaries${n("lemma") ? `, ${n("lemma")} lemmas` : ""} and ${n("definition")} definitions, with the names the text cites them by.</p>
@@ -874,7 +878,7 @@
     const practice = here.filter(it => it.kind === "practice"), contest = practice.filter(it => it.slug);
     const of = kind => here.filter(it => it.kind === kind).length, plural = (n, one, many) => `${n} ${n === 1 ? one : many || one + "s"}`;
     const list = rows => `<ul>${rows.map(r => `<li>${r}</li>`).join("")}</ul>`;
-    const lesson = id => { const p = byCode(id); return `<a class="cp-ref" href="${p.href}">${esc(id)}</a> ${inline(p.title)}`; };
+    const lesson = id => { const p = byCode(id); return `<a class="cp-ref" ${lessonTo(p.b, p.c, p.page)}>${esc(id)}</a> ${inline(p.title)}`; };
     const card = id => { const name = kit.cardName(id); return name ? `<a class="card-link" href="#/f/${id}" data-card="${id}">${esc(name)}</a>` : ""; };
     const cards = ids => ids.map(card).filter(Boolean);
     const row = (label, rows, none) => `<dt>${label}</dt><dd>${rows.length ? list(rows) : `<p class="cp-about-none">${none}</p>`}</dd>`;
@@ -1120,7 +1124,7 @@
     [book, chap, chapter, chapterKey, curPage, linkedHere, labels, pageOfRef, names, titles, aliases] = was;
     return drawer ? html.replace('<div class="lp-grid">', '<div class="lp-grid has-drawer">').replace('<aside class="lp-drawer" aria-label="Card" hidden></aside>', () => `<aside class="lp-drawer" aria-label="Card">${drawer}</aside>`) : html;
   }
-  // Every jump to a place on a page (a cross-reference, a search result, "Full solution in the textbook")
+  // Every jump to a place on a page (a cross-reference, a search result, "Another solution in the textbook")
   // goes through landOn. Archive statements, figures and fonts above the target can arrive long after the
   // page on a slow connection and push it down, so the target is put back in its place each time the page
   // changes height, until the reader scrolls, taps or presses a key, or half a minute has passed.

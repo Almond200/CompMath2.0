@@ -3464,6 +3464,9 @@
   // fragment the reader is actually on rather than the link's whole bounding box.
   let cpAt = null;
 
+  // A problem's subject as its page files it: the roots of its topics, or Calculus for one outside the tree.
+  const problemSubject = p => [...new Set(p.tree.filter(id => TOPIC_NODES.has(id)).map(id => topicHtml(topicPath(id)[0])))].join(" · ")
+    || escapeAttr(p.offtree.replace(/^./, c => c.toUpperCase()));
   function showCardPreview(a) {
     const previewSlug = a.dataset.problemPreview;
     const problem = PROBLEM_BY_SLUG[previewSlug || (a.hash.startsWith("#/problem/") && a.hash.slice(10))];
@@ -3476,12 +3479,14 @@
     let thumb = "", content;
     if (problem) {
       content = `<div class="cp-head">${escapeAttr(refShort(problem.ref))}</div>
-        <div class="cp-desc">${escapeAttr(problem.subjects.map(id => SUBJECT_LABELS[id]).join(" · ") || problem.fam)}</div>`;
+        <div class="cp-desc">${problemSubject(problem)}</div>`;
     } else if (lesson) {
-      const { b, c, code, title } = lesson, lead = leadSentences(sectionSummary(code)?.lead || "", 220);
-      content = `<div class="cp-head">${mathHtml(title)}</div>
-        ${lead ? `<div class="cp-desc">${mathHtml(lead)}</div>` : ""}
-        <div class="cp-crumb">${escapeAttr(b.title)} ${uiIcon("chevron-right")} ${mathHtml(c.title)} ${uiIcon("chevron-right")} ${code}</div>`;
+      // A chapter's link opens its introduction, so its box names the chapter.
+      const { b, c, page, code, title } = lesson, lead = page ? mathHtml(leadSentences(sectionSummary(code)?.lead || "", 220)) : `${Textbooks.pageCount(b, c)} sections`;
+      const place = [escapeAttr(b.title), ...(page ? [mathHtml(c.title), code] : [`Chapter ${c.id}`])];
+      content = `<div class="cp-head">${mathHtml(page ? title : c.title)}</div>
+        ${lead ? `<div class="cp-desc">${lead}</div>` : ""}
+        <div class="cp-crumb">${place.join(` ${uiIcon("chevron-right")} `)}</div>`;
     } else if (topic) {
       const path = topicPath(topic.id).slice(0, -1).map(n => topicHtml(n)).join(" › ");
       const count = topicProblems(topic.id).length;
@@ -3540,7 +3545,9 @@
       cpEl.classList.toggle("cp-below", br.top > ar.top);
     };
     const mockStatement = previewSlug && window.MATH_MOCK_EXTRAS?.[problem?.slug]?.statement;
-    if (problem && (MAA_RE.test(problem.ref) || previewSlug && (mockStatement || hasProblemStatement(problem)))) {
+    // Where the problem itself stands right under the link, the box keeps to the subject (owner, 2026-12-30).
+    const shownBelow = a.matches(".cp-src a, .practice-prob-link");
+    if (problem && !shownBelow && (MAA_RE.test(problem.ref) || previewSlug && (mockStatement || hasProblemStatement(problem)))) {
       const ready = mockStatement ? Promise.resolve() : loadStatements(statementFile(problem));
       ready.then(() => {
         if (cpFor !== a) return;
