@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**MATHCOUNTS 2026: our own solutions (Claude, 2026-12-30; asked for by the owner).** The contests that the app only links to now get solutions, too. The first 76 are the MATHCOUNTS Chapter and State problems of 2026 (Sprint and Target rounds): each has a solution in our own words, a follow-up for mistakes and a register entry. The questions themselves stay on the linked papers. Four problems have a figure of our own.
+
 **The text in the boxes of saved sets fits (Claude, 2026-12-30; asked for by the owner).** On Practice, the boxes under Resume a set and Finished sets look the same, but the text inside is laid out anew. The progress used to stand beside the name, so a long name such as "2024 HMMT February Algebra and Number Theory" wrapped one word to a line, the time left ran past the box's edge, and dots were left at the ends of lines. Now the name has the box's full width, and below it stand two lines: what the set is and its date, then the progress and the time left. A box is at least 250px wide instead of 230px, so that these lines fit. The rule is in CONVENTIONS §16, "Practice, mocks and review".
 
 **UMD 2011 to 2016: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 77 UMD problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 6 geometry problems got a figure. No answer and no rating changed.
