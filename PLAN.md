@@ -38,11 +38,11 @@ No rating changes: ratings that look odd are only listed for the owner. Other ch
 **Brief solutions for the problems with none anywhere** (owner, 2026-12-26). 7,549 problems had none on their page or in a textbook lesson, not counting voided ones. The owner's order: HMMT, PUMaC, SMT and BMT, then the rest of the AHSME; the other contests after that. Each gets everything in the table of CONVENTIONS §11, "Finishing a problem" (`tools/add-problems.py --finish`). The problems below have their solution, follow-up and register entry. PUMaC is finished by the table; the other contests in the list still miss some steps.
 
 What is next, in the owner's order:
-1. *Problems with no solution anywhere:* done (2026-12-27). Only the contests that are only linked are left, and they come last.
-2. *The other problems*, in two chats since 2026-12-28. A problem solved only in a textbook gets a solution on its own page.
+1. *Problems with no solution anywhere:* done (2026-12-27).
+2. *The other problems:* done (2026-12-30), in two chats. Every problem that was solved only in a textbook has a solution on its own page. Who did what:
    - `claude/solutions-a`: HMMT, BMT, AHSME, CMIMC, CHMMC, MMATHS, Girls in Math at Yale, Duke, ARML, BmMT, MBMT, Calgary Junior, Lehigh, UMD.
    - `claude/solutions-b`: first every AMC 8, AMC 10, AMC 12 (from 2000) and AIME solution read again (AMC 8, AMC 10, AMC 12 and AIME are done), then PUMaC, SMT, Pascal, Cayley, Fermat, Utah and Columbus State.
-3. *The contests that are only linked* (MATHCOUNTS, UKMT, Math Prize for Girls).
+3. *The contests that are only linked* (MATHCOUNTS, UKMT, Math Prize for Girls): the only part left. `claude/solutions-b` writes MATHCOUNTS. `claude/solutions-a` has Math Prize for Girls (340 problems, 2009 to 2026) and UKMT (725 problems: Senior, Intermediate and Junior); nothing is written there yet, because the work computer's network settings block both sites, mathprize.atfoundation.org and ukmt.org.uk (2026-12-30). The owner decides how the papers may be opened.
 
 **Then the problems solved only in a textbook** (started 2026-12-28; 6,409 of them): each gets a solution on its own page, taken from the textbook's own where that one is short and stands alone, plus the follow-up, a figure for geometry and the register entry. `claude/solutions-a` takes HMMT, BMT, AHSME, CMIMC, CHMMC, MMATHS, Girls in Math at Yale, Duke, ARML, BmMT, MBMT, Calgary Junior, Lehigh and UMD (3,784); `claude/solutions-b` takes PUMaC, SMT, Pascal, Cayley, Fermat, Utah and Columbus State, then the AMC and AIME review. Finished:
 - HMMT February: all years, 1998 to 2026 (463 problems), 2026-12-28.
