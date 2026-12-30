@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Lehigh 2004 to 2009: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 97 Lehigh problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 19 geometry problems got a figure. No answer and no rating changed.
+
 **Lehigh 2009 to 2013: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 89 Lehigh problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 12 geometry problems got a figure. No answer and no rating changed.
 
 **Lehigh 2013 to 2017: solutions on the problem pages (Claude, 2026-12-30; asked for by the owner).** 87 Lehigh problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 12 geometry problems got a figure. No answer and no rating changed.

@@ -61,6 +61,7 @@ What is next, in the owner's order:
 - Lehigh 2017 to 2021: all 78 problems, 2026-12-30.
 - Lehigh 2013 to 2017: all 87 problems, 2026-12-30.
 - Lehigh 2009 to 2013: all 89 problems, 2026-12-30.
+- Lehigh 2004 to 2009: all 97 problems, 2026-12-30.
 
 Ratings that look way off are listed in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md), for the owner; none is changed.
 
