@@ -21458,27 +21458,27 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mbmt-lower-number-theory-8": {
     "practiceCard": "digit-sum-carries",
-    "insight": "Changing only the units digit of n changes n and its digit sum by the same amount. So each block of ten numbers gives one value.",
-    "check": "The last block that counts is 1000 to 1009, which gives 999.",
+    "insight": "What does the units digit of n do to n - S(n)?",
+    "check": "n = 10: 10 - 1 = 9. n = 1000: 1000 - 1 = 999.",
     "diagnostic": {
-      "question": "Which step in counting the values of k needs practice?",
+      "question": "Which step in counting the integers k needs practice?",
       "choices": {
         "starting": {
-          "label": "Trying small numbers",
-          "task": "Compute n less its digit sum for n from 10 to 35."
+          "label": "Units digit",
+          "task": "Does the units digit change n - S(n)?"
         },
-        "concept": {
-          "label": "Explaining the blocks",
-          "task": "Say why ten numbers in a row give one value.",
+        "recognition": {
+          "label": "Growth",
+          "task": "How much does the value grow when the rest of the number grows by 1?",
           "card": "digit-sum-carries"
         },
         "carelessness": {
-          "label": "Checking the last block",
-          "task": "Find the value for n = 1000 and decide whether it counts."
+          "label": "Ends",
+          "task": "For which m does the value lie from 1 to 999?"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Count the values below 100 and check them by listing."
+          "task": "What is n - S(n) for n = 2026?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -28986,27 +28986,23 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-mbmt-upper-algebra-1": {
     "practiceCard": "exponent-laws",
-    "insight": "Both exponents are multiples of 8. Take the eighth root and compare n³ with 20².",
-    "check": "7³ = 343 and 8³ = 512, and 20² = 400.",
+    "insight": "Take the same root of both sides.",
+    "check": "343 < 400 < 512.",
     "diagnostic": {
       "question": "Which step in finding the largest n needs practice?",
       "choices": {
-        "concept": {
-          "label": "Simplifying the powers",
-          "task": "Write both sides as eighth powers.",
+        "starting": {
+          "label": "Root",
+          "task": "Which root of both sides can you take?",
           "card": "exponent-laws"
         },
-        "carelessness": {
-          "label": "Choosing the largest",
-          "task": "Compute 7³ and 8³ and compare both with 400."
-        },
         "recognition": {
-          "label": "Seeing why roots keep the order",
-          "task": "Say why a < b follows from a⁸ < b⁸ for positive numbers."
+          "label": "Try",
+          "task": "What is the largest n with n^3 < 400?"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Compare n with 20 to the power 2/3 by a rough estimate."
+          "task": "What is the largest n for n^24 < 20^24?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -29127,23 +29123,23 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-mbmt-lower-counting-4": {
     "practiceCard": "pigeonhole",
-    "insight": "Think of the worst luck: all balls of the two larger colors come first.",
-    "check": "11 + 7 = 18 balls can miss blue, and one more cannot.",
+    "insight": "Think of the worst luck.",
+    "check": "11 + 7 = 18 balls without blue.",
     "diagnostic": {
-      "question": "Which step in finding the number of balls needs practice?",
+      "question": "Which step in finding the minimum number needs practice?",
       "choices": {
-        "recognition": {
-          "label": "Thinking of the worst case",
-          "task": "Describe the longest run of draws without all three colors.",
+        "starting": {
+          "label": "Worst case",
+          "task": "How many balls can you take without all three colors?",
           "card": "pigeonhole"
         },
-        "carelessness": {
-          "label": "Choosing the two colors",
-          "task": "Compare the three ways to leave out one color."
+        "recognition": {
+          "label": "One more",
+          "task": "What is the next ball?"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Check that 18 balls can fail, and explain why 19 cannot."
+          "task": "How many balls guarantee two different colors?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -29153,27 +29149,27 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-mbmt-lower-geometry-5": {
     "practiceCard": "shoelace-formula",
-    "insight": "Go around the corners in order and use the shoelace formula, or cut the shape out of a rectangle.",
-    "check": "The four products add to −15, and half the size of this is 15/2.",
+    "insight": "Cut along a vertical diagonal.",
+    "check": "1.5 + 6 = 7.5.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
       "choices": {
-        "concept": {
-          "label": "Using the shoelace formula",
-          "task": "Write the four corners in order and form the products.",
-          "card": "shoelace-formula"
+        "starting": {
+          "label": "Diagonal",
+          "task": "Which diagonal is vertical? How long is it?"
+        },
+        "recognition": {
+          "label": "Heights",
+          "task": "How far are the other two points from it?"
         },
         "carelessness": {
-          "label": "Taking half and dropping the sign",
-          "task": "Say what a negative sum means."
-        },
-        "starting": {
-          "label": "Drawing the shape",
-          "task": "Plot the four points and draw the box around them."
+          "label": "Area",
+          "task": "Add both triangles.",
+          "card": "shoelace-formula"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Take the box from (0, 0) to (5, 3) and subtract the four corner triangles."
+          "task": "What is the area if D is (7, 2)?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -314530,6 +314526,6277 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "What is the largest value of w?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-algebra-2": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Two numbers have the square 25.",
+    "check": "5^2 = 25 and (-5)^2 = 25. Also x^2 - 2x - 24 = 0 has the product -24.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Roots",
+          "task": "Which numbers can x - 1 be?"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Find both values of x and multiply.",
+          "card": "difference-of-squares"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of both values?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-algebra-7": {
+    "practiceCard": "sfft",
+    "insight": "Use the first equation to get rid of y.",
+    "check": "x = 2, y = 10, z = 10: 20 = 20. x = 12, y = 0, z = 0: 0 = 0.",
+    "diagnostic": {
+      "question": "Which step in counting the triplets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One letter less",
+          "task": "Put y = 12 - x into the second equation."
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "Write it as a product.",
+          "card": "sfft"
+        },
+        "carelessness": {
+          "label": "Divisors",
+          "task": "Which integers can x - 1 be?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the two triplets with a negative x - 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-algebra-8": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "P(x) is 4 or -4.",
+    "check": "1 - 8 + 11 = 4, 9 - 24 + 11 = -4, 25 - 40 + 11 = -4, 49 - 56 + 11 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding P(0) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two equations",
+          "task": "Which values can P(x) have?"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "Which solutions belong together? Compare the sums.",
+          "card": "vietas-quadratic"
+        },
+        "carelessness": {
+          "label": "Middle",
+          "task": "Find P from the two products."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest value of P(x)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-geometry-3": {
+    "practiceCard": "casework-method",
+    "insight": "Put C at 0 on a number line.",
+    "check": "A = -6, C = 0, B = 4, D = 16: BC = 4, AC = 6, BD = 12, AD = 22.",
+    "diagnostic": {
+      "question": "Which step in finding the largest AD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Number line",
+          "task": "Put C at 0 and B at 4. Where can A be?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "D",
+          "task": "Where can D be?"
+        },
+        "carelessness": {
+          "label": "Farthest",
+          "task": "Which A and D are farthest apart?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible value of AD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-counting-2": {
+    "practiceCard": "casework-method",
+    "insight": "Only the colors count.",
+    "check": "RR, BB, YY, RB, RY, BY.",
+    "diagnostic": {
+      "question": "Which step in counting the combinations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal",
+          "task": "How many ways are there with two equal colors?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Different",
+          "task": "How many with two different colors?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many combinations are there for 3 coins?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-counting-3": {
+    "practiceCard": "independent-events",
+    "insight": "Multiply the chances.",
+    "check": "0.5 times 0.5 times 0.1 = 0.025.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fractions",
+          "task": "Write the chances as fractions."
+        },
+        "recognition": {
+          "label": "Multiply",
+          "task": "What do you do with independent events?",
+          "card": "independent-events"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the chance to pass 3 easy levels?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-counting-7": {
+    "practiceCard": "conditional-probability",
+    "insight": "List all ways to get 15.",
+    "check": "3 + 6 + 1 = 10 orders.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "List",
+          "task": "Which three numbers have the sum 15?"
+        },
+        "recognition": {
+          "label": "Orders",
+          "task": "How many orders has each of them?"
+        },
+        "carelessness": {
+          "label": "Share",
+          "task": "How many of the orders have a 6?",
+          "card": "conditional-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for the sum 16?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-counting-8": {
+    "practiceCard": "circular-permutations",
+    "insight": "Which seatings are not allowed?",
+    "check": "120 - 36 = 84.",
+    "diagnostic": {
+      "question": "Which step in counting the seatings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "How many seatings are there around the table?",
+          "card": "circular-permutations"
+        },
+        "recognition": {
+          "label": "Bad",
+          "task": "When does a boy have no girl beside him?"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Count the bad seatings and subtract.",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In how many seatings do boys and girls alternate?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-number-theory-2": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "How often must the square contain the factor 2?",
+    "check": "1, 4, 9 are not multiples of 8. 16 = 2 times 8.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest square needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Which power of 2 is 8?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Even",
+          "task": "What do you know about the exponents in a square?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest square divisible by 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-number-theory-3": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "Which last digits give a square that ends in 6?",
+    "check": "14^2 = 196 and 96^2 = 9216.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "Square the digits 0 to 9.",
+          "card": "last-digit-patterns"
+        },
+        "recognition": {
+          "label": "Ends",
+          "task": "What are the smallest and the largest such numbers?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many two-digit integers have a square that ends in 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-number-theory-4": {
+    "practiceCard": "placing-digits-extremes",
+    "insight": "Look at the first two digits and at the last two digits.",
+    "check": "90 = 6 times 15 and 00 = 0 times 15.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First two",
+          "task": "Which two-digit multiples of 15 are there?",
+          "card": "placing-digits-extremes"
+        },
+        "recognition": {
+          "label": "Last two",
+          "task": "Which last digit fits the largest one?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest such number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-number-theory-5": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "Take one card away.",
+    "check": "61 = 20 times 3 + 1 = 15 times 4 + 1 = 12 times 5 + 1.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest deck needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Take away",
+          "task": "What do you know about the number without the one card?"
+        },
+        "recognition": {
+          "label": "Multiple",
+          "task": "What is the smallest common multiple?",
+          "card": "lcm-common-multiples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next possible size?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-number-theory-6": {
+    "practiceCard": "number-of-divisors",
+    "insight": "How many primes can the two semiprimes share?",
+    "check": "6 times 35 = 210: 16 factors. 6 times 10 = 60: 12. 6 times 6 = 36: 9.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cases",
+          "task": "Can they share two primes, one or none?"
+        },
+        "recognition": {
+          "label": "Factors",
+          "task": "How many factors has the product in each case?",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is n for the square of 15?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-lower-number-theory-7": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Which numbers have an odd number of divisors?",
+    "check": "27 times 14 = 378.",
+    "diagnostic": {
+      "question": "Which step in counting the divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "Which numbers have an odd number of divisors?",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Factor 20^26."
+        },
+        "carelessness": {
+          "label": "Exponents",
+          "task": "How many even exponents are there for each prime?",
+          "card": "perfect-square-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many divisors of 20^2 are squares?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-upper-algebra-3": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write both products as powers.",
+    "check": "64 times 8 = 512 and 64 times 4 = 256.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers",
+          "task": "Which power of x is x times its square root?",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Write 512 as a power of 2 and find x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number times its sixth root?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-upper-algebra-7": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Put t for x^2.",
+    "check": "a = 25, b = 144: 25 + 144 = 169. a = 169, b = 0.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of all a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "What must the two values of t be?",
+          "card": "vietas-quadratic"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "Write a + b + 1 as a product."
+        },
+        "carelessness": {
+          "label": "Factors",
+          "task": "Which factorizations of 170 fit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the roots for a = 25?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-upper-geometry-2": {
+    "practiceCard": "distance-3d",
+    "insight": "Use the Pythagorean theorem twice.",
+    "check": "9 + 16 + 144 = 169 = 13^2.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bottom",
+          "task": "How far is (3, 4, 0) from the origin?"
+        },
+        "recognition": {
+          "label": "Up",
+          "task": "Use the Pythagorean theorem again.",
+          "card": "distance-3d"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the distance from the origin to (2, 3, 6)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-upper-counting-8": {
+    "practiceCard": "invariants-coloring",
+    "insight": "Look for products that no move changes.",
+    "check": "10 moves give 2^10 choices, and changing all rows and all columns does nothing: 2^10/2 = 512.",
+    "diagnostic": {
+      "question": "Which step in counting the starting grids needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Moves",
+          "task": "How often does one row or column have to be changed at most?"
+        },
+        "recognition": {
+          "label": "Unchanged",
+          "task": "Which products of four cells never change?",
+          "card": "invariants-coloring"
+        },
+        "carelessness": {
+          "label": "Free cells",
+          "task": "Which cells can you choose freely?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many grids are there for 3 by 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-upper-number-theory-7": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "When does the next number bring something new?",
+    "check": "25 + 10 = 35 powers of a prime from 2 to 100, and 99 - 35 = 64.",
+    "diagnostic": {
+      "question": "Which step in counting the integers n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Change",
+          "task": "For which n + 1 does the lcm grow?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many numbers from 2 to 100 are powers of a prime?"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Subtract from the number of all n."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is f(48) = f(49)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mbmt-upper-number-theory-8": {
+    "practiceCard": "totient-divisor-sum",
+    "insight": "Find f for a prime, then multiply.",
+    "check": "f(6) = 1 + 2 + 3 + 2 + 1 + 6 = 15 = 3 times 5.",
+    "diagnostic": {
+      "question": "Which step in counting the factors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Prime",
+          "task": "What is f(p)?",
+          "card": "totient-divisor-sum"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "Why is f(6) = f(2) f(3)?"
+        },
+        "carelessness": {
+          "label": "Factor",
+          "task": "Write f(k) with primes."
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many factors has it?",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(30)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-algebra-2": {
+    "practiceCard": "exponent-laws",
+    "insight": "Reduce the fraction first.",
+    "check": "sqrt(9/25) = 3/5 = 27/45.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reduce",
+          "task": "Reduce 27/45."
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "Square both sides.",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x if the left side is 27/36?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-algebra-6": {
+    "practiceCard": "sfft",
+    "insight": "Write the condition as a product.",
+    "check": "3 times 6 = 18 = 2 times 9, and 4 times 4 = 16.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write area = perimeter with a and b."
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "Add 4 to get a product.",
+          "card": "sfft"
+        },
+        "carelessness": {
+          "label": "Factors",
+          "task": "Which rectangles do you get?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which rectangle has an area that is half of its perimeter?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-algebra-7": {
+    "practiceCard": "geometric-series",
+    "insight": "Count the first drop alone, then up and down together.",
+    "check": "40 + 60 + 45 + 33.75 + ... = 40 + 60/(1/4) = 280.",
+    "diagnostic": {
+      "question": "Which step in finding the total distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First drop",
+          "task": "How often does the ball go the first 40 feet?"
+        },
+        "recognition": {
+          "label": "Bounces",
+          "task": "How high are the next bounces?"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Add the infinite series.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the total for a bounce to 1/2 of the height?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-algebra-8": {
+    "practiceCard": "symmetric-polynomial-strategies",
+    "insight": "Use the sum and the product of 1/x and 1/y.",
+    "check": "8 - 6 times 2/3 = 4 and 4 - 4/3 = 8/3.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Names",
+          "task": "Call the two fractions u and v. What is u + v?"
+        },
+        "recognition": {
+          "label": "Cubes",
+          "task": "Write the sum of the cubes with the sum and the product.",
+          "card": "symmetric-polynomial-strategies"
+        },
+        "carelessness": {
+          "label": "Squares",
+          "task": "Do the same for the squares."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x + y divided by xy?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-counting-1": {
+    "practiceCard": "permutations-combinations",
+    "insight": "In half of the orders the orange pot comes first.",
+    "check": "OPT, OTP, TOP.",
+    "diagnostic": {
+      "question": "Which step in counting the orders needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "How many orders are there without the condition?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Half",
+          "task": "In how many of them does orange come before purple?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many orders have purple last?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-counting-2": {
+    "practiceCard": "recursive-counting",
+    "insight": "How many jumps of each length make 12?",
+    "check": "2+2+2+2+2+2, 5+5+2, 5+2+5, 2+5+5.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distance",
+          "task": "How many pads must he move?"
+        },
+        "recognition": {
+          "label": "Jumps",
+          "task": "Which numbers of 2s and 5s give this distance?"
+        },
+        "carelessness": {
+          "label": "Orders",
+          "task": "How many orders are there?",
+          "card": "recursive-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for 14 pads?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-counting-3": {
+    "practiceCard": "basic-probability",
+    "insight": "List the results with two heads in a row.",
+    "check": "HTH has two heads, but not in a row.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "How many results are there?"
+        },
+        "recognition": {
+          "label": "Good",
+          "task": "Which of them have two heads in a row?",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for four flips?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-counting-5": {
+    "practiceCard": "complementary-counting",
+    "insight": "Count all choices, with \"none\" allowed.",
+    "check": "12 + 20 + 15 + 60 = 107.",
+    "diagnostic": {
+      "question": "Which step in counting the outfits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "None",
+          "task": "How many choices are there if each piece may be left out?"
+        },
+        "recognition": {
+          "label": "Too few",
+          "task": "How many of them have no piece or one piece?",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many outfits have exactly two pieces?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-counting-6": {
+    "practiceCard": "gap-method",
+    "insight": "The tails make gaps for the strings of heads.",
+    "check": "HTHHTHHHT uses the gaps 1, 2, 3.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Gaps",
+          "task": "How many gaps do the three tails make?",
+          "card": "gap-method"
+        },
+        "recognition": {
+          "label": "Place",
+          "task": "In how many ways can the three strings go into different gaps?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there if the strings have the lengths 2, 2 and 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-counting-7": {
+    "practiceCard": "conditional-probability",
+    "insight": "All 49 balls are equally likely.",
+    "check": "7/28 = 1/4.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal",
+          "task": "Are all balls equally likely?"
+        },
+        "recognition": {
+          "label": "Red",
+          "task": "How many red balls are there in all?"
+        },
+        "carelessness": {
+          "label": "Box 7",
+          "task": "How many of them are in box 7?",
+          "card": "conditional-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for box 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-counting-8": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Count the multiples of 6, 10 and 15, then take out those of 30.",
+    "check": "Among 1 to 30 there are 6, 12, 18, 24, 10, 20, 15: 7. And 10 times 7 = 70.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Which numbers are divisible by two of them?"
+        },
+        "recognition": {
+          "label": "All three",
+          "task": "Which are divisible by all three? How many are there?",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Take out",
+          "task": "Take them out of each list."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are divisible by exactly one of 2, 3, 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-number-theory-1": {
+    "practiceCard": "divisibility-rules",
+    "insight": "The number must end in 5.",
+    "check": "115 = 5 times 23.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Last digit",
+          "task": "Which last digit has an odd multiple of 5?"
+        },
+        "recognition": {
+          "label": "Digit sum",
+          "task": "Which of the numbers is not a multiple of 3?",
+          "card": "divisibility-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next such integer?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-number-theory-2": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "What is the smallest common multiple?",
+    "check": "24 = 6 times 4 = 4 times 6.",
+    "diagnostic": {
+      "question": "Which step in finding the second common multiple needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "What is the smallest common multiple of 4 and 6?",
+          "card": "lcm-common-multiples"
+        },
+        "recognition": {
+          "label": "Second",
+          "task": "Which numbers are the other common multiples?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the second one for 6 and 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-number-theory-4": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "Write a two-digit number with its digits.",
+    "check": "5 times (4 + 5) = 45.",
+    "diagnostic": {
+      "question": "Which step in finding N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Length",
+          "task": "Can N have one digit?"
+        },
+        "recognition": {
+          "label": "Two digits",
+          "task": "Write the condition with the digits a and b.",
+          "card": "numeral-as-polynomial"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which two-digit number is 4 times the sum of its digits and starts with 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-number-theory-5": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Use the rules for 4 and for 3.",
+    "check": "749148/12 = 62429.",
+    "diagnostic": {
+      "question": "Which step in finding the digit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Four",
+          "task": "Which X make the last two digits a multiple of 4?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Three",
+          "task": "Which of them give a digit sum that is a multiple of 3?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which X make the number divisible by 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-number-theory-6": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "Take away 1.",
+    "check": "792 = 8 times 99.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Take away",
+          "task": "What do you know about the number minus 1?"
+        },
+        "recognition": {
+          "label": "Multiple",
+          "task": "What is the smallest common multiple?",
+          "card": "lcm-common-multiples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest number above 1 without the condition for 11?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-lower-number-theory-8": {
+    "practiceCard": "floor-basics",
+    "insight": "The floors cut off the last digits.",
+    "check": "1824 + 182 + 18 + 1 = 2025 and 1 + 8 + 2 + 4 + 5 = 20.",
+    "diagnostic": {
+      "question": "Which step in finding the product of the digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cut off",
+          "task": "What does each floor do to the digits?",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Add",
+          "task": "Write the sum with the digits."
+        },
+        "carelessness": {
+          "label": "Digit by digit",
+          "task": "Find a, then b, then c and d."
+        },
+        "timing": {
+          "label": "Last digit",
+          "task": "Use the digit sum."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for n = 11111?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-upper-algebra-7": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "The remainder for x + 1 is the value at -1.",
+    "check": "For x^3 + 1: x^2 - x + 1 at -1 gives 3.",
+    "diagnostic": {
+      "question": "Which step in finding s needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "What is (x^101 + 1)/(x + 1)?"
+        },
+        "recognition": {
+          "label": "Remainder",
+          "task": "Which value of f is the remainder?",
+          "card": "factor-remainder-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder for x^51 + 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-upper-geometry-7": {
+    "practiceCard": "inscribed-angle-theorem",
+    "insight": "What does the bisector do on the circle?",
+    "check": "15^2 + 8^2 = 225 + 64 = 289 = 17^2.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal angles",
+          "task": "Which chords belong to the two equal angles at A?",
+          "card": "inscribed-angle-theorem"
+        },
+        "recognition": {
+          "label": "Midpoint",
+          "task": "Where is Y on BC?"
+        },
+        "carelessness": {
+          "label": "Pythagoras",
+          "task": "Find PB."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius of the circle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-upper-geometry-8": {
+    "practiceCard": "centroid-division",
+    "insight": "Each centroid lies two thirds of the way from I to the middle of a side.",
+    "check": "84/4 = 21 and 21 times 4/9 = 9.33.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Medians",
+          "task": "On which line from I does G_A lie, and how far?",
+          "card": "centroid-division"
+        },
+        "recognition": {
+          "label": "Shrink",
+          "task": "Compare the triangle of centroids with the triangle of midpoints."
+        },
+        "carelessness": {
+          "label": "Areas",
+          "task": "Which part of the whole area is the triangle of midpoints?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area if I is replaced by A?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-upper-counting-7": {
+    "practiceCard": "stars-and-bars",
+    "insight": "A term is fixed by its three exponents.",
+    "check": "C(15, 3) = 455. For the exponent 1 there are 4 terms: C(4, 3) = 4.",
+    "diagnostic": {
+      "question": "Which step in counting the terms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Term",
+          "task": "Which exponents can a term have?"
+        },
+        "recognition": {
+          "label": "Lists",
+          "task": "How many lists of four numbers have the sum 12?",
+          "card": "stars-and-bars"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many terms has (x + y + 1)^3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-upper-counting-8": {
+    "practiceCard": "nested-subset-pairs",
+    "insight": "Ask each element in which sets it lies.",
+    "check": "110/4096 = 0.0269.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Elements",
+          "task": "How many choices has each element in a chain of sets?",
+          "card": "nested-subset-pairs"
+        },
+        "recognition": {
+          "label": "Equal",
+          "task": "How many chains have two equal neighbors?"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Take the chains with equal neighbors away."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that Daniel's set is a subset of Leo's set?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-upper-number-theory-7": {
+    "practiceCard": "crt",
+    "insight": "What can a prime leave modulo 6?",
+    "check": "11 times 13 = 143 = 3 times 36 + 35.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Modulo 6",
+          "task": "What do the primes above 3 leave modulo 6?",
+          "card": "crt"
+        },
+        "recognition": {
+          "label": "Pair",
+          "task": "Which of the two forms has n?"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Multiply both forms."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder of the number between m and n when divided by 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-mbmt-upper-number-theory-8": {
+    "practiceCard": "eulers-totient",
+    "insight": "Pair a with 210 - a.",
+    "check": "1 + 209 = 210 and 11 + 199 = 210.",
+    "diagnostic": {
+      "question": "Which step in finding S_210 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Which number goes together with a?"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many numbers are relatively prime to 210?",
+          "card": "eulers-totient"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Multiply the number of pairs by 210."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is S_30?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-algebra-1": {
+    "practiceCard": "bounded-diophantine-count",
+    "insight": "How many moves up are needed at least?",
+    "check": "4 + 4 + 4 - 2 = 10.",
+    "diagnostic": {
+      "question": "Which step in finding the least number of moves needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write the height with a moves up and b moves down."
+        },
+        "recognition": {
+          "label": "Smallest",
+          "task": "What is the smallest a? What is b then?",
+          "card": "bounded-diophantine-count"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the least number for 14 feet?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-algebra-3": {
+    "practiceCard": "sfft",
+    "insight": "Add 1 to get a product.",
+    "check": "3 times 12 = 36 = 15 + 21.",
+    "diagnostic": {
+      "question": "Which step in finding David's level needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Write the condition as a product.",
+          "card": "sfft"
+        },
+        "recognition": {
+          "label": "Factors",
+          "task": "Which factors fit if both levels are greater than 2?"
+        },
+        "carelessness": {
+          "label": "Odd",
+          "task": "Which level is odd?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the levels for 23 in place of 21?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-algebra-4": {
+    "practiceCard": "line-forms",
+    "insight": "You know f at 8 and at 20.",
+    "check": "f(x) = 2x + 4: f(2) = 8, f(8) = 20, f(20) = 44.",
+    "diagnostic": {
+      "question": "Which step in finding z needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Values",
+          "task": "Which two values of f do you know?"
+        },
+        "recognition": {
+          "label": "Slope",
+          "task": "What are a and b?",
+          "card": "line-forms"
+        },
+        "carelessness": {
+          "label": "Back",
+          "task": "Solve f(z) = 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(44)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-algebra-6": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Write the three terms with the difference d.",
+    "check": "2, 6, 18: the ratio is 3. The terms are 2, 6, 10, 14, 18.",
+    "diagnostic": {
+      "question": "Which step in finding the largest a_10 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Terms",
+          "task": "Write a_2 and a_5 with d.",
+          "card": "arithmetic-series"
+        },
+        "recognition": {
+          "label": "Geometric",
+          "task": "What must be true for three terms of a geometric sequence?"
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "Which d gives the larger a_10?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a_10 for a_1 = 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-algebra-8": {
+    "practiceCard": "completing-the-square",
+    "insight": "Start with g. It has only the letter b.",
+    "check": "b = 8, a = -5.5: ((-11 + 3)/2)^2 = 16 = 2 times 8, and 30.25 times 8 = 242.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Vertex of g",
+          "task": "Find the height of the vertex. What is b?",
+          "card": "completing-the-square"
+        },
+        "recognition": {
+          "label": "Maximum of f",
+          "task": "Where is it, and how large is it?"
+        },
+        "carelessness": {
+          "label": "Which b",
+          "task": "Which b is possible? Find a."
+        },
+        "timing": {
+          "label": "Largest",
+          "task": "Which a gives the larger value?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the other value of a^2 b?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-geometry-7": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Call the angle at A a and follow the equal sides.",
+    "check": "a = 25.71: 25.71 + 77.14 + 77.14 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the angle BED needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First triangle",
+          "task": "Which angles of ADE are equal? What is the exterior angle?",
+          "card": "isosceles-triangle"
+        },
+        "recognition": {
+          "label": "Next",
+          "task": "Find the angles at B and E in the same way."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "In which triangle can you add all angles?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle ABC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-geometry-8": {
+    "practiceCard": "unfold-the-surface",
+    "insight": "Unfold two faces into the plane.",
+    "check": "2 times 1.732 = 3.464, shorter than two edges, 4.",
+    "diagnostic": {
+      "question": "Which step in finding the shortest distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Faces",
+          "task": "Over which two faces does the ant walk?"
+        },
+        "recognition": {
+          "label": "Unfold",
+          "task": "Which shape do they make in the plane?",
+          "card": "unfold-the-surface"
+        },
+        "carelessness": {
+          "label": "Straight",
+          "task": "How long is the straight way?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the straight distance through the octahedron?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-counting-2": {
+    "practiceCard": "expected-value",
+    "insight": "What is the chance for one box?",
+    "check": "6/30 = 4/20.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One box",
+          "task": "How large is the chance for one box?"
+        },
+        "recognition": {
+          "label": "Twenty",
+          "task": "Multiply by the number of boxes.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many large prizes do you expect from 45 boxes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-counting-3": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Choose the pants first.",
+    "check": "16 - 4 = 12.",
+    "diagnostic": {
+      "question": "Which step in counting the outfits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pants",
+          "task": "How many choices are there?"
+        },
+        "recognition": {
+          "label": "Flannel",
+          "task": "How many colors are left?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many outfits are there with five colors?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-counting-4": {
+    "practiceCard": "independent-events",
+    "insight": "What is the chance for one day without a ball?",
+    "check": "0.7 times 0.7 = 0.49.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One day",
+          "task": "What is the chance that he does not throw?"
+        },
+        "recognition": {
+          "label": "Two days",
+          "task": "Multiply.",
+          "card": "independent-events"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the chance that he throws on both days?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-counting-5": {
+    "practiceCard": "conditional-probability",
+    "insight": "Each coin is drawn with the chance 1/2.",
+    "check": "1/4 + 1/6 = 5/12.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fair",
+          "task": "What does the fair coin add to the chance of heads?"
+        },
+        "recognition": {
+          "label": "Unfair",
+          "task": "Write what the unfair coin adds.",
+          "card": "conditional-probability"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve the equation."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would it be for 1/4 in place of 5/12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-counting-6": {
+    "practiceCard": "binomial-probability",
+    "insight": "Write both probabilities for n flips.",
+    "check": "n = 5: 5 times 0.0791 = 0.396 and 2 times 5/32 = 0.3125. n = 4: 0.422 and 0.5.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Probabilities",
+          "task": "Write both for n flips.",
+          "card": "binomial-probability"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "What is left after you divide?"
+        },
+        "carelessness": {
+          "label": "Try",
+          "task": "What is the first n?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum for \"more than the probability\"?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-counting-7": {
+    "practiceCard": "geometric-series",
+    "insight": "Compare the chances in one round.",
+    "check": "4/7 + 3/7 = 1 and 4/7 : 3/7 = 1/4 : 3/16.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Round",
+          "task": "What are the chances of Yun and of Yi in one round?"
+        },
+        "recognition": {
+          "label": "Share",
+          "task": "What part of the sum belongs to Yi?",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is Yi's probability if they draw one of 26 red cards?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-counting-8": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Count the words before \"lewis\".",
+    "check": "24 + 24 + 2 + 2 = 52.",
+    "diagnostic": {
+      "question": "Which step in finding the position needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First letter",
+          "task": "How many words start with e or i?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Next letters",
+          "task": "How many words with l and e come before \"lew\"?"
+        },
+        "carelessness": {
+          "label": "Last letters",
+          "task": "How many words with \"lew\" come before?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the position of \"swile\"?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-number-theory-2": {
+    "practiceCard": "round-up-whole-items",
+    "insight": "How many people are there?",
+    "check": "5 times 45 = 225.",
+    "diagnostic": {
+      "question": "Which step in finding the number of buses needs practice?",
+      "choices": {
+        "starting": {
+          "label": "People",
+          "task": "How many people go?"
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "Divide by 45. Is anything left?",
+          "card": "round-up-whole-items"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many buses are needed for 230 people?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-number-theory-3": {
+    "practiceCard": "only-even-prime",
+    "insight": "Is the sum even or odd?",
+    "check": "2 + 29 = 31.",
+    "diagnostic": {
+      "question": "Which step in finding the larger prime needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Odd sum",
+          "task": "Can both primes be odd?",
+          "card": "only-even-prime"
+        },
+        "recognition": {
+          "label": "Other",
+          "task": "What is the other prime?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which two primes have the sum 45?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-number-theory-4": {
+    "practiceCard": "eulers-totient",
+    "insight": "What kind of number is 23?",
+    "check": "1, 2, 3, ..., 22: none is a multiple of 23.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Prime",
+          "task": "Which factors has 23?"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "Which smaller numbers share a factor with it?",
+          "card": "eulers-totient"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many positive integers less than 9 are relatively prime to 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-number-theory-5": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Factor 2024.",
+    "check": "8 times 253 = 2024 and 253 = 11 times 23.",
+    "diagnostic": {
+      "question": "Which step in counting the divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor 2024 into primes."
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "Add 1 to each exponent and multiply.",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of them are odd?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-number-theory-6": {
+    "practiceCard": "bounding-diophantine",
+    "insight": "How large can y be?",
+    "check": "x = 1, y = 0: 0 + 1 + 0 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding x + y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Size",
+          "task": "What happens if y is at least 1?",
+          "card": "bounding-diophantine"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Put the only possible y in."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the solutions for 4 in place of 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-lower-number-theory-8": {
+    "practiceCard": "only-even-prime",
+    "insight": "What can the third smallest factor be?",
+    "check": "2^2 + 2 = 6, 3^2 + 3 = 12: the sum 11 is skipped.",
+    "diagnostic": {
+      "question": "Which step in counting the inspirational numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Second",
+          "task": "What kind of number is the second smallest factor?"
+        },
+        "recognition": {
+          "label": "Third",
+          "task": "What can the third one be?"
+        },
+        "carelessness": {
+          "label": "Sum 11",
+          "task": "Can the second and the third add up to 11?",
+          "card": "only-even-prime"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which numbers have the three smallest factors with the sum 13?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-upper-algebra-5": {
+    "practiceCard": "vietas-general",
+    "insight": "The sum of the squares comes from Vieta's formulas.",
+    "check": "The roots are 0.206, 4.895 and 4.899: 0.043 + 23.957 = 24.",
+    "diagnostic": {
+      "question": "Which step in finding d needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "What is the sum of the squares of the roots?",
+          "card": "vietas-general"
+        },
+        "recognition": {
+          "label": "Hypotenuse",
+          "task": "What is the square of the longest side?",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "Find the product of the legs, then of all three."
+        },
+        "timing": {
+          "label": "Sign",
+          "task": "What is d?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-upper-algebra-7": {
+    "practiceCard": "floor-basics",
+    "insight": "Cut at the squares 1, 4, 9, 16, 25.",
+    "check": "7.5 + 65 + 262.5 + 738 = 1073.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pieces",
+          "task": "Where does the floor change?",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Trapezoids",
+          "task": "Which shape has each piece, and how large is it?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add the four areas."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area between x = 25 and x = 36?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-upper-algebra-8": {
+    "practiceCard": "double-angle",
+    "insight": "Write everything with sin x and cos x.",
+    "check": "sin x = 0.75, cos x = 0.6614: 8(0.4961) + 3 - 3.969 - 3 = 0.",
+    "diagnostic": {
+      "question": "Which step in finding cos x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Same angle",
+          "task": "Write sin 2x and the square of sin(x/2) with x.",
+          "card": "double-angle"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Group the terms into a product."
+        },
+        "carelessness": {
+          "label": "Range",
+          "task": "Which factor can be 0 here?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is sin 2x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-upper-geometry-6": {
+    "practiceCard": "inradius-area",
+    "insight": "The area of the triangle is always the same.",
+    "check": "Sides 3, 2.5, 2.5: s = 4 and 4 times 3/4 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding the maximal area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Area",
+          "task": "Does the area of ABE depend on E?"
+        },
+        "recognition": {
+          "label": "Radius",
+          "task": "Write r with the area and the perimeter.",
+          "card": "inradius-area"
+        },
+        "carelessness": {
+          "label": "Shortest",
+          "task": "For which E is AE + EB smallest?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius if E is at the corner C?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-upper-counting-5": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Give everybody 5 pieces first.",
+    "check": "C(13, 3) = 286.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "How many pieces are left after 5 for each?"
+        },
+        "recognition": {
+          "label": "Rest",
+          "task": "Where can the other pieces go? Do not forget those he keeps back."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count with bars.",
+          "card": "stars-and-bars"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there if all the cheese must be given out?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-upper-counting-6": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Take SENSE as one block, then look for double counting.",
+    "check": "7560 - 30 - 120 = 7410.",
+    "diagnostic": {
+      "question": "Which step in counting the rearrangements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Letters",
+          "task": "Which letters are left beside the block SENSE?"
+        },
+        "recognition": {
+          "label": "Arrange",
+          "task": "How many orders are there?"
+        },
+        "carelessness": {
+          "label": "Twice",
+          "task": "In which words does SENSE appear twice?",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many rearrangements contain SENSENSE?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-upper-counting-7": {
+    "practiceCard": "basic-probability",
+    "insight": "How many pairs have the sum 24?",
+    "check": "x = 23: 20/460 = 1/23. x = 22: 19/440, a little less.",
+    "diagnostic": {
+      "question": "Which step in finding the best x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Good pairs",
+          "task": "Which numbers must the second die show?"
+        },
+        "recognition": {
+          "label": "Probability",
+          "task": "Write the probability for small x and for large x.",
+          "card": "basic-probability"
+        },
+        "carelessness": {
+          "label": "Best",
+          "task": "Where does it change from growing to falling?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the best x for the sum 30?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-upper-counting-8": {
+    "practiceCard": "complementary-counting",
+    "insight": "Read from the left and take each digit of 2020 as soon as it comes.",
+    "check": "C(7,4) + C(7,5) + C(7,6) + C(7,7) = 35 + 21 + 7 + 1 = 64.",
+    "diagnostic": {
+      "question": "Which step in counting the strings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Hits",
+          "task": "Read from the left. When do you find the next digit of 2020?"
+        },
+        "recognition": {
+          "label": "Places",
+          "task": "How is a string fixed by the places of the hits?"
+        },
+        "carelessness": {
+          "label": "Fourth hit",
+          "task": "Sort by the place of the fourth hit.",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many strings of 5 digits are pandemic?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-upper-number-theory-5": {
+    "practiceCard": "sophie-germain",
+    "insight": "Write everything as powers of 2.",
+    "check": "256 + 65536 + 256 + 1 = 66049 = 257^2.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest prime factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers",
+          "task": "Write all terms with powers of 2."
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "Which square is it?",
+          "card": "sophie-germain"
+        },
+        "carelessness": {
+          "label": "Prime",
+          "task": "Is the root prime?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest prime factor of 2^8 + 2^5 + 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-upper-number-theory-6": {
+    "practiceCard": "base-conversion",
+    "insight": "Which digits are allowed in base 3?",
+    "check": "The largest is 1111 in base 3 = 40, and 16 numbers have the average 20.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "How many digits do the numbers have in base 3?",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many numbers use only 0 and 1?"
+        },
+        "carelessness": {
+          "label": "Places",
+          "task": "How often is there a 1 in each place?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for numbers less than 27?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-upper-number-theory-7": {
+    "practiceCard": "crt",
+    "insight": "Factor 1012.",
+    "check": "506 = 2 times 11 times 23.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor 1012. Which of the primes are in the product?",
+          "card": "crt"
+        },
+        "recognition": {
+          "label": "Multiple",
+          "task": "Which number divides the product for sure?"
+        },
+        "carelessness": {
+          "label": "Factor 2",
+          "task": "Is the product a multiple of 4?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder when the product is divided by 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-algebra-4": {
+    "practiceCard": "average-speed",
+    "insight": "Split the time at m minutes after noon.",
+    "check": "30 + 60/2 = 60.",
+    "diagnostic": {
+      "question": "Which step in finding m needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right part",
+          "task": "What does the clock show after m minutes?",
+          "card": "average-speed"
+        },
+        "recognition": {
+          "label": "Slow part",
+          "task": "How far does it go in the other minutes?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Set the sum equal to 60."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What does the clock show at 2:30?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-algebra-6": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Write both numbers with 10000.",
+    "check": "10^8 - 16 + 16 = 10^8.",
+    "diagnostic": {
+      "question": "Which step in finding the root needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Write the product with 10000 and 4.",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Add",
+          "task": "What happens to the 16?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the root of 57 times 43 + 49?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-algebra-7": {
+    "practiceCard": "telescoping",
+    "insight": "Use the formula for 1 + 2 + ... + n.",
+    "check": "b_1 = 1/3 and b_2 = 6/10 = 3/5.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Formula",
+          "task": "Write a_(2n-1) and a_(2n) with the formula."
+        },
+        "recognition": {
+          "label": "Reduce",
+          "task": "What is left of the fraction?"
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "What cancels when you multiply?",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product up to b_100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-geometry-7": {
+    "practiceCard": "pythagorean-triples",
+    "insight": "Look at the two triangles with the side BD.",
+    "check": "73.74 + 53.13 = 126.87 at B and 16.26 + 36.87 = 53.13 at D: 180.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangles",
+          "task": "Which triangles does BD make? What are their sides?"
+        },
+        "recognition": {
+          "label": "Right angles",
+          "task": "Test both with the squares of the sides.",
+          "card": "pythagorean-triples"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "What do the angles of a quadrilateral add up to?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of ABCD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-geometry-8": {
+    "practiceCard": "max-rectangle-in-triangle",
+    "insight": "Write the perimeter with the height of the rectangle.",
+    "check": "h = 0: 2. h = 0.4: 2 - 0.8 times 0.1547 = 1.876. h near 0.866: near 1.732.",
+    "diagnostic": {
+      "question": "Which step in finding the largest P needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Width",
+          "task": "How wide is the triangle at the height h?"
+        },
+        "recognition": {
+          "label": "Perimeter",
+          "task": "Write the perimeter with h.",
+          "card": "max-rectangle-in-triangle"
+        },
+        "carelessness": {
+          "label": "Limit",
+          "task": "Does it grow or fall with h? What number does it come close to?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest area of such a rectangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-counting-2": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Each result of the coin goes with each result of the die.",
+    "check": "H1 to H6 and T1 to T6.",
+    "diagnostic": {
+      "question": "Which step in counting the outcomes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Each",
+          "task": "How many results have the coin and the die?"
+        },
+        "recognition": {
+          "label": "Together",
+          "task": "What do you do with both numbers?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many outcomes are there for two coins and a die?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-counting-3": {
+    "practiceCard": "stars-and-bars",
+    "insight": "The red box decides everything.",
+    "check": "0 to 30 are 31 numbers.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Red",
+          "task": "How many balls can be in the red box?"
+        },
+        "recognition": {
+          "label": "White",
+          "task": "Is the white box then fixed?",
+          "card": "stars-and-bars"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for three boxes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-counting-4": {
+    "practiceCard": "independent-events",
+    "insight": "Eight independent choices.",
+    "check": "2^8 = 256.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One row",
+          "task": "What is the chance for one row?"
+        },
+        "recognition": {
+          "label": "All rows",
+          "task": "What do you do with independent events?",
+          "card": "independent-events"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the chance to pass the first 5 rows?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-counting-5": {
+    "practiceCard": "coins-and-prices",
+    "insight": "Go through the number of quarters.",
+    "check": "13 + 10 + 8 + 5 + 3 = 39.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Quarters",
+          "task": "How many quarters are possible?"
+        },
+        "recognition": {
+          "label": "Dimes",
+          "task": "How many dimes are possible for each?",
+          "card": "coins-and-prices"
+        },
+        "carelessness": {
+          "label": "Pennies",
+          "task": "Are the pennies then fixed? Add."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for 50 cents?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-counting-6": {
+    "practiceCard": "pigeonhole",
+    "insight": "How many socks can be left without a partner?",
+    "check": "3 red, 1 blue, 1 yellow: only one pair. One more sock always makes a second pair.",
+    "diagnostic": {
+      "question": "Which step in finding the number of socks needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bad luck",
+          "task": "How many socks can you take with only one pair?",
+          "card": "pigeonhole"
+        },
+        "recognition": {
+          "label": "One more",
+          "task": "Why does one more sock always help?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many socks guarantee one pair?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-number-theory-1": {
+    "practiceCard": "round-up-whole-items",
+    "insight": "How many people share the apples?",
+    "check": "6/3 = 2 apples each.",
+    "diagnostic": {
+      "question": "Which step in finding the number of apples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "People",
+          "task": "How many people are there?"
+        },
+        "recognition": {
+          "label": "Multiple",
+          "task": "What is the next multiple of that number?",
+          "card": "round-up-whole-items"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many more does he need for 5 friends?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-number-theory-3": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "Which last digits give a square that ends in 9?",
+    "check": "7^2 = 49. 2022, 2021, 2020, 2019, 2018 end in 2, 1, 0, 9, 8.",
+    "diagnostic": {
+      "question": "Which step in finding the largest integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "Which digits have a square that ends in 9?",
+          "card": "last-digit-patterns"
+        },
+        "recognition": {
+          "label": "Down",
+          "task": "Go down from 2022."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest such integer greater than 2023?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-number-theory-4": {
+    "practiceCard": "number-of-divisors",
+    "insight": "The common divisors are the divisors of the greatest one.",
+    "check": "100 = 5 times 20 and 160 = 8 times 20.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Greatest",
+          "task": "What is the greatest common divisor?"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many divisors has it?",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many divide both 90 and 120?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-number-theory-6": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Which primes can b have?",
+    "check": "3 times 4000 = 12000, and gcd(2000, 3) = 1.",
+    "diagnostic": {
+      "question": "Which step in finding c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Find a",
+          "task": "What is a? Factor it.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Find b",
+          "task": "Which divisors of 12000 have no common factor with a?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many divisors of 12000 are relatively prime to 24?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-number-theory-7": {
+    "practiceCard": "legendres-formula",
+    "insight": "Take out 18!.",
+    "check": "1 + 19 + 380 = 400 = 2^4 times 5^2.",
+    "diagnostic": {
+      "question": "Which step in finding the largest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Take out",
+          "task": "What is left when you take out 18!?"
+        },
+        "recognition": {
+          "label": "Rest",
+          "task": "Has the rest a factor 3?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many factors 3 has 18!?",
+          "card": "legendres-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest n for 5^n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-lower-number-theory-8": {
+    "practiceCard": "divisibility-rules",
+    "insight": "The digit sum of the long number is made of three parts.",
+    "check": "n = 4: 1641 = 3 times 547. n = 2: 421 is not a multiple of 3.",
+    "diagnostic": {
+      "question": "Which step in counting the integers n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digit sum",
+          "task": "How do you find the remainder modulo 3 of the long number?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Cases",
+          "task": "Try n = 3k, 3k + 1 and 3k + 2."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many such n are there up to 1000?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is the number for n = 100 a multiple of 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-upper-algebra-7": {
+    "practiceCard": "finite-differences",
+    "insight": "Take differences of the values three times.",
+    "check": "f(104) = 4(3) - 6(2) + 4(0) - 2 = -2.",
+    "diagnostic": {
+      "question": "Which step in finding f(104) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Differences",
+          "task": "Take differences again and again. What is true for the third ones?",
+          "card": "finite-differences"
+        },
+        "recognition": {
+          "label": "Back",
+          "task": "Go back from the third difference to the next value."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(99)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-upper-algebra-8": {
+    "practiceCard": "am-gm",
+    "insight": "Look at 2x, 3y and 4z.",
+    "check": "4 + 4 + 4 = 12 and 3 times 2 times 4/3 times 1 = 8.",
+    "diagnostic": {
+      "question": "Which step in finding x + y + z needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three numbers",
+          "task": "What are the sum and the product of 2x, 3y and 4z?"
+        },
+        "recognition": {
+          "label": "Means",
+          "task": "Compare their two means.",
+          "card": "am-gm"
+        },
+        "carelessness": {
+          "label": "Equal",
+          "task": "What follows for the three numbers?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible 2x + 3y + 4z for 3xyz = 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-upper-counting-6": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Go from one flip to the next.",
+    "check": "1/2, 3/4, 5/8, 11/16, 21/32: closer and closer to 2/3.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Next flip",
+          "task": "What is the chance of heads after a head and after a tail?",
+          "card": "states-recursion-prob"
+        },
+        "recognition": {
+          "label": "Rule",
+          "task": "Write the chance for the next flip with the chance for this one."
+        },
+        "carelessness": {
+          "label": "Five",
+          "task": "Go on to the 5th flip."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the chance for the 6th flip?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-upper-number-theory-7": {
+    "practiceCard": "telescoping",
+    "insight": "Write the product with the middle number.",
+    "check": "The sum is 39 times 40 times 41 times 42/4 = 671580, and it ends in ...580 = 14 times 40 + 20.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Middle",
+          "task": "Write the product with y = x + 1."
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "What do the terms for y and 40 - y give together?"
+        },
+        "carelessness": {
+          "label": "Alone",
+          "task": "Which term has no partner?",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder when the sum up to x = 29 is divided by 30?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-mbmt-upper-number-theory-8": {
+    "practiceCard": "wilsons-theorem",
+    "insight": "Match k! with (40 - k)!.",
+    "check": "For the prime 5: (1! 2! 3! 4!)^2 = 288^2 leaves 4 = -1 modulo 5.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Wilson",
+          "task": "What does 40! leave modulo 41?",
+          "card": "wilsons-theorem"
+        },
+        "recognition": {
+          "label": "Pair",
+          "task": "What does k! (40 - k)! leave?"
+        },
+        "carelessness": {
+          "label": "Match",
+          "task": "How do you match the factorials of both copies?"
+        },
+        "timing": {
+          "label": "Sign",
+          "task": "Is the exponent of -1 even or odd?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What does 20! times 20! leave modulo 41?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-algebra-4": {
+    "practiceCard": "palindromes",
+    "insight": "Write the digits as a, b, a.",
+    "check": "7 + 2 + 7 = 16 and 7 = 2 + 5.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "Which digits are equal in a 3-digit palindrome?",
+          "card": "palindromes"
+        },
+        "recognition": {
+          "label": "Equations",
+          "task": "Write both conditions."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Solve them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number if the sum is 13?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-algebra-5": {
+    "practiceCard": "working-backwards",
+    "insight": "Follow a number x through all steps.",
+    "check": "x = 10: 12, 36, 30, 10.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Steps",
+          "task": "What is the result for a number x?",
+          "card": "working-backwards"
+        },
+        "recognition": {
+          "label": "Same",
+          "task": "What must be 0?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is n if he subtracts 10 instead of 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-algebra-6": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "Write both changes as equations.",
+    "check": "26 - 1 = 25 = 5^2 and 26 + 1 = 27 = 3^3.",
+    "diagnostic": {
+      "question": "Which step in finding Gablin's grapes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equations",
+          "task": "Write both conditions with G and B."
+        },
+        "recognition": {
+          "label": "Subtract",
+          "task": "Which equation for B is left?"
+        },
+        "carelessness": {
+          "label": "Factor",
+          "task": "Group the terms. Which B fits?",
+          "card": "factor-remainder-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many grapes do they have together?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-algebra-7": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Only the ratio x/y matters.",
+    "check": "t = 1.1547: 2.1547/0.1547 = 13.93, and t = -1.1547: 0.1547/2.1547 = 0.0718. The product is 1.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ratio",
+          "task": "Which values can x/y have?"
+        },
+        "recognition": {
+          "label": "Fraction",
+          "task": "Write the fraction with t = x/y."
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Compare the values for t and -t.",
+          "card": "difference-of-squares"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of both values?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-algebra-8": {
+    "practiceCard": "square-crossing-segments",
+    "insight": "Where is the middle between two neighboring squares?",
+    "check": "For 3^2: the numbers 7 to 12, and 2 + 3 + 1 = 6.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Middle",
+          "task": "What is the middle between n^2 and (n + 1)^2?"
+        },
+        "recognition": {
+          "label": "Ends",
+          "task": "Which integers are the first and the last?",
+          "card": "square-crossing-segments"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many integers have 10^2 as their nearest square?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-geometry-6": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Make one angle as small and one as large as possible.",
+    "check": "1 + 2 + 177 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the largest difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Smallest",
+          "task": "What is the smallest possible angle?"
+        },
+        "recognition": {
+          "label": "Largest",
+          "task": "How large can the largest angle be if all are different?",
+          "card": "polygon-angle-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible difference between the largest and the smallest angle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-counting-4": {
+    "practiceCard": "casework-method",
+    "insight": "List the pairs.",
+    "check": "9, 16, 21, 24.",
+    "diagnostic": {
+      "question": "Which step in counting the products needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Which pairs of different positive integers have the sum 10?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Products",
+          "task": "Are their products different?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many products are there for the sum 13?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-number-theory-1": {
+    "practiceCard": "number-of-divisors",
+    "insight": "16 is a power of 2.",
+    "check": "1, 2, 4, 8, 16.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Write 16 as a power of a prime."
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "Which powers divide it?",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many positive integers divide 81?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-number-theory-3": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Go down from 99.",
+    "check": "97 = 32 times 3 + 1.",
+    "diagnostic": {
+      "question": "Which step in finding the largest integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tests",
+          "task": "How do you test for 2, 3 and 5?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Go down",
+          "task": "Test 99, 98, 97."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest such integer greater than 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-number-theory-4": {
+    "practiceCard": "placing-digits-extremes",
+    "insight": "At least one digit must be even.",
+    "check": "9 + 8 + 8 = 25 and 9 times 8 times 8 = 576.",
+    "diagnostic": {
+      "question": "Which step in finding the largest integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even product",
+          "task": "What does the even product say about the digits?"
+        },
+        "recognition": {
+          "label": "First digits 99",
+          "task": "Can the number start with 99?"
+        },
+        "carelessness": {
+          "label": "Then 98",
+          "task": "Which last digits work?",
+          "card": "placing-digits-extremes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest such three-digit integer?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-number-theory-5": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Is the first number even or odd?",
+    "check": "8 + 9 + 10 + 11 + 12 = 50.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even",
+          "task": "What does \"3 of them are even\" say about the first number?"
+        },
+        "recognition": {
+          "label": "Threes",
+          "task": "Where can the two multiples of 3 be?",
+          "card": "divisibility-rules"
+        },
+        "carelessness": {
+          "label": "Eleven",
+          "task": "Which lists contain 11?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next such list of five integers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-number-theory-6": {
+    "practiceCard": "legendres-formula",
+    "insight": "How many zeros has each number?",
+    "check": "120 + 3628800 = 3628920.",
+    "diagnostic": {
+      "question": "Which step in counting the zeros needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "In how many zeros does 5! end?"
+        },
+        "recognition": {
+          "label": "Others",
+          "task": "And the others?",
+          "card": "legendres-formula"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "What is the tens digit of the sum?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many zeros has 10! + 15!?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-lower-number-theory-8": {
+    "practiceCard": "cycle-hunting",
+    "insight": "Compare all six orders.",
+    "check": "2^81 has 25 digits, 3^16 only 8.",
+    "diagnostic": {
+      "question": "Which step in finding the last digit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Orders",
+          "task": "Work out the exponents of all orders."
+        },
+        "recognition": {
+          "label": "Largest",
+          "task": "Which power is the largest?"
+        },
+        "carelessness": {
+          "label": "Cycle",
+          "task": "What is its last digit?",
+          "card": "cycle-hunting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the last digit of 3^16?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-upper-algebra-7": {
+    "practiceCard": "completing-the-square",
+    "insight": "Write everything with x + y and xy.",
+    "check": "x = y = 2: 4 + 4 + 4 + 69 times 4 = 288.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum z needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Use the sum",
+          "task": "Write the second equation with x + y = 4."
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Write z with xy."
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "How large can xy be?",
+          "card": "completing-the-square"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is z for x = 1 and y = 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-upper-algebra-8": {
+    "practiceCard": "completing-the-square",
+    "insight": "Look for a perfect square.",
+    "check": "x_1 = 4 + 2 sqrt 3 + 1 = 8.464 and (1 + sqrt 3)^2 + 1 = 8.464.",
+    "diagnostic": {
+      "question": "Which step in finding x_100 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Subtract 1. Which square do you see?",
+          "card": "completing-the-square"
+        },
+        "recognition": {
+          "label": "Roots",
+          "task": "How does the root of x_n - 1 change?"
+        },
+        "carelessness": {
+          "label": "Hundred",
+          "task": "What is it after 100 steps?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x_1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-upper-geometry-7": {
+    "practiceCard": "tangent-chord-angle",
+    "insight": "Where does the circle touch AB?",
+    "check": "50 + 50 + 80 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the angle DOE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Touch",
+          "task": "At which point does the circle touch AB?"
+        },
+        "recognition": {
+          "label": "Parallel",
+          "task": "How large is the angle ADE?"
+        },
+        "carelessness": {
+          "label": "Center",
+          "task": "What is the angle at the center?",
+          "card": "tangent-chord-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle DCE?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-upper-counting-6": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Look at one coin alone.",
+    "check": "0.75^4 = 0.316.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One coin",
+          "task": "When is a coin still on the table after two steps?"
+        },
+        "recognition": {
+          "label": "Four",
+          "task": "The coins are independent. What do you do?",
+          "card": "states-recursion-prob"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability after three steps?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-upper-counting-7": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "How many of the six numbers win, whatever the sum is?",
+    "check": "3/5 + 2/5 = 1 and 3/5 times 2/3 = 2/5.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One roll",
+          "task": "What is the chance to reach a multiple of 3 with the next roll?"
+        },
+        "recognition": {
+          "label": "Round",
+          "task": "What are the chances of both people in one round?",
+          "card": "states-recursion-prob"
+        },
+        "carelessness": {
+          "label": "Share",
+          "task": "What part belongs to the first person?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability with multiples of 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-upper-counting-8": {
+    "practiceCard": "truth-tellers-logic",
+    "insight": "When does somebody say \"Knight\"?",
+    "check": "2 times 20 = 40.",
+    "diagnostic": {
+      "question": "Which step in counting the orderings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sentences",
+          "task": "What does each sentence say about the two neighbors?",
+          "card": "truth-tellers-logic"
+        },
+        "recognition": {
+          "label": "Changes",
+          "task": "How often does the kind change in the line?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Choose the places of the changes and the first person."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many orderings are there if all six say \"Knave\"?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-upper-number-theory-5": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Write n as a power of 2 times an odd number.",
+    "check": "n = 2048: 512n = 2^20 has 21 divisors. n = 2026 = 2 times 1013: 11 times 2 = 22.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Smaller",
+          "task": "What do you have to make as small as possible?"
+        },
+        "recognition": {
+          "label": "Form",
+          "task": "Write the number of divisors with n = 2^a m.",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Compare m = 1 and m > 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many divisors of 512 times 2048 do not divide 512?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-upper-number-theory-6": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "Which factors give an odd last digit that is not 5?",
+    "check": "The digit 1 comes from 1 times 1, 3 times 7, 7 times 3, 9 times 9.",
+    "diagnostic": {
+      "question": "Which step in finding the least number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Odd digits",
+          "task": "When does a product end in 1, 3, 7 or 9?",
+          "card": "last-digit-patterns"
+        },
+        "recognition": {
+          "label": "Share",
+          "task": "How are these products shared among the four digits?"
+        },
+        "carelessness": {
+          "label": "Others",
+          "task": "How often do the other digits appear at least?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How often does the digit 5 appear?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-upper-number-theory-7": {
+    "practiceCard": "lcm-pair-counting",
+    "insight": "Look at the exponents of 13 and 29 separately.",
+    "check": "A small example: lcm = 2 gives (1,2), (2,1), (2,2): 3 = 2 + 2 - 1.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponents",
+          "task": "What does the lcm do with the exponents?"
+        },
+        "recognition": {
+          "label": "One prime",
+          "task": "How many pairs have the larger exponent 29?",
+          "card": "lcm-pair-counting"
+        },
+        "carelessness": {
+          "label": "Both",
+          "task": "Do the same for the other prime and multiply."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs have the lcm 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-mbmt-upper-number-theory-8": {
+    "practiceCard": "factor-pair-counting",
+    "insight": "Count in cents and write the condition as a product.",
+    "check": "7.25 + 1.16 = 8.41 = 7.25 times 1.16.",
+    "diagnostic": {
+      "question": "Which step in finding the largest d needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cents",
+          "task": "Write the condition with the prices in cents."
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "Write it as a product equal to 10000."
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "Which factor is the largest one below 900?",
+          "card": "factor-pair-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the prices if both are equal?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mbmt-lower-algebra-5": {
+    "practiceCard": "exponent-laws",
+    "insight": "Go backwards: square 2.019 again and again.",
+    "check": "2019, 44.9, 6.70, 2.59, 1.61.",
+    "diagnostic": {
+      "question": "Which step in finding the number of times needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers",
+          "task": "Which power of 2019 is on the display after k times?",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Backwards",
+          "task": "Square 2.019 until it is larger than 2019."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How often until the number is less than 1.5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mbmt-lower-algebra-7": {
+    "practiceCard": "geometric-series",
+    "insight": "Put the terms into pairs.",
+    "check": "1 + 0.333 + 0.167 + 0.056 + 0.028 + 0.009 = 1.593.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Add the first two terms, then the next two."
+        },
+        "recognition": {
+          "label": "Ratio",
+          "task": "How does each pair compare to the one before?",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Add the infinite series."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the terms with odd n only?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mbmt-lower-geometry-3": {
+    "practiceCard": "eulers-polyhedron-formula",
+    "insight": "Count the edges of the prism, then what the pyramids add.",
+    "check": "12 corners, 15 faces: 12 - 25 + 15 = 2.",
+    "diagnostic": {
+      "question": "Which step in counting the edges needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Prism",
+          "task": "How many edges has the prism?"
+        },
+        "recognition": {
+          "label": "Pyramids",
+          "task": "How many new edges does each pyramid add?",
+          "card": "eulers-polyhedron-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many corners has the figure?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mbmt-lower-geometry-8": {
+    "practiceCard": "power-of-a-point",
+    "insight": "Use the power of B and the power of C.",
+    "check": "s = 14.024: 7.512^2 = 56.43 = 14.024 times 4.024.",
+    "diagnostic": {
+      "question": "Which step in finding AB needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Power of B",
+          "task": "Write BT^2 with the side s.",
+          "card": "power-of-a-point"
+        },
+        "recognition": {
+          "label": "Power of C",
+          "task": "Do the same for C."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "What is BT + CT? What is BT - CT?"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "Find s."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would AB be for AE = AF = 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mbmt-lower-counting-1": {
+    "practiceCard": "organized-listing",
+    "insight": "What are the smallest and the largest sum?",
+    "check": "2, 3, 4, ..., 12.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ends",
+          "task": "What are the smallest and the largest sum?"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many whole numbers are there from one to the other?",
+          "card": "organized-listing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many sums are possible with three dice?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mbmt-lower-counting-2": {
+    "practiceCard": "permutations-combinations",
+    "insight": "The ant must go once in each direction.",
+    "check": "3 first steps, then 2, then 1.",
+    "diagnostic": {
+      "question": "Which step in counting the paths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Directions",
+          "task": "In which directions must the ant go?"
+        },
+        "recognition": {
+          "label": "Orders",
+          "task": "In how many orders can it do that?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many paths of length 2 lead to the opposite corner of one face?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mbmt-lower-counting-4": {
+    "practiceCard": "bounded-diophantine-count",
+    "insight": "Only the number of hops down matters.",
+    "check": "One more hop down instead of up changes the place by 14 steps.",
+    "diagnostic": {
+      "question": "Which step in counting the locations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Order",
+          "task": "Does the order of the hops matter?"
+        },
+        "recognition": {
+          "label": "Numbers",
+          "task": "How many hops down are possible?",
+          "card": "bounded-diophantine-count"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many locations are there after 7 hops?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mbmt-lower-counting-5": {
+    "practiceCard": "geometric-probability",
+    "insight": "When does the segment cross no diagonal?",
+    "check": "4 times 1/4 times 1/4 = 1/4 for \"same triangle\".",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parts",
+          "task": "Into which parts do the diagonals cut the rectangle?"
+        },
+        "recognition": {
+          "label": "Areas",
+          "task": "Why are the parts equally large?"
+        },
+        "carelessness": {
+          "label": "Same part",
+          "task": "What is the chance that both points are in the same part?",
+          "card": "geometric-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the segment crosses one given diagonal?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mbmt-lower-number-theory-1": {
+    "practiceCard": "euclidean-algorithm",
+    "insight": "Work out both numbers first.",
+    "check": "39 = 3 times 13 and 12 = 3 times 4.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest common divisor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Difference",
+          "task": "Work out 20^2 - 19^2 with a product."
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "Which factors have both numbers?",
+          "card": "euclidean-algorithm"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest common divisor of 21^2 - 19^2 and 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mbmt-lower-number-theory-2": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "Which numbers of hours fit both?",
+    "check": "30 = 10 times 3 = 3 times 10.",
+    "diagnostic": {
+      "question": "Which step in finding the number of hours needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Conditions",
+          "task": "After how many hours does he eat? When is it midnight?"
+        },
+        "recognition": {
+          "label": "Common",
+          "task": "What is the smallest common multiple?",
+          "card": "lcm-common-multiples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How often does he eat in these 30 hours, without the first time?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mbmt-lower-number-theory-4": {
+    "practiceCard": "subtract-equal-remainders",
+    "insight": "Use only the remainders modulo 5.",
+    "check": "The squares end in 9, 4, 1, 0, 1: 15 is a multiple of 5.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Remainders",
+          "task": "What do the five numbers leave modulo 5?",
+          "card": "subtract-equal-remainders"
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "Add the squares of the remainders."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder for only the first three squares?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mbmt-lower-number-theory-6": {
+    "practiceCard": "number-of-divisors",
+    "insight": "What other prime can the number have?",
+    "check": "16: 1, 2, 4, 8, 16 are five factors. 32 has six.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Other prime",
+          "task": "How many factors has 4 times another prime?",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "Powers of 2",
+          "task": "Which powers of 2 have fewer than six factors?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest multiple of 9 with fewer than six factors?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mbmt-lower-number-theory-7": {
+    "practiceCard": "repeating-decimals",
+    "insight": "What does 9 do to a repeating digit?",
+    "check": "9 times 0.111... = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Form",
+          "task": "Write an imbalanced number as a finite decimal plus something.",
+          "card": "repeating-decimals"
+        },
+        "recognition": {
+          "label": "Nine",
+          "task": "What does multiplying by 9 do?"
+        },
+        "carelessness": {
+          "label": "Eight",
+          "task": "Which x shows that 8 is not enough?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is 1/6 imbalanced?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mbmt-upper-geometry-5": {
+    "practiceCard": "shoelace-formula",
+    "insight": "Find a triangle with integer coordinates that has these sides.",
+    "check": "1 + 1 = 2, 9 + 49 = 58, 4 + 64 = 68.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "Write 2, 58 and 68 as sums of two squares."
+        },
+        "recognition": {
+          "label": "Points",
+          "task": "Find three points with these distances."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Use the shoelace formula.",
+          "card": "shoelace-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area for the sides sqrt 5, sqrt 5 and sqrt 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mbmt-upper-counting-6": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Find the chance of the sum 6 for each number of dice.",
+    "check": "7776 + 6480 + 2160 + 360 + 30 + 1 = 16807.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ways",
+          "task": "In how many ways do n dice give the sum 6?",
+          "card": "stars-and-bars"
+        },
+        "recognition": {
+          "label": "Chances",
+          "task": "What is the chance for each n?"
+        },
+        "carelessness": {
+          "label": "Share",
+          "task": "What part of the sum belongs to n = 3?",
+          "card": "conditional-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which n is the most likely?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mbmt-upper-number-theory-7": {
+    "practiceCard": "fermats-little-theorem",
+    "insight": "The powers repeat modulo 31.",
+    "check": "k = 3: 216 + 250 - 1 = 465 = 15 times 31.",
+    "diagnostic": {
+      "question": "Which step in counting the integers k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Repeat",
+          "task": "After how many steps do the powers of 6 and 5 repeat modulo 31?",
+          "card": "fermats-little-theorem"
+        },
+        "recognition": {
+          "label": "Table",
+          "task": "Work out the value for k = 1 to 6."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many k up to 100 work?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest k below 1000 that works?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-lower-algebra-8": {
+    "practiceCard": "square-of-sum",
+    "insight": "Multiply out the square and compare with twice the first equation.",
+    "check": "a = 8, b = 2: 64 + 8 = 72 and 12^2 = 144.",
+    "diagnostic": {
+      "question": "Which step in finding ab needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Expand",
+          "task": "Multiply out the second equation.",
+          "card": "square-of-sum"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "Compare with twice the first equation."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Write a with b and put it in."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a^2 + b^2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-lower-geometry-6": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "How many small pizzas fit into the large one?",
+    "check": "4 small triangles make one with double sides.",
+    "diagnostic": {
+      "question": "Which step in finding the number of people needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "How do the sides compare?"
+        },
+        "recognition": {
+          "label": "Areas",
+          "task": "How do the areas compare?",
+          "card": "similar-figures-ratios"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many people does a pizza with the side 24 feed?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-lower-geometry-8": {
+    "practiceCard": "angle-bisector-theorem",
+    "insight": "E has the same distance from AB and from BC.",
+    "check": "35 + 55 + 90 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the angle BEG needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distances",
+          "task": "How far is E from AB and from BC?"
+        },
+        "recognition": {
+          "label": "Bisector",
+          "task": "What does the line BE do?"
+        },
+        "carelessness": {
+          "label": "Angle",
+          "task": "Find the angle in the triangle BEG."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle DEG?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-lower-counting-1": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Letter first, then digit.",
+    "check": "26 times 10 = 260.",
+    "diagnostic": {
+      "question": "Which step in counting the plates needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Letters",
+          "task": "How many letters are there?"
+        },
+        "recognition": {
+          "label": "Digits",
+          "task": "How many digits go with each letter?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many plates are there with a letter and two digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-lower-counting-4": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "How much of the pie has at least one topping?",
+    "check": "35 + 25 + 15 + 25 = 100.",
+    "diagnostic": {
+      "question": "Which step in finding the percentage needs practice?",
+      "choices": {
+        "starting": {
+          "label": "At least one",
+          "task": "How much has a topping?"
+        },
+        "recognition": {
+          "label": "Overlap",
+          "task": "What do 50 and 40 count twice?",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What percentage has only strawberries?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-lower-counting-5": {
+    "practiceCard": "figure-symmetries",
+    "insight": "Where can he start, and in which direction can he read?",
+    "check": "DAVE, AVED, VEDA, EDAV, EVAD, VADE, ADEV, DEVA.",
+    "diagnostic": {
+      "question": "Which step in counting the other names needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Start",
+          "task": "How many letters can he start with?"
+        },
+        "recognition": {
+          "label": "Direction",
+          "task": "How many directions are there?",
+          "card": "figure-symmetries"
+        },
+        "carelessness": {
+          "label": "Others",
+          "task": "Take away the one he read."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many readings has a word at the corners of a pentagon?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-lower-counting-6": {
+    "practiceCard": "basic-probability",
+    "insight": "What numbers can each of them write down?",
+    "check": "4/16 = 1/4.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Numbers",
+          "task": "Which numbers can Jimmy and Jommy get? Are they equally likely?"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "Which pairs have the sum 7?",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability of the sum 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-lower-counting-7": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Place one piece first.",
+    "check": "9 times 4 = 36.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Black",
+          "task": "How many squares are there for the black piece?"
+        },
+        "recognition": {
+          "label": "White",
+          "task": "How many squares does it block?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there on a 4 by 4 board?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-lower-counting-8": {
+    "practiceCard": "recursive-counting",
+    "insight": "Which color can come after which?",
+    "check": "1 + 2 + 3 + ... + 7 = 28.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Form",
+          "task": "What do all allowed wires look like?"
+        },
+        "recognition": {
+          "label": "Numbers",
+          "task": "How many red, blue and green beads can there be?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many choices of three numbers have the sum 6?",
+          "card": "recursive-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways use all three colors?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-lower-number-theory-1": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "List the multiples of 4.",
+    "check": "4 times 7 = 28.",
+    "diagnostic": {
+      "question": "Which step in finding 5 times the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "List",
+          "task": "Which digits times 4 end in 8?",
+          "card": "last-digit-patterns"
+        },
+        "recognition": {
+          "label": "Two digits",
+          "task": "Which of them gives a two-digit number?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which digit times 6 is a two-digit number that ends in 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-lower-number-theory-4": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Use the rule for 3.",
+    "check": "30, 33, 36, 39, 60, ...",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First digit",
+          "task": "Which A are possible?"
+        },
+        "recognition": {
+          "label": "Second digit",
+          "task": "Which B are possible?",
+          "card": "divisibility-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many three-digit numbers have only digits divisible by 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-lower-number-theory-5": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write everything as a power of 2.",
+    "check": "2^9 = 512 and 2^10 = 1024.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Power",
+          "task": "Write the product as one power of 2.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Limit",
+          "task": "How large can the exponent be?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Go through b = 1, 2, 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there for \"less than 3000\"?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-lower-number-theory-6": {
+    "practiceCard": "gcd-lcm-product",
+    "insight": "Take the greatest common factor out of both numbers.",
+    "check": "3 and 24: gcd 3, lcm 24 = 8 times 3.",
+    "diagnostic": {
+      "question": "Which step in finding the quotient needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Names",
+          "task": "Write both numbers with their greatest common factor.",
+          "card": "gcd-lcm-product"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "What is xy?"
+        },
+        "carelessness": {
+          "label": "Coprime",
+          "task": "Which x and y have no common factor?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What can the quotient be for 12 in place of 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-lower-number-theory-7": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "When do two rhythms meet at some time?",
+    "check": "91 = 13 times 7: with k = 7 the days leave remainders 0 and 1 modulo 7, never the same.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "No common factor",
+          "task": "What happens if 91 and k have no common factor?"
+        },
+        "recognition": {
+          "label": "Common factor",
+          "task": "Which k share a factor with 91?",
+          "card": "lcm-common-multiples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum for 85 in place of 91?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-upper-algebra-6": {
+    "practiceCard": "completing-the-square",
+    "insight": "Put a for x + 1.",
+    "check": "x = -1, y = 0: 0 + 1 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Replace",
+          "task": "Which expression appears in both brackets?"
+        },
+        "recognition": {
+          "label": "Expand",
+          "task": "Multiply out. What cancels?",
+          "card": "completing-the-square"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "When is the rest smallest?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value for x = 0 and y = 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-upper-algebra-7": {
+    "practiceCard": "floor-basics",
+    "insight": "Between which integers is x?",
+    "check": "3.25 times 10 times 4 = 130.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Range",
+          "task": "Between which integers does x lie?",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Values",
+          "task": "Which values can the inner ceiling have?"
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Find x for each and test it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x for 100 in place of 130?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-upper-algebra-8": {
+    "practiceCard": "am-gm",
+    "insight": "Put t for a + 8/a. Which values can t have?",
+    "check": "a = 2.828: t = 5.657 and 5.657 + 1.414 = 7.071.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Replace",
+          "task": "Put t for the first two terms."
+        },
+        "recognition": {
+          "label": "Range",
+          "task": "What is the smallest value of t?",
+          "card": "am-gm"
+        },
+        "carelessness": {
+          "label": "Grow",
+          "task": "Does t + 8/t grow or fall for these t?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum of t + 8/t for all positive t?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-upper-geometry-4": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Use similar triangles with the tip at the light.",
+    "check": "7/24 = 21/72.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rim",
+          "task": "How far is the lower rim below the light?"
+        },
+        "recognition": {
+          "label": "Paper",
+          "task": "How far is the paper below the light?",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Circle",
+          "task": "What is the radius of the lit circle?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area if the lamp hangs 24 cm above the paper?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-upper-geometry-5": {
+    "practiceCard": "law-of-cosines",
+    "insight": "Write an equation for the side CA.",
+    "check": "The height from B is 12: 13^2 - 12^2 = 5^2, so CA = 12 - 5 or 12 + 5.",
+    "diagnostic": {
+      "question": "Which step in finding the difference of the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Use the law of cosines at the angle C.",
+          "card": "law-of-cosines"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Which two lengths can CA have?"
+        },
+        "carelessness": {
+          "label": "Areas",
+          "task": "Write the area with CA."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far apart are the two places of A?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-upper-counting-5": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Count the outcomes with a pair that selects each other.",
+    "check": "30/81 = 10/27.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One pair",
+          "task": "In how many outcomes does a given pair select each other?"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "How many pairs are there? What is counted twice?",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Subtract from all outcomes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for 3 clubs?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-upper-counting-6": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Go from one pick of Mr. Schwartz to the next.",
+    "check": "0.3818 times 0.3571 times 0.75 = 0.1023.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "What is the chance that all three are left at the 4th pick?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Second",
+          "task": "What is the chance that the other two are left at the 8th pick?"
+        },
+        "carelessness": {
+          "label": "Third",
+          "task": "What is the chance for the 10th pick?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability with the 1st, 2nd and 3rd picks?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-upper-number-theory-5": {
+    "practiceCard": "working-backwards",
+    "insight": "Work backwards from 2018.",
+    "check": "1, 11, 20, 201, 2011, 2018: 1 + 9 + 1 + 1 + 7 = 19.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum number of turns needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Backwards",
+          "task": "What are the two moves backwards?",
+          "card": "working-backwards"
+        },
+        "recognition": {
+          "label": "Digits",
+          "task": "How do you get rid of a digit?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the steps from 2018 to 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum to get to 2011?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-upper-number-theory-6": {
+    "practiceCard": "floor-basics",
+    "insight": "Look at the numbers between two cubes.",
+    "check": "k = 1: 1 to 7, 7 numbers. k = 2: 8, 10, ..., 26, 10 numbers.",
+    "diagnostic": {
+      "question": "Which step in counting the integers n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Blocks",
+          "task": "For which n is the floor equal to k?",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "One block",
+          "task": "How many multiples of k are in this block?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "Add for k = 1 to 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there in the block k = 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-mbmt-upper-number-theory-7": {
+    "practiceCard": "crt",
+    "insight": "Double all four conditions.",
+    "check": "8508 = 7 times 1215 + 3 = 11 times 773 + 5 = 13 times 654 + 6 = 17 times 500 + 8.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Double",
+          "task": "What does 2n leave in each case?"
+        },
+        "recognition": {
+          "label": "One more",
+          "task": "What is true for 2n + 1?",
+          "card": "crt"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "What is the smallest such n?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next such n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-lower-algebra-5": {
+    "practiceCard": "quadratic-formula",
+    "insight": "Write the steps as an equation.",
+    "check": "2 times 2 = 4, 4 - 3 = 1, 1 times 2 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "Write the steps with n."
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "Which solution is a positive integer?",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the other solution of the equation?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-lower-algebra-6": {
+    "practiceCard": "estimating-answers",
+    "insight": "Square everything.",
+    "check": "3.6^2 = 12.96, and 13 is too large.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Square the three parts.",
+          "card": "estimating-answers"
+        },
+        "recognition": {
+          "label": "Integers",
+          "task": "Which integers lie in between? Does 9 count?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many integers x have 5 < sqrt x < 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-lower-geometry-2": {
+    "practiceCard": "angle-chasing",
+    "insight": "First the complement, then the supplement.",
+    "check": "90 - 35 = 55 and 180 - 55 = 125.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Complement",
+          "task": "What is the complement of 35 degrees?"
+        },
+        "recognition": {
+          "label": "Supplement",
+          "task": "What is the supplement of that angle?",
+          "card": "angle-chasing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the complement of the supplement of 125 degrees?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-lower-geometry-4": {
+    "practiceCard": "distance-midpoint",
+    "insight": "Halve the coordinates twice.",
+    "check": "(8, 12), (4, 6), (2, 3).",
+    "diagnostic": {
+      "question": "Which step in finding the final coordinates needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First stop",
+          "task": "Where is the car halfway?",
+          "card": "distance-midpoint"
+        },
+        "recognition": {
+          "label": "Second stop",
+          "task": "Where is it halfway back?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far has the car driven, compared with the way to (8, 12)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-lower-geometry-5": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "Set both volumes equal.",
+    "check": "2/3 times 216 = 144 and 9 times 16 = 144.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Can",
+          "task": "What is the volume of the can?",
+          "card": "prism-pyramid-volumes"
+        },
+        "recognition": {
+          "label": "Bowl",
+          "task": "What is the volume of half a ball?",
+          "card": "sphere-formulas"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Set them equal and find r."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius if the can is only 2 high?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-lower-counting-3": {
+    "practiceCard": "handshakes-diagonals",
+    "insight": "Each handshake needs two people.",
+    "check": "3 + 2 + 1 = 6.",
+    "diagnostic": {
+      "question": "Which step in counting the handshakes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "How many pairs of people are there?",
+          "card": "handshakes-diagonals"
+        },
+        "recognition": {
+          "label": "Twice",
+          "task": "Why do you divide 4 times 3 by 2?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many handshakes are there for 6 people?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-lower-counting-6": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Choose the first song, the second song, and so on.",
+    "check": "6 times 5 times 4 times 3 times 2 times 1 = 720.",
+    "diagnostic": {
+      "question": "Which step in counting the orders needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "How many choices are there for the first song?"
+        },
+        "recognition": {
+          "label": "Next",
+          "task": "How many are left for each next song?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many orders are there if his favorite song comes first?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-lower-number-theory-3": {
+    "practiceCard": "floor-multiples",
+    "insight": "How often does 4 fit into 100?",
+    "check": "100/4 = 25.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "List",
+          "task": "Which is the first multiple of 4? Which is the last?"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many are there?",
+          "card": "floor-multiples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are divisible by 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-lower-number-theory-4": {
+    "practiceCard": "euclidean-algorithm",
+    "insight": "Factor both, or subtract.",
+    "check": "91 - 78 = 13, and 13 divides both.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest common factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract",
+          "task": "Which number divides the difference of both?",
+          "card": "euclidean-algorithm"
+        },
+        "recognition": {
+          "label": "Test",
+          "task": "Does it divide both numbers?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest common factor of 91 and 119?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-lower-number-theory-5": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Use the digit sum.",
+    "check": "2010, 2013, 2016, 2019.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digit sum",
+          "task": "What is the digit sum with A?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Values",
+          "task": "Which digits A fit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is A if the number is divisible by 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-lower-number-theory-6": {
+    "practiceCard": "max-product-fixed-sum",
+    "insight": "List the pairs of primes.",
+    "check": "13 times 17 = 15^2 - 2^2 = 221.",
+    "diagnostic": {
+      "question": "Which step in finding the largest product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Which primes add up to 30?"
+        },
+        "recognition": {
+          "label": "Largest",
+          "task": "Which pair has the largest product?",
+          "card": "max-product-fixed-sum"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible product?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-lower-number-theory-7": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "How far apart are two days with both?",
+    "check": "Day 1, day 13 and day 25.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest number of days needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distance",
+          "task": "How many days are between two days with both?",
+          "card": "lcm-common-multiples"
+        },
+        "recognition": {
+          "label": "First",
+          "task": "What is the best first day?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many fit into 28 days?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the most in 24 days?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-lower-number-theory-8": {
+    "practiceCard": "chicken-mcnugget",
+    "insight": "Five numbers in a row are enough to get all larger ones.",
+    "check": "5 times 8 - 5 - 8 = 27.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reach",
+          "task": "Which numbers near 30 can you buy?"
+        },
+        "recognition": {
+          "label": "All larger",
+          "task": "Why are five numbers in a row enough?"
+        },
+        "carelessness": {
+          "label": "Not",
+          "task": "Why can you not buy 27?",
+          "card": "chicken-mcnugget"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest number for packages of 4 and 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-upper-algebra-4": {
+    "practiceCard": "vietas-general",
+    "insight": "Solve for x^2 first.",
+    "check": "The roots are 4.732, 1.268, -1.268, -4.732: 6 + 6 = 12.",
+    "diagnostic": {
+      "question": "Which step in finding ab + cd needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Solve the equation for x^2."
+        },
+        "recognition": {
+          "label": "Roots",
+          "task": "Write the roots without nested roots and sort them."
+        },
+        "carelessness": {
+          "label": "Products",
+          "task": "Find ab and cd.",
+          "card": "vietas-general"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is ad + bc?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-upper-algebra-5": {
+    "practiceCard": "sfft",
+    "insight": "How many muffins are left?",
+    "check": "2 times 3 = 6 are left of 12.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Left",
+          "task": "Which array is left?"
+        },
+        "recognition": {
+          "label": "Equation",
+          "task": "Write that it is half of all muffins."
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "Write it as a product and find the factors.",
+          "card": "sfft"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the possible n if he leaves one third of the muffins?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-upper-algebra-7": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Look at the average after each complete group.",
+    "check": "(3795 + 253)/264 = 4048/264 = 15.333.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Groups",
+          "task": "What is the average after the group of the number m?",
+          "card": "arithmetic-series"
+        },
+        "recognition": {
+          "label": "Between",
+          "task": "Between which groups is the average 46/3?"
+        },
+        "carelessness": {
+          "label": "Inside",
+          "task": "How many numbers 23 do you need?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(n) after the group of 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-upper-geometry-4": {
+    "practiceCard": "shoelace-formula",
+    "insight": "Use coordinates and find O first.",
+    "check": "O = (4.909, 2.909), and 3 + 5.4545 = 8.4545 = 93/11.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Write the coordinates of W, X, Y and Z."
+        },
+        "recognition": {
+          "label": "Crossing",
+          "task": "Find the point O."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Cut the quadrilateral into two triangles.",
+          "card": "shoelace-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the rectangle's part OXCY?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-upper-geometry-5": {
+    "practiceCard": "inscribed-angle-theorem",
+    "insight": "The vertices lie on a circle.",
+    "check": "17 times 180/450 = 6.8 = 34/5.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Circle",
+          "task": "How large is the arc between two neighboring vertices?"
+        },
+        "recognition": {
+          "label": "Angle",
+          "task": "Write the angle with the number of arcs it sees.",
+          "card": "inscribed-angle-theorem"
+        },
+        "carelessness": {
+          "label": "Integer",
+          "task": "For which m is n an integer?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest n for an angle of 7 degrees?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-upper-geometry-6": {
+    "practiceCard": "right-triangle-altitude",
+    "insight": "M has the same distance from all three corners.",
+    "check": "BD = 1, DC = 25: 5^2 = 1 times 25.",
+    "diagnostic": {
+      "question": "Which step in finding AB/AC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Midpoint",
+          "task": "How long are MB and MC?"
+        },
+        "recognition": {
+          "label": "Foot",
+          "task": "How long are DM, BD and DC?"
+        },
+        "carelessness": {
+          "label": "Similar",
+          "task": "Which triangles are similar?",
+          "card": "right-triangle-altitude"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length of AB?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-upper-number-theory-7": {
+    "practiceCard": "stars-and-bars",
+    "insight": "How small must one of the numbers be?",
+    "check": "1/2 + 1/2 + 1/2017 = 2018/2017, and 1 + 1/4034 + 1/4034 = 2018/2017.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Size",
+          "task": "Can all three numbers be at least 3?"
+        },
+        "recognition": {
+          "label": "With a 1",
+          "task": "Which y and z go with x = 1? Write a product."
+        },
+        "carelessness": {
+          "label": "Without a 1",
+          "task": "Which triples have a 2 but no 1?"
+        },
+        "timing": {
+          "label": "Sum",
+          "task": "Add over all orders.",
+          "card": "stars-and-bars"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many triples are in S?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-upper-number-theory-8": {
+    "practiceCard": "base-conversion",
+    "insight": "Which digits have the sums in base 26?",
+    "check": "2202201 in base 3 = 1458 + 486 + 54 + 18 + 1 = 2017.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "Which digits can a sum have in base 26?",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "Order",
+          "task": "Which number in base 3 has the same digits as the 2017th sum?"
+        },
+        "carelessness": {
+          "label": "Remainder",
+          "task": "Work out the powers of 26 modulo 1000."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 10th smallest sum?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-algebra-4": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write 2^12 as a fourth power.",
+    "check": "8^4 = 4096 = 2^12.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fourth power",
+          "task": "Write 2^12 as something to the power 4.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "What is n?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is n if n^3 = 2^12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-algebra-5": {
+    "practiceCard": "linear-elimination",
+    "insight": "Write everything with Bob's red apples.",
+    "check": "Bob 10 red, 40 green. Alice 30 red, 20 green.",
+    "diagnostic": {
+      "question": "Which step in finding Alice's red apples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bob",
+          "task": "Write Bob's red and green apples with one letter."
+        },
+        "recognition": {
+          "label": "Alice",
+          "task": "Write Alice's apples with the same letter."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Use that she has 50 apples.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many red apples would Alice have with 100 apples each?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-algebra-6": {
+    "practiceCard": "coefficient-extraction",
+    "insight": "Which x makes all powers equal to 1?",
+    "check": "16 + 80 + 92 - 20 + 1 = 169.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Value",
+          "task": "What does the polynomial give for x = 1?",
+          "card": "coefficient-extraction"
+        },
+        "recognition": {
+          "label": "Work out",
+          "task": "Work out the bracket and square it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the constant term?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-algebra-7": {
+    "practiceCard": "vietas-general",
+    "insight": "Use the sum of the roots and the sum of the products in pairs.",
+    "check": "1 + 9 + 9 = 19.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Vieta",
+          "task": "What are the sum of the roots and the sum of the products in pairs?",
+          "card": "vietas-general"
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "Write the sum of the squares with both."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product of the roots?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-geometry-3": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "How long is the segment between two midpoints?",
+    "check": "1 + 1 + 1 = 3 = 6/2.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One side",
+          "task": "How long is one side of the new triangle?",
+          "card": "similar-figures-ratios"
+        },
+        "recognition": {
+          "label": "Perimeter",
+          "task": "Add the three sides."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What part of the area has the new triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-geometry-4": {
+    "practiceCard": "triangle-inequality",
+    "insight": "Use the triangle inequality twice.",
+    "check": "70 + 71 + ... + 78 = 9 times 74 = 666.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Limits",
+          "task": "Between which numbers must BC lie?",
+          "card": "triangle-inequality"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "Add the integers. What is the middle one?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many integer lengths are possible for AC = 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-geometry-6": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "How far is the center from the side?",
+    "check": "8^2 + 15^2 = 17^2.",
+    "diagnostic": {
+      "question": "Which step in finding EF needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distances",
+          "task": "What are the radius and the distance to AB?"
+        },
+        "recognition": {
+          "label": "Half chord",
+          "task": "Find half of EF with a right triangle.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is EF for the diameter 50?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-geometry-7": {
+    "practiceCard": "abs-value-graphing",
+    "insight": "Look at one quarter of the plane.",
+    "check": "The diagonals are 6 and 4: 6 times 4/2 = 12.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corners",
+          "task": "Where does the shape meet the axes?",
+          "card": "abs-value-graphing"
+        },
+        "recognition": {
+          "label": "Quarter",
+          "task": "What is the area in the first quadrant?"
+        },
+        "carelessness": {
+          "label": "All",
+          "task": "How many such parts are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area for |x| + |y| = 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-counting-1": {
+    "practiceCard": "permutations-combinations",
+    "insight": "The choices are independent, so multiply.",
+    "check": "16 times 18 = 288 and 288 times 7 = 2016.",
+    "diagnostic": {
+      "question": "Which step in counting the outfits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two pieces",
+          "task": "How many ways are there for top and skirt?"
+        },
+        "recognition": {
+          "label": "Boots",
+          "task": "Multiply by the number of boots.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many outfits are there without boots?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-counting-3": {
+    "practiceCard": "expected-value",
+    "insight": "What is the chance that one coin remains?",
+    "check": "2016, 1008, 504.",
+    "diagnostic": {
+      "question": "Which step in finding the average number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One coin",
+          "task": "What is the chance that a coin remains?"
+        },
+        "recognition": {
+          "label": "All",
+          "task": "Multiply by the number of coins.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many remain on average after three rounds?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-counting-4": {
+    "practiceCard": "bijection-method",
+    "insight": "What must come after the first head?",
+    "check": "TTTTTTTT, TTTTTTTH, ..., HHHHHHHH: 9.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Form",
+          "task": "What do sequences without HT look like?",
+          "card": "bijection-method"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for 4 flips?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-counting-5": {
+    "practiceCard": "complementary-counting",
+    "insight": "Count \"none\" as a choice of its own.",
+    "check": "5 times 4 times 3 - 1 = 59.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "None",
+          "task": "How many choices are there for each kind, with \"none\"?"
+        },
+        "recognition": {
+          "label": "Nothing",
+          "task": "Which pizza is not allowed?",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pizzas have all three kinds?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-counting-6": {
+    "practiceCard": "independent-events",
+    "insight": "Two orders are possible.",
+    "check": "16/25 + 1/25 + 8/25 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tails",
+          "task": "What is the probability of tails?"
+        },
+        "recognition": {
+          "label": "Orders",
+          "task": "Which orders give different results?",
+          "card": "independent-events"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability of two tails?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-counting-7": {
+    "practiceCard": "expected-value",
+    "insight": "The chance is the same in each minute.",
+    "check": "1 + 4/5 times 5 = 5.",
+    "diagnostic": {
+      "question": "Which step in finding the average time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One minute",
+          "task": "What is the chance to reach B in the next minute?"
+        },
+        "recognition": {
+          "label": "Equation",
+          "task": "Write an equation for the average time.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average time for a triangle ABC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-counting-8": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Only how often each number occurs matters.",
+    "check": "10 + 90 + 120 = 220.",
+    "diagnostic": {
+      "question": "Which step in counting the sets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cases",
+          "task": "How many sets have three equal, two equal or no equal numbers?"
+        },
+        "recognition": {
+          "label": "Bars",
+          "task": "How do you count all of them at once?",
+          "card": "stars-and-bars"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many sets of 2 such numbers are there?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-number-theory-1": {
+    "practiceCard": "wilsons-theorem",
+    "insight": "7 is a prime.",
+    "check": "720 = 7 times 102 + 6.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factorial",
+          "task": "What is 6!?"
+        },
+        "recognition": {
+          "label": "Remainder",
+          "task": "Divide by 7, or use Wilson's theorem.",
+          "card": "wilsons-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder of 10! divided by 11?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-number-theory-2": {
+    "practiceCard": "arithmetic-series",
+    "insight": "List the first and the last number.",
+    "check": "100/5 = 20 groups of five numbers.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ends",
+          "task": "What are the first and the last such number?"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many steps of 5 are in between?",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many integers from 0 to 100 leave 1 when divided by 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-number-theory-3": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "Do not forget Alex.",
+    "check": "120 = 5 times 24 = 6 times 20 = 8 times 15.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "People",
+          "task": "How many people are there in each case?"
+        },
+        "recognition": {
+          "label": "Multiple",
+          "task": "What is the smallest common multiple?",
+          "card": "lcm-common-multiples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is n without the group of 7 others?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-number-theory-4": {
+    "practiceCard": "sum-of-divisors",
+    "insight": "Take the factor 6 out of these divisors.",
+    "check": "6 times 992 = 5952.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Take out",
+          "task": "Write the divisors as 6k. What does k divide?"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "What is the sum of the divisors of that number?",
+          "card": "sum-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of all odd divisors of 2016?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-number-theory-5": {
+    "practiceCard": "crt",
+    "insight": "Which last digit has n?",
+    "check": "101 = 11 times 9 + 2 = 10 times 10 + 1.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ten",
+          "task": "Which numbers leave 1 when divided by 10?"
+        },
+        "recognition": {
+          "label": "Nine",
+          "task": "Which of them leaves 2 when divided by 9?",
+          "card": "crt"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next number after n with both properties?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-number-theory-6": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "The pattern repeats after 30.",
+    "check": "25 times 8 = 200.",
+    "diagnostic": {
+      "question": "Which step in finding the 200th integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pattern",
+          "task": "Which numbers from 1 to 30 are left?",
+          "card": "inclusion-exclusion"
+        },
+        "recognition": {
+          "label": "Blocks",
+          "task": "In which block is the 200th one?"
+        },
+        "carelessness": {
+          "label": "Place",
+          "task": "Which place has it in the block?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 100th such integer?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-number-theory-7": {
+    "practiceCard": "squares-mod-small",
+    "insight": "Look at remainders modulo 8.",
+    "check": "b = 1: 3. b = 3: 19. b = 5: 51. None is a square.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Odd squares",
+          "task": "What does the square of an odd number leave modulo 8?",
+          "card": "squares-mod-small"
+        },
+        "recognition": {
+          "label": "a^2",
+          "task": "What would a^2 leave then? Is that possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a for b = 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-number-theory-8": {
+    "practiceCard": "cycle-hunting",
+    "insight": "The last digits of the powers of 3 repeat after 4.",
+    "check": "a_1 = 27 ends in 7, and 27 = 4 times 6 + 3.",
+    "diagnostic": {
+      "question": "Which step in finding the units digit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cycle",
+          "task": "What are the last digits of the powers of 3?",
+          "card": "cycle-hunting"
+        },
+        "recognition": {
+          "label": "Exponent",
+          "task": "What does the exponent leave modulo 4?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the units digit of a_1 + a_2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-upper-algebra-3": {
+    "practiceCard": "vietas-general",
+    "insight": "How do the roots of f(x + 2) compare to the roots of f?",
+    "check": "-1729 - 2 - 2 - 2 = -1735.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the roots needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum of f",
+          "task": "What is the sum of the roots of f?",
+          "card": "vietas-general"
+        },
+        "recognition": {
+          "label": "Shift",
+          "task": "What happens to each root?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the roots of f(2x)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-upper-algebra-5": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Write the factors as 50 + k and 50 - k.",
+    "check": "The squares 1^2 + ... + 50^2 = 42925.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rewrite",
+          "task": "Write each product with k. How many products are there?"
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "What is the sum of the squares up to 50?",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Subtract it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 10*10 + 11*9 + ... + 20*0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-upper-geometry-4": {
+    "practiceCard": "power-of-a-point",
+    "insight": "The product of the two distances from C is always the same.",
+    "check": "24 times 24 = 576 = 16 times 36.",
+    "diagnostic": {
+      "question": "Which step in finding the longest CD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Power",
+          "task": "What is CD times CE for every ray?",
+          "card": "power-of-a-point"
+        },
+        "recognition": {
+          "label": "Closer",
+          "task": "What does it mean that D is the closer point?"
+        },
+        "carelessness": {
+          "label": "Longest",
+          "task": "For which ray is CD as long as possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is CE if CD = 18?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-upper-geometry-5": {
+    "practiceCard": "inradius-area",
+    "insight": "Cut the cone through its axis.",
+    "check": "12/4.5 = 2.667.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Section",
+          "task": "Which triangle do you see? What are its sides?"
+        },
+        "recognition": {
+          "label": "Radius",
+          "task": "What is the radius of its inscribed circle?",
+          "card": "inradius-area"
+        },
+        "carelessness": {
+          "label": "Volumes",
+          "task": "Find both volumes and divide."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio of the surface of the cone, base included, to the surface of the sphere?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-upper-geometry-6": {
+    "practiceCard": "geometric-probability",
+    "insight": "Where may the center of the disk be?",
+    "check": "In a computer trial with 200000 disks the share was 0.7856, and pi/4 = 0.7854.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Center",
+          "task": "How far may the center be from a lattice point?"
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "Look at one unit square around a lattice point. Which part is good?",
+          "card": "geometric-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for the radius 1/4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-upper-geometry-7": {
+    "practiceCard": "reflection-coordinates",
+    "insight": "Reflect B across AC.",
+    "check": "1 + 2.646 = 3.646.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fixed",
+          "task": "Which side does not change?"
+        },
+        "recognition": {
+          "label": "Reflect",
+          "task": "Which point can replace B?",
+          "card": "reflection-coordinates"
+        },
+        "carelessness": {
+          "label": "Distance",
+          "task": "How far is it from D?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the perimeter for P = C?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-upper-counting-5": {
+    "practiceCard": "complementary-counting",
+    "insight": "Count the numbers without a 0, then the ones without a 3, 6 or 9.",
+    "check": "729 - 216 = 513.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Positive",
+          "task": "Which digit is not allowed? How many numbers are left?"
+        },
+        "recognition": {
+          "label": "Opposite",
+          "task": "How many have no digit 3, 6 or 9?",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Subtract."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many two-digit numbers have this property?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-upper-counting-6": {
+    "practiceCard": "complementary-counting",
+    "insight": "What is the opposite?",
+    "check": "90/1024 = 0.088, and 1 - 0.088 = 0.912 = 467/512.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Opposite",
+          "task": "How many pies of each type are there if no type has 3?",
+          "card": "complementary-counting"
+        },
+        "recognition": {
+          "label": "Orders",
+          "task": "How many orders are there?"
+        },
+        "carelessness": {
+          "label": "Probability",
+          "task": "How likely is each order?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that all 6 pies are apple?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-upper-counting-7": {
+    "practiceCard": "symmetry-probability",
+    "insight": "Which cards matter?",
+    "check": "4/16 times 3/15 times 2/14 times 1/13 = 1/1820.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Matter",
+          "task": "Which cards matter, and how many are there?"
+        },
+        "recognition": {
+          "label": "Places",
+          "task": "Which places must the aces have among them?",
+          "card": "symmetry-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the 4 aces come before the 4 kings?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-upper-number-theory-2": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Which exponents of 2016 are odd?",
+    "check": "2016 times 14 = 28224 = 168^2.",
+    "diagnostic": {
+      "question": "Which step in counting the integers n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Factor 2016.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Form",
+          "task": "Which form must n have?"
+        },
+        "carelessness": {
+          "label": "Limit",
+          "task": "How many such n are at most 2016?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest such n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-upper-number-theory-4": {
+    "practiceCard": "euclidean-algorithm",
+    "insight": "Subtract the two values.",
+    "check": "f(3) = 15 and f(4) = 24: the greatest common divisor is 3.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Difference",
+          "task": "What is f(n + 1) - f(n)?"
+        },
+        "recognition": {
+          "label": "Reduce",
+          "task": "What is left of 4 f(n) when you divide by 2n + 3?",
+          "card": "euclidean-algorithm"
+        },
+        "carelessness": {
+          "label": "Reach",
+          "task": "For which n is the largest value reached?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next n after 3 with this value?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-upper-number-theory-5": {
+    "practiceCard": "pigeonhole",
+    "insight": "What is the smallest prime factor of a composite number up to 2016?",
+    "check": "43^2 = 1849 and 47^2 = 2209.",
+    "diagnostic": {
+      "question": "Which step in finding the largest size needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "How large can the smallest prime factor of an element be?"
+        },
+        "recognition": {
+          "label": "Different",
+          "task": "Can two elements share a prime?",
+          "card": "pigeonhole"
+        },
+        "carelessness": {
+          "label": "Reach",
+          "task": "Which set has one element for each of these primes?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest size for 100 in place of 2016?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-upper-number-theory-6": {
+    "practiceCard": "sophie-germain",
+    "insight": "Which square is it?",
+    "check": "262144 + 1024 + 1 = 263169 = 513^2.",
+    "diagnostic": {
+      "question": "Which step in counting the divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Write 2^10 as 2 times 2^9. Which square do you see?",
+          "card": "sophie-germain"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Factor 513."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Count the divisors of the square."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many divisors has 513?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-upper-number-theory-7": {
+    "practiceCard": "an-minus-bn",
+    "insight": "What does 10^k leave modulo 10^k + 1?",
+    "check": "k = 20: 10^100 + 1 = (10^20)^5 + 1, and x^5 + 1 has the factor x + 1.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of all k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Remainder",
+          "task": "What does 10^k leave when divided by 10^k + 1?"
+        },
+        "recognition": {
+          "label": "Odd quotient",
+          "task": "For which divisors k of 100 is 100/k odd?",
+          "card": "an-minus-bn"
+        },
+        "carelessness": {
+          "label": "No others",
+          "task": "Why does no other k work?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which k > 0 does 10^k + 1 divide 10^12 + 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-upper-number-theory-8": {
+    "practiceCard": "digit-sum-carries",
+    "insight": "Use the digit sum, as with the rule for 9.",
+    "check": "60 - 4 = 56.",
+    "diagnostic": {
+      "question": "Which step in counting the values of b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digit sum",
+          "task": "What does x leave when divided by b - 1?",
+          "card": "digit-sum-carries"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "What is the digit sum? How many divisors has it?"
+        },
+        "carelessness": {
+          "label": "Digits",
+          "task": "Which b are too small?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest possible b?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-upper-counting-5": {
+    "practiceCard": "counting-functions",
+    "insight": "How many ways are there to choose some of the mints?",
+    "check": "4096 - 256 = 3840 and 12 + 8 = 20.",
+    "diagnostic": {
+      "question": "Which step in finding N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choices",
+          "task": "How many ways are there to choose from a mints?",
+          "card": "counting-functions"
+        },
+        "recognition": {
+          "label": "Difference",
+          "task": "What happens to the choices that are not allowed when you subtract?"
+        },
+        "carelessness": {
+          "label": "Powers",
+          "task": "Which two powers of 2 have the difference 3840?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is N for the difference 960?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-upper-number-theory-3": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Count the multiples of 3, of 7 and of 21.",
+    "check": "257 with only 3 and 85 with only 7: 342.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Count",
+          "task": "How many three-digit multiples of 3 and of 7 are there?"
+        },
+        "recognition": {
+          "label": "Both",
+          "task": "How many are multiples of both?",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Not both",
+          "task": "How often do you have to subtract them?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are divisible by 3 or by 7 or by both?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-upper-number-theory-5": {
+    "practiceCard": "product-of-divisors",
+    "insight": "The divisors form pairs with the product n.",
+    "check": "n = 12: 1 times 2 times 3 times 4 times 6 times 12 = 1728 = 12^3, and the sixth root is sqrt 12.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "What is the product of all divisors of n?",
+          "card": "product-of-divisors"
+        },
+        "recognition": {
+          "label": "Mean",
+          "task": "What is the multiplicative average then?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many n fit? What are the last three digits?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the multiplicative average of 100?"
         },
         "none": {
           "label": "None of these describes my difficulty."
