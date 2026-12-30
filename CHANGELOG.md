@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**The quick check before merging problems now measures width too (Claude, 2026-12-30; asked for by the owner).** `tools/check-problems.sh` also runs `check-display-width.cjs`, about one second, because a solution corrected in a textbook left a line too wide for a phone (PR #983) and nothing noticed before the merge. CHECKS.md no longer says that the script runs the chapters' verify scripts, which it never did.
+
 **Solutions on their own page: all of Fermat (Claude, 2026-12-29; asked for by the owner).** The 243 problems of the Fermat Contest (1998 to 2025) that were solved only in a textbook now have a solution, a follow-up for mistakes and a register entry on their own page. Five have a new figure.
 
 **BmMT 2012 to 2025: solutions on the problem pages (Claude, 2026-12-29; asked for by the owner).** 116 BmMT problems that were solved only in a textbook now have a solution on their own page, a Mark your mistake follow-up and a register entry. 6 geometry problems got a figure. No answer and no rating changed.

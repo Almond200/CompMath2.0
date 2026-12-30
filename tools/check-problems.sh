@@ -15,6 +15,7 @@ run node tests/short-answer-keys.cjs
 run node tests/problem-difficulty.cjs
 run python3 tools/check-statements.py
 run python3 tools/hmmt-results.py --check
+run node tools/curriculum/check-display-width.cjs   # a textbook solution's math fits a phone (owner, 2026-12-30)
 ${JSC:-tools/jsc-node} tools/validate-problem-db.js > "$log" 2>&1
 if grep -q '^OK' "$log"; then echo "ok      tools/validate-problem-db.js"; else echo "FAILED  tools/validate-problem-db.js"; tail -15 "$log"; bad=1; fi
 rm -f "$log"
