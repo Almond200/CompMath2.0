@@ -234032,5 +234032,905 @@
       "elo": 2600,
       "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
     }
+  },
+  "2026-ukmt-jmc-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: all five results were worked out again.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 620,
+      "elo": 620,
+      "reason": "Keep 620: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-2": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the outside edges of the five shapes were counted.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the paper prints all five shapes"
+    },
+    "ratingReview": {
+      "previous": 620,
+      "elo": 620,
+      "reason": "Keep 620: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand: −2 and −10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 24 + 16 + 12 = 52.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 640,
+      "elo": 640,
+      "reason": "Keep 640: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 70 · 8760 = 613,200.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-6": {
+    "subject": "algebra",
+    "verification": "A computer added all eight numbers: 532.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-7": {
+    "subject": "number theory",
+    "verification": "A computer found the list with 2003 and checked that all five numbers are prime.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-8": {
+    "subject": "geometry",
+    "verification": "Checked by hand with 9 by 6 and 10 by 5: both give 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the paper prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-9": {
+    "subject": "number theory",
+    "verification": "A computer counted: the fifteenth number is 28.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-10": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the four angles of the kite add up to 360°.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-11": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 45 is odd.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-12": {
+    "subject": "combinatorics",
+    "verification": "A computer followed every order of eating that keeps a symmetric array: the longest has 17 biscuits.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-13": {
+    "subject": "number theory",
+    "verification": "A computer tried all digits: the sum is always 18.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-14": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 104 − 80 = 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the paper prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-15": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the net was folded step by step, and all neighbors of the arrow faces listed.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-16": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all orders: x is always 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-17": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all orders of the six digits: 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-18": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all orders of the five numbers: at most 4 statements are true.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-19": {
+    "subject": "geometry",
+    "verification": "Checked by hand with q = 40° and q = 30°: both give 40°.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-20": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 35/30 = 7/6, 30/24 = 5/4, 24/16 = 3/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-21": {
+    "subject": "number theory",
+    "verification": "Checked by hand: for k = 5 and k = 10 the number of pieces is not whole, and k = 15 gives 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-22": {
+    "subject": "number theory",
+    "verification": "A computer tested the five choices: only 23 fails.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-23": {
+    "subject": "algebra",
+    "verification": "Checked by hand with 1, 5, 6, 8, 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-24": {
+    "subject": "combinatorics",
+    "verification": "A computer filled the squares in all ways: N is 1, 7 or 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2026-ukmt-jmc-25": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all orders with ties: 60 of the 75 have no tie or one tied pair.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 0.05 · 20 = 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 440,
+      "elo": 440,
+      "reason": "Keep 440: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 3 · 3333 = 9999.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 480,
+      "elo": 480,
+      "reason": "Keep 480: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-3": {
+    "subject": "number theory",
+    "verification": "A computer divided: all five leave the remainder 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 670,
+      "elo": 670,
+      "reason": "Keep 670: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 120 − 21 = 99.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-5": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 60 − 45 = 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the paper prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 48/36 = 4/3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 640,
+      "elo": 640,
+      "reason": "Keep 640: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-7": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 1000 and 1001 are not multiples of 3, and 997 to 999 are not multiples of 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 670,
+      "elo": 670,
+      "reason": "Keep 670: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 88 · 100 = 8800.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-9": {
+    "subject": "number theory",
+    "verification": "A computer tried all choices of four digits: 33 is the least.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-10": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 60 + 90/3 = 90.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-11": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 1, 2, 3 and 6, 7, 8 don't fit.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-12": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 9 + 3 + 9 = 21.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the paper prints one"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-13": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 10 by 13, 12 by 14, 14 by 15, 16 by 16, 18 by 17.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-14": {
+    "subject": "algebra",
+    "verification": "A computer added: 216 = 6³.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-15": {
+    "subject": "algebra",
+    "verification": "A computer multiplied: 3997.35 g.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-16": {
+    "subject": "algebra",
+    "verification": "A computer worked out both parts: 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-17": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand: the eight triangles were found one by one in the diagram.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-18": {
+    "subject": "number theory",
+    "verification": "A computer counted the factors of the multiples of 36 up to 2000: only 36 has nine.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-19": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all ways: only this one works.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-20": {
+    "subject": "algebra",
+    "verification": "Checked by hand: PQ = 3.5, and 3.5 + 2.5 + 1.5 = 7.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-21": {
+    "subject": "geometry",
+    "verification": "Checked by hand in two ways: 9 − 4 and 1 + 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-22": {
+    "subject": "number theory",
+    "verification": "A computer tried all numbers of bags: 4, 3 and 5 is the only way.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-23": {
+    "subject": "algebra",
+    "verification": "Checked by hand: the three roads 36, 27 and 45 fit both conditions.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-24": {
+    "subject": "number theory",
+    "verification": "A computer divided 180 by all numbers up to 180: 4 of them leave 5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2025-ukmt-jmc-25": {
+    "subject": "geometry",
+    "verification": "A computer tested all 56 triangles: 8 are equilateral.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
   }
 }

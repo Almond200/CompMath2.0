@@ -394365,5 +394365,1426 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2026-ukmt-jmc-1": {
+    "insight": "Work out every product first, then add or subtract.",
+    "check": "46 is more than 34, 32, 26 and 14.",
+    "diagnostic": {
+      "question": "Which step in doing the multiplications first needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Products",
+          "task": "0, 12, 40 and 12."
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "The largest result is 46."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where could brackets make the result of B equal to 24?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-2": {
+    "insight": "Each shared side makes the perimeter 2 cm shorter.",
+    "check": "D is a 2 by 2 square, so its perimeter is 4 · 2 = 8 cm.",
+    "diagnostic": {
+      "question": "Which step in counting the shared sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All sides",
+          "task": "4 · 4 = 16."
+        },
+        "recognition": {
+          "label": "Shared sides",
+          "task": "Three in A, B, C and E, four in D."
+        },
+        "carelessness": {
+          "label": "Perimeters",
+          "task": "10 and 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the possible perimeters of shapes made of five squares?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-3": {
+    "insight": "Subtract from left to right, and keep the minus signs.",
+    "check": "Two negative numbers give a positive fraction, and 2/10 = 1/5.",
+    "diagnostic": {
+      "question": "Which step in getting both negative numbers right needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Top",
+          "task": "−2."
+        },
+        "recognition": {
+          "label": "Bottom",
+          "task": "−10."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "The minus signs cancel."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is (12 − 11 − 10 − 9)/(4 − 3 − 2 − 1)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-4": {
+    "insight": "Add the three fractions to one fraction of the number.",
+    "check": "24 + 16 + 12 = 52.",
+    "diagnostic": {
+      "question": "Which step in adding the fractions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One fraction",
+          "task": "13/12 of the number."
+        },
+        "recognition": {
+          "label": "One twelfth",
+          "task": "52 ÷ 13 = 4."
+        },
+        "carelessness": {
+          "label": "Number",
+          "task": "12 · 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the number be if the three parts added up to 78?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-5": {
+    "insight": "Count the hours of one year, then multiply by the number of years.",
+    "check": "70 · 9000 = 630,000, a little too large, as expected.",
+    "diagnostic": {
+      "question": "Which step in estimating the hours of a year needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Years",
+          "task": "70."
+        },
+        "recognition": {
+          "label": "Hours of a year",
+          "task": "About 9000."
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "About 600,000."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "About how many times would it strike if it struck three times on the hour?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-6": {
+    "insight": "Each list has only four numbers, so write them down.",
+    "check": "In units: 0 + 1 + 0 + 1 = 2 and 2 + 3 + 2 + 3 = 10 end in 2 together.",
+    "diagnostic": {
+      "question": "Which step in listing the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Monday",
+          "task": "100, 101, 110, 111."
+        },
+        "recognition": {
+          "label": "Tuesday",
+          "task": "22, 23, 32, 33."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "422 + 110."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of all three-digit numbers with only the digits 2 and 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-7": {
+    "practiceCard": "only-even-prime",
+    "insight": "Without the prime 2 the sum of five primes would be odd.",
+    "check": "2 + 3 + 5 + 13 = 23 and 23 + 2003 = 2026, and 2003 is prime.",
+    "diagnostic": {
+      "question": "Which step in looking at odd and even needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Parity",
+          "task": "Five odd primes have an odd sum.",
+          "card": "only-even-prime"
+        },
+        "recognition": {
+          "label": "Even prime",
+          "task": "2 must be in the list."
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "Always 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What can be said if 2026 is written as the sum of four different primes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-8": {
+    "insight": "Each side of the small rectangle is 3 cm shorter than a side of the large one.",
+    "check": "For a large rectangle of 9 by 6 the small one is 6 by 3, with the perimeter 18.",
+    "diagnostic": {
+      "question": "Which step in comparing the sides of the two rectangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Side 3."
+        },
+        "recognition": {
+          "label": "Sides",
+          "task": "Each is 3 shorter."
+        },
+        "carelessness": {
+          "label": "Perimeter",
+          "task": "30 − 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the perimeter of the small rectangle if the square has area 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-9": {
+    "insight": "Multiples of 3 and 5 repeat their pattern every 15 numbers.",
+    "check": "Up to 30 there are 16 numbers, and the last two are 28 and 29.",
+    "diagnostic": {
+      "question": "Which step in finding the repeating pattern needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First 15",
+          "task": "8 numbers are said."
+        },
+        "recognition": {
+          "label": "Next 15",
+          "task": "8 more, up to 29."
+        },
+        "carelessness": {
+          "label": "Fifteenth",
+          "task": "One before 29."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the last number when he counts 80 items?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-10": {
+    "practiceCard": "parallel-exterior-angles",
+    "insight": "The angle at H of the kite comes from the parallelogram, and a kite has two equal angles.",
+    "check": "110 + 85 + 80 + 85 = 360.",
+    "diagnostic": {
+      "question": "Which step in moving the 80° into the kite needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parallel lines",
+          "task": "Angle GHI is 80° too.",
+          "card": "parallel-exterior-angles"
+        },
+        "recognition": {
+          "label": "Kite",
+          "task": "The angles at G and I are both 85°."
+        },
+        "carelessness": {
+          "label": "Angle sum",
+          "task": "360 − 250.",
+          "card": "polygon-angle-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would angle IFG be if angle JKH were 70°?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-11": {
+    "insight": "The three rows together always have the sum 45.",
+    "check": "The columns alone would be fine, since three odd sums can add up to 45.",
+    "diagnostic": {
+      "question": "Which step in adding all the rows needs practice?",
+      "choices": {
+        "concept": {
+          "label": "All numbers",
+          "task": "The sum is 45."
+        },
+        "recognition": {
+          "label": "Rows",
+          "task": "Three even numbers can't add up to 45."
+        },
+        "carelessness": {
+          "label": "Ways",
+          "task": "0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of the row sums can be even?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-12": {
+    "practiceCard": "figure-symmetries",
+    "insight": "A single biscuit can be taken away only when it lies on a line of symmetry.",
+    "check": "25 − 8 = 17.",
+    "diagnostic": {
+      "question": "Which step in seeing which biscuits lie on no line of symmetry needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lines",
+          "task": "Four lines of symmetry.",
+          "card": "figure-symmetries"
+        },
+        "recognition": {
+          "label": "On the lines",
+          "task": "20 − 3 = 17 biscuits."
+        },
+        "carelessness": {
+          "label": "The other 8",
+          "task": "None of them can ever be eaten."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many biscuits could be eaten from a 3 by 3 array?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-13": {
+    "insight": "The two unit digits together give at most 18.",
+    "check": "For example 37 + 38 = 75, and 3 + 7 + 8 = 18.",
+    "diagnostic": {
+      "question": "Which step in finding the tens digit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "20p + q + r = 75."
+        },
+        "recognition": {
+          "label": "Tens digit",
+          "task": "p = 3."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "3 + 15."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is p + q + r if the two numbers add up to 113?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-14": {
+    "insight": "The two small perimeters contain the large one and RS twice.",
+    "check": "80 + 24 = 104 = 44 + 60.",
+    "diagnostic": {
+      "question": "Which step in adding the two small perimeters needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add",
+          "task": "44 + 60 = 104."
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "104 − 80 = 24 is twice RS."
+        },
+        "carelessness": {
+          "label": "Half",
+          "task": "12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is RS if the small perimeters are 50 cm and 62 cm?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-15": {
+    "practiceCard": "cube-nets",
+    "insight": "An arrow that points away from a neighboring face points to the opposite of that face.",
+    "check": "The opposite pairs are 2 and 5, 1 and 3, and the two arrow faces.",
+    "diagnostic": {
+      "question": "Which step in finding the opposite faces needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Strip",
+          "task": "2, 3, 5 and 1 go around the cube.",
+          "card": "cube-nets"
+        },
+        "recognition": {
+          "label": "Opposite faces",
+          "task": "2 and 5, 1 and 3."
+        },
+        "carelessness": {
+          "label": "Arrows",
+          "task": "They point to 5 and 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the sum be if both arrows were turned around?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-16": {
+    "practiceCard": "only-even-prime",
+    "insight": "Odd and even numbers alternate, and 3 and 5 have only two possible neighbors each.",
+    "check": "The ring 1, 4, 3, 2, 5, 6 has the sums 5, 7, 5, 7, 11, 7.",
+    "diagnostic": {
+      "question": "Which step in finding the neighbors of 3 and 5 needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Parity",
+          "task": "Prime sums are odd here, so odd and even alternate.",
+          "card": "only-even-prime"
+        },
+        "recognition": {
+          "label": "Neighbors",
+          "task": "3 has 2 and 4, and 5 has 2 and 6."
+        },
+        "carelessness": {
+          "label": "Opposite 1",
+          "task": "2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can the numbers 1 to 8 be placed in a ring of eight circles in this way?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-17": {
+    "practiceCard": "catalan-numbers",
+    "insight": "The ones must always be ahead or level, so the list can be written out by its start.",
+    "check": "111000, 110100, 110010, 101100, 101010.",
+    "diagnostic": {
+      "question": "Which step in keeping the ones ahead at every step needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Start",
+          "task": "The first digit is 1."
+        },
+        "concept": {
+          "label": "List",
+          "task": "Go through the starts 111, 110 and 10.",
+          "card": "catalan-numbers"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "5 numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there with four 1s and four 0s?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-18": {
+    "insight": "Three of the statements form a circle, so one of them must be false.",
+    "check": "4 > 3, 3 > 2 and 3 > 1, 2 > 1, 5 > 4.",
+    "diagnostic": {
+      "question": "Which step in finding statements that contradict each other needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Circle",
+          "task": "Amy above Bob, Bob above Dan, Dan above Amy."
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "At most 4 are true."
+        },
+        "carelessness": {
+          "label": "Example",
+          "task": "5, 4, 3, 2, 1 for Eve, Amy, Bob, Cat, Dan."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which other single statement could be the false one?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-19": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "The base angles of the two isosceles triangles overlap in the wanted angle.",
+    "check": "With q = r = 40° both base angles are 70°, and 70 + 70 − 100 = 40.",
+    "diagnostic": {
+      "question": "Which step in using the overlap of two angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Isosceles triangles",
+          "task": "The angles at P are 90° − q/2 and 90° − r/2.",
+          "card": "isosceles-triangle"
+        },
+        "recognition": {
+          "label": "Overlap",
+          "task": "Their sum less 100°.",
+          "card": "angle-chasing"
+        },
+        "carelessness": {
+          "label": "Angle sum",
+          "task": "q + r = 80° gives 40°."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle TPS if angle QPR is 120°?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-20": {
+    "insight": "Join the three ratios into one ratio of four numbers.",
+    "check": "105, 210, 315 and 420 are the multiples up to 420.",
+    "diagnostic": {
+      "question": "Which step in joining the ratios needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cherry cakes",
+          "task": "30 fits 6 and 5."
+        },
+        "recognition": {
+          "label": "Ratio",
+          "task": "35 : 30 : 24 : 16."
+        },
+        "carelessness": {
+          "label": "Total",
+          "task": "A multiple of 105."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many coffee cakes are there if the total is 420?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-21": {
+    "insight": "The sides are multiples of 5, and the area is a multiple of 150.",
+    "check": "15 rows of 2 pieces are 30 pieces.",
+    "diagnostic": {
+      "question": "Which step in finding the least possible size needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "4k and 5k, multiples of 5."
+        },
+        "recognition": {
+          "label": "Area",
+          "task": "20k² is a multiple of 150, so 3 divides k."
+        },
+        "carelessness": {
+          "label": "Least",
+          "task": "k = 15, a 60 by 75 rectangle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest number of these pieces that form a square?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-22": {
+    "practiceCard": "chicken-mcnugget",
+    "insight": "The total is a multiple of 5 plus a multiple of 7.",
+    "check": "23 is also the largest number that can't be written with 5s and 7s at all.",
+    "diagnostic": {
+      "question": "Which step in testing the multiples of 7 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fractions",
+          "task": "Frogs in 5s, snakes in 7s."
+        },
+        "concept": {
+          "label": "Test",
+          "task": "Take away 7, 14 and 21.",
+          "card": "chicken-mcnugget"
+        },
+        "carelessness": {
+          "label": "Not possible",
+          "task": "23."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which totals between 28 and 35 are not possible?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-23": {
+    "practiceCard": "averages-to-totals",
+    "insight": "The two sums differ only in the largest and the smallest number.",
+    "check": "The numbers 1, 5, 6, 8, 9 fit: 20 and 28.",
+    "diagnostic": {
+      "question": "Which step in turning the means into sums needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sums",
+          "task": "20 and 28.",
+          "card": "averages-to-totals"
+        },
+        "recognition": {
+          "label": "Middle numbers",
+          "task": "They are in both sums."
+        },
+        "carelessness": {
+          "label": "Range",
+          "task": "28 − 20."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the range if the two means are 5 and 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-24": {
+    "insight": "Without the center, both lines have the same sum.",
+    "check": "For N = 7 the line is 6 + 2 + 7 + 8 + 3 = 26, and the other is 1 + 4 + 7 + 5 + 9 = 26.",
+    "diagnostic": {
+      "question": "Which step in leaving the center out of both lines needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal halves",
+          "task": "Together 45 − N, so N is odd."
+        },
+        "recognition": {
+          "label": "Missing number",
+          "task": "a = (11 − N)/2."
+        },
+        "concept": {
+          "label": "Cases",
+          "task": "N = 5 fails, since 3 is used."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "1 + 7 + 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What can N be if the printed 6 is missing?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-ukmt-jmc-25": {
+    "practiceCard": "permutations-combinations",
+    "insight": "A tied pair counts as one runner when the places are ordered.",
+    "check": "All orders with any ties are 75. The other 15 are 6 with two pairs, 8 with three tied and 1 with all four tied.",
+    "diagnostic": {
+      "question": "Which step in treating the pair as one runner needs practice?",
+      "choices": {
+        "starting": {
+          "label": "No tie",
+          "task": "4! = 24."
+        },
+        "concept": {
+          "label": "One pair",
+          "task": "6 pairs, 6 orders each.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "24 + 36."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many orders are there for five runners with at most one tied pair?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-1": {
+    "insight": "Work from the back: first the percent, then the half.",
+    "check": "0.5 · 0.1 · 20 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding 10% of 20 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Percent",
+          "task": "10% of 20 is 2."
+        },
+        "carelessness": {
+          "label": "Half",
+          "task": "1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a quarter of 30% of 40?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-2": {
+    "insight": "All four numbers are multiples of 1111.",
+    "check": "9999/3333 = 3.",
+    "diagnostic": {
+      "question": "Which step in seeing the common factor 1111 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "9 and 3 times 1111."
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "9/3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is (2222 + 7777)/(3333 + 6666)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-3": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Compare the prime factors with those of 2025.",
+    "check": "2025 = 15 · 135 = 25 · 81 = 45 · 45 = 75 · 27 = 225 · 9.",
+    "diagnostic": {
+      "question": "Which step in factoring 2025 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "2025 = 3⁴ · 5².",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "Each number has only 3s and 5s, and not too many."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "All 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many factors does 2025 have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-4": {
+    "insight": "Count up to the next full minute, then to the full hour.",
+    "check": "21 + 99 = 120 seconds are the 2 minutes from 58 to 60.",
+    "diagnostic": {
+      "question": "Which step in counting up to the full minute needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Full minute",
+          "task": "39 seconds."
+        },
+        "carelessness": {
+          "label": "Full hour",
+          "task": "60 seconds more."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "By how many seconds would a time of 59 hours 57 minutes 15 seconds beat the limit?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-5": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Both angles are measured from the side PS.",
+    "check": "45 + 15 = 60.",
+    "diagnostic": {
+      "question": "Which step in finding two angles at P from the same side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Diagonal",
+          "task": "45° from PS.",
+          "card": "isosceles-triangle"
+        },
+        "recognition": {
+          "label": "Equilateral triangle",
+          "task": "60° from PS.",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "Difference",
+          "task": "15°."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle between PT and PQ?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-6": {
+    "insight": "Every 3 lengths of one swimmer stand for 4 lengths of the other.",
+    "check": "48 · 25 = 12 · 100.",
+    "diagnostic": {
+      "question": "Which step in scaling the ratio 3 to 4 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Groups",
+          "task": "36 ÷ 3 = 12."
+        },
+        "recognition": {
+          "label": "Lengths",
+          "task": "12 · 4 = 48."
+        },
+        "carelessness": {
+          "label": "Meters",
+          "task": "48 · 25."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far does Carol swim while Sandra swims 1 km?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-7": {
+    "insight": "Go one step on from 999 and one step back from 1000.",
+    "check": "1002 = 3 · 334 and 996 = 4 · 249.",
+    "diagnostic": {
+      "question": "Which step in finding both multiples near 1000 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiple of 3",
+          "task": "999 + 3."
+        },
+        "recognition": {
+          "label": "Multiple of 4",
+          "task": "1000 − 4."
+        },
+        "carelessness": {
+          "label": "Difference",
+          "task": "6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the difference for multiples of 7 and of 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-8": {
+    "insight": "Bring both weights to grams.",
+    "check": "Ten bars are 1 kg, so 8.8 kg are 88 bars.",
+    "diagnostic": {
+      "question": "Which step in changing kilograms into grams needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Grams",
+          "task": "8800."
+        },
+        "carelessness": {
+          "label": "Bars",
+          "task": "8800 ÷ 100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many bars of 200 g would it be?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-9": {
+    "insight": "The smallest digits go to the tens places, except 0.",
+    "check": "13 + 20 = 33 as well.",
+    "diagnostic": {
+      "question": "Which step in choosing the tens digits first needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tens",
+          "task": "1 and 2, since 0 can't be first."
+        },
+        "recognition": {
+          "label": "Units",
+          "task": "0 and 3."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "30 + 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest possible sum?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-10": {
+    "insight": "The 60 cm are two thirds of the length.",
+    "check": "A third of 90 is 30, and 60 + 30 = 90.",
+    "diagnostic": {
+      "question": "Which step in seeing which part the 60 cm are needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Part",
+          "task": "60 cm are two thirds."
+        },
+        "recognition": {
+          "label": "One third",
+          "task": "30 cm."
+        },
+        "carelessness": {
+          "label": "Whole",
+          "task": "90 cm."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is a snake that measures 60 cm plus a quarter of its length?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-11": {
+    "insight": "There are only two one-digit cubes, so start with them.",
+    "check": "7 · 72 = 504.",
+    "diagnostic": {
+      "question": "Which step in starting with the cube needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cube",
+          "task": "1 or 8."
+        },
+        "recognition": {
+          "label": "Integers",
+          "task": "7, 8, 9."
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "504."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which three integers in a row, larger than 9, contain a square and a cube?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-12": {
+    "insight": "The two squares together are longer than the rectangle by the width of the overlap.",
+    "check": "12 + 12 − 3 = 21.",
+    "diagnostic": {
+      "question": "Which step in finding the width of the overlap needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "Side 12."
+        },
+        "recognition": {
+          "label": "Overlap",
+          "task": "24 − 21 = 3."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "3 · 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the overlap if the rectangle is 18 cm long?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-13": {
+    "insight": "The difference of width and height changes by 1 with each step.",
+    "check": "10 + 6 = 16 and 13 + 3 = 16.",
+    "diagnostic": {
+      "question": "Which step in following the difference of the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Difference",
+          "task": "3 at the start."
+        },
+        "recognition": {
+          "label": "Each step",
+          "task": "1 less."
+        },
+        "carelessness": {
+          "label": "Equal",
+          "task": "Only after 3 steps."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "When is the height exactly 10 cm more than the width?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-14": {
+    "insight": "Work out the three cubes and compare the sum with a cube.",
+    "check": "5³ = 125 is less than 216, and 7³ = 343 is more.",
+    "diagnostic": {
+      "question": "Which step in working out the cubes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cubes",
+          "task": "27, 64 and 125."
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "216."
+        },
+        "carelessness": {
+          "label": "Cube",
+          "task": "6³."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is 6³ + 8³ + 10³ a cube too?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-15": {
+    "insight": "Change everything into ounces, then into grams.",
+    "check": "141 · 28.35 is 3997 g.",
+    "diagnostic": {
+      "question": "Which step in changing pounds into ounces needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ounces",
+          "task": "128 + 13 = 141."
+        },
+        "recognition": {
+          "label": "Grams",
+          "task": "About 4000."
+        },
+        "carelessness": {
+          "label": "Kilograms",
+          "task": "4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "About how many pounds is a baby of 3 kg?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-16": {
+    "insight": "Work from the back: first the percent next to the number.",
+    "check": "0.08 · 60 = 4.8 and 0.24 · 80 = 19.2.",
+    "diagnostic": {
+      "question": "Which step in working out the inner percent first needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First part",
+          "task": "20% of 24 is 4.8."
+        },
+        "recognition": {
+          "label": "Second part",
+          "task": "40% of 48 is 19.2."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "24."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 50% of 50% of 50?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-17": {
+    "insight": "A triangle needs one line of each of the three directions.",
+    "check": "Four triangles have the long sloping side and four have the short one.",
+    "diagnostic": {
+      "question": "Which step in choosing one line from each pair needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Directions",
+          "task": "One line from each pair."
+        },
+        "recognition": {
+          "label": "Choices",
+          "task": "2 · 2 · 2."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many triangles would three lines in each direction give, if no three meet?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-18": {
+    "practiceCard": "number-of-divisors",
+    "insight": "The number is a multiple of 36, and 36 already has nine factors.",
+    "check": "1, 2, 3, 4, 6, 9, 12, 18, 36.",
+    "diagnostic": {
+      "question": "Which step in finding the least common multiple needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiple",
+          "task": "9 and 12 give 36."
+        },
+        "concept": {
+          "label": "Count",
+          "task": "36 has 3 · 3 = 9 factors.",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Larger ones",
+          "task": "They have more than 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which number has exactly nine factors, among them 4 and 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-19": {
+    "insight": "Start with the letter that has the most cards, since it has no choice.",
+    "check": "The counters used are 3 once, 1 twice, 4 three times and 2 four times.",
+    "diagnostic": {
+      "question": "Which step in starting with the four P cards needs practice?",
+      "choices": {
+        "starting": {
+          "label": "P",
+          "task": "1, 2, 3, 4."
+        },
+        "recognition": {
+          "label": "Q",
+          "task": "1, 2, 4."
+        },
+        "concept": {
+          "label": "R",
+          "task": "2 and 4."
+        },
+        "carelessness": {
+          "label": "S",
+          "task": "Only a 2 is left."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which pairing would S have if one 2 were a 4 instead?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-20": {
+    "insight": "R splits QS into two parts whose sum and difference are known.",
+    "check": "2.5 + 1.5 = 4 and 2.5 − 1.5 = 1.",
+    "diagnostic": {
+      "question": "Which step in splitting the length 4 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parts",
+          "task": "QR + RS = 4 and QR − RS = 1."
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "RS = 1.5."
+        },
+        "carelessness": {
+          "label": "Whole",
+          "task": "6 + 1.5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is PQ?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-21": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Choose the side 3, then the thirds are whole numbers.",
+    "check": "The side of the inner square is √(1 + 4) = √5, which also gives the area 5.",
+    "diagnostic": {
+      "question": "Which step in choosing a side that divides by 3 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Side 3",
+          "task": "The legs are 1 and 2."
+        },
+        "recognition": {
+          "label": "Side of the inner square",
+          "task": "1² + 2² = 5.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "5 to 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio if the corners are a quarter of the way along?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-22": {
+    "insight": "The toffees alone fix how many bags of each kind there are.",
+    "check": "4 · 4 + 3 · 5 = 31 toffees and 4 + 3 + 5 = 12 bags.",
+    "diagnostic": {
+      "question": "Which step in finding the numbers of bags from the toffees needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Toffees",
+          "task": "4a + 5b = 31."
+        },
+        "recognition": {
+          "label": "Bags",
+          "task": "a = 4, b = 3 and 5 others."
+        },
+        "carelessness": {
+          "label": "Fudges",
+          "task": "4 + 6 + 15."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many mints do the bags contain?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-23": {
+    "insight": "Each condition compares one road with the whole round trip.",
+    "check": "For 108: PR = 36, PQ = 27 and QR = 45. Then 27 + 45 = 2 · 36 and 36 + 45 = 3 · 27.",
+    "diagnostic": {
+      "question": "Which step in writing both conditions with the round trip needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First condition",
+          "task": "T = 3 · PR."
+        },
+        "recognition": {
+          "label": "Second condition",
+          "task": "T = 4 · PQ."
+        },
+        "carelessness": {
+          "label": "Multiple of 12",
+          "task": "108."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is the road from Q to R as a part of the round trip?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-24": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Take the remainder away, then look for factors larger than the remainder.",
+    "check": "180 = 7 · 25 + 5 = 25 · 7 + 5 = 35 · 5 + 5 = 175 + 5.",
+    "diagnostic": {
+      "question": "Which step in remembering that the remainder is smaller than N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract",
+          "task": "N divides 175."
+        },
+        "concept": {
+          "label": "Factors",
+          "task": "1, 5, 7, 25, 35, 175.",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Larger than 5",
+          "task": "4 of them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many N does 180 leave the remainder 12?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-ukmt-jmc-25": {
+    "insight": "The sides of an equilateral triangle must be diagonals of the faces.",
+    "check": "Each of the 12 face diagonals is in 2 triangles, and 12 · 2/3 = 8.",
+    "diagnostic": {
+      "question": "Which step in finding what the sides can be needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "Only face diagonals work."
+        },
+        "recognition": {
+          "label": "Corners",
+          "task": "Each corner is cut off by one triangle."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of the triangles with vertices at corners of the cube are isosceles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

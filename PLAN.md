@@ -42,7 +42,7 @@ What is next, in the owner's order:
 2. *The other problems:* done (2026-12-30), in two chats. Every problem that was solved only in a textbook has a solution on its own page. Who did what:
    - `claude/solutions-a`: HMMT, BMT, AHSME, CMIMC, CHMMC, MMATHS, Girls in Math at Yale, Duke, ARML, BmMT, MBMT, Calgary Junior, Lehigh, UMD.
    - `claude/solutions-b`: first every AMC 8, AMC 10, AMC 12 (from 2000) and AIME solution read again (AMC 8, AMC 10, AMC 12 and AIME are done), then PUMaC, SMT, Pascal, Cayley, Fermat, Utah and Columbus State.
-3. *The contests that are only linked* (MATHCOUNTS, UKMT, Math Prize for Girls): the only part left. `claude/solutions-b` writes MATHCOUNTS. `claude/solutions-a` has Math Prize for Girls (340 problems, 2009 to 2026) and UKMT (725 problems: Senior, Intermediate and Junior); nothing is written there yet, because the work computer's network settings block both sites, mathprize.atfoundation.org and ukmt.org.uk (2026-12-30). The owner decides how the papers may be opened.
+3. *The contests that are only linked* (MATHCOUNTS, UKMT, Math Prize for Girls): the only part left. MATHCOUNTS is done (460, `claude/solutions-b`). `claude/solutions-a` has Math Prize for Girls (340 problems, 2009 to 2026) and then the UKMT Senior papers (325). `claude/solutions-b` has the UKMT Junior papers (100) and then the Intermediate ones (300). The papers are read in the browser, because the work computer's network settings block both sites.
 
 **Then the problems solved only in a textbook** (started 2026-12-28; 6,409 of them): each gets a solution on its own page, taken from the textbook's own where that one is short and stands alone, plus the follow-up, a figure for geometry and the register entry. `claude/solutions-a` takes HMMT, BMT, AHSME, CMIMC, CHMMC, MMATHS, Girls in Math at Yale, Duke, ARML, BmMT, MBMT, Calgary Junior, Lehigh and UMD (3,784); `claude/solutions-b` takes PUMaC, SMT, Pascal, Cayley, Fermat, Utah and Columbus State, then the AMC and AIME review. Finished:
 - HMMT February: all years, 1998 to 2026 (463 problems), 2026-12-28.
@@ -85,6 +85,7 @@ Notes and drafts that are not in the repository are in the files of the owner's 
 - AHSME 1993 to 1999: 60 problems.
 - PUMaC: 366 of 366 problems (2008 to 2025), finished by the table.
 - MATHCOUNTS, our own solutions from the linked papers: done, 460 of 460 (Chapter and State 2026, National 2025, 2024, 2021, 2017, 2016, 2015, 2014 and 2012), 2026-12-31.
+- UKMT, our own solutions from the linked papers: 50 of 725 (Junior 2026 and 2025), 2026-12-31.
 - Math Prize for Girls, our own solutions from the linked papers: 280 of 340, 2026-12-31.
 - Columbus State, solved only in a textbook: all 466 done, 2026-12-30.
 - Utah State, solved only in a textbook: all 312 of 2009 to 2020, 2026-12-30.
