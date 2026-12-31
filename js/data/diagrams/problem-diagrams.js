@@ -11941,6 +11941,52 @@
     return planeFig({ pts: { l, r, b, t }, quiet: ["l", "r", "b", "t"], more: at => [`<path d="M ${up.concat(lo).map(at).join(" L ")} Z" fill="${ACCS}" stroke="${ACC}" stroke-width="1.8"/>`, txt(add(at([24, 0]), [0, 16]), "24", undefined, 12), txt(add(at([-24, 0]), [0, 16]), "−24", undefined, 12)], segs: [["l", "r", FNT, 1.3], ["b", "t", FNT, 1.3]], cap: "", ok: true }, 420, 190);
   })();
 
+  // ---- Math Prize for Girls 2019 and 2021 ----
+
+  PROB["2019-math-prize-for-girls-4"] = (() => {
+    const h = Math.sqrt(3) / 2, B = [0, 0], C = [1, 0], A = [0.5, h], t = 0.62, P = lerp(A, B, t), Q = lerp(A, C, t), T = [0.5, h - 2 * t * h];
+    return planeFig({ pts: { A, B, C, P, Q, T }, quiet: ["A", "B", "C", "P", "Q", "T"], polys: [["P Q C B", DIM, "none"], ["P Q T", ACC, ACCS]], segs: [["P", "A", FNT, 1.4, "5 4"], ["A", "Q", FNT, 1.4, "5 4"]], more: at => [txt(add(at(Q), [36, 4]), "fold", undefined, 13)], cap: "One possible fold.", ok: true }, 380, 320);
+  })();
+
+  PROB["2019-math-prize-for-girls-5"] = (() => {
+    const c = []; for (let i = -34; i <= 34; i++) c.push([i / 10, (i / 10) ** 2]);
+    const O = [0, 0], a = [1, 1], b = [-2, 4], d = [3, 9], a1 = [-1, 1], b1 = [2, 4], d1 = [-3, 9], T = [0, 12], M1 = [0, 2], M2 = [0, 6];
+    return planeFig({ pts: { O, a, b, d, a1, b1, d1, T, M1, M2, t1: [-3.4, 0], t2: [3.4, 0] }, quiet: ["O", "a", "b", "d", "a1", "b1", "d1", "T", "M1", "M2", "t1", "t2"], segs: [["O", "a", ACC, 2], ["a", "b", ACC, 2], ["b", "d", ACC, 2], ["d", "T", ACC, 2], ["O", "a1", DIM, 1.8, "6 4"], ["a1", "b1", DIM, 1.8, "6 4"], ["b1", "d1", DIM, 1.8, "6 4"], ["d1", "T", DIM, 1.8, "6 4"]], more: at => [`<path d="M ${c.map(at).join(" L ")}" fill="none" stroke="${FNT}" stroke-width="1.6"/>`, dot(at(O), ACC, 4)], cap: "The paths up to the fourth meeting.", ok: true }, 340, 420);
+  })();
+
+  PROB["2019-math-prize-for-girls-13"] = (() => {
+    const h = Math.sqrt(3) / 2, A = [0, 0], B = [1, 0], C = [1, 1], D = [0, 1], P = [0.5, h], Q = [1 - h, 0.5], R = [0.5, 1 - h], S = [h, 0.5], k = (Math.sqrt(3) - 1) / 2, u = k / Math.sqrt(3), v = k / (1 + Math.sqrt(3));
+    const o = [[u, 0], [v, v], [0, u], [-v, v], [-u, 0], [-v, -v], [0, -u], [v, -v]].map(p => [p[0] + 0.5, p[1] + 0.5]);
+    return planeFig({ pts: { A, B, C, D, P, Q, R, S }, quiet: ["A", "B", "C", "D", "P", "Q", "R", "S"], polys: [["A B C D", DIM, "none"], ["A B P", FNT, "none"], ["B C Q", FNT, "none"], ["C D R", FNT, "none"], ["D A S", FNT, "none"]], more: at => [`<path d="M ${o.map(at).join(" L ")} Z" fill="${ACCS}" stroke="${ACC}" stroke-width="2"/>`], cap: "", ok: true }, 340, 340);
+  })();
+
+  PROB["2019-math-prize-for-girls-17"] = (() => {
+    const r = 2 / Math.sqrt(3), H = 2 * Math.sqrt(3), pr = (x, y, z) => [x + 0.12 * y, 0.32 * y + 0.9 * z - 0.05 * x], g = (a, z) => pr(r * Math.cos(a * Math.PI / 180), r * Math.sin(a * Math.PI / 180), z);
+    const A = g(-100, 0), B = g(20, 0), C = g(140, 0), D = g(80, H), E = g(200, H), F = g(320, H);
+    return planeFig({ pts: { A, B, C, D, E, F }, quiet: ["A", "B", "C", "D", "E", "F"], polys: [["D E F", ACC, ACCS]], segs: [["A", "B", DIM, 1.8], ["C", "A", DIM, 1.8], ["B", "C", FNT, 1.4, "5 4"], ["A", "E", DIM, 1.8], ["A", "F", DIM, 1.8], ["B", "F", DIM, 1.8], ["B", "D", DIM, 1.8], ["C", "E", DIM, 1.8], ["C", "D", FNT, 1.4, "5 4"]], cap: "The solid after the turn.", ok: true }, 300, 400);
+  })();
+
+  PROB["2021-math-prize-for-girls-8"] = (() => {
+    const B = [0, 0], C = [12, 0], x = (64 + 144 - 256) / 24, A = [x, Math.sqrt(64 - x * x)], D = [10, 0], E = lerp(A, C, 10 / 16), F = lerp(A, B, 1 / 4), G = lineInt(A, D, B, E);
+    return planeFig({ pts: { A, B, C, D, E, F, G }, quiet: ["G"], polys: [["A B C", DIM, "none"]], segs: [["A", "D", ACC, 1.8], ["B", "E", ACC, 1.8], ["C", "F", ACC, 1.8]], place: { D: [-2, 18], E: [10, -8], F: [-13, 4], A: [-4, -10], B: [-10, 12], C: [12, 10] }, lens: [["B", "D", "10", 1, 14], ["D", "C", "2", 1, 14]], cap: "", ok: true }, 420, 280);
+  })();
+
+  PROB["2021-math-prize-for-girls-12"] = (() => {
+    const pts = {}, q = [], par = [];
+    for (let i = 0; i < 6; i++) { const a = Math.PI / 3 * i, r = 12, p = []; for (let j = -20; j <= 20; j++) { const x = j * 1.05, y = r + x * x / 16; p.push([y * Math.cos(a) - x * Math.sin(a), y * Math.sin(a) + x * Math.cos(a)]); } par.push(p); pts["V" + i] = p[20]; pts["u" + i] = p[0]; pts["w" + i] = p[40]; q.push("V" + i, "u" + i, "w" + i); }
+    return planeFig({ pts, quiet: q, circles: [[[0, 0], 12, FNT, 1.5]], more: at => [...par.map(p => `<path d="M ${p.map(at).join(" L ")}" fill="none" stroke="${ACC}" stroke-width="1.8"/>`), ...[0, 1, 2, 3, 4, 5].map(i => dot(at(pts["V" + i]), DIM, 3))], cap: "", ok: true }, 380, 360);
+  })();
+
+  PROB["2021-math-prize-for-girls-17"] = (() => {
+    const A = [-8, 0], B = [8, 0], C = [2.5, 6], O = [0, 0], l = [-10, 6], r = [10, 6], x1 = [-10, 0], x2 = [10, 0], y1 = [0, -1], y2 = [0, 8];
+    return planeFig({ pts: { A, B, C, O, l, r, x1, x2, y1, y2 }, quiet: ["O", "l", "r", "x1", "x2", "y1", "y2"], polys: [["A B C", ACC, ACCS]], segs: [["x1", "x2", FNT, 1.3], ["y1", "y2", FNT, 1.3], ["l", "r", FNT, 1.4, "5 4"]], place: { A: [0, 18], B: [0, 18], C: [6, -10] }, more: at => [txt(add(at(r), [-14, -8]), "y = 6", undefined, 13)], cap: "", ok: true }, 420, 240);
+  })();
+
+  PROB["2021-math-prize-for-girls-19"] = (() => {
+    const pr = p => [p[0] * 0.95 + p[1] * 0.42, p[2] * 0.95 - p[0] * 0.16 + p[1] * 0.3], V = [[1, 1, 1], [1, -1, -1], [-1, 1, -1], [-1, -1, 1]], A = pr(V[0]), B = pr(V[1]), C = pr(V[2]), D = pr(V[3]), n = V.map(p => pr(p.map(x => -x / 3))), [a, b, c, d] = n, O = [0, 0];
+    return planeFig({ pts: { A, B, C, D, a, b, c, d, O }, quiet: ["A", "B", "C", "D", "a", "b", "c", "d"], polys: [["a b c", ACC, ACCS], ["a b d", ACC, ACCS], ["a c d", ACC, "none"], ["b c d", ACC, "none"]], segs: [["A", "B", DIM, 1.8], ["A", "C", FNT, 1.4, "5 4"], ["A", "D", DIM, 1.8], ["B", "C", DIM, 1.8], ["B", "D", DIM, 1.8], ["C", "D", DIM, 1.8]], place: { O: [9, 4] }, cap: "The small one is t.", ok: true }, 360, 340);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {

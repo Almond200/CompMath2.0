@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Math Prize for Girls 2019 and 2021: our own solutions (Claude, 2026-12-31; asked for by the owner).** 40 Math Prize for Girls problems now have a solution in our own words, a Mark your mistake follow-up and a register entry. The questions stay on the linked papers. 8 of them have a figure of our own. One stored answer was wrong and is corrected: 2019 Problem 16 is the square root of 7, divided by 2, and not 7/2. The official solutions say the same. No rating changed.
+
 **MATHCOUNTS National 2014: our own solutions (Claude, 2026-12-31; asked for by the owner).** The 48 problems of the 2014 National competition (Sprint, Target and Team rounds) now have a solution in our own words, a follow-up for mistakes and a register entry. The questions stay on the linked papers. Eight problems have a figure of our own.
 
 **MATHCOUNTS National 2015: our own solutions (Claude, 2026-12-31; asked for by the owner).** The 48 problems of the 2015 National competition (Sprint, Target and Team rounds) now have a solution in our own words, a follow-up for mistakes and a register entry. The questions stay on the linked papers. Eight problems have a figure of our own.

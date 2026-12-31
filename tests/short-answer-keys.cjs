@@ -788,6 +788,11 @@ check(quartics, '(120*1643751-1)/119', 'Correct');
 check(quartics, '1643751', 'Incorrect');
 assert.match(notes[quartics], /119 quartics/);
 
+const heptagon = '2019-math-prize-for-girls-16';
+check(heptagon, 'sqrt(7)/2', 'Correct');
+check(heptagon, '7/2', 'Incorrect');
+assert.match(notes[heptagon], /root had been lost/);
+
 const spider = '2020-duke-math-meet-individual-7';
 assert(practice.needsSelfCheck({}, spider));
 assert.match(notes[spider], /5\/36/);
