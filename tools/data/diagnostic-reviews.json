@@ -228296,5 +228296,869 @@
       "elo": 2800,
       "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
     }
+  },
+  "2016-mathcounts-national-sprint-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 1/5 · 1/6 = 1/30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 800,
+      "elo": 800,
+      "reason": "Keep 800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-2": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand in a second way: 24 + 12 = 36.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 930,
+      "elo": 930,
+      "reason": "Keep 930: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand with 7 creatures.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1170,
+      "elo": 1170,
+      "reason": "Keep 1170: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-4": {
+    "subject": "algebra",
+    "verification": "A computer tried all orders and parentheses: from 1/63 to 63.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Keep 1430: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand: at 6, 12 and 18 minutes the other runner is not at the start.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Keep 1050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-6": {
+    "subject": "geometry",
+    "verification": "Checked by hand by adding all three parts: 65/65.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the paper shows the flag"
+    },
+    "ratingReview": {
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Keep 1430: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-7": {
+    "subject": "algebra",
+    "verification": "Checked by hand for n = 66 and n = 67.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1170,
+      "elo": 1170,
+      "reason": "Keep 1170: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand with a = 1 + √2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-9": {
+    "subject": "algebra",
+    "verification": "Checked by hand: both went 66 miles.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1170,
+      "elo": 1170,
+      "reason": "Keep 1170: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-10": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 643 · 679 = 436,597.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-11": {
+    "subject": "algebra",
+    "verification": "A computer tested a from −300 to 300: only a = 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-12": {
+    "subject": "geometry",
+    "verification": "A computer listed all 20 triangles: 12 with a right angle.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: a hexagon in its circle is easy to sketch"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-13": {
+    "subject": "combinatorics",
+    "verification": "Checked in a second way with a step-by-step count: 28.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Keep 1430: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-14": {
+    "subject": "algebra",
+    "verification": "Checked by hand: both sides are 4224.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-15": {
+    "subject": "algebra",
+    "verification": "A computer wrote List 7: the sum is 247.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-16": {
+    "subject": "geometry",
+    "verification": "A computer tested x in steps of 0.01: the greatest area is 18√3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-17": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 359 · 64 + 47 = 23023.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: only two lengths are needed"
+    },
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-18": {
+    "subject": "geometry",
+    "verification": "Checked by hand and by computer with exact fractions: 73/4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the paper shows the wedge"
+    },
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-19": {
+    "subject": "geometry",
+    "verification": "Checked by hand: an example with 7 sides exists, and 8 sides need 360° for four angles alone.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: only the exterior angles are needed"
+    },
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-20": {
+    "subject": "number theory",
+    "verification": "A computer tried all digits: only 785 fits.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-21": {
+    "subject": "combinatorics",
+    "verification": "A computer listed all 720 orders: 8/15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-22": {
+    "subject": "number theory",
+    "verification": "A computer tested all a up to 98: only a = 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-23": {
+    "subject": "geometry",
+    "verification": "Checked by hand in two ways: HM² = 14.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-24": {
+    "subject": "algebra",
+    "verification": "Checked by computer with y = (√7 − 1)/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-25": {
+    "subject": "algebra",
+    "verification": "Checked by hand; the first terms already give about 0.88.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-26": {
+    "subject": "number theory",
+    "verification": "A computer tested all b below 400: the least value is 5040.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-27": {
+    "subject": "combinatorics",
+    "verification": "A computer followed all six faces: 3/16.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-28": {
+    "subject": "number theory",
+    "verification": "A computer added all squares: remainder 11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-29": {
+    "subject": "geometry",
+    "verification": "Checked by hand with side 1: 81/98 ÷ 9/7 = 9/14.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 2110,
+      "elo": 2110,
+      "reason": "Keep 2110: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-sprint-30": {
+    "subject": "geometry",
+    "verification": "Checked by computer: the three angles at A are equal for AB = 13.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 2110,
+      "elo": 2110,
+      "reason": "Keep 2110: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-target-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand with both products.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Keep 1050: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-target-2": {
+    "subject": "number theory",
+    "verification": "A computer tested all primes up to 2000: 24.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Keep 1430: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-target-3": {
+    "subject": "algebra",
+    "verification": "A computer tested all x and y from −60 to 119: the largest y is 35.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-target-4": {
+    "subject": "geometry",
+    "verification": "Checked by hand in two ways: 9 − 2 = 3 + 2 + 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-target-5": {
+    "subject": "geometry",
+    "verification": "Checked by hand with the Pythagorean theorem.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-target-6": {
+    "subject": "combinatorics",
+    "verification": "A computer counted the digit pairs: 36 and 55.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-target-7": {
+    "subject": "geometry",
+    "verification": "A computer cut the two triangles with coordinates: 14/15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-target-8": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand and by computer with p = 2/5: the ratio is 31.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-team-1": {
+    "subject": "combinatorics",
+    "verification": "Checked by hand and by computer: 165/6545 = 3/119.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1430,
+      "elo": 1430,
+      "reason": "Keep 1430: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-team-2": {
+    "subject": "geometry",
+    "verification": "A computer built the pyramid and counted the open faces: 320.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: only the faces are counted"
+    },
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-team-3": {
+    "subject": "algebra",
+    "verification": "A computer filled in the whole array for x from −50 to 49: only −8 gives 1.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-team-4": {
+    "subject": "geometry",
+    "verification": "Checked by hand in two ways: 384√2 feet.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the paper shows the fence"
+    },
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-team-5": {
+    "subject": "combinatorics",
+    "verification": "A computer counted all assignments: 1200.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-team-6": {
+    "subject": "number theory",
+    "verification": "A computer compared all m and n below 60,000: the least difference is 35.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1680,
+      "elo": 1680,
+      "reason": "Keep 1680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-team-7": {
+    "subject": "geometry",
+    "verification": "A computer cut the two squares with each other: 31.2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-team-8": {
+    "subject": "number theory",
+    "verification": "A computer tested all N up to 1,000,000: 3, 12, 30, 75 and 300.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-team-9": {
+    "subject": "combinatorics",
+    "verification": "Two different computer programs listed all snakes: 96, of which 6 go both left and up. The official key has 90.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 2110,
+      "elo": 2110,
+      "reason": "Keep 2110: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2016-mathcounts-national-team-10": {
+    "subject": "geometry",
+    "verification": "Checked by computer with coordinates: 9/289 and 6/17.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 2110,
+      "elo": 2110,
+      "reason": "Keep 2110: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
   }
 }
