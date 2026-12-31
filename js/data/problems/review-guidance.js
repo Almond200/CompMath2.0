@@ -382080,5 +382080,2550 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2013-math-prize-for-girls-1": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Start with one triangle and see what the other one adds.",
+    "check": "The hexagon has the area 1 - 3/9 = 2/3, and 1 + 1 - 2/3 = 4/3.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corners",
+          "task": "How large is a small corner triangle?",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "Add",
+          "task": "What does the second triangle add to the first one?",
+          "card": "area-by-pieces"
+        },
+        "timing": {
+          "label": "Total",
+          "task": "Add the areas."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the hexagon?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-2": {
+    "practiceCard": "legendres-formula",
+    "insight": "Check the factors 2 before the factors 5.",
+    "check": "In binary 64 is 1000000 and 61 is 111101. No digits meet when they are added, so there is no factor 2.",
+    "diagnostic": {
+      "question": "Which step in counting the zeros needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ten",
+          "task": "Which two primes must divide the number?",
+          "card": "legendres-formula"
+        },
+        "recognition": {
+          "label": "Twos",
+          "task": "How many factors 2 are there above and below?",
+          "card": "kummers-theorem"
+        },
+        "timing": {
+          "label": "Zeros",
+          "task": "What does an odd number say about zeros?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many factors 5 does the number have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-3": {
+    "practiceCard": "mean-median-mode",
+    "insight": "Ask for each set how many of its numbers can be small.",
+    "check": "The other numbers: 1 + 2 + 62 times 3 = 189, and 436 + 189 = 625.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Order",
+          "task": "How many of the medians are less than M?",
+          "card": "mean-median-mode"
+        },
+        "recognition": {
+          "label": "Sets",
+          "task": "How many small numbers can each kind of set have?",
+          "card": "extremal-principle"
+        },
+        "timing": {
+          "label": "Add",
+          "task": "Add over all 125 sets."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-4": {
+    "practiceCard": "bijection-method",
+    "insight": "Count the games.",
+    "check": "With 3 players there are 2 games and 4 rankings.",
+    "diagnostic": {
+      "question": "Which step in counting the rankings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Games",
+          "task": "How many games are played?"
+        },
+        "recognition": {
+          "label": "Results",
+          "task": "How many results does each game have?"
+        },
+        "timing": {
+          "label": "Different",
+          "task": "Can two lists of results give the same ranking?",
+          "card": "bijection-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In how many of the rankings is the first player ranked first?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-5": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Choose the set of digits first, then the places.",
+    "check": "For the digits 0, 1, 2, 3 there are 8: 1023, 1203, 1032, 1302, 2013, 2103, 2031, 2301.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Set",
+          "task": "In how many ways can four different digits be chosen?",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "First",
+          "task": "Which of the four digits can be first?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Last",
+          "task": "Which can be last, and how many orders are left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why is no case with a leading zero left?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-6": {
+    "practiceCard": "casework-method",
+    "insight": "Which of the three terms is the average of the other two?",
+    "check": "1, -1/2, 1/4: in the order -1/2, 1/4, 1 the steps are 3/4 and 3/4.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Scale",
+          "task": "What are the three terms when the first one is 1?"
+        },
+        "recognition": {
+          "label": "Average",
+          "task": "Which term can be the average?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "Which values of r are left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which arithmetic sequence belongs to r = -2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-7": {
+    "practiceCard": "distance-midpoint",
+    "insight": "Write the three sides with the distance formula.",
+    "check": "b is about 0.732, the side about 1.035 and the area about 0.464.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Name",
+          "task": "What are the coordinates of B and C?"
+        },
+        "recognition": {
+          "label": "Equal",
+          "task": "What do equal sides say about them?",
+          "card": "distance-midpoint"
+        },
+        "timing": {
+          "label": "Area",
+          "task": "What is the area from the square of the side?",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the angles that AB and AC make with the axes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-8": {
+    "practiceCard": "floor-basics",
+    "insight": "Put in the whole parts of x and y.",
+    "check": "For the limit 3 in place of 2013 the area is 1 + 1/2 = 3/2.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parts",
+          "task": "What is the condition with the whole parts m and n?",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "Which unit squares fit?"
+        },
+        "timing": {
+          "label": "Limit",
+          "task": "Which squares are cut by the line x + y = 2013?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area for the limit 2014?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-9": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Look for two neighbors with the same number of divisors.",
+    "check": "The divisors of 104 are 1, 2, 4, 8, 13, 26, 52, 104.",
+    "diagnostic": {
+      "question": "Which step in finding the least difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Number",
+          "task": "How many divisors does 2013 have?",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "Form",
+          "task": "Which kinds of numbers have 8 divisors?"
+        },
+        "timing": {
+          "label": "Neighbors",
+          "task": "Which two neighbors are of this kind?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which are the next two neighbors with 8 divisors each?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-10": {
+    "practiceCard": "recursive-counting",
+    "insight": "Look at the last step of a walk.",
+    "check": "2 times 7 plus 3 is 17, and the 17 walks of length 3 can be listed.",
+    "diagnostic": {
+      "question": "Which step in counting the walks needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Next",
+          "task": "How many next steps are possible after each kind of step?"
+        },
+        "recognition": {
+          "label": "Rule",
+          "task": "How does the count depend on the two counts before?",
+          "card": "recursive-counting"
+        },
+        "timing": {
+          "label": "Compute",
+          "task": "Go up to length 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many northern walks of length 6 end with a step north?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-11": {
+    "practiceCard": "line-forms",
+    "insight": "Two lines are parallel when their coefficients have the same ratio.",
+    "check": "6 + 6 + 8 + 16 = 36 rolls.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parallel",
+          "task": "What must be true for A, B, C and D?",
+          "card": "line-forms"
+        },
+        "recognition": {
+          "label": "Ratios",
+          "task": "How many rolls has each ratio?"
+        },
+        "timing": {
+          "label": "Same",
+          "task": "In how many ways do both have the same ratio?",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the lines are perpendicular?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-12": {
+    "practiceCard": "linear-elimination",
+    "insight": "Find out what each condition says about two dimensions.",
+    "check": "In the box 1/3, 1, 2 both changes only swap two dimensions: 1 and 2, or 1/3 and 1.",
+    "diagnostic": {
+      "question": "Which step in finding the least volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Double",
+          "task": "What does the first condition say about the two dimensions?",
+          "card": "linear-elimination"
+        },
+        "recognition": {
+          "label": "Triple",
+          "task": "What does the second one say?"
+        },
+        "carelessness": {
+          "label": "Cases",
+          "task": "Which pairs can have the ratios 2 and 3?"
+        },
+        "timing": {
+          "label": "Volume",
+          "task": "Which case has the least volume?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest possible volume?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-13": {
+    "practiceCard": "independent-events",
+    "insight": "Fix which numbers the boys may use.",
+    "check": "For n = 1 the probability is 4/5, between 6/25 and 32 times 6/25.",
+    "diagnostic": {
+      "question": "Which step in finding the limit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Set",
+          "task": "What is the probability that the boys use only a set A and the girls only the rest?",
+          "card": "independent-events"
+        },
+        "recognition": {
+          "label": "Best",
+          "task": "Which size of A gives the largest value?"
+        },
+        "carelessness": {
+          "label": "Bounds",
+          "task": "How can p_n be bounded from below and above?",
+          "card": "bound-and-construct"
+        },
+        "timing": {
+          "label": "Root",
+          "task": "What happens to the bounds under the nth root?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the limit with 6 numbers in place of 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-14": {
+    "practiceCard": "floor-basics",
+    "insight": "Write n with the value of the ceiling.",
+    "check": "With 3 and 2 in place of 101 and 100 the same count gives 1 + 2 + 3 = 6, and the numbers are 1, 2, 3, 4, 5 and 7.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Write",
+          "task": "How can n be written with the ceiling q?",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Simplify",
+          "task": "What is the inequality for q and r?"
+        },
+        "timing": {
+          "label": "Sum",
+          "task": "Add over the values of r."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest n that fits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-15": {
+    "practiceCard": "law-of-cosines",
+    "insight": "Find the angle C first, then use the triangle BCD.",
+    "check": "40 times 1.41421 is 56.569, minus 16 times 3.16228 = 50.596, is about 5.97.",
+    "diagnostic": {
+      "question": "Which step in finding BD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle",
+          "task": "What is the cosine of the angle at C?",
+          "card": "law-of-cosines"
+        },
+        "recognition": {
+          "label": "Third",
+          "task": "What is the sine of the angle at D?"
+        },
+        "timing": {
+          "label": "Side",
+          "task": "How does the law of sines give BD?",
+          "card": "law-of-sines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is AD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-16": {
+    "practiceCard": "transforming-equations",
+    "insight": "Which cubic does the inverse function solve?",
+    "check": "The real root is about 1.1952, and divided by 7/3 it is about 0.5122: 0.1344/0.4878 is about 0.2755 = 27/98.",
+    "diagnostic": {
+      "question": "Which step in finding p and q needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Inverse",
+          "task": "Which equation does u satisfy?"
+        },
+        "recognition": {
+          "label": "Put in",
+          "task": "What does the cubic become with x = pu?",
+          "card": "transforming-equations"
+        },
+        "timing": {
+          "label": "Match",
+          "task": "When do the last two coefficients fit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are p and q for x³ + x - 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-17": {
+    "practiceCard": "casework-method",
+    "insight": "Solve in two steps: first for y = f(x).",
+    "check": "2 + 4 + 3 + 4 + 2 = 15.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Name",
+          "task": "What does the equation become with y = f(x)?"
+        },
+        "recognition": {
+          "label": "Picture",
+          "task": "Which two graphs must meet?"
+        },
+        "carelessness": {
+          "label": "Pieces",
+          "task": "How often do they meet on each piece?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Back",
+          "task": "How many x belong to each y?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many solutions does f(f(x)) = f(x) have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-18": {
+    "practiceCard": "expected-value",
+    "insight": "By how much does the number grow on average in one step?",
+    "check": "After one step: 5/6 times 6 plus 1/6 times 36 is 5 + 6 = 11.",
+    "diagnostic": {
+      "question": "Which step in finding the average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Step",
+          "task": "What can happen to 6^d in one step?"
+        },
+        "recognition": {
+          "label": "Growth",
+          "task": "What is the average growth?",
+          "card": "expected-value"
+        },
+        "timing": {
+          "label": "All",
+          "task": "Add over all steps.",
+          "card": "total-expectation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the answer be with coins, heads in place of sixes and 2^D?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-19": {
+    "practiceCard": "double-summation",
+    "insight": "Write each term as a geometric series.",
+    "check": "The first four terms are about 0.286, 0.052, 0.022 and 0.005, and the sum is about 0.367.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Series",
+          "task": "What is each term as a power series in 2/9?"
+        },
+        "recognition": {
+          "label": "Collect",
+          "task": "Which n give the power x^m?",
+          "card": "double-summation"
+        },
+        "carelessness": {
+          "label": "Divisors",
+          "task": "What is the sum of φ over the divisors of m?",
+          "card": "totient-divisor-sum"
+        },
+        "timing": {
+          "label": "Value",
+          "task": "What is x + 2x² + 3x³ + ...?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum with 2 and 9 replaced by 1 and 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-math-prize-for-girls-20": {
+    "practiceCard": "trig-substitution",
+    "insight": "Which formula has the form 2a² - 1?",
+    "check": "The first terms are 0.8, 0.28 and -0.8432; 0.8 is at most c/2 and 0.8 times 0.28 = 0.224 at most c/4.",
+    "diagnostic": {
+      "question": "Which step in finding the bound needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cosine",
+          "task": "Which angles belong to the sequence?",
+          "card": "trig-substitution"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "What is the product of the first n cosines?",
+          "card": "trig-telescoping-product"
+        },
+        "carelessness": {
+          "label": "Bound",
+          "task": "What is the largest possible value of the sine?",
+          "card": "double-angle"
+        },
+        "timing": {
+          "label": "Close",
+          "task": "Do the sines come close to this value?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is c for a sequence with a_0 = 1/2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-1": {
+    "practiceCard": "circle-basics",
+    "insight": "Connect the centers.",
+    "check": "4 - 3.14 is about 0.86.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Which shape do the centers make?"
+        },
+        "recognition": {
+          "label": "Quarters",
+          "task": "How much of it do the circles cover?",
+          "card": "circle-basics"
+        },
+        "timing": {
+          "label": "Left",
+          "task": "What is left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area between three touching circles of radius 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-2": {
+    "practiceCard": "first-order-recurrence",
+    "insight": "Find the number that the rule leaves unchanged.",
+    "check": "If all ten numbers are 1/3, the value is 513/3 = 171.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fixed",
+          "task": "Which number satisfies x + 2x = 1?"
+        },
+        "recognition": {
+          "label": "Distance",
+          "task": "How does the distance from it change in one step?",
+          "card": "first-order-recurrence"
+        },
+        "timing": {
+          "label": "Nine",
+          "task": "What do nine steps give?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x_1 - 256 x_9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-3": {
+    "practiceCard": "casework-method",
+    "insight": "Count the odd numbers among the four.",
+    "check": "The even sums: 1 + 60 + 5 = 66 ways, and 60 + 66 = 126.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Odd",
+          "task": "How many odd numbers make an odd sum?"
+        },
+        "recognition": {
+          "label": "Cases",
+          "task": "How many choices has each case?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Divide",
+          "task": "Divide by all choices.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the product is odd?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-4": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Let the negative numbers cancel the positive ones.",
+    "check": "The run has 4028 numbers with the average 1/2, and 4028/2 = 2014.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cancel",
+          "task": "Which negative numbers can be in the run?"
+        },
+        "recognition": {
+          "label": "Example",
+          "task": "Which long run has the sum 2014?",
+          "card": "arithmetic-series"
+        },
+        "timing": {
+          "label": "Limit",
+          "task": "Why can't the run start lower?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest yummy integer if only positive numbers are allowed?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-5": {
+    "practiceCard": "modular-basics",
+    "insight": "Add up the remainders.",
+    "check": "2008 = 4 times 502, and 1 + 2 + 3 + 2008 = 2014.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Remainders",
+          "task": "Which remainders do the n numbers have?"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "What does this say about 2014?",
+          "card": "modular-basics"
+        },
+        "timing": {
+          "label": "Try",
+          "task": "Test n = 2, 3, 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next larger delicious integer?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-6": {
+    "practiceCard": "triangular-numbers",
+    "insight": "Find the smallest possible sum for each N.",
+    "check": "465 + 1549 = 2014.",
+    "diagnostic": {
+      "question": "Which step in finding the largest class needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Groups",
+          "task": "How many groups are there?"
+        },
+        "recognition": {
+          "label": "Least",
+          "task": "What is the smallest sum of that many different numbers?",
+          "card": "triangular-numbers"
+        },
+        "timing": {
+          "label": "Fit",
+          "task": "Which N is the largest that fits?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for the sum 2016?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-7": {
+    "practiceCard": "generalized-binomial-series",
+    "insight": "Bring both binomials to products of odd numbers.",
+    "check": "For k = 2: C(1/2, 2) = -1/8, times 16 is -2, divided by 6 is -1/3.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "What are the factors of C(1/2, k)?",
+          "card": "generalized-binomial-series"
+        },
+        "recognition": {
+          "label": "Second",
+          "task": "How can (2k)! be written with odd numbers?"
+        },
+        "timing": {
+          "label": "Cancel",
+          "task": "What is left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value for k = 2015?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-8": {
+    "practiceCard": "herons-formula",
+    "insight": "Work with the squares of the sides.",
+    "check": "784 is 28 squared, and 28/4 = 7.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "What are the squares of the sides?"
+        },
+        "recognition": {
+          "label": "Formula",
+          "task": "Which form of Heron's formula uses only squares?",
+          "card": "herons-formula"
+        },
+        "timing": {
+          "label": "Compute",
+          "task": "What is the area?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the longest height of the triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-9": {
+    "practiceCard": "casework-method",
+    "insight": "Which three primes have the form p, q and p + q?",
+    "check": "479 has no prime divisor up to 19, and 23 squared is 529.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Differences",
+          "task": "Why must one difference be 2?"
+        },
+        "recognition": {
+          "label": "List",
+          "task": "Which numbers have these differences?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Prime",
+          "task": "Which of them are prime?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which numbers fit if abc need not be prime?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-10": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Sort the faces into three kinds.",
+    "check": "5 = 1 + 6/4 + 5/2 = 1 + 1.5 + 2.5.",
+    "diagnostic": {
+      "question": "Which step in finding the average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Kinds",
+          "task": "Which faces look the same for the ant?"
+        },
+        "recognition": {
+          "label": "Equations",
+          "task": "What are the averages for each kind?",
+          "card": "states-recursion-prob"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "Find both numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average number of steps to come back to the start?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-11": {
+    "practiceCard": "floor-basics",
+    "insight": "Which whole parts are possible?",
+    "check": "1 + 0.1716 = 1.1716, and 4 - 2.8284 = 1.1716.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parts",
+          "task": "What do the conditions say about the whole parts?",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Small",
+          "task": "Which pairs of whole parts are possible?"
+        },
+        "timing": {
+          "label": "Areas",
+          "task": "Which region belongs to each pair?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area if only the first condition is used and 0 ≤ x < 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-12": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "What stands on the faces, along the edges and at the corners?",
+    "check": "8 + 84 = 92 and 63 + 36 = 99.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Faces",
+          "task": "What is added on the faces?",
+          "card": "prism-pyramid-volumes"
+        },
+        "recognition": {
+          "label": "Edges",
+          "task": "What is added along the edges?"
+        },
+        "timing": {
+          "label": "Corners",
+          "task": "What do the eight corners make?",
+          "card": "sphere-formulas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of a 1 by 2 rectangle with all points within the distance 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-13": {
+    "practiceCard": "symmetry-probability",
+    "insight": "Think of the full order of all marbles and look at its end.",
+    "check": "7200/116280 = 20/323.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Order",
+          "task": "What does the end of the full order look like?"
+        },
+        "recognition": {
+          "label": "Places",
+          "task": "Why can you treat the last places like the first ones?",
+          "card": "symmetry-probability"
+        },
+        "timing": {
+          "label": "Multiply",
+          "task": "What is the probability for four places?",
+          "card": "drawing-without-replacement"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that exactly one marble remains?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-14": {
+    "practiceCard": "herons-formula",
+    "insight": "Use Heron's formula and look for the prime 19.",
+    "check": "38 times 19 times 18 times 1 is 12996 = 114 squared.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Heron",
+          "task": "Which product must be 114 squared?",
+          "card": "herons-formula"
+        },
+        "recognition": {
+          "label": "Whole",
+          "task": "Why are all four factors whole numbers?"
+        },
+        "carelessness": {
+          "label": "Nineteen",
+          "task": "Which two factors contain the prime 19?"
+        },
+        "timing": {
+          "label": "Rest",
+          "task": "What are the other two factors?",
+          "card": "bounding-diophantine"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which triangle with whole sides has the area 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-15": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Look at the total of the lower scores.",
+    "check": "14 times 2014 is 28196 and 6 times 2014 is 12084.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Totals",
+          "task": "What do the two averages say about totals?",
+          "card": "averages-to-totals"
+        },
+        "recognition": {
+          "label": "Lower",
+          "task": "What is the total of the lower scores?"
+        },
+        "carelessness": {
+          "label": "Bounds",
+          "task": "How small and how large can this total be?",
+          "card": "weighted-average"
+        },
+        "timing": {
+          "label": "Whole",
+          "task": "Which whole numbers b fit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What changes if the highest score is 50?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-16": {
+    "practiceCard": "angle-addition",
+    "insight": "Write the sum of tangents as one fraction.",
+    "check": "2975 - 1183 = 1792, and half of it is 896.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fraction",
+          "task": "What is tan x + tan y over one denominator?",
+          "card": "angle-addition"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "What do the two equations say about x + y?",
+          "card": "sum-difference-angle-product"
+        },
+        "carelessness": {
+          "label": "Difference",
+          "task": "What do they say about x - y?"
+        },
+        "timing": {
+          "label": "Divide",
+          "task": "Put the two parts together."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is tan x · tan y?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-17": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Add the areas of three large triangles and see what is counted twice.",
+    "check": "x is about 0.8195, and the middle triangle has about 0.479 of the area.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Large",
+          "task": "What are the areas of the triangles ABD, BCE and CAF?"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "Which regions do they cover once, twice or not at all?",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Middle",
+          "task": "What is the area of the triangle in the middle?",
+          "card": "rouths-theorem"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "Which equation for x do you get?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x if the middle triangle has half of the area?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-18": {
+    "practiceCard": "kummers-theorem",
+    "insight": "Count the binomials that are odd or have only one factor 2.",
+    "check": "1024 + 512 + 256 + 128 + 64 + 16 + 8 + 4 + 2 = 2014.",
+    "diagnostic": {
+      "question": "Which step in counting the values of k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Carries",
+          "task": "How do you find the factors 2 in a binomial?",
+          "card": "kummers-theorem"
+        },
+        "recognition": {
+          "label": "None",
+          "task": "For how many k is there no carry?",
+          "card": "lucas-theorem"
+        },
+        "carelessness": {
+          "label": "One",
+          "task": "Where can a single carry sit?"
+        },
+        "timing": {
+          "label": "Rest",
+          "task": "How many k are left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many k is the binomial a multiple of 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-19": {
+    "practiceCard": "geometric-probability",
+    "insight": "Replace the triples by points in a triangle.",
+    "check": "The same way the smallest one has the average 1/9 and the middle one 5/18, and 11/18 + 5/18 + 2/18 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the limit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Large",
+          "task": "What do the triples look like when n is large?",
+          "card": "geometric-probability"
+        },
+        "recognition": {
+          "label": "Order",
+          "task": "Which part of the triangle has a as the largest number?",
+          "card": "symmetry-probability"
+        },
+        "timing": {
+          "label": "Average",
+          "task": "What is the average of a over this part?",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average of the largest of four such numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-math-prize-for-girls-20": {
+    "practiceCard": "complex-modulus-argument",
+    "insight": "Compare the absolute values of both sides.",
+    "check": "9π is about 28.3 and 11π about 34.6.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Size",
+          "task": "What are the absolute values of both sides?",
+          "card": "complex-modulus-argument"
+        },
+        "recognition": {
+          "label": "Axis",
+          "task": "Where can z be?"
+        },
+        "carelessness": {
+          "label": "Angle",
+          "task": "What are the angles for z = iy?",
+          "card": "complex-basics"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many odd multiples of π are reached?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many solutions have |z| < 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-1": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Pair the divisors.",
+    "check": "(27 + 1)/2 = 14.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divisors",
+          "task": "How many divisors does 900 have?",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "Partner",
+          "task": "What is the partner of a divisor?"
+        },
+        "timing": {
+          "label": "Middle",
+          "task": "Which divisor is its own partner?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for 800?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-2": {
+    "practiceCard": "sign-chart",
+    "insight": "Write the fraction with x/y only.",
+    "check": "For x/y = -2 the fraction is -3/-1 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding the integer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ratio",
+          "task": "How does the fraction look with t = x/y?"
+        },
+        "recognition": {
+          "label": "Split",
+          "task": "Which number is taken away from 1?"
+        },
+        "timing": {
+          "label": "Range",
+          "task": "Between which numbers is t?",
+          "card": "sign-chart"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which integers fit if 5 is replaced by 20?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-3": {
+    "practiceCard": "abs-value-graphing",
+    "insight": "Draw both graphs in pieces.",
+    "check": "At x = 0 the graphs have the heights 0 and -2.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pieces",
+          "task": "What is each function on its three pieces?",
+          "card": "abs-value-graphing"
+        },
+        "recognition": {
+          "label": "Shift",
+          "task": "How are the two graphs connected?"
+        },
+        "timing": {
+          "label": "Area",
+          "task": "Which shape is between them?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area if the second graph is moved by 3 in place of 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-4": {
+    "practiceCard": "palindromes",
+    "insight": "Count by the number of digits.",
+    "check": "Up to 3 digits: 1, 11, 101, 111 are 1, 3, 5, 7.",
+    "diagnostic": {
+      "question": "Which step in counting the palindromes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Half",
+          "task": "Which digits can you choose freely?",
+          "card": "palindromes"
+        },
+        "recognition": {
+          "label": "Lengths",
+          "task": "How many palindromes has each length?",
+          "card": "base-conversion"
+        },
+        "timing": {
+          "label": "Limit",
+          "task": "Which ones with 11 digits are too large?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many binary palindromes are less than 512?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-5": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "Write the difference with place values.",
+    "check": "999 - 810 = 189 is the smallest value for a = 1.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Values",
+          "task": "What is the difference with place values?",
+          "card": "numeral-as-polynomial"
+        },
+        "recognition": {
+          "label": "Two",
+          "task": "Which two differences of digits decide it?"
+        },
+        "carelessness": {
+          "label": "Positive",
+          "task": "When is the result positive?"
+        },
+        "timing": {
+          "label": "Different",
+          "task": "Can two pairs give the same number?",
+          "card": "digit-manipulation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many numbers have the form ABC - CBA?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-6": {
+    "practiceCard": "rounding-ranges",
+    "insight": "Compare the average with 2/5.",
+    "check": "2 times 138 is 276 and 5 times 55 is 275.",
+    "diagnostic": {
+      "question": "Which step in finding the fewest at bats needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Range",
+          "task": "Which fractions are rounded to .399?",
+          "card": "rounding-ranges"
+        },
+        "recognition": {
+          "label": "Near",
+          "task": "How far is the fraction from 2/5?"
+        },
+        "carelessness": {
+          "label": "Bound",
+          "task": "What does this say about n?"
+        },
+        "timing": {
+          "label": "First",
+          "task": "Which n is the first that works?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the fewest number for the average .401?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-7": {
+    "practiceCard": "distance-3d",
+    "insight": "Find the radius of the ball in the middle.",
+    "check": "For n = 9 the radius is exactly 2, so no coordinate is greater than 2.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distance",
+          "task": "How far are the centers from the origin?",
+          "card": "distance-3d"
+        },
+        "recognition": {
+          "label": "Radius",
+          "task": "What is the radius of the ball in the middle?"
+        },
+        "timing": {
+          "label": "Compare",
+          "task": "When is it larger than 2?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which n does the ball in the middle touch the box around all the other balls?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-8": {
+    "practiceCard": "layer-by-layer-search",
+    "insight": "Work in layers: bottom, middle square, top.",
+    "check": "6 + 4 + 8 = 18 and 16 + 10 = 26.",
+    "diagnostic": {
+      "question": "Which step in counting the routes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Layers",
+          "task": "How can the route get from M to the middle square?",
+          "card": "layer-by-layer-search"
+        },
+        "recognition": {
+          "label": "Ends",
+          "task": "How many ways lead from A or from B to P?"
+        },
+        "carelessness": {
+          "label": "Middle",
+          "task": "Which orders of A, B, C, D are possible?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Total",
+          "task": "Multiply and add."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many routes are there without the diagonals?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-9": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Count the blocks where a needed digit is missing.",
+    "check": "Sorted by the two extra digits: 12,960 blocks with none of them from 2, 0, 1, 5, then 8,640 with one and 1,560 with two. The sum is 23,160.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Blocks",
+          "task": "What decides the number?"
+        },
+        "recognition": {
+          "label": "Missing",
+          "task": "How many blocks miss one given digit?",
+          "card": "inclusion-exclusion"
+        },
+        "timing": {
+          "label": "Add",
+          "task": "Add and subtract the terms."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many blocks contain each of the four digits exactly once?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-10": {
+    "practiceCard": "geometric-probability",
+    "insight": "Draw all points (x, y) that fit.",
+    "check": "18 + 16 + ... + 2 = 90 and 19 + 17 + ... + 1 = 100.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Inner",
+          "task": "What do equal outer sines say about sin x and sin y?"
+        },
+        "recognition": {
+          "label": "Lines",
+          "task": "Which lines make up the set of pairs?"
+        },
+        "timing": {
+          "label": "Lengths",
+          "task": "How long are they all together?",
+          "card": "geometric-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for the range from 0 to 2π?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-11": {
+    "practiceCard": "roots-unity-distance-product",
+    "insight": "Write the points as complex numbers.",
+    "check": "At P = (3, 0) the product is 1 · 5 · 13 = 65 = 81 - 16, the smallest value.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Complex",
+          "task": "Which equation has the four points as solutions?"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "What is the product of the four distances?",
+          "card": "roots-unity-distance-product"
+        },
+        "timing": {
+          "label": "Largest",
+          "task": "How large can |z⁴ - 16| be?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for the circle with radius 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-12": {
+    "practiceCard": "permutation-cycle-structure",
+    "insight": "Sort by the sizes of the two cycles.",
+    "check": "For 3 letters: sizes 1 and 2 give 3 permutations, the three swaps.",
+    "diagnostic": {
+      "question": "Which step in counting the permutations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sizes",
+          "task": "Which sizes can the two cycles have?"
+        },
+        "recognition": {
+          "label": "Cycle",
+          "task": "In how many ways can k letters make one cycle?",
+          "card": "permutation-cycle-structure"
+        },
+        "timing": {
+          "label": "Add",
+          "task": "Choose the letters and add the cases.",
+          "card": "stirling-first-kind"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many permutations of 7 letters have exactly one cycle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-13": {
+    "practiceCard": "casework-method",
+    "insight": "When can two students not tell their functions apart?",
+    "check": "For the second angle the values are about 0.618, 0.786 and 0.786.",
+    "diagnostic": {
+      "question": "Which step in finding the possible values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Know",
+          "task": "What does Malvina's knowledge tell the others?"
+        },
+        "recognition": {
+          "label": "Equal",
+          "task": "Why must the other two values be equal?"
+        },
+        "carelessness": {
+          "label": "Pairs",
+          "task": "Which two functions can have equal values?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Add",
+          "task": "What does Malvina have in each case?",
+          "card": "common-angle-values"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the angle be in the second case, about?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-14": {
+    "practiceCard": "cube",
+    "insight": "Find the plane that cuts off one corner of the cube.",
+    "check": "Eight small pyramids with three legs of 1/2 have 8 · 1/48 = 1/6.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangles",
+          "task": "Which corners make an equilateral triangle?",
+          "card": "cube"
+        },
+        "recognition": {
+          "label": "Planes",
+          "task": "What are the equations of the eight planes?"
+        },
+        "timing": {
+          "label": "Volume",
+          "task": "Which solid is around the center?",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the volume of the region cut off at one corner by its plane?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-15": {
+    "practiceCard": "binomial-theorem",
+    "insight": "Look for a fourth power in the equation.",
+    "check": "6 times 1.73205 plus 6 is about 16.392.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Power",
+          "task": "Which fourth power gives the coefficients 4i, -6, -4i?",
+          "card": "binomial-theorem"
+        },
+        "recognition": {
+          "label": "Shift",
+          "task": "What is the equation for w = z + i?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Where are the four solutions?",
+          "card": "de-moivre"
+        },
+        "timing": {
+          "label": "Distances",
+          "task": "How long are the six segments?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-16": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Group the corners by their distance from the start.",
+    "check": "Step 4: 13 + 52 + 52 + 8 = 125.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Groups",
+          "task": "Which corners look the same from the start?"
+        },
+        "recognition": {
+          "label": "Steps",
+          "task": "How do the probabilities change in one step?",
+          "card": "states-recursion-prob"
+        },
+        "timing": {
+          "label": "Six",
+          "task": "Which number do you need for step 6?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What does the probability get close to after many steps?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-17": {
+    "practiceCard": "transforming-equations",
+    "insight": "Give the root a name and look for symmetry.",
+    "check": "1/S is about 89.77.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Name",
+          "task": "Which two equations do you get with y = √(x + 2015)?",
+          "card": "transforming-equations"
+        },
+        "recognition": {
+          "label": "Subtract",
+          "task": "How does the difference factor?",
+          "card": "useful-factorizations"
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "Which solution of each case is allowed?"
+        },
+        "timing": {
+          "label": "Flip",
+          "task": "What is 1/S without a difference of roots?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the solutions if 2015 is replaced by 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-18": {
+    "practiceCard": "digit-manipulation",
+    "insight": "Split off the first digit and write an equation.",
+    "check": "The halves of the block of 1/29, 03448275862068 and 96551724137931, add up to 99999999999999.",
+    "diagnostic": {
+      "question": "Which step in finding the digit sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "What does the condition say with n = a·10^k + r?",
+          "card": "digit-manipulation"
+        },
+        "recognition": {
+          "label": "Modulo",
+          "task": "Which powers of 10 leave the remainder 3 modulo 29?"
+        },
+        "carelessness": {
+          "label": "Block",
+          "task": "Which fraction has these digits?",
+          "card": "repeating-decimals"
+        },
+        "timing": {
+          "label": "Halves",
+          "task": "What do the two halves of the block add up to?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest such number n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-19": {
+    "practiceCard": "geometric-distribution",
+    "insight": "Count the terms until the next new number.",
+    "check": "u = 9/2 and v = 6: 1 + 3/2 + 2 = 9/2 and 1 + 2 + 3 = 6.",
+    "diagnostic": {
+      "question": "Which step in finding the average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Next",
+          "task": "Which numbers can follow a given number?"
+        },
+        "recognition": {
+          "label": "New",
+          "task": "How likely is a new number at each stage?",
+          "card": "geometric-distribution"
+        },
+        "carelessness": {
+          "label": "Last",
+          "task": "What are the averages when one number is missing?",
+          "card": "expected-value"
+        },
+        "timing": {
+          "label": "Add",
+          "task": "Add all parts."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average without the rule about the sum 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-math-prize-for-girls-20": {
+    "practiceCard": "thales-theorem",
+    "insight": "Which segments are perpendicular to the long line?",
+    "check": "81 times 19 is 1539 = 1521 + 18.",
+    "diagnostic": {
+      "question": "Which step in finding AG needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Diameter",
+          "task": "What is CB in the third circle?"
+        },
+        "recognition": {
+          "label": "Right",
+          "task": "Why is BF perpendicular to CG?",
+          "card": "thales-theorem"
+        },
+        "carelessness": {
+          "label": "Thirds",
+          "task": "How do the chord CD and CF compare?"
+        },
+        "timing": {
+          "label": "Triangle",
+          "task": "Which right triangle has AG as its hypotenuse?",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is AF?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-1": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Use the areas of the three triangles at P.",
+    "check": "At the three corners the sums are 4, 3 and 12/5.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Areas",
+          "task": "Which three triangles fill T?",
+          "card": "area-by-pieces"
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "How does the equation bound x + y + z?"
+        },
+        "timing": {
+          "label": "Reach",
+          "task": "For which point is the bound reached?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible sum?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-2": {
+    "practiceCard": "symmetry-probability",
+    "insight": "Where must the button G be?",
+    "check": "1/4 for M in the third place, times 1/3 for G in the fourth place, is 1/12.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Order",
+          "task": "What if all four buttons are picked?",
+          "card": "symmetry-probability"
+        },
+        "recognition": {
+          "label": "Places",
+          "task": "Where are M and G in a good order?"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many orders are good?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that she has exactly three picks?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-3": {
+    "practiceCard": "sfft",
+    "insight": "Factor the expression.",
+    "check": "1099 - 10 times 99 = 1099 - 990 = 109.",
+    "diagnostic": {
+      "question": "Which step in finding the least value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Letters",
+          "task": "How do you write ABCD with the two-digit numbers?"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Which product is in the expression?",
+          "card": "sfft"
+        },
+        "timing": {
+          "label": "Smallest",
+          "task": "Which x and y make it smallest?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest possible value?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-4": {
+    "practiceCard": "legendres-formula",
+    "insight": "Count the primes 2, 3 and 7 in the factorial.",
+    "check": "2016/7 = 288, 288/7 is about 41.1 and 41/7 about 5.9.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "What is the factorization of 2016?"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How often is each prime in 2016!?",
+          "card": "legendres-formula"
+        },
+        "timing": {
+          "label": "First",
+          "task": "Which prime runs out first?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for 2015 in place of 2016?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-5": {
+    "practiceCard": "casework-method",
+    "insight": "Where can the number 1 be?",
+    "check": "For three numbers with P(1) > P(2) < P(3) there are 2 permutations.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Low",
+          "task": "Which places are lower than their neighbors?"
+        },
+        "recognition": {
+          "label": "One",
+          "task": "Where is the 1?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Rest",
+          "task": "In how many ways can the others be placed?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability of the pattern < > < >?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-6": {
+    "practiceCard": "largest-term-ratio",
+    "insight": "Compare each term with the next one.",
+    "check": "C(31, 10) = 44,352,165 is odd.",
+    "diagnostic": {
+      "question": "Which step in finding b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Terms",
+          "task": "What are the terms of the expansion?"
+        },
+        "recognition": {
+          "label": "Ratio",
+          "task": "When does the next term get larger?",
+          "card": "largest-term-ratio"
+        },
+        "timing": {
+          "label": "Reduce",
+          "task": "Can the fraction be reduced?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest term of (1 + 1/2)^8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-7": {
+    "practiceCard": "triple-angle",
+    "insight": "Write sin x with x/3.",
+    "check": "1008 is half of 2016.",
+    "diagnostic": {
+      "question": "Which step in finding the total length needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Third",
+          "task": "What is sin x in terms of t = x/3?",
+          "card": "triple-angle"
+        },
+        "recognition": {
+          "label": "Simplify",
+          "task": "What is left of the inequality?"
+        },
+        "timing": {
+          "label": "Length",
+          "task": "For which part of a turn is the sine positive?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length for sin x > 3 sin(x/3)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-8": {
+    "practiceCard": "parallelogram-area",
+    "insight": "How does the area depend on the angle between the strips?",
+    "check": "From 150 degrees a turn by 60 leads to 210, which is the same direction as 30, and sin 150° = sin 30°.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Area",
+          "task": "What is the area in terms of the two widths and the angle?",
+          "card": "parallelogram-area"
+        },
+        "recognition": {
+          "label": "Same",
+          "task": "What must be true for the two angles?"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "Which angles are possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for a rotation by 40°?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-9": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "What is the product of the two x-coordinates?",
+    "check": "The pair 1 and -2016 gives the line with the slope -2015.",
+    "diagnostic": {
+      "question": "Which step in counting the lines needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Roots",
+          "task": "Which equation gives the two x-coordinates?",
+          "card": "vietas-quadratic"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "What is their product?"
+        },
+        "timing": {
+          "label": "Pairs",
+          "task": "How many pairs of integers have it?",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of these lines have a positive slope?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-10": {
+    "practiceCard": "casework-method",
+    "insight": "Solve the equation for y = tan x.",
+    "check": "942 divided by π is about 299.85.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Name",
+          "task": "What is the equation for y = tan x, and what is its range?"
+        },
+        "recognition": {
+          "label": "Branches",
+          "task": "How many solutions are on each branch?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Limit",
+          "task": "Which branch is the last one?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many solutions are there for sin x = sin sin x with 0 ≤ x ≤ 10π?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-11": {
+    "practiceCard": "gaussian-integers",
+    "insight": "Factor 10 among the numbers a + bi.",
+    "check": "(1 + i)² = 2i, and -i times 2i is 2.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "What must u be compared to 10?"
+        },
+        "recognition": {
+          "label": "Primes",
+          "task": "How do 2 and 5 split?",
+          "card": "gaussian-integers"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many divisors are there, with the units?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs have the product 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-12": {
+    "practiceCard": "roots-of-unity",
+    "insight": "Where are the zeros of the left side?",
+    "check": "The coefficient of x^5 comes from one factor b x and two factors x².",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fraction",
+          "task": "What do you get when you multiply the left side by x + 1?",
+          "card": "roots-of-unity"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "Which zeros belong to one quadratic factor?"
+        },
+        "timing": {
+          "label": "Compare",
+          "task": "Which coefficient is the sum of the b's?",
+          "card": "comparing-coefficients"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is b_1 b_2 + b_1 b_3 + b_2 b_3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-13": {
+    "practiceCard": "double-counting",
+    "insight": "Compare the number of hands with the number of pairs.",
+    "check": "7776/24 = 324.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Hands",
+          "task": "How many hands and how many pairs are there?",
+          "card": "double-counting"
+        },
+        "recognition": {
+          "label": "Tournament",
+          "task": "What does each pair of girls look like?",
+          "card": "round-robin-tournaments"
+        },
+        "carelessness": {
+          "label": "Build",
+          "task": "In how many ways can the pointing be arranged?"
+        },
+        "timing": {
+          "label": "Divide",
+          "task": "How many ways are there without the condition?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability with three girls who point at one other each?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-14": {
+    "practiceCard": "casework-method",
+    "insight": "Which triples have their average in the set?",
+    "check": "The four triples cover 01, 02, 12, 03, 06, 36, 13, 23, 16, 26.",
+    "diagnostic": {
+      "question": "Which step in finding the least number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triples",
+          "task": "Which triples must be there for every pair?"
+        },
+        "recognition": {
+          "label": "Four",
+          "task": "How many good triples do four elements need?"
+        },
+        "carelessness": {
+          "label": "Fail",
+          "task": "Why is this not possible?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Five",
+          "task": "Which set with five elements works?",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is there a three-averaging set with six elements?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-15": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Which regular polygon has angles of 108 degrees?",
+    "check": "x = z = 180 - 132 + 60 = 108, and 168 + 108 + 108 + 168 + 108 + 132 + 108 = 900.",
+    "diagnostic": {
+      "question": "Which step in finding y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pentagon",
+          "task": "Which shape do the first four corners belong to?",
+          "card": "polygon-angle-sums"
+        },
+        "recognition": {
+          "label": "Triangles",
+          "task": "What is left of the angles of 168 degrees?",
+          "card": "equilateral-triangle-facts"
+        },
+        "timing": {
+          "label": "Rhombus",
+          "task": "Which shape has the angle y?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are x and z?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-16": {
+    "practiceCard": "triangle-inequality",
+    "insight": "Write down which conditions are the strict ones.",
+    "check": "113 < 121 and 185 < 196.",
+    "diagnostic": {
+      "question": "Which step in finding the least D needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exist",
+          "task": "Which triangle is hardest to close?",
+          "card": "triangle-inequality"
+        },
+        "recognition": {
+          "label": "Obtuse",
+          "task": "What do the obtuse angles say about the squares?",
+          "card": "law-of-cosines"
+        },
+        "carelessness": {
+          "label": "Try",
+          "task": "What happens for D = 10, 11, 12, 13?"
+        },
+        "timing": {
+          "label": "Fit",
+          "task": "Which numbers work for D = 14?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the least D if only the triangles ABC and BCD must be obtuse?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-17": {
+    "practiceCard": "simulate-the-process",
+    "insight": "How fast can a number get smaller?",
+    "check": "73, 37 and 19 are primes, and each is 1 less than twice the next one: 37 · 2 - 1 = 73, 19 · 2 - 1 = 37.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest weight needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Steps",
+          "task": "What happens to a prime and to a composite number?",
+          "card": "simulate-the-process"
+        },
+        "recognition": {
+          "label": "Halves",
+          "task": "How many steps does it take to get to about half?"
+        },
+        "timing": {
+          "label": "Example",
+          "task": "Which number under 100 loses the least time?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest weight of a number less than 200?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-18": {
+    "practiceCard": "roots-of-unity-filter",
+    "insight": "Use a polynomial whose coefficients count the subsets.",
+    "check": "For the numbers 1 to 5 the same formula gives (32 + 8)/5 = 8 subsets.",
+    "diagnostic": {
+      "question": "Which step in counting the subsets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Polynomial",
+          "task": "Which product counts subsets by their sum?"
+        },
+        "recognition": {
+          "label": "Filter",
+          "task": "How do you pick the exponents that are multiples of 5?",
+          "card": "roots-of-unity-filter"
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "What is the product of the numbers 1 + ω^k?"
+        },
+        "timing": {
+          "label": "Compute",
+          "task": "Put everything together."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many subsets have a sum that leaves the remainder 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-19": {
+    "practiceCard": "trig-area",
+    "insight": "What stays the same when all three lines turn?",
+    "check": "At the start α = 45°: h = |7 - 11|/2 = 2, and the triangle has the area 4.",
+    "diagnostic": {
+      "question": "Which step in finding the largest area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Shape",
+          "task": "Which angles does the triangle have at any time?"
+        },
+        "recognition": {
+          "label": "Distance",
+          "task": "Which distance gives the area?",
+          "card": "trig-area"
+        },
+        "carelessness": {
+          "label": "Angle",
+          "task": "How does this distance depend on the angle of the first line?",
+          "card": "law-of-sines"
+        },
+        "timing": {
+          "label": "Largest",
+          "task": "What is the largest value of 7 cos α - 11 sin α?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "At which moments does the triangle shrink to a point?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-math-prize-for-girls-20": {
+    "practiceCard": "roots-of-unity",
+    "insight": "Which small sets of these numbers have the sum 0?",
+    "check": "24^5 is 7,962,624, and divided by 288 it is 27,648; 10080/288 = 35.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Points",
+          "task": "Where are the 24 points?"
+        },
+        "recognition": {
+          "label": "Zero",
+          "task": "Which sums of these points are 0?",
+          "card": "roots-of-unity"
+        },
+        "carelessness": {
+          "label": "Five",
+          "task": "How can five points have the sum 0?"
+        },
+        "timing": {
+          "label": "Orders",
+          "task": "Count the choices with and without a common point."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for three numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
