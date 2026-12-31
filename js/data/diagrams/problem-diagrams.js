@@ -11904,6 +11904,43 @@
     return planeFig({ pts: { A, B, C, l, r, a1, a2, b1, b2, c1, c2 }, quiet: ["l", "r", "a1", "a2", "b1", "b2", "c1", "c2"], segs: [["l", "r", FNT, 1.3], ["a1", "a2", DIM, 1.8], ["b1", "b2", DIM, 1.8], ["c1", "c2", DIM, 1.8]], place: { A: [2, 18], B: [12, 18], C: [-2, 18] }, lens: [["A", "B", "11", 1, 14], ["B", "C", "7", 1, 14]], cap: "The lines at the start.", ok: true }, 420, 320);
   })();
 
+  // ---- Math Prize for Girls 2017 to 2018 ----
+
+  PROB["2017-math-prize-for-girls-17"] = (() => {
+    const O1 = [0, 3], x2 = Math.sqrt(24), O2 = [x2, 4], x3 = 9 / Math.sqrt(6), O3 = [x3, 9 / 8], a = [-5, 6], A = [9, 6], b = [-5, 0], B = [9, 0];
+    return planeFig({ pts: { a, A, b, B }, quiet: ["a", "A", "b", "B"], circles: [[O1, 3, DIM, 1.8], [O2, 2, DIM, 1.8], [O3, 9 / 8, ACC, 1.8, ACCS]], segs: [["a", "A", DIM, 1.8], ["b", "B", DIM, 1.8]], more: at => [txt(add(at(O1), [0, 4]), "3", undefined, 14), txt(add(at(O2), [0, 4]), "2", undefined, 14), txt(add(at(O3), [0, 4]), "?", ACC, 14), txt(add(at(A), [8, 16]), "a", undefined, 14), txt(add(at(B), [8, -8]), "b", undefined, 14)], cap: "The numbers are the radii.", ok: true }, 420, 250);
+  })();
+
+  PROB["2018-math-prize-for-girls-4"] = (() => {
+    const O = [0, 0], A = onC(O, 1, 0), B = onC(O, 1, 60), C = onC(O, 1, 120), D = onC(O, 1, 180), E = onC(O, 1, 240), F = onC(O, 1, 300), P = lineInt(A, C, B, D);
+    return planeFig({ pts: { A, B, C, D, E, F, P }, polys: [["E F P", ACC, ACCS], ["A B C D E F", DIM, "none"]], segs: [["A", "C", DIM, 1.6], ["B", "D", DIM, 1.6]], more: at => [txt(add(at([0, -0.4]), [0, 4]), "25", undefined, 14)], place: { P: [0, -10] }, cap: "", ok: true }, 340, 300);
+  })();
+
+  PROB["2018-math-prize-for-girls-13"] = (() => {
+    const s = 100 * Math.sqrt(3), B = [0, 0], C = [s, 0], A = [s / 2, 150], y = 45, x = (54 + y / 2) * 2 / Math.sqrt(3), O = [x, y], r = Math.sqrt(2925);
+    const f = foot(O, A, B), g = foot(O, A, C), h = [x, 0], ab = norm(sub(A, B)), ac = norm(sub(C, A));
+    const p1 = add(f, mul(ab, 3)), p2 = add(f, mul(ab, -3)), q1 = add(g, mul(ac, 18)), q2 = add(g, mul(ac, -18)), r1 = [x - 30, 0], r2 = [x + 30, 0];
+    return planeFig({ pts: { A, B, C, p1, p2, q1, q2, r1, r2 }, quiet: ["A", "B", "C", "p1", "p2", "q1", "q2", "r1", "r2"], circles: [[O, r, DIM, 1.6]], polys: [["A B C", DIM, "none"]], segs: [["p1", "p2", ACC, 3], ["q1", "q2", ACC, 3], ["r1", "r2", ACC, 3]], lens: [["r1", "r2", "60", -1, 12], ["q1", "q2", "36", 1, 14], ["p1", "p2", "6", 1, 12]], cap: "", ok: true }, 380, 330);
+  })();
+
+  PROB["2018-math-prize-for-girls-15"] = (() => {
+    const O = [0, 0], X = [150, 0], Y = [105, 105], P = [126, 21], u = [126, 0], v = [105, 0];
+    return planeFig({ pts: { O, X, Y, P, u, v }, quiet: ["O", "X", "Y", "u", "v"], segs: [["O", "X", DIM, 2], ["O", "Y", DIM, 2]], more: at => [dot(at(u), DIM, 3), dot(at(v), DIM, 3), txt(add(at(u), [14, 18]), "(126, 0)", undefined, 12), txt(add(at(v), [-22, 18]), "(105, 0)", undefined, 12), txt(add(at(Y), [-30, 14]), "y = x", undefined, 13), txt(add(at(P), [0, -24]), "(126, 21)", undefined, 12)], place: { P: [12, -8] }, cap: "", ok: true }, 420, 300);
+  })();
+
+  PROB["2018-math-prize-for-girls-17"] = (() => {
+    const C = [0, 0], B = [4, 0], A = [0, 3], t = Math.PI / 12, s = Math.sin(t), c = Math.cos(t), X = [4 * s * s, -4 * s * c], Y = [-3 * c * s, 3 * c * c], ph = Math.atan2(-3, 4) + t, Z = [5 * c * Math.cos(ph), 3 + 5 * c * Math.sin(ph)];
+    const arc = (P, Q) => { const m = mid(P, Q), r = dist(P, Q) / 2, a0 = Math.atan2(P[1] - m[1], P[0] - m[0]), o = []; for (let i = 0; i <= 40; i++) o.push([m[0] + r * Math.cos(a0 - Math.PI * i / 40), m[1] + r * Math.sin(a0 - Math.PI * i / 40)]); return o; };
+    const line = (at, p) => `<path d="M ${p.map(at).join(" L ")}" fill="none" stroke="${FNT}" stroke-width="1.6"/>`;
+    return planeFig({ pts: { A, B, C, X, Y, Z, t1: [2, 4], t2: [2, -2], t3: [-1.5, 1.5] }, quiet: ["t1", "t2", "t3"], polys: [["A B C", DIM, "none"], ["X Y Z", ACC, ACCS]], more: at => [line(at, arc(A, B)), line(at, arc(B, C)), line(at, arc(C, A))], place: { C: [-12, 12], X: [0, 17], Y: [-12, 4], Z: [12, 0], A: [2, -10], B: [13, 6] }, lens: [["A", "B", "5", -1, 11], ["C", "B", "4", -1, 10], ["C", "A", "3", 1, 10]], cap: "", ok: true }, 420, 400);
+  })();
+
+  PROB["2018-math-prize-for-girls-8"] = (() => {
+    const l = [-26, 0], r = [26, 0], b = [0, -1.5], t = [0, 14], up = [], lo = [];
+    for (let i = -48; i <= 48; i++) { const x = i / 2, c = 1 + Math.cos(Math.PI * x / 24); up.push([x, 6 * c]); lo.unshift([x, 4 * c]); }
+    return planeFig({ pts: { l, r, b, t }, quiet: ["l", "r", "b", "t"], more: at => [`<path d="M ${up.concat(lo).map(at).join(" L ")} Z" fill="${ACCS}" stroke="${ACC}" stroke-width="1.8"/>`, txt(add(at([24, 0]), [0, 16]), "24", undefined, 12), txt(add(at([-24, 0]), [0, 16]), "−24", undefined, 12)], segs: [["l", "r", FNT, 1.3], ["b", "t", FNT, 1.3]], cap: "", ok: true }, 420, 190);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {

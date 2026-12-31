@@ -386059,5 +386059,1289 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2017-math-prize-for-girls-1": {
+    "practiceCard": "complementary-counting",
+    "insight": "Count the other two cases.",
+    "check": "Directly: 6 · 11 + 10 · 10 + 15 · 9 = 66 + 100 + 135 = 301.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cases",
+          "task": "Which cases are there for the colors?",
+          "card": "complementary-counting"
+        },
+        "recognition": {
+          "label": "Others",
+          "task": "How many picks have no pair or three of a kind?",
+          "card": "permutations-combinations"
+        },
+        "timing": {
+          "label": "Rest",
+          "task": "How many are left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that at least two have the same color?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-2": {
+    "practiceCard": "triangle-similarity",
+    "insight": "Compare the small triangle at the top with the whole one.",
+    "check": "s = 4 · 5/(4 + 5) = 20/9.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lengths",
+          "task": "Which simple lengths fit the ratio?"
+        },
+        "recognition": {
+          "label": "Similar",
+          "task": "Which triangle is similar to the whole one?",
+          "card": "triangle-similarity"
+        },
+        "timing": {
+          "label": "Ratio",
+          "task": "What are the two areas?",
+          "card": "area-by-pieces"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio for AB = BC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-3": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "A double zero is also a zero of the derivative.",
+    "check": "For the power 3 the same steps give x³ - 3x - 2 = (x + 1)²(x - 2).",
+    "diagnostic": {
+      "question": "Which step in finding B needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Zero",
+          "task": "What is f(-1)?",
+          "card": "factor-remainder-theorem"
+        },
+        "recognition": {
+          "label": "Double",
+          "task": "What does the square say about the derivative?",
+          "card": "derivative-extremum"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "Find A, then B."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is B for x^2018 + Ax + B?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-4": {
+    "practiceCard": "cryptarithms",
+    "insight": "Go through the result from the left and keep each digit small.",
+    "check": "4279 + 6079 = 10358, and the ten letters use all ten digits.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest result needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "Which digits can G and I be?",
+          "card": "cryptarithms"
+        },
+        "recognition": {
+          "label": "Hundreds",
+          "task": "Why is there a carry into the hundreds?"
+        },
+        "carelessness": {
+          "label": "Small",
+          "task": "What is the smallest R, and what are M and W?"
+        },
+        "timing": {
+          "label": "Rest",
+          "task": "Which digits are left for T, H, L and S?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is there a second pair of words with the same sum?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-5": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Count the forbidden strings.",
+    "check": "For the two digits 0 and 1 only: 16 - 6 - 4 + 2 = 8 strings.",
+    "diagnostic": {
+      "question": "Which step in counting the PINs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rows",
+          "task": "How many strings have three equal digits in a row?"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "How many have a repeated pair?"
+        },
+        "timing": {
+          "label": "Both",
+          "task": "Which strings have both patterns?",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many PINs have four different digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-6": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Write b and c with the smaller root.",
+    "check": "The roots differ by 1 exactly when b² - 4c = 1: 25 - 24, 9 - 8, 1 - 0.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Roots",
+          "task": "What are b and c for the roots n and n + 1?",
+          "card": "vietas-quadratic"
+        },
+        "recognition": {
+          "label": "Limits",
+          "task": "Which n are possible?"
+        },
+        "timing": {
+          "label": "Divide",
+          "task": "How many pairs are there in all?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the roots are equal?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-7": {
+    "practiceCard": "base-conversion",
+    "insight": "Take away the largest factorials first.",
+    "check": "1440 + 480 + 96 + 1 = 2017.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Places",
+          "task": "Which factorials are at most 2017?"
+        },
+        "recognition": {
+          "label": "Large",
+          "task": "Why must you take each as often as possible?",
+          "card": "base-conversion"
+        },
+        "timing": {
+          "label": "Digits",
+          "task": "What are the digits?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for 5039 = 7! - 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-8": {
+    "practiceCard": "comparing-coefficients",
+    "insight": "What does multiplying by c do to the three numbers?",
+    "check": "For c = -1: (z - 1)(z + 1)z stays the same when the signs of the zeros change.",
+    "diagnostic": {
+      "question": "Which step in counting the values of c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Zeros",
+          "task": "What are the zeros of both sides?",
+          "card": "comparing-coefficients"
+        },
+        "recognition": {
+          "label": "Repeat",
+          "task": "What happens when you multiply by c again and again?"
+        },
+        "timing": {
+          "label": "Check",
+          "task": "Which c with a small power equal to 1 work?",
+          "card": "roots-of-unity"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many values are there for four different numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-9": {
+    "practiceCard": "terminating-decimals",
+    "insight": "Which numbers n are smooth?",
+    "check": "1 + 1/8 + 1/64 + 1/125 + 1/512 + 1/1000 is about 1.1516, and 250/217 is about 1.1521.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Smooth",
+          "task": "Which primes can n have?",
+          "card": "terminating-decimals"
+        },
+        "recognition": {
+          "label": "Split",
+          "task": "How does the sum split into two series?"
+        },
+        "timing": {
+          "label": "Series",
+          "task": "What are the two sums?",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of 1/n over all smooth n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-10": {
+    "practiceCard": "cube",
+    "insight": "Use coordinates 0 and 1 for the corners.",
+    "check": "37/64 is a little more than one half.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Faces",
+          "task": "What is a face in coordinates?",
+          "card": "cube"
+        },
+        "recognition": {
+          "label": "One",
+          "task": "How likely do the three points agree in one coordinate?",
+          "card": "independent-events"
+        },
+        "timing": {
+          "label": "None",
+          "task": "How likely do they agree in no coordinate?",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for a square and one of its sides?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-11": {
+    "practiceCard": "digit-sum-carries",
+    "insight": "What happens to the ones at the end when you add 1?",
+    "check": "For N up to 7: N = 3 gives -1 and N = 7 gives -2, so -3; and 8/4 + 8/8 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add",
+          "task": "How does adding 1 change the binary digits?",
+          "card": "digit-sum-carries"
+        },
+        "recognition": {
+          "label": "Ones",
+          "task": "How is D(N) connected to the ones at the end?"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many N end with at least j ones?",
+          "card": "legendres-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of all D(N) for N from 1 to 2017?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-12": {
+    "practiceCard": "pythagorean-identities",
+    "insight": "Which of the three can be the hypotenuse?",
+    "check": "In the second case the squares are about 0.293, 0.414 and 0.707.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Hypotenuse",
+          "task": "Which side can be the longest?"
+        },
+        "recognition": {
+          "label": "Equations",
+          "task": "What does the theorem of Pythagoras say in each case?",
+          "card": "pythagorean-identities"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "What is tan² x in each case?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which angle belongs to the second case, about?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-13": {
+    "practiceCard": "comparing-coefficients",
+    "insight": "Write the coefficients with the triple roots.",
+    "check": "For r = √3: M = -3√3, P = 9, G = -3√3, and both polynomials are the same.",
+    "diagnostic": {
+      "question": "Which step in counting the triples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Expand",
+          "task": "What are the coefficients of (z - r)³?"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "What do both polynomials say about P, M and G?",
+          "card": "comparing-coefficients"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "Which r are possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of the triples have only real numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-14": {
+    "practiceCard": "casework-method",
+    "insight": "How much do the numbers move up in total?",
+    "check": "For 4 numbers the same count gives 1 + 3 · 2 = 7.",
+    "diagnostic": {
+      "question": "Which step in counting the permutations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Balance",
+          "task": "Why do the moves up and down have the same total?"
+        },
+        "recognition": {
+          "label": "Cases",
+          "task": "How can a total of 2 be made on each side?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many permutations has each case?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many permutations have displacement 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-15": {
+    "practiceCard": "grid-paths",
+    "insight": "Count the paths with one wrong move separately.",
+    "check": "On a 2 by 2 board: 2 + 2 · 1 · C(4, 1) = 10 paths.",
+    "diagnostic": {
+      "question": "Which step in counting the paths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Normal",
+          "task": "How many paths have no exception?",
+          "card": "grid-paths"
+        },
+        "recognition": {
+          "label": "Wrong",
+          "task": "Which moves does a path with one move left have?"
+        },
+        "carelessness": {
+          "label": "Edge",
+          "task": "Where can the wrong move stand?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Total",
+          "task": "Add all cases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many paths are there if the exception must be used?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-16": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Which digits decide whether the number is divisible by 16?",
+    "check": "21 + 25 + 25 + 25 + 19 + 19 = 134 and 35 + 35 + 24 + 24 + 30 = 148.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Last",
+          "task": "Why does S not matter for the division by 16?",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Rule",
+          "task": "How is T connected to E and W?"
+        },
+        "carelessness": {
+          "label": "Pairs",
+          "task": "Which pairs (E, T) are possible for even and odd W?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many choices are left for W and S?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many such numbers are divisible by 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-17": {
+    "practiceCard": "tangent-circles",
+    "insight": "Use the heights of the centers above one border line.",
+    "check": "x is about 3.674, and 12 times 9/8 is 13.5 = 3.674 squared.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Heights",
+          "task": "How high are the three centers?"
+        },
+        "recognition": {
+          "label": "Touch",
+          "task": "What does touching say about the distances?",
+          "card": "tangent-circles"
+        },
+        "carelessness": {
+          "label": "Sideways",
+          "task": "Which equations do you get for x and r?",
+          "card": "pythagorean-theorem"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "Subtract to find x first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius if the third circle touches line a in place of b?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-18": {
+    "practiceCard": "casework-method",
+    "insight": "Sort by the size of y and x.",
+    "check": "(1, 2, 4) gives 7, 6, 9, 8, and (0, 3, 3) gives 6, 3, 9, 0.",
+    "diagnostic": {
+      "question": "Which step in counting the triples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Zero",
+          "task": "What happens for y = 0?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Small",
+          "task": "What happens when x or z is 0 or 1?"
+        },
+        "carelessness": {
+          "label": "Large",
+          "task": "Why is there no solution with x, y, z ≥ 2?",
+          "card": "bounding-diophantine"
+        },
+        "timing": {
+          "label": "Add",
+          "task": "Add the cases."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which of the triples have a constant sequence?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-19": {
+    "practiceCard": "closing-polygon-vectors",
+    "insight": "Look at the directions that are not used.",
+    "check": "The sum is 60 + 3 · 40 + 9 · 20 = 360.",
+    "diagnostic": {
+      "question": "Which step in finding the angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Directions",
+          "task": "Which directions can the sides have?"
+        },
+        "recognition": {
+          "label": "Left",
+          "task": "What is true for the five directions that are left out?",
+          "card": "closing-polygon-vectors"
+        },
+        "carelessness": {
+          "label": "Five",
+          "task": "Which five vectors have the sum 0?",
+          "card": "roots-of-unity"
+        },
+        "timing": {
+          "label": "Steps",
+          "task": "What are the steps between the used directions?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many sides does such a polygon have if only a pair of opposite directions is left out?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-math-prize-for-girls-20": {
+    "practiceCard": "eulers-formula",
+    "insight": "Write each fraction as a sum of exponentials.",
+    "check": "The group of 1 is 1, 2, 4, 8, 16, 32, 64, 39, 78, 67, 45, and it contains 78 = 89 - 11.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fraction",
+          "task": "What is sin 16θ / sin θ as a sum?",
+          "card": "eulers-formula"
+        },
+        "recognition": {
+          "label": "Repeat",
+          "task": "After how many steps do the powers of 2 repeat modulo 89?",
+          "card": "multiplicative-order"
+        },
+        "carelessness": {
+          "label": "Groups",
+          "task": "How do the 16 numbers j fall into the groups?"
+        },
+        "timing": {
+          "label": "Sum",
+          "task": "What is the sum of all roots of unity except 1?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum with 2^(k+1) in place of 2^(k+4)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-1": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Pair the outer and the inner factors.",
+    "check": "8 · 10 · 12 · 14 + 16 = 13440 + 16 = 13456 = 116².",
+    "diagnostic": {
+      "question": "Which step in finding the largest x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pair",
+          "task": "Which factors belong together?",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Middle",
+          "task": "Which number is in the middle of the two products?",
+          "card": "substitute-repeated-block"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "What is x²?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which complex solutions does the equation have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-2": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Count the values of x for each y.",
+    "check": "For the limit 2 in place of 40: 3 + 2 · 1 = 5 pairs.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fix",
+          "task": "How many x belong to one y?"
+        },
+        "recognition": {
+          "label": "Range",
+          "task": "Which y are possible?"
+        },
+        "timing": {
+          "label": "Sum",
+          "task": "Add the odd numbers.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the count for x ≤ 41?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-3": {
+    "practiceCard": "squares-mod-small",
+    "insight": "Which remainders do squares not have?",
+    "check": "998 = 2 + 332 · 3.",
+    "diagnostic": {
+      "question": "Which step in finding the longest length needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Avoid",
+          "task": "Which remainder modulo 3 has no square?",
+          "card": "squares-mod-small"
+        },
+        "recognition": {
+          "label": "Length",
+          "task": "How long is this sequence?"
+        },
+        "timing": {
+          "label": "Longer",
+          "task": "Why can't other differences do better?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the longest length for the difference 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-4": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Find how high P is above EF.",
+    "check": "The triangle EFD has 1/6 of the hexagon, 15, and its height is 3/5 of the height of EFP.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Place",
+          "task": "Where is P compared to the center?"
+        },
+        "recognition": {
+          "label": "Height",
+          "task": "How high is P above EF?",
+          "card": "area-by-pieces"
+        },
+        "timing": {
+          "label": "Ratio",
+          "task": "What part of the hexagon is the triangle?",
+          "card": "regular-hexagon-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the triangle BCP?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-5": {
+    "practiceCard": "add-all-equations",
+    "insight": "Add all equations first.",
+    "check": "28/5 + 2 = 38/5, and half of it is 3.8.",
+    "diagnostic": {
+      "question": "Which step in finding g needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "What do all equations give together?",
+          "card": "add-all-equations"
+        },
+        "recognition": {
+          "label": "Missing",
+          "task": "What is the sum of the two unknowns that each equation leaves out?"
+        },
+        "timing": {
+          "label": "Signs",
+          "task": "How do you combine these so that only g stays?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-6": {
+    "practiceCard": "expected-value",
+    "insight": "Take the average for each choice of signs.",
+    "check": "15 + 60 + 125 = 200.",
+    "diagnostic": {
+      "question": "Which step in finding the average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digit",
+          "task": "What is the average of one digit?"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "What is the average of a product of independent numbers?",
+          "card": "expected-value"
+        },
+        "timing": {
+          "label": "Signs",
+          "task": "Average over the four choices of signs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average for four digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-7": {
+    "practiceCard": "crt-solution-counting",
+    "insight": "Which of n and n + 1 can the factors 16 and 125 divide?",
+    "check": "624 + 1375 = 1999, because n and 1999 - n always go together.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "What must n(n + 1) be divisible by?"
+        },
+        "recognition": {
+          "label": "Four",
+          "task": "How many solutions are there in 2000 numbers?",
+          "card": "crt-solution-counting"
+        },
+        "carelessness": {
+          "label": "Find",
+          "task": "What are they?"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "Which one is number 2018?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 2018th n such that T_n is a multiple of 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-8": {
+    "practiceCard": "cavalieris-principle",
+    "insight": "How long is the vertical slice at x?",
+    "check": "The slice has the length 4 in the middle and 0 at both ends.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Slice",
+          "task": "How long is the slice at x?",
+          "card": "cavalieris-principle"
+        },
+        "recognition": {
+          "label": "Average",
+          "task": "What is the average of the cosine over a full period?"
+        },
+        "timing": {
+          "label": "Area",
+          "task": "Multiply the width by the average length."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area under the lower border?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-9": {
+    "practiceCard": "perfect-square-divisors",
+    "insight": "Which b make b²/8000 a whole number?",
+    "check": "k = 1: 5, 200, 8000 with the ratio 40.",
+    "diagnostic": {
+      "question": "Which step in counting the sequences needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Middle",
+          "task": "What is the connection between a, b and c?"
+        },
+        "recognition": {
+          "label": "Multiple",
+          "task": "Which numbers b are possible?",
+          "card": "perfect-square-divisors"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many are less than 8000?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many sequences are there with c = 1000?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-10": {
+    "practiceCard": "inradius-area",
+    "insight": "Write the ratio of the radii with the base only.",
+    "check": "8/11 times 14/11 is 112/121 for both.",
+    "diagnostic": {
+      "question": "Which step in finding b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Scale",
+          "task": "Which triangle with legs 1 has the shape of the first one?"
+        },
+        "recognition": {
+          "label": "Ratio",
+          "task": "What is r/R in terms of b?",
+          "card": "inradius-area"
+        },
+        "carelessness": {
+          "label": "Radii",
+          "task": "How do you get R from the area?",
+          "card": "circumradius-area"
+        },
+        "timing": {
+          "label": "Two",
+          "task": "Which two values of b give the same ratio?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which b is the ratio largest?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-11": {
+    "practiceCard": "tail-sum-expectation",
+    "insight": "When does she need more than k steps?",
+    "check": "1 + 1 + 6/16 + 4/64 + 1/256 = 2.4414.",
+    "diagnostic": {
+      "question": "Which step in finding the average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "More",
+          "task": "How do you get the average from the chances of more than k steps?",
+          "card": "tail-sum-expectation"
+        },
+        "recognition": {
+          "label": "Falling",
+          "task": "When is she still rolling after k rolls?"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many falling lists are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average for a die with 6 faces?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-12": {
+    "practiceCard": "pythagorean-identities",
+    "insight": "Look at the squares of the numbers.",
+    "check": "The Fibonacci numbers are 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangle",
+          "task": "What is the cosine of arctan x?",
+          "card": "pythagorean-identities"
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "What are the first squares?",
+          "card": "linear-recurrence"
+        },
+        "timing": {
+          "label": "Cancel",
+          "task": "What is left of the product?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What do the numbers a_n get close to?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-13": {
+    "practiceCard": "chord-length",
+    "insight": "Which distances from the center have a known sum?",
+    "check": "54² = 2916, 51² = 2601 and 45² = 2025.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distances",
+          "task": "How far is the center from each chord?",
+          "card": "chord-length"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "What is the sum of the three distances?",
+          "card": "vivianis-theorem"
+        },
+        "timing": {
+          "label": "Fit",
+          "task": "Which r makes the sum 150?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which chord lengths does a circle with this radius around the center of the triangle have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-14": {
+    "practiceCard": "vietas-general",
+    "insight": "Write the coefficient with the sum and the sum of squares.",
+    "check": "c = 3041675 = 101 · 30115 + 60.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Vieta",
+          "task": "What is the coefficient in terms of the zeros?",
+          "card": "vietas-general"
+        },
+        "recognition": {
+          "label": "Sums",
+          "task": "What are the sum and the sum of squares?",
+          "card": "power-sums"
+        },
+        "timing": {
+          "label": "Modulo",
+          "task": "What are they modulo 101?",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder of the coefficient of x^49?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-15": {
+    "practiceCard": "reflect-across-the-line",
+    "insight": "Unfold the path of the beam.",
+    "check": "The path is P, (111, 0), then up with the slope -7/5 to (64.75, 64.75) on the line, and from there back to P.",
+    "diagnostic": {
+      "question": "Which step in finding d needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Unfold",
+          "task": "What becomes of the beam when the mirrors are reflected?",
+          "card": "reflect-across-the-line"
+        },
+        "recognition": {
+          "label": "Images",
+          "task": "What are the images of P after 1, 2 and 3 reflections?",
+          "card": "reflection-coordinates"
+        },
+        "timing": {
+          "label": "Meet",
+          "task": "Where does each segment meet the x-axis?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In which order does the beam hit the mirrors for each point?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-16": {
+    "practiceCard": "modular-basics",
+    "insight": "Follow the numerator over 730.",
+    "check": "3^6 = 729, one less than 730, which is why the powers of 3 come back.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Numerator",
+          "task": "What do the three rules do to the numerator?",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Follow",
+          "task": "What are the first steps?"
+        },
+        "carelessness": {
+          "label": "Repeat",
+          "task": "After how many steps does it start again?",
+          "card": "periodic-sequences"
+        },
+        "timing": {
+          "label": "Remainder",
+          "task": "Which place in the cycle is step 2018?",
+          "card": "multiplicative-order"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value after 2017 steps?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-17": {
+    "practiceCard": "thales-theorem",
+    "insight": "Look at the angles around C.",
+    "check": "s is about 0.2588 and c about 0.9659: XY is about 3.933 and the height about 4.640, so the area is about 9.125.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right",
+          "task": "Which angles are right angles?",
+          "card": "thales-theorem"
+        },
+        "recognition": {
+          "label": "Line",
+          "task": "Why are X, C and Y on one line?",
+          "card": "angle-addition"
+        },
+        "carelessness": {
+          "label": "Height",
+          "task": "How far is Z from this line?"
+        },
+        "timing": {
+          "label": "Area",
+          "task": "Multiply out and use the double angle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area with 45° in place of 15°?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-18": {
+    "practiceCard": "roots-of-unity",
+    "insight": "Write 1 + z as a fraction of two similar terms.",
+    "check": "The squares modulo 31 are 1, 2, 4, 5, 7, 8, 9, 10, 14, 16, 18, 19, 20, 25, 28.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Zero",
+          "task": "What is the factor for k = 0?"
+        },
+        "recognition": {
+          "label": "Fraction",
+          "task": "How can 1 + z be written with 1 - z² and 1 - z?",
+          "card": "roots-of-unity"
+        },
+        "carelessness": {
+          "label": "Two",
+          "task": "Is 2 a square modulo 31?",
+          "card": "eulers-criterion"
+        },
+        "timing": {
+          "label": "Cancel",
+          "task": "What is left of the product?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product over the exponents that are not squares?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-19": {
+    "practiceCard": "rationalizing",
+    "insight": "Find differences of roots that are a little smaller and a little larger.",
+    "check": "2 · 4901 - 1 = 9801 = 99².",
+    "diagnostic": {
+      "question": "Which step in finding the whole part needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Difference",
+          "task": "What is √(2k+1) - √(2k-1) as a fraction?",
+          "card": "rationalizing"
+        },
+        "recognition": {
+          "label": "Below",
+          "task": "Which sum is smaller than S?"
+        },
+        "carelessness": {
+          "label": "Above",
+          "task": "Which sum is larger than S?"
+        },
+        "timing": {
+          "label": "Collapse",
+          "task": "What do the two sums come to?",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the whole part of S for n = 5001?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-math-prize-for-girls-20": {
+    "practiceCard": "casework-method",
+    "insight": "Treat the primes 2 and 3 separately.",
+    "check": "The triple (2, 3, 6) counts: its divisors are 1, 3 and 2. The triple (1, 2, 6) does not: they are 1, 2 and 1.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One",
+          "task": "What can the exponents of one prime do in the three divisors?"
+        },
+        "recognition": {
+          "label": "Different",
+          "task": "When are all three divisors different?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Series",
+          "task": "What is the sum for one prime?",
+          "card": "geometric-series"
+        },
+        "timing": {
+          "label": "Choices",
+          "task": "How many choices are there for the two numbers?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum over all triples of smooth numbers without a condition?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

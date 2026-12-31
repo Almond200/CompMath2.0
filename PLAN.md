@@ -85,7 +85,7 @@ Notes and drafts that are not in the repository are in the files of the owner's 
 - AHSME 1993 to 1999: 60 problems.
 - PUMaC: 366 of 366 problems (2008 to 2025), finished by the table.
 - MATHCOUNTS, our own solutions from the linked papers: 316 of 460 (Chapter and State 2026, National 2025, 2024, 2021, 2017 and 2016), 2026-12-31; the National papers of 2012, 2014 and 2015 are next.
-- Math Prize for Girls, our own solutions from the linked papers: 160 of 340, 2026-12-31.
+- Math Prize for Girls, our own solutions from the linked papers: 200 of 340, 2026-12-31.
 - Columbus State, solved only in a textbook: all 466 done, 2026-12-30.
 - Utah State, solved only in a textbook: all 312 of 2009 to 2020, 2026-12-30.
 - Fermat, solved only in a textbook: all 243 of 1998 to 2025, 2026-12-29.
