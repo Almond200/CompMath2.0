@@ -30007,28 +30007,32 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-math-prize-for-girls-4": {
     "practiceCard": "chord-length",
-    "insight": "The two pieces of the \"T\" can be treated one at a time. Sliding the circle along the line changes only the part of the ray inside it, so the center belongs on the ray's own line.",
-    "check": "At a distance of √20 the length is 10 + √20 + 2√80 = 10 + 10√5, about 32.36. At distances 4 and 5 it is a little less, about 32.33 and 32.32.",
+    "insight": "Where should the center be, on the left, on the right or in the middle?",
+    "check": "For d = 0 the total is 30, for d² = 20 it is about 32.4.",
     "diagnostic": {
-      "question": "Which step in finding the best position of the center needs practice?",
+      "question": "Which step in finding the square of the distance needs practice?",
       "choices": {
         "starting": {
-          "label": "Putting the center on the ray's line",
-          "task": "Fix the distance from the center to the line of the \"T\". Explain which position along the line gives the ray its longest part inside the circle."
-        },
-        "concept": {
-          "label": "Writing the length",
-          "task": "For a center at distance 6 from the line, find the part of the line and the part of the ray that lie inside the circle.",
-          "card": "chord-length"
+          "label": "Middle",
+          "task": "On which line should the center be?"
         },
         "recognition": {
-          "label": "Maximizing without calculus",
-          "task": "Put the distance equal to 10 sin A and write the varying part of the length as one sine or cosine.",
+          "label": "Lengths",
+          "task": "How long are the two parts inside the circle?",
+          "card": "chord-length"
+        },
+        "carelessness": {
+          "label": "Maximum",
+          "task": "How large can the sum be?",
           "card": "harmonic-addition"
+        },
+        "timing": {
+          "label": "Distance",
+          "task": "Where is this value reached?"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Check your answer for a circle of radius 1, where the square of the distance is 1/5."
+          "task": "What is the greatest total length?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -30037,29 +30041,33 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-math-prize-for-girls-13": {
-    "practiceCard": "point-line-distance",
-    "insight": "A line fails to touch a second circle only if it stays far from every lattice point but the origin. Steep lines are the danger, because the grid stops at 22.",
-    "check": "The line y = 23x is at distance 1/√530 from (1, 22) and from (0, 1), and no grid point other than the origin is closer.",
+    "practiceCard": "pigeonhole-argument",
+    "insight": "Which line through the origin stays farthest from the other grid points?",
+    "check": "On the line with slope 1/23 the nearest points are (1, 0) and (22, 1), both at the distance 1/√530.",
     "diagnostic": {
       "question": "Which step in finding the largest c needs practice?",
       "choices": {
         "starting": {
-          "label": "Turning circles into distances",
-          "task": "Write the distance from the point (a, b) to the line y = mx, and compare it with the radius.",
-          "card": "point-line-distance"
+          "label": "Second",
+          "task": "What must be true for each line besides the circle at the origin?"
         },
         "recognition": {
-          "label": "Finding the worst line",
-          "task": "For the smaller grid with coordinates from −2 to 2, test the slopes 1/2, 1/3 and 1/4 and find which stays farthest from every other lattice point."
-        },
-        "concept": {
-          "label": "Proving that every line works",
-          "task": "Take the fractional parts of m, 2m, ..., 22m. Explain why two of them, or one of them and 0 or 1, are within 1/23 of each other.",
+          "label": "Between",
+          "task": "Between which grid points does the line pass?",
           "card": "pigeonhole-argument"
+        },
+        "carelessness": {
+          "label": "Worst",
+          "task": "For which line between them is the distance greatest?",
+          "card": "point-line-distance"
+        },
+        "timing": {
+          "label": "Smallest",
+          "task": "What is the smallest length of P + Q?"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Check your answer on the grid with coordinates from −2 to 2, where the largest c is √10."
+          "task": "What is the largest c for coordinates from -5 to 5?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -30068,32 +30076,33 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-math-prize-for-girls-20": {
-    "practiceCard": "eigenvalues-characteristic",
-    "insight": "Over a long game only the growth per turn matters. A repeated block of moves multiplies the pair of resources by a fixed matrix, and its larger eigenvalue is the growth of the whole block.",
-    "check": "The best amounts after 28 and 32 turns have the ratio 3.53802, which agrees with (15 + √177)/8.",
+    "practiceCard": "linear-recurrence",
+    "insight": "Which order of turns repeats and grows fastest?",
+    "check": "177 = 3 · 59 has no square factor, and 15² - 4 · 12 = 177.",
     "diagnostic": {
-      "question": "Which step in finding the growth rate needs practice?",
+      "question": "Which step in finding m + z needs practice?",
       "choices": {
         "starting": {
-          "label": "Playing a few turns",
-          "task": "Write the amounts after each turn for the moves B, B, A, A, remembering the A resources that arrive one turn late."
-        },
-        "concept": {
-          "label": "The growth of a repeated block",
-          "task": "A block of moves sends (x, y) to (x + 2y, x + y). Find the factor by which the amounts grow per block in the long run.",
-          "card": "eigenvalues-characteristic"
+          "label": "Round",
+          "task": "What does one round of a repeated order do to the two amounts?",
+          "card": "linear-recurrence"
         },
         "recognition": {
-          "label": "Finding the best block",
-          "task": "Compare the growth per turn of the blocks \"B, A\" and \"B, B, A, A\"."
+          "label": "Growth",
+          "task": "By which factor do the amounts grow in a round?",
+          "card": "eigenvalues-characteristic"
         },
         "carelessness": {
-          "label": "From the growth rate to m + z",
-          "task": "Explain why no power of the fourth root of (15 + √177)/8 below the fourth has the form x + y√z."
+          "label": "Root",
+          "task": "Which root of this factor is the limit?"
+        },
+        "timing": {
+          "label": "Smallest",
+          "task": "Why can't a smaller root be used?"
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Check that your growth rate is about 1.3715 per turn."
+          "task": "What is the growth factor per round if A and B turns alternate?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -397166,6 +397175,1993 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "How many spoons were there if a fourth person was served in the same way before the daughter?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-1": {
+    "practiceCard": "triangle-inequality",
+    "insight": "Divide all three sides by 4 first.",
+    "check": "For k = 3 the sides would be 36, 64, 100, and 36 + 64 = 100 makes the triangle flat.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "How can three even squares in a row be written?"
+        },
+        "recognition": {
+          "label": "Condition",
+          "task": "When do the three sides form a triangle?",
+          "card": "triangle-inequality"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "Which k is the smallest one that works?"
+        },
+        "timing": {
+          "label": "Add",
+          "task": "What is the perimeter?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest perimeter for odd squares in a row?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-2": {
+    "practiceCard": "figure-symmetries",
+    "insight": "Where does the middle part of the path cross the diagonal?",
+    "check": "1 + 1/4 - 3/4 = 1/2, and that is the square of AO.",
+    "diagnostic": {
+      "question": "Which step in finding the cosine needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Center",
+          "task": "Which point is the middle of PQ?",
+          "card": "figure-symmetries"
+        },
+        "recognition": {
+          "label": "Triangle",
+          "task": "Which triangle contains the angle and has known sides?"
+        },
+        "carelessness": {
+          "label": "Sides",
+          "task": "How long are its sides?"
+        },
+        "timing": {
+          "label": "Cosine",
+          "task": "What does the law of cosines give?",
+          "card": "law-of-cosines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of triangle APQ if the square has side 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-3": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Write it as a difference of squares, again and again.",
+    "check": "353 and 293 have no prime factor up to 17, and 19² is larger than both.",
+    "diagnostic": {
+      "question": "Which step in counting the divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "What is the first difference of squares?",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "How can 19⁴ + 64 be factored?",
+          "card": "sophie-germain"
+        },
+        "carelessness": {
+          "label": "Primes",
+          "task": "What is the prime factorization?"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many divisors are there?",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many positive divisors does 19⁴ - 64 have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-4": {
+    "practiceCard": "casework-method",
+    "insight": "Which row patterns are not used?",
+    "check": "The 8 patterns have 0, 1, 1, 1, 2, 2, 2, 3 black squares, with the sum 12.",
+    "diagnostic": {
+      "question": "Which step in counting the colorings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Patterns",
+          "task": "How many patterns are there for one row?"
+        },
+        "recognition": {
+          "label": "Missing",
+          "task": "How many black squares do the unused patterns have?"
+        },
+        "carelessness": {
+          "label": "Pairs",
+          "task": "Which pairs of patterns fit?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Order",
+          "task": "In how many ways can the rows be ordered?",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there with 7 rows and 11 black squares?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-5": {
+    "practiceCard": "odd-even-functions",
+    "insight": "The two turning points are opposite each other. What does this say about the cubic?",
+    "check": "f(x) = (x³ - 300x)/200 gives f(-10) = (-1000 + 3000)/200 = 10.",
+    "diagnostic": {
+      "question": "Which step in finding the leading coefficient needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Symmetry",
+          "task": "Which terms can the cubic have?",
+          "card": "odd-even-functions"
+        },
+        "recognition": {
+          "label": "Slope",
+          "task": "What must be true at x = 10?",
+          "card": "derivative-extremum"
+        },
+        "carelessness": {
+          "label": "Value",
+          "task": "What does f(10) = -10 give?"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "What is the leading coefficient?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where does this graph cross the x-axis?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-6": {
+    "practiceCard": "orthogonal-circles",
+    "insight": "What kind of quadrilateral is OAQB?",
+    "check": "The angle POQ is about 20.7°, less than 45°, as it must be for a line that meets D.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Where is Q, and what is the radius of D?",
+          "card": "orthogonal-circles"
+        },
+        "recognition": {
+          "label": "Angle",
+          "task": "What is the angle OPQ?"
+        },
+        "carelessness": {
+          "label": "Sines",
+          "task": "What is the sine of the angle at O?",
+          "card": "law-of-sines"
+        },
+        "timing": {
+          "label": "Cotangent",
+          "task": "How does the square of the cotangent follow?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length of OP for the point P nearer to O?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-7": {
+    "practiceCard": "casework-method",
+    "insight": "Draw the unit squares inside the triangle.",
+    "check": "The area fits: 10 squares with 2 tiles each and 5 more tiles are 25 tiles of area 1/2, together 12.5.",
+    "diagnostic": {
+      "question": "Which step in counting the tilings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Edge",
+          "task": "How is the long side covered?"
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "How many unit squares are left?"
+        },
+        "carelessness": {
+          "label": "Choices",
+          "task": "In how many ways is one unit square covered?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Multiply",
+          "task": "How many tilings are there in all?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many tilings are there for legs of length 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-8": {
+    "practiceCard": "vector-bash",
+    "insight": "How far is the centroid of a right triangle from the center?",
+    "check": "In a right triangle two of the vectors cancel, and OG is exactly 1/3.",
+    "diagnostic": {
+      "question": "Which step in finding the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Vectors",
+          "task": "What is the centroid as a sum of vectors?",
+          "card": "vector-bash"
+        },
+        "recognition": {
+          "label": "Length",
+          "task": "What is the length of this sum in terms of the angles?",
+          "card": "triangle-angle-identities"
+        },
+        "carelessness": {
+          "label": "Obtuse",
+          "task": "What does an obtuse angle change?"
+        },
+        "timing": {
+          "label": "Ring",
+          "task": "What part of the circle lies outside the small circle?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What fraction do the centroids of acute triangles fill?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-9": {
+    "practiceCard": "casework-method",
+    "insight": "Only the outermost points of each side matter.",
+    "check": "50 = C(6, 2) + C(6, 3) + C(6, 4) = 15 + 20 + 15.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corners",
+          "task": "How many corners of the hull lie on one side?"
+        },
+        "recognition": {
+          "label": "Cases",
+          "task": "Which numbers of points give four corners?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many ways belong to each case?",
+          "card": "binomial-probability"
+        },
+        "timing": {
+          "label": "Divide",
+          "task": "What is the probability?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the hull is a triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-10": {
+    "practiceCard": "casework-method",
+    "insight": "For a fixed larger number, between which values do the differences lie?",
+    "check": "For a = 5 the values with b at most 3 are 5 - 1 = 4 and 5 - 2 = 3.",
+    "diagnostic": {
+      "question": "Which step in counting the integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Range",
+          "task": "Where do the differences lie for a fixed a?"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many different values come from b ≤ a - 2?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Neighbors",
+          "task": "What is the difference of two neighbors?",
+          "card": "linear-recurrence"
+        },
+        "timing": {
+          "label": "Extra",
+          "task": "Which values are still missing?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many integers are there for a at most 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-11": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "What does each root say about divisors of 256 and 135?",
+    "check": "15 = 16 - 1 and 3 = 4 - 1 are the powers of 2, less one, that divide 135.",
+    "diagnostic": {
+      "question": "Which step in finding the roots needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors",
+          "task": "What do p(4) and p(5) look like with the roots?",
+          "card": "factor-remainder-theorem"
+        },
+        "recognition": {
+          "label": "Divisors",
+          "task": "Which numbers can 4 - r and 5 - r be?",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "List",
+          "task": "Which r pass both tests?"
+        },
+        "timing": {
+          "label": "Check",
+          "task": "Do the products fit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is p(0)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-12": {
+    "practiceCard": "inscribed-angle-theorem",
+    "insight": "How do the peaks divide the half circle?",
+    "check": "The total is about 14.93. For r = 1 the first segment is sin 30°/sin 75° = 0.518 long.",
+    "diagnostic": {
+      "question": "Which step in finding the total distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reflect",
+          "task": "What does the path look like when every second peak is reflected?"
+        },
+        "recognition": {
+          "label": "Arcs",
+          "task": "Why are the arcs between the peaks equal?",
+          "card": "inscribed-angle-theorem"
+        },
+        "carelessness": {
+          "label": "Heights",
+          "task": "How high are the peaks compared with the first one?"
+        },
+        "timing": {
+          "label": "Twice",
+          "task": "How often is each length walked?",
+          "card": "isosceles-triangle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the total distance for a path with 6 segments?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-13": {
+    "practiceCard": "finite-differences",
+    "insight": "Which combination of eight values of a degree 6 polynomial is always 0?",
+    "check": "1 + 42 + 315 + 700 + 525 + 126 + 7 = 1716.",
+    "diagnostic": {
+      "question": "Which step in finding p(7) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Differences",
+          "task": "What is true of the seventh differences?",
+          "card": "finite-differences"
+        },
+        "recognition": {
+          "label": "Signs",
+          "task": "What happens to the signs?"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Which sum of products is left?"
+        },
+        "timing": {
+          "label": "Choose",
+          "task": "What does this sum count?",
+          "card": "vandermonde"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is p(3) for the degree 2 polynomial with p(n) = (-1)ⁿ C(2, n) for n = 0, 1, 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-14": {
+    "practiceCard": "double-counting",
+    "insight": "How many triples of subsets can one element serve?",
+    "check": "In the example each subset has C(23, 2) = 253 elements.",
+    "diagnostic": {
+      "question": "Which step in finding the largest collection needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Element",
+          "task": "To how many triples can one element belong?"
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "Which inequality follows for the number of subsets?",
+          "card": "double-counting"
+        },
+        "carelessness": {
+          "label": "Compute",
+          "task": "For which k is C(k, 3) equal to 2024?",
+          "card": "permutations-combinations"
+        },
+        "timing": {
+          "label": "Example",
+          "task": "How can this number be reached?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest collection for a set with 100 elements?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-15": {
+    "practiceCard": "law-cosines-60-120",
+    "insight": "Complete the square and factor.",
+    "check": "u = 409 gives x = 704 or 295, and 295² - 999 · 295 + 999² = 790321 = 889².",
+    "diagnostic": {
+      "question": "Which step in finding AP needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cosines",
+          "task": "Which equation connects BP and AP?",
+          "card": "law-cosines-60-120"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "How can it be written as a product?",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "Limit",
+          "task": "How far apart may the two factors be?"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "Which pair fits, and what is AP?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are BP and CP?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-16": {
+    "practiceCard": "euclidean-algorithm",
+    "insight": "Make the second number smaller with the first one.",
+    "check": "73² + 1 = 5330 = 65 · 82 and 73² + 73 + 10 = 5412 = 66 · 82.",
+    "diagnostic": {
+      "question": "Which step in finding k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract",
+          "task": "What is the difference of the two numbers?",
+          "card": "euclidean-algorithm"
+        },
+        "recognition": {
+          "label": "Replace",
+          "task": "What is n² + 1 modulo n + 9?"
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "What is the largest possible value?"
+        },
+        "timing": {
+          "label": "First",
+          "task": "For which n is it reached first?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest n with dₙ = 41?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-17": {
+    "practiceCard": "triangular-numbers",
+    "insight": "Compare the area for n with the area for n - 1.",
+    "check": "For n = 2: 8 - 1 = 7 and 4 · 7/4 = 7. The area under f₂ from -3 to 3 is 7.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Zero",
+          "task": "Where is the graph 0 on the right?",
+          "card": "triangular-numbers"
+        },
+        "recognition": {
+          "label": "Two",
+          "task": "How does the graph for n come from the graph for n - 1?"
+        },
+        "carelessness": {
+          "label": "Areas",
+          "task": "What is the sum of two areas in a row?",
+          "card": "small-cases-pattern"
+        },
+        "timing": {
+          "label": "Cubes",
+          "task": "What is the alternating sum of cubes?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area for f₁₀ between its outer zeros?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-18": {
+    "practiceCard": "distance-3d",
+    "insight": "The 24 points fit into ordinary space. Which solid do they form?",
+    "check": "The solid is a truncated octahedron. Its 6 square faces are the squares with third coordinate 2 or -2 and their relatives.",
+    "diagnostic": {
+      "question": "Which step in counting the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Space",
+          "task": "Why do the points fit into three dimensions?",
+          "card": "distance-3d"
+        },
+        "recognition": {
+          "label": "Coordinates",
+          "task": "What are simple coordinates for the points?"
+        },
+        "carelessness": {
+          "label": "Layers",
+          "task": "Which squares lie in planes perpendicular to one axis?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Axes",
+          "task": "How many squares are there for all axes?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the three different side lengths of these squares?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-19": {
+    "practiceCard": "double-angle",
+    "insight": "Which formula has 2a/(1 - a²) in it?",
+    "check": "tan 30° = 0.577 in the formula gives (1 - 1.155 - 0.333)/(1 + 1.155 - 0.333) = -0.268 = tan(-15°).",
+    "diagnostic": {
+      "question": "Which step in finding A needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Double",
+          "task": "Which formula for 2θ hides in the fraction?",
+          "card": "double-angle"
+        },
+        "recognition": {
+          "label": "Difference",
+          "task": "How can the fraction be written as one tangent?",
+          "card": "angle-addition"
+        },
+        "carelessness": {
+          "label": "Steps",
+          "task": "What are the first few angles?"
+        },
+        "timing": {
+          "label": "Repeat",
+          "task": "From which term on does nothing change?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is A for a₃?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-math-prize-for-girls-20": {
+    "practiceCard": "median-to-hypotenuse",
+    "insight": "How does the bisector at C lie between the median and the altitude?",
+    "check": "CM = 185.5, CO = 157.5 and MO = 98: 98² + 157.5² = 185.5².",
+    "diagnostic": {
+      "question": "Which step in finding the hypotenuse needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles",
+          "task": "Which angles do the median and the altitude make with the legs?",
+          "card": "median-to-hypotenuse"
+        },
+        "recognition": {
+          "label": "Bisector",
+          "task": "What does CN do in triangle MCO?",
+          "card": "angle-bisector-theorem"
+        },
+        "carelessness": {
+          "label": "Right",
+          "task": "Where is the right angle of this triangle?",
+          "card": "altitude-hypotenuse"
+        },
+        "timing": {
+          "label": "Scale",
+          "task": "What is the scale factor, and what is the hypotenuse?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of triangle ABC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-1": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Where does Katrine's honey come from in the end?",
+    "check": "The others have 1980 pounds, and 1980/99 = 20.",
+    "diagnostic": {
+      "question": "Which step in finding the amount needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Others",
+          "task": "How much do the other girls have together?",
+          "card": "averages-to-totals"
+        },
+        "recognition": {
+          "label": "Share",
+          "task": "Which part of it does Katrine get?"
+        },
+        "carelessness": {
+          "label": "Equation",
+          "task": "Which equation follows?",
+          "card": "linear-elimination"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "How much did Katrine have?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How much would Katrine have after a second round like this?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-2": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Which regions of a diagram with three circles are allowed?",
+    "check": "In each block of 30 numbers, 14 are multiples of exactly one and 1 of all three.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Regions",
+          "task": "Which cases does the condition allow?"
+        },
+        "recognition": {
+          "label": "Counts",
+          "task": "How many multiples of each number are there?"
+        },
+        "carelessness": {
+          "label": "One",
+          "task": "How many numbers are multiples of exactly one?",
+          "card": "inclusion-exclusion"
+        },
+        "timing": {
+          "label": "Add",
+          "task": "What is the total?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many numbers up to 1000 are multiples of exactly two of 2, 3 and 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-3": {
+    "practiceCard": "chord-length",
+    "insight": "Rearrange the sides so that the octagon gets a symmetry.",
+    "check": "10 is less than the side of a square in the circle, 13√2 = 18.4, and so is 7√2 = 9.9.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rearrange",
+          "task": "Which order of the sides makes the figure regular?"
+        },
+        "recognition": {
+          "label": "Quarter",
+          "task": "Which arc do two neighboring sides cover?",
+          "card": "chord-length"
+        },
+        "carelessness": {
+          "label": "Angle",
+          "task": "What is the angle between them?"
+        },
+        "timing": {
+          "label": "Cosines",
+          "task": "What does the law of cosines give?",
+          "card": "law-of-cosines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius if the sides are 6 and 3√2 in place of 10 and 7√2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-4": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Look at the overlap near the center, sector by sector.",
+    "check": "The whole hexagon has the area about 233, half of it is black, and 54 is a little less than half of the black part.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the overlap needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sectors",
+          "task": "Which angles do the overlaps have at the center?"
+        },
+        "recognition": {
+          "label": "Shape",
+          "task": "Which shape is one overlap?",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "Height",
+          "task": "How far are the sides from the center?",
+          "card": "equilateral-triangle-facts"
+        },
+        "timing": {
+          "label": "Area",
+          "task": "What is the total area?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the total area where black overlaps white?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-5": {
+    "practiceCard": "folded-paper",
+    "insight": "Which segments are equal after the fold?",
+    "check": "24° + 33° + 33° = 90°.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fold",
+          "task": "Which lengths stay the same?",
+          "card": "folded-paper"
+        },
+        "recognition": {
+          "label": "Isosceles",
+          "task": "Which triangle has two equal sides?"
+        },
+        "carelessness": {
+          "label": "Angles",
+          "task": "What is its angle at C?",
+          "card": "angle-chasing"
+        },
+        "timing": {
+          "label": "Half",
+          "task": "What does the crease do with the remaining angle?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle QCB if angle ADP is 20°?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-6": {
+    "practiceCard": "floor-basics",
+    "insight": "Write the term as a difference of two neighbors.",
+    "check": "The first values are c = 0, 1, 5, 15, so b = 1, 2, 0, and 1 + 2/3 + 0 = 1.667.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Count",
+          "task": "How many numbers of each kind are there?",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Difference",
+          "task": "What is left of bₙ?"
+        },
+        "carelessness": {
+          "label": "Collapse",
+          "task": "How do the terms cancel?",
+          "card": "telescoping"
+        },
+        "timing": {
+          "label": "Limit",
+          "task": "What is the limit that remains?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum with 5 in place of 3 everywhere?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-7": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Shift the line of symmetry to 0.",
+    "check": "The maximum is where (x - 50.5)² = (0.25 + 2450.25)/2 = 1225.25.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Symmetry",
+          "task": "How are the four roots placed?"
+        },
+        "recognition": {
+          "label": "Substitute",
+          "task": "What is the polynomial in terms of (x - h)²?",
+          "card": "vietas-quadratic"
+        },
+        "carelessness": {
+          "label": "Peak",
+          "task": "What is its greatest value?",
+          "card": "completing-the-square"
+        },
+        "timing": {
+          "label": "Choose",
+          "task": "Which roots make this as large as possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the maximum if the roots must be at most 20?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-8": {
+    "practiceCard": "eulers-formula",
+    "insight": "Take the cosine as the real part of a power.",
+    "check": "The first terms are 1 + 0.5 + 0.1667 + 0 - 0.0556 - 0.0556 - 0.0370 = 1.519.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Complex",
+          "task": "Whose powers have these terms as real parts?",
+          "card": "eulers-formula"
+        },
+        "recognition": {
+          "label": "Series",
+          "task": "What is the sum of the powers?",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Square",
+          "task": "What is the square of the size of 1 - z?"
+        },
+        "timing": {
+          "label": "Real",
+          "task": "What is the real part?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum with sine in place of cosine?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-9": {
+    "practiceCard": "incircle-tangent-lengths",
+    "insight": "Name the two equal tangent segments at the third corner.",
+    "check": "The sides are 11, 100 and 109. The area is 3 · 110 = 330, and 110 · 1 · 10 · 99 = 330².",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tangents",
+          "task": "Which segments at the corners are equal?",
+          "card": "incircle-tangent-lengths"
+        },
+        "recognition": {
+          "label": "Area",
+          "task": "What is the area with the radius?",
+          "card": "inradius-area"
+        },
+        "carelessness": {
+          "label": "Heron",
+          "task": "What is the area with the three segments?",
+          "card": "herons-formula"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "What is the third segment, and what is the perimeter?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the perimeter if the radius is 2 and the segments are 1 and 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-10": {
+    "practiceCard": "casework-method",
+    "insight": "What does edge-to-edge mean for the lines of the tiling?",
+    "check": "A width 4 next to a height 1/2 would be 8 times as long, so the two can't occur together.",
+    "diagnostic": {
+      "question": "Which step in counting the tilings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Grid",
+          "task": "How do the tiles line up?"
+        },
+        "recognition": {
+          "label": "Sizes",
+          "task": "Which widths and heights are possible?"
+        },
+        "carelessness": {
+          "label": "Rows",
+          "task": "How many tilings have only rows of height 2?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Mixed",
+          "task": "How many have rows of height 1/2, too?",
+          "card": "recursive-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many tilings are there for a 6 by 6 square?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-11": {
+    "practiceCard": "vietas-general",
+    "insight": "What are the numbers on the right side?",
+    "check": "15 = 1 + 2 + 3 + 4 + 5 and 120 = 1 · 2 · 3 · 4 · 5.",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers",
+          "task": "Which powers stand on the right?"
+        },
+        "recognition": {
+          "label": "Roots",
+          "task": "Which polynomial is 0 at 1, 2, 3, 4 and 5?"
+        },
+        "carelessness": {
+          "label": "Missing",
+          "task": "Which coefficients must be 0?",
+          "card": "vietas-general"
+        },
+        "timing": {
+          "label": "Constant",
+          "task": "What is a?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a if the right sides are the fifth powers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-12": {
+    "practiceCard": "binets-formula",
+    "insight": "What is the sum of the two numbers modulo 1019?",
+    "check": "526 · 494 + 1 = 259845 = 255 · 1019.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "What are the sum and the product modulo 1019?"
+        },
+        "recognition": {
+          "label": "Equation",
+          "task": "Which quadratic do both numbers solve?",
+          "card": "binets-formula"
+        },
+        "carelessness": {
+          "label": "Sequence",
+          "task": "Which rule do the differences of powers follow?",
+          "card": "linear-recurrence"
+        },
+        "timing": {
+          "label": "Reduce",
+          "task": "What is 32 · 144 modulo 1019?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder for the sum of the 12th powers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-13": {
+    "practiceCard": "product-sum",
+    "insight": "Multiply by 2 sin 1°.",
+    "check": "The bottom sum is 1/(2 sin 1°), about 28.65, and the top is about 28.64.",
+    "diagnostic": {
+      "question": "Which step in finding A needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Trick",
+          "task": "What turns each product into a difference?",
+          "card": "product-sum"
+        },
+        "recognition": {
+          "label": "Odd",
+          "task": "What is the sum of the sines of odd angles?",
+          "card": "sin-cos-ap-sum"
+        },
+        "carelessness": {
+          "label": "Even",
+          "task": "What does the top become?"
+        },
+        "timing": {
+          "label": "Angle",
+          "task": "Which angle has this sine?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the quotient without the 1/2 on top?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-14": {
+    "practiceCard": "comparing-coefficients",
+    "insight": "Try to factor the quartic into two quadratics.",
+    "check": "The roots of the second factor are -1 ± i, with |z|² = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Which form can the two quadratics have?"
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "Which equations do the coefficients give?",
+          "card": "comparing-coefficients"
+        },
+        "carelessness": {
+          "label": "Pairs",
+          "task": "What is |z|² for a pair of conjugate roots?",
+          "card": "complex-modulus-argument"
+        },
+        "timing": {
+          "label": "Add",
+          "task": "What is the sum?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a² + b² + c² + d² without the absolute values?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-15": {
+    "practiceCard": "determinant-geometric",
+    "insight": "Divide the three corners by 10 and look at the vectors.",
+    "check": "v - u = (1, 0, 0), which already shows that the vectors generate simple lattice steps.",
+    "diagnostic": {
+      "question": "Which step in counting the lattice points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Vectors",
+          "task": "Which three short vectors span the tetrahedron?"
+        },
+        "recognition": {
+          "label": "Determinant",
+          "task": "What is their determinant, and what does it mean?",
+          "card": "determinant-geometric"
+        },
+        "carelessness": {
+          "label": "Coordinates",
+          "task": "Which inequalities describe the tetrahedron in the new coordinates?",
+          "card": "linear-change-of-variables"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many solutions are there?",
+          "card": "stars-and-bars"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many lattice points are strictly inside?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-16": {
+    "practiceCard": "roots-of-unity-filter",
+    "insight": "Pick out every third binomial coefficient.",
+    "check": "The same way gives 1 - 20 + 1 = -18 = -2 · 3² for 6 in place of 600.",
+    "diagnostic": {
+      "question": "Which step in finding the prime factorization needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Third",
+          "task": "How can every third term be picked out?",
+          "card": "roots-of-unity-filter"
+        },
+        "recognition": {
+          "label": "Size",
+          "task": "What are the size and the angle of 1 - ω?"
+        },
+        "carelessness": {
+          "label": "Power",
+          "task": "What is its 600th power?"
+        },
+        "timing": {
+          "label": "Divide",
+          "task": "What is S?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for 12 in place of 600?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-17": {
+    "practiceCard": "linear-recurrence",
+    "insight": "Solve the quadratic equation of the recurrence.",
+    "check": "3 · 451² = 610203 is more than 780² = 608400, so θ is really above 30°.",
+    "diagnostic": {
+      "question": "Which step in finding N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Roots",
+          "task": "What are the roots of the characteristic equation?",
+          "card": "linear-recurrence"
+        },
+        "recognition": {
+          "label": "Angle",
+          "task": "What does the sequence look like with sine?",
+          "card": "de-moivre"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Is the angle more or less than 30°?"
+        },
+        "timing": {
+          "label": "Turn",
+          "task": "When does the multiple of the angle pass 360°?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest N with y_N > 0 and y_(N+1) < 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-18": {
+    "practiceCard": "grid-paths",
+    "insight": "Count the common segments in two ways.",
+    "check": "Then S₀ = 1225 - 284 - 258 - 224 - 100 - 120 - 35 = 204.",
+    "diagnostic": {
+      "question": "Which step in finding S₂ needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Easy",
+          "task": "Which of the numbers can be found directly?",
+          "card": "grid-paths"
+        },
+        "recognition": {
+          "label": "Segments",
+          "task": "How many paths use a given segment?"
+        },
+        "carelessness": {
+          "label": "Twice",
+          "task": "Which sum over the segments counts all common segments?",
+          "card": "double-counting"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "What is left for S₂?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ordered pairs share at least one segment?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-19": {
+    "practiceCard": "tangent-circles",
+    "insight": "Which numbers must be rational when the sides are?",
+    "check": "The three centers have the distances 85, 85 and 72, with the sum 242.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Centers",
+          "task": "What are the sides of the triangle of centers?",
+          "card": "tangent-circles"
+        },
+        "recognition": {
+          "label": "Rational",
+          "task": "Which two products must be squares?"
+        },
+        "carelessness": {
+          "label": "Triples",
+          "task": "Which equation in integers is left?",
+          "card": "pythagorean-triples"
+        },
+        "timing": {
+          "label": "Test",
+          "task": "Which solution gives a real triangle?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next smallest perimeter of this kind that is not a multiple of 242?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-math-prize-for-girls-20": {
+    "practiceCard": "telescoping",
+    "insight": "Clear the denominator and compare two terms in a row.",
+    "check": "d₂ = 41/(48√2 + 7) = 0.547, and 55/14 = 3.93.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Clear",
+          "task": "What does the rule say without a fraction?"
+        },
+        "recognition": {
+          "label": "Difference",
+          "task": "How can dₙ be written as a difference?",
+          "card": "telescoping"
+        },
+        "carelessness": {
+          "label": "Limit",
+          "task": "Why does the last term go to 0?"
+        },
+        "timing": {
+          "label": "Value",
+          "task": "What is the sum?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum when 7 is replaced by 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-1": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Write the sum of the heights with the sum and the product of x₁ and x₂.",
+    "check": "For m = 3 the equation is x² - 3x - 1 = 0, with 9 + 2 = 11.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Line",
+          "task": "Which quadratic equation do x₁ and x₂ solve?"
+        },
+        "recognition": {
+          "label": "Vieta",
+          "task": "What are their sum and product?",
+          "card": "vietas-quadratic"
+        },
+        "carelessness": {
+          "label": "Squares",
+          "task": "What is x₁² + x₂²?"
+        },
+        "timing": {
+          "label": "Minimum",
+          "task": "When is this smallest?",
+          "card": "completing-the-square"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum for lines through (2, 10)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-2": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "What does the picture look like after two steps?",
+    "check": "The rectangles have the areas 1/2, 1/4, 1/8, ..., with the sum 1.",
+    "diagnostic": {
+      "question": "Which step in finding the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Place",
+          "task": "Where are the first rectangles?"
+        },
+        "recognition": {
+          "label": "Repeat",
+          "task": "How does the picture repeat?",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Below",
+          "task": "Which parts of the first two rectangles are below the line?"
+        },
+        "timing": {
+          "label": "Fraction",
+          "task": "Why is the fraction the same for all?",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What point do the rectangles approach?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-3": {
+    "practiceCard": "eulers-totient",
+    "insight": "How are the two tangents connected?",
+    "check": "P = (2, 3) and P = (3, 2) and P = (6, 4) all give 13/6.",
+    "diagnostic": {
+      "question": "Which step in finding the size needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tangents",
+          "task": "What are the two tangents?"
+        },
+        "recognition": {
+          "label": "Same",
+          "task": "When do two points give the same value?"
+        },
+        "carelessness": {
+          "label": "Reduced",
+          "task": "How many reduced fractions are there for each denominator?",
+          "card": "eulers-totient"
+        },
+        "timing": {
+          "label": "Add",
+          "task": "What is the sum?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the size when the coordinates go up to 13?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-5": {
+    "practiceCard": "inversions-adjacent-swaps",
+    "insight": "When do two of the lines meet on the right?",
+    "check": "For three slopes the orders have 0, 1, 1, 2, 2, 3 wrong pairs.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pair",
+          "task": "When is the common point of two lines on the right?"
+        },
+        "recognition": {
+          "label": "Orders",
+          "task": "What does the total count?",
+          "card": "inversions-adjacent-swaps"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many orders have exactly 2 wrong pairs?"
+        },
+        "timing": {
+          "label": "Divide",
+          "task": "What is the probability?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability of exactly 1 intersection on the right?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-6": {
+    "practiceCard": "eulers-criterion",
+    "insight": "Is there a number whose square is -1 modulo 101?",
+    "check": "One solution is u = 77, v = 43: 77² + 43² = 7778 = 77 · 101 + 1.",
+    "diagnostic": {
+      "question": "Which step in counting the triples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "How can c be removed from the equation?"
+        },
+        "recognition": {
+          "label": "Root",
+          "task": "Which number has the square -1?",
+          "card": "eulers-criterion"
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "How many solutions does the factored equation have?",
+          "card": "squares-mod-small"
+        },
+        "timing": {
+          "label": "Zero",
+          "task": "Which solutions must be taken away?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many triples are there if a, b, c may also be multiples of 101 from 0 to 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-7": {
+    "practiceCard": "concyclicity-tests",
+    "insight": "Look for right angles over the same segment.",
+    "check": "The angles of the kite are 35°, 160°, 35° and 130°, with the sum 360°.",
+    "diagnostic": {
+      "question": "Which step in finding t needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Kite",
+          "task": "What are the angles at A and C, and how do the diagonals meet?"
+        },
+        "recognition": {
+          "label": "Circle",
+          "task": "Which four points lie on a circle because of right angles?",
+          "card": "concyclicity-tests"
+        },
+        "carelessness": {
+          "label": "Foot",
+          "task": "What is special about the point G?"
+        },
+        "timing": {
+          "label": "Angle",
+          "task": "Which angle over the same arc is known?",
+          "card": "angle-chasing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is t if the angles at B and D are 150° and 140°?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-8": {
+    "practiceCard": "intercept-theorem",
+    "insight": "How long do the shadows of the two parallel sides get?",
+    "check": "With the light at (144, 96, 120) both shadows go from y = -24 to y = 24.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "By which factor does a segment at height z get longer?",
+          "card": "intercept-theorem"
+        },
+        "recognition": {
+          "label": "Height",
+          "task": "How high is the light?"
+        },
+        "carelessness": {
+          "label": "Rows",
+          "task": "Where do the two shadows lie?",
+          "card": "similar-figures-ratios"
+        },
+        "timing": {
+          "label": "Square",
+          "task": "Which equation does the square give?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the y-coordinate of the light?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-9": {
+    "practiceCard": "binomial-theorem",
+    "insight": "Compare the coefficients with a row of Pascal's triangle.",
+    "check": "All seven roots have the real part -1/2, and k = 4 gives z = -1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the largest imaginary part needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pascal",
+          "task": "Which difference of powers is the polynomial?",
+          "card": "binomial-theorem"
+        },
+        "recognition": {
+          "label": "Roots",
+          "task": "What must 1 + 1/z be?",
+          "card": "roots-of-unity"
+        },
+        "carelessness": {
+          "label": "Imaginary",
+          "task": "What is the imaginary part of z?"
+        },
+        "timing": {
+          "label": "Largest",
+          "task": "Which root has the largest one?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product of all seven roots?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-10": {
+    "practiceCard": "sum-difference-angle-product",
+    "insight": "Turn the sum of the two small sines into a product.",
+    "check": "sin 1920° = sin 120° = 0.866, sin 240° = -0.866 and sin 1680° = sin 240°: 3 · 0.866 = 2.598.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest t needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "What does the sum of the last two sines become?",
+          "card": "sum-difference-angle-product"
+        },
+        "recognition": {
+          "label": "Double",
+          "task": "What common factor does sin 8t have?",
+          "card": "product-sum"
+        },
+        "carelessness": {
+          "label": "Bound",
+          "task": "How large can the expression be?"
+        },
+        "timing": {
+          "label": "Angles",
+          "task": "Which t reaches this value?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest value of the expression?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-11": {
+    "practiceCard": "estimating-answers",
+    "insight": "The binomial coefficient is close to a fourth power.",
+    "check": "12082785 + 52602165 = 64684950.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Center",
+          "task": "Around which number is the product symmetric?"
+        },
+        "recognition": {
+          "label": "Estimate",
+          "task": "What is n approximately?",
+          "card": "estimating-answers"
+        },
+        "carelessness": {
+          "label": "Check",
+          "task": "Do the binomial coefficients fit?",
+          "card": "permutations-combinations"
+        },
+        "timing": {
+          "label": "Only",
+          "task": "Why is there no other n?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which n solves C(n, 2) = C(6, 2) + C(4, 2)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-12": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Which pairs of positions are really different?",
+    "check": "v = 4 - 65/19 = 11/19, and 13/19 + 4 · 11/19 = 57/19 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tie",
+          "task": "Why can't both arrive at the same time?"
+        },
+        "recognition": {
+          "label": "States",
+          "task": "Which positions are the same by symmetry?"
+        },
+        "carelessness": {
+          "label": "Equations",
+          "task": "What happens after one move from each state?",
+          "card": "states-recursion-prob"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "What is u?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that Ally wins if she starts at C and Bea at B?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-14": {
+    "practiceCard": "linear-recurrence",
+    "insight": "How are the first and the last factor connected with the missing one?",
+    "check": "For n = 1: 13 - 1 = 12 = 4 · 3. The first term is 1/(1 · 1 · 2 · 5 · 8 · 13) = 1/1040.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rule",
+          "task": "What is the difference of the last and the first factor?",
+          "card": "linear-recurrence"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "Which reciprocal products have the terms as differences?"
+        },
+        "carelessness": {
+          "label": "Collapse",
+          "task": "What is left of the sum?",
+          "card": "telescoping"
+        },
+        "timing": {
+          "label": "Value",
+          "task": "What is the first product?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of 1/(Fₙ Fₙ₊₂) for n from 1 on?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-15": {
+    "practiceCard": "point-line-distance",
+    "insight": "For a fixed root, which pairs (b, c) are possible?",
+    "check": "For x = 7: 49 + 126 - 15 = 160, and 160² = 25600 = 512 · 50.",
+    "diagnostic": {
+      "question": "Which step in finding the largest root needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Line",
+          "task": "Which pairs (b, c) have the root x?"
+        },
+        "recognition": {
+          "label": "Distance",
+          "task": "How far is this line from the center?",
+          "card": "point-line-distance"
+        },
+        "carelessness": {
+          "label": "Inequality",
+          "task": "When does the line meet the disk?",
+          "card": "quadratic-formula"
+        },
+        "timing": {
+          "label": "Largest",
+          "task": "What is the largest x that is allowed?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest root of a quadratic in this collection?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-16": {
+    "practiceCard": "arctan-telescoping",
+    "insight": "Write the denominator as 1 plus a product.",
+    "check": "The first term is arctan(8/21): B₀ = 2, B₁ = 10 and (10 - 2)/(1 + 20) = 8/21.",
+    "diagnostic": {
+      "question": "Which step in finding tan s needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Form",
+          "task": "Which formula gives the tangent of a difference?",
+          "card": "arctan-telescoping"
+        },
+        "recognition": {
+          "label": "Factors",
+          "task": "Which two factors have the product 16n⁴ + 4?"
+        },
+        "carelessness": {
+          "label": "Difference",
+          "task": "What is the difference of these factors?"
+        },
+        "timing": {
+          "label": "Collapse",
+          "task": "What is left of the sum?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the tangent of the sum if it starts at n = 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-17": {
+    "practiceCard": "dodecahedron-icosahedron",
+    "insight": "What are the angles of one of the pentagons?",
+    "check": "θ is about 63.43°, so A is about 0.747. Twelve pentagons cover 8.97 of the sphere's area 12.57, and 20 triangles the rest.",
+    "diagnostic": {
+      "question": "Which step in finding cos A needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Circles",
+          "task": "Which circles bound the pentagon around a vertex?"
+        },
+        "recognition": {
+          "label": "Angle",
+          "task": "What is the angle between two neighboring vertices?",
+          "card": "dodecahedron-icosahedron"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "How does the area follow from the angles?"
+        },
+        "timing": {
+          "label": "Five",
+          "task": "What is the cosine of five times the angle?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of one of the triangles in the pattern?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-18": {
+    "practiceCard": "cayley-hamilton",
+    "insight": "Subtract the identity matrix and look at the powers.",
+    "check": "M has the trace 51 - 31 - 17 = 3 and its only eigenvalue is 1.",
+    "diagnostic": {
+      "question": "Which step in finding the top component needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "What is M minus the identity?"
+        },
+        "recognition": {
+          "label": "Powers",
+          "task": "What do the first powers of N do to the vector?",
+          "card": "cayley-hamilton"
+        },
+        "carelessness": {
+          "label": "Expand",
+          "task": "Which terms of the binomial expansion are left?",
+          "card": "binomial-theorem"
+        },
+        "timing": {
+          "label": "Add",
+          "task": "What is the top component?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the second component of v?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-19": {
+    "practiceCard": "restricted-sequences",
+    "insight": "Place two of the types first, then use the third to separate equal neighbors.",
+    "check": "More than four bad places are impossible, because there are only four C's.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Words",
+          "task": "Which words have to be counted?",
+          "card": "restricted-sequences"
+        },
+        "recognition": {
+          "label": "Two",
+          "task": "How many words with two letters have r equal neighbors?"
+        },
+        "carelessness": {
+          "label": "Gaps",
+          "task": "Where must the third letter go?",
+          "card": "gap-method"
+        },
+        "timing": {
+          "label": "Add",
+          "task": "What is the total?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there with 2 snacks of each type?"
         },
         "none": {
           "label": "None of these describes my difficulty."
