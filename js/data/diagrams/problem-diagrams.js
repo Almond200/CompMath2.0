@@ -14011,4 +14011,30 @@
     const pts = { A: [1, -1], B: [3, -3], C: [3, 11], D: [1, 13] }, extra = [[-1, 1], [-3, 3], [5, -5], [5, 9], [-1, 15], [7, 7], [9, 5], [7, -7], [9, -9], [-3, 17], [-5, 5], [-5, 19]]; extra.forEach((p, i) => { pts["e" + i] = p; });
     return planeFig({ pts, names: { A: "(1, −1)", B: "(3, −3)", C: "(3, 11)", D: "(1, 13)" }, quiet: extra.map((p, i) => "e" + i), more: at => extra.map(p => dot(at(p), FNT, 3)), place: { A: [-26, 4], B: [28, 4], C: [28, 0], D: [-26, 0] }, polys: [["A B C D", ACC, ACCS]], cap: "The smallest parallelogram: width 2, height 14", ok: eq(2 * 14, 28) }, 330, 400, 24);
   })();
+
+  PROB["2017-mathcounts-national-sprint-4"] = (() => {
+    const R = [[0, 0, 9, "9"], [9, 7, 2, "a"], [9, 5, 2, "a"], [9, 3, 2, "a"], [11, 4, 5, "a+3"], [9, 0, 3, "a+1"], [12, 0, 4, "a+2"], [11, 3, 1, "1"]], pts = {}, polys = [];
+    R.forEach((q, i) => { pts["a" + i] = [q[0], q[1]]; pts["b" + i] = [q[0] + q[2], q[1]]; pts["c" + i] = [q[0] + q[2], q[1] + q[2]]; pts["d" + i] = [q[0], q[1] + q[2]]; polys.push([`a${i} b${i} c${i} d${i}`, DIM, i === 7 ? "none" : ACCS]); });
+    return planeFig({ pts, quiet: Object.keys(pts), polys, more: at => R.map(q => txt(at([q[0] + q[2] / 2, q[1] + q[2] / 2]), q[3], DIM, 13)), ok: eq(16 * 9, 144) }, 440, 270, 18);
+  })();
+  PROB["2017-mathcounts-national-sprint-13"] = (() => {
+    const c = 8 * Math.sqrt(10), x = c / 10, A = [0, 0], C = [c, 0], B = [c, 12], P = [7 * x, 0], Q = [4 * x, 0], T = foot(P, A, B), arc = []; for (let i = 0; i <= 40; i++) arc.push(onC(P, 3 * x, 180 * i / 40));
+    return planeFig({ pts: { A, B, C, P, Q, T }, polys: [["A B C", DIM, "none"]], segs: [["P", "T", GLD, 2]], right: [["T", "P", "A"], ["C", "A", "B"]], more: at => [pline(arc.map(at), ACC, 1.8)], lens: [["A", "Q", "4x", 1, 12], ["Q", "P", "3x", 1, 12], ["P", "C", "3x", 1, 12], ["P", "T", "3x", 1, 13], ["C", "B", "12", 1, 14]], ok: eq(dist(P, T), 3 * x) }, 460, 250, 30);
+  })();
+  PROB["2017-mathcounts-national-sprint-18"] = (() => {
+    const A = [0, 0], B = [8, 0], C = [10.5, 6], D = [2.5, 6], E = mid(A, C), F = mid(B, E), H = mid(C, E);
+    return planeFig({ pts: { A, B, C, D, E, F, H }, polys: [["A F H D", ACC, ACCS], ["A B C D", DIM, "none"]], segs: [["A", "C", FNT, 1.4], ["B", "D", FNT, 1.4]], place: { E: [0, -14] }, ok: eq(dist(B, F), dist(F, E)) && eq(dist(C, H), dist(H, E)) }, 420, 260, 28);
+  })();
+  PROB["2017-mathcounts-national-sprint-23"] = (() => {
+    const p = (x, y, z) => [x + 0.42 * y, z + 0.3 * y], A = p(0, 0, 0), B = p(1, 0, 0), C = p(1, 1, 0), D = p(0, 1, 0), E = p(0, 0, 1), F = p(1, 0, 1), G = p(1, 1, 1), H = p(0, 1, 1);
+    return planeFig({ pts: { A, B, C, D, E, F, G, H }, quiet: ["A", "B", "C", "D", "E", "F", "G", "H"], polys: [["A C F", "none", ACCS], ["C F H", "none", ACCS]], segs: [["A", "B", DIM, 1.4], ["B", "C", DIM, 1.4], ["C", "D", DIM, 1.2, "4 4"], ["D", "A", DIM, 1.2, "4 4"], ["E", "F", DIM, 1.4], ["F", "G", DIM, 1.4], ["G", "H", DIM, 1.4], ["H", "E", DIM, 1.4], ["A", "E", DIM, 1.4], ["B", "F", DIM, 1.4], ["C", "G", DIM, 1.4], ["D", "H", DIM, 1.2, "4 4"], ["A", "C", ACC, 1.8, "5 4"], ["A", "F", ACC, 2.2], ["C", "F", ACC, 2.2], ["A", "H", ACC, 1.8, "5 4"], ["C", "H", ACC, 1.8, "5 4"], ["F", "H", ACC, 2.2]], cap: "Each edge of the tetrahedron is a face diagonal.", ok: eq(1, 1) }, 330, 310, 24);
+  })();
+  PROB["2017-mathcounts-national-sprint-27"] = (() => {
+    const h = Math.sqrt(19), A = [0, 0], B = [10, 0], C = [9, h], D = [1, h], P = [8, 0], R = lerp(A, D, 0.8), Q = add(P, mul(sub(C, B), 0.8));
+    return planeFig({ pts: { A, B, C, D, P, Q, R }, polys: [["B C Q P", ACC, ACCS], ["A B C D", DIM, "none"]], segs: [["R", "Q", DIM, 1.8]], lens: [["A", "P", "8", 1, 13], ["P", "B", "2", 1, 13], ["D", "C", "8", -1, 13], ["B", "C", "ℓ", 1, 12], ["P", "Q", "0.8ℓ", -1, 18]], place: { Q: [-10, 15] }, ok: eq(dist(C, Q), 2) && eq(dist(B, C) ** 2, 20) }, 460, 260, 30);
+  })();
+  PROB["2017-mathcounts-national-sprint-30"] = (() => {
+    const r = 2 - Math.sqrt(3), O = [0, 0], M = [0, 1], N = [r, 0], S = [0.5, 1 - Math.sqrt(3) / 2], Y = [0, 2.12], X = [1.12, 0], a1 = [], a2 = []; for (let i = 0; i <= 40; i++) { a1.push(onC(M, 1, -90 + 180 * i / 40)); a2.push(onC(N, r, 180 * i / 40)); }
+    return planeFig({ pts: { O, M, N, S, Y, X }, names: { M: "(0, 1)" }, quiet: ["O", "Y", "X"], segs: [["O", "Y", DIM, 1.6], ["O", "X", DIM, 1.6], ["M", "S", GLD, 2], ["N", "S", GLD, 2]], more: at => [pline(a1.map(at), DIM, 2), pline(a2.map(at), ACC, 2)], arcs: [["M", "O", "S", 44, "30°"]], place: { S: [15, 12], N: [0, 15], M: [-26, 0] }, ok: eq(dist(N, S), r) && eq(dist(M, S), 1) }, 300, 430, 34);
+  })();
 })();
