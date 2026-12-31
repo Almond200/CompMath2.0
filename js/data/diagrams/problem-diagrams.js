@@ -11833,6 +11833,38 @@
     return planeFig({ pts: { A, B, C, D, E }, polys: [["A B C D E", DIM, "none"], ["A C E", ACC, ACCS]], place: { A: [0, -12], B: [-12, 0], C: [-8, 15], D: [8, 15], E: [12, 0] }, cap: "", ok: true }, 330, 330);
   })();
 
+  // ---- Math Prize for Girls ----
+
+  PROB["2009-math-prize-for-girls-8"] = (() => {
+    const O = [11, 13], P = [41, 25], r = Math.sqrt(116);
+    return planeFig({ pts: { O, P }, circles: [[O, r, DIM, 1.8]], place: { O: [0, 18], P: [0, -12] }, more: at => [txt(add(at(O), [0, 34]), "(11, 13)", undefined, 13), txt(add(at(P), [0, 18]), "(41, 25)", undefined, 13)], cap: "", ok: true }, 420, 260);
+  })();
+
+  PROB["2010-math-prize-for-girls-6"] = (() => {
+    const A = [0, 0], B = [21, 0], D = [5, 3], C = [15, 3];
+    return planeFig({ pts: { A, B, C, D }, quiet: ["A", "B", "C", "D"], polys: [["A B C D", DIM, ACCS]], lens: [["A", "B", "21", 1, 15], ["D", "C", "10", -1, 14], ["A", "D", "√34", -1, 20], ["B", "C", "3√5", 1, 20]], cap: "", ok: true }, 420, 150);
+  })();
+
+  PROB["2010-math-prize-for-girls-10"] = (() => {
+    const A = [-9, 72], B = [-23, -198], C = [35, 28], M = [-16, -63], N = [13, 50], K = [6, -85];
+    return planeFig({ pts: { A, B, C, M, N, K }, quiet: ["M", "N", "K"], polys: [["A B C", DIM, "none"]], more: at => [dot(at(M), ACC, 3), dot(at(N), ACC, 3), dot(at(K), ACC, 3), txt(add(at(M), [-52, 4]), "(−16, −63)", undefined, 13), txt(add(at(N), [44, -8]), "(13, 50)", undefined, 13), txt(add(at(K), [46, 8]), "(6, −85)", undefined, 13)], cap: "", ok: true }, 330, 400);
+  })();
+
+  PROB["2011-math-prize-for-girls-5"] = (() => {
+    const B = [0, 0], A = [0, 3], C = [4, 0], I = [1, 1];
+    return planeFig({ pts: { A, B, C, I }, polys: [["A B C", DIM, "none"]], circles: [[I, 1, FNT, 1.5]], segs: [["A", "I", ACC, 1.8], ["B", "I", ACC, 1.8], ["C", "I", ACC, 1.8]], place: { I: [4, -12] }, lens: [["A", "B", "3", 1, 14], ["B", "C", "4", 1, 14], ["A", "C", "5", -1, 14]], cap: "", ok: true }, 380, 300);
+  })();
+
+  PROB["2011-math-prize-for-girls-9"] = (() => {
+    const A = [2.4, 5], B = [0, 0], C = [7, 0], D = mid(B, C), E = mid(A, D), F = mid(B, E), G = lineInt(A, B, C, F);
+    return planeFig({ pts: { A, B, C, D, E, F, G }, polys: [["A B C", DIM, "none"]], segs: [["A", "D", FNT, 1.5], ["B", "E", FNT, 1.5], ["C", "G", ACC, 1.8]], place: { F: [4, 17], E: [12, -4] }, cap: "", ok: true }, 380, 300);
+  })();
+
+  PROB["2011-math-prize-for-girls-20"] = (() => {
+    const A = [0.5, Math.sqrt(3) / 2], B = [0, 0], C = [1, 0], X = lerp(A, B, 0.35), Y = lerp(A, C, 0.75);
+    return planeFig({ pts: { A, B, C, X, Y }, polys: [["A B C", DIM, "none"]], segs: [["X", "Y", ACC, 1.8]], lens: [["B", "C", "1", 1, 14]], cap: "", ok: true }, 340, 300);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
