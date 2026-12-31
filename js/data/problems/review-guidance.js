@@ -390184,5 +390184,1390 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2019-math-prize-for-girls-1": {
+    "practiceCard": "chicken-mcnugget",
+    "insight": "Which numbers of 8.5's can give an integer total?",
+    "check": "Later totals work: 160 = 17 · 1 + 11 · 13 and 161 = 17 · 3 + 11 · 10.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even",
+          "task": "Why must the number of 8.5's be even?"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "What do two of them add?"
+        },
+        "carelessness": {
+          "label": "Formula",
+          "task": "What is the largest missing number for 17 and 11?",
+          "card": "chicken-mcnugget"
+        },
+        "timing": {
+          "label": "Check",
+          "task": "Can you write the next numbers in this form?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest missing integer for 7.5 and 11?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-2": {
+    "practiceCard": "pigeonhole",
+    "insight": "How many different absolute values can there be?",
+    "check": "With ±1, ±2, ±3, ±4 there are 4 absolute values for 5 chosen terms.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Values",
+          "task": "What goes wrong with five different absolute values?",
+          "card": "pigeonhole"
+        },
+        "recognition": {
+          "label": "Limit",
+          "task": "How many absolute values are possible?"
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "How many numbers share one absolute value?"
+        },
+        "timing": {
+          "label": "Example",
+          "task": "Which numbers reach the bound?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What changes when any seven terms must contain two with the same absolute value?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-3": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "The mean of the six angles is fixed.",
+    "check": "For d = 24 the angles would be 60, 84, 108, 132, 156 and 180, and 180 is just not allowed.",
+    "diagnostic": {
+      "question": "Which step in finding the largest difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "What do the six angles add up to?",
+          "card": "polygon-angle-sums"
+        },
+        "recognition": {
+          "label": "Middle",
+          "task": "How do the angles lie around their mean?",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "How large may the largest angle be?"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "What does this say about the difference?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is D for a convex pentagon?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-4": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Let the part above the fold be t times as large as the whole triangle.",
+    "check": "At t = 2/3 the folded part is 4/9 of the area and 1/9 sticks out: 4/9 - 1/9 = 1/3.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest overlap needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ratio",
+          "task": "What is the area of the part that is folded?",
+          "card": "similar-figures-ratios"
+        },
+        "recognition": {
+          "label": "Tip",
+          "task": "When does the tip pass the base?",
+          "card": "folded-paper"
+        },
+        "carelessness": {
+          "label": "Outside",
+          "task": "How large is the part that sticks out?"
+        },
+        "timing": {
+          "label": "Maximum",
+          "task": "For which ratio is the overlap greatest?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the overlap when the fold joins the midpoints of two sides?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-5": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "What does the distance from the axis do from one bounce to the next?",
+    "check": "The first square has the corners (0, 0), (1, 1), (0, 2), (-1, 1) and the area 2.",
+    "diagnostic": {
+      "question": "Which step in finding the total area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bounce",
+          "task": "Where does a line with slope 1 or -1 meet the parabola again?",
+          "card": "vietas-quadratic"
+        },
+        "recognition": {
+          "label": "Meet",
+          "task": "At which heights do the ants meet?"
+        },
+        "carelessness": {
+          "label": "Diagonal",
+          "task": "How long is the diagonal of the k-th square?"
+        },
+        "timing": {
+          "label": "Add",
+          "task": "What is the sum of the areas?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the total area for the first 5 squares?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-6": {
+    "practiceCard": "casework-method",
+    "insight": "How can the sum over all two-digit numbers be written as a product?",
+    "check": "For the numbers 10 to 19 the products are 0, 1, ..., 9, with the sum 45.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "Which groups of numbers should be treated apart?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "What is the sum for all three-digit numbers?"
+        },
+        "carelessness": {
+          "label": "Thousand",
+          "task": "What does the leading 1 change?"
+        },
+        "timing": {
+          "label": "End",
+          "task": "What do the last twenty numbers add?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for the numbers from 1 to 999?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-7": {
+    "practiceCard": "vertex-form",
+    "insight": "Describe the quadratic by its vertex and the distance from the vertex to a root.",
+    "check": "For d = 4 even a = 1 puts the vertex at depth 16, too deep.",
+    "diagnostic": {
+      "question": "Which step in counting the quadratics needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Form",
+          "task": "How can the quadratic be written with its vertex?",
+          "card": "vertex-form"
+        },
+        "recognition": {
+          "label": "Coefficient",
+          "task": "Why must the leading coefficient be an integer?"
+        },
+        "carelessness": {
+          "label": "Limits",
+          "task": "Which conditions do the grid lines give?"
+        },
+        "timing": {
+          "label": "Cases",
+          "task": "How many choices are there for each distance?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of these quadratics open upward?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-8": {
+    "practiceCard": "eulers-totient",
+    "insight": "The pattern repeats after 2 · 3 · 5 · 7 numbers.",
+    "check": "The first numbers of a block that count are 1, 11, 13, 17.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Period",
+          "task": "After how many numbers does the pattern repeat?"
+        },
+        "recognition": {
+          "label": "Block",
+          "task": "How many numbers in one block count?",
+          "card": "eulers-totient"
+        },
+        "carelessness": {
+          "label": "Blocks",
+          "task": "How many full blocks are below 4000?"
+        },
+        "timing": {
+          "label": "Rest",
+          "task": "Which numbers after the last block count?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many positive integers less than 4000 are not divisible by 2, 3 or 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-9": {
+    "practiceCard": "am-gm",
+    "insight": "The product xy can be negative, so K can be negative, too.",
+    "check": "4√380 = 4 · 2√95 = 8√95, about 77.97.",
+    "diagnostic": {
+      "question": "Which step in finding the least value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bound",
+          "task": "What is the smallest value of each factor compared with |x| or |y|?",
+          "card": "am-gm"
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "What does this give for the left side?"
+        },
+        "carelessness": {
+          "label": "Sign",
+          "task": "What happens when x and y have opposite signs?"
+        },
+        "timing": {
+          "label": "Least",
+          "task": "Is K the largest or the smallest number that works?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the greatest K that works?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-10": {
+    "practiceCard": "walk-counting-dp",
+    "insight": "Where can the frog be after an even number of jumps?",
+    "check": "The middle count is a power of 3 each time, and the last count is one less than the first.",
+    "diagnostic": {
+      "question": "Which step in counting the paths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even",
+          "task": "Which cells are possible after two jumps?"
+        },
+        "recognition": {
+          "label": "Double",
+          "task": "How do the counts change with two more jumps?",
+          "card": "walk-counting-dp"
+        },
+        "carelessness": {
+          "label": "Table",
+          "task": "What are the counts after 2, 4, 6, ... jumps?"
+        },
+        "timing": {
+          "label": "End",
+          "task": "Which entry of the last row is needed?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many paths of 14 jumps end at cell 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-11": {
+    "practiceCard": "vietas-general",
+    "insight": "Which product of brackets collects all choices of 10 numbers?",
+    "check": "The coefficient of x^10 in the first factor is (-1)^5 · 252, and that of x^8 is (+1) · 210.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Which polynomial has the sum as a coefficient?",
+          "card": "vietas-general"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "What is (1 + x)(1 - x)?"
+        },
+        "carelessness": {
+          "label": "Terms",
+          "task": "Which terms give the right power?",
+          "card": "coefficient-extraction"
+        },
+        "timing": {
+          "label": "Signs",
+          "task": "Which of the two parts is negative?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the products of all pairs of the 22 numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-12": {
+    "practiceCard": "cryptarithms",
+    "insight": "Make the first digits as small as possible, then compare the sums of the digit pairs.",
+    "check": "2358 + 10485 = 12843 and 2356 + 10487 = 12843 are two such sums. The units digits are {8, 5} and {6, 7}.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Letters",
+          "task": "Which values make the sum small?",
+          "card": "cryptarithms"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "Which three digit sums decide the number?"
+        },
+        "carelessness": {
+          "label": "Units",
+          "task": "Which sums come from two different pairs?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Smallest",
+          "task": "Which common value of T + Z fits?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest number that can be written in this way at all?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-13": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Put the origin at the center and use the symmetry.",
+    "check": "The area is about 0.113, a small octagon in the middle of the square.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lines",
+          "task": "Which inequality describes one of the triangles?",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "Shape",
+          "task": "Which shape is common to all four?"
+        },
+        "carelessness": {
+          "label": "Cut",
+          "task": "Into how many equal triangles can it be cut?",
+          "card": "area-by-pieces"
+        },
+        "timing": {
+          "label": "Area",
+          "task": "What is the area without a root in the denominator?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the common part of two triangles on opposite sides?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-14": {
+    "practiceCard": "small-cases-pattern",
+    "insight": "Try the first 15 dots and look for a pattern in base 3.",
+    "check": "Counted from 0, the dots 0, 1, 3, 4, 9, 10, 12, 13, 27 remain first.",
+    "diagnostic": {
+      "question": "Which step in counting the erased dots needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small",
+          "task": "Which dots remain at the start?",
+          "card": "small-cases-pattern"
+        },
+        "recognition": {
+          "label": "Base",
+          "task": "What do they have in common in base 3?",
+          "card": "base-conversion"
+        },
+        "carelessness": {
+          "label": "Reason",
+          "task": "Why does a digit 2 lead to erasing?"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many numbers up to 999 have only the digits 0 and 1 in base 3?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of the first 243 dots are erased?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-15": {
+    "practiceCard": "angle-addition",
+    "insight": "Use the sum and the difference of x and y.",
+    "check": "The largest value with n = 97 is 97 · 6.28319 - 1.703 = 607.77, just below 608.13.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tangents",
+          "task": "How can the sum of the tangents be written with sines and cosines?",
+          "card": "angle-addition"
+        },
+        "recognition": {
+          "label": "Difference",
+          "task": "What must the cosine of x - y be?"
+        },
+        "carelessness": {
+          "label": "Range",
+          "task": "How large can |x - y| be?"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many values are in this range?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there with x > 0 and y > 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-16": {
+    "practiceCard": "complex-bash",
+    "insight": "Write the way from the bottom side to the inner point as a sum of unit steps.",
+    "check": "√7/2 is about 1.323, and sin α + sin 2α + sin 4α = 0.782 + 0.975 - 0.434 = 1.323.",
+    "diagnostic": {
+      "question": "Which step in finding the length d needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Steps",
+          "task": "Which directions do the unit steps have?",
+          "card": "complex-bash"
+        },
+        "recognition": {
+          "label": "Rhombus",
+          "task": "Which side is parallel to the last step?"
+        },
+        "carelessness": {
+          "label": "Square",
+          "task": "What is the product of the sum and its conjugate?",
+          "card": "roots-of-unity"
+        },
+        "timing": {
+          "label": "Length",
+          "task": "How does d follow from this?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is cos α + cos 2α + cos 4α?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-17": {
+    "practiceCard": "regular-octahedron",
+    "insight": "Compare the solid with a regular octahedron that stands on a face.",
+    "check": "The slice halfway up is a regular hexagon with side 1 and area 3√3/2. The formula (height/6)(√3 + 4 · 3√3/2 + √3) gives 8, too.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corners",
+          "task": "Which known solid has its corners in such a position?",
+          "card": "regular-octahedron"
+        },
+        "recognition": {
+          "label": "Volume",
+          "task": "What is the volume of this solid with edge 2?"
+        },
+        "carelessness": {
+          "label": "Height",
+          "task": "What is the distance between two opposite faces?"
+        },
+        "timing": {
+          "label": "Stretch",
+          "task": "By which factor does the volume change?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the volume without the turn?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-18": {
+    "practiceCard": "determinant-basics",
+    "insight": "Which condition do the coefficients of three lines through one point satisfy?",
+    "check": "(1, 2, -3) gives x + 2y = -3, 2x - 3y = 1 and -3x + y = 2. All pass through (-1, -1).",
+    "diagnostic": {
+      "question": "Which step in counting the triples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Condition",
+          "task": "When do three lines share a point?",
+          "card": "determinant-basics"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Which two cases does the factored form give?",
+          "card": "cubes-minus-3abc"
+        },
+        "carelessness": {
+          "label": "Distinct",
+          "task": "Can two of the lines be the same when a + b + c = 0?"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many triples have the sum 0?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many triples give three equal lines?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-19": {
+    "practiceCard": "crt",
+    "insight": "Work modulo 4 and modulo 25.",
+    "check": "25 = 6 · 4 + 1, and it is a multiple of 25.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "Which two moduli make 100?",
+          "card": "crt"
+        },
+        "recognition": {
+          "label": "Four",
+          "task": "What is 27 modulo 4, and what sum is left?",
+          "card": "base-conversion"
+        },
+        "carelessness": {
+          "label": "Twenty-five",
+          "task": "What is 27 modulo 25, and what sum is left?"
+        },
+        "timing": {
+          "label": "Combine",
+          "task": "Which number fits both remainders?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder of n when it is divided by 26?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-math-prize-for-girls-20": {
+    "practiceCard": "triple-angle",
+    "insight": "Write the factor as a quotient of two cosines.",
+    "check": "The first factors are 1 - 4 sin² 15° = 0.732 and 1 - 4 sin² 7.5° = 0.932. The product is already 0.682.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triple",
+          "task": "What is cos 3θ divided by cos θ?",
+          "card": "triple-angle"
+        },
+        "recognition": {
+          "label": "Quotient",
+          "task": "Which two products of cosines appear?"
+        },
+        "carelessness": {
+          "label": "Collapse",
+          "task": "What is the product of cosines with halved angles?",
+          "card": "trig-telescoping-product"
+        },
+        "timing": {
+          "label": "Divide",
+          "task": "What is left of π?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product when it starts at k = 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-1": {
+    "practiceCard": "geometric-series",
+    "insight": "Which headers belong to the coach?",
+    "check": "The players get 9/10 of what the coach gets: 9/19. Together that is 1.",
+    "diagnostic": {
+      "question": "Which step in finding the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Left",
+          "task": "Which part stays on the ball after one header?"
+        },
+        "recognition": {
+          "label": "Coach",
+          "task": "Which headers are the coach's?"
+        },
+        "carelessness": {
+          "label": "Series",
+          "task": "What is the ratio of the series?",
+          "card": "geometric-series"
+        },
+        "timing": {
+          "label": "Sum",
+          "task": "What is the sum?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What fraction ends up on the forehead of player A?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-2": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Factor both sides.",
+    "check": "10000 - 6561 = 3439.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "How does the left side factor?",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Number",
+          "task": "What are the factors of 3439?"
+        },
+        "carelessness": {
+          "label": "Match",
+          "task": "Which factor is m² + n²?"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "What are m and n?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are m and n if the difference of the fourth powers is 65?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-3": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Move the shaded pieces together.",
+    "check": "2√3/27 is about 0.128, and the whole triangle has the area 1/π, about 0.318.",
+    "diagnostic": {
+      "question": "Which step in finding the shaded area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Hexagon",
+          "task": "Which polygon do the six points form?",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "Pieces",
+          "task": "Which part of the circle do the shaded pieces make up?",
+          "card": "circular-segment"
+        },
+        "carelessness": {
+          "label": "Side",
+          "task": "What does the given area say about the side?"
+        },
+        "timing": {
+          "label": "Half",
+          "task": "What is half of the area of the circle?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the three shaded segments alone?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-4": {
+    "practiceCard": "symmetry-probability",
+    "insight": "How likely is it that the two values are equal?",
+    "check": "341 = 256 + 64 + 16 + 4 + 1, so the answer is just under 1/3.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Symmetry",
+          "task": "Which two cases are equally likely?",
+          "card": "symmetry-probability"
+        },
+        "recognition": {
+          "label": "Table",
+          "task": "How often does each value of v occur?",
+          "card": "p-adic-valuation"
+        },
+        "carelessness": {
+          "label": "Equal",
+          "task": "What is the probability that both values are the same?"
+        },
+        "timing": {
+          "label": "Half",
+          "task": "What is half of the rest?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for the integers from 1 to 64?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-5": {
+    "practiceCard": "farey-sequences",
+    "insight": "Turn both inequalities into statements about integers.",
+    "check": "6/17 = 0.3529, 5/14 = 0.3571 and 9/25 = 0.36.",
+    "diagnostic": {
+      "question": "Which step in finding the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Integers",
+          "task": "Which two positive integers come from the two inequalities?",
+          "card": "farey-sequences"
+        },
+        "recognition": {
+          "label": "Combine",
+          "task": "How can p be removed?"
+        },
+        "carelessness": {
+          "label": "Bound",
+          "task": "What is the smallest possible denominator?"
+        },
+        "timing": {
+          "label": "Numerator",
+          "task": "Which p goes with it?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which fraction between 1/3 and 3/8 has the smallest denominator?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-6": {
+    "practiceCard": "estimating-answers",
+    "insight": "Which round number has a sixth power close to this?",
+    "check": "3004 ends in 4, and the sixth power of 4 is 4096, so the last digit 6 fits.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Size",
+          "task": "Between which round numbers does n lie?",
+          "card": "estimating-answers"
+        },
+        "recognition": {
+          "label": "Step",
+          "task": "How much does the sixth power grow with each step of 1?",
+          "card": "binomial-theorem"
+        },
+        "carelessness": {
+          "label": "Difference",
+          "task": "How many steps are needed?"
+        },
+        "timing": {
+          "label": "Digit",
+          "task": "Does the last digit fit?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sixth root of 1,061,520,150,601?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-7": {
+    "practiceCard": "eulers-formula",
+    "insight": "See the cosine as the real part of a power.",
+    "check": "The first terms 1 + 0.3536 + 0 - 0.0884 - 0.0625 - 0.0221 + 0 + 0.0055 + 0.0039 give 1.190, and the answer is about 1.1907.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Complex",
+          "task": "Which complex number has the terms as real parts of its powers?",
+          "card": "eulers-formula"
+        },
+        "recognition": {
+          "label": "Series",
+          "task": "What is the sum of the powers?",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Real",
+          "task": "What is the real part?"
+        },
+        "timing": {
+          "label": "Simplify",
+          "task": "How do you remove the root from the denominator?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum with sine in place of cosine?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-8": {
+    "practiceCard": "cevas-theorem",
+    "insight": "The two triangles share a side, so D splits the perimeter of ABC into halves.",
+    "check": "The sides are a = 12, b = 16, c = 8. Triangle ADB has 8 + 10 + AD, and ADC has 16 + 2 + AD.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Half",
+          "task": "What does the equal perimeter say about D?"
+        },
+        "recognition": {
+          "label": "Lengths",
+          "task": "Which pieces of the sides are known?"
+        },
+        "carelessness": {
+          "label": "Ceva",
+          "task": "Which product must be 1?",
+          "card": "cevas-theorem"
+        },
+        "timing": {
+          "label": "Add",
+          "task": "What do the three differences add up to?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length of BF?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-9": {
+    "practiceCard": "casework-method",
+    "insight": "How many different pictures are there?",
+    "check": "Corners 1 and 4 are opposite, and so are 3 and 6, so both right triangles have a long diagonal.",
+    "diagnostic": {
+      "question": "Which step in finding the expected area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pictures",
+          "task": "Which types of splits are there, and how often does each occur?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Star",
+          "task": "What is the overlap of the two equilateral triangles?",
+          "card": "regular-hexagon-area"
+        },
+        "carelessness": {
+          "label": "Right",
+          "task": "What is the overlap of the two right triangles?"
+        },
+        "timing": {
+          "label": "Mean",
+          "task": "What is the weighted mean of the areas?",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest possible overlap?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-10": {
+    "practiceCard": "kummers-theorem",
+    "insight": "When is one entry of the row divisible by 101?",
+    "check": "For k = 2 the entry is 2021 · 2020/2, and 2020 = 20 · 101.",
+    "diagnostic": {
+      "question": "Which step in finding the exponent needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Prime",
+          "task": "How can you see the factors 101 in a binomial coefficient?",
+          "card": "kummers-theorem"
+        },
+        "recognition": {
+          "label": "Digits",
+          "task": "What is 2021 in base 101?"
+        },
+        "carelessness": {
+          "label": "Carry",
+          "task": "For which last digits of k is there a carry?"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many values of k are left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many entries of row 2021 are not divisible by 101?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-11": {
+    "practiceCard": "gap-method",
+    "insight": "Which pairs of numbers must not be neighbors?",
+    "check": "2 is fine next to 3, 5, 7 and 1. Only 6 has a problem with an odd number.",
+    "diagnostic": {
+      "question": "Which step in counting the sequences needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Which pairs have a common factor?"
+        },
+        "recognition": {
+          "label": "Evens",
+          "task": "In how many ways can the even numbers be kept apart?",
+          "card": "gap-method"
+        },
+        "carelessness": {
+          "label": "Bad",
+          "task": "In how many of these orders are 3 and 6 neighbors?",
+          "card": "complementary-counting"
+        },
+        "timing": {
+          "label": "Subtract",
+          "task": "What is left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many cool sequences start with 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-12": {
+    "practiceCard": "special-right-triangles",
+    "insight": "By symmetry, where do two neighboring parabolas touch?",
+    "check": "They touch at x = 8√3, and there y = 192/16 + 12 = 24 = √3 · 8√3.",
+    "diagnostic": {
+      "question": "Which step in finding the diameter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Mirror",
+          "task": "Which line lies halfway between two neighboring parabolas?"
+        },
+        "recognition": {
+          "label": "Slope",
+          "task": "What is the slope of this line?",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "Touch",
+          "task": "When does the line touch the parabola?",
+          "card": "tangency-condition"
+        },
+        "timing": {
+          "label": "Radius",
+          "task": "What is the radius of the circle?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the diameter for four such parabolas?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-13": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Which people touch bulb n?",
+    "check": "Bulb 18 = 2 · 9 is switched by 1, 3 and 9, so it ends on.",
+    "diagnostic": {
+      "question": "Which step in counting the bulbs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divisors",
+          "task": "What do the switches of bulb n have to do with divisors?"
+        },
+        "recognition": {
+          "label": "Odd",
+          "task": "When is the number of odd divisors odd?",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Form",
+          "task": "Which numbers have an odd part that is a square?"
+        },
+        "timing": {
+          "label": "Count",
+          "task": "How many squares and double squares are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many bulbs would be on if every person k flipped every k-th bulb?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-14": {
+    "practiceCard": "an-minus-bn",
+    "insight": "Find a closed form for the sum of all products of the three factors.",
+    "check": "The coefficient of x^6 is C(8, 2) = 28, and there are 28 polynomials in S.",
+    "diagnostic": {
+      "question": "Which step in finding the coefficient needs practice?",
+      "choices": {
+        "starting": {
+          "label": "List",
+          "task": "How do the polynomials in S look as products?"
+        },
+        "recognition": {
+          "label": "Two",
+          "task": "What is the sum of all products of two of the factors?",
+          "card": "an-minus-bn"
+        },
+        "carelessness": {
+          "label": "Three",
+          "task": "What does adding over the third factor give?"
+        },
+        "timing": {
+          "label": "Coefficient",
+          "task": "What is the coefficient of x⁴?",
+          "card": "binomial-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the coefficient of x² in P(x)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-15": {
+    "practiceCard": "double-counting",
+    "insight": "Count how often a point lies on the outer side of a plane.",
+    "check": "With 50 points beyond each corner, the other side of each plane has 100 + 50 = 150 points.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Outer",
+          "task": "How many points are on the outer side of each plane?"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "How many pairs of a plane and an outer point are there?",
+          "card": "double-counting"
+        },
+        "carelessness": {
+          "label": "Limit",
+          "task": "On how many outer sides can one point be?"
+        },
+        "timing": {
+          "label": "Example",
+          "task": "Where can the outside points be placed?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the maximum for 300 points in the plane and a triangle made of three such lines?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-16": {
+    "practiceCard": "angle-between-lines",
+    "insight": "Write the tangent with the coordinates of two points.",
+    "check": "For (20, 19) and (19, 18) the numerator is 360 - 361 = -1, so its absolute value is 1.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tangent",
+          "task": "What is the tangent of the angle between two rays?",
+          "card": "angle-between-lines"
+        },
+        "recognition": {
+          "label": "Numerator",
+          "task": "What is the smallest value of the numerator?"
+        },
+        "carelessness": {
+          "label": "Denominator",
+          "task": "Which points make the denominator large?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Others",
+          "task": "Why can no other pair be better?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum for coordinates up to 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-17": {
+    "practiceCard": "law-of-sines",
+    "insight": "Write both sines with the height 6.",
+    "check": "For t = 0 the product is 36/100 = 0.36, a little less than 0.375.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sines",
+          "task": "What are the two sines?",
+          "card": "law-of-sines"
+        },
+        "recognition": {
+          "label": "Area",
+          "task": "Which two formulas give the area?",
+          "card": "trig-area"
+        },
+        "carelessness": {
+          "label": "One",
+          "task": "On which angle does the product depend?"
+        },
+        "timing": {
+          "label": "Reach",
+          "task": "Can this angle be 90°?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the maximum if C has the height 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-18": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Which primes can the three pairs share?",
+    "check": "30, 42, 35: the pairs share 6, 5 and 7, and all three share nothing.",
+    "diagnostic": {
+      "question": "Which step in counting the subsets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "How many of the three numbers can one prime divide?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Shape",
+          "task": "Which products of two primes must appear?"
+        },
+        "carelessness": {
+          "label": "List",
+          "task": "Which choices of three primes are possible?",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Twice",
+          "task": "Which triple appears in two lists?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many such subsets are there for numbers up to 35?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-19": {
+    "practiceCard": "vector-bash",
+    "insight": "Put the center at the origin and write all points as multiples of the vertices.",
+    "check": "The hull is convex: its corners lie between those of the flat faces (factor 1/3 of 5/9) and those of a cube (factor 5/9).",
+    "diagnostic": {
+      "question": "Which step in finding the quotient needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Centers",
+          "task": "Where are the centers of the faces?",
+          "card": "vector-bash"
+        },
+        "recognition": {
+          "label": "Midpoints",
+          "task": "Which eight points are in S?"
+        },
+        "carelessness": {
+          "label": "Hull",
+          "task": "What does the convex hull look like?",
+          "card": "regular-tetrahedron"
+        },
+        "timing": {
+          "label": "Volume",
+          "task": "How much do the pyramids add?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the volume of the smaller tetrahedron U divided by the volume of t?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-math-prize-for-girls-20": {
+    "practiceCard": "dimension-arguments",
+    "insight": "First find out what the squares of side 1 and 2 force.",
+    "check": "With m = 1 and g = 2 the numbers are 1, 3 and -1. A square of side 1 at the edge of the middle has the sum 1 + 1 + 3 - 1 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Unit",
+          "task": "What do the unit squares say about the numbers?"
+        },
+        "recognition": {
+          "label": "Larger",
+          "task": "Which new conditions come from squares of side 2 and 4?",
+          "card": "dimension-arguments"
+        },
+        "carelessness": {
+          "label": "Values",
+          "task": "Which three values can appear, and how often?"
+        },
+        "timing": {
+          "label": "Smallest",
+          "task": "Which choice gives the smallest product above 1?",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest product that is greater than 6561?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
