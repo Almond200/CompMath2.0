@@ -366516,7 +366516,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-chapter-sprint-1": {
-    "insight": "Which operation comes first in the second bracket?",
+    "insight": "Multiplication comes before addition inside the bracket.",
     "check": "7 · 2 = 14 and 12 + 2 = 14.",
     "diagnostic": {
       "question": "Which step in multiplying before adding needs practice?",
@@ -366540,7 +366540,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-chapter-sprint-2": {
-    "insight": "How many more does each classmate get?",
+    "insight": "Only the extra chocolates of each classmate matter.",
     "check": "25 − 15 = 10.",
     "diagnostic": {
       "question": "Which step in comparing the two plans needs practice?",
@@ -366564,7 +366564,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-chapter-sprint-3": {
-    "insight": "Which digits are prime?",
+    "insight": "Only four digits are prime, so go through the squares in order.",
     "check": "The digits 2 and 5 are prime.",
     "diagnostic": {
       "question": "Which step in knowing that 1 is not a prime number needs practice?",
@@ -366619,7 +366619,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-chapter-sprint-5": {
     "practiceCard": "figure-symmetries",
-    "insight": "What does such a line meet on the other side?",
+    "insight": "A line of symmetry through one vertex also goes through the opposite one.",
     "check": "A regular octagon has 8 lines of symmetry in total: 4 + 4.",
     "diagnostic": {
       "question": "Which step in not counting each line twice needs practice?",
@@ -366644,7 +366644,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-chapter-sprint-6": {
-    "insight": "Which number is x and which is y?",
+    "insight": "The first number stands for x and the second for y.",
     "check": "The example: 2 · 4 + 3 · 1 = 11.",
     "diagnostic": {
       "question": "Which step in keeping the order of the two numbers needs practice?",
@@ -366722,7 +366722,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-chapter-sprint-9": {
-    "insight": "Which side is the hypotenuse?",
+    "insight": "The longest side is the hypotenuse, and the area needs only the two legs.",
     "check": "In sixths the sides are 21, 20 and 29: 441 + 400 = 841.",
     "diagnostic": {
       "question": "Which step in choosing the two legs needs practice?",
@@ -366746,7 +366746,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-chapter-sprint-10": {
-    "insight": "What are the two radii?",
+    "insight": "A ring is the large circle without the small one.",
     "check": "5² − 3² = 16.",
     "diagnostic": {
       "question": "Which step in using radii and not diameters needs practice?",
@@ -366771,7 +366771,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-chapter-sprint-11": {
     "practiceCard": "age-problems",
-    "insight": "What stays the same when both get older?",
+    "insight": "The difference of their ages never changes.",
     "check": "In 19 years they are 50 and 25.",
     "diagnostic": {
       "question": "Which step in using the difference of the ages needs practice?",
@@ -366797,7 +366797,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-chapter-sprint-12": {
     "practiceCard": "percent-change",
-    "insight": "What percent of x is 15?",
+    "insight": "If 80% are left, the 15 that was taken away is 20% of x.",
     "check": "x = 75: 60 is 80% of 75, and 90 is 120% of 75.",
     "diagnostic": {
       "question": "Which step in seeing 15 as a percent of x needs practice?",
@@ -366822,7 +366822,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-chapter-sprint-13": {
-    "insight": "After how many hours does Carl's pay 250 dollars?",
+    "insight": "The pay at Carl's gives the number of hours, and the hours give the pay at Bertha's.",
     "check": "150 + 4 · 25 = 250.",
     "diagnostic": {
       "question": "Which step in splitting the pay at Carl's into two parts needs practice?",
@@ -366877,7 +366877,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-chapter-sprint-15": {
     "practiceCard": "polygon-angle-sums",
-    "insight": "How much has he turned after the whole way?",
+    "insight": "After the whole way the turns add up to 360 degrees.",
     "check": "24 · 15° = 360°.",
     "diagnostic": {
       "question": "Which step in using that all turns add up to 360° needs practice?",
@@ -366906,7 +366906,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-chapter-sprint-16": {
-    "insight": "How much do the pies bring?",
+    "insight": "The pies and the cakes bring the same amount of money.",
     "check": "200 · 12 = 2400.",
     "diagnostic": {
       "question": "Which step in using that both incomes are equal needs practice?",
@@ -366930,7 +366930,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-chapter-sprint-17": {
-    "insight": "Can the two sides be neighbors?",
+    "insight": "Two neighboring sides add up to half of the perimeter, so two sides with another sum are opposite.",
     "check": "10 + 3 + 10 + 3 = 26.",
     "diagnostic": {
       "question": "Which step in deciding which two sides are meant needs practice?",
@@ -366959,7 +366959,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-chapter-sprint-18": {
     "practiceCard": "permutations-combinations",
-    "insight": "Which sets of three digits have the product 18?",
+    "insight": "Find the sets of three digits first, then count their orders.",
     "check": "233, 323 and 332.",
     "diagnostic": {
       "question": "Which step in finding all sets of digits needs practice?",
@@ -366985,7 +366985,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-chapter-sprint-19": {
     "practiceCard": "arithmetic-series",
-    "insight": "How large is one step?",
+    "insight": "Twenty equal steps lead from the first to the twenty-first term.",
     "check": "After 17 steps the term is 0.5, after 18 steps −1.",
     "diagnostic": {
       "question": "Which step in counting the first term, too needs practice?",
@@ -367045,7 +367045,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-chapter-sprint-21": {
     "practiceCard": "complementary-counting",
-    "insight": "What is the opposite?",
+    "insight": "The opposite, no two neighbors alike, happens in only two ways.",
     "check": "30/32 = 15/16.",
     "diagnostic": {
       "question": "Which step in counting the opposite needs practice?",
@@ -367070,7 +367070,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-chapter-sprint-22": {
-    "insight": "What do the two rides have in common?",
+    "insight": "The time lost at the start is the same in both rides, so it cancels in the difference.",
     "check": "6 floors take 10 seconds, so the start takes 5 seconds; 33 floors take 55 seconds, and 55 + 5 = 60.",
     "diagnostic": {
       "question": "Which step in comparing the two rides needs practice?",
@@ -367098,7 +367098,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-chapter-sprint-23": {
-    "insight": "How many choices does each friend have?",
+    "insight": "Each friend has two choices, and only two of all the ways are not allowed.",
     "check": "5 + 10 + 10 + 5 = 30.",
     "diagnostic": {
       "question": "Which step in taking away the cases with an empty group needs practice?",
@@ -367153,7 +367153,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-chapter-sprint-25": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "Who is counted twice?",
+    "insight": "Those who play both instruments are counted twice.",
     "check": "51 + 34 − 3 + 20 = 102.",
     "diagnostic": {
       "question": "Which step in subtracting the students who play both needs practice?",
@@ -367179,7 +367179,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-chapter-sprint-26": {
     "practiceCard": "vietas-quadratic",
-    "insight": "Which sums do the coefficients give?",
+    "insight": "The coefficients give the sum and the product of the roots directly.",
     "check": "The solutions are 2/3 and −5/2: the sum is −11/6 and the product −5/3.",
     "diagnostic": {
       "question": "Which step in keeping the signs right needs practice?",
@@ -367205,7 +367205,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-chapter-sprint-27": {
     "practiceCard": "grid-paths",
-    "insight": "What must happen after the first jump?",
+    "insight": "After each jump the next one must go in the same direction, so the jumps come in pairs.",
     "check": "From (1, 1) to (3, 3) there are C(2, 1) = 2 paths.",
     "diagnostic": {
       "question": "Which step in seeing that two jumps belong together needs practice?",
@@ -367235,7 +367235,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-chapter-sprint-28": {
     "practiceCard": "equilateral-triangle-facts",
-    "insight": "How long is a side of the inner square?",
+    "insight": "The shaded triangles are equilateral and share their side with the inner square.",
     "check": "200 + 173.2 = 373.2, and the diagonal 27.32 gives 27.32²/2 = 373.2.",
     "diagnostic": {
       "question": "Which step in finding the diagonal of the large square needs practice?",
@@ -367265,7 +367265,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-chapter-sprint-29": {
     "practiceCard": "complementary-counting",
-    "insight": "How many equal digits are needed for each length?",
+    "insight": "The length of the number decides how many equal digits are needed.",
     "check": "2022 has three digits 2, and 2010 has two digits 0.",
     "diagnostic": {
       "question": "Which step in counting the numbers with different digits needs practice?",
@@ -367323,7 +367323,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-chapter-target-1": {
     "practiceCard": "percent-change",
-    "insight": "What percent of the full price are both copies together?",
+    "insight": "Both copies together cost 180% of the full price of one.",
     "check": "15 + 12 = 27.",
     "diagnostic": {
       "question": "Which step in writing both prices with the full price needs practice?",
@@ -367349,7 +367349,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-chapter-target-2": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "How often are the children who like all three counted?",
+    "insight": "Adding the three pairs counts the children who like all three flavors three times.",
     "check": "Only two flavors: 2, 4 and 1 children; 14 + 7 + 3 = 24.",
     "diagnostic": {
       "question": "Which step in counting the middle part the right number of times needs practice?",
@@ -367378,7 +367378,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-chapter-target-3": {
-    "insight": "What do all the shaded triangles have in common?",
+    "insight": "All shaded triangles have the same height, so only the sum of their bases matters.",
     "check": "The shaded part is half of the small rectangle with the area 16.",
     "diagnostic": {
       "question": "Which step in adding the bases of the triangles needs practice?",
@@ -367437,7 +367437,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-chapter-target-5": {
     "practiceCard": "stars-and-bars",
-    "insight": "How much is missing from the largest sum?",
+    "insight": "Count how much each roll falls short of 8.",
     "check": "8, 8, 4: 3 ways; 8, 7, 5: 6 ways; 8, 6, 6: 3 ways; 7, 7, 6: 3 ways.",
     "diagnostic": {
       "question": "Which step in counting what is missing instead of the rolls needs practice?",
@@ -367491,7 +367491,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-chapter-target-7": {
     "practiceCard": "average-speed",
-    "insight": "What are the whole way and the whole time?",
+    "insight": "Average speed is the whole way divided by the whole time.",
     "check": "1480/18.5 = 80 km per hour, and 80/3.6 is about 22.2.",
     "diagnostic": {
       "question": "Which step in changing the units needs practice?",
@@ -367517,7 +367517,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-chapter-target-8": {
     "practiceCard": "circular-permutations",
-    "insight": "What does the fixed seat of the chair change?",
+    "insight": "With the chair's seat fixed, the other six sit in a row.",
     "check": "Exactly none: 720 − 288 − 144 − 48 = 240 ways.",
     "diagnostic": {
       "question": "Which step in counting the seatings with exactly two pairs needs practice?",
@@ -367571,7 +367571,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-state-sprint-2": {
-    "insight": "On which days are the two clubs that he already has?",
+    "insight": "His two clubs block two days, so only the clubs on the other days are possible.",
     "check": "Three days are left.",
     "diagnostic": {
       "question": "Which step in leaving out both days that are taken needs practice?",
@@ -367701,7 +367701,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-state-sprint-7": {
-    "insight": "Which part of an hour are three minutes?",
+    "insight": "Three minutes are one twentieth of an hour.",
     "check": "20 · 2.75 = 55.",
     "diagnostic": {
       "question": "Which step in changing minutes into hours needs practice?",
@@ -367726,7 +367726,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-state-sprint-8": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "How does the amount of dough grow with the diameter?",
+    "insight": "The amount of dough grows with the square of the diameter.",
     "check": "25π for 10 ounces, 64π for 25.6 ounces.",
     "diagnostic": {
       "question": "Which step in squaring the ratio of the diameters needs practice?",
@@ -367752,7 +367752,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-state-sprint-9": {
     "practiceCard": "mean-median-mode",
-    "insight": "Which two numbers are in the middle?",
+    "insight": "For ten numbers in order the median is the middle of the fifth and the sixth.",
     "check": "1 + 1 + 2 + 3 + 5 + 8 + 13 + 21 + 34 + 55 = 143.",
     "diagnostic": {
       "question": "Which step in finding the median of ten numbers needs practice?",
@@ -367811,7 +367811,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-state-sprint-11": {
     "practiceCard": "last-digit-patterns",
-    "insight": "Which remainders do the powers of 3 leave?",
+    "insight": "The remainders of the powers of 3 repeat after four steps.",
     "check": "3³ = 27 = 5 · 5 + 2.",
     "diagnostic": {
       "question": "Which step in finding the cycle of the remainders needs practice?",
@@ -367864,7 +367864,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-state-sprint-13": {
-    "insight": "Where does the line meet the two axes?",
+    "insight": "The points on the two axes are the corners of a right triangle.",
     "check": "2 · 3 + 0 = 6 and 0 + 6 = 6.",
     "diagnostic": {
       "question": "Which step in finding the two points on the axes needs practice?",
@@ -367888,7 +367888,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-state-sprint-14": {
-    "insight": "How far apart are the two bounds?",
+    "insight": "The two bounds are n/10 apart, so only small n can fail.",
     "check": "n = 8: 4 and 4.8. n = 6: 3 and 3.6.",
     "diagnostic": {
       "question": "Which step in finding from where on there is always an integer needs practice?",
@@ -367941,7 +367941,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-state-sprint-16": {
     "practiceCard": "isosceles-triangle",
-    "insight": "Which side can be the base?",
+    "insight": "Either of the two lengths can be the base.",
     "check": "576 = 24², and 10, 24, 26 is a right triangle.",
     "diagnostic": {
       "question": "Which step in looking at both triangles needs practice?",
@@ -367972,7 +367972,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-state-sprint-17": {
     "practiceCard": "complementary-counting",
-    "insight": "When does Fry serve a fourth time?",
+    "insight": "Fry serves a fourth time only if the score is 3 to 3 after six points.",
     "check": "With four points to win, the game has at most 7 points.",
     "diagnostic": {
       "question": "Which step in finding the score that leads to a seventh point needs practice?",
@@ -368027,7 +368027,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-state-sprint-19": {
-    "insight": "How long is PQ?",
+    "insight": "A side of the triangle is the midline of a trapezoid.",
     "check": "The areas are 9√3/4 = 3.897 and 6√3 = 10.392.",
     "diagnostic": {
       "question": "Which step in finding the side of the inner triangle needs practice?",
@@ -368081,7 +368081,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-state-sprint-21": {
-    "insight": "Who can leave first?",
+    "insight": "Only the two people at the ends can leave without crossing anyone.",
     "check": "With 2 students every order is good: 2/2. With 3 students 4 of 6.",
     "diagnostic": {
       "question": "Which step in counting the good orders step by step needs practice?",
@@ -368139,7 +368139,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-state-sprint-23": {
     "practiceCard": "cycle-hunting",
-    "insight": "Which values does x² take in this interval?",
+    "insight": "Look at t = x²: its interval contains a whole number of periods.",
     "check": "22² − 20² = 2 · 42 = 84.",
     "diagnostic": {
       "question": "Which step in changing from x to x² needs practice?",
@@ -368193,7 +368193,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-state-sprint-25": {
     "practiceCard": "permutations-combinations",
-    "insight": "Which cards are the two fives?",
+    "insight": "The blue 5 can't be used, so the two fives have other colors.",
     "check": "2 + 3 = 5 cards.",
     "diagnostic": {
       "question": "Which step in seeing that no other card is possible needs practice?",
@@ -368223,7 +368223,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-state-sprint-26": {
     "practiceCard": "ptolemys-theorem",
-    "insight": "What is special about the triangle MAN?",
+    "insight": "MN is a diameter, so the triangle MAN has a right angle at A.",
     "check": "AM is about 2.165 and AN about 5.226: the product is about 11.31 = 8√2.",
     "diagnostic": {
       "question": "Which step in writing the product as twice an area needs practice?",
@@ -368309,7 +368309,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-state-sprint-29": {
     "practiceCard": "triangle-inequality",
-    "insight": "How long may each piece be?",
+    "insight": "Each piece must be shorter than half of the whole length.",
     "check": "3 · 49 = 147 and 289 − 147 = 142.",
     "diagnostic": {
       "question": "Which step in finding the part where a piece is too long needs practice?",
@@ -368370,7 +368370,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-state-target-1": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "Which side is the hypotenuse?",
+    "insight": "The direct way is the hypotenuse, so subtract the squares.",
     "check": "95.4² = 9101.16.",
     "diagnostic": {
       "question": "Which step in subtracting the squares needs practice?",
@@ -368422,7 +368422,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-state-target-3": {
     "practiceCard": "exponent-laws",
-    "insight": "Where does the 6 give the most?",
+    "insight": "The 6 gives more as an exponent of 2 than as a base.",
     "check": "6² + 2⁰ = 37 and 6⁰ + 2² = 5.",
     "diagnostic": {
       "question": "Which step in remembering that 2⁰ is 1 needs practice?",
@@ -368447,7 +368447,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-mathcounts-state-target-4": {
-    "insight": "Which sums can the two cards have?",
+    "insight": "The two cards have at least the sum 4, so only two cases give 6.",
     "check": "2 + 2 + 2 = 6 and 2 + 3 + 1 = 6.",
     "diagnostic": {
       "question": "Which step in counting the pairs of cards needs practice?",
@@ -368476,7 +368476,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-state-target-5": {
     "practiceCard": "floor-basics",
-    "insight": "In which blocks does Q grow evenly?",
+    "insight": "Between two square numbers Q grows by the same amount each time.",
     "check": "Q(10) = 16 + 3 = 19, as in the example.",
     "diagnostic": {
       "question": "Which step in working in blocks needs practice?",
@@ -368506,7 +368506,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-state-target-6": {
     "practiceCard": "polygon-angle-sums",
-    "insight": "What do the three angles at the common vertex add up to?",
+    "insight": "The three angles at the common vertex add up to 360 degrees.",
     "check": "1/3 + 1/7 + 1/42 = 14/42 + 6/42 + 1/42 = 1/2.",
     "diagnostic": {
       "question": "Which step in turning the angles into an equation needs practice?",
@@ -368566,7 +368566,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mathcounts-state-target-8": {
     "practiceCard": "expected-value",
-    "insight": "What happens after the first head?",
+    "insight": "After the first head, the second one must come within the next four flips.",
     "check": "483/160 is about 3.02, a little more than the 3 flips needed on average for two heads.",
     "diagnostic": {
       "question": "Which step in finding when he is back at the start needs practice?",
@@ -373810,7 +373810,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2025-mathcounts-national-sprint-1": {
-    "insight": "Which of the three numbers is the mean?",
+    "insight": "The middle one of three evenly spaced numbers is their mean.",
     "check": "20 + 22 + 24 = 66.",
     "diagnostic": {
       "question": "Which step in finding the middle number first needs practice?",
@@ -373835,7 +373835,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-sprint-2": {
     "practiceCard": "distance-midpoint",
-    "insight": "Write both squared distances. What cancels?",
+    "insight": "Write both squared distances: the part with a + 2 cancels.",
     "check": "From (4, 4) both squared distances are 1 + 36.",
     "diagnostic": {
       "question": "Which step in seeing that one square cancels needs practice?",
@@ -373864,7 +373864,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2025-mathcounts-national-sprint-3": {
-    "insight": "How large is the bottom of the box?",
+    "insight": "The volume is the area of the bottom times the height.",
     "check": "8 · 3 · 6 = 144.",
     "diagnostic": {
       "question": "Which step in dividing the volume by the base area needs practice?",
@@ -373888,7 +373888,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2025-mathcounts-national-sprint-4": {
-    "insight": "How many days lie between the two dates?",
+    "insight": "Only the remainder of the number of days divided by 7 matters.",
     "check": "70 days later, on November 1, it is a Sunday again.",
     "diagnostic": {
       "question": "Which step in counting the days left in August needs practice?",
@@ -373969,7 +373969,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-sprint-7": {
     "practiceCard": "work-rates",
-    "insight": "By what factor does each change multiply the work?",
+    "insight": "Each change multiplies the work by its own factor.",
     "check": "784 / 7 = 112 per writer, which is 2 · 56.",
     "diagnostic": {
       "question": "Which step in using both factors needs practice?",
@@ -373999,7 +373999,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-sprint-8": {
     "practiceCard": "percent-change",
-    "insight": "What part of the longer sleep does he get now?",
+    "insight": "What he sleeps now is 75% of the longer sleep.",
     "check": "25% of 428 is 107.",
     "diagnostic": {
       "question": "Which step in taking 25% of the longer time, not of the shorter one needs practice?",
@@ -374029,7 +374029,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-sprint-9": {
     "practiceCard": "mean-median-mode",
-    "insight": "Which number can be the median?",
+    "insight": "The place of x in the order decides the median.",
     "check": "5, 10, 15 has mean 10, and 10, 15, 20 has mean 15.",
     "diagnostic": {
       "question": "Which step in checking the three places of x needs practice?",
@@ -374086,7 +374086,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2025-mathcounts-national-sprint-11": {
-    "insight": "How many parsnips are there?",
+    "insight": "Change every amount to pints before adding.",
     "check": "One pound of parsnips is 4/3 pints, and 6 · 4/3 = 8.",
     "diagnostic": {
       "question": "Which step in changing pounds to pints through the number of parsnips needs practice?",
@@ -374115,7 +374115,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-sprint-12": {
     "practiceCard": "trapezoid-parallelogram-areas",
-    "insight": "Which diagonal is horizontal, and what is the other one then?",
+    "insight": "One diagonal is horizontal, so the other one is vertical.",
     "check": "Triangle WXY has area 12 and triangle WZY has area 6, together 18.",
     "diagnostic": {
       "question": "Which step in using half the product of the diagonals needs practice?",
@@ -374145,7 +374145,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-sprint-13": {
     "practiceCard": "mean-median-mode",
-    "insight": "Which two numbers are in the middle of the six?",
+    "insight": "The median of six numbers is the mean of the two in the middle.",
     "check": "1, 2, 3, 5, 9 has mean 4 and the middle numbers 3 and 5.",
     "diagnostic": {
       "question": "Which step in seeing that c + d = 8 needs practice?",
@@ -374208,7 +374208,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2025-mathcounts-national-sprint-15": {
-    "insight": "Which number is the same on both days?",
+    "insight": "The number of freshmen is the same on both days, so write everything with it.",
     "check": "Wednesday 24 to 60 is 2 to 5, Thursday 24 to 12 is 2 to 1.",
     "diagnostic": {
       "question": "Which step in using that the number of freshmen at practice is the same needs practice?",
@@ -374237,7 +374237,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-sprint-16": {
     "practiceCard": "expected-value",
-    "insight": "How many results have each number of heads?",
+    "insight": "Weight each square with the number of results that have that many heads.",
     "check": "The mean is 2 and the variance is 4 · 1/4 = 1, so the answer is 1 + 2² = 5.",
     "diagnostic": {
       "question": "Which step in squaring before taking the mean needs practice?",
@@ -374263,7 +374263,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-sprint-17": {
     "practiceCard": "partitions",
-    "insight": "How many ordered lists of positive integers have sum 7?",
+    "insight": "Count all ordered lists of positive integers with sum 7, then remove those with a part that is too large.",
     "check": "By recursion (add the four numbers before): 1, 2, 4, 8, 15, 29, 56.",
     "diagnostic": {
       "question": "Which step in taking away the lists with a digit above 4 needs practice?",
@@ -374293,7 +374293,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-sprint-18": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "Which numbers have both colors?",
+    "insight": "Numbers with both colors are taken away twice, so add them back once.",
     "check": "In every block of 12 there are 6 numbers without a dot.",
     "diagnostic": {
       "question": "Which step in adding back the numbers with both colors needs practice?",
@@ -374323,7 +374323,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-sprint-19": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "How far is the line LF from the diagonal AH?",
+    "insight": "The line LF lies halfway between T and the diagonal AH, so a similar triangle is left.",
     "check": "It is a trapezoid with parallel sides 8√2 and 4√2 and height 2√2: area 24.",
     "diagnostic": {
       "question": "Which step in finding the second side of the rectangle needs practice?",
@@ -374353,7 +374353,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-sprint-20": {
     "practiceCard": "divisibility-rules",
-    "insight": "When is a number made of ones divisible by 11? And when twice?",
+    "insight": "A number of ones is divisible by 11 when their number is even, and by 121 when it is a multiple of 22.",
     "check": "1111 = 11 · 101, and 101 = 99 + 2 leaves remainder 2.",
     "diagnostic": {
       "question": "Which step in needing the factor 11 a second time needs practice?",
@@ -374387,7 +374387,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-sprint-21": {
     "practiceCard": "special-right-triangles",
-    "insight": "What do you know about opposite sides when a circle touches all four?",
+    "insight": "When a circle touches all four sides, opposite sides have equal sums.",
     "check": "1 + 2/√3 ≈ 2.15, which fits the figure.",
     "diagnostic": {
       "question": "Which step in using equal sums of opposite sides needs practice?",
@@ -374417,7 +374417,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2025-mathcounts-national-sprint-22": {
-    "insight": "Count the numbers with a small sum. Which digits can they have?",
+    "insight": "The numbers with a small sum have only digits from 0 to 4, so count those.",
     "check": "432 has the sum 64 + 27 + 8 = 99, just too small.",
     "diagnostic": {
       "question": "Which step in counting the numbers without the property needs practice?",
@@ -374446,7 +374446,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-sprint-23": {
     "practiceCard": "magic-squares",
-    "insight": "Add the three side sums. What does the corner sum have to be?",
+    "insight": "Adding the three sides counts each corner twice, so the corner sum is a multiple of 3.",
     "check": "Replacing each number n by 5 − n swaps the solutions in pairs: 0, 1, 2 with 3, 4, 5.",
     "diagnostic": {
       "question": "Which step in going through all possible corner sums needs practice?",
@@ -374476,7 +374476,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-sprint-24": {
     "practiceCard": "gcd-lcm-product",
-    "insight": "What is the product of the two numbers on the left side?",
+    "insight": "Greatest common divisor times least common multiple is always the product of the two numbers.",
     "check": "4 and 6: 12 + 2 = 14, not 10. But 3 and 6: 6 + 3 = 9.",
     "diagnostic": {
       "question": "Which step in seeing that one number must divide the other needs practice?",
@@ -374510,7 +374510,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-sprint-25": {
     "practiceCard": "vietas-quadratic",
-    "insight": "Which two numbers have product 1 and sum −(k + 1/k)?",
+    "insight": "The numbers −k and −1/k have the product 1 and the needed sum.",
     "check": "k = 10: 100 − 101 + 1 = 0 for x = −10.",
     "diagnostic": {
       "question": "Which step in splitting the coefficient into k + 1/k needs practice?",
@@ -374540,7 +374540,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-sprint-26": {
     "practiceCard": "point-line-distance",
-    "insight": "Extend BE and AD to a triangle. What is the circle for it?",
+    "insight": "Extending BE and AD gives a triangle in which the circle is the incircle.",
     "check": "The triangle has sides 5, 12 and 13, and its inradius is (5 + 12 − 13)/2 = 2.",
     "diagnostic": {
       "question": "Which step in seeing the circle as the incircle of a right triangle needs practice?",
@@ -374603,7 +374603,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-sprint-28": {
     "practiceCard": "conditional-probability",
-    "insight": "What can happen to one element when it must be in the union?",
+    "insight": "Each element that is in the union has three equally likely places: A only, B only or both.",
     "check": "161700 = 4 · 3 · 25 · 49 · 11.",
     "diagnostic": {
       "question": "Which step in cancelling the factor 3 before counting needs practice?",
@@ -374671,7 +374671,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-sprint-30": {
     "practiceCard": "states-recursion-prob",
-    "insight": "How do two differences in a row compare?",
+    "insight": "The difference of two neighbors is always two thirds of the one before.",
     "check": "The sum 1/3 + 2/9 + 4/27 + ... is (1/3)/(1 − 2/3) = 1.",
     "diagnostic": {
       "question": "Which step in using that all probabilities add up to 1 needs practice?",
@@ -374755,7 +374755,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-target-3": {
     "practiceCard": "averages-to-totals",
-    "insight": "How far is each group from the class mean?",
+    "insight": "The points above the mean balance the points below it.",
     "check": "4 · 99 + 32 · 72 = 2700 = 36 · 75.",
     "diagnostic": {
       "question": "Which step in balancing the points above and below the mean needs practice?",
@@ -374785,7 +374785,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-target-4": {
     "practiceCard": "permutations-combinations",
-    "insight": "What is the probability of each number of red marbles?",
+    "insight": "Both draws have the same probabilities for 0, 1, 2 and 3 red marbles, so square them and add.",
     "check": "1 + 9 + 9 + 1 = 20.",
     "diagnostic": {
       "question": "Which step in squaring each probability needs practice?",
@@ -374913,7 +374913,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-target-8": {
     "practiceCard": "power-of-a-point",
-    "insight": "What are the tangent lengths from A and from B?",
+    "insight": "The powers of A and B give the squares of their tangent lengths.",
     "check": "r ≈ 7.87 gives legs of about 18.82 and 23.36, with product 439.7.",
     "diagnostic": {
       "question": "Which step in using the power of the points A and B needs practice?",
@@ -374974,7 +374974,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2025-mathcounts-national-team-2": {
-    "insight": "Into how many equal parts is the distance split?",
+    "insight": "The ratio 4 to 1 divides the distance into five equal parts.",
     "check": "62 − 18 = 44 = 4 · 11.",
     "diagnostic": {
       "question": "Which step in splitting into five parts, not four needs practice?",
@@ -375031,7 +375031,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2025-mathcounts-national-team-4": {
-    "insight": "At which vertices can such a path start?",
+    "insight": "A path along every side must start and end at the two vertices with an odd number of sides.",
     "check": "Every path from P, walked backwards, starts at Q. So both have the same number.",
     "diagnostic": {
       "question": "Which step in starting only at vertices with an odd number of sides needs practice?",
@@ -375064,7 +375064,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-team-5": {
     "practiceCard": "digit-occurrences",
-    "insight": "Use leading zeros. How many numbers are there?",
+    "insight": "With leading zeros each place has the same digit sum over all the numbers.",
     "check": "The ones digits: 3 once, 2 three times, 1 six times: 3 + 6 + 6 = 15.",
     "diagnostic": {
       "question": "Which step in sharing the digit sum equally between the four places needs practice?",
@@ -375094,7 +375094,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-team-6": {
     "practiceCard": "multiset-permutations",
-    "insight": "Nickels and dimes can be treated alike. Why?",
+    "insight": "Changing a nickel into a dime never brings a total up to a dollar, so the two can be treated alike.",
     "check": "Two half dollars, one half dollar with two quarters, or four quarters are at least a dollar.",
     "diagnostic": {
       "question": "Which step in listing all cases below a dollar needs practice?",
@@ -375158,7 +375158,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-team-8": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "How far are the two chords from the center?",
+    "insight": "The distances of the two chords from the center add up to the whole height.",
     "check": "P = 50: √5256.25 = 72.5 and 2 · 72.5 = 145 = 45 + 100.",
     "diagnostic": {
       "question": "Which step in adding the distances of the two chords from the center needs practice?",
@@ -375192,7 +375192,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-team-9": {
     "practiceCard": "defined-operation",
-    "insight": "How can you write 4 with the operation?",
+    "insight": "The rules allow 4 to be written as the reciprocal of a result of the operation.",
     "check": "The operation (a + b)/(1 + ab) satisfies all the rules, and it gives 15/45 = 1/3.",
     "diagnostic": {
       "question": "Which step in writing 4 as a reciprocal of a known value needs practice?",
@@ -375226,7 +375226,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mathcounts-national-team-10": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "What do two opposite faces tell you about the point below the apex?",
+    "insight": "Two opposite faces show how far the point below the apex is from their sides.",
     "check": "2√561 ≈ 47.4, and the four faces together have area 80, more than the base.",
     "diagnostic": {
       "question": "Which step in comparing the two pairs of opposite faces needs practice?",
@@ -375260,7 +375260,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-sprint-1": {
     "practiceCard": "percent-change",
-    "insight": "What percent of the regular pudding are 30 calories?",
+    "insight": "If 25% fewer calories remain, the 30 calories are 75% of the regular amount.",
     "check": "25% of 40 is 10, and 40 − 10 = 30.",
     "diagnostic": {
       "question": "Which step in taking the 25% of the regular pudding needs practice?",
@@ -375285,7 +375285,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2024-mathcounts-national-sprint-2": {
-    "insight": "How many family members are there?",
+    "insight": "The percent is taken from the whole family.",
     "check": "6 of 20 is 30% and 2 of 20 is 10%; together 100%.",
     "diagnostic": {
       "question": "Which step in adding the family members, not the scoops needs practice?",
@@ -375310,7 +375310,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-sprint-3": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "How many students got at least one of the two?",
+    "insight": "Students with both foods are counted twice in the sum.",
     "check": "Only hot dogs 1, only burgers 9, both 4, neither 3: together 17.",
     "diagnostic": {
       "question": "Which step in subtracting the students with both needs practice?",
@@ -375365,7 +375365,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2024-mathcounts-national-sprint-5": {
-    "insight": "How long is the side of the bottom?",
+    "insight": "Two squares are cut from each side of the bottom.",
     "check": "The bottom has area 64, and 64 · 2 = 128.",
     "diagnostic": {
       "question": "Which step in taking away two squares from each side needs practice?",
@@ -375389,7 +375389,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2024-mathcounts-national-sprint-6": {
-    "insight": "What are the probabilities of red and of green?",
+    "insight": "The two given results leave red and green as their opposites, and the rest is yellow.",
     "check": "With 6 marbles: 3 red, 2 green and 1 yellow.",
     "diagnostic": {
       "question": "Which step in changing \"not red\" into \"red\" needs practice?",
@@ -375414,7 +375414,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-sprint-7": {
     "practiceCard": "circle-basics",
-    "insight": "What is the diameter of the wheel?",
+    "insight": "The height of the lowest point is not part of the diameter.",
     "check": "One trip takes 10 minutes, and 250π/10 = 25π.",
     "diagnostic": {
       "question": "Which step in subtracting the 14 feet below the wheel needs practice?",
@@ -375443,7 +375443,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2024-mathcounts-national-sprint-8": {
-    "insight": "Which number must a subset with 3 elements contain?",
+    "insight": "A subset with k elements must contain k itself, so only the others are free.",
     "check": "The four counts are the row 1, 3, 3, 1 with sum 2³.",
     "diagnostic": {
       "question": "Which step in sorting the subsets by their size needs practice?",
@@ -375472,7 +375472,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-sprint-9": {
     "practiceCard": "mean-median-mode",
-    "insight": "Which two scores are in the middle?",
+    "insight": "Where x stands in the order decides the median.",
     "check": "x = 20: mean 62/4 = 15.5 and median (14 + 17)/2 = 15.5.",
     "diagnostic": {
       "question": "Which step in checking three places for x needs practice?",
@@ -375501,7 +375501,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2024-mathcounts-national-sprint-10": {
-    "insight": "Through which point of the rectangle must the line go?",
+    "insight": "Every line that halves a rectangle goes through its center.",
     "check": "At x = 4 and x = 8 the line has heights 14/3 and 22/3, 5/3 above the bottom and 5/3 below the top.",
     "diagnostic": {
       "question": "Which step in using the center of the rectangle needs practice?",
@@ -375526,7 +375526,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-sprint-11": {
     "practiceCard": "clock-angle",
-    "insight": "Where is the hour hand 8 minutes after three?",
+    "insight": "The hour hand moves on by half a degree every minute.",
     "check": "At 3:00 the angle is 90°, and it shrinks by 5.5° per minute: 90 − 44 = 46.",
     "diagnostic": {
       "question": "Which step in moving the hour hand, too needs practice?",
@@ -375556,7 +375556,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-sprint-12": {
     "practiceCard": "pappus-centroid",
-    "insight": "How far from the axis is the centroid of the triangle?",
+    "insight": "The volume is the area times the way of the centroid.",
     "check": "Truncated cone minus cone: π(64 + 32 + 16) − 16π = 96π.",
     "diagnostic": {
       "question": "Which step in using the distance of the centroid from the y-axis needs practice?",
@@ -375650,7 +375650,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-sprint-15": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "What kind of triangles are ABD and BCD?",
+    "insight": "Both triangles have a right angle over BD, so all four points lie on one circle.",
     "check": "Triangle ACD has AC = CD = 20 and AD = 24, and 2 · 20 · cos(∠CDA) = 24 fits.",
     "diagnostic": {
       "question": "Which step in seeing the two right angles needs practice?",
@@ -375681,7 +375681,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-sprint-16": {
     "practiceCard": "exponent-laws",
-    "insight": "Factor the top and the bottom. What cancels?",
+    "insight": "After taking out the smallest powers, the long sums cancel.",
     "check": "x ≈ 7.97.",
     "diagnostic": {
       "question": "Which step in taking out the smallest power below, x to the −9 needs practice?",
@@ -375741,7 +375741,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-sprint-18": {
     "practiceCard": "truth-tellers-logic",
-    "insight": "What happens if statement [3] is true?",
+    "insight": "Test each statement by assuming that it is true.",
     "check": "True: 2, 5, 7. False: 3, because 3 itself is false; 4, because 2 is true.",
     "diagnostic": {
       "question": "Which step in testing [3] and [4] first needs practice?",
@@ -375800,7 +375800,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2024-mathcounts-national-sprint-20": {
-    "insight": "How long does the whole trip take?",
+    "insight": "The whole distance and the average speed give the whole time.",
     "check": "15/44.4 + 15/66.7 + 3/80 = 0.3375 + 0.225 + 0.0375 = 0.6.",
     "diagnostic": {
       "question": "Which step in adding times, not speeds needs practice?",
@@ -375895,7 +375895,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-sprint-23": {
     "practiceCard": "digit-occurrences",
-    "insight": "Which digits are composite?",
+    "insight": "Multiplying out three equal sums gives every digit product exactly once.",
     "check": "There are 64 numbers, and the mean product is (27/4)³ ≈ 307.5.",
     "diagnostic": {
       "question": "Which step in writing the sum of the products as a product of sums needs practice?",
@@ -375925,7 +375925,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-sprint-24": {
     "practiceCard": "number-of-divisors",
-    "insight": "What must the smaller exponent of 2 be?",
+    "insight": "The smaller exponent of 2 and the smaller exponent of 5 must both be exactly 2.",
     "check": "40/8 = 5 and 1176/8 = 147.",
     "diagnostic": {
       "question": "Which step in taking away the pair a = b and halving needs practice?",
@@ -376020,7 +376020,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-sprint-27": {
     "practiceCard": "regular-hexagon-area",
-    "insight": "Put the hexagon symmetric about the y-axis. What are the x-coordinates?",
+    "insight": "The hexagon is symmetric about the axis of the parabola, so its points have simple coordinates.",
     "check": "s² = 4/3: the heights are 1/3 and 4/3, and their difference 1 is √3/2 · 2/√3.",
     "diagnostic": {
       "question": "Which step in using the distance between the two parallel chords needs practice?",
@@ -376050,7 +376050,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-sprint-28": {
     "practiceCard": "triangle-inequality",
-    "insight": "When do the three numbers not form a triangle?",
+    "insight": "There is no triangle exactly when one number is at least the sum of the other two.",
     "check": "The corner is cut off at a = 4, b = c = 1, where 4 > 1 + 1.",
     "diagnostic": {
       "question": "Which step in finding the volume of the part without triangles needs practice?",
@@ -376151,7 +376151,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2024-mathcounts-national-target-1": {
-    "insight": "What does one malasada cost?",
+    "insight": "Find the price of one malasada when buying and when selling.",
     "check": "28 · 37 = 1036 = 2044 − 1008.",
     "diagnostic": {
       "question": "Which step in leaving out the first dozen needs practice?",
@@ -376210,7 +376210,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2024-mathcounts-national-target-3": {
-    "insight": "What is the score with 30 correct answers of 10 points?",
+    "insight": "Start with 30 correct answers of 10 points and see how many points are missing.",
     "check": "252 + 90 = 342.",
     "diagnostic": {
       "question": "Which step in starting from 30 correct answers needs practice?",
@@ -376269,7 +376269,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-target-5": {
     "practiceCard": "states-recursion-prob",
-    "insight": "How many games with a winner are needed?",
+    "insight": "Count the games with a winner first, then add the draws.",
     "check": "By states: from 1 to 1 it takes 3/2, from 1 to 0 it takes 9/4, from 0 to 0 it takes 15/4.",
     "diagnostic": {
       "question": "Which step in leaving out the draws at first needs practice?",
@@ -376299,7 +376299,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2024-mathcounts-national-target-6": {
-    "insight": "Can one of the three numbers be a multiple of 4?",
+    "insight": "A multiple of 4 is never a product of two different primes, so none of the three numbers is one.",
     "check": "33 = 3 · 11, 34 = 2 · 17, 35 = 5 · 7; 85, 86, 87; 93, 94, 95.",
     "diagnostic": {
       "question": "Which step in finding an example for each remainder needs practice?",
@@ -376332,7 +376332,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-target-7": {
     "practiceCard": "unfold-the-surface",
-    "insight": "Lay the side of the cone flat. What is the radius?",
+    "insight": "On the flat surface of the cone the shortest path is a straight line.",
     "check": "The angle shrinks by the factor 3/5: 150° · 3/5 = 90°.",
     "diagnostic": {
       "question": "Which step in changing the angle when the cone is laid flat needs practice?",
@@ -376362,7 +376362,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-target-8": {
     "practiceCard": "vietas-quadratic",
-    "insight": "Where is the lowest point of f, and what is its value?",
+    "insight": "One value of f must be reached only at the lowest point, and the other one never.",
     "check": "m ≈ −0.382, f(1) ≈ 3.618 and f(3.618) ≈ 20.94 = 12 + 8.94.",
     "diagnostic": {
       "question": "Which step in seeing that the least value of f is itself a root needs practice?",
@@ -376396,7 +376396,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-team-1": {
     "practiceCard": "circle-basics",
-    "insight": "How many meters does the bicycle go in one minute?",
+    "insight": "One rotation moves the bicycle by the circumference of the wheel.",
     "check": "265 · 1.885 ≈ 499.5.",
     "diagnostic": {
       "question": "Which step in using the same unit for both lengths needs practice?",
@@ -376455,7 +376455,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2024-mathcounts-national-team-3": {
-    "insight": "Which last digits can a prime have?",
+    "insight": "The last digit of the prime can only be 1, 3, 7 or 9.",
     "check": "5 · 4 · 1 = 20 and 2 · (5 + 4 + 1) = 20.",
     "diagnostic": {
       "question": "Which step in factoring the equation for each last digit needs practice?",
@@ -376488,7 +376488,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-team-4": {
     "practiceCard": "triangle-area-standard",
-    "insight": "Where is the foot of the height from C?",
+    "insight": "The foot of the height from C divides the triangle into two known right triangles.",
     "check": "The base of the small triangle is 9 · √7/3 = 3√7, and 1/2 · 3√7 · 4√7 = 42.",
     "diagnostic": {
       "question": "Which step in taking the square root of the area ratio needs practice?",
@@ -376523,7 +376523,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-team-5": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "Which primes are at most 25?",
+    "insight": "Only the primes up to 25 matter, and their parts multiply.",
     "check": "The first four factors give 8/35 ≈ 0.2286.",
     "diagnostic": {
       "question": "Which step in using only the primes needs practice?",
@@ -376553,7 +376553,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-team-6": {
     "practiceCard": "complementary-counting",
-    "insight": "Which numbers are not in the set?",
+    "insight": "Few numbers are missing from the set, so count those.",
     "check": "The nine numbers are 72, 176, 272, 376, 472, 576, 672, 872 and 976.",
     "diagnostic": {
       "question": "Which step in counting only the multiples of 8 with a 7 needs practice?",
@@ -376647,7 +376647,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mathcounts-national-team-9": {
     "practiceCard": "pascals-identity",
-    "insight": "Which weights do the first numbers get after several rounds?",
+    "insight": "After many rounds the first numbers have the weights of Pascal's triangle.",
     "check": "After one round from T, U the number is T + U; after two rounds T + 2U + V.",
     "diagnostic": {
       "question": "Which step in finding the binomial weights needs practice?",
@@ -376760,7 +376760,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2021-mathcounts-national-sprint-3": {
-    "insight": "Which different letters are in the word?",
+    "insight": "Count each letter of the word only once.",
     "check": "M, A and T appear twice, so 11 − 3 = 8.",
     "diagnostic": {
       "question": "Which step in counting each letter once needs practice?",
@@ -376810,7 +376810,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2021-mathcounts-national-sprint-5": {
-    "insight": "What is the greatest total that breaks the record?",
+    "insight": "Find the greatest total that still breaks the record, then share the rest among three rounds.",
     "check": "68 + 3 · 65 = 263, and 6 below par gives 68 + 198 = 266.",
     "diagnostic": {
       "question": "Which step in breaking the record, not only equaling it needs practice?",
@@ -376839,7 +376839,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-sprint-6": {
     "practiceCard": "triangle-area-standard",
-    "insight": "Where do the lines meet?",
+    "insight": "The three points where the lines meet are the corners of the triangle.",
     "check": "It is a right triangle with legs √2: area 1.",
     "diagnostic": {
       "question": "Which step in finding the three vertices needs practice?",
@@ -376893,7 +376893,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-sprint-8": {
     "practiceCard": "pythagorean-triples",
-    "insight": "How long is the diameter AC?",
+    "insight": "The Pythagorean theorem gives the diameter.",
     "check": "3721 is odd, so the fraction cannot be reduced.",
     "diagnostic": {
       "question": "Which step in halving for the radius and for the semicircle needs practice?",
@@ -376924,7 +376924,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-sprint-9": {
     "practiceCard": "arithmetic-series",
-    "insight": "Which absolute values can the three numbers have?",
+    "insight": "A prime product leaves only the absolute values 1, 1 and the prime.",
     "check": "(−3)(−1)(1) = 3, a prime.",
     "diagnostic": {
       "question": "Which step in using negative integers, too needs practice?",
@@ -376954,7 +376954,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-sprint-10": {
     "practiceCard": "complementary-counting",
-    "insight": "How many pairs of meat and condiment are allowed?",
+    "insight": "Only one pair of meat and condiment is forbidden, so count the pairs first.",
     "check": "All sandwiches: 240, and 15 of them have ham and mayonnaise.",
     "diagnostic": {
       "question": "Which step in leaving out only the one bad pair needs practice?",
@@ -376980,7 +376980,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-sprint-11": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "What angle do the two directions make?",
+    "insight": "The two directions are perpendicular.",
     "check": "156.25 + 900 = 1056.25 = 32.5².",
     "diagnostic": {
       "question": "Which step in seeing the right angle needs practice?",
@@ -377009,7 +377009,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2021-mathcounts-national-sprint-12": {
-    "insight": "What happens to the square of the number?",
+    "insight": "Each press adds 1 to the square of the number.",
     "check": "The numbers are √9, √10, √11, ..., √144.",
     "diagnostic": {
       "question": "Which step in watching the square of the number needs practice?",
@@ -377034,7 +377034,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-sprint-13": {
     "practiceCard": "mean-median-mode",
-    "insight": "What is the sum of the five integers?",
+    "insight": "The mean gives the sum 18, and then each median can be tested.",
     "check": "Other lists work, too, like 2, 3, 3, 5, 5 with two modes, which is not allowed, but only one good list is needed for each median.",
     "diagnostic": {
       "question": "Which step in finding an example for each median needs practice?",
@@ -377068,7 +377068,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-sprint-14": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "How often is each student counted in 450 + 400 + 300?",
+    "insight": "A student with two courses is counted once too often, one with three courses twice.",
     "check": "75 students counted two extra times give exactly 150.",
     "diagnostic": {
       "question": "Which step in counting students with three courses twice too often needs practice?",
@@ -377097,7 +377097,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2021-mathcounts-national-sprint-15": {
-    "insight": "Which signs give a positive product?",
+    "insight": "A positive product with a small sum needs two negative numbers.",
     "check": "−4 − 4 + 10 = 2.",
     "diagnostic": {
       "question": "Which step in using two negative numbers needs practice?",
@@ -377125,7 +377125,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2021-mathcounts-national-sprint-16": {
-    "insight": "Which of the two variables has more effect?",
+    "insight": "The variable y has the larger factor, so all of the 1 should go to it.",
     "check": "The four corners (±1, 0), (0, ±1) give 2, −2, 3 and −3.",
     "diagnostic": {
       "question": "Which step in putting everything into y needs practice?",
@@ -377180,7 +377180,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-sprint-18": {
     "practiceCard": "multinomial-theorem",
-    "insight": "What do the exponents add up to?",
+    "insight": "The exponents of every term add up to 8.",
     "check": "For i = 0 to 8 there are 9, 8, ..., 1 choices for j: together 45.",
     "diagnostic": {
       "question": "Which step in allowing exponents 0 needs practice?",
@@ -377237,7 +377237,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-sprint-20": {
     "practiceCard": "gcd-lcm-product",
-    "insight": "Which numbers can b be?",
+    "insight": "b divides two of the products, so it divides their greatest common divisor.",
     "check": "16 · 12 = 192, 12 · 30 = 360, 30 · 25 = 750; 8 · 24 = 192, 24 · 15 = 360, 15 · 50 = 750.",
     "diagnostic": {
       "question": "Which step in using the greatest common divisors needs practice?",
@@ -377266,7 +377266,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2021-mathcounts-national-sprint-21": {
-    "insight": "How often can one line enter the figure?",
+    "insight": "One line can pass through both arms of the figure, and crossings inside add more regions.",
     "check": "In a convex figure there are 4 pieces: 1 + 4 + 6 = 11.",
     "diagnostic": {
       "question": "Which step in letting each line go through both arms needs practice?",
@@ -377294,7 +377294,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2021-mathcounts-national-sprint-22": {
-    "insight": "In which blocks are the numbers that start with 2?",
+    "insight": "The numbers that start with 2 come in blocks, so test the ranges between them.",
     "check": "Up to 2950 there are 1 + 10 + 100 + 951 = 1062 = 0.36 · 2950.",
     "diagnostic": {
       "question": "Which step in setting up the equation for each block needs practice?",
@@ -377323,7 +377323,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-sprint-23": {
     "practiceCard": "digit-occurrences",
-    "insight": "What is the sum of all six numbers?",
+    "insight": "The sum of all six numbers is 222 times the sum of the digits.",
     "check": "137 + 173 + 317 + 371 + 731 = 1729.",
     "diagnostic": {
       "question": "Which step in comparing the digit sum with s needs practice?",
@@ -377387,7 +377387,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-sprint-25": {
     "practiceCard": "number-of-divisors",
-    "insight": "Which exponents can a number in A have?",
+    "insight": "A number of factors is divisible by 3 when some exponent is 2.",
     "check": "One bracket is not 3 with probability 4/5, and (4/5)^4 = 256/625.",
     "diagnostic": {
       "question": "Which step in counting the numbers without a bracket 3 needs practice?",
@@ -377478,7 +377478,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2021-mathcounts-national-sprint-28": {
-    "insight": "Take away the coins that both have. What is left?",
+    "insight": "Without the common coins, one collection has only 12-cent coins.",
     "check": "11 · 7 + 5 · 23 = 77 + 115 = 192.",
     "diagnostic": {
       "question": "Which step in comparing the coins with 12 cents needs practice?",
@@ -377507,7 +377507,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-sprint-29": {
     "practiceCard": "multiset-permutations",
-    "insight": "How many words begin with each earlier letter?",
+    "insight": "Count the words that begin with an earlier letter, place by place.",
     "check": "All words: 2520; from N on there are 720 left, and 1983 is between 1800 and 2160.",
     "diagnostic": {
       "question": "Which step in counting words with two letters E left only half needs practice?",
@@ -377571,7 +377571,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2021-mathcounts-national-target-1": {
-    "insight": "How do you change meters per second into kilometers per hour?",
+    "insight": "A speed in meters per second becomes kilometers per hour when it is multiplied by 3.6.",
     "check": "10 m/s is 36 km/h.",
     "diagnostic": {
       "question": "Which step in multiplying by 3.6 needs practice?",
@@ -377654,7 +377654,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-target-4": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "How does the volume change when all lengths are multiplied by k?",
+    "insight": "The weight grows with the cube of the length.",
     "check": "The ratio 87/69 ≈ 1.26, and 1.26³ ≈ 2.",
     "diagnostic": {
       "question": "Which step in using the cube of the ratio needs practice?",
@@ -377684,7 +377684,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-target-5": {
     "practiceCard": "number-of-divisors",
-    "insight": "How many exponents can be odd?",
+    "insight": "At most one exponent can be odd, because two would give a factor 4.",
     "check": "121275 has 3 · 3 · 3 · 2 = 54 factors, and 54 is not a multiple of 4.",
     "diagnostic": {
       "question": "Which step in allowing one exponent to be 1 needs practice?",
@@ -377713,7 +377713,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2021-mathcounts-national-target-6": {
-    "insight": "How large can the gaps be without room for the next group?",
+    "insight": "In the worst case every gap is one seat too small for the next group.",
     "check": "39 = 19 + 5 · 4 seats fail for the group of 5.",
     "diagnostic": {
       "question": "Which step in looking at every group, not only the largest needs practice?",
@@ -377742,7 +377742,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-target-7": {
     "practiceCard": "law-of-sines",
-    "insight": "Which triangle in a circle has the greatest perimeter?",
+    "insight": "The equilateral triangle on the circle has the greatest perimeter, so start near it.",
     "check": "The sides 34, 34, 35 are all near 20√3 ≈ 34.6.",
     "diagnostic": {
       "question": "Which step in testing a triangle with perimeter 103 needs practice?",
@@ -377804,7 +377804,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2021-mathcounts-national-team-1": {
-    "insight": "Which number should be the smallest one?",
+    "insight": "One number is subtracted, so it should be the smallest possible.",
     "check": "c = 98 gives 196 · 88 = 17248.",
     "diagnostic": {
       "question": "Which step in deciding which number is c needs practice?",
@@ -377832,7 +377832,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2021-mathcounts-national-team-2": {
-    "insight": "In how many separate places must there be an A?",
+    "insight": "The rules force A to appear in three separate places.",
     "check": "AA B C AA C B AA: an A is between the two Bs and between the two Cs.",
     "diagnostic": {
       "question": "Which step in finding the three places with As needs practice?",
@@ -377861,7 +377861,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-team-3": {
     "practiceCard": "perfect-square-divisors",
-    "insight": "Which exponents are possible in the prime factorization?",
+    "insight": "A number has this form exactly when no prime appears with the exponent 1.",
     "check": "Not squares: 8, 32, 72, 128, 200, 288, 27, 108, 243, 125, 216.",
     "diagnostic": {
       "question": "Which step in counting each number only once needs practice?",
@@ -377925,7 +377925,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-team-5": {
     "practiceCard": "picks-theorem-general",
-    "insight": "Which steps lead from one point of S to another?",
+    "insight": "The points of S form a grid themselves, so Pick's theorem works in it.",
     "check": "Half of the parallelogram, a triangle, has area 14 = 28(3/2 − 1).",
     "diagnostic": {
       "question": "Which step in finding the area of the smallest parallelogram needs practice?",
@@ -377955,7 +377955,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-team-6": {
     "practiceCard": "multinomial-theorem",
-    "insight": "What must be true for the steps east and west?",
+    "insight": "She needs as many steps east as west, and more north than south.",
     "check": "252 = C(10, 5), which also counts these walks.",
     "diagnostic": {
       "question": "Which step in taking only half of the walks needs practice?",
@@ -378019,7 +378019,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-team-8": {
     "practiceCard": "am-gm",
-    "insight": "Which product would be best without the unique mode?",
+    "insight": "Without the rule nine 3s would be best, so test the values near it for the greatest number.",
     "check": "4 + 7 · 3 + 2 = 27.",
     "diagnostic": {
       "question": "Which step in keeping one number greater than all others needs practice?",
@@ -378049,7 +378049,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-team-9": {
     "practiceCard": "perfect-square-divisors",
-    "insight": "What do two opposite faces have in common?",
+    "insight": "Opposite faces differ only by a square factor.",
     "check": "2 · 3 · 6 = 36, and changing 2 to 8 multiplies by 4.",
     "diagnostic": {
       "question": "Which step in seeing that opposite numbers have a square as ratio needs practice?",
@@ -378083,7 +378083,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-mathcounts-national-team-10": {
     "practiceCard": "states-recursion-prob",
-    "insight": "What part of all numbers does Emmitt hit on a long walk?",
+    "insight": "On a long walk the share of numbers hit is 1 divided by the average hop.",
     "check": "The recursion p(n) = (p(n − 3) + p(n − 8))/2 settles down at 2/11.",
     "diagnostic": {
       "question": "Which step in using the average length of a hop needs practice?",
