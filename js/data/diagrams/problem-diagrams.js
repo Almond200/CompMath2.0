@@ -12042,6 +12042,77 @@
     return planeFig({ pts, quiet: Object.keys(pts), segs: [...S, ["O", "P", FNT, 1.6, "2 3"]], more: at => [dot(at(pts.O), DIM, 4), dot(at(pts.P), ACC, 4), txt(add(at(pts.c1), [-14, -8]), "C", undefined, 15), txt(add(at(pts.d5), [-12, 18]), "D", ACC, 15)], cap: "Before the rotation.", ok: true }, 360, 340);
   })();
 
+  // ---- Math Prize for Girls 2024 to 2026 ----
+
+  PROB["2024-math-prize-for-girls-2"] = (() => {
+    const A = [0, 0], B = [1, 0], C = [1, 1], D = [0, 1], O = [0.5, 0.5], t = Math.acos(0.75), p = Math.PI / 4, f = Math.acos((0.5 + 1 - 0.25) / (2 * Math.SQRT1_2)), P = [Math.cos(p - f), Math.sin(p - f)], Q = sub([1, 1], P);
+    return planeFig({ pts: { A, B, C, D, P, Q }, polys: [["A B C D", DIM, "none"]], segs: [["A", "P", ACC, 2.2], ["P", "Q", ACC, 2.2], ["Q", "C", ACC, 2.2]], place: { A: [-10, 14], B: [10, 14], C: [10, -8], D: [-10, -8], P: [-2, 18], Q: [2, -11] }, cap: "", ok: true }, 340, 340);
+  })();
+
+  PROB["2024-math-prize-for-girls-6"] = (() => {
+    const O = [0, 0], A = [1, 0], B = [0, 1], Q = [1, 1], th = Math.PI / 4 - Math.asin(Math.sqrt(1 / 8)), m = Math.SQRT2 * Math.cos(Math.PI / 4 - th), l = m + Math.sqrt(1 - 2 / 8), P = [l * Math.cos(th), l * Math.sin(th)], n = norm(sub(P, Q)), d = [-n[1], n[0]], u = add(P, mul(d, 0.75)), v = add(P, mul(d, -0.75));
+    return planeFig({ pts: { O, A, B, Q, P, u, v, t1: [-1, -1], t2: [2, 2] }, quiet: ["u", "v", "t1", "t2"], circles: [[O, 1, DIM, 1.8], [Q, 1, ACC, 1.8]], segs: [["O", "P", DIM, 1.6], ["u", "v", FNT, 1.6], ["O", "Q", FNT, 1.4, "5 4"]], place: { O: [-10, 12], A: [-10, 14], B: [-12, -4], Q: [4, -10], P: [14, 0] }, cap: "", ok: true }, 360, 350);
+  })();
+
+  PROB["2024-math-prize-for-girls-12"] = (() => {
+    const a = [150, 120, 90, 60, 30].map(t => onC([1, 0], 1, t)), k = Math.tan(75 * Math.PI / 180), z = [[0, 0]]; let x = 0; for (const p of a) { z.push(p); z.push([p[0] + p[1] / k, 0]); }
+    const S = [0, 0], T = [2, 0], arc = []; for (let i = 0; i <= 60; i++) arc.push(onC([1, 0], 1, i * 6));
+    return planeFig({ pts: { S, T, x1: [-0.3, 0], x2: [2.35, 0], t1: [1, -1], t2: [1, 1] }, quiet: ["S", "T", "x1", "x2", "t1", "t2"], circles: [[[1, 0], 1, DIM, 1.8]], segs: [["x1", "x2", FNT, 1.4]], more: at => [`<path d="M ${z.map(at).join(" L ")}" fill="none" stroke="${ACC}" stroke-width="1.8"/>`, dot(at(S), DIM, 3.5), dot(at(T), DIM, 3.5), txt(add(at(S), [-22, 18]), "(0, 0)", undefined, 12), txt(add(at(T), [26, 18]), "(2r, 0)", undefined, 12)], cap: "", ok: true }, 380, 330);
+  })();
+
+  PROB["2024-math-prize-for-girls-15"] = (() => {
+    const [A, B, C] = [[0.5, Math.sqrt(3) / 2], [0, 0], [1, 0]], P = [0.3, 0];
+    return planeFig({ pts: { A, B, C, P }, polys: [["A B C", DIM, "none"]], segs: [["A", "P", ACC, 2]], lens: [["A", "C", "999", 1, 18]], place: { P: [0, 18] }, cap: "", ok: true }, 340, 310);
+  })();
+
+  PROB["2024-math-prize-for-girls-20"] = (() => {
+    const R = 185.5, M = [0, 0], A = [-R, 0], B = [R, 0], O = [98, 0], N = [53, 0], C = [98, 157.5];
+    return planeFig({ pts: { A, B, C, M, N, O }, polys: [["A B C", DIM, "none"]], segs: [["C", "M", ACC, 1.7], ["C", "N", ACC, 1.7], ["C", "O", ACC, 1.7]], right: [["C", "A", "B"], ["O", "C", "B"]], place: { M: [0, 18], N: [0, 18], O: [0, 18] }, cap: "", ok: true }, 420, 240);
+  })();
+
+  PROB["2025-math-prize-for-girls-3"] = (() => {
+    const O = [0, 0], a = 2 * Math.asin(5 / 13) * 180 / Math.PI, b = 90 - a; let t = 180; const p = []; for (let i = 0; i < 8; i++) { p.push(onC(O, 13, t)); t -= i < 4 ? a : b; }
+    const [A, B, C, D, E, F, G, H] = p, mk = (P, Q, s, at, k) => { const m = mul(add(P, Q), 0.5); return txt(add(at(mul(m, k)), [0, 4]), s, undefined, 13); };
+    return planeFig({ pts: { A, B, C, D, E, F, G, H }, quiet: ["A", "B", "C", "D", "E", "F", "G", "H"], circles: [[O, 13, FNT, 1.5]], polys: [["A B C D E F G H", DIM, ACCS]], more: at => [mk(B, C, "10", at, 0.86), mk(F, G, "7√2", at, 0.84), mk(A, B, "10", at, 0.86), mk(C, D, "10", at, 0.86), mk(D, E, "10", at, 0.86), mk(E, F, "7√2", at, 0.82), mk(G, H, "7√2", at, 0.82), mk(H, A, "7√2", at, 0.82)], cap: "", ok: true }, 340, 340);
+  })();
+
+  PROB["2025-math-prize-for-girls-4"] = (() => {
+    const O = [0, 0], pts = { O }, q = ["O"], P = []; for (let k = 0; k < 6; k++) { pts["a" + k] = onC(O, 1, 60 * k); pts["b" + k] = onC(O, 1, 60 * k - 30); q.push("a" + k, "b" + k); }
+    for (const k of [0, 2, 4]) P.push([`O a${k} a${k + 1}`, "none", "rgba(110,120,140,.35)"], [`O b${k} b${k + 1}`, "none", ACCS]);
+    return planeFig({ pts, quiet: q, polys: [...P, ["a0 a1 a2 a3 a4 a5", DIM, "none"], ["b0 b1 b2 b3 b4 b5", ACC, "none"]], segs: [["a0", "a3", DIM, 1.3], ["a1", "a4", DIM, 1.3], ["a2", "a5", DIM, 1.3], ["b0", "b3", ACC, 1.3], ["b1", "b4", ACC, 1.3], ["b2", "b5", ACC, 1.3]], cap: "The black triangles of the two hexagons are shaded.", ok: true }, 340, 350);
+  })();
+
+  PROB["2025-math-prize-for-girls-5"] = (() => {
+    const D = [0, 0], C = [1, 0], A = [0, 1], B = [1, 1], P = [Math.tan(12 * Math.PI / 180), 1], a = 78 * Math.PI / 180, r = 2 * Math.cos(a), b = [r * Math.cos(a), r * Math.sin(a)], w = 33 * Math.PI / 180, Q = [1 - Math.tan(w), 1];
+    return planeFig({ pts: { A, B, C, D, P, Q, b }, quiet: ["b"], polys: [["A B C D", DIM, "none"], ["C Q b", ACC, ACCS]], segs: [["D", "P", DIM, 1.8]], place: { A: [-10, -8], B: [10, -8], C: [10, 14], D: [-10, 14], P: [0, -11], Q: [0, -11] }, more: at => [dot(at(b), ACC, 3.5), txt(add(at([0.075, 0.66]), [0, 0]), "12°", undefined, 12), txt(add(at(b), [14, 20]), "B′", ACC, 14)], cap: "The shaded part is folded over.", ok: true }, 340, 350);
+  })();
+
+  PROB["2025-math-prize-for-girls-9"] = (() => {
+    const p = 1, q = 6, r = 1.9, x = r * r * (p + q) / (p * q - r * r), B = [0, 0], C = [p + q, 0], c = p + x, b = q + x, u = (c * c - b * b + 49) / 14, A = [u, Math.sqrt(c * c - u * u)], I = [p, r], T = [p, 0];
+    return planeFig({ pts: { A, B, C, T, I }, quiet: ["A", "B", "C", "T"], circles: [[I, r, ACC, 1.8, ACCS]], polys: [["A B C", DIM, "none"]], segs: [["I", "T", ACC, 1.5]], more: at => [dot(at(T), DIM, 3.5), txt(add(at([p, r / 2]), [9, 4]), "3", ACC, 13), txt(add(at([p / 2, 0]), [0, 17]), "1", undefined, 13), txt(add(at([p + q / 2, 0]), [0, 17]), "10", undefined, 13)], place: { I: [0, -9] }, cap: "Not to scale.", ok: true }, 380, 330);
+  })();
+
+  PROB["2025-math-prize-for-girls-19"] = (() => {
+    const B = [-84, 0], C = [84, 0], A = [0, 288], Y = [-36, 36], Z = [36, 36], X = [0, 113];
+    return planeFig({ pts: { A, B, C, X, Y, Z }, quiet: ["X", "Y", "Z"], polys: [["A B C", DIM, "none"], ["X Y Z", FNT, "none"]], circles: [[X, 49, ACC, 1.8, ACCS], [Y, 36, DIM, 1.8], [Z, 36, DIM, 1.8]], more: at => [txt(add(at(X), [0, -8]), "x", ACC, 15), txt(add(at(Y), [-8, 14]), "y", undefined, 15), txt(add(at(Z), [8, 14]), "y", undefined, 15), dot(at(X), ACC, 3), dot(at(Y), DIM, 3), dot(at(Z), DIM, 3)], cap: "", ok: true }, 300, 420);
+  })();
+
+  PROB["2026-math-prize-for-girls-2"] = (() => {
+    const pts = {}, P = [], q = []; let x = 0, y = 0, s = 1; for (let k = 0; k < 4; k++) { const R = [[x, y, s, s / 2], [x + s, y + s / 2, s / 2, s / 2]]; R.forEach(([a, b, w, h], i) => { const n = "r" + k + i; pts[n + "a"] = [a, b]; pts[n + "b"] = [a + w, b]; pts[n + "c"] = [a + w, b + h]; pts[n + "d"] = [a, b + h]; q.push(n + "a", n + "b", n + "c", n + "d"); P.push([`${n}a ${n}b ${n}c ${n}d`, ACC, ACCS]); }); x += 1.5 * s; y += s; s /= 2; }
+    const O = [0, 0], l = [3.15, 2.1], x2 = [3.2, 0], y2 = [0, 2.2]; Object.assign(pts, { O, l, x2, y2 }); q.push("O", "l", "x2", "y2");
+    return planeFig({ pts, quiet: q, polys: P, segs: [["O", "x2", FNT, 1.4], ["O", "y2", FNT, 1.4], ["O", "l", DIM, 1.6]], more: at => [txt(add(at([0.28, 0.33]), [0, 0]), "R₁", undefined, 14), txt(add(at([1.12, 0.89]), [0, 0]), "R₂", undefined, 14), txt(add(at([1.8, 1.03]), [0, 0]), "R₃", undefined, 12)], cap: "", ok: true }, 420, 320);
+  })();
+
+  PROB["2026-math-prize-for-girls-4"] = (() => {
+    const O = [0, 0], l = [-13, 0], r = [13, 0], t = [0, 17], c = [2.6, 2.5];
+    return planeFig({ pts: { O, l, r, t, b: [0, -8] }, quiet: ["O", "l", "r", "t", "b"], circles: [[c, 10, ACC, 1.8, ACCS]], segs: [["l", "r", DIM, 2.2], ["O", "t", DIM, 2.2]], more: at => [dot(at(c), ACC, 4), dot(at(O), DIM, 4)], cap: "One possible position of the circle.", ok: true }, 360, 350);
+  })();
+
+  PROB["2026-math-prize-for-girls-7"] = (() => {
+    const d = t => t * Math.PI / 180, O = [0, 0], a = 1, B = [0, a * Math.tan(d(10))], A = [-a, 0], C = [a, 0], D = [0, -a * Math.tan(d(25))], F = foot(B, C, D), G = lineInt(A, B, O, F);
+    return planeFig({ pts: { A, B, C, D, O, F, G }, polys: [["A B C D", DIM, "none"]], segs: [["A", "C", FNT, 1.4], ["B", "D", FNT, 1.4], ["B", "F", ACC, 1.7], ["G", "F", ACC, 1.7], ["G", "D", ACC, 1.7]], right: [["F", "B", "C"]], place: { A: [-12, 4], C: [12, 4], O: [-11, 14], F: [8, 16], G: [-4, -10], B: [2, -10], D: [0, 18] }, cap: "", ok: true }, 440, 220);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
