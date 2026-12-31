@@ -14402,4 +14402,27 @@
     for (let i = 0; i < 8; i++) [1, 2, 4].forEach(b => { if (!(i & b)) segs.push(["v" + i, "v" + (i | b), DIM, 1.6, ""]); });
     return planeFig({ pts, quiet: Object.keys(pts), polys: [["v2 v4 v7", ACC, ACCS]], segs, more: at => [dot(at(pts.v6), GLD, 4)], cap: "The triangle that cuts off one corner.", ok: segs.length === 12 }, 320, 290, 24);
   })();
+
+  PROB["2024-ukmt-jmc-13"] = (() => {
+    const d = Math.PI / 180, P = [0, 0], Q = [0, -1], S = [Math.sin(36 * d), -Math.cos(36 * d)], u = norm(sub(S, Q)), R = add(S, u);
+    return planeFig({ pts: { P, Q, S, R }, polys: [["P Q R", DIM, "none"]], segs: [["P", "S", ACC, 2]], arcs: [["R", "P", "S", 26, "x"], ["P", "S", "R", 24, "x"], ["P", "Q", "S", 32, "x"], ["Q", "P", "S", 14, "2x"], ["S", "Q", "P", 12, "2x"]], cap: "PQ, PS and SR are equal.", ok: eq(dist(P, S), 1) && eq(dist(S, R), 1) }, 420, 300, 28);
+  })();
+  PROB["2024-ukmt-jmc-15"] = (() => {
+    const d = Math.PI / 180, P = [0, 0], Q = [1, 0], S = [Math.cos(70 * d), Math.sin(70 * d)], R = add(S, [1, 0]), T = [0.5, 0.5 * Math.tan(70 * d)];
+    return planeFig({ pts: { P, Q, R, S, T }, polys: [["P Q R S", DIM, "none"], ["S Q T", ACC, ACCS]], segs: [["P", "T", DIM, 1.8], ["Q", "S", ACC, 2]], arcs: [["P", "Q", "S", 18, "70°"], ["Q", "S", "P", 26, "55°"]], ok: eq(dist(P, S), 1) && eq(dist(T, P), dist(T, Q)) }, 330, 360, 28);
+  })();
+  PROB["2023-ukmt-jmc-13"] = (() => {
+    const a = 4 - Math.sqrt(5), b = 8 - a, pts = { A: [0, 0], B: [8, 0], C: [8, 8], D: [0, 8], e: [b, 0], f: [b, a], g: [8, b], h: [b, b], i: [a, 8], j: [a, b], k: [0, a], l: [a, a] };
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["A B C D", DIM, "none"], ["A e f k", ACC, ACCS]], segs: [["e", "h", DIM, 1.8], ["g", "j", DIM, 1.8], ["i", "l", DIM, 1.8]], lens: [["A", "e", "long", 1, 14], ["e", "B", "short", 1, 14], ["A", "k", "short", -1, 22]], ok: eq((b - a) ** 2, 20) }, 320, 330, 40);
+  })();
+  PROB["2023-ukmt-jmc-18"] = (() => {
+    const A = [295, -125], B = [290, -228], C = [395, -320], D = [145, -248], ext = (p, q, t) => add(p, mul(sub(q, p), t));
+    const pts = { A, B, C, D, a1: ext(D, A, 1.55), a2: ext(A, D, 1.5), b1: ext(C, B, 1.7), b2: ext(B, C, 1.5), c1: ext(B, A, 1.6), c2: ext(A, B, 1.7), d1: ext(D, C, 1.3), d2: ext(C, D, 1.35) };
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["A B C D", ACC, ACCS]], segs: [["A", "a1", FNT, 1.5], ["D", "a2", FNT, 1.5], ["B", "b1", FNT, 1.5], ["C", "b2", FNT, 1.5], ["A", "c1", FNT, 1.5], ["B", "c2", FNT, 1.5], ["C", "d1", FNT, 1.5], ["D", "d2", FNT, 1.5]], arcs: [["A", "a1", "B", 15], ["B", "A", "C", 13], ["C", "B", "d1", 15], ["D", "a2", "C", 15]], cap: "The marked angles at the corners of the quadrilateral.", ok: eq(dist(A, B), Math.hypot(5, 103)) }, 420, 320, 20);
+  })();
+  PROB["2023-ukmt-jmc-23"] = (() => {
+    const O = [0, 0], [P, T, S, R, Q] = [90, 18, -54, -126, 162].map(t => onC(O, 1, t)), ap = Math.cos(36 * Math.PI / 180), at0 = (t, n) => { const r = ap / Math.cos((t - n) * Math.PI / 180); return onC(O, r, t); };
+    const F = at0(30, 54), G = at0(-30, -18), H = at0(-90, -90), I = at0(210, 198), J = at0(150, 126);
+    return planeFig({ pts: { P, Q, R, S, T, O, F, G, H, I, J }, polys: [["P Q R S T", DIM, "none"]], segs: [["P", "H", DIM, 1.6], ["F", "I", DIM, 1.6], ["J", "G", DIM, 1.6]], more: (at, k, X) => [poly([X.O, X.P, X.T, X.G], ACC, 0.5, ACCS)], arcs: [["O", "P", "F", 17], ["O", "F", "G", 21], ["P", "O", "T", 18, "54°"], ["T", "P", "G", 13, "108°"]], ok: eq(ap, dist(O, H)) }, 380, 360, 28);
+  })();
 })();
