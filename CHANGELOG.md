@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**UKMT Intermediate Challenge 2024 and 2023: our own solutions (Claude, 2026-12-31; asked for by the owner).** The 50 problems of the UKMT Intermediate Mathematical Challenge 2024 and 2023 now have a solution in our own words, a follow-up for mistakes and a register entry. The questions stay on the linked papers. Eight problems have a figure of our own.
+
 **UKMT Intermediate Challenge 2026 and 2025: our own solutions (Claude, 2026-12-31; asked for by the owner).** The 50 problems of the UKMT Intermediate Mathematical Challenge 2026 and 2025 now have a solution in our own words, a follow-up for mistakes and a register entry. The questions stay on the linked papers. Nine problems have a figure of our own.
 
 **Math Prize for Girls 2024 to 2026: our own solutions (Claude, 2026-12-31; asked for by the owner).** 60 Math Prize for Girls problems now have a solution in our own words, a Mark your mistake follow-up and a register entry. The questions stay on the linked papers. 13 of them have a figure of our own. No answer and no rating changed.

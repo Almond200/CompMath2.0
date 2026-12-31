@@ -14534,4 +14534,43 @@
     const A = [0, 0], B = [6, 0], C = [6, 5], D = [0, 5], E = [0, 3], F = [4, 0];
     return planeFig({ pts: { A, B, C, D, E, F }, quiet: ["A", "B", "C", "D", "E", "F"], polys: [["A B C D", DIM, "none"], ["E F C", ACC, ACCS]], lens: [["E", "D", "a", -1, 14], ["A", "E", "h − a", -1, 26], ["A", "F", "c", 1, 14], ["F", "B", "w − c", 1, 14]], more: at => [txt(add(at([2, 4.35]), [0, 4]), "6", DIM, 15), txt(add(at([1.25, 0.95]), [0, 4]), "6", DIM, 15), txt(add(at([5.4, 1.6]), [0, 4]), "5", DIM, 15)], ok: eq(3 * 4 / 2, 6) }, 370, 320, 48);
   })();
+
+  PROB["2024-ukmt-imc-18"] = (() => {
+    const P = [-1, 4], Q = [1, 4], R = [4, 1], S = [4, -1], C = [4, 4];
+    return planeFig({ pts: { P, Q, R, S, C, x0: [-1.6, 0], x1: [5, 0], y0: [0, -1.6], y1: [0, 4.8] }, quiet: ["x0", "x1", "y0", "y1"], segs: [["x0", "x1", FNT, 1.4], ["y0", "y1", FNT, 1.4], ["P", "C", DIM, 1.5, "5 4"], ["C", "S", DIM, 1.5, "5 4"]], more: (at, k, X) => [poly([X.P, X.Q, X.R, X.S], ACC, 2, ACCS)], ok: eq(dist(P, C), 5) && eq(dist(C, R), 3) }, 350, 340, 28);
+  })();
+  PROB["2024-ukmt-imc-21"] = (() => {
+    const PL = q => `<path d="M${q.map(p => p.map(v => v.toFixed(1)).join(" ")).join("L")}" fill="none" stroke="${DIM}" stroke-width="1.8"/>`;
+    const r = Math.SQRT2, A = [0, 0], B = [4, 0], C = [4, 4], D = [0, 4], K = [2, 0], L = [4, 2], M = [2, 4], N = [0, 2];
+    return planeFig({ pts: { A, B, C, D, K, L, M, N }, quiet: ["A", "B", "C", "D", "K", "L", "M", "N"], polys: [["A B C D", DIM, "none"], ["K L M N", ACC, "none", 2, "5 4"]], more: (at, k) => [["K", K, 0, 180], ["L", L, 90, 270], ["M", M, 180, 360], ["N", N, -90, 90]].map(([, c, a, b]) => { const pts = []; for (let i = 0; i <= 36; i++) pts.push(at(onC(c, r, a + (b - a) * i / 36))); return PL(pts); }).concat([txt(add(at([2, 2]), [0, 5]), "area 8", ACC, 14)]), ok: eq(dist(K, L), 2 * r) }, 320, 320, 22);
+  })();
+  PROB["2024-ukmt-imc-23"] = (() => {
+    const PL = q => `<path d="M${q.map(p => p.map(v => v.toFixed(1)).join(" ")).join("L")}" fill="none" stroke="${DIM}" stroke-width="1.8"/>`;
+    const A = [-8, 0], B = [8, 0], O = [0, 0], P = [-4, 3], M = [-4, 0], pts = [];
+    for (let i = 0; i <= 60; i++) pts.push(onC(O, 8, 180 - 3 * i));
+    return planeFig({ pts: { A, B, O, P, M, t: [0, 8] }, quiet: ["M", "t"], circles: [[P, 3, DIM, 1.8]], polys: [["P M O", ACC, ACCS]], segs: [["A", "B", DIM, 1.8], ["P", "A", DIM, 1.5, "5 4"]], right: [["M", "P", "O"]], lens: [["P", "M", "r", -1, 10]], more: at => [txt(at([-0.3, 1.75]), "R − r", DIM, 13), PL(pts.map(p => at(p)))], ok: eq(dist(O, P), 5) }, 430, 260, 26);
+  })();
+  PROB["2024-ukmt-imc-24"] = (() => {
+    const h = Math.sqrt(3) / 2, U = [-0.5, h], T = [0.5, h], S = [1, 0], R = [0.5, -h], W = [-0.5, -h], V = [-1, 0], P = [0.375, h], Q = [0.375, -h];
+    return planeFig({ pts: { P, Q, R, S, T, U, V, W }, quiet: ["P", "Q", "T", "R"], polys: [["R S T U V W", DIM, "none"], ["P T S R Q", ACC, ACCS]], segs: [["T", "R", FNT, 1.4, "5 4"], ["U", "W", FNT, 1.4, "5 4"]], more: at => [["P", [0.33, h], -12], ["T", [0.55, h], -12], ["Q", [0.33, -h], 20], ["R", [0.55, -h], 20]].map(([s, p, d]) => txt(add(at(p), [0, d]), s, DIM, 13)).concat([txt(add(at([0, 0]), [0, 4]), "4 triangles", DIM, 13), txt(add(at([0.68, 0]), [0, 4]), "1", DIM, 13), txt(add(at([-0.68, 0]), [0, 4]), "1", DIM, 13)]), ok: eq(dist(P, T), 1 / 8) }, 350, 320, 34);
+  })();
+  PROB["2023-ukmt-imc-12"] = (() => {
+    const Q = [0, 1], P = [1, 1], R = [0, 0], S = [1, 0], T = add(S, onC([0, 0], 1, 30)), W = add(S, onC([0, 0], 1, -72)), U = add(R, onC([0, 0], 1, -108)), V = [0.5, -Math.sin(72 * Math.PI / 180) - Math.sin(36 * Math.PI / 180)];
+    return planeFig({ pts: { P, Q, R, S, T, U, V, W }, polys: [["P Q R S", DIM, "none"], ["P S T", DIM, "none"], ["S R U V W", DIM, "none"], ["S W T", ACC, ACCS]], arcs: [["S", "P", "R", 14, "90°"], ["S", "T", "P", 18, "60°"], ["S", "R", "W", 15, "108°"]], place: { S: [20, 8] }, ok: eq(dist(S, T), dist(S, W)) && eq(dist(V, W), 1) }, 340, 380, 26);
+  })();
+  PROB["2023-ukmt-imc-14"] = (() => {
+    const v = [112.5, 67.5, 22.5, -22.5, -67.5, -112.5, -157.5, 157.5].map(t => onC([0, 0], 1, t)), [P, Q, R, S, T, U, V, W] = v, x = Q[0], y = R[1], a = [x, y], b = [x, -y], c = [-x, -y], d = [-x, y];
+    return planeFig({ pts: { P, Q, R, S, T, U, V, W, a, b, c, d }, quiet: ["a", "b", "c", "d"], polys: [["P Q R S T U V W", DIM, "none"], ["P Q a R S b T U c V W d", ACC, ACCS]], segs: [["a", "b", ACC, 1.2, "4 4"], ["b", "c", ACC, 1.2, "4 4"], ["c", "d", ACC, 1.2, "4 4"], ["d", "a", ACC, 1.2, "4 4"]], lens: [["Q", "R", "2", -1, 13]], ok: eq(dist(P, Q), dist(R, S)) }, 340, 340, 30);
+  })();
+  PROB["2023-ukmt-imc-21"] = (() => {
+    const PL = q => `<path d="M${q.map(p => p.map(v => v.toFixed(1)).join(" ")).join("L")}" fill="none" stroke="${DIM}" stroke-width="1.8"/>`;
+    const A = [0, 0], B = [8, 0], C = [0, 6], O1 = [0, 3], O2 = [4, 0], H = foot(A, B, C), h1 = [], h2 = [];
+    for (let i = 0; i <= 48; i++) { h1.push(onC(O1, 3, 90 - 180 * i / 48)); h2.push(onC(O2, 4, 180 * i / 48)); }
+    const line = (at, p) => PL(p.map(q => at(q)));
+    return planeFig({ pts: { A, B, C, H }, quiet: ["A", "B", "C", "H"], polys: [["A B C", ACC, "none", 2.2]], segs: [["A", "H", FNT, 1.4, "5 4"]], lens: [["A", "C", "6", -1, 13], ["A", "B", "8", 1, 14]], more: at => [line(at, h1), line(at, h2)], right: [["H", "A", "B"]], cap: "The semicircles meet on the hypotenuse.", ok: eq(dist(H, O1), 3) && eq(dist(H, O2), 4) }, 400, 320, 30);
+  })();
+  PROB["2023-ukmt-imc-25"] = (() => {
+    const s = 2, r = 9 / 8, R = r + s, O = [0, 0], a = [0, -R], b = [0, R], X = [0, -R + 2 * s], c1 = [0, -R + s], c2 = [0, R - r], h = 3, P = [-h, X[1]], Q = [h, X[1]];
+    return planeFig({ pts: { P, Q, X, a, b }, quiet: ["X", "a", "b"], circles: [[O, R, ACC, 2.2], [c1, s, DIM, 1.8], [c2, r, DIM, 1.8]], segs: [["P", "Q", DIM, 2], ["a", "b", GLD, 2]], lens: [["P", "X", "3", 1, 12], ["X", "Q", "3", 1, 12], ["a", "X", "2s", 1, 14], ["X", "b", "2r", 1, 14]], right: [["X", "Q", "b"]], ok: eq(dist(O, P), R) && eq(4 * r * s, 9) }, 330, 340, 24);
+  })();
 })();
