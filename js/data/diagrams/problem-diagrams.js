@@ -14376,4 +14376,30 @@
     const O = [0, 0], P = [39, 52], Q = [25, 60], M = mid(P, Q);
     return planeFig({ pts: { O, P, Q, M }, names: { P: "(39, 52)", Q: "(25, 60)" }, quiet: ["M"], segs: [["O", "P", DIM, 1.8], ["O", "Q", DIM, 1.8], ["P", "Q", DIM, 1.5, "4 4"], ["O", "M", ACC, 2.4]], lens: [["O", "P", "65", 1, 14], ["O", "Q", "65", -1, 14]], right: [["M", "O", "P"]], place: { P: [32, 0], Q: [-32, 0] }, ok: eq(dist(O, P), 65) && eq(dist(O, Q), 65) && eq(M[1] / M[0], 1.75) }, 360, 340, 40);
   })();
+
+  PROB["2026-ukmt-jmc-10"] = (() => {
+    const H = [0, 0], G = [-4.2, -3], u = Math.atan2(-3, -4.2), q = dist(H, G), I = [q * Math.cos(u - 80 * Math.PI / 180), q * Math.sin(u - 80 * Math.PI / 180)];
+    const K = [2.1, 1.5], J = [I[0] + 2.1, I[1] + 1.5];
+    const w = Math.atan2(I[1] - G[1], I[0] - G[0]), m = mid(I, G), h = dist(I, G) / 2, a = 35 * Math.PI / 180, n = norm(sub(m, H)), F = add(m, mul(n, h * Math.tan(a)));
+    return planeFig({ pts: { F, G, H, I, J, K }, polys: [["F G H I", ACC, ACCS], ["H I J K", DIM, "none"]], arcs: [["K", "J", "H", 14, "80°"], ["H", "I", "G", 16, "80°"], ["G", "F", "H", 16, "85°"], ["I", "F", "H", 16, "85°"]], ok: eq(dist(H, I), dist(H, G)) && eq(dist(F, I), dist(F, G)) }, 400, 330, 28);
+  })();
+  PROB["2026-ukmt-jmc-15"] = (() => {
+    const pts = {}, polys = [], sq = (x, y, n) => { pts[n + 1] = [x, y]; pts[n + 2] = [x + 1, y]; pts[n + 3] = [x + 1, y + 1]; pts[n + 4] = [x, y + 1]; return [1, 2, 3, 4].map(i => n + i).join(" "); };
+    polys.push([sq(0, 3, "a"), DIM, "none"], [sq(0, 2, "l"), DIM, ACCS], [sq(1, 2, "b"), DIM, "none"], [sq(1, 1, "c"), DIM, "none"], [sq(2, 1, "r"), DIM, ACCS], [sq(1, 0, "e"), DIM, "none"]);
+    return planeFig({ pts, quiet: Object.keys(pts), polys, more: at => [["1", 0.5, 3.5], ["2", 1.5, 2.5], ["3", 1.5, 1.5], ["5", 1.5, 0.5], ["to 5", 0.5, 2.5], ["to 1", 2.5, 1.5]].map(([s, x, y]) => txt(add(at([x, y]), [0, 5]), s, s.length > 1 ? ACC : DIM, s.length > 1 ? 13 : 16)), cap: "The faces that the two arrows point to. Opposite pairs: 2 and 5, 1 and 3.", ok: polys.length === 6 }, 260, 330, 20);
+  })();
+  PROB["2026-ukmt-jmc-19"] = (() => {
+    const d = Math.PI / 180, q = 45, r = 35, P = [0, Math.sin(q * d)], Q = [-Math.cos(q * d), 0], RP = Math.sin(q * d) / Math.sin(r * d), R = [RP * Math.cos(r * d), 0], S = [Q[0] + 1, 0], T = [R[0] - RP, 0];
+    return planeFig({ pts: { P, Q, R, S, T }, polys: [["P Q R", DIM, "none"], ["P T S", ACC, ACCS]], arcs: [["Q", "S", "P", 20, "q"], ["R", "P", "T", 24, "r"]], cap: "QP = QS and RP = RT.", ok: eq(dist(R, T), dist(R, P)) && eq(dist(Q, S), dist(Q, P)) }, 440, 230, 28);
+  })();
+  PROB["2025-ukmt-jmc-21"] = (() => {
+    const P = [0, 0], Q = [3, 0], R = [3, 3], S = [0, 3], J = [1, 0], K = [3, 1], L = [2, 3], M = [0, 2];
+    return planeFig({ pts: { P, Q, R, S, J, K, L, M }, polys: [["P Q R S", DIM, "none"], ["J K L M", ACC, ACCS]], lens: [["P", "J", "1", 1, 13], ["J", "Q", "2", 1, 13], ["Q", "K", "1", 1, 13], ["K", "R", "2", 1, 13], ["R", "L", "1", 1, 13], ["L", "S", "2", 1, 13], ["S", "M", "1", 1, 13], ["M", "P", "2", 1, 13]], ok: eq(dist(J, K), Math.sqrt(5)) && eq(dist(J, M), Math.sqrt(5)) }, 320, 320, 34);
+  })();
+  PROB["2025-ukmt-jmc-25"] = (() => {
+    const p = (x, y, z) => [y + 0.42 * x, z + 0.3 * x], pts = {}, segs = [];
+    for (let i = 0; i < 8; i++) pts["v" + i] = p(i & 1, i >> 1 & 1, i >> 2 & 1);
+    for (let i = 0; i < 8; i++) [1, 2, 4].forEach(b => { if (!(i & b)) segs.push(["v" + i, "v" + (i | b), DIM, 1.6, ""]); });
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["v2 v4 v7", ACC, ACCS]], segs, more: at => [dot(at(pts.v6), GLD, 4)], cap: "The triangle that cuts off one corner.", ok: segs.length === 12 }, 320, 290, 24);
+  })();
 })();

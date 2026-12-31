@@ -17,8 +17,8 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | The AMC and AIME solutions read again; then solutions for the PUMaC, SMT, Pascal, Cayley, Fermat, Utah and Columbus State problems that are solved only in a textbook | `claude/solutions-b` | 2026-12-27 | In progress |
-| Claude | Our own solutions for the link-only contests Math Prize for Girls and UKMT (the solutions for HMMT, BMT, AHSME, Duke, CMIMC, CHMMC, MMATHS, Girls in Math at Yale, ARML, BmMT, MBMT, Calgary Junior, Lehigh and UMD are done) | `claude/solutions-a` | 2026-12-27 | Waiting on the owner: the work computer can't open the papers |
+| Claude | Our own solutions for the link-only UKMT Junior and Intermediate papers (MATHCOUNTS, the AMC and AIME review, PUMaC, SMT, Pascal, Cayley, Fermat, Utah and Columbus State are done) | `claude/solutions-b` | 2026-12-27 | In progress |
+| Claude | Our own solutions for the link-only Math Prize for Girls and UKMT Senior papers (the solutions for HMMT, BMT, AHSME, Duke, CMIMC, CHMMC, MMATHS, Girls in Math at Yale, ARML, BmMT, MBMT, Calgary Junior, Lehigh and UMD are done) | `claude/solutions-a` | 2026-12-27 | In progress |
 | Claude | The rules for working on a problem put straight, and the repairs of the rules audit | `claude/project-thread-0izu94` | 2026-12-27 | Finished |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.
